@@ -1,0 +1,899 @@
+Driver,Team,LapNumber,Stint,Compound,TyreLife,FreshTyre,TrackStatus,Position,IsAccurate,Deleted,LapTimeSec,PitInLap,PitOutLap,AirTemp,TrackTemp,Humidity,Pressure,WindSpeed,Rainfall,Year,Round,EventName
+PIA,McLaren,1.0,1.0,MEDIUM,1.0,True,124,2.0,False,,124.986,False,False,28.5,38.1,70.0,1006.6,0.9,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,2.0,1.0,MEDIUM,2.0,True,4,2.0,False,,164.068,False,False,28.6,38.4,69.0,1006.6,0.8,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,3.0,1.0,MEDIUM,3.0,True,41,2.0,False,,175.203,False,False,28.7,38.1,68.0,1006.7,1.0,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,4.0,1.0,MEDIUM,4.0,True,1,2.0,True,,94.247,False,False,28.9,38.1,67.0,1006.6,1.0,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,5.0,1.0,MEDIUM,5.0,True,1,2.0,True,,93.418,False,False,28.9,38.3,67.0,1006.7,1.2,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,6.0,1.0,MEDIUM,6.0,True,1,2.0,True,,93.917,False,False,28.9,38.3,67.0,1006.8,0.0,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,7.0,1.0,MEDIUM,7.0,True,1,2.0,True,,93.523,False,False,29.0,38.2,66.0,1006.7,0.9,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,8.0,1.0,MEDIUM,8.0,True,1,2.0,True,,93.893,False,False,29.1,38.2,66.0,1006.7,0.9,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,9.0,1.0,MEDIUM,9.0,True,1,2.0,True,,93.5,False,False,29.2,38.2,65.0,1006.8,1.3,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,10.0,1.0,MEDIUM,10.0,True,1,2.0,True,,94.045,False,False,29.2,38.0,66.0,1006.8,1.1,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,11.0,1.0,MEDIUM,11.0,True,1,2.0,True,,93.808,False,False,29.3,38.0,66.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,12.0,1.0,MEDIUM,12.0,True,1,2.0,True,,93.77,False,False,29.3,37.3,65.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,13.0,1.0,MEDIUM,13.0,True,1,2.0,True,,94.28,False,False,29.2,37.1,66.0,1007.0,0.4,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,14.0,1.0,MEDIUM,14.0,True,1,2.0,True,,94.072,False,False,29.2,37.9,65.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,15.0,1.0,MEDIUM,15.0,True,1,2.0,True,,94.149,False,False,29.2,37.3,65.0,1006.9,0.0,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,16.0,1.0,MEDIUM,16.0,True,1,2.0,True,,94.124,False,False,29.2,37.7,65.0,1006.9,0.7,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,17.0,1.0,MEDIUM,17.0,True,1,2.0,True,,94.279,False,False,29.3,37.7,64.0,1006.9,0.7,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,18.0,1.0,MEDIUM,18.0,True,1,2.0,True,,94.16,False,False,29.3,37.7,64.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,19.0,1.0,MEDIUM,19.0,True,1,2.0,False,,96.45,True,False,29.4,37.7,62.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,20.0,2.0,HARD,1.0,True,1,6.0,False,,110.606,False,True,29.4,37.7,63.0,1007.0,0.9,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,21.0,2.0,HARD,2.0,True,1,4.0,True,,93.795,False,False,29.5,38.2,63.0,1007.1,0.5,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,22.0,2.0,HARD,3.0,True,1,3.0,True,,94.024,False,False,29.5,37.9,58.0,1006.9,1.5,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,23.0,2.0,HARD,4.0,True,1,3.0,True,,93.119,False,False,29.6,38.1,57.0,1007.1,0.6,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,24.0,2.0,HARD,5.0,True,1,3.0,True,,92.76,False,False,29.7,38.1,56.0,1007.1,0.9,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,25.0,2.0,HARD,6.0,True,1,3.0,True,,93.092,False,False,29.8,37.6,55.0,1007.0,0.5,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,26.0,2.0,HARD,7.0,True,1,3.0,True,,92.922,False,False,29.9,37.6,54.0,1007.2,1.2,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,27.0,2.0,HARD,8.0,True,1,3.0,True,,92.875,False,False,29.9,37.7,54.0,1007.1,0.6,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,28.0,2.0,HARD,9.0,True,1,3.0,True,,92.831,False,False,30.0,37.3,53.0,1007.2,1.6,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,29.0,2.0,HARD,10.0,True,1,3.0,True,,92.808,False,False,30.0,37.4,54.0,1007.1,1.5,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,30.0,2.0,HARD,11.0,True,1,2.0,True,,92.938,False,False,30.0,37.4,53.0,1007.1,1.5,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,31.0,2.0,HARD,12.0,True,1,2.0,True,,92.774,False,False,30.1,37.1,52.0,1007.1,1.1,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,32.0,2.0,HARD,13.0,True,1,2.0,True,,92.787,False,False,30.3,36.9,51.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,33.0,2.0,HARD,14.0,True,1,2.0,True,,92.657,False,False,30.4,36.6,52.0,1007.1,0.8,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,34.0,2.0,HARD,15.0,True,1,1.0,True,,93.201,False,False,30.5,36.6,51.0,1007.2,0.9,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,35.0,2.0,HARD,16.0,True,1,1.0,True,,92.555,False,False,30.7,37.0,51.0,1007.1,0.9,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,36.0,2.0,HARD,17.0,True,1,1.0,True,,92.624,False,False,31.0,37.0,50.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,37.0,2.0,HARD,18.0,True,1,1.0,True,,92.7,False,False,31.3,36.9,48.0,1007.2,1.0,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,38.0,2.0,HARD,19.0,True,1,1.0,True,,92.663,False,False,31.4,36.7,48.0,1007.1,0.7,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,39.0,2.0,HARD,20.0,True,1,1.0,True,,92.701,False,False,31.5,36.6,48.0,1007.3,1.0,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,40.0,2.0,HARD,21.0,True,1,1.0,True,,92.778,False,False,31.5,36.5,48.0,1007.2,0.6,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,41.0,2.0,HARD,22.0,True,1,1.0,True,,92.987,False,False,31.5,36.6,48.0,1007.3,0.7,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,42.0,2.0,HARD,23.0,True,1,1.0,True,,92.686,False,False,31.6,36.7,47.0,1007.3,1.5,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,43.0,2.0,HARD,24.0,True,1,1.0,True,,92.871,False,False,31.6,36.4,47.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,44.0,2.0,HARD,25.0,True,1,1.0,True,,92.815,False,False,31.6,36.5,47.0,1007.2,0.8,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,45.0,2.0,HARD,26.0,True,1,1.0,True,,92.393,False,False,31.6,36.4,47.0,1007.2,1.6,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,46.0,2.0,HARD,27.0,True,1,1.0,True,,93.352,False,False,31.6,36.3,47.0,1007.2,1.3,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,47.0,2.0,HARD,28.0,True,1,1.0,True,,92.669,False,False,31.6,36.3,47.0,1007.2,0.7,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,48.0,2.0,HARD,29.0,True,1,1.0,True,,92.728,False,False,31.6,36.2,48.0,1007.3,1.3,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,49.0,2.0,HARD,30.0,True,1,1.0,True,,92.927,False,False,31.7,36.2,48.0,1007.2,0.8,False,2025,5,Saudi Arabian Grand Prix
+PIA,McLaren,50.0,2.0,HARD,31.0,True,1,1.0,True,,92.228,False,False,31.6,36.0,48.0,1007.3,0.3,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,1.0,1.0,MEDIUM,1.0,True,124,1.0,False,,123.217,False,False,28.5,38.1,70.0,1006.6,0.9,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,2.0,1.0,MEDIUM,2.0,True,4,1.0,False,,164.9,False,False,28.6,38.4,69.0,1006.6,0.8,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,3.0,1.0,MEDIUM,3.0,True,41,1.0,False,,175.554,False,False,28.7,38.1,68.0,1006.7,1.0,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,4.0,1.0,MEDIUM,4.0,True,1,1.0,True,,93.831,False,False,28.9,38.1,67.0,1006.6,1.0,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,5.0,1.0,MEDIUM,5.0,True,1,1.0,True,,93.716,False,False,28.9,38.3,67.0,1006.7,1.2,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,6.0,1.0,MEDIUM,6.0,True,1,1.0,True,,93.564,False,False,28.9,38.3,67.0,1006.8,0.0,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,7.0,1.0,MEDIUM,7.0,True,1,1.0,True,,93.511,False,False,29.0,38.2,66.0,1006.7,0.9,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,8.0,1.0,MEDIUM,8.0,True,1,1.0,True,,93.891,False,False,29.1,38.2,66.0,1006.7,0.9,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,9.0,1.0,MEDIUM,9.0,True,1,1.0,True,,93.798,False,False,29.2,38.2,65.0,1006.8,1.3,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,10.0,1.0,MEDIUM,10.0,True,1,1.0,True,,93.813,False,False,29.2,38.0,66.0,1006.8,1.1,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,11.0,1.0,MEDIUM,11.0,True,1,1.0,True,,94.001,False,False,29.3,38.0,66.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,12.0,1.0,MEDIUM,12.0,True,1,1.0,True,,93.96,False,False,29.3,37.3,65.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,13.0,1.0,MEDIUM,13.0,True,1,1.0,True,,93.856,False,False,29.2,37.1,66.0,1007.0,0.4,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,14.0,1.0,MEDIUM,14.0,True,1,1.0,True,,93.901,False,False,29.2,37.9,65.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,15.0,1.0,MEDIUM,15.0,True,1,1.0,True,,93.9,False,False,29.2,37.3,65.0,1006.9,0.0,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,16.0,1.0,MEDIUM,16.0,True,1,1.0,True,,93.758,False,False,29.2,37.7,65.0,1006.9,0.7,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,17.0,1.0,MEDIUM,17.0,True,1,1.0,True,,93.797,False,False,29.3,37.7,64.0,1006.9,0.7,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,18.0,1.0,MEDIUM,18.0,True,1,1.0,True,,93.81,False,False,29.3,37.7,64.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,19.0,1.0,MEDIUM,19.0,True,1,1.0,True,,93.914,False,False,29.4,37.7,62.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,20.0,1.0,MEDIUM,20.0,True,1,1.0,True,,94.038,False,False,29.4,37.7,63.0,1007.0,0.9,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,21.0,1.0,MEDIUM,21.0,True,1,1.0,False,,96.5,True,False,29.5,38.2,63.0,1007.1,0.5,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,22.0,2.0,HARD,1.0,True,1,5.0,False,,115.832,False,True,29.5,37.8,63.0,1007.0,0.5,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,23.0,2.0,HARD,2.0,True,1,4.0,True,,94.112,False,False,29.6,38.1,57.0,1007.1,0.6,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,24.0,2.0,HARD,3.0,True,1,4.0,True,,93.419,False,False,29.7,38.1,56.0,1007.1,0.9,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,25.0,2.0,HARD,4.0,True,1,4.0,True,,93.067,False,False,29.8,37.6,55.0,1007.0,0.5,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,26.0,2.0,HARD,5.0,True,1,4.0,True,,93.02,False,False,29.9,37.6,54.0,1007.2,1.2,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,27.0,2.0,HARD,6.0,True,1,4.0,True,,92.936,False,False,29.9,37.7,54.0,1007.1,0.6,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,28.0,2.0,HARD,7.0,True,1,4.0,True,,92.958,False,False,30.0,37.3,53.0,1007.2,1.6,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,29.0,2.0,HARD,8.0,True,1,4.0,True,,93.079,False,False,30.0,37.4,54.0,1007.1,1.5,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,30.0,2.0,HARD,9.0,True,1,3.0,True,,92.811,False,False,30.0,37.4,53.0,1007.1,1.5,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,31.0,2.0,HARD,10.0,True,1,3.0,True,,92.782,False,False,30.1,37.1,52.0,1007.1,1.1,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,32.0,2.0,HARD,11.0,True,1,3.0,True,,92.773,False,False,30.3,36.9,51.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,33.0,2.0,HARD,12.0,True,1,3.0,True,,92.736,False,False,30.4,36.6,52.0,1007.1,0.8,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,34.0,2.0,HARD,13.0,True,1,3.0,True,,92.696,False,False,30.5,36.6,51.0,1007.2,0.9,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,35.0,2.0,HARD,14.0,True,1,2.0,True,,92.743,False,False,30.7,37.0,51.0,1007.1,0.9,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,36.0,2.0,HARD,15.0,True,1,2.0,True,,92.691,False,False,31.0,37.0,50.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,37.0,2.0,HARD,16.0,True,1,2.0,True,,92.91,False,False,31.3,36.9,48.0,1007.2,1.0,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,38.0,2.0,HARD,17.0,True,1,2.0,True,,92.71,False,False,31.4,36.6,48.0,1007.2,1.1,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,39.0,2.0,HARD,18.0,True,1,2.0,True,,92.681,False,False,31.5,36.6,48.0,1007.3,1.0,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,40.0,2.0,HARD,19.0,True,1,2.0,True,,92.56,False,False,31.5,36.5,48.0,1007.2,0.6,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,41.0,2.0,HARD,20.0,True,1,2.0,True,,92.568,False,False,31.5,36.6,48.0,1007.3,0.7,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,42.0,2.0,HARD,21.0,True,1,2.0,True,,92.5,False,False,31.6,36.7,47.0,1007.3,1.5,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,43.0,2.0,HARD,22.0,True,1,2.0,True,,93.182,False,False,31.6,36.4,47.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,44.0,2.0,HARD,23.0,True,1,2.0,True,,92.512,False,False,31.6,36.5,47.0,1007.2,0.8,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,45.0,2.0,HARD,24.0,True,1,2.0,True,,92.466,False,False,31.6,36.4,47.0,1007.2,1.6,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,46.0,2.0,HARD,25.0,True,1,2.0,True,,92.324,False,False,31.6,36.3,47.0,1007.2,1.3,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,47.0,2.0,HARD,26.0,True,1,2.0,True,,92.873,False,False,31.6,36.3,47.0,1007.2,0.7,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,48.0,2.0,HARD,27.0,True,1,2.0,True,,92.697,False,False,31.6,36.2,48.0,1007.3,1.3,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,49.0,2.0,HARD,28.0,True,1,2.0,True,,92.28,False,False,31.7,36.2,48.0,1007.2,0.8,False,2025,5,Saudi Arabian Grand Prix
+VER,Red Bull Racing,50.0,2.0,HARD,29.0,True,1,2.0,True,,92.453,False,False,31.6,36.0,48.0,1007.3,0.3,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,1.0,1.0,MEDIUM,1.0,True,124,4.0,False,,127.865,False,False,28.5,38.1,70.0,1006.6,0.9,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,2.0,1.0,MEDIUM,2.0,True,4,4.0,False,,164.726,False,False,28.6,38.4,69.0,1006.5,0.8,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,3.0,1.0,MEDIUM,3.0,True,41,4.0,False,,171.875,False,False,28.7,38.1,68.0,1006.7,1.0,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,4.0,1.0,MEDIUM,4.0,True,1,4.0,True,,95.845,False,False,28.9,38.1,67.0,1006.6,1.0,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,5.0,1.0,MEDIUM,5.0,True,1,4.0,True,,94.428,False,False,28.9,38.3,67.0,1006.7,1.2,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,6.0,1.0,MEDIUM,6.0,True,1,4.0,True,,94.52,False,False,28.9,38.3,67.0,1006.8,0.0,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,7.0,1.0,MEDIUM,7.0,True,1,4.0,True,,94.275,False,False,29.0,38.2,66.0,1006.7,0.9,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,8.0,1.0,MEDIUM,8.0,True,1,4.0,True,,94.085,False,False,29.1,38.2,66.0,1006.7,0.9,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,9.0,1.0,MEDIUM,9.0,True,1,4.0,True,,94.099,False,False,29.2,38.2,65.0,1006.8,1.3,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,10.0,1.0,MEDIUM,10.0,True,1,4.0,True,,94.419,False,False,29.2,38.0,66.0,1006.8,1.1,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,11.0,1.0,MEDIUM,11.0,True,1,4.0,True,,94.293,False,False,29.3,38.0,66.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,12.0,1.0,MEDIUM,12.0,True,1,4.0,True,,94.425,False,False,29.3,37.3,65.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,13.0,1.0,MEDIUM,13.0,True,1,4.0,True,,94.217,False,False,29.2,37.1,66.0,1007.0,0.4,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,14.0,1.0,MEDIUM,14.0,True,1,4.0,True,,94.641,False,False,29.2,37.9,65.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,15.0,1.0,MEDIUM,15.0,True,1,4.0,True,,94.276,False,False,29.2,37.3,65.0,1006.9,0.0,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,16.0,1.0,MEDIUM,16.0,True,1,4.0,True,,94.293,False,False,29.2,37.7,65.0,1006.9,0.7,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,17.0,1.0,MEDIUM,17.0,True,1,4.0,True,,94.476,False,False,29.3,37.7,64.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,18.0,1.0,MEDIUM,18.0,True,1,4.0,True,,94.439,False,False,29.3,37.7,64.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,19.0,1.0,MEDIUM,19.0,True,1,4.0,True,,94.397,False,False,29.4,37.7,62.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,20.0,1.0,MEDIUM,20.0,True,1,2.0,True,,94.42,False,False,29.4,37.7,63.0,1007.0,0.9,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,21.0,1.0,MEDIUM,21.0,True,1,2.0,True,,93.967,False,False,29.5,38.2,63.0,1007.1,0.5,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,22.0,1.0,MEDIUM,22.0,True,1,1.0,True,,93.636,False,False,29.5,37.8,63.0,1007.0,0.5,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,23.0,1.0,MEDIUM,23.0,True,1,1.0,True,,93.875,False,False,29.6,38.1,57.0,1007.1,0.6,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,24.0,1.0,MEDIUM,24.0,True,1,1.0,True,,93.608,False,False,29.7,38.1,56.0,1007.1,0.9,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,25.0,1.0,MEDIUM,25.0,True,1,1.0,True,,93.513,False,False,29.8,37.6,55.0,1007.0,0.5,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,26.0,1.0,MEDIUM,26.0,True,1,1.0,True,,93.393,False,False,29.9,37.6,54.0,1007.2,1.2,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,27.0,1.0,MEDIUM,27.0,True,1,1.0,True,,93.485,False,False,29.9,37.7,54.0,1007.1,0.6,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,28.0,1.0,MEDIUM,28.0,True,1,1.0,True,,93.368,False,False,30.0,37.3,53.0,1007.2,1.6,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,29.0,1.0,MEDIUM,29.0,True,1,1.0,False,,96.062,True,False,30.0,37.2,53.0,1007.0,1.3,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,30.0,2.0,HARD,1.0,True,1,5.0,False,,110.494,False,True,30.0,37.4,53.0,1007.1,1.5,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,31.0,2.0,HARD,2.0,True,1,5.0,True,,92.441,False,False,30.1,37.1,52.0,1007.1,1.1,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,32.0,2.0,HARD,3.0,True,1,5.0,True,,92.431,False,False,30.3,36.9,51.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,33.0,2.0,HARD,4.0,True,1,5.0,True,,92.486,False,False,30.4,36.6,52.0,1007.1,0.8,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,34.0,2.0,HARD,5.0,True,1,5.0,True,,92.693,False,False,30.5,36.6,51.0,1007.2,0.9,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,35.0,2.0,HARD,6.0,True,1,4.0,True,,92.39,False,False,30.7,37.0,51.0,1007.1,0.9,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,36.0,2.0,HARD,7.0,True,1,4.0,True,,92.738,False,False,31.1,37.0,49.0,1007.1,1.6,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,37.0,2.0,HARD,8.0,True,1,4.0,True,,92.273,False,False,31.3,36.9,48.0,1007.2,1.0,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,38.0,2.0,HARD,9.0,True,1,3.0,True,,92.957,False,False,31.4,36.6,48.0,1007.2,1.1,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,39.0,2.0,HARD,10.0,True,1,3.0,True,,92.324,False,False,31.5,36.6,48.0,1007.3,1.0,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,40.0,2.0,HARD,11.0,True,1,3.0,True,,92.349,False,False,31.5,36.5,48.0,1007.2,0.6,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,41.0,2.0,HARD,12.0,True,1,3.0,True,,92.254,False,False,31.5,36.6,48.0,1007.3,0.7,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,42.0,2.0,HARD,13.0,True,1,3.0,True,,92.258,False,False,31.6,36.7,47.0,1007.3,1.5,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,43.0,2.0,HARD,14.0,True,1,3.0,True,,92.258,False,False,31.6,36.4,47.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,44.0,2.0,HARD,15.0,True,1,3.0,True,,92.473,False,False,31.6,36.5,47.0,1007.2,0.8,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,45.0,2.0,HARD,16.0,True,1,3.0,True,,93.088,False,False,31.6,36.4,47.0,1007.2,1.6,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,46.0,2.0,HARD,17.0,True,1,3.0,True,,92.425,False,False,31.6,36.3,47.0,1007.2,1.3,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,47.0,2.0,HARD,18.0,True,1,3.0,True,,92.232,False,False,31.6,36.1,47.0,1007.3,0.7,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,48.0,2.0,HARD,19.0,True,1,3.0,True,,92.607,False,False,31.6,36.2,48.0,1007.3,1.3,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,49.0,2.0,HARD,20.0,True,1,3.0,True,,92.192,False,False,31.6,36.2,48.0,1007.2,0.5,False,2025,5,Saudi Arabian Grand Prix
+LEC,Ferrari,50.0,2.0,HARD,21.0,True,1,3.0,True,,92.578,False,False,31.6,36.0,48.0,1007.3,0.3,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,1.0,1.0,HARD,1.0,True,124,8.0,False,,136.024,False,False,28.5,38.1,70.0,1006.6,0.9,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,2.0,1.0,HARD,2.0,True,4,8.0,False,,162.594,False,False,28.6,38.4,69.0,1006.5,0.8,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,3.0,1.0,HARD,3.0,True,41,8.0,False,,167.077,False,False,28.7,38.1,68.0,1006.7,1.0,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,4.0,1.0,HARD,4.0,True,1,8.0,True,,97.073,False,False,28.9,38.1,67.0,1006.6,1.0,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,5.0,1.0,HARD,5.0,True,1,8.0,True,,95.525,False,False,28.9,38.3,67.0,1006.7,1.2,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,6.0,1.0,HARD,6.0,True,1,8.0,True,,95.042,False,False,28.9,38.3,67.0,1006.8,0.0,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,7.0,1.0,HARD,7.0,True,1,7.0,True,,94.381,False,False,29.0,38.2,66.0,1006.7,0.9,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,8.0,1.0,HARD,8.0,True,1,7.0,True,,94.461,False,False,29.1,38.1,65.0,1006.7,0.8,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,9.0,1.0,HARD,9.0,True,1,7.0,True,,94.347,False,False,29.2,38.2,65.0,1006.8,1.3,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,10.0,1.0,HARD,10.0,True,1,7.0,True,,94.331,False,False,29.2,38.0,66.0,1006.8,1.1,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,11.0,1.0,HARD,11.0,True,1,7.0,True,,94.088,False,False,29.3,38.0,66.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,12.0,1.0,HARD,12.0,True,1,6.0,True,,94.311,False,False,29.3,37.3,65.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,13.0,1.0,HARD,13.0,True,1,6.0,True,,95.754,False,False,29.2,37.1,66.0,1007.0,0.4,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,14.0,1.0,HARD,14.0,True,1,7.0,True,,95.09,False,False,29.2,37.9,65.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,15.0,1.0,HARD,15.0,True,1,6.0,True,,94.188,False,False,29.3,37.5,65.0,1006.9,0.4,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,16.0,1.0,HARD,16.0,True,1,6.0,True,,94.17,False,False,29.2,37.7,65.0,1006.9,0.7,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,17.0,1.0,HARD,17.0,True,1,6.0,True,,93.919,False,False,29.3,37.7,64.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,18.0,1.0,HARD,18.0,True,1,6.0,True,,94.017,False,False,29.3,37.7,64.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,19.0,1.0,HARD,19.0,True,1,5.0,True,,93.869,False,False,29.4,37.7,62.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,20.0,1.0,HARD,20.0,True,1,4.0,True,,93.675,False,False,29.4,37.7,63.0,1007.0,0.9,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,21.0,1.0,HARD,21.0,True,1,3.0,True,,93.874,False,False,29.5,38.2,63.0,1007.1,0.5,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,22.0,1.0,HARD,22.0,True,1,2.0,True,,93.632,False,False,29.5,37.9,58.0,1006.9,1.5,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,23.0,1.0,HARD,23.0,True,1,2.0,True,,93.598,False,False,29.6,38.1,57.0,1007.1,0.6,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,24.0,1.0,HARD,24.0,True,1,2.0,True,,93.301,False,False,29.7,38.1,56.0,1007.1,0.9,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,25.0,1.0,HARD,25.0,True,1,2.0,True,,93.637,False,False,29.8,37.6,55.0,1007.0,0.5,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,26.0,1.0,HARD,26.0,True,1,2.0,True,,93.443,False,False,29.9,37.6,54.0,1007.2,1.2,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,27.0,1.0,HARD,27.0,True,1,2.0,True,,93.342,False,False,29.9,37.7,54.0,1007.1,0.6,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,28.0,1.0,HARD,28.0,True,1,2.0,True,,93.335,False,False,30.0,37.3,53.0,1007.2,1.6,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,29.0,1.0,HARD,29.0,True,1,2.0,True,,93.259,False,False,30.0,37.2,53.0,1007.0,1.3,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,30.0,1.0,HARD,30.0,True,1,1.0,True,,93.156,False,False,30.0,37.4,53.0,1007.1,1.5,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,31.0,1.0,HARD,31.0,True,1,1.0,True,,92.952,False,False,30.1,37.1,52.0,1007.1,1.1,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,32.0,1.0,HARD,32.0,True,1,1.0,True,,93.017,False,False,30.3,36.9,51.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,33.0,1.0,HARD,33.0,True,1,1.0,True,,93.095,False,False,30.4,36.6,52.0,1007.1,0.8,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,34.0,1.0,HARD,34.0,True,1,2.0,False,,96.105,True,False,30.5,36.6,51.0,1007.2,0.9,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,35.0,2.0,MEDIUM,1.0,True,1,5.0,False,,109.867,False,True,30.7,37.0,51.0,1007.1,0.9,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,36.0,2.0,MEDIUM,2.0,True,1,5.0,True,,92.432,False,False,31.1,37.0,49.0,1007.1,1.6,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,37.0,2.0,MEDIUM,3.0,True,1,5.0,True,,92.13,False,False,31.3,36.9,48.0,1007.2,1.0,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,38.0,2.0,MEDIUM,4.0,True,1,5.0,True,,92.143,False,False,31.4,36.6,48.0,1007.2,1.1,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,39.0,2.0,MEDIUM,5.0,True,1,5.0,True,,92.192,False,False,31.5,36.6,48.0,1007.3,1.0,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,40.0,2.0,MEDIUM,6.0,True,1,5.0,True,,92.432,False,False,31.5,36.5,48.0,1007.2,0.6,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,41.0,2.0,MEDIUM,7.0,True,1,4.0,True,,91.778,False,False,31.5,36.6,48.0,1007.3,0.7,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,42.0,2.0,MEDIUM,8.0,True,1,4.0,True,,91.992,False,False,31.6,36.7,47.0,1007.3,1.5,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,43.0,2.0,MEDIUM,9.0,True,1,4.0,True,,91.857,False,False,31.6,36.4,47.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,44.0,2.0,MEDIUM,10.0,True,1,4.0,True,,92.057,False,False,31.6,36.5,47.0,1007.2,0.8,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,45.0,2.0,MEDIUM,11.0,True,1,4.0,True,,92.113,False,False,31.6,36.4,47.0,1007.2,1.6,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,46.0,2.0,MEDIUM,12.0,True,1,4.0,True,,92.379,False,False,31.6,36.3,47.0,1007.2,1.3,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,47.0,2.0,MEDIUM,13.0,True,1,4.0,True,,92.241,False,False,31.6,36.1,47.0,1007.3,0.7,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,48.0,2.0,MEDIUM,14.0,True,1,4.0,True,,92.131,False,False,31.6,36.2,48.0,1007.3,1.3,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,49.0,2.0,MEDIUM,15.0,True,1,4.0,True,,92.178,False,False,31.6,36.2,48.0,1007.2,0.5,False,2025,5,Saudi Arabian Grand Prix
+NOR,McLaren,50.0,2.0,MEDIUM,16.0,True,1,4.0,True,,92.35,False,False,31.6,36.0,48.0,1007.3,0.3,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,1.0,1.0,MEDIUM,1.0,True,124,3.0,False,,127.151,False,False,28.5,38.1,70.0,1006.6,0.9,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,2.0,1.0,MEDIUM,2.0,True,4,3.0,False,,163.75,False,False,28.6,38.4,69.0,1006.5,0.8,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,3.0,1.0,MEDIUM,3.0,True,41,3.0,False,,173.468,False,False,28.7,38.1,68.0,1006.7,1.0,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,4.0,1.0,MEDIUM,4.0,True,1,3.0,True,,95.17,False,False,28.9,38.1,67.0,1006.6,1.0,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,5.0,1.0,MEDIUM,5.0,True,1,3.0,True,,93.996,False,False,28.9,38.3,67.0,1006.7,1.2,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,6.0,1.0,MEDIUM,6.0,True,1,3.0,True,,94.073,False,False,28.9,38.3,67.0,1006.8,0.0,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,7.0,1.0,MEDIUM,7.0,True,1,3.0,True,,94.038,False,False,29.0,38.2,66.0,1006.7,0.9,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,8.0,1.0,MEDIUM,8.0,True,1,3.0,True,,93.857,False,False,29.1,38.2,66.0,1006.7,0.9,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,9.0,1.0,MEDIUM,9.0,True,1,3.0,True,,93.907,False,False,29.2,38.2,65.0,1006.8,1.3,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,10.0,1.0,MEDIUM,10.0,True,1,3.0,True,,94.126,False,False,29.2,38.0,66.0,1006.8,1.1,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,11.0,1.0,MEDIUM,11.0,True,1,3.0,True,,94.269,False,False,29.3,38.0,66.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,12.0,1.0,MEDIUM,12.0,True,1,3.0,True,,94.274,False,False,29.3,37.3,65.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,13.0,1.0,MEDIUM,13.0,True,1,3.0,True,,94.353,False,False,29.2,37.1,66.0,1007.0,0.4,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,14.0,1.0,MEDIUM,14.0,True,1,3.0,True,,94.363,False,False,29.2,37.9,65.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,15.0,1.0,MEDIUM,15.0,True,1,3.0,True,,94.352,False,False,29.2,37.3,65.0,1006.9,0.0,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,16.0,1.0,MEDIUM,16.0,True,1,3.0,True,,94.388,False,False,29.2,37.7,65.0,1006.9,0.7,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,17.0,1.0,MEDIUM,17.0,True,1,3.0,True,,94.58,False,False,29.3,37.7,64.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,18.0,1.0,MEDIUM,18.0,True,1,3.0,True,,94.49,False,False,29.3,37.7,64.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,19.0,1.0,MEDIUM,19.0,True,1,3.0,True,,94.856,False,False,29.4,37.7,62.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,20.0,1.0,MEDIUM,20.0,True,1,3.0,False,,96.707,True,False,29.4,37.7,63.0,1007.0,0.9,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,21.0,2.0,HARD,1.0,True,1,6.0,False,,110.416,False,True,29.5,38.2,63.0,1007.1,0.5,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,22.0,2.0,HARD,2.0,True,1,6.0,True,,93.62,False,False,29.5,37.9,58.0,1006.9,1.5,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,23.0,2.0,HARD,3.0,True,1,5.0,True,,93.672,False,False,29.6,38.1,57.0,1007.1,0.6,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,24.0,2.0,HARD,4.0,True,1,5.0,True,,93.853,False,False,29.7,38.1,56.0,1007.1,0.9,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,25.0,2.0,HARD,5.0,True,1,5.0,True,,93.65,False,False,29.8,37.6,55.0,1007.0,0.5,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,26.0,2.0,HARD,6.0,True,1,5.0,True,,93.201,False,False,29.9,37.6,54.0,1007.2,1.2,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,27.0,2.0,HARD,7.0,True,1,5.0,True,,93.269,False,False,29.9,37.7,54.0,1007.1,1.8,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,28.0,2.0,HARD,8.0,True,1,5.0,True,,93.299,False,False,30.0,37.3,53.0,1007.2,1.6,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,29.0,2.0,HARD,9.0,True,1,5.0,True,,93.375,False,False,30.0,37.4,54.0,1007.1,1.5,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,30.0,2.0,HARD,10.0,True,1,4.0,True,,93.306,False,False,30.0,37.4,53.0,1007.1,1.5,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,31.0,2.0,HARD,11.0,True,1,4.0,True,,93.075,False,False,30.1,37.1,52.0,1007.1,1.1,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,32.0,2.0,HARD,12.0,True,1,4.0,True,,92.893,False,False,30.3,36.9,51.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,33.0,2.0,HARD,13.0,True,1,4.0,True,,92.944,False,False,30.4,36.6,52.0,1007.1,0.8,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,34.0,2.0,HARD,14.0,True,1,4.0,True,,92.908,False,False,30.5,36.6,51.0,1007.2,0.9,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,35.0,2.0,HARD,15.0,True,1,3.0,True,,92.966,False,False,30.7,37.0,51.0,1007.1,0.9,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,36.0,2.0,HARD,16.0,True,1,3.0,True,,92.918,False,False,31.1,37.0,49.0,1007.1,1.6,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,37.0,2.0,HARD,17.0,True,1,3.0,True,,93.069,False,False,31.3,36.9,48.0,1007.2,1.0,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,38.0,2.0,HARD,18.0,True,1,4.0,True,,95.244,False,False,31.4,36.6,48.0,1007.2,1.1,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,39.0,2.0,HARD,19.0,True,1,4.0,True,,93.317,False,False,31.5,36.6,48.0,1007.3,1.0,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,40.0,2.0,HARD,20.0,True,1,4.0,True,,93.698,False,False,31.5,36.5,48.0,1007.2,0.6,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,41.0,2.0,HARD,21.0,True,1,5.0,True,,94.701,False,False,31.5,36.6,48.0,1007.3,0.7,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,42.0,2.0,HARD,22.0,True,1,5.0,True,,94.15,False,False,31.6,36.7,47.0,1007.3,1.5,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,43.0,2.0,HARD,23.0,True,1,5.0,True,,93.497,False,False,31.6,36.4,47.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,44.0,2.0,HARD,24.0,True,1,5.0,True,,93.645,False,False,31.6,36.5,47.0,1007.2,0.8,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,45.0,2.0,HARD,25.0,True,1,5.0,True,,93.707,False,False,31.6,36.3,47.0,1007.2,1.5,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,46.0,2.0,HARD,26.0,True,1,5.0,True,,93.905,False,False,31.6,36.3,47.0,1007.2,1.3,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,47.0,2.0,HARD,27.0,True,1,5.0,True,,93.951,False,False,31.6,36.1,47.0,1007.3,0.7,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,48.0,2.0,HARD,28.0,True,1,5.0,True,,93.961,False,False,31.6,36.2,48.0,1007.3,1.3,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,49.0,2.0,HARD,29.0,True,1,5.0,True,,93.726,False,False,31.6,36.2,48.0,1007.2,0.5,False,2025,5,Saudi Arabian Grand Prix
+RUS,Mercedes,50.0,2.0,HARD,30.0,True,1,5.0,True,,93.89,False,False,31.6,36.0,48.0,1007.3,0.3,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,1.0,1.0,MEDIUM,1.0,True,124,5.0,False,,129.232,False,False,28.5,38.1,70.0,1006.6,0.9,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,2.0,1.0,MEDIUM,2.0,True,4,5.0,False,,164.553,False,False,28.6,38.4,69.0,1006.5,0.8,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,3.0,1.0,MEDIUM,3.0,True,41,5.0,False,,170.91,False,False,28.7,38.1,68.0,1006.7,1.0,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,4.0,1.0,MEDIUM,4.0,True,1,5.0,True,,96.284,False,False,28.9,38.1,67.0,1006.6,1.0,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,5.0,1.0,MEDIUM,5.0,True,1,5.0,True,,94.482,False,False,28.9,38.3,67.0,1006.7,1.2,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,6.0,1.0,MEDIUM,6.0,True,1,5.0,True,,94.386,False,False,28.9,38.3,67.0,1006.8,0.0,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,7.0,1.0,MEDIUM,7.0,True,1,5.0,True,,94.402,False,False,29.0,38.2,66.0,1006.7,0.9,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,8.0,1.0,MEDIUM,8.0,True,1,5.0,True,,94.598,False,False,29.1,38.2,66.0,1006.7,0.9,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,9.0,1.0,MEDIUM,9.0,True,1,5.0,True,,94.567,False,False,29.2,38.2,65.0,1006.8,1.3,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,10.0,1.0,MEDIUM,10.0,True,1,5.0,True,,94.534,False,False,29.2,38.0,66.0,1006.8,1.1,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,11.0,1.0,MEDIUM,11.0,True,1,5.0,True,,94.593,False,False,29.3,38.0,66.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,12.0,1.0,MEDIUM,12.0,True,1,5.0,True,,94.433,False,False,29.3,37.3,65.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,13.0,1.0,MEDIUM,13.0,True,1,5.0,True,,94.757,False,False,29.2,37.1,66.0,1007.0,0.4,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,14.0,1.0,MEDIUM,14.0,True,1,5.0,True,,94.751,False,False,29.2,37.9,65.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,15.0,1.0,MEDIUM,15.0,True,1,5.0,True,,94.858,False,False,29.3,37.5,65.0,1006.9,0.4,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,16.0,1.0,MEDIUM,16.0,True,1,5.0,True,,94.688,False,False,29.2,37.7,65.0,1006.9,0.7,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,17.0,1.0,MEDIUM,17.0,True,1,5.0,True,,94.972,False,False,29.3,37.7,64.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,18.0,1.0,MEDIUM,18.0,True,1,5.0,True,,95.151,False,False,29.3,37.7,64.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,19.0,1.0,MEDIUM,19.0,True,1,7.0,False,,98.932,True,False,29.4,37.7,62.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,20.0,2.0,HARD,1.0,True,1,11.0,False,,111.876,False,True,29.4,37.7,63.0,1007.0,0.9,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,21.0,2.0,HARD,2.0,True,1,10.0,True,,93.583,False,False,29.5,38.2,63.0,1007.1,0.5,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,22.0,2.0,HARD,3.0,True,1,9.0,True,,93.738,False,False,29.5,37.9,58.0,1006.9,1.5,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,23.0,2.0,HARD,4.0,True,1,8.0,True,,93.769,False,False,29.6,38.1,57.0,1007.1,0.6,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,24.0,2.0,HARD,5.0,True,1,7.0,True,,93.728,False,False,29.7,38.1,56.0,1007.1,0.9,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,25.0,2.0,HARD,6.0,True,1,7.0,True,,93.78,False,False,29.9,37.5,54.0,1007.1,1.0,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,26.0,2.0,HARD,7.0,True,1,7.0,True,,94.021,False,False,29.9,37.6,54.0,1007.2,1.2,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,27.0,2.0,HARD,8.0,True,1,7.0,True,,93.792,False,False,29.9,37.7,54.0,1007.1,1.8,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,28.0,2.0,HARD,9.0,True,1,7.0,True,,93.833,False,False,30.0,37.3,53.0,1007.2,1.6,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,29.0,2.0,HARD,10.0,True,1,7.0,True,,93.775,False,False,30.0,37.4,54.0,1007.1,1.5,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,30.0,2.0,HARD,11.0,True,1,6.0,True,,94.35,False,False,30.0,37.4,53.0,1007.1,1.5,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,31.0,2.0,HARD,12.0,True,1,6.0,True,,93.996,False,False,30.1,37.1,52.0,1007.1,1.1,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,32.0,2.0,HARD,13.0,True,1,6.0,True,,93.884,False,False,30.3,36.7,52.0,1007.1,0.8,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,33.0,2.0,HARD,14.0,True,1,6.0,True,,93.709,False,False,30.4,36.6,52.0,1007.1,0.8,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,34.0,2.0,HARD,15.0,True,1,6.0,True,,93.797,False,False,30.5,36.9,52.0,1007.1,0.3,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,35.0,2.0,HARD,16.0,True,1,6.0,True,,93.812,False,False,30.7,37.0,51.0,1007.1,0.9,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,36.0,2.0,HARD,17.0,True,1,6.0,True,,93.58,False,False,31.1,37.0,49.0,1007.1,1.6,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,37.0,2.0,HARD,18.0,True,1,6.0,True,,93.664,False,False,31.3,36.9,48.0,1007.2,1.0,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,38.0,2.0,HARD,19.0,True,1,6.0,True,,93.672,False,False,31.4,36.6,48.0,1007.2,1.1,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,39.0,2.0,HARD,20.0,True,1,6.0,True,,93.44,False,False,31.5,36.7,48.0,1007.2,1.3,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,40.0,2.0,HARD,21.0,True,1,6.0,True,,93.485,False,False,31.5,36.5,48.0,1007.2,0.6,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,41.0,2.0,HARD,22.0,True,1,6.0,True,,93.315,False,False,31.6,36.7,48.0,1007.2,1.0,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,42.0,2.0,HARD,23.0,True,1,6.0,True,,93.316,False,False,31.6,36.7,47.0,1007.3,1.5,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,43.0,2.0,HARD,24.0,True,1,6.0,True,,93.415,False,False,31.7,36.5,47.0,1007.2,1.3,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,44.0,2.0,HARD,25.0,True,1,6.0,True,,92.875,False,False,31.6,36.5,47.0,1007.2,0.8,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,45.0,2.0,HARD,26.0,True,1,6.0,True,,92.944,False,False,31.6,36.3,47.0,1007.2,1.5,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,46.0,2.0,HARD,27.0,True,1,6.0,True,,92.809,False,False,31.6,36.3,47.0,1007.2,1.3,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,47.0,2.0,HARD,28.0,True,1,6.0,True,,92.747,False,False,31.6,36.1,47.0,1007.3,0.7,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,48.0,2.0,HARD,29.0,True,1,6.0,True,,92.758,False,False,31.6,36.2,48.0,1007.3,1.3,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,49.0,2.0,HARD,30.0,True,1,6.0,True,,92.504,False,False,31.6,36.2,48.0,1007.2,0.5,False,2025,5,Saudi Arabian Grand Prix
+ANT,Mercedes,50.0,2.0,HARD,31.0,True,1,6.0,True,,92.396,False,False,31.6,35.9,48.0,1007.2,0.4,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,1.0,1.0,MEDIUM,1.0,True,124,6.0,False,,132.474,False,False,28.5,38.1,70.0,1006.6,0.9,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,2.0,1.0,MEDIUM,2.0,True,4,6.0,False,,163.542,False,False,28.6,38.4,69.0,1006.5,0.8,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,3.0,1.0,MEDIUM,3.0,True,41,6.0,False,,169.22,False,False,28.7,38.1,68.0,1006.7,1.0,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,4.0,1.0,MEDIUM,4.0,True,1,6.0,True,,96.425,False,False,28.9,38.1,67.0,1006.6,1.0,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,5.0,1.0,MEDIUM,5.0,True,1,6.0,True,,95.099,False,False,28.9,38.3,67.0,1006.7,1.2,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,6.0,1.0,MEDIUM,6.0,True,1,6.0,True,,94.459,False,False,28.9,38.3,67.0,1006.8,0.0,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,7.0,1.0,MEDIUM,7.0,True,1,6.0,True,,94.994,False,False,29.0,38.2,66.0,1006.7,0.9,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,8.0,1.0,MEDIUM,8.0,True,1,6.0,True,,94.444,False,False,29.1,38.1,65.0,1006.7,0.8,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,9.0,1.0,MEDIUM,9.0,True,1,6.0,True,,94.46,False,False,29.2,38.2,65.0,1006.8,1.3,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,10.0,1.0,MEDIUM,10.0,True,1,6.0,True,,94.58,False,False,29.2,38.0,66.0,1006.8,1.1,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,11.0,1.0,MEDIUM,11.0,True,1,6.0,True,,94.456,False,False,29.3,38.0,66.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,12.0,1.0,MEDIUM,12.0,True,1,7.0,True,,95.31,False,False,29.3,37.3,65.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,13.0,1.0,MEDIUM,13.0,True,1,7.0,True,,95.679,False,False,29.2,37.1,66.0,1007.0,0.4,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,14.0,1.0,MEDIUM,14.0,True,1,6.0,True,,94.818,False,False,29.2,37.9,65.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,15.0,1.0,MEDIUM,15.0,True,1,7.0,True,,95.832,False,False,29.3,37.5,65.0,1006.9,0.4,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,16.0,1.0,MEDIUM,16.0,True,1,7.0,True,,94.955,False,False,29.2,37.7,65.0,1006.9,0.7,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,17.0,1.0,MEDIUM,17.0,True,1,7.0,True,,94.686,False,False,29.3,37.7,64.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,18.0,1.0,MEDIUM,18.0,True,1,7.0,True,,94.592,False,False,29.3,37.7,64.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,19.0,1.0,MEDIUM,19.0,True,1,6.0,True,,94.892,False,False,29.4,37.7,62.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,20.0,1.0,MEDIUM,20.0,True,1,5.0,True,,94.72,False,False,29.4,37.7,63.0,1007.0,0.9,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,21.0,1.0,MEDIUM,21.0,True,1,5.0,True,,95.128,False,False,29.5,38.2,63.0,1007.1,0.5,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,22.0,1.0,MEDIUM,22.0,True,1,4.0,True,,95.569,False,False,29.5,37.9,58.0,1006.9,1.5,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,23.0,1.0,MEDIUM,23.0,True,1,6.0,False,,97.866,True,False,29.6,38.1,57.0,1007.1,0.6,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,24.0,2.0,HARD,1.0,True,1,8.0,False,,111.801,False,True,29.7,38.1,56.0,1007.1,0.9,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,25.0,2.0,HARD,2.0,True,1,8.0,True,,94.037,False,False,29.9,37.5,54.0,1007.1,1.0,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,26.0,2.0,HARD,3.0,True,1,8.0,True,,93.542,False,False,29.9,37.6,54.0,1007.2,1.2,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,27.0,2.0,HARD,4.0,True,1,8.0,True,,93.72,False,False,29.9,37.7,54.0,1007.1,1.8,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,28.0,2.0,HARD,5.0,True,1,8.0,True,,93.365,False,False,30.0,37.3,53.0,1007.2,1.6,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,29.0,2.0,HARD,6.0,True,1,8.0,True,,93.81,False,False,30.0,37.4,54.0,1007.1,1.5,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,30.0,2.0,HARD,7.0,True,1,8.0,True,,93.564,False,False,30.1,37.3,52.0,1007.1,0.4,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,31.0,2.0,HARD,8.0,True,1,8.0,True,,94.392,False,False,30.1,37.1,52.0,1007.1,1.1,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,32.0,2.0,HARD,9.0,True,1,8.0,True,,93.595,False,False,30.3,36.7,52.0,1007.1,0.8,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,33.0,2.0,HARD,10.0,True,1,8.0,True,,93.603,False,False,30.4,36.6,52.0,1007.1,0.8,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,34.0,2.0,HARD,11.0,True,1,7.0,True,,93.876,False,False,30.5,36.9,52.0,1007.1,0.3,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,35.0,2.0,HARD,12.0,True,1,7.0,True,,93.564,False,False,30.7,37.0,51.0,1007.1,0.9,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,36.0,2.0,HARD,13.0,True,1,7.0,True,,93.291,False,False,31.1,37.0,49.0,1007.1,1.6,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,37.0,2.0,HARD,14.0,True,1,7.0,True,,93.044,False,False,31.3,36.9,48.0,1007.2,1.0,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,38.0,2.0,HARD,15.0,True,1,7.0,True,,92.925,False,False,31.4,36.6,48.0,1007.2,1.1,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,39.0,2.0,HARD,16.0,True,1,7.0,True,,93.285,False,False,31.5,36.7,48.0,1007.2,1.3,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,40.0,2.0,HARD,17.0,True,1,7.0,True,,92.833,False,False,31.5,36.5,48.0,1007.2,0.6,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,41.0,2.0,HARD,18.0,True,1,7.0,True,,93.022,False,False,31.6,36.7,48.0,1007.2,1.0,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,42.0,2.0,HARD,19.0,True,1,7.0,True,,92.64,False,False,31.6,36.7,47.0,1007.3,1.5,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,43.0,2.0,HARD,20.0,True,1,7.0,True,,92.6,False,False,31.7,36.5,47.0,1007.2,1.3,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,44.0,2.0,HARD,21.0,True,1,7.0,True,,92.789,False,False,31.6,36.5,47.0,1007.2,0.8,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,45.0,2.0,HARD,22.0,True,1,7.0,True,,92.821,False,False,31.6,36.3,47.0,1007.2,1.5,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,46.0,2.0,HARD,23.0,True,1,7.0,True,,93.107,False,False,31.6,36.3,47.0,1007.2,1.3,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,47.0,2.0,HARD,24.0,True,1,7.0,True,,93.06,False,False,31.6,36.1,47.0,1007.3,0.7,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,48.0,2.0,HARD,25.0,True,1,7.0,True,,92.898,False,False,31.7,36.2,48.0,1007.2,0.8,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,49.0,2.0,HARD,26.0,True,1,7.0,True,,93.012,False,False,31.6,36.2,48.0,1007.2,0.5,False,2025,5,Saudi Arabian Grand Prix
+HAM,Ferrari,50.0,2.0,HARD,27.0,True,1,7.0,True,,93.435,False,False,31.6,35.9,48.0,1007.2,0.4,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,1.0,1.0,MEDIUM,1.0,True,124,7.0,False,,133.455,False,False,28.5,38.1,70.0,1006.6,0.9,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,2.0,1.0,MEDIUM,2.0,True,4,7.0,False,,163.384,False,False,28.6,38.4,69.0,1006.5,0.8,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,3.0,1.0,MEDIUM,3.0,True,41,7.0,False,,168.552,False,False,28.7,38.1,68.0,1006.7,1.0,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,4.0,1.0,MEDIUM,4.0,True,1,7.0,True,,96.814,False,False,28.9,38.1,67.0,1006.6,1.0,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,5.0,1.0,MEDIUM,5.0,True,1,7.0,True,,95.717,False,False,28.9,38.3,67.0,1006.7,1.2,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,6.0,1.0,MEDIUM,6.0,True,1,7.0,True,,95.115,False,False,28.9,38.3,67.0,1006.8,0.0,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,7.0,1.0,MEDIUM,7.0,True,1,8.0,True,,95.406,False,False,29.0,38.2,66.0,1006.7,0.9,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,8.0,1.0,MEDIUM,8.0,True,1,8.0,True,,95.139,False,False,29.1,38.1,65.0,1006.7,0.8,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,9.0,1.0,MEDIUM,9.0,True,1,8.0,True,,94.69,False,False,29.2,38.2,65.0,1006.8,1.3,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,10.0,1.0,MEDIUM,10.0,True,1,8.0,True,,94.869,False,False,29.2,38.0,66.0,1006.8,1.1,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,11.0,1.0,MEDIUM,11.0,True,1,8.0,True,,94.771,False,False,29.3,38.0,66.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,12.0,1.0,MEDIUM,12.0,True,1,8.0,True,,94.964,False,False,29.3,37.3,65.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,13.0,1.0,MEDIUM,13.0,True,1,8.0,True,,94.99,False,False,29.2,37.1,66.0,1007.0,0.4,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,14.0,1.0,MEDIUM,14.0,True,1,8.0,True,,95.004,False,False,29.2,37.9,65.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,15.0,1.0,MEDIUM,15.0,True,1,8.0,True,,95.326,False,False,29.3,37.5,65.0,1006.9,0.4,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,16.0,1.0,MEDIUM,16.0,True,1,8.0,True,,95.226,False,False,29.2,37.7,65.0,1006.9,0.7,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,17.0,1.0,MEDIUM,17.0,True,1,8.0,True,,95.609,False,False,29.3,37.7,64.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,18.0,1.0,MEDIUM,18.0,True,1,8.0,True,,95.192,False,False,29.3,37.7,64.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,19.0,1.0,MEDIUM,19.0,True,1,8.0,True,,95.33,False,False,29.4,37.7,62.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,20.0,1.0,MEDIUM,20.0,True,1,7.0,True,,95.533,False,False,29.5,37.7,64.0,1007.0,0.5,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,21.0,1.0,MEDIUM,21.0,True,1,7.0,False,,97.788,True,False,29.5,38.2,63.0,1007.1,0.5,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,22.0,2.0,HARD,1.0,True,1,14.0,False,,115.824,False,True,29.5,37.9,58.0,1006.9,1.5,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,23.0,2.0,HARD,2.0,True,1,13.0,True,,94.455,False,False,29.6,38.1,56.0,1007.0,1.6,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,24.0,2.0,HARD,3.0,True,1,12.0,True,,94.641,False,False,29.7,38.1,56.0,1007.1,0.9,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,25.0,2.0,HARD,4.0,True,1,12.0,True,,93.923,False,False,29.9,37.5,54.0,1007.1,1.0,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,26.0,2.0,HARD,5.0,True,1,11.0,True,,94.632,False,False,29.9,37.6,54.0,1007.2,1.2,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,27.0,2.0,HARD,6.0,True,1,11.0,True,,94.953,False,False,29.9,37.7,54.0,1007.1,1.8,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,28.0,2.0,HARD,7.0,True,1,10.0,True,,94.658,False,False,30.0,37.2,53.0,1007.0,1.3,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,29.0,2.0,HARD,8.0,True,1,10.0,True,,94.179,False,False,30.0,37.4,54.0,1007.1,1.5,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,30.0,2.0,HARD,9.0,True,1,10.0,True,,94.313,False,False,30.1,37.3,52.0,1007.1,0.4,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,31.0,2.0,HARD,10.0,True,1,9.0,True,,94.338,False,False,30.1,37.1,52.0,1007.1,1.1,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,32.0,2.0,HARD,11.0,True,1,9.0,True,,93.728,False,False,30.3,36.7,52.0,1007.1,0.8,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,33.0,2.0,HARD,12.0,True,1,9.0,True,,93.613,False,False,30.4,36.6,52.0,1007.1,0.8,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,34.0,2.0,HARD,13.0,True,1,9.0,True,,93.969,False,False,30.5,36.9,52.0,1007.1,0.3,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,35.0,2.0,HARD,14.0,True,1,8.0,True,,93.908,False,False,31.0,37.0,50.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,36.0,2.0,HARD,15.0,True,1,8.0,True,,93.96,False,False,31.1,37.0,49.0,1007.1,1.6,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,37.0,2.0,HARD,16.0,True,1,8.0,True,,94.269,False,False,31.4,36.7,48.0,1007.1,0.7,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,38.0,2.0,HARD,17.0,True,1,8.0,True,,94.131,False,False,31.4,36.6,48.0,1007.2,1.1,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,39.0,2.0,HARD,18.0,True,1,8.0,True,,94.793,False,False,31.5,36.7,48.0,1007.2,1.3,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,40.0,2.0,HARD,19.0,True,1,8.0,True,,93.864,False,False,31.5,36.5,48.0,1007.2,0.6,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,41.0,2.0,HARD,20.0,True,1,8.0,True,,94.018,False,False,31.6,36.7,48.0,1007.2,1.0,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,42.0,2.0,HARD,21.0,True,1,8.0,True,,93.905,False,False,31.6,36.4,47.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,43.0,2.0,HARD,22.0,True,1,8.0,True,,93.933,False,False,31.7,36.5,47.0,1007.2,1.3,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,44.0,2.0,HARD,23.0,True,1,8.0,True,,93.668,False,False,31.6,36.4,47.0,1007.2,1.6,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,45.0,2.0,HARD,24.0,True,1,8.0,True,,93.804,False,False,31.6,36.3,47.0,1007.2,1.5,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,46.0,2.0,HARD,25.0,True,1,8.0,True,,93.536,False,False,31.6,36.3,47.0,1007.2,0.7,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,47.0,2.0,HARD,26.0,True,1,8.0,True,,93.64,False,False,31.6,36.1,47.0,1007.3,0.7,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,48.0,2.0,HARD,27.0,True,1,8.0,True,,93.591,False,False,31.7,36.2,48.0,1007.2,0.8,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,49.0,2.0,HARD,28.0,True,1,8.0,True,,93.802,False,False,31.6,36.2,48.0,1007.2,0.5,False,2025,5,Saudi Arabian Grand Prix
+SAI,Williams,50.0,2.0,HARD,29.0,True,1,8.0,True,,92.466,False,False,31.6,35.9,48.0,1007.2,0.4,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,1.0,1.0,MEDIUM,1.0,True,124,9.0,False,,137.291,False,False,28.5,38.1,70.0,1006.6,0.9,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,2.0,1.0,MEDIUM,2.0,True,4,9.0,False,,162.341,False,False,28.6,38.4,69.0,1006.5,0.8,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,3.0,1.0,MEDIUM,3.0,True,41,9.0,False,,166.452,False,False,28.7,38.1,68.0,1006.7,1.0,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,4.0,1.0,MEDIUM,4.0,True,1,9.0,True,,97.386,False,False,28.9,38.1,67.0,1006.6,1.0,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,5.0,1.0,MEDIUM,5.0,True,1,9.0,True,,95.606,False,False,28.9,38.3,67.0,1006.7,1.2,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,6.0,1.0,MEDIUM,6.0,True,1,9.0,True,,95.148,False,False,28.9,38.3,67.0,1006.8,0.0,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,7.0,1.0,MEDIUM,7.0,True,1,9.0,True,,95.373,False,False,29.0,38.2,66.0,1006.7,0.9,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,8.0,1.0,MEDIUM,8.0,True,1,9.0,True,,95.217,False,False,29.1,38.1,65.0,1006.7,0.8,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,9.0,1.0,MEDIUM,9.0,True,1,9.0,True,,94.921,False,False,29.2,38.2,65.0,1006.8,1.3,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,10.0,1.0,MEDIUM,10.0,True,1,9.0,True,,94.892,False,False,29.2,38.0,66.0,1006.8,1.1,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,11.0,1.0,MEDIUM,11.0,True,1,9.0,True,,95.004,False,False,29.3,38.0,66.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,12.0,1.0,MEDIUM,12.0,True,1,9.0,True,,94.904,False,False,29.3,37.3,65.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,13.0,1.0,MEDIUM,13.0,True,1,9.0,True,,94.917,False,False,29.2,37.1,66.0,1007.0,0.4,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,14.0,1.0,MEDIUM,14.0,True,1,9.0,True,,95.407,False,False,29.2,37.9,65.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,15.0,1.0,MEDIUM,15.0,True,1,9.0,True,,95.241,False,False,29.3,37.5,65.0,1006.9,0.4,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,16.0,1.0,MEDIUM,16.0,True,1,9.0,True,,95.042,False,False,29.2,37.7,65.0,1006.9,0.7,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,17.0,1.0,MEDIUM,17.0,True,1,9.0,True,,95.295,False,False,29.3,37.7,64.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,18.0,1.0,MEDIUM,18.0,True,1,9.0,True,,95.444,False,False,29.3,37.7,64.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,19.0,1.0,MEDIUM,19.0,True,1,9.0,True,,95.896,False,False,29.4,37.7,62.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,20.0,1.0,MEDIUM,20.0,True,1,8.0,True,,95.854,False,False,29.5,37.7,64.0,1007.0,0.5,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,21.0,1.0,MEDIUM,21.0,True,1,8.0,True,,96.443,False,False,29.5,38.2,63.0,1007.1,0.5,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,22.0,1.0,MEDIUM,22.0,True,1,8.0,False,,98.088,True,False,29.5,37.9,58.0,1006.9,1.5,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,23.0,2.0,HARD,1.0,True,1,14.0,False,,113.604,False,True,29.6,38.1,57.0,1007.1,0.6,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,24.0,2.0,HARD,2.0,True,1,14.0,True,,94.686,False,False,29.7,38.1,56.0,1007.1,0.9,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,25.0,2.0,HARD,3.0,True,1,13.0,True,,94.623,False,False,29.9,37.5,54.0,1007.1,1.0,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,26.0,2.0,HARD,4.0,True,1,13.0,True,,94.46,False,False,29.9,37.6,54.0,1007.2,1.2,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,27.0,2.0,HARD,5.0,True,1,13.0,True,,94.067,False,False,29.9,37.7,54.0,1007.1,1.8,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,28.0,2.0,HARD,6.0,True,1,12.0,True,,94.532,False,False,30.0,37.2,53.0,1007.0,1.3,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,29.0,2.0,HARD,7.0,True,1,11.0,True,,94.231,False,False,30.0,37.4,54.0,1007.1,1.5,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,30.0,2.0,HARD,8.0,True,1,11.0,True,,94.185,False,False,30.1,37.3,52.0,1007.1,0.4,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,31.0,2.0,HARD,9.0,True,1,10.0,True,,93.923,False,False,30.1,37.1,52.0,1007.1,1.1,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,32.0,2.0,HARD,10.0,True,1,10.0,True,,93.781,False,False,30.3,36.7,52.0,1007.1,0.8,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,33.0,2.0,HARD,11.0,True,1,10.0,True,,93.93,False,False,30.4,36.6,52.0,1007.1,0.8,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,34.0,2.0,HARD,12.0,True,1,10.0,True,,93.79,False,False,30.5,36.9,52.0,1007.1,0.3,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,35.0,2.0,HARD,13.0,True,1,9.0,True,,93.819,False,False,31.0,37.0,50.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,36.0,2.0,HARD,14.0,True,1,9.0,True,,93.738,False,False,31.1,37.0,49.0,1007.1,1.6,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,37.0,2.0,HARD,15.0,True,1,9.0,True,,94.178,False,False,31.4,36.7,48.0,1007.1,0.7,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,38.0,2.0,HARD,16.0,True,1,9.0,True,,93.918,False,False,31.4,36.6,48.0,1007.2,1.1,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,39.0,2.0,HARD,17.0,True,1,9.0,True,,94.118,False,False,31.5,36.7,48.0,1007.2,1.3,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,40.0,2.0,HARD,18.0,True,1,9.0,True,,94.089,False,False,31.5,36.5,48.0,1007.2,0.6,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,41.0,2.0,HARD,19.0,True,1,9.0,True,,93.901,False,False,31.6,36.7,48.0,1007.2,1.0,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,42.0,2.0,HARD,20.0,True,1,9.0,True,,93.854,False,False,31.6,36.4,47.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,43.0,2.0,HARD,21.0,True,1,9.0,True,,93.952,False,False,31.7,36.5,47.0,1007.2,1.3,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,44.0,2.0,HARD,22.0,True,1,9.0,True,,93.865,False,False,31.6,36.4,47.0,1007.2,1.6,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,45.0,2.0,HARD,23.0,True,1,9.0,True,,93.654,False,False,31.6,36.3,47.0,1007.2,1.5,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,46.0,2.0,HARD,24.0,True,1,9.0,True,,93.592,False,False,31.6,36.3,47.0,1007.2,0.7,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,47.0,2.0,HARD,25.0,True,1,9.0,True,,93.477,False,False,31.6,36.1,47.0,1007.3,0.7,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,48.0,2.0,HARD,26.0,True,1,9.0,True,,93.728,False,False,31.7,36.2,48.0,1007.2,0.8,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,49.0,2.0,HARD,27.0,True,1,9.0,True,,93.763,False,False,31.6,36.0,48.0,1007.3,0.3,False,2025,5,Saudi Arabian Grand Prix
+ALB,Williams,50.0,2.0,HARD,28.0,True,1,9.0,True,,93.653,False,False,31.6,35.9,48.0,1007.2,0.4,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,1.0,1.0,HARD,1.0,True,124,11.0,False,,141.02,False,False,28.5,38.1,70.0,1006.6,0.9,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,2.0,1.0,HARD,2.0,True,4,11.0,False,,161.811,False,False,28.6,38.4,69.0,1006.5,0.8,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,3.0,1.0,HARD,3.0,True,41,11.0,False,,163.989,False,False,28.7,38.1,68.0,1006.7,1.0,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,4.0,1.0,HARD,4.0,True,1,10.0,True,,97.627,False,False,28.9,38.1,67.0,1006.6,1.0,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,5.0,1.0,HARD,5.0,True,1,10.0,True,,95.624,False,False,28.9,38.3,67.0,1006.7,1.2,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,6.0,1.0,HARD,6.0,True,1,10.0,True,,95.003,False,False,28.9,38.3,67.0,1006.8,0.0,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,7.0,1.0,HARD,7.0,True,1,10.0,True,,95.353,False,False,29.0,38.2,66.0,1006.7,0.9,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,8.0,1.0,HARD,8.0,True,1,10.0,True,,95.243,False,False,29.1,38.1,65.0,1006.7,0.8,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,9.0,1.0,HARD,9.0,True,1,10.0,True,,94.962,False,False,29.2,38.2,65.0,1006.8,1.3,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,10.0,1.0,HARD,10.0,True,1,10.0,True,,95.386,False,False,29.2,38.0,66.0,1006.8,1.1,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,11.0,1.0,HARD,11.0,True,1,10.0,True,,95.149,False,False,29.3,38.0,66.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,12.0,1.0,HARD,12.0,True,1,10.0,True,,95.33,False,False,29.3,37.3,65.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,13.0,1.0,HARD,13.0,True,1,10.0,True,,95.072,False,False,29.2,37.1,66.0,1007.0,0.9,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,14.0,1.0,HARD,14.0,True,1,10.0,True,,95.175,False,False,29.2,37.9,65.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,15.0,1.0,HARD,15.0,True,1,10.0,True,,95.026,False,False,29.3,37.5,65.0,1006.9,0.4,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,16.0,1.0,HARD,16.0,True,1,10.0,True,,95.173,False,False,29.2,37.7,65.0,1006.9,0.7,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,17.0,1.0,HARD,17.0,True,1,10.0,True,,95.022,False,False,29.3,37.7,64.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,18.0,1.0,HARD,18.0,True,1,10.0,True,,95.052,False,False,29.3,37.7,64.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,19.0,1.0,HARD,19.0,True,1,10.0,True,,95.409,False,False,29.4,37.7,62.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,20.0,1.0,HARD,20.0,True,1,9.0,True,,95.561,False,False,29.5,37.7,64.0,1007.0,0.5,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,21.0,1.0,HARD,21.0,True,1,9.0,True,,96.445,False,False,29.5,38.2,63.0,1007.1,0.5,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,22.0,1.0,HARD,22.0,True,1,7.0,True,,96.137,False,False,29.5,37.9,58.0,1006.9,1.5,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,23.0,1.0,HARD,23.0,True,1,7.0,True,,94.873,False,False,29.6,38.1,57.0,1007.1,0.6,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,24.0,1.0,HARD,24.0,True,1,6.0,True,,94.396,False,False,29.7,38.1,56.0,1007.1,0.9,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,25.0,1.0,HARD,25.0,True,1,6.0,True,,94.092,False,False,29.9,37.5,54.0,1007.1,1.0,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,26.0,1.0,HARD,26.0,True,1,6.0,True,,94.097,False,False,29.9,37.6,54.0,1007.2,1.2,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,27.0,1.0,HARD,27.0,True,1,6.0,True,,94.134,False,False,29.9,37.7,54.0,1007.1,1.8,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,28.0,1.0,HARD,28.0,True,1,6.0,True,,94.231,False,False,30.0,37.3,53.0,1007.2,1.6,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,29.0,1.0,HARD,29.0,True,1,6.0,True,,94.398,False,False,30.0,37.4,54.0,1007.1,1.5,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,30.0,1.0,HARD,30.0,True,1,7.0,True,,95.998,False,False,30.0,37.4,53.0,1007.1,1.5,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,31.0,1.0,HARD,31.0,True,1,7.0,True,,95.421,False,False,30.1,37.1,52.0,1007.1,1.1,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,32.0,1.0,HARD,32.0,True,1,7.0,True,,94.621,False,False,30.3,36.7,52.0,1007.1,0.8,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,33.0,1.0,HARD,33.0,True,1,7.0,True,,94.595,False,False,30.4,36.6,52.0,1007.1,0.8,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,34.0,1.0,HARD,34.0,True,1,8.0,False,,96.999,True,False,30.5,36.9,52.0,1007.1,0.3,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,35.0,2.0,MEDIUM,1.0,True,1,10.0,False,,110.49,False,True,30.7,37.0,51.0,1007.1,0.9,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,36.0,2.0,MEDIUM,2.0,True,1,10.0,True,,93.512,False,False,31.1,37.0,49.0,1007.1,1.6,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,37.0,2.0,MEDIUM,3.0,True,1,10.0,True,,93.341,False,False,31.4,36.7,48.0,1007.1,0.7,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,38.0,2.0,MEDIUM,4.0,True,1,10.0,True,,93.762,False,False,31.4,36.6,48.0,1007.2,1.1,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,39.0,2.0,MEDIUM,5.0,True,1,10.0,True,,93.257,False,False,31.5,36.7,48.0,1007.2,1.3,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,40.0,2.0,MEDIUM,6.0,True,1,10.0,True,,93.522,False,False,31.5,36.5,48.0,1007.2,0.6,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,41.0,2.0,MEDIUM,7.0,True,1,10.0,True,,93.933,False,False,31.6,36.7,48.0,1007.2,1.0,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,42.0,2.0,MEDIUM,8.0,True,1,10.0,True,,93.892,False,False,31.6,36.4,47.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,43.0,2.0,MEDIUM,9.0,True,1,10.0,True,,94.173,False,False,31.7,36.5,47.0,1007.2,1.3,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,44.0,2.0,MEDIUM,10.0,True,1,10.0,True,,93.859,False,False,31.6,36.4,47.0,1007.2,1.6,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,45.0,2.0,MEDIUM,11.0,True,1,10.0,True,,93.407,False,False,31.6,36.3,47.0,1007.2,1.5,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,46.0,2.0,MEDIUM,12.0,True,1,10.0,True,,93.671,False,False,31.6,36.3,47.0,1007.2,0.7,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,47.0,2.0,MEDIUM,13.0,True,1,10.0,True,,93.597,False,False,31.6,36.1,47.0,1007.3,0.7,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,48.0,2.0,MEDIUM,14.0,True,1,10.0,True,,93.634,False,False,31.7,36.2,48.0,1007.2,0.8,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,49.0,2.0,MEDIUM,15.0,True,1,10.0,True,,93.751,False,False,31.6,36.0,48.0,1007.3,0.3,False,2025,5,Saudi Arabian Grand Prix
+HAD,Racing Bulls,50.0,2.0,MEDIUM,16.0,True,1,10.0,True,,93.624,False,False,31.6,35.9,48.0,1007.2,0.4,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,1.0,1.0,MEDIUM,2.0,False,124,10.0,False,,138.128,False,False,28.5,38.1,70.0,1006.6,0.9,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,2.0,1.0,MEDIUM,3.0,False,4,10.0,False,,163.296,False,False,28.6,38.4,69.0,1006.5,0.8,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,3.0,1.0,MEDIUM,4.0,False,41,10.0,False,,164.889,False,False,28.7,38.1,68.0,1006.7,1.0,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,4.0,1.0,MEDIUM,5.0,False,1,11.0,True,,98.215,False,False,28.9,38.1,67.0,1006.6,1.0,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,5.0,1.0,MEDIUM,6.0,False,1,11.0,True,,96.176,False,False,28.9,38.3,67.0,1006.7,1.2,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,6.0,1.0,MEDIUM,7.0,False,1,11.0,True,,95.37,False,False,28.9,38.3,67.0,1006.8,0.0,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,7.0,1.0,MEDIUM,8.0,False,1,11.0,True,,95.152,False,False,29.0,38.2,66.0,1006.7,0.9,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,8.0,1.0,MEDIUM,9.0,False,1,11.0,True,,95.182,False,False,29.1,38.1,65.0,1006.7,0.8,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,9.0,1.0,MEDIUM,10.0,False,1,11.0,True,,95.308,False,False,29.2,38.2,65.0,1006.8,1.3,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,10.0,1.0,MEDIUM,11.0,False,1,11.0,True,,95.098,False,False,29.2,38.0,66.0,1006.8,1.1,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,11.0,1.0,MEDIUM,12.0,False,1,11.0,True,,95.739,False,False,29.3,38.0,66.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,12.0,1.0,MEDIUM,13.0,False,1,11.0,True,,95.792,False,False,29.3,37.3,65.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,13.0,1.0,MEDIUM,14.0,False,1,11.0,True,,95.896,False,False,29.2,37.1,66.0,1007.0,0.9,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,14.0,1.0,MEDIUM,15.0,False,1,11.0,True,,96.232,False,False,29.2,37.9,65.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,15.0,1.0,MEDIUM,16.0,False,1,12.0,True,,96.272,False,False,29.3,37.5,65.0,1006.9,0.4,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,16.0,1.0,MEDIUM,17.0,False,1,12.0,True,,95.497,False,False,29.2,37.7,65.0,1006.9,0.7,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,17.0,1.0,MEDIUM,18.0,False,1,12.0,True,,95.284,False,False,29.3,37.7,64.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,18.0,1.0,MEDIUM,19.0,False,1,12.0,True,,95.8,False,False,29.4,37.3,64.0,1007.0,1.1,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,19.0,1.0,MEDIUM,20.0,False,1,12.0,False,,98.587,True,False,29.4,37.7,62.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,20.0,2.0,HARD,2.0,False,1,17.0,False,,112.48,False,True,29.5,37.7,64.0,1007.0,0.5,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,21.0,2.0,HARD,3.0,False,1,17.0,True,,94.448,False,False,29.5,37.8,63.0,1007.0,0.5,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,22.0,2.0,HARD,4.0,False,1,17.0,True,,94.676,False,False,29.5,37.9,58.0,1006.9,1.5,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,23.0,2.0,HARD,5.0,False,1,17.0,True,,94.909,False,False,29.6,38.1,56.0,1007.0,1.6,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,24.0,2.0,HARD,6.0,False,1,17.0,True,,94.831,False,False,29.7,38.1,56.0,1007.1,0.9,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,25.0,2.0,HARD,7.0,False,1,17.0,True,,97.031,False,False,29.9,37.5,54.0,1007.1,1.0,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,26.0,2.0,HARD,8.0,False,1,16.0,True,,94.528,False,False,29.9,37.7,54.0,1007.1,0.6,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,27.0,2.0,HARD,9.0,False,1,16.0,True,,94.778,False,False,29.9,37.7,54.0,1007.1,1.8,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,28.0,2.0,HARD,10.0,False,1,16.0,True,,95.114,False,False,30.0,37.2,53.0,1007.0,1.3,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,29.0,2.0,HARD,11.0,False,1,15.0,True,,94.39,False,False,30.0,37.4,54.0,1007.1,1.5,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,30.0,2.0,HARD,12.0,False,1,15.0,True,,94.741,False,False,30.1,37.3,52.0,1007.1,0.4,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,31.0,2.0,HARD,13.0,False,1,15.0,True,,94.898,False,False,30.1,37.1,52.0,1007.1,1.1,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,32.0,2.0,HARD,14.0,False,1,15.0,True,,94.614,False,False,30.3,36.7,52.0,1007.1,0.8,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,33.0,2.0,HARD,15.0,False,1,14.0,True,,94.256,False,False,30.5,36.6,51.0,1007.2,0.9,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,34.0,2.0,HARD,16.0,False,1,13.0,True,,94.461,False,False,30.5,36.9,52.0,1007.1,0.3,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,35.0,2.0,HARD,17.0,False,1,13.0,True,,94.438,False,False,31.0,37.0,50.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,36.0,2.0,HARD,18.0,False,1,13.0,True,,94.177,False,False,31.1,37.0,49.0,1007.1,1.6,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,37.0,2.0,HARD,19.0,False,1,13.0,True,,94.508,False,False,31.4,36.7,48.0,1007.1,0.7,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,38.0,2.0,HARD,20.0,False,1,13.0,True,,94.094,False,False,31.4,36.6,48.0,1007.2,1.1,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,39.0,2.0,HARD,21.0,False,1,12.0,True,,93.896,False,False,31.5,36.7,48.0,1007.2,1.3,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,40.0,2.0,HARD,22.0,False,1,12.0,True,,94.436,False,False,31.5,36.6,48.0,1007.3,0.7,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,41.0,2.0,HARD,23.0,False,1,12.0,True,,94.244,False,False,31.6,36.7,48.0,1007.2,1.0,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,42.0,2.0,HARD,24.0,False,1,12.0,True,,94.252,False,False,31.6,36.4,47.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,43.0,2.0,HARD,25.0,False,1,12.0,True,,93.833,False,False,31.7,36.5,47.0,1007.2,1.3,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,44.0,2.0,HARD,26.0,False,1,12.0,True,,93.496,False,False,31.6,36.4,47.0,1007.2,1.6,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,45.0,2.0,HARD,27.0,False,1,12.0,True,,93.594,False,False,31.6,36.3,47.0,1007.2,1.5,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,46.0,2.0,HARD,28.0,False,1,12.0,True,,93.363,False,False,31.6,36.3,47.0,1007.2,0.7,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,47.0,2.0,HARD,29.0,False,1,12.0,True,,93.068,False,False,31.6,36.2,48.0,1007.3,1.3,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,48.0,2.0,HARD,30.0,False,1,12.0,True,,93.178,False,False,31.7,36.2,48.0,1007.2,0.8,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,49.0,2.0,HARD,31.0,False,1,12.0,True,,93.009,False,False,31.6,36.0,48.0,1007.3,0.3,False,2025,5,Saudi Arabian Grand Prix
+ALO,Aston Martin,50.0,2.0,HARD,32.0,False,1,12.0,True,,93.021,False,False,31.6,35.9,48.0,1007.2,0.4,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,1.0,1.0,MEDIUM,1.0,True,124,12.0,False,,143.086,False,False,28.5,38.1,70.0,1006.6,0.9,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,2.0,1.0,MEDIUM,2.0,True,4,12.0,False,,161.33,False,False,28.6,38.4,69.0,1006.5,0.8,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,3.0,1.0,MEDIUM,3.0,True,41,12.0,False,,162.757,False,False,28.7,38.1,68.0,1006.7,1.0,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,4.0,1.0,MEDIUM,4.0,True,1,12.0,True,,97.713,False,False,28.9,38.1,67.0,1006.6,1.0,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,5.0,1.0,MEDIUM,5.0,True,1,12.0,True,,96.362,False,False,28.9,38.3,67.0,1006.7,1.2,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,6.0,1.0,MEDIUM,6.0,True,1,12.0,True,,95.545,False,False,28.9,38.3,67.0,1006.8,0.0,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,7.0,1.0,MEDIUM,7.0,True,1,12.0,True,,95.127,False,False,29.0,38.2,66.0,1006.7,0.9,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,8.0,1.0,MEDIUM,8.0,True,1,12.0,True,,95.085,False,False,29.1,38.1,65.0,1006.7,0.8,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,9.0,1.0,MEDIUM,9.0,True,1,12.0,True,,95.319,False,False,29.2,38.2,65.0,1006.8,1.3,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,10.0,1.0,MEDIUM,10.0,True,1,12.0,True,,95.536,False,False,29.2,38.0,66.0,1006.8,1.1,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,11.0,1.0,MEDIUM,11.0,True,1,12.0,True,,95.736,False,False,29.3,38.0,66.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,12.0,1.0,MEDIUM,12.0,True,1,12.0,True,,95.542,False,False,29.3,37.3,65.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,13.0,1.0,MEDIUM,13.0,True,1,12.0,True,,95.686,False,False,29.2,37.1,66.0,1007.0,0.9,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,14.0,1.0,MEDIUM,14.0,True,1,12.0,True,,95.772,False,False,29.2,37.9,65.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,15.0,1.0,MEDIUM,15.0,True,1,11.0,True,,95.34,False,False,29.3,37.5,65.0,1006.9,0.4,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,16.0,1.0,MEDIUM,16.0,True,1,11.0,True,,95.529,False,False,29.2,37.7,65.0,1006.9,0.7,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,17.0,1.0,MEDIUM,17.0,True,1,11.0,True,,95.29,False,False,29.3,37.7,64.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,18.0,1.0,MEDIUM,18.0,True,1,11.0,True,,95.162,False,False,29.4,37.3,64.0,1007.0,1.1,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,19.0,1.0,MEDIUM,19.0,True,1,11.0,True,,95.159,False,False,29.4,37.7,62.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,20.0,1.0,MEDIUM,20.0,True,1,10.0,False,,97.855,True,False,29.5,37.7,64.0,1007.0,0.5,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,21.0,2.0,HARD,2.0,False,1,16.0,False,,111.798,False,True,29.5,38.2,63.0,1007.1,0.5,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,22.0,2.0,HARD,3.0,False,1,16.0,True,,94.381,False,False,29.5,37.9,58.0,1006.9,1.5,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,23.0,2.0,HARD,4.0,False,1,16.0,True,,95.469,False,False,29.6,38.1,56.0,1007.0,1.6,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,24.0,2.0,HARD,5.0,False,1,16.0,True,,96.381,False,False,29.7,38.1,56.0,1007.1,0.9,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,25.0,2.0,HARD,6.0,False,1,15.0,True,,94.842,False,False,29.9,37.5,54.0,1007.1,1.0,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,26.0,2.0,HARD,7.0,False,1,15.0,True,,94.725,False,False,29.9,37.7,54.0,1007.1,0.6,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,27.0,2.0,HARD,8.0,False,1,15.0,True,,95.216,False,False,29.9,37.7,54.0,1007.1,1.8,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,28.0,2.0,HARD,9.0,False,1,14.0,True,,95.19,False,False,30.0,37.2,53.0,1007.0,1.3,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,29.0,2.0,HARD,10.0,False,1,14.0,True,,94.591,False,False,30.0,37.4,54.0,1007.1,1.5,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,30.0,2.0,HARD,11.0,False,1,14.0,True,,94.725,False,False,30.1,37.3,52.0,1007.1,0.4,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,31.0,2.0,HARD,12.0,False,1,14.0,True,,94.607,False,False,30.1,37.1,52.0,1007.1,1.1,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,32.0,2.0,HARD,13.0,False,1,14.0,True,,94.755,False,False,30.3,36.7,52.0,1007.1,0.8,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,33.0,2.0,HARD,14.0,False,1,12.0,True,,94.198,False,False,30.5,36.6,51.0,1007.2,0.9,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,34.0,2.0,HARD,15.0,False,1,12.0,True,,93.724,False,False,30.5,36.9,52.0,1007.1,0.3,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,35.0,2.0,HARD,16.0,False,1,12.0,True,,94.401,False,False,31.0,37.0,50.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,36.0,2.0,HARD,17.0,False,1,12.0,True,,93.869,False,False,31.1,37.0,49.0,1007.1,1.6,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,37.0,2.0,HARD,18.0,False,1,11.0,True,,93.927,False,False,31.4,36.7,48.0,1007.1,0.7,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,38.0,2.0,HARD,19.0,False,1,11.0,True,,93.462,False,False,31.4,36.6,48.0,1007.2,1.1,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,39.0,2.0,HARD,20.0,False,1,11.0,True,,93.616,False,False,31.5,36.7,48.0,1007.2,1.3,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,40.0,2.0,HARD,21.0,False,1,11.0,True,,93.218,False,False,31.5,36.6,48.0,1007.3,0.7,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,41.0,2.0,HARD,22.0,False,1,11.0,True,,93.546,False,False,31.6,36.7,48.0,1007.2,1.0,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,42.0,2.0,HARD,23.0,False,1,11.0,True,,93.312,False,False,31.6,36.4,47.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,43.0,2.0,HARD,24.0,False,1,11.0,True,,92.998,False,False,31.7,36.5,47.0,1007.2,1.3,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,44.0,2.0,HARD,25.0,False,1,11.0,True,,93.255,False,False,31.6,36.4,47.0,1007.2,1.6,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,45.0,2.0,HARD,26.0,False,1,11.0,True,,93.313,False,False,31.6,36.3,47.0,1007.2,1.5,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,46.0,2.0,HARD,27.0,False,1,11.0,True,,93.095,False,False,31.6,36.3,47.0,1007.2,0.7,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,47.0,2.0,HARD,28.0,False,1,11.0,True,,93.284,False,False,31.6,36.1,47.0,1007.3,0.7,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,48.0,2.0,HARD,29.0,False,1,11.0,True,,93.269,False,False,31.7,36.2,48.0,1007.2,0.8,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,49.0,2.0,HARD,30.0,False,1,11.0,True,,93.147,False,False,31.6,36.0,48.0,1007.3,0.3,False,2025,5,Saudi Arabian Grand Prix
+LAW,Racing Bulls,50.0,2.0,HARD,31.0,False,1,11.0,True,,93.964,False,False,31.6,35.9,48.0,1007.2,0.4,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,1.0,1.0,MEDIUM,1.0,True,124,13.0,False,,144.14,False,False,28.5,38.1,70.0,1006.6,0.9,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,2.0,1.0,MEDIUM,2.0,True,4,13.0,False,,160.8,False,False,28.6,38.4,69.0,1006.5,0.8,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,3.0,1.0,MEDIUM,3.0,True,41,13.0,False,,162.494,False,False,28.7,38.1,68.0,1006.7,1.0,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,4.0,1.0,MEDIUM,4.0,True,1,13.0,True,,97.923,False,False,28.9,38.1,67.0,1006.6,1.0,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,5.0,1.0,MEDIUM,5.0,True,1,13.0,True,,96.423,False,False,28.9,38.3,67.0,1006.7,1.2,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,6.0,1.0,MEDIUM,6.0,True,1,13.0,True,,95.844,False,False,28.9,38.3,67.0,1006.8,0.0,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,7.0,1.0,MEDIUM,7.0,True,1,13.0,True,,95.057,False,False,29.0,38.2,66.0,1006.7,0.9,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,8.0,1.0,MEDIUM,8.0,True,1,13.0,True,,95.085,False,False,29.1,38.1,65.0,1006.7,0.8,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,9.0,1.0,MEDIUM,9.0,True,1,13.0,True,,95.329,False,False,29.2,38.2,65.0,1006.8,1.3,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,10.0,1.0,MEDIUM,10.0,True,1,13.0,True,,95.505,False,False,29.2,38.0,66.0,1006.8,1.1,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,11.0,1.0,MEDIUM,11.0,True,1,13.0,True,,95.423,False,False,29.3,38.0,66.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,12.0,1.0,MEDIUM,12.0,True,1,13.0,True,,95.788,False,False,29.3,37.3,65.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,13.0,1.0,MEDIUM,13.0,True,1,13.0,True,,95.866,False,False,29.2,37.1,66.0,1007.0,0.9,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,14.0,1.0,MEDIUM,14.0,True,1,13.0,True,,96.353,False,False,29.2,37.9,65.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,15.0,1.0,MEDIUM,15.0,True,1,13.0,True,,96.363,False,False,29.3,37.5,65.0,1006.9,0.4,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,16.0,1.0,MEDIUM,16.0,True,1,13.0,True,,96.195,False,False,29.2,37.7,65.0,1006.9,0.7,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,17.0,1.0,MEDIUM,17.0,True,1,13.0,True,,96.134,False,False,29.3,37.7,64.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,18.0,1.0,MEDIUM,18.0,True,1,14.0,False,,98.409,True,False,29.4,37.3,64.0,1007.0,1.1,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,19.0,2.0,HARD,1.0,True,1,18.0,False,,113.304,False,True,29.4,37.7,62.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,20.0,2.0,HARD,2.0,True,1,18.0,True,,94.759,False,False,29.5,37.7,64.0,1007.0,0.5,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,21.0,2.0,HARD,3.0,True,1,18.0,True,,94.397,False,False,29.5,37.8,63.0,1007.0,0.5,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,22.0,2.0,HARD,4.0,True,1,18.0,True,,94.693,False,False,29.5,37.9,58.0,1006.9,1.5,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,23.0,2.0,HARD,5.0,True,1,18.0,True,,94.728,False,False,29.6,38.1,56.0,1007.0,1.6,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,24.0,2.0,HARD,6.0,True,1,18.0,True,,94.648,False,False,29.7,38.1,56.0,1007.1,0.9,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,25.0,2.0,HARD,7.0,True,1,18.0,True,,95.489,False,False,29.9,37.5,54.0,1007.1,1.0,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,26.0,2.0,HARD,8.0,True,1,18.0,True,,96.042,False,False,29.9,37.7,54.0,1007.1,0.6,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,27.0,2.0,HARD,9.0,True,1,17.0,True,,94.789,False,False,29.9,37.7,54.0,1007.1,1.8,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,28.0,2.0,HARD,10.0,True,1,17.0,True,,94.735,False,False,30.0,37.2,53.0,1007.0,1.3,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,29.0,2.0,HARD,11.0,True,1,17.0,True,,94.908,False,False,30.0,37.4,54.0,1007.1,1.5,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,30.0,2.0,HARD,12.0,True,1,17.0,True,,95.207,False,False,30.1,37.3,52.0,1007.1,0.4,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,31.0,2.0,HARD,13.0,True,1,16.0,True,,95.12,False,False,30.3,36.9,51.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,32.0,2.0,HARD,14.0,True,1,16.0,True,,94.743,False,False,30.3,36.7,52.0,1007.1,0.8,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,33.0,2.0,HARD,15.0,True,1,16.0,True,,94.641,False,False,30.5,36.6,51.0,1007.2,0.9,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,34.0,2.0,HARD,16.0,True,1,15.0,True,,94.606,False,False,30.5,36.9,52.0,1007.1,0.3,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,35.0,2.0,HARD,17.0,True,1,15.0,True,,94.132,False,False,31.0,37.0,50.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,36.0,2.0,HARD,18.0,True,1,15.0,True,,94.29,False,False,31.1,37.0,49.0,1007.1,1.6,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,37.0,2.0,HARD,19.0,True,1,15.0,True,,94.332,False,False,31.4,36.7,48.0,1007.1,0.7,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,38.0,2.0,HARD,20.0,True,1,15.0,True,,94.227,False,False,31.5,36.6,48.0,1007.3,1.0,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,39.0,2.0,HARD,21.0,True,1,14.0,True,,93.982,False,False,31.5,36.7,48.0,1007.2,1.3,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,40.0,2.0,HARD,22.0,True,1,13.0,True,,93.96,False,False,31.5,36.6,48.0,1007.3,0.7,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,41.0,2.0,HARD,23.0,True,1,13.0,True,,93.777,False,False,31.6,36.7,48.0,1007.2,1.0,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,42.0,2.0,HARD,24.0,True,1,13.0,True,,93.755,False,False,31.6,36.4,47.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,43.0,2.0,HARD,25.0,True,1,13.0,True,,93.646,False,False,31.7,36.5,47.0,1007.2,1.3,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,44.0,2.0,HARD,26.0,True,1,13.0,True,,93.608,False,False,31.6,36.4,47.0,1007.2,1.6,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,45.0,2.0,HARD,27.0,True,1,13.0,True,,93.374,False,False,31.6,36.3,47.0,1007.2,1.3,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,46.0,2.0,HARD,28.0,True,1,13.0,True,,93.559,False,False,31.6,36.3,47.0,1007.2,0.7,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,47.0,2.0,HARD,29.0,True,1,13.0,True,,93.345,False,False,31.6,36.2,48.0,1007.3,1.3,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,48.0,2.0,HARD,30.0,True,1,13.0,True,,93.412,False,False,31.7,36.2,48.0,1007.2,0.8,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,49.0,2.0,HARD,31.0,True,1,13.0,True,,93.375,False,False,31.6,36.0,48.0,1007.3,0.3,False,2025,5,Saudi Arabian Grand Prix
+BEA,Haas F1 Team,50.0,2.0,HARD,32.0,True,1,13.0,True,,93.238,False,False,31.6,35.9,48.0,1007.2,0.4,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,1.0,1.0,MEDIUM,1.0,True,124,17.0,False,,149.408,True,False,28.5,38.1,70.0,1006.6,0.9,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,2.0,2.0,HARD,1.0,True,4,17.0,False,,161.653,False,True,28.6,38.4,69.0,1006.5,0.8,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,3.0,2.0,HARD,2.0,True,41,17.0,False,,158.36,False,False,28.8,38.3,67.0,1006.7,1.2,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,4.0,2.0,HARD,3.0,True,1,17.0,True,,98.241,False,False,28.9,38.1,67.0,1006.6,1.0,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,5.0,2.0,HARD,4.0,True,1,17.0,True,,96.859,False,False,28.9,38.3,67.0,1006.7,1.2,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,6.0,2.0,HARD,5.0,True,1,17.0,True,,95.957,False,False,28.9,38.3,67.0,1006.8,0.0,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,7.0,2.0,HARD,6.0,True,1,17.0,True,,95.602,False,False,29.0,38.2,66.0,1006.7,0.9,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,8.0,2.0,HARD,7.0,True,1,17.0,True,,95.452,False,False,29.1,38.1,65.0,1006.7,0.8,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,9.0,2.0,HARD,8.0,True,1,17.0,True,,95.559,False,False,29.2,38.2,65.0,1006.8,1.3,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,10.0,2.0,HARD,9.0,True,1,17.0,True,,96.085,False,False,29.2,38.0,66.0,1006.8,1.1,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,11.0,2.0,HARD,10.0,True,1,17.0,True,,96.147,False,False,29.3,38.0,66.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,12.0,2.0,HARD,11.0,True,1,17.0,True,,95.688,False,False,29.3,37.3,65.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,13.0,2.0,HARD,12.0,True,1,17.0,True,,96.118,False,False,29.2,37.1,66.0,1007.0,0.9,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,14.0,2.0,HARD,13.0,True,1,17.0,True,,95.833,False,False,29.2,37.9,65.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,15.0,2.0,HARD,14.0,True,1,17.0,True,,96.453,False,False,29.3,37.5,65.0,1006.9,0.4,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,16.0,2.0,HARD,15.0,True,1,17.0,True,,96.083,False,False,29.2,37.7,65.0,1006.9,0.7,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,17.0,2.0,HARD,16.0,True,1,17.0,True,,95.912,False,False,29.3,37.7,64.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,18.0,2.0,HARD,17.0,True,1,17.0,True,,96.427,False,False,29.4,37.3,64.0,1007.0,1.1,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,19.0,2.0,HARD,18.0,True,1,16.0,True,,95.622,False,False,29.4,37.7,62.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,20.0,2.0,HARD,19.0,True,1,15.0,True,,96.289,False,False,29.5,37.7,64.0,1007.0,0.5,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,21.0,2.0,HARD,20.0,True,1,13.0,True,,95.857,False,False,29.5,38.2,63.0,1007.1,0.5,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,22.0,2.0,HARD,21.0,True,1,12.0,True,,95.75,False,False,29.5,37.9,58.0,1006.9,1.5,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,23.0,2.0,HARD,22.0,True,1,11.0,True,,95.532,False,False,29.6,38.1,56.0,1007.0,1.6,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,24.0,2.0,HARD,23.0,True,1,11.0,True,,95.281,False,False,29.7,38.1,56.0,1007.1,0.9,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,25.0,2.0,HARD,24.0,True,1,11.0,True,,95.371,False,False,29.9,37.5,54.0,1007.1,1.0,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,26.0,2.0,HARD,25.0,True,1,12.0,True,,96.517,False,False,29.9,37.6,54.0,1007.2,1.2,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,27.0,2.0,HARD,26.0,True,1,12.0,True,,95.493,False,False,29.9,37.7,54.0,1007.1,1.8,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,28.0,2.0,HARD,27.0,True,1,13.0,True,,96.509,False,False,30.0,37.2,53.0,1007.0,1.3,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,29.0,2.0,HARD,28.0,True,1,13.0,True,,95.813,False,False,30.0,37.4,54.0,1007.1,1.5,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,30.0,2.0,HARD,29.0,True,1,13.0,True,,95.115,False,False,30.1,37.3,52.0,1007.1,0.4,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,31.0,2.0,HARD,30.0,True,1,13.0,True,,95.312,False,False,30.1,37.1,52.0,1007.1,1.1,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,32.0,2.0,HARD,31.0,True,1,13.0,True,,95.146,False,False,30.3,36.7,52.0,1007.1,0.8,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,33.0,2.0,HARD,32.0,True,1,13.0,True,,95.874,False,False,30.5,36.6,51.0,1007.2,0.9,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,34.0,2.0,HARD,33.0,True,1,14.0,True,,95.988,False,False,30.5,36.9,52.0,1007.1,0.3,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,35.0,2.0,HARD,34.0,True,1,14.0,True,,94.657,False,False,31.0,37.0,50.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,36.0,2.0,HARD,35.0,True,1,14.0,True,,94.595,False,False,31.1,37.0,49.0,1007.1,1.6,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,37.0,2.0,HARD,36.0,True,1,14.0,True,,94.459,False,False,31.4,36.7,48.0,1007.1,0.7,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,38.0,2.0,HARD,37.0,True,1,14.0,True,,94.707,False,False,31.5,36.6,48.0,1007.3,1.0,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,39.0,2.0,HARD,38.0,True,1,13.0,True,,94.757,False,False,31.5,36.7,48.0,1007.2,1.3,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,40.0,2.0,HARD,39.0,True,1,14.0,True,,95.64,False,False,31.5,36.6,48.0,1007.3,0.7,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,41.0,2.0,HARD,40.0,True,1,14.0,True,,94.733,False,False,31.6,36.7,48.0,1007.2,1.0,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,42.0,2.0,HARD,41.0,True,1,14.0,True,,94.731,False,False,31.6,36.4,47.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,43.0,2.0,HARD,42.0,True,1,14.0,True,,94.968,False,False,31.7,36.5,47.0,1007.2,1.3,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,44.0,2.0,HARD,43.0,True,1,14.0,True,,94.73,False,False,31.6,36.4,47.0,1007.2,1.6,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,45.0,2.0,HARD,44.0,True,1,14.0,True,,94.62,False,False,31.6,36.3,47.0,1007.2,1.3,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,46.0,2.0,HARD,45.0,True,1,14.0,True,,94.576,False,False,31.6,36.3,47.0,1007.2,0.7,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,47.0,2.0,HARD,46.0,True,1,14.0,True,,94.309,False,False,31.6,36.2,48.0,1007.3,1.3,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,48.0,2.0,HARD,47.0,True,1,14.0,True,,95.028,False,False,31.7,36.2,48.0,1007.2,0.8,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,49.0,2.0,HARD,48.0,True,1,14.0,True,,95.264,False,False,31.6,36.0,48.0,1007.3,0.3,False,2025,5,Saudi Arabian Grand Prix
+OCO,Haas F1 Team,50.0,2.0,HARD,49.0,True,1,14.0,True,,101.401,False,False,31.6,35.9,48.0,1007.2,0.4,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,1.0,1.0,HARD,1.0,True,124,15.0,False,,147.149,False,False,28.5,38.1,70.0,1006.6,0.9,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,2.0,1.0,HARD,2.0,True,4,15.0,False,,161.386,False,False,28.6,38.4,69.0,1006.5,0.8,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,3.0,1.0,HARD,3.0,True,41,15.0,False,,159.957,False,False,28.8,38.3,67.0,1006.7,1.2,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,4.0,1.0,HARD,4.0,True,1,15.0,True,,98.025,False,False,28.9,38.1,67.0,1006.6,1.0,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,5.0,1.0,HARD,5.0,True,1,15.0,True,,96.556,False,False,28.9,38.3,67.0,1006.7,1.2,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,6.0,1.0,HARD,6.0,True,1,15.0,True,,95.975,False,False,28.9,38.3,67.0,1006.8,0.0,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,7.0,1.0,HARD,7.0,True,1,15.0,True,,95.524,False,False,29.0,38.2,66.0,1006.7,0.9,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,8.0,1.0,HARD,8.0,True,1,15.0,True,,95.524,False,False,29.1,38.1,65.0,1006.7,0.8,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,9.0,1.0,HARD,9.0,True,1,15.0,True,,95.641,False,False,29.2,38.2,65.0,1006.8,1.3,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,10.0,1.0,HARD,10.0,True,1,15.0,True,,96.29,False,False,29.2,38.0,66.0,1006.8,1.1,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,11.0,1.0,HARD,11.0,True,1,15.0,True,,95.868,False,False,29.3,38.0,66.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,12.0,1.0,HARD,12.0,True,1,15.0,True,,95.843,False,False,29.3,37.3,65.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,13.0,1.0,HARD,13.0,True,1,15.0,True,,95.98,False,False,29.2,37.1,66.0,1007.0,0.9,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,14.0,1.0,HARD,14.0,True,1,15.0,True,,95.923,False,False,29.2,37.9,65.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,15.0,1.0,HARD,15.0,True,1,15.0,True,,96.336,False,False,29.3,37.5,65.0,1006.9,0.4,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,16.0,1.0,HARD,16.0,True,1,15.0,True,,95.959,False,False,29.2,37.7,65.0,1006.9,0.7,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,17.0,1.0,HARD,17.0,True,1,15.0,True,,96.095,False,False,29.3,37.7,64.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,18.0,1.0,HARD,18.0,True,1,15.0,True,,96.049,False,False,29.4,37.3,64.0,1007.0,1.1,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,19.0,1.0,HARD,19.0,True,1,14.0,True,,96.401,False,False,29.4,37.7,62.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,20.0,1.0,HARD,20.0,True,1,13.0,True,,96.195,False,False,29.5,37.7,64.0,1007.0,0.5,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,21.0,1.0,HARD,21.0,True,1,12.0,True,,95.83,False,False,29.5,38.2,63.0,1007.1,0.5,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,22.0,1.0,HARD,22.0,True,1,11.0,True,,95.46,False,False,29.5,37.9,58.0,1006.9,1.5,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,23.0,1.0,HARD,23.0,True,1,10.0,True,,95.146,False,False,29.6,38.1,56.0,1007.0,1.6,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,24.0,1.0,HARD,24.0,True,1,10.0,True,,95.429,False,False,29.7,38.1,56.0,1007.1,0.9,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,25.0,1.0,HARD,25.0,True,1,10.0,True,,95.286,False,False,29.9,37.5,54.0,1007.1,1.0,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,26.0,1.0,HARD,26.0,True,1,10.0,True,,95.872,False,False,29.9,37.6,54.0,1007.2,1.2,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,27.0,1.0,HARD,27.0,True,1,10.0,True,,95.344,False,False,29.9,37.7,54.0,1007.1,1.8,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,28.0,1.0,HARD,28.0,True,1,11.0,True,,96.979,False,False,30.0,37.2,53.0,1007.0,1.3,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,29.0,1.0,HARD,29.0,True,1,12.0,True,,96.22,False,False,30.0,37.4,54.0,1007.1,1.5,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,30.0,1.0,HARD,30.0,True,1,12.0,True,,95.485,False,False,30.1,37.3,52.0,1007.1,0.4,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,31.0,1.0,HARD,31.0,True,1,12.0,True,,95.047,False,False,30.1,37.1,52.0,1007.1,1.1,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,32.0,1.0,HARD,32.0,True,1,12.0,True,,95.368,False,False,30.3,36.7,52.0,1007.1,0.8,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,33.0,1.0,HARD,33.0,True,1,15.0,False,,98.006,True,False,30.5,36.6,51.0,1007.2,0.9,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,34.0,2.0,MEDIUM,1.0,True,1,17.0,False,,109.669,False,True,30.5,36.9,52.0,1007.1,0.3,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,35.0,2.0,MEDIUM,2.0,True,1,17.0,True,,93.658,False,False,31.0,37.0,50.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,36.0,2.0,MEDIUM,3.0,True,1,17.0,True,,94.282,False,False,31.3,36.9,48.0,1007.2,1.0,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,37.0,2.0,MEDIUM,4.0,True,1,17.0,True,,94.157,False,False,31.4,36.7,48.0,1007.1,0.7,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,38.0,2.0,MEDIUM,5.0,True,1,17.0,True,,93.515,False,False,31.5,36.6,48.0,1007.3,1.0,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,39.0,2.0,MEDIUM,6.0,True,1,17.0,True,,93.446,False,False,31.5,36.7,48.0,1007.2,1.3,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,40.0,2.0,MEDIUM,7.0,True,1,16.0,True,,93.533,False,False,31.5,36.6,48.0,1007.3,0.7,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,41.0,2.0,MEDIUM,8.0,True,1,16.0,True,,94.291,False,False,31.6,36.7,48.0,1007.2,1.0,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,42.0,2.0,MEDIUM,9.0,True,1,15.0,True,,94.128,False,False,31.6,36.4,47.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,43.0,2.0,MEDIUM,10.0,True,1,15.0,True,,93.606,False,False,31.6,36.5,47.0,1007.2,0.8,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,44.0,2.0,MEDIUM,11.0,True,1,15.0,True,,93.851,False,False,31.6,36.4,47.0,1007.2,1.6,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,45.0,2.0,MEDIUM,12.0,True,1,15.0,True,,94.029,False,False,31.6,36.3,47.0,1007.2,1.3,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,46.0,2.0,MEDIUM,13.0,True,1,15.0,True,,94.244,False,False,31.6,36.3,47.0,1007.2,0.7,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,47.0,2.0,MEDIUM,14.0,True,1,15.0,True,,94.133,False,False,31.6,36.2,48.0,1007.3,1.3,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,48.0,2.0,MEDIUM,15.0,True,1,15.0,True,,94.23,False,False,31.7,36.2,48.0,1007.2,0.8,False,2025,5,Saudi Arabian Grand Prix
+HUL,Kick Sauber,49.0,2.0,MEDIUM,16.0,True,1,15.0,True,,98.447,False,False,31.6,36.0,48.0,1007.3,0.3,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,1.0,1.0,HARD,2.0,False,124,14.0,False,,145.831,False,False,28.5,38.1,70.0,1006.6,0.9,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,2.0,1.0,HARD,3.0,False,4,14.0,False,,160.273,False,False,28.6,38.4,69.0,1006.5,0.8,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,3.0,1.0,HARD,4.0,False,41,14.0,False,,162.076,False,False,28.8,38.3,67.0,1006.7,1.2,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,4.0,1.0,HARD,5.0,False,1,14.0,True,,97.99,False,False,28.9,38.1,67.0,1006.6,1.0,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,5.0,1.0,HARD,6.0,False,1,14.0,True,,96.355,False,False,28.9,38.3,67.0,1006.7,1.2,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,6.0,1.0,HARD,7.0,False,1,14.0,True,,95.992,False,False,28.9,38.3,67.0,1006.8,0.0,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,7.0,1.0,HARD,8.0,False,1,14.0,True,,95.425,False,False,29.0,38.2,66.0,1006.7,0.9,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,8.0,1.0,HARD,9.0,False,1,14.0,True,,95.586,False,False,29.1,38.1,65.0,1006.7,0.8,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,9.0,1.0,HARD,10.0,False,1,14.0,True,,95.783,False,False,29.2,38.2,65.0,1006.8,1.3,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,10.0,1.0,HARD,11.0,False,1,14.0,True,,95.564,False,False,29.2,38.0,66.0,1006.8,1.1,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,11.0,1.0,HARD,12.0,False,1,14.0,True,,95.714,False,False,29.3,38.0,66.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,12.0,1.0,HARD,13.0,False,1,14.0,True,,96.148,False,False,29.3,37.3,65.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,13.0,1.0,HARD,14.0,False,1,14.0,True,,95.801,False,False,29.2,37.1,66.0,1007.0,0.9,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,14.0,1.0,HARD,15.0,False,1,14.0,True,,96.027,False,False,29.2,37.9,65.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,15.0,1.0,HARD,16.0,False,1,14.0,True,,95.97,False,False,29.3,37.5,65.0,1006.9,0.4,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,16.0,1.0,HARD,17.0,False,1,14.0,True,,95.999,False,False,29.2,37.7,65.0,1006.9,0.7,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,17.0,1.0,HARD,18.0,False,1,14.0,True,,95.892,False,False,29.3,37.7,64.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,18.0,1.0,HARD,19.0,False,1,13.0,True,,96.123,False,False,29.4,37.3,64.0,1007.0,1.1,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,19.0,1.0,HARD,20.0,False,1,13.0,True,,95.768,False,False,29.4,37.7,62.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,20.0,1.0,HARD,21.0,False,1,12.0,True,,95.717,False,False,29.5,37.7,64.0,1007.0,0.5,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,21.0,1.0,HARD,22.0,False,1,11.0,True,,95.665,False,False,29.5,38.2,63.0,1007.1,0.5,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,22.0,1.0,HARD,23.0,False,1,10.0,True,,95.747,False,False,29.5,37.9,58.0,1006.9,1.5,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,23.0,1.0,HARD,24.0,False,1,9.0,True,,95.642,False,False,29.6,38.1,56.0,1007.0,1.6,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,24.0,1.0,HARD,25.0,False,1,9.0,True,,95.691,False,False,29.7,38.1,56.0,1007.1,0.9,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,25.0,1.0,HARD,26.0,False,1,9.0,True,,95.267,False,False,29.9,37.5,54.0,1007.1,1.0,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,26.0,1.0,HARD,27.0,False,1,9.0,True,,95.29,False,False,29.9,37.6,54.0,1007.2,1.2,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,27.0,1.0,HARD,28.0,False,1,9.0,True,,95.219,False,False,29.9,37.7,54.0,1007.1,1.8,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,28.0,1.0,HARD,29.0,False,1,9.0,True,,95.394,False,False,30.0,37.2,53.0,1007.0,1.3,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,29.0,1.0,HARD,30.0,False,1,9.0,True,,95.171,False,False,30.0,37.4,54.0,1007.1,1.5,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,30.0,1.0,HARD,31.0,False,1,9.0,True,,95.254,False,False,30.1,37.3,52.0,1007.1,0.4,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,31.0,1.0,HARD,32.0,False,1,11.0,True,,96.856,False,False,30.1,37.1,52.0,1007.1,1.1,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,32.0,1.0,HARD,33.0,False,1,11.0,True,,95.746,False,False,30.3,36.7,52.0,1007.1,0.8,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,33.0,1.0,HARD,34.0,False,1,11.0,True,,95.184,False,False,30.5,36.6,51.0,1007.2,0.9,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,34.0,1.0,HARD,35.0,False,1,11.0,True,,95.18,False,False,30.5,36.9,52.0,1007.1,0.3,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,35.0,1.0,HARD,36.0,False,1,11.0,True,,95.19,False,False,31.0,37.0,50.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,36.0,1.0,HARD,37.0,False,1,11.0,True,,95.173,False,False,31.1,37.0,49.0,1007.1,1.6,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,37.0,1.0,HARD,38.0,False,1,12.0,True,,95.966,False,False,31.4,36.7,48.0,1007.1,0.7,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,38.0,1.0,HARD,39.0,False,1,12.0,True,,95.327,False,False,31.4,36.6,48.0,1007.2,1.1,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,39.0,1.0,HARD,40.0,False,1,15.0,False,,99.544,True,False,31.5,36.7,48.0,1007.2,1.3,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,40.0,2.0,MEDIUM,2.0,False,1,17.0,False,,110.558,False,True,31.5,36.6,48.0,1007.3,0.7,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,41.0,2.0,MEDIUM,3.0,False,1,17.0,True,,93.453,False,False,31.6,36.7,47.0,1007.3,1.5,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,42.0,2.0,MEDIUM,4.0,False,1,17.0,True,,93.372,False,False,31.6,36.4,47.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,43.0,2.0,MEDIUM,5.0,False,1,17.0,True,,92.876,False,False,31.6,36.5,47.0,1007.2,0.8,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,44.0,2.0,MEDIUM,6.0,False,1,17.0,True,,92.745,False,False,31.6,36.4,47.0,1007.2,1.6,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,45.0,2.0,MEDIUM,7.0,False,1,17.0,True,,94.891,False,False,31.6,36.3,47.0,1007.2,1.3,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,46.0,2.0,MEDIUM,8.0,False,1,16.0,True,,94.254,False,False,31.6,36.3,47.0,1007.2,0.7,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,47.0,2.0,MEDIUM,9.0,False,1,16.0,True,,93.363,False,False,31.6,36.2,48.0,1007.3,1.3,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,48.0,2.0,MEDIUM,10.0,False,1,16.0,True,,95.026,False,False,31.7,36.2,48.0,1007.2,0.8,False,2025,5,Saudi Arabian Grand Prix
+STR,Aston Martin,49.0,2.0,MEDIUM,11.0,False,1,16.0,True,,93.207,False,False,31.6,36.0,48.0,1007.3,0.3,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,1.0,1.0,MEDIUM,1.0,True,124,16.0,False,,148.383,True,False,28.5,38.1,70.0,1006.6,0.9,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,2.0,2.0,HARD,1.0,True,4,16.0,False,,161.336,False,True,28.6,38.4,69.0,1006.5,0.8,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,3.0,2.0,HARD,2.0,True,41,16.0,False,,159.284,False,False,28.8,38.3,67.0,1006.7,1.2,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,4.0,2.0,HARD,3.0,True,1,16.0,True,,98.096,False,False,28.9,38.1,67.0,1006.6,1.0,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,5.0,2.0,HARD,4.0,True,1,16.0,True,,96.72,False,False,28.9,38.3,67.0,1006.7,1.2,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,6.0,2.0,HARD,5.0,True,1,16.0,True,,95.928,False,False,28.9,38.3,67.0,1006.8,0.0,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,7.0,2.0,HARD,6.0,True,1,16.0,True,,95.558,False,False,29.0,38.2,66.0,1006.7,0.9,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,8.0,2.0,HARD,7.0,True,1,16.0,True,,95.407,False,False,29.1,38.1,65.0,1006.7,0.8,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,9.0,2.0,HARD,8.0,True,1,16.0,True,,95.612,False,False,29.2,38.2,65.0,1006.8,1.3,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,10.0,2.0,HARD,9.0,True,1,16.0,True,,96.202,False,False,29.2,38.0,66.0,1006.8,1.1,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,11.0,2.0,HARD,10.0,True,1,16.0,True,,95.967,False,False,29.3,38.0,66.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,12.0,2.0,HARD,11.0,True,1,16.0,True,,95.805,False,False,29.3,37.3,65.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,13.0,2.0,HARD,12.0,True,1,16.0,True,,96.006,False,False,29.2,37.1,66.0,1007.0,0.9,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,14.0,2.0,HARD,13.0,True,1,16.0,True,,95.713,False,False,29.2,37.9,65.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,15.0,2.0,HARD,14.0,True,1,16.0,True,,96.929,False,False,29.3,37.5,65.0,1006.9,0.4,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,16.0,2.0,HARD,15.0,True,1,16.0,True,,96.094,False,False,29.2,37.7,65.0,1006.9,0.7,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,17.0,2.0,HARD,16.0,True,1,16.0,True,,95.843,False,False,29.3,37.7,64.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,18.0,2.0,HARD,17.0,True,1,16.0,True,,95.547,False,False,29.4,37.3,64.0,1007.0,1.1,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,19.0,2.0,HARD,18.0,True,1,15.0,True,,96.466,False,False,29.4,37.7,62.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,20.0,2.0,HARD,19.0,True,1,14.0,True,,96.593,False,False,29.5,37.7,64.0,1007.0,0.5,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,21.0,2.0,HARD,20.0,True,1,14.0,True,,97.546,False,False,29.5,38.2,63.0,1007.1,0.5,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,22.0,2.0,HARD,21.0,True,1,13.0,True,,96.055,False,False,29.5,37.9,58.0,1006.9,1.5,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,23.0,2.0,HARD,22.0,True,1,12.0,True,,96.058,False,False,29.6,38.1,56.0,1007.0,1.6,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,24.0,2.0,HARD,23.0,True,1,13.0,True,,96.474,False,False,29.7,38.1,56.0,1007.1,0.9,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,25.0,2.0,HARD,24.0,True,1,14.0,True,,96.225,False,False,29.9,37.5,54.0,1007.1,1.0,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,26.0,2.0,HARD,25.0,True,1,14.0,True,,95.604,False,False,29.9,37.7,54.0,1007.1,0.6,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,27.0,2.0,HARD,26.0,True,1,14.0,True,,96.248,False,False,29.9,37.7,54.0,1007.1,1.8,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,28.0,2.0,HARD,27.0,True,1,15.0,True,,96.92,False,False,30.0,37.2,53.0,1007.0,1.3,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,29.0,2.0,HARD,28.0,True,1,16.0,True,,96.424,False,False,30.0,37.4,54.0,1007.1,1.5,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,30.0,2.0,HARD,29.0,True,1,16.0,True,,95.546,False,False,30.1,37.3,52.0,1007.1,0.4,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,31.0,2.0,HARD,30.0,True,1,17.0,True,,96.998,False,False,30.3,36.9,51.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,32.0,2.0,HARD,31.0,True,1,18.0,False,,98.193,True,False,30.3,36.7,52.0,1007.1,0.8,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,33.0,3.0,HARD,1.0,True,1,18.0,False,,113.585,False,True,30.5,36.6,51.0,1007.2,0.9,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,34.0,3.0,HARD,2.0,True,1,18.0,True,,93.259,False,False,30.7,37.0,51.0,1007.1,0.9,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,35.0,3.0,HARD,3.0,True,1,18.0,True,,93.419,False,False,31.0,37.0,50.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,36.0,3.0,HARD,4.0,True,1,18.0,True,,93.757,False,False,31.3,36.9,48.0,1007.2,1.0,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,37.0,3.0,HARD,5.0,True,1,18.0,True,,93.586,False,False,31.4,36.7,48.0,1007.1,0.7,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,38.0,3.0,HARD,6.0,True,1,18.0,True,,93.515,False,False,31.5,36.6,48.0,1007.3,1.0,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,39.0,3.0,HARD,7.0,True,1,18.0,True,,93.851,False,False,31.5,36.7,48.0,1007.2,1.3,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,40.0,3.0,HARD,8.0,True,1,18.0,True,,94.852,False,False,31.5,36.6,48.0,1007.3,0.7,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,41.0,3.0,HARD,9.0,True,1,18.0,True,,95.78,False,False,31.6,36.7,47.0,1007.3,1.5,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,42.0,3.0,HARD,10.0,True,1,18.0,True,,95.677,False,False,31.6,36.4,47.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,43.0,3.0,HARD,11.0,True,1,18.0,True,,94.589,False,False,31.6,36.5,47.0,1007.2,0.8,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,44.0,3.0,HARD,12.0,True,1,18.0,True,,96.12,False,False,31.6,36.4,47.0,1007.2,1.6,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,45.0,3.0,HARD,13.0,True,1,18.0,True,,96.501,False,False,31.6,36.3,47.0,1007.2,1.3,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,46.0,3.0,HARD,14.0,True,1,18.0,True,,94.425,False,False,31.6,36.1,47.0,1007.3,0.7,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,47.0,3.0,HARD,15.0,True,1,18.0,True,,94.27,False,False,31.6,36.2,48.0,1007.3,1.3,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,48.0,3.0,HARD,16.0,True,1,18.0,True,,93.15,False,False,31.6,36.2,48.0,1007.2,0.5,False,2025,5,Saudi Arabian Grand Prix
+DOO,Alpine,49.0,3.0,HARD,17.0,True,1,17.0,True,,93.906,False,False,31.6,36.0,48.0,1007.3,0.3,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,1.0,1.0,MEDIUM,1.0,True,124,18.0,False,,149.952,True,False,28.5,38.1,70.0,1006.6,0.9,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,2.0,2.0,HARD,1.0,True,4,18.0,False,,161.843,False,True,28.6,38.4,69.0,1006.5,0.8,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,3.0,2.0,HARD,2.0,True,41,18.0,False,,158.129,False,False,28.8,38.3,67.0,1006.7,1.2,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,4.0,2.0,HARD,3.0,True,1,18.0,True,,98.211,False,False,28.9,38.1,67.0,1006.6,1.0,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,5.0,2.0,HARD,4.0,True,1,18.0,True,,96.931,False,False,28.9,38.3,67.0,1006.7,1.2,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,6.0,2.0,HARD,5.0,True,1,18.0,True,,96.526,False,False,28.9,38.3,67.0,1006.8,0.0,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,7.0,2.0,HARD,6.0,True,1,18.0,True,,96.3,False,False,29.0,38.2,66.0,1006.7,0.9,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,8.0,2.0,HARD,7.0,True,1,18.0,True,,96.994,False,False,29.1,38.1,65.0,1006.7,0.8,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,9.0,2.0,HARD,8.0,True,1,18.0,True,,95.575,False,False,29.2,38.2,65.0,1006.8,1.3,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,10.0,2.0,HARD,9.0,True,1,18.0,True,,95.59,False,False,29.2,38.0,66.0,1006.8,1.1,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,11.0,2.0,HARD,10.0,True,1,18.0,True,,95.738,False,False,29.2,37.4,66.0,1006.8,1.0,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,12.0,2.0,HARD,11.0,True,1,18.0,True,,95.81,False,False,29.3,37.3,65.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,13.0,2.0,HARD,12.0,True,1,18.0,True,,95.972,False,False,29.2,37.1,66.0,1007.0,0.9,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,14.0,2.0,HARD,13.0,True,1,18.0,True,,96.006,False,False,29.2,37.9,65.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,15.0,2.0,HARD,14.0,True,1,18.0,True,,96.196,False,False,29.3,37.5,65.0,1006.9,0.4,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,16.0,2.0,HARD,15.0,True,1,18.0,True,,96.199,False,False,29.3,37.7,64.0,1006.9,0.7,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,17.0,2.0,HARD,16.0,True,1,18.0,True,,96.087,False,False,29.3,37.7,64.0,1006.9,0.8,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,18.0,2.0,HARD,17.0,True,1,18.0,True,,96.045,False,False,29.4,37.3,64.0,1007.0,1.1,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,19.0,2.0,HARD,18.0,True,1,17.0,True,,96.091,False,False,29.4,37.7,62.0,1006.9,0.9,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,20.0,2.0,HARD,19.0,True,1,16.0,True,,96.004,False,False,29.5,37.7,64.0,1007.0,0.5,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,21.0,2.0,HARD,20.0,True,1,15.0,True,,96.354,False,False,29.5,37.8,63.0,1007.0,0.5,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,22.0,2.0,HARD,21.0,True,1,15.0,True,,96.605,False,False,29.5,37.9,58.0,1006.9,1.5,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,23.0,2.0,HARD,22.0,True,1,15.0,True,,96.614,False,False,29.6,38.1,56.0,1007.0,1.6,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,24.0,2.0,HARD,23.0,True,1,15.0,True,,97.032,False,False,29.7,38.1,56.0,1007.1,0.9,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,25.0,2.0,HARD,24.0,True,1,16.0,True,,97.371,False,False,29.9,37.5,54.0,1007.1,1.0,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,26.0,2.0,HARD,25.0,True,1,17.0,True,,96.924,False,False,29.9,37.7,54.0,1007.1,0.6,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,27.0,2.0,HARD,26.0,True,1,18.0,True,,96.757,False,False,29.9,37.7,54.0,1007.1,1.8,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,28.0,2.0,HARD,27.0,True,1,18.0,True,,95.567,False,False,30.0,37.2,53.0,1007.0,1.3,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,29.0,2.0,HARD,28.0,True,1,18.0,True,,95.117,False,False,30.0,37.4,54.0,1007.1,1.5,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,30.0,2.0,HARD,29.0,True,1,18.0,True,,95.107,False,False,30.1,37.3,52.0,1007.1,0.4,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,31.0,2.0,HARD,30.0,True,1,18.0,True,,95.554,False,False,30.3,36.9,51.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,32.0,2.0,HARD,31.0,True,1,17.0,True,,95.195,False,False,30.3,36.7,52.0,1007.1,0.8,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,33.0,2.0,HARD,32.0,True,1,17.0,True,,95.019,False,False,30.5,36.6,51.0,1007.2,0.9,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,34.0,2.0,HARD,33.0,True,1,16.0,True,,94.994,False,False,30.5,36.9,52.0,1007.1,0.3,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,35.0,2.0,HARD,34.0,True,1,16.0,True,,94.748,False,False,31.0,37.0,50.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,36.0,2.0,HARD,35.0,True,1,16.0,True,,94.979,False,False,31.1,37.0,49.0,1007.1,1.6,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,37.0,2.0,HARD,36.0,True,1,16.0,True,,94.603,False,False,31.4,36.7,48.0,1007.1,0.7,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,38.0,2.0,HARD,37.0,True,1,16.0,True,,94.747,False,False,31.5,36.6,48.0,1007.3,1.0,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,39.0,2.0,HARD,38.0,True,1,16.0,True,,94.447,False,False,31.5,36.7,48.0,1007.2,1.3,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,40.0,2.0,HARD,39.0,True,1,15.0,True,,94.466,False,False,31.5,36.6,48.0,1007.3,0.7,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,41.0,2.0,HARD,40.0,True,1,15.0,True,,94.89,False,False,31.6,36.7,48.0,1007.2,1.0,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,42.0,2.0,HARD,41.0,True,1,16.0,True,,96.922,False,False,31.6,36.4,47.0,1007.1,1.2,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,43.0,2.0,HARD,42.0,True,1,16.0,True,,95.355,False,False,31.6,36.5,47.0,1007.2,0.8,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,44.0,2.0,HARD,43.0,True,1,16.0,True,,94.825,False,False,31.6,36.4,47.0,1007.2,1.6,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,45.0,2.0,HARD,44.0,True,1,16.0,True,,95.517,False,False,31.6,36.3,47.0,1007.2,1.3,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,46.0,2.0,HARD,45.0,True,1,17.0,True,,98.984,False,False,31.6,36.3,47.0,1007.2,0.7,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,47.0,2.0,HARD,46.0,True,1,17.0,True,,98.344,False,False,31.6,36.2,48.0,1007.3,1.3,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,48.0,2.0,HARD,47.0,True,1,17.0,True,,97.13,False,False,31.6,36.2,48.0,1007.2,0.5,False,2025,5,Saudi Arabian Grand Prix
+BOR,Kick Sauber,49.0,2.0,HARD,48.0,True,1,18.0,True,,95.698,False,False,31.6,36.0,48.0,1007.3,0.3,False,2025,5,Saudi Arabian Grand Prix
+TSU,Red Bull Racing,1.0,1.0,MEDIUM,1.0,True,124,19.0,False,,165.662,True,False,28.5,38.1,70.0,1006.6,0.9,False,2025,5,Saudi Arabian Grand Prix
+GAS,Alpine,1.0,1.0,MEDIUM,1.0,True,124,,False,,,False,False,28.5,38.1,70.0,1006.6,0.9,False,2025,5,Saudi Arabian Grand Prix

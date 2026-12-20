@@ -1,0 +1,1289 @@
+Driver,Team,LapNumber,Stint,Compound,TyreLife,FreshTyre,TrackStatus,Position,IsAccurate,Deleted,LapTimeSec,PitInLap,PitOutLap,AirTemp,TrackTemp,Humidity,Pressure,WindSpeed,Rainfall,Year,Round,EventName
+HAM,Mercedes,1.0,1.0,MEDIUM,6.0,False,12,3.0,False,,98.26,False,False,20.5,25.3,66.9,1007.8,4.4,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,2.0,1.0,MEDIUM,7.0,False,1,3.0,True,,85.744,False,False,20.4,25.4,67.3,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,3.0,1.0,MEDIUM,8.0,False,1,3.0,True,,83.816,False,False,20.5,25.4,67.9,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,4.0,1.0,MEDIUM,9.0,False,1,3.0,True,,83.226,False,False,20.5,25.0,67.7,1007.7,5.0,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,5.0,1.0,MEDIUM,10.0,False,1,3.0,True,,82.996,False,False,20.5,25.1,67.7,1007.7,3.0,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,6.0,1.0,MEDIUM,11.0,False,1,3.0,True,,83.942,False,False,20.5,25.4,67.6,1007.8,2.5,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,7.0,1.0,MEDIUM,12.0,False,1,2.0,True,,82.04,False,False,20.5,25.5,67.4,1007.8,3.7,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,8.0,1.0,MEDIUM,13.0,False,1,2.0,True,,81.822,False,False,20.6,25.6,66.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,9.0,1.0,MEDIUM,14.0,False,1,2.0,True,,81.792,False,False,20.6,25.7,66.9,1007.7,2.7,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,10.0,1.0,MEDIUM,15.0,False,1,2.0,True,,82.041,False,False,20.6,26.0,66.4,1007.6,2.0,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,11.0,1.0,MEDIUM,16.0,False,1,2.0,True,,81.952,False,False,20.8,26.6,66.6,1007.6,3.0,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,12.0,1.0,MEDIUM,17.0,False,1,2.0,True,,81.94,False,False,20.9,26.6,66.4,1007.6,2.3,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,13.0,1.0,MEDIUM,18.0,False,1,2.0,True,,82.129,False,False,21.0,26.7,66.0,1007.5,2.7,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,14.0,1.0,MEDIUM,19.0,False,1,2.0,True,,81.756,False,False,21.0,27.1,66.2,1007.4,4.3,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,15.0,1.0,MEDIUM,20.0,False,1,2.0,True,,81.421,False,False,21.0,27.2,65.8,1007.5,3.1,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,16.0,1.0,MEDIUM,21.0,False,1,2.0,True,,81.366,False,False,20.9,27.5,66.5,1007.5,3.8,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,17.0,1.0,MEDIUM,22.0,False,1,2.0,True,,81.317,False,False,21.0,27.5,66.6,1007.4,2.6,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,18.0,1.0,MEDIUM,23.0,False,1,2.0,True,,81.813,False,False,21.0,27.3,66.6,1007.4,2.5,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,19.0,1.0,MEDIUM,24.0,False,1,2.0,True,,82.362,False,False,20.8,26.8,66.0,1007.3,3.2,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,20.0,1.0,MEDIUM,25.0,False,1,1.0,True,,81.134,False,False,20.7,26.5,66.4,1007.3,4.6,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,21.0,1.0,MEDIUM,26.0,False,1,1.0,True,,82.019,False,False,20.6,26.4,66.0,1007.3,6.4,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,22.0,1.0,MEDIUM,27.0,False,1,1.0,True,,81.374,False,False,20.6,26.0,67.5,1007.3,2.6,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,23.0,1.0,MEDIUM,28.0,False,1,1.0,True,,81.253,False,False,20.6,26.0,68.0,1007.4,2.8,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,24.0,1.0,MEDIUM,29.0,False,1,1.0,True,,81.023,False,False,20.7,25.8,67.8,1007.3,3.0,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,25.0,1.0,MEDIUM,30.0,False,1,1.0,True,,80.775,False,False,20.5,25.8,68.1,1007.2,4.8,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,26.0,1.0,MEDIUM,31.0,False,1,1.0,True,,81.623,False,False,20.5,25.8,68.1,1007.2,4.8,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,27.0,1.0,MEDIUM,32.0,False,1,1.0,True,,81.916,False,False,20.5,25.8,67.6,1007.2,5.8,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,28.0,1.0,MEDIUM,33.0,False,1,1.0,True,,81.275,False,False,20.4,25.6,68.1,1007.3,3.9,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,29.0,1.0,MEDIUM,34.0,False,1,1.0,True,,80.537,False,False,20.5,25.5,68.2,1007.4,4.7,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,30.0,1.0,MEDIUM,35.0,False,1,1.0,True,,81.149,False,False,20.4,25.4,69.0,1007.1,6.0,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,31.0,1.0,MEDIUM,36.0,False,1,1.0,True,,80.736,False,False,20.3,25.3,68.1,1007.1,5.4,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,32.0,1.0,MEDIUM,37.0,False,1,1.0,True,,80.937,False,False,20.4,25.6,66.9,1007.2,4.2,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,33.0,1.0,MEDIUM,38.0,False,1,1.0,True,,80.757,False,False,20.4,25.7,67.5,1007.1,2.8,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,34.0,1.0,MEDIUM,39.0,False,1,1.0,True,,81.021,False,False,20.5,25.7,67.5,1007.1,3.1,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,35.0,1.0,MEDIUM,40.0,False,1,1.0,True,,80.884,False,False,20.5,25.7,67.5,1007.1,3.9,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,36.0,1.0,MEDIUM,41.0,False,1,1.0,True,,81.528,False,False,20.5,25.9,67.7,1007.1,3.1,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,37.0,1.0,MEDIUM,42.0,False,1,1.0,True,,81.243,False,False,20.5,26.0,67.8,1007.0,3.5,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,38.0,1.0,MEDIUM,43.0,False,1,1.0,True,,80.77,False,False,20.6,26.1,67.4,1007.0,3.7,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,39.0,1.0,MEDIUM,44.0,False,1,1.0,True,,80.746,False,False,20.6,26.1,67.5,1007.0,2.5,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,40.0,1.0,MEDIUM,45.0,False,1,1.0,False,,84.688,True,False,20.5,25.9,67.8,1006.9,4.3,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,41.0,2.0,HARD,1.0,True,1,2.0,False,,106.585,False,True,20.5,25.9,67.8,1006.9,4.3,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,42.0,2.0,HARD,2.0,True,1,1.0,True,,80.891,False,False,20.5,25.9,68.8,1007.1,5.1,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,43.0,2.0,HARD,3.0,True,1,1.0,True,,80.654,False,False,20.4,25.7,69.2,1006.9,5.8,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,44.0,2.0,HARD,4.0,True,1,1.0,True,,80.495,False,False,20.4,25.7,69.2,1006.9,5.8,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,45.0,2.0,HARD,5.0,True,1,1.0,True,,80.467,False,False,20.3,25.3,69.6,1006.8,6.4,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,46.0,2.0,HARD,6.0,True,1,1.0,True,,80.366,False,False,20.3,25.2,69.5,1007.0,4.9,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,47.0,2.0,HARD,7.0,True,1,1.0,True,,79.923,False,False,20.2,25.1,70.0,1006.9,5.1,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,48.0,2.0,HARD,8.0,True,1,1.0,True,,80.176,False,False,20.3,25.2,69.8,1006.7,5.2,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,49.0,2.0,HARD,9.0,True,1,1.0,True,,79.921,False,False,20.4,25.5,69.3,1006.9,4.7,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,50.0,2.0,HARD,10.0,True,1,1.0,True,,80.127,False,False,20.4,25.5,69.0,1006.8,4.0,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,51.0,2.0,HARD,11.0,True,1,1.0,True,,80.916,False,False,20.5,25.7,68.8,1006.7,4.4,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,52.0,2.0,HARD,12.0,True,1,1.0,True,,80.906,False,False,20.5,25.6,68.6,1006.7,4.3,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,53.0,2.0,HARD,13.0,True,1,1.0,True,,80.434,False,False,20.4,25.2,69.1,1006.6,6.1,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,54.0,2.0,HARD,14.0,True,1,1.0,True,,80.116,False,False,20.2,24.7,70.7,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,55.0,2.0,HARD,15.0,True,1,1.0,True,,80.206,False,False,20.2,24.7,70.8,1006.6,4.4,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,56.0,2.0,HARD,16.0,True,1,1.0,True,,79.502,False,False,20.2,24.7,71.0,1006.6,3.1,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,57.0,2.0,HARD,17.0,True,1,1.0,True,,80.523,False,False,20.2,24.7,70.9,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,58.0,2.0,HARD,18.0,True,1,1.0,True,,80.102,False,False,20.2,24.5,71.3,1006.5,2.7,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,59.0,2.0,HARD,19.0,True,1,1.0,True,,79.913,False,False,20.2,24.4,71.2,1006.6,3.2,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,60.0,2.0,HARD,20.0,True,1,1.0,True,,79.484,False,False,20.2,24.4,71.2,1006.6,3.2,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,61.0,2.0,HARD,21.0,True,1,1.0,True,,78.966,False,False,20.2,24.4,71.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,62.0,2.0,HARD,22.0,True,1,1.0,True,,79.516,False,False,20.1,24.4,71.9,1006.5,3.0,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,63.0,2.0,HARD,23.0,True,1,1.0,True,,78.75,False,False,20.1,24.3,72.3,1006.6,2.7,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,64.0,2.0,HARD,24.0,True,1,1.0,True,,79.387,False,False,20.1,24.2,72.7,1006.6,3.0,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,65.0,2.0,HARD,25.0,True,1,1.0,True,,80.43,False,False,20.0,24.2,72.9,1006.5,3.4,False,2020,12,Portuguese Grand Prix
+HAM,Mercedes,66.0,2.0,HARD,26.0,True,1,1.0,True,,78.949,False,False,20.0,24.2,72.9,1006.5,3.4,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,1.0,1.0,MEDIUM,4.0,False,12,1.0,False,,95.953,False,False,20.5,25.3,66.9,1007.8,4.4,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,2.0,1.0,MEDIUM,5.0,False,1,2.0,True,,87.419,False,False,20.4,25.4,67.3,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,3.0,1.0,MEDIUM,6.0,False,1,2.0,True,,83.705,False,False,20.5,25.4,67.9,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,4.0,1.0,MEDIUM,7.0,False,1,2.0,True,,83.195,False,False,20.5,25.0,67.7,1007.7,5.0,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,5.0,1.0,MEDIUM,8.0,False,1,2.0,True,,83.286,False,False,20.5,25.1,67.7,1007.7,3.0,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,6.0,1.0,MEDIUM,9.0,False,1,1.0,True,,82.189,False,False,20.5,25.4,67.6,1007.8,2.5,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,7.0,1.0,MEDIUM,10.0,False,1,1.0,True,,82.588,False,False,20.5,25.5,67.4,1007.8,3.7,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,8.0,1.0,MEDIUM,11.0,False,1,1.0,True,,81.642,False,False,20.6,25.6,66.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,9.0,1.0,MEDIUM,12.0,False,1,1.0,True,,81.771,False,False,20.6,25.7,66.9,1007.7,2.7,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,10.0,1.0,MEDIUM,13.0,False,1,1.0,True,,81.807,False,False,20.6,26.0,66.4,1007.6,2.0,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,11.0,1.0,MEDIUM,14.0,False,1,1.0,True,,82.075,False,False,20.8,26.6,66.6,1007.6,3.0,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,12.0,1.0,MEDIUM,15.0,False,1,1.0,True,,81.889,False,False,20.9,26.6,66.4,1007.6,2.3,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,13.0,1.0,MEDIUM,16.0,False,1,1.0,True,,81.876,False,False,21.0,26.7,66.0,1007.5,2.7,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,14.0,1.0,MEDIUM,17.0,False,1,1.0,True,,81.707,False,False,21.0,27.1,66.2,1007.4,4.3,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,15.0,1.0,MEDIUM,18.0,False,1,1.0,True,,81.814,False,False,21.0,27.2,65.8,1007.5,3.1,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,16.0,1.0,MEDIUM,19.0,False,1,1.0,True,,81.65,False,False,20.9,27.5,66.5,1007.5,3.8,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,17.0,1.0,MEDIUM,20.0,False,1,1.0,True,,81.609,False,False,21.0,27.5,66.6,1007.4,2.6,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,18.0,1.0,MEDIUM,21.0,False,1,1.0,True,,82.312,False,False,21.0,27.3,66.6,1007.4,2.5,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,19.0,1.0,MEDIUM,22.0,False,1,1.0,True,,82.925,False,False,20.8,26.8,66.0,1007.3,3.2,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,20.0,1.0,MEDIUM,23.0,False,1,2.0,True,,82.596,False,False,20.7,26.5,66.4,1007.3,4.6,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,21.0,1.0,MEDIUM,24.0,False,1,2.0,True,,83.144,False,False,20.6,26.4,66.0,1007.3,6.4,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,22.0,1.0,MEDIUM,25.0,False,1,2.0,True,,82.04,False,False,20.6,26.0,67.5,1007.3,2.6,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,23.0,1.0,MEDIUM,26.0,False,1,2.0,True,,81.356,False,False,20.6,26.0,68.0,1007.4,2.8,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,24.0,1.0,MEDIUM,27.0,False,1,2.0,True,,81.29,False,False,20.7,25.8,67.8,1007.3,3.0,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,25.0,1.0,MEDIUM,28.0,False,1,2.0,True,,81.114,False,False,20.5,25.8,68.1,1007.2,4.8,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,26.0,1.0,MEDIUM,29.0,False,1,2.0,True,,82.006,False,False,20.5,25.8,68.1,1007.2,4.8,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,27.0,1.0,MEDIUM,30.0,False,1,2.0,True,,82.76,False,False,20.5,25.6,67.8,1007.3,4.1,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,28.0,1.0,MEDIUM,31.0,False,1,2.0,True,,83.075,False,False,20.4,25.6,68.1,1007.3,3.9,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,29.0,1.0,MEDIUM,32.0,False,1,2.0,True,,81.293,False,False,20.5,25.5,68.2,1007.4,4.7,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,30.0,1.0,MEDIUM,33.0,False,1,2.0,True,,81.052,False,False,20.4,25.4,69.0,1007.1,6.0,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,31.0,1.0,MEDIUM,34.0,False,1,2.0,True,,81.073,False,False,20.3,25.3,68.1,1007.1,5.4,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,32.0,1.0,MEDIUM,35.0,False,1,2.0,True,,81.232,False,False,20.4,25.6,66.9,1007.2,4.2,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,33.0,1.0,MEDIUM,36.0,False,1,2.0,True,,80.96,False,False,20.4,25.7,67.5,1007.1,2.8,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,34.0,1.0,MEDIUM,37.0,False,1,2.0,True,,80.875,False,False,20.5,25.7,67.5,1007.1,3.1,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,35.0,1.0,MEDIUM,38.0,False,1,2.0,True,,81.538,False,False,20.5,25.7,67.5,1007.1,3.9,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,36.0,1.0,MEDIUM,39.0,False,1,2.0,True,,80.699,False,False,20.5,25.9,67.7,1007.1,3.1,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,37.0,1.0,MEDIUM,40.0,False,1,2.0,True,,81.65,False,False,20.5,26.0,67.8,1007.0,3.5,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,38.0,1.0,MEDIUM,41.0,False,1,2.0,True,,81.441,False,False,20.6,26.1,67.4,1007.0,3.7,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,39.0,1.0,MEDIUM,42.0,False,1,2.0,True,,81.406,False,False,20.6,26.1,67.5,1007.0,2.5,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,40.0,1.0,MEDIUM,43.0,False,1,2.0,True,,81.127,False,False,20.5,25.9,67.8,1006.9,4.3,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,41.0,1.0,MEDIUM,44.0,False,1,1.0,False,,84.809,True,False,20.5,25.8,68.3,1007.0,3.3,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,42.0,2.0,HARD,1.0,True,1,2.0,False,,107.899,False,True,20.5,25.9,68.8,1007.1,5.1,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,43.0,2.0,HARD,2.0,True,1,2.0,True,,81.402,False,False,20.4,25.7,69.2,1006.9,5.8,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,44.0,2.0,HARD,3.0,True,1,2.0,True,,81.556,False,False,20.4,25.7,69.2,1006.9,5.8,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,45.0,2.0,HARD,4.0,True,1,2.0,True,,81.635,False,False,20.3,25.3,69.6,1006.8,6.4,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,46.0,2.0,HARD,5.0,True,1,2.0,True,,80.473,False,False,20.3,25.2,69.5,1007.0,4.9,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,47.0,2.0,HARD,6.0,True,1,2.0,True,,79.922,False,False,20.2,25.1,70.0,1006.9,5.1,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,48.0,2.0,HARD,7.0,True,1,2.0,True,,80.034,False,False,20.4,25.5,69.3,1006.9,4.7,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,49.0,2.0,HARD,8.0,True,1,2.0,True,,80.28,False,False,20.4,25.5,69.3,1006.9,4.7,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,50.0,2.0,HARD,9.0,True,1,2.0,True,,80.701,False,False,20.4,25.5,69.0,1006.8,4.0,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,51.0,2.0,HARD,10.0,True,1,2.0,True,,80.918,False,False,20.5,25.7,68.8,1006.8,3.5,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,52.0,2.0,HARD,11.0,True,1,2.0,True,,80.399,False,False,20.5,25.6,68.6,1006.7,4.3,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,53.0,2.0,HARD,12.0,True,1,2.0,True,,80.525,False,False,20.4,25.2,69.1,1006.6,6.1,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,54.0,2.0,HARD,13.0,True,1,2.0,True,,80.422,False,False,20.2,24.7,70.7,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,55.0,2.0,HARD,14.0,True,1,2.0,True,,81.13,False,False,20.2,24.7,70.8,1006.6,4.4,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,56.0,2.0,HARD,15.0,True,1,2.0,True,,80.09,False,False,20.2,24.7,71.0,1006.6,3.1,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,57.0,2.0,HARD,16.0,True,1,2.0,True,,81.032,False,False,20.2,24.5,71.1,1006.6,2.0,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,58.0,2.0,HARD,17.0,True,1,2.0,True,,80.76,False,False,20.2,24.5,71.3,1006.5,2.7,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,59.0,2.0,HARD,18.0,True,1,2.0,True,,80.577,False,False,20.2,24.4,71.2,1006.6,3.2,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,60.0,2.0,HARD,19.0,True,1,2.0,True,,79.506,False,False,20.2,24.4,71.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,61.0,2.0,HARD,20.0,True,1,2.0,True,,80.78,False,False,20.2,24.4,71.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,62.0,2.0,HARD,21.0,True,1,2.0,True,,80.886,False,False,20.1,24.4,71.9,1006.5,3.0,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,63.0,2.0,HARD,22.0,True,1,2.0,True,,80.723,False,False,20.1,24.2,72.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,64.0,2.0,HARD,23.0,True,1,2.0,True,,80.969,False,False,20.1,24.2,72.7,1006.6,3.0,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,65.0,2.0,HARD,24.0,True,1,2.0,True,,80.508,False,False,20.0,24.2,72.9,1006.5,3.4,False,2020,12,Portuguese Grand Prix
+BOT,Mercedes,66.0,2.0,HARD,25.0,True,1,2.0,True,,79.345,False,False,20.0,24.1,73.0,1006.6,3.3,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,1.0,1.0,SOFT,5.0,False,12,5.0,False,,98.693,False,False,20.5,25.3,66.9,1007.8,4.4,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,2.0,1.0,SOFT,6.0,False,1,5.0,True,,87.259,False,False,20.4,25.4,67.3,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,3.0,1.0,SOFT,7.0,False,1,5.0,True,,83.972,False,False,20.5,25.4,67.9,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,4.0,1.0,SOFT,8.0,False,1,5.0,True,,83.675,False,False,20.5,25.0,67.7,1007.7,5.0,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,5.0,1.0,SOFT,9.0,False,1,4.0,True,,81.965,False,False,20.5,25.4,67.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,6.0,1.0,SOFT,10.0,False,1,4.0,True,,82.98,False,False,20.5,25.4,67.6,1007.8,2.5,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,7.0,1.0,SOFT,11.0,False,1,4.0,True,,84.232,False,False,20.5,25.5,67.4,1007.8,3.7,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,8.0,1.0,SOFT,12.0,False,1,3.0,True,,81.891,False,False,20.6,25.6,66.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,9.0,1.0,SOFT,13.0,False,1,3.0,True,,82.145,False,False,20.6,25.7,66.9,1007.7,2.7,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,10.0,1.0,SOFT,14.0,False,1,3.0,True,,82.38,False,False,20.6,26.0,66.4,1007.6,2.0,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,11.0,1.0,SOFT,15.0,False,1,3.0,True,,82.957,False,False,20.8,26.6,66.6,1007.6,3.0,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,12.0,1.0,SOFT,16.0,False,1,3.0,True,,82.95,False,False,20.9,26.6,66.4,1007.6,2.3,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,13.0,1.0,SOFT,17.0,False,1,3.0,True,,82.853,False,False,21.0,27.0,66.2,1007.5,3.7,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,14.0,1.0,SOFT,18.0,False,1,3.0,True,,82.626,False,False,21.0,27.1,66.2,1007.4,4.3,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,15.0,1.0,SOFT,19.0,False,1,3.0,True,,82.559,False,False,21.0,27.2,65.8,1007.5,3.1,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,16.0,1.0,SOFT,20.0,False,1,3.0,True,,82.592,False,False,20.9,27.5,66.5,1007.5,3.8,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,17.0,1.0,SOFT,21.0,False,1,3.0,True,,82.565,False,False,21.0,27.5,66.6,1007.4,2.6,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,18.0,1.0,SOFT,22.0,False,1,3.0,True,,82.573,False,False,21.0,27.3,66.6,1007.4,2.5,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,19.0,1.0,SOFT,23.0,False,1,3.0,True,,82.479,False,False,20.8,26.8,66.0,1007.3,3.2,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,20.0,1.0,SOFT,24.0,False,1,3.0,True,,82.289,False,False,20.7,26.5,66.4,1007.3,4.6,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,21.0,1.0,SOFT,25.0,False,1,3.0,True,,82.772,False,False,20.5,26.1,67.1,1007.4,3.9,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,22.0,1.0,SOFT,26.0,False,1,3.0,True,,82.522,False,False,20.6,26.0,67.5,1007.3,2.6,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,23.0,1.0,SOFT,27.0,False,1,4.0,False,,85.538,True,False,20.6,26.0,68.0,1007.4,2.8,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,24.0,2.0,MEDIUM,1.0,True,1,6.0,False,,105.057,False,True,20.6,25.8,68.3,1007.3,4.4,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,25.0,2.0,MEDIUM,2.0,True,1,6.0,True,,81.87,False,False,20.5,25.8,68.1,1007.2,4.8,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,26.0,2.0,MEDIUM,3.0,True,1,5.0,True,,82.177,False,False,20.5,25.8,67.6,1007.2,5.8,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,27.0,2.0,MEDIUM,4.0,True,1,5.0,True,,82.09,False,False,20.5,25.6,67.8,1007.3,4.1,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,28.0,2.0,MEDIUM,5.0,True,1,5.0,True,,81.136,False,False,20.5,25.5,68.2,1007.4,4.7,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,29.0,2.0,MEDIUM,6.0,True,1,4.0,True,,81.532,False,False,20.5,25.4,68.4,1007.4,5.5,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,30.0,2.0,MEDIUM,7.0,True,1,4.0,True,,81.55,False,False,20.4,25.4,69.0,1007.1,6.0,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,31.0,2.0,MEDIUM,8.0,True,1,4.0,True,,81.442,False,False,20.4,25.6,66.9,1007.2,4.2,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,32.0,2.0,MEDIUM,9.0,True,1,4.0,True,,81.557,False,False,20.4,25.6,66.9,1007.2,4.2,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,33.0,2.0,MEDIUM,10.0,True,1,4.0,True,,81.085,False,False,20.4,25.7,67.5,1007.1,2.8,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,34.0,2.0,MEDIUM,11.0,True,1,4.0,True,,81.47,False,False,20.5,25.7,67.5,1007.1,3.9,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,35.0,2.0,MEDIUM,12.0,True,1,3.0,True,,81.131,False,False,20.6,25.8,67.5,1007.0,3.7,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,36.0,2.0,MEDIUM,13.0,True,1,3.0,True,,81.124,False,False,20.5,25.9,67.7,1007.1,3.1,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,37.0,2.0,MEDIUM,14.0,True,1,3.0,True,,81.646,False,False,20.6,26.1,67.4,1007.0,3.7,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,38.0,2.0,MEDIUM,15.0,True,1,3.0,True,,81.169,False,False,20.6,26.1,67.5,1007.0,2.5,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,39.0,2.0,MEDIUM,16.0,True,1,3.0,True,,81.384,False,False,20.6,26.1,67.5,1007.0,2.5,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,40.0,2.0,MEDIUM,17.0,True,1,3.0,True,,80.981,False,False,20.5,25.9,67.8,1006.9,4.3,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,41.0,2.0,MEDIUM,18.0,True,1,3.0,True,,81.572,False,False,20.5,25.8,68.3,1007.0,3.3,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,42.0,2.0,MEDIUM,19.0,True,1,3.0,True,,80.869,False,False,20.5,25.9,68.6,1007.0,4.2,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,43.0,2.0,MEDIUM,20.0,True,1,3.0,True,,80.871,False,False,20.4,25.7,69.2,1006.9,5.8,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,44.0,2.0,MEDIUM,21.0,True,1,3.0,True,,80.571,False,False,20.4,25.7,69.2,1006.9,5.8,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,45.0,2.0,MEDIUM,22.0,True,1,3.0,True,,80.895,False,False,20.3,25.3,69.6,1006.8,6.4,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,46.0,2.0,MEDIUM,23.0,True,1,3.0,True,,80.513,False,False,20.3,25.2,69.5,1007.0,4.9,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,47.0,2.0,MEDIUM,24.0,True,1,3.0,True,,80.571,False,False,20.2,25.1,70.0,1006.9,5.1,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,48.0,2.0,MEDIUM,25.0,True,1,3.0,True,,80.763,False,False,20.4,25.5,69.3,1006.9,4.7,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,49.0,2.0,MEDIUM,26.0,True,1,3.0,True,,80.913,False,False,20.4,25.5,69.3,1006.9,4.7,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,50.0,2.0,MEDIUM,27.0,True,1,3.0,True,,80.143,False,False,20.4,25.5,69.0,1006.8,4.0,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,51.0,2.0,MEDIUM,28.0,True,1,3.0,True,,81.041,False,False,20.5,25.7,68.8,1006.8,3.5,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,52.0,2.0,MEDIUM,29.0,True,1,3.0,True,,80.743,False,False,20.5,25.6,68.6,1006.7,4.3,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,53.0,2.0,MEDIUM,30.0,True,1,3.0,True,,80.744,False,False,20.4,25.2,69.1,1006.6,6.1,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,54.0,2.0,MEDIUM,31.0,True,1,3.0,True,,81.19,False,False,20.2,24.7,70.7,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,55.0,2.0,MEDIUM,32.0,True,1,3.0,True,,80.949,False,False,20.2,24.7,70.8,1006.6,4.4,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,56.0,2.0,MEDIUM,33.0,True,1,3.0,True,,80.388,False,False,20.2,24.7,71.0,1006.6,3.1,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,57.0,2.0,MEDIUM,34.0,True,1,3.0,True,,80.672,False,False,20.2,24.5,71.1,1006.6,2.0,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,58.0,2.0,MEDIUM,35.0,True,1,3.0,True,,80.551,False,False,20.2,24.5,71.3,1006.5,2.7,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,59.0,2.0,MEDIUM,36.0,True,1,3.0,True,,80.603,False,False,20.2,24.4,71.2,1006.6,3.2,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,60.0,2.0,MEDIUM,37.0,True,1,3.0,True,,80.192,False,False,20.2,24.4,71.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,61.0,2.0,MEDIUM,38.0,True,1,3.0,True,,80.415,False,False,20.2,24.4,71.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,62.0,2.0,MEDIUM,39.0,True,1,3.0,True,,79.854,False,False,20.1,24.4,71.9,1006.5,3.0,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,63.0,2.0,MEDIUM,40.0,True,1,3.0,True,,80.073,False,False,20.1,24.2,72.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,64.0,2.0,MEDIUM,41.0,True,1,3.0,True,,80.78,False,False,20.1,24.2,72.7,1006.6,3.0,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,65.0,2.0,MEDIUM,42.0,True,1,3.0,True,,80.148,False,False,20.0,24.2,72.9,1006.5,3.4,False,2020,12,Portuguese Grand Prix
+VER,Red Bull Racing,66.0,2.0,MEDIUM,43.0,True,1,3.0,True,,80.444,False,False,20.0,24.1,73.0,1006.6,3.3,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,1.0,1.0,MEDIUM,6.0,False,12,6.0,False,,98.712,False,False,20.5,25.3,66.9,1007.8,4.4,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,2.0,1.0,MEDIUM,7.0,False,1,8.0,True,,90.265,False,False,20.4,25.4,67.3,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,3.0,1.0,MEDIUM,8.0,False,1,8.0,True,,84.677,False,False,20.5,25.4,67.9,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,4.0,1.0,MEDIUM,9.0,False,1,8.0,True,,83.6,False,False,20.5,25.0,67.7,1007.7,5.0,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,5.0,1.0,MEDIUM,10.0,False,1,8.0,True,,83.5,False,False,20.5,25.4,67.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,6.0,1.0,MEDIUM,11.0,False,1,7.0,True,,83.036,False,False,20.5,25.4,67.6,1007.8,2.5,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,7.0,1.0,MEDIUM,12.0,False,1,7.0,True,,83.474,False,False,20.5,25.5,67.4,1007.8,3.7,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,8.0,1.0,MEDIUM,13.0,False,1,6.0,True,,82.929,False,False,20.6,25.6,66.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,9.0,1.0,MEDIUM,14.0,False,1,5.0,True,,82.532,False,False,20.6,25.7,66.9,1007.7,2.7,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,10.0,1.0,MEDIUM,15.0,False,1,5.0,True,,82.671,False,False,20.7,26.5,66.7,1007.6,2.5,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,11.0,1.0,MEDIUM,16.0,False,1,5.0,True,,83.132,False,False,20.8,26.6,66.6,1007.6,3.0,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,12.0,1.0,MEDIUM,17.0,False,1,4.0,True,,81.943,False,False,20.9,26.6,66.4,1007.6,2.3,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,13.0,1.0,MEDIUM,18.0,False,1,4.0,True,,82.59,False,False,21.0,27.0,66.2,1007.5,3.7,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,14.0,1.0,MEDIUM,19.0,False,1,4.0,True,,82.501,False,False,21.0,27.1,66.2,1007.4,4.3,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,15.0,1.0,MEDIUM,20.0,False,1,4.0,True,,82.456,False,False,21.0,27.2,65.8,1007.5,3.1,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,16.0,1.0,MEDIUM,21.0,False,1,4.0,True,,82.237,False,False,20.9,27.5,66.5,1007.5,3.8,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,17.0,1.0,MEDIUM,22.0,False,1,4.0,True,,81.988,False,False,21.0,27.5,66.6,1007.4,2.6,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,18.0,1.0,MEDIUM,23.0,False,1,4.0,True,,82.754,False,False,21.0,27.3,66.6,1007.4,2.5,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,19.0,1.0,MEDIUM,24.0,False,1,4.0,True,,81.953,False,False,20.8,26.8,66.0,1007.3,3.2,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,20.0,1.0,MEDIUM,25.0,False,1,4.0,True,,82.073,False,False,20.7,26.5,66.4,1007.3,4.6,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,21.0,1.0,MEDIUM,26.0,False,1,4.0,True,,82.637,False,False,20.5,26.1,67.1,1007.4,3.9,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,22.0,1.0,MEDIUM,27.0,False,1,4.0,True,,82.28,False,False,20.6,26.0,67.5,1007.3,2.6,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,23.0,1.0,MEDIUM,28.0,False,1,3.0,True,,81.774,False,False,20.6,26.0,68.0,1007.4,2.8,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,24.0,1.0,MEDIUM,29.0,False,1,3.0,True,,81.953,False,False,20.6,25.8,68.3,1007.3,4.4,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,25.0,1.0,MEDIUM,30.0,False,1,3.0,True,,82.175,False,False,20.5,25.8,68.1,1007.2,4.8,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,26.0,1.0,MEDIUM,31.0,False,1,3.0,True,,81.823,False,False,20.5,25.8,68.1,1007.2,4.8,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,27.0,1.0,MEDIUM,32.0,False,1,3.0,True,,82.608,False,False,20.5,25.6,67.8,1007.3,4.1,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,28.0,1.0,MEDIUM,33.0,False,1,3.0,True,,82.008,False,False,20.4,25.6,68.1,1007.3,3.9,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,29.0,1.0,MEDIUM,34.0,False,1,3.0,True,,82.468,False,False,20.5,25.4,68.4,1007.4,5.5,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,30.0,1.0,MEDIUM,35.0,False,1,3.0,True,,81.565,False,False,20.4,25.4,69.0,1007.1,6.0,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,31.0,1.0,MEDIUM,36.0,False,1,3.0,True,,81.973,False,False,20.3,25.3,68.1,1007.1,5.4,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,32.0,1.0,MEDIUM,37.0,False,1,3.0,True,,82.075,False,False,20.4,25.6,66.9,1007.2,4.2,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,33.0,1.0,MEDIUM,38.0,False,1,3.0,True,,82.224,False,False,20.4,25.7,67.5,1007.1,2.8,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,34.0,1.0,MEDIUM,39.0,False,1,3.0,False,,85.161,True,False,20.5,25.7,67.5,1007.1,3.1,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,35.0,2.0,HARD,1.0,True,1,4.0,False,,106.13,False,True,20.6,25.8,67.5,1007.0,3.7,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,36.0,2.0,HARD,2.0,True,1,4.0,True,,82.302,False,False,20.5,26.0,67.8,1007.0,3.5,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,37.0,2.0,HARD,3.0,True,1,4.0,True,,81.596,False,False,20.6,26.1,67.4,1007.0,3.7,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,38.0,2.0,HARD,4.0,True,1,4.0,True,,81.417,False,False,20.6,26.1,67.5,1007.0,2.5,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,39.0,2.0,HARD,5.0,True,1,4.0,True,,81.61,False,False,20.5,25.9,67.8,1006.9,4.3,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,40.0,2.0,HARD,6.0,True,1,4.0,True,,81.146,False,False,20.5,25.9,67.8,1006.9,4.3,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,41.0,2.0,HARD,7.0,True,1,4.0,True,,81.311,False,False,20.5,25.8,68.3,1007.0,3.3,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,42.0,2.0,HARD,8.0,True,1,4.0,True,,81.3,False,False,20.5,25.9,68.6,1007.0,4.2,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,43.0,2.0,HARD,9.0,True,1,4.0,True,,80.982,False,False,20.4,25.7,69.2,1006.9,5.8,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,44.0,2.0,HARD,10.0,True,1,4.0,True,,81.565,False,False,20.4,25.7,69.2,1006.9,5.8,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,45.0,2.0,HARD,11.0,True,1,4.0,True,,81.799,False,False,20.3,25.3,69.6,1006.8,6.4,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,46.0,2.0,HARD,12.0,True,1,4.0,True,,81.121,False,False,20.3,25.2,69.5,1007.0,4.9,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,47.0,2.0,HARD,13.0,True,1,4.0,True,,80.922,False,False,20.3,25.2,69.8,1006.7,5.2,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,48.0,2.0,HARD,14.0,True,1,4.0,True,,81.219,False,False,20.4,25.5,69.3,1006.9,4.7,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,49.0,2.0,HARD,15.0,True,1,4.0,True,,81.099,False,False,20.4,25.5,69.3,1006.9,4.7,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,50.0,2.0,HARD,16.0,True,1,4.0,True,,81.439,False,False,20.5,25.7,68.8,1006.7,4.4,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,51.0,2.0,HARD,17.0,True,1,4.0,True,,81.76,False,False,20.5,25.7,68.8,1006.8,3.5,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,52.0,2.0,HARD,18.0,True,1,4.0,True,,81.238,False,False,20.5,25.6,68.6,1006.7,4.3,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,53.0,2.0,HARD,19.0,True,1,4.0,True,,81.074,False,False,20.2,24.7,70.7,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,54.0,2.0,HARD,20.0,True,1,4.0,True,,81.57,False,False,20.2,24.7,70.7,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,55.0,2.0,HARD,21.0,True,1,4.0,True,,81.367,False,False,20.2,24.7,70.8,1006.6,4.4,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,56.0,2.0,HARD,22.0,True,1,4.0,True,,81.815,False,False,20.2,24.7,70.9,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,57.0,2.0,HARD,23.0,True,1,4.0,True,,81.511,False,False,20.2,24.5,71.1,1006.6,2.0,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,58.0,2.0,HARD,24.0,True,1,4.0,True,,81.921,False,False,20.2,24.5,71.3,1006.5,2.7,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,59.0,2.0,HARD,25.0,True,1,4.0,True,,81.632,False,False,20.2,24.4,71.2,1006.6,3.2,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,60.0,2.0,HARD,26.0,True,1,4.0,True,,81.625,False,False,20.2,24.4,71.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,61.0,2.0,HARD,27.0,True,1,4.0,True,,81.866,False,False,20.1,24.4,71.9,1006.5,3.0,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,62.0,2.0,HARD,28.0,True,1,4.0,True,,82.463,False,False,20.1,24.3,72.3,1006.6,2.7,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,63.0,2.0,HARD,29.0,True,1,4.0,True,,81.015,False,False,20.1,24.2,72.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,64.0,2.0,HARD,30.0,True,1,4.0,True,,80.824,False,False,20.0,24.2,72.9,1006.5,3.4,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,65.0,2.0,HARD,31.0,True,1,4.0,True,,81.346,False,False,20.0,24.2,72.9,1006.5,3.4,False,2020,12,Portuguese Grand Prix
+LEC,Ferrari,66.0,2.0,HARD,32.0,True,1,4.0,True,,80.408,False,False,20.0,24.1,73.0,1006.6,3.3,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,1.0,1.0,SOFT,5.0,False,12,10.0,False,,100.283,False,False,20.5,25.3,66.9,1007.8,4.4,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,2.0,1.0,SOFT,6.0,False,1,9.0,True,,89.264,False,False,20.4,25.4,67.3,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,3.0,1.0,SOFT,7.0,False,1,9.0,True,,85.417,False,False,20.5,25.4,67.9,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,4.0,1.0,SOFT,8.0,False,1,9.0,True,,84.341,False,False,20.5,25.0,67.7,1007.7,5.0,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,5.0,1.0,SOFT,9.0,False,1,9.0,True,,83.825,False,False,20.5,25.4,67.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,6.0,1.0,SOFT,10.0,False,1,9.0,True,,83.629,False,False,20.5,25.4,67.6,1007.8,2.5,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,7.0,1.0,SOFT,11.0,False,1,9.0,True,,83.212,False,False,20.5,25.5,67.4,1007.8,3.7,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,8.0,1.0,SOFT,12.0,False,1,9.0,True,,83.645,False,False,20.6,25.6,66.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,9.0,1.0,SOFT,13.0,False,1,9.0,True,,84.387,False,False,20.6,25.7,66.9,1007.7,2.7,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,10.0,1.0,SOFT,14.0,False,1,8.0,True,,82.74,False,False,20.7,26.5,66.7,1007.6,2.5,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,11.0,1.0,SOFT,15.0,False,1,7.0,True,,82.551,False,False,20.8,26.6,66.6,1007.6,3.0,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,12.0,1.0,SOFT,16.0,False,1,7.0,True,,82.963,False,False,20.9,26.6,66.4,1007.6,2.3,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,13.0,1.0,SOFT,17.0,False,1,6.0,True,,82.667,False,False,21.0,27.0,66.2,1007.5,3.7,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,14.0,1.0,SOFT,18.0,False,1,6.0,True,,83.063,False,False,21.0,27.1,66.2,1007.4,4.3,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,15.0,1.0,SOFT,19.0,False,1,6.0,True,,83.016,False,False,21.0,27.2,65.8,1007.5,3.1,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,16.0,1.0,SOFT,20.0,False,1,6.0,True,,83.212,False,False,20.9,27.5,66.5,1007.5,3.8,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,17.0,1.0,SOFT,21.0,False,1,6.0,True,,83.428,False,False,21.0,27.5,66.6,1007.4,2.6,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,18.0,1.0,SOFT,22.0,False,1,6.0,True,,83.074,False,False,21.0,27.1,66.0,1007.4,3.5,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,19.0,1.0,SOFT,23.0,False,1,6.0,True,,82.82,False,False,20.8,26.8,66.0,1007.3,3.2,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,20.0,1.0,SOFT,24.0,False,1,5.0,True,,82.973,False,False,20.7,26.5,66.4,1007.3,4.6,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,21.0,1.0,SOFT,25.0,False,1,5.0,True,,83.413,False,False,20.5,26.1,67.1,1007.4,3.9,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,22.0,1.0,SOFT,26.0,False,1,5.0,True,,83.044,False,False,20.6,26.0,67.5,1007.3,2.6,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,23.0,1.0,SOFT,27.0,False,1,5.0,True,,82.918,False,False,20.7,25.8,67.8,1007.3,3.0,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,24.0,1.0,SOFT,28.0,False,1,4.0,True,,82.739,False,False,20.6,25.8,68.3,1007.3,4.4,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,25.0,1.0,SOFT,29.0,False,1,4.0,True,,82.831,False,False,20.5,25.8,68.1,1007.2,4.8,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,26.0,1.0,SOFT,30.0,False,1,4.0,True,,82.873,False,False,20.5,25.8,67.6,1007.2,5.8,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,27.0,1.0,SOFT,31.0,False,1,4.0,True,,83.641,False,False,20.5,25.6,67.8,1007.3,4.1,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,28.0,1.0,SOFT,32.0,False,1,4.0,False,,86.273,True,False,20.4,25.6,68.1,1007.3,3.9,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,29.0,2.0,MEDIUM,1.0,True,1,8.0,False,,107.165,False,True,20.5,25.4,68.4,1007.4,5.5,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,30.0,2.0,MEDIUM,2.0,True,1,9.0,True,,83.621,False,False,20.3,25.3,68.1,1007.1,5.4,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,31.0,2.0,MEDIUM,3.0,True,1,9.0,True,,82.28,False,False,20.4,25.6,66.9,1007.2,4.2,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,32.0,2.0,MEDIUM,4.0,True,1,9.0,True,,82.512,False,False,20.4,25.6,66.9,1007.2,4.2,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,33.0,2.0,MEDIUM,5.0,True,1,9.0,True,,82.912,False,False,20.5,25.7,67.5,1007.1,3.1,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,34.0,2.0,MEDIUM,6.0,True,1,9.0,True,,82.403,False,False,20.5,25.7,67.5,1007.1,3.9,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,35.0,2.0,MEDIUM,7.0,True,1,9.0,True,,83.877,False,False,20.5,25.9,67.7,1007.1,3.1,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,36.0,2.0,MEDIUM,8.0,True,1,9.0,True,,82.717,False,False,20.5,26.0,67.8,1007.0,3.5,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,37.0,2.0,MEDIUM,9.0,True,1,8.0,True,,82.582,False,False,20.6,26.1,67.4,1007.0,3.7,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,38.0,2.0,MEDIUM,10.0,True,1,8.0,True,,82.371,False,False,20.6,26.1,67.5,1007.0,2.5,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,39.0,2.0,MEDIUM,11.0,True,1,8.0,True,,82.305,False,False,20.5,25.9,67.8,1006.9,4.3,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,40.0,2.0,MEDIUM,12.0,True,1,8.0,True,,81.857,False,False,20.5,25.8,68.3,1007.0,3.3,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,41.0,2.0,MEDIUM,13.0,True,1,8.0,True,,82.148,False,False,20.5,25.9,68.8,1007.1,5.1,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,42.0,2.0,MEDIUM,14.0,True,1,8.0,True,,81.807,False,False,20.5,25.9,68.6,1007.0,4.2,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,43.0,2.0,MEDIUM,15.0,True,1,8.0,True,,82.268,False,False,20.4,25.7,69.2,1006.9,5.8,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,44.0,2.0,MEDIUM,16.0,True,1,8.0,True,,82.004,False,False,20.3,25.3,69.6,1006.8,6.4,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,45.0,2.0,MEDIUM,17.0,True,1,7.0,True,,82.182,False,False,20.3,25.3,69.6,1006.8,6.4,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,46.0,2.0,MEDIUM,18.0,True,1,7.0,True,,81.713,False,False,20.2,25.1,70.0,1006.9,5.1,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,47.0,2.0,MEDIUM,19.0,True,1,7.0,True,,81.914,False,False,20.3,25.2,69.8,1006.7,5.2,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,48.0,2.0,MEDIUM,20.0,True,1,7.0,True,,81.252,False,False,20.4,25.5,69.3,1006.9,4.7,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,49.0,2.0,MEDIUM,21.0,True,1,7.0,True,,81.316,False,False,20.4,25.5,69.0,1006.8,4.0,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,50.0,2.0,MEDIUM,22.0,True,1,7.0,True,,81.713,False,False,20.5,25.7,68.8,1006.7,4.4,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,51.0,2.0,MEDIUM,23.0,True,1,7.0,True,,81.545,False,False,20.5,25.6,68.6,1006.7,4.3,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,52.0,2.0,MEDIUM,24.0,True,1,7.0,True,,81.633,False,False,20.4,25.2,69.1,1006.6,6.1,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,53.0,2.0,MEDIUM,25.0,True,1,7.0,True,,81.218,False,False,20.2,24.7,70.7,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,54.0,2.0,MEDIUM,26.0,True,1,6.0,True,,81.427,False,False,20.2,24.7,70.8,1006.6,4.4,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,55.0,2.0,MEDIUM,27.0,True,1,6.0,True,,84.265,False,False,20.2,24.7,71.0,1006.6,3.1,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,56.0,2.0,MEDIUM,28.0,True,1,6.0,True,,81.03,False,False,20.2,24.7,70.9,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,57.0,2.0,MEDIUM,29.0,True,1,6.0,True,,81.091,False,False,20.2,24.5,71.3,1006.5,2.7,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,58.0,2.0,MEDIUM,30.0,True,1,6.0,True,,81.122,False,False,20.2,24.4,71.2,1006.6,3.2,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,59.0,2.0,MEDIUM,31.0,True,1,6.0,True,,81.014,False,False,20.2,24.4,71.2,1006.6,3.2,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,60.0,2.0,MEDIUM,32.0,True,1,6.0,True,,80.978,False,False,20.2,24.4,71.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,61.0,2.0,MEDIUM,33.0,True,1,6.0,True,,80.796,False,False,20.1,24.4,71.9,1006.5,3.0,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,62.0,2.0,MEDIUM,34.0,True,1,6.0,True,,80.819,False,False,20.1,24.3,72.3,1006.6,2.7,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,63.0,2.0,MEDIUM,35.0,True,1,6.0,True,,81.949,False,False,20.1,24.2,72.7,1006.6,3.0,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,64.0,2.0,MEDIUM,36.0,True,1,5.0,True,,81.265,False,False,20.0,24.2,72.9,1006.5,3.4,False,2020,12,Portuguese Grand Prix
+GAS,AlphaTauri,65.0,2.0,MEDIUM,37.0,True,1,5.0,True,,80.551,False,False,20.0,24.1,73.0,1006.6,3.3,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,1.0,1.0,SOFT,6.0,False,12,2.0,False,,97.026,False,False,20.5,25.3,66.9,1007.8,4.4,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,2.0,1.0,SOFT,7.0,False,1,1.0,True,,85.117,False,False,20.4,25.4,67.3,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,3.0,1.0,SOFT,8.0,False,1,1.0,True,,83.466,False,False,20.5,25.4,67.9,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,4.0,1.0,SOFT,9.0,False,1,1.0,True,,83.676,False,False,20.5,25.0,67.7,1007.7,5.0,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,5.0,1.0,SOFT,10.0,False,1,1.0,True,,83.757,False,False,20.5,25.1,67.7,1007.7,3.0,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,6.0,1.0,SOFT,11.0,False,1,2.0,True,,84.819,False,False,20.5,25.4,67.6,1007.8,2.5,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,7.0,1.0,SOFT,12.0,False,1,3.0,True,,84.532,False,False,20.5,25.5,67.4,1007.8,3.7,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,8.0,1.0,SOFT,13.0,False,1,4.0,True,,84.554,False,False,20.6,25.6,66.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,9.0,1.0,SOFT,14.0,False,1,4.0,True,,83.816,False,False,20.6,25.7,66.9,1007.7,2.7,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,10.0,1.0,SOFT,15.0,False,1,4.0,True,,83.987,False,False,20.6,26.0,66.4,1007.6,2.0,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,11.0,1.0,SOFT,16.0,False,1,4.0,True,,83.571,False,False,20.8,26.6,66.6,1007.6,3.0,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,12.0,1.0,SOFT,17.0,False,1,5.0,True,,84.894,False,False,20.9,26.6,66.4,1007.6,2.3,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,13.0,1.0,SOFT,18.0,False,1,5.0,True,,83.879,False,False,21.0,27.0,66.2,1007.5,3.7,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,14.0,1.0,SOFT,19.0,False,1,5.0,True,,83.567,False,False,21.0,27.1,66.2,1007.4,4.3,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,15.0,1.0,SOFT,20.0,False,1,5.0,True,,83.552,False,False,21.0,27.2,65.8,1007.5,3.1,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,16.0,1.0,SOFT,21.0,False,1,5.0,True,,83.481,False,False,20.9,27.5,66.5,1007.5,3.8,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,17.0,1.0,SOFT,22.0,False,1,5.0,True,,83.152,False,False,21.0,27.5,66.6,1007.4,2.6,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,18.0,1.0,SOFT,23.0,False,1,5.0,True,,83.254,False,False,21.0,27.1,66.0,1007.4,3.5,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,19.0,1.0,SOFT,24.0,False,1,5.0,True,,82.97,False,False,20.8,26.8,66.0,1007.3,3.2,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,20.0,1.0,SOFT,25.0,False,1,6.0,True,,84.982,False,False,20.7,26.5,66.4,1007.3,4.6,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,21.0,1.0,SOFT,26.0,False,1,6.0,True,,84.205,False,False,20.5,26.1,67.1,1007.4,3.9,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,22.0,1.0,SOFT,27.0,False,1,6.0,True,,83.653,False,False,20.6,26.0,67.5,1007.3,2.6,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,23.0,1.0,SOFT,28.0,False,1,6.0,True,,83.216,False,False,20.7,25.8,67.8,1007.3,3.0,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,24.0,1.0,SOFT,29.0,False,1,5.0,True,,83.313,False,False,20.6,25.8,68.3,1007.3,4.4,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,25.0,1.0,SOFT,30.0,False,1,5.0,True,,83.53,False,False,20.5,25.8,68.1,1007.2,4.8,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,26.0,1.0,SOFT,31.0,False,1,6.0,False,,88.184,True,False,20.5,25.8,67.6,1007.2,5.8,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,27.0,2.0,MEDIUM,1.0,True,1,14.0,False,,105.813,False,True,20.5,25.6,67.8,1007.3,4.1,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,28.0,2.0,MEDIUM,2.0,True,1,13.0,True,,81.944,False,False,20.5,25.5,68.2,1007.4,4.7,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,29.0,2.0,MEDIUM,3.0,True,1,12.0,True,,82.819,False,False,20.5,25.4,68.4,1007.4,5.5,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,30.0,2.0,MEDIUM,4.0,True,1,11.0,True,,81.854,False,False,20.3,25.3,68.1,1007.1,5.4,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,31.0,2.0,MEDIUM,5.0,True,1,11.0,True,,82.291,False,False,20.4,25.6,66.9,1007.2,4.2,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,32.0,2.0,MEDIUM,6.0,True,1,11.0,True,,83.907,False,False,20.4,25.7,67.5,1007.1,2.8,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,33.0,2.0,MEDIUM,7.0,True,1,10.0,True,,81.715,False,False,20.5,25.7,67.5,1007.1,3.1,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,34.0,2.0,MEDIUM,8.0,True,1,10.0,True,,83.621,False,False,20.5,25.7,67.5,1007.1,3.9,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,35.0,2.0,MEDIUM,9.0,True,1,10.0,True,,82.654,False,False,20.5,25.9,67.7,1007.1,3.1,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,36.0,2.0,MEDIUM,10.0,True,1,10.0,True,,82.292,False,False,20.5,26.0,67.8,1007.0,3.5,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,37.0,2.0,MEDIUM,11.0,True,1,9.0,True,,82.39,False,False,20.6,26.1,67.4,1007.0,3.7,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,38.0,2.0,MEDIUM,12.0,True,1,9.0,True,,81.99,False,False,20.6,26.1,67.5,1007.0,2.5,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,39.0,2.0,MEDIUM,13.0,True,1,9.0,True,,82.144,False,False,20.5,25.9,67.8,1006.9,4.3,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,40.0,2.0,MEDIUM,14.0,True,1,9.0,True,,83.91,False,False,20.5,25.8,68.3,1007.0,3.3,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,41.0,2.0,MEDIUM,15.0,True,1,9.0,True,,82.002,False,False,20.5,25.9,68.8,1007.1,5.1,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,42.0,2.0,MEDIUM,16.0,True,1,9.0,True,,82.019,False,False,20.5,25.9,68.6,1007.0,4.2,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,43.0,2.0,MEDIUM,17.0,True,1,9.0,True,,81.776,False,False,20.4,25.7,69.2,1006.9,5.8,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,44.0,2.0,MEDIUM,18.0,True,1,9.0,True,,81.807,False,False,20.3,25.3,69.6,1006.8,6.4,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,45.0,2.0,MEDIUM,19.0,True,1,9.0,True,,81.873,False,False,20.3,25.3,69.6,1006.8,6.4,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,46.0,2.0,MEDIUM,20.0,True,1,9.0,True,,81.925,False,False,20.2,25.1,70.0,1006.9,5.1,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,47.0,2.0,MEDIUM,21.0,True,1,8.0,True,,80.981,False,False,20.3,25.2,69.8,1006.7,5.2,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,48.0,2.0,MEDIUM,22.0,True,1,8.0,True,,81.39,False,False,20.4,25.5,69.3,1006.9,4.7,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,49.0,2.0,MEDIUM,23.0,True,1,8.0,True,,81.685,False,False,20.4,25.5,69.0,1006.8,4.0,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,50.0,2.0,MEDIUM,24.0,True,1,8.0,True,,82.126,False,False,20.5,25.7,68.8,1006.7,4.4,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,51.0,2.0,MEDIUM,25.0,True,1,8.0,True,,81.645,False,False,20.5,25.6,68.6,1006.7,4.3,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,52.0,2.0,MEDIUM,26.0,True,1,8.0,True,,81.461,False,False,20.4,25.2,69.1,1006.6,6.1,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,53.0,2.0,MEDIUM,27.0,True,1,8.0,True,,81.536,False,False,20.2,24.7,70.7,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,54.0,2.0,MEDIUM,28.0,True,1,7.0,True,,83.182,False,False,20.2,24.7,70.8,1006.6,4.4,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,55.0,2.0,MEDIUM,29.0,True,1,7.0,True,,81.109,False,False,20.2,24.7,71.0,1006.6,3.1,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,56.0,2.0,MEDIUM,30.0,True,1,7.0,True,,81.8,False,False,20.2,24.7,70.9,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,57.0,2.0,MEDIUM,31.0,True,1,7.0,True,,81.346,False,False,20.2,24.5,71.3,1006.5,2.7,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,58.0,2.0,MEDIUM,32.0,True,1,7.0,True,,80.91,False,False,20.2,24.4,71.2,1006.6,3.2,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,59.0,2.0,MEDIUM,33.0,True,1,7.0,True,,80.843,False,False,20.2,24.4,71.2,1006.6,3.2,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,60.0,2.0,MEDIUM,34.0,True,1,7.0,True,,80.836,False,False,20.2,24.4,71.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,61.0,2.0,MEDIUM,35.0,True,1,7.0,True,,80.62,False,False,20.1,24.4,71.9,1006.5,3.0,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,62.0,2.0,MEDIUM,36.0,True,1,7.0,True,,81.061,False,False,20.1,24.3,72.3,1006.6,2.7,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,63.0,2.0,MEDIUM,37.0,True,1,7.0,True,,81.517,False,False,20.1,24.2,72.7,1006.6,3.0,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,64.0,2.0,MEDIUM,38.0,True,1,7.0,True,,82.065,False,False,20.0,24.2,72.9,1006.5,3.4,False,2020,12,Portuguese Grand Prix
+SAI,McLaren,65.0,2.0,MEDIUM,39.0,True,1,6.0,True,,80.268,False,False,20.0,24.1,73.0,1006.6,3.3,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,1.0,1.0,SOFT,5.0,False,12,20.0,False,,107.446,True,False,20.5,25.3,66.9,1007.8,4.4,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,2.0,2.0,MEDIUM,1.0,True,1,20.0,False,,105.889,False,True,20.4,25.4,67.3,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,3.0,2.0,MEDIUM,2.0,True,1,20.0,True,,83.995,False,False,20.5,25.4,67.9,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,4.0,2.0,MEDIUM,3.0,True,1,20.0,True,,83.058,False,False,20.5,25.1,67.7,1007.7,3.0,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,5.0,2.0,MEDIUM,4.0,True,1,20.0,True,,82.952,False,False,20.5,25.4,67.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,6.0,2.0,MEDIUM,5.0,True,1,20.0,True,,82.692,False,False,20.5,25.4,67.6,1007.8,2.5,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,7.0,2.0,MEDIUM,6.0,True,1,20.0,True,,82.819,False,False,20.5,25.5,66.8,1007.8,4.0,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,8.0,2.0,MEDIUM,7.0,True,1,20.0,True,,82.709,False,False,20.6,25.6,66.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,9.0,2.0,MEDIUM,8.0,True,1,20.0,True,,83.083,False,False,20.6,25.7,66.9,1007.7,2.7,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,10.0,2.0,MEDIUM,9.0,True,1,20.0,True,,82.619,False,False,20.7,26.5,66.7,1007.6,2.5,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,11.0,2.0,MEDIUM,10.0,True,1,20.0,True,,82.723,False,False,20.8,26.6,66.6,1007.6,3.0,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,12.0,2.0,MEDIUM,11.0,True,1,19.0,True,,83.137,False,False,21.0,26.7,66.0,1007.5,2.7,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,13.0,2.0,MEDIUM,12.0,True,1,18.0,True,,83.369,False,False,21.0,27.0,66.2,1007.5,3.7,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,14.0,2.0,MEDIUM,13.0,True,1,18.0,True,,83.357,False,False,21.0,27.1,66.2,1007.4,4.3,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,15.0,2.0,MEDIUM,14.0,True,1,16.0,True,,82.669,False,False,21.0,27.4,65.9,1007.4,2.9,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,16.0,2.0,MEDIUM,15.0,True,1,15.0,True,,83.042,False,False,20.9,27.5,66.5,1007.5,3.8,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,17.0,2.0,MEDIUM,16.0,True,1,15.0,True,,83.32,False,False,21.0,27.3,66.6,1007.4,2.5,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,18.0,2.0,MEDIUM,17.0,True,1,14.0,True,,83.879,False,False,21.0,27.1,66.0,1007.4,3.5,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,19.0,2.0,MEDIUM,18.0,True,1,13.0,True,,83.777,False,False,20.8,26.8,66.0,1007.3,3.2,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,20.0,2.0,MEDIUM,19.0,True,1,12.0,True,,83.731,False,False,20.6,26.4,66.0,1007.3,6.4,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,21.0,2.0,MEDIUM,20.0,True,1,11.0,True,,83.162,False,False,20.5,26.1,67.1,1007.4,3.9,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,22.0,2.0,MEDIUM,21.0,True,1,11.0,True,,82.979,False,False,20.6,26.0,68.0,1007.4,2.8,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,23.0,2.0,MEDIUM,22.0,True,1,10.0,True,,81.908,False,False,20.7,25.8,67.8,1007.3,3.0,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,24.0,2.0,MEDIUM,23.0,True,1,10.0,True,,82.377,False,False,20.6,25.8,68.3,1007.3,4.4,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,25.0,2.0,MEDIUM,24.0,True,1,9.0,True,,81.376,False,False,20.5,25.8,68.1,1007.2,4.8,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,26.0,2.0,MEDIUM,25.0,True,1,9.0,True,,82.29,False,False,20.5,25.8,67.6,1007.2,5.8,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,27.0,2.0,MEDIUM,26.0,True,1,7.0,True,,82.194,False,False,20.5,25.6,67.8,1007.3,4.1,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,28.0,2.0,MEDIUM,27.0,True,1,7.0,True,,81.6,False,False,20.5,25.5,68.2,1007.4,4.7,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,29.0,2.0,MEDIUM,28.0,True,1,6.0,True,,81.506,False,False,20.5,25.4,68.4,1007.4,5.5,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,30.0,2.0,MEDIUM,29.0,True,1,6.0,True,,81.37,False,False,20.4,25.4,69.0,1007.1,6.0,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,31.0,2.0,MEDIUM,30.0,True,1,6.0,True,,81.985,False,False,20.4,25.6,66.9,1007.2,4.2,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,32.0,2.0,MEDIUM,31.0,True,1,6.0,True,,81.82,False,False,20.4,25.6,66.9,1007.2,4.2,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,33.0,2.0,MEDIUM,32.0,True,1,6.0,True,,81.431,False,False,20.5,25.7,67.5,1007.1,3.1,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,34.0,2.0,MEDIUM,33.0,True,1,5.0,True,,83.269,False,False,20.5,25.7,67.5,1007.1,3.9,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,35.0,2.0,MEDIUM,34.0,True,1,5.0,True,,81.792,False,False,20.6,25.8,67.5,1007.0,3.7,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,36.0,2.0,MEDIUM,35.0,True,1,5.0,True,,81.867,False,False,20.5,26.0,67.8,1007.0,3.5,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,37.0,2.0,MEDIUM,36.0,True,1,5.0,True,,81.849,False,False,20.6,26.1,67.4,1007.0,3.7,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,38.0,2.0,MEDIUM,37.0,True,1,5.0,True,,81.68,False,False,20.6,26.1,67.5,1007.0,2.5,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,39.0,2.0,MEDIUM,38.0,True,1,5.0,True,,81.54,False,False,20.5,25.9,67.8,1006.9,4.3,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,40.0,2.0,MEDIUM,39.0,True,1,5.0,True,,81.675,False,False,20.5,25.9,67.8,1006.9,4.3,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,41.0,2.0,MEDIUM,40.0,True,1,5.0,True,,81.753,False,False,20.5,25.8,68.3,1007.0,3.3,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,42.0,2.0,MEDIUM,41.0,True,1,5.0,True,,81.509,False,False,20.5,25.9,68.6,1007.0,4.2,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,43.0,2.0,MEDIUM,42.0,True,1,5.0,True,,81.496,False,False,20.4,25.7,69.2,1006.9,5.8,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,44.0,2.0,MEDIUM,43.0,True,1,5.0,True,,81.725,False,False,20.3,25.3,69.6,1006.8,6.4,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,45.0,2.0,MEDIUM,44.0,True,1,5.0,False,,85.536,True,False,20.3,25.3,69.6,1006.8,6.4,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,46.0,3.0,SOFT,4.0,False,1,6.0,False,,103.819,False,True,20.3,25.2,69.5,1007.0,4.9,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,47.0,3.0,SOFT,5.0,False,1,6.0,True,,81.09,False,False,20.3,25.2,69.8,1006.7,5.2,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,48.0,3.0,SOFT,6.0,False,1,6.0,True,,80.861,False,False,20.4,25.5,69.3,1006.9,4.7,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,49.0,3.0,SOFT,7.0,False,1,6.0,True,,80.802,False,False,20.4,25.5,69.0,1006.8,4.0,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,50.0,3.0,SOFT,8.0,False,1,6.0,True,,81.28,False,False,20.5,25.7,68.8,1006.7,4.4,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,51.0,3.0,SOFT,9.0,False,1,6.0,True,,81.31,False,False,20.5,25.7,68.8,1006.8,3.5,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,52.0,3.0,SOFT,10.0,False,1,6.0,True,,81.174,False,False,20.4,25.2,69.1,1006.6,6.1,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,53.0,3.0,SOFT,11.0,False,1,6.0,True,,81.264,False,False,20.2,24.7,70.7,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,54.0,3.0,SOFT,12.0,False,1,5.0,True,,81.304,False,False,20.2,24.7,70.8,1006.6,4.4,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,55.0,3.0,SOFT,13.0,False,1,5.0,True,,81.194,False,False,20.2,24.7,71.0,1006.6,3.1,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,56.0,3.0,SOFT,14.0,False,1,5.0,True,,81.35,False,False,20.2,24.7,70.9,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,57.0,3.0,SOFT,15.0,False,1,5.0,True,,82.454,False,False,20.2,24.5,71.3,1006.5,2.7,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,58.0,3.0,SOFT,16.0,False,1,5.0,True,,83.785,False,False,20.2,24.4,71.2,1006.6,3.2,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,59.0,3.0,SOFT,17.0,False,1,5.0,True,,81.877,False,False,20.2,24.4,71.2,1006.6,3.2,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,60.0,3.0,SOFT,18.0,False,1,5.0,True,,81.486,False,False,20.2,24.4,71.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,61.0,3.0,SOFT,19.0,False,1,5.0,True,,81.164,False,False,20.1,24.4,71.9,1006.5,3.0,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,62.0,3.0,SOFT,20.0,False,1,5.0,True,,81.427,False,False,20.1,24.3,72.3,1006.6,2.7,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,63.0,3.0,SOFT,21.0,False,1,5.0,True,,81.925,False,False,20.1,24.2,72.7,1006.6,3.0,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,64.0,3.0,SOFT,22.0,False,1,6.0,True,,83.139,False,False,20.0,24.2,72.9,1006.5,3.4,False,2020,12,Portuguese Grand Prix
+PER,Racing Point,65.0,3.0,SOFT,23.0,False,1,7.0,True,,82.226,False,False,20.0,24.1,73.0,1006.6,3.3,False,2020,12,Portuguese Grand Prix
+OCO,Renault,1.0,1.0,MEDIUM,1.0,True,12,12.0,False,,101.385,False,False,20.5,25.3,66.9,1007.8,4.4,False,2020,12,Portuguese Grand Prix
+OCO,Renault,2.0,1.0,MEDIUM,2.0,True,1,11.0,True,,89.961,False,False,20.4,25.4,67.3,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+OCO,Renault,3.0,1.0,MEDIUM,3.0,True,1,12.0,True,,86.981,False,False,20.5,25.4,67.9,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+OCO,Renault,4.0,1.0,MEDIUM,4.0,True,1,12.0,True,,84.696,False,False,20.5,25.0,67.7,1007.7,5.0,False,2020,12,Portuguese Grand Prix
+OCO,Renault,5.0,1.0,MEDIUM,5.0,True,1,12.0,True,,83.828,False,False,20.5,25.4,67.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+OCO,Renault,6.0,1.0,MEDIUM,6.0,True,1,12.0,True,,83.329,False,False,20.5,25.4,67.6,1007.8,2.5,False,2020,12,Portuguese Grand Prix
+OCO,Renault,7.0,1.0,MEDIUM,7.0,True,1,12.0,True,,83.175,False,False,20.5,25.5,67.4,1007.8,3.7,False,2020,12,Portuguese Grand Prix
+OCO,Renault,8.0,1.0,MEDIUM,8.0,True,1,12.0,True,,83.611,False,False,20.6,25.6,66.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+OCO,Renault,9.0,1.0,MEDIUM,9.0,True,1,12.0,True,,83.659,False,False,20.6,25.7,66.9,1007.7,2.7,False,2020,12,Portuguese Grand Prix
+OCO,Renault,10.0,1.0,MEDIUM,10.0,True,1,12.0,True,,83.896,False,False,20.7,26.5,66.7,1007.6,2.5,False,2020,12,Portuguese Grand Prix
+OCO,Renault,11.0,1.0,MEDIUM,11.0,True,1,11.0,True,,84.166,False,False,20.8,26.6,66.6,1007.6,3.0,False,2020,12,Portuguese Grand Prix
+OCO,Renault,12.0,1.0,MEDIUM,12.0,True,1,10.0,True,,82.496,False,False,20.9,26.6,66.4,1007.6,2.3,False,2020,12,Portuguese Grand Prix
+OCO,Renault,13.0,1.0,MEDIUM,13.0,True,1,10.0,True,,83.502,False,False,21.0,27.0,66.2,1007.5,3.7,False,2020,12,Portuguese Grand Prix
+OCO,Renault,14.0,1.0,MEDIUM,14.0,True,1,9.0,True,,83.299,False,False,21.0,27.1,66.2,1007.4,4.3,False,2020,12,Portuguese Grand Prix
+OCO,Renault,15.0,1.0,MEDIUM,15.0,True,1,9.0,True,,83.124,False,False,21.0,27.4,65.9,1007.4,2.9,False,2020,12,Portuguese Grand Prix
+OCO,Renault,16.0,1.0,MEDIUM,16.0,True,1,9.0,True,,83.806,False,False,20.9,27.5,66.5,1007.5,3.8,False,2020,12,Portuguese Grand Prix
+OCO,Renault,17.0,1.0,MEDIUM,17.0,True,1,9.0,True,,83.149,False,False,21.0,27.5,66.6,1007.4,2.6,False,2020,12,Portuguese Grand Prix
+OCO,Renault,18.0,1.0,MEDIUM,18.0,True,1,7.0,True,,84.411,False,False,21.0,27.1,66.0,1007.4,3.5,False,2020,12,Portuguese Grand Prix
+OCO,Renault,19.0,1.0,MEDIUM,19.0,True,1,7.0,True,,82.877,False,False,20.8,26.8,66.0,1007.3,3.2,False,2020,12,Portuguese Grand Prix
+OCO,Renault,20.0,1.0,MEDIUM,20.0,True,1,7.0,True,,83.034,False,False,20.6,26.4,66.0,1007.3,6.4,False,2020,12,Portuguese Grand Prix
+OCO,Renault,21.0,1.0,MEDIUM,21.0,True,1,7.0,True,,84.029,False,False,20.5,26.1,67.1,1007.4,3.9,False,2020,12,Portuguese Grand Prix
+OCO,Renault,22.0,1.0,MEDIUM,22.0,True,1,7.0,True,,83.284,False,False,20.6,26.0,67.5,1007.3,2.6,False,2020,12,Portuguese Grand Prix
+OCO,Renault,23.0,1.0,MEDIUM,23.0,True,1,7.0,True,,83.022,False,False,20.7,25.8,67.8,1007.3,3.0,False,2020,12,Portuguese Grand Prix
+OCO,Renault,24.0,1.0,MEDIUM,24.0,True,1,7.0,True,,83.953,False,False,20.6,25.8,68.3,1007.3,4.4,False,2020,12,Portuguese Grand Prix
+OCO,Renault,25.0,1.0,MEDIUM,25.0,True,1,7.0,True,,82.983,False,False,20.5,25.8,68.1,1007.2,4.8,False,2020,12,Portuguese Grand Prix
+OCO,Renault,26.0,1.0,MEDIUM,26.0,True,1,7.0,True,,83.084,False,False,20.5,25.8,67.6,1007.2,5.8,False,2020,12,Portuguese Grand Prix
+OCO,Renault,27.0,1.0,MEDIUM,27.0,True,1,6.0,True,,83.526,False,False,20.5,25.6,67.8,1007.3,4.1,False,2020,12,Portuguese Grand Prix
+OCO,Renault,28.0,1.0,MEDIUM,28.0,True,1,6.0,True,,82.805,False,False,20.5,25.5,68.2,1007.4,4.7,False,2020,12,Portuguese Grand Prix
+OCO,Renault,29.0,1.0,MEDIUM,29.0,True,1,5.0,True,,82.636,False,False,20.5,25.4,68.4,1007.4,5.5,False,2020,12,Portuguese Grand Prix
+OCO,Renault,30.0,1.0,MEDIUM,30.0,True,1,5.0,True,,82.107,False,False,20.4,25.4,69.0,1007.1,6.0,False,2020,12,Portuguese Grand Prix
+OCO,Renault,31.0,1.0,MEDIUM,31.0,True,1,5.0,True,,82.003,False,False,20.4,25.6,66.9,1007.2,4.2,False,2020,12,Portuguese Grand Prix
+OCO,Renault,32.0,1.0,MEDIUM,32.0,True,1,5.0,True,,81.991,False,False,20.4,25.6,66.9,1007.2,4.2,False,2020,12,Portuguese Grand Prix
+OCO,Renault,33.0,1.0,MEDIUM,33.0,True,1,5.0,True,,81.871,False,False,20.5,25.7,67.5,1007.1,3.1,False,2020,12,Portuguese Grand Prix
+OCO,Renault,34.0,1.0,MEDIUM,34.0,True,1,6.0,True,,84.552,False,False,20.5,25.7,67.5,1007.1,3.9,False,2020,12,Portuguese Grand Prix
+OCO,Renault,35.0,1.0,MEDIUM,35.0,True,1,6.0,True,,82.536,False,False,20.6,25.8,67.5,1007.0,3.7,False,2020,12,Portuguese Grand Prix
+OCO,Renault,36.0,1.0,MEDIUM,36.0,True,1,6.0,True,,82.346,False,False,20.5,26.0,67.8,1007.0,3.5,False,2020,12,Portuguese Grand Prix
+OCO,Renault,37.0,1.0,MEDIUM,37.0,True,1,6.0,True,,82.333,False,False,20.6,26.1,67.4,1007.0,3.7,False,2020,12,Portuguese Grand Prix
+OCO,Renault,38.0,1.0,MEDIUM,38.0,True,1,6.0,True,,82.44,False,False,20.6,26.1,67.5,1007.0,2.5,False,2020,12,Portuguese Grand Prix
+OCO,Renault,39.0,1.0,MEDIUM,39.0,True,1,6.0,True,,82.177,False,False,20.5,25.9,67.8,1006.9,4.3,False,2020,12,Portuguese Grand Prix
+OCO,Renault,40.0,1.0,MEDIUM,40.0,True,1,6.0,True,,81.89,False,False,20.5,25.9,67.8,1006.9,4.3,False,2020,12,Portuguese Grand Prix
+OCO,Renault,41.0,1.0,MEDIUM,41.0,True,1,6.0,True,,81.863,False,False,20.5,25.9,68.8,1007.1,5.1,False,2020,12,Portuguese Grand Prix
+OCO,Renault,42.0,1.0,MEDIUM,42.0,True,1,6.0,True,,81.709,False,False,20.5,25.9,68.6,1007.0,4.2,False,2020,12,Portuguese Grand Prix
+OCO,Renault,43.0,1.0,MEDIUM,43.0,True,1,6.0,True,,81.632,False,False,20.4,25.7,69.2,1006.9,5.8,False,2020,12,Portuguese Grand Prix
+OCO,Renault,44.0,1.0,MEDIUM,44.0,True,1,6.0,True,,82.113,False,False,20.3,25.3,69.6,1006.8,6.4,False,2020,12,Portuguese Grand Prix
+OCO,Renault,45.0,1.0,MEDIUM,45.0,True,1,6.0,True,,81.84,False,False,20.3,25.3,69.6,1006.8,6.4,False,2020,12,Portuguese Grand Prix
+OCO,Renault,46.0,1.0,MEDIUM,46.0,True,1,5.0,True,,81.313,False,False,20.3,25.2,69.5,1007.0,4.9,False,2020,12,Portuguese Grand Prix
+OCO,Renault,47.0,1.0,MEDIUM,47.0,True,1,5.0,True,,81.332,False,False,20.3,25.2,69.8,1006.7,5.2,False,2020,12,Portuguese Grand Prix
+OCO,Renault,48.0,1.0,MEDIUM,48.0,True,1,5.0,True,,81.316,False,False,20.4,25.5,69.3,1006.9,4.7,False,2020,12,Portuguese Grand Prix
+OCO,Renault,49.0,1.0,MEDIUM,49.0,True,1,5.0,True,,81.455,False,False,20.4,25.5,69.3,1006.9,4.7,False,2020,12,Portuguese Grand Prix
+OCO,Renault,50.0,1.0,MEDIUM,50.0,True,1,5.0,True,,82.049,False,False,20.5,25.7,68.8,1006.7,4.4,False,2020,12,Portuguese Grand Prix
+OCO,Renault,51.0,1.0,MEDIUM,51.0,True,1,5.0,True,,81.93,False,False,20.5,25.7,68.8,1006.8,3.5,False,2020,12,Portuguese Grand Prix
+OCO,Renault,52.0,1.0,MEDIUM,52.0,True,1,5.0,True,,81.903,False,False,20.5,25.6,68.6,1006.7,4.3,False,2020,12,Portuguese Grand Prix
+OCO,Renault,53.0,1.0,MEDIUM,53.0,True,1,5.0,False,,85.497,True,False,20.2,24.7,70.7,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+OCO,Renault,54.0,2.0,SOFT,1.0,True,1,8.0,False,,105.924,False,True,20.2,24.7,70.7,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+OCO,Renault,55.0,2.0,SOFT,2.0,True,1,8.0,True,,81.417,False,False,20.2,24.7,71.0,1006.6,3.1,False,2020,12,Portuguese Grand Prix
+OCO,Renault,56.0,2.0,SOFT,3.0,True,1,8.0,True,,81.112,False,False,20.2,24.7,70.9,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+OCO,Renault,57.0,2.0,SOFT,4.0,True,1,8.0,True,,81.217,False,False,20.2,24.5,71.3,1006.5,2.7,False,2020,12,Portuguese Grand Prix
+OCO,Renault,58.0,2.0,SOFT,5.0,True,1,8.0,True,,81.093,False,False,20.2,24.4,71.2,1006.6,3.2,False,2020,12,Portuguese Grand Prix
+OCO,Renault,59.0,2.0,SOFT,6.0,True,1,8.0,True,,80.877,False,False,20.2,24.4,71.2,1006.6,3.2,False,2020,12,Portuguese Grand Prix
+OCO,Renault,60.0,2.0,SOFT,7.0,True,1,8.0,True,,81.006,False,False,20.2,24.4,71.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+OCO,Renault,61.0,2.0,SOFT,8.0,True,1,8.0,True,,80.859,False,False,20.1,24.4,71.9,1006.5,3.0,False,2020,12,Portuguese Grand Prix
+OCO,Renault,62.0,2.0,SOFT,9.0,True,1,8.0,True,,81.128,False,False,20.1,24.2,72.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+OCO,Renault,63.0,2.0,SOFT,10.0,True,1,8.0,True,,81.102,False,False,20.1,24.2,72.7,1006.6,3.0,False,2020,12,Portuguese Grand Prix
+OCO,Renault,64.0,2.0,SOFT,11.0,True,1,8.0,True,,81.428,False,False,20.0,24.2,72.9,1006.5,3.4,False,2020,12,Portuguese Grand Prix
+OCO,Renault,65.0,2.0,SOFT,12.0,True,1,8.0,True,,81.389,False,False,20.0,24.1,73.0,1006.6,3.3,False,2020,12,Portuguese Grand Prix
+RIC,Renault,1.0,1.0,SOFT,6.0,False,12,8.0,False,,99.757,False,False,20.5,25.3,66.9,1007.8,4.4,False,2020,12,Portuguese Grand Prix
+RIC,Renault,2.0,1.0,SOFT,7.0,False,1,7.0,True,,88.322,False,False,20.4,25.4,67.3,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+RIC,Renault,3.0,1.0,SOFT,8.0,False,1,7.0,True,,84.561,False,False,20.5,25.4,67.9,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+RIC,Renault,4.0,1.0,SOFT,9.0,False,1,7.0,True,,83.973,False,False,20.5,25.0,67.7,1007.7,5.0,False,2020,12,Portuguese Grand Prix
+RIC,Renault,5.0,1.0,SOFT,10.0,False,1,7.0,True,,83.733,False,False,20.5,25.4,67.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+RIC,Renault,6.0,1.0,SOFT,11.0,False,1,8.0,True,,84.752,False,False,20.5,25.4,67.6,1007.8,2.5,False,2020,12,Portuguese Grand Prix
+RIC,Renault,7.0,1.0,SOFT,12.0,False,1,8.0,True,,83.829,False,False,20.5,25.5,67.4,1007.8,3.7,False,2020,12,Portuguese Grand Prix
+RIC,Renault,8.0,1.0,SOFT,13.0,False,1,8.0,True,,84.102,False,False,20.6,25.6,66.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+RIC,Renault,9.0,1.0,SOFT,14.0,False,1,7.0,True,,83.611,False,False,20.6,25.7,66.9,1007.7,2.7,False,2020,12,Portuguese Grand Prix
+RIC,Renault,10.0,1.0,SOFT,15.0,False,1,7.0,True,,83.986,False,False,20.7,26.5,66.7,1007.6,2.5,False,2020,12,Portuguese Grand Prix
+RIC,Renault,11.0,1.0,SOFT,16.0,False,1,8.0,True,,84.813,False,False,20.8,26.6,66.6,1007.6,3.0,False,2020,12,Portuguese Grand Prix
+RIC,Renault,12.0,1.0,SOFT,17.0,False,1,8.0,True,,83.794,False,False,20.9,26.6,66.4,1007.6,2.3,False,2020,12,Portuguese Grand Prix
+RIC,Renault,13.0,1.0,SOFT,18.0,False,1,9.0,True,,84.672,False,False,21.0,27.0,66.2,1007.5,3.7,False,2020,12,Portuguese Grand Prix
+RIC,Renault,14.0,1.0,SOFT,19.0,False,1,11.0,False,,86.865,True,False,21.0,27.1,66.2,1007.4,4.3,False,2020,12,Portuguese Grand Prix
+RIC,Renault,15.0,2.0,MEDIUM,1.0,True,1,19.0,False,,105.821,False,True,21.0,27.4,65.9,1007.4,2.9,False,2020,12,Portuguese Grand Prix
+RIC,Renault,16.0,2.0,MEDIUM,2.0,True,1,19.0,True,,82.99,False,False,20.9,27.5,66.5,1007.5,3.8,False,2020,12,Portuguese Grand Prix
+RIC,Renault,17.0,2.0,MEDIUM,3.0,True,1,19.0,True,,82.909,False,False,21.0,27.3,66.6,1007.4,2.5,False,2020,12,Portuguese Grand Prix
+RIC,Renault,18.0,2.0,MEDIUM,4.0,True,1,19.0,True,,82.686,False,False,21.0,27.1,66.0,1007.4,3.5,False,2020,12,Portuguese Grand Prix
+RIC,Renault,19.0,2.0,MEDIUM,5.0,True,1,17.0,True,,82.916,False,False,20.7,26.5,66.4,1007.3,4.6,False,2020,12,Portuguese Grand Prix
+RIC,Renault,20.0,2.0,MEDIUM,6.0,True,1,16.0,True,,82.937,False,False,20.6,26.4,66.0,1007.3,6.4,False,2020,12,Portuguese Grand Prix
+RIC,Renault,21.0,2.0,MEDIUM,7.0,True,1,16.0,True,,82.968,False,False,20.5,26.1,67.1,1007.4,3.9,False,2020,12,Portuguese Grand Prix
+RIC,Renault,22.0,2.0,MEDIUM,8.0,True,1,16.0,True,,82.769,False,False,20.6,26.0,68.0,1007.4,2.8,False,2020,12,Portuguese Grand Prix
+RIC,Renault,23.0,2.0,MEDIUM,9.0,True,1,16.0,True,,82.494,False,False,20.7,25.8,67.8,1007.3,3.0,False,2020,12,Portuguese Grand Prix
+RIC,Renault,24.0,2.0,MEDIUM,10.0,True,1,15.0,True,,82.526,False,False,20.6,25.8,68.3,1007.3,4.4,False,2020,12,Portuguese Grand Prix
+RIC,Renault,25.0,2.0,MEDIUM,11.0,True,1,15.0,True,,82.412,False,False,20.5,25.8,68.1,1007.2,4.8,False,2020,12,Portuguese Grand Prix
+RIC,Renault,26.0,2.0,MEDIUM,12.0,True,1,14.0,True,,83.085,False,False,20.5,25.8,67.6,1007.2,5.8,False,2020,12,Portuguese Grand Prix
+RIC,Renault,27.0,2.0,MEDIUM,13.0,True,1,12.0,True,,82.8,False,False,20.4,25.6,68.1,1007.3,3.9,False,2020,12,Portuguese Grand Prix
+RIC,Renault,28.0,2.0,MEDIUM,14.0,True,1,9.0,True,,82.043,False,False,20.5,25.5,68.2,1007.4,4.7,False,2020,12,Portuguese Grand Prix
+RIC,Renault,29.0,2.0,MEDIUM,15.0,True,1,9.0,True,,83.413,False,False,20.5,25.4,68.4,1007.4,5.5,False,2020,12,Portuguese Grand Prix
+RIC,Renault,30.0,2.0,MEDIUM,16.0,True,1,8.0,True,,81.773,False,False,20.3,25.3,68.1,1007.1,5.4,False,2020,12,Portuguese Grand Prix
+RIC,Renault,31.0,2.0,MEDIUM,17.0,True,1,8.0,True,,82.168,False,False,20.4,25.6,66.9,1007.2,4.2,False,2020,12,Portuguese Grand Prix
+RIC,Renault,32.0,2.0,MEDIUM,18.0,True,1,8.0,True,,82.793,False,False,20.4,25.6,66.9,1007.2,4.2,False,2020,12,Portuguese Grand Prix
+RIC,Renault,33.0,2.0,MEDIUM,19.0,True,1,8.0,True,,82.687,False,False,20.5,25.7,67.5,1007.1,3.1,False,2020,12,Portuguese Grand Prix
+RIC,Renault,34.0,2.0,MEDIUM,20.0,True,1,8.0,True,,82.5,False,False,20.5,25.7,67.5,1007.1,3.9,False,2020,12,Portuguese Grand Prix
+RIC,Renault,35.0,2.0,MEDIUM,21.0,True,1,8.0,True,,82.698,False,False,20.5,25.9,67.7,1007.1,3.1,False,2020,12,Portuguese Grand Prix
+RIC,Renault,36.0,2.0,MEDIUM,22.0,True,1,8.0,True,,84.349,False,False,20.5,26.0,67.8,1007.0,3.5,False,2020,12,Portuguese Grand Prix
+RIC,Renault,37.0,2.0,MEDIUM,23.0,True,1,7.0,True,,82.436,False,False,20.6,26.1,67.4,1007.0,3.7,False,2020,12,Portuguese Grand Prix
+RIC,Renault,38.0,2.0,MEDIUM,24.0,True,1,7.0,True,,82.399,False,False,20.6,26.1,67.5,1007.0,2.5,False,2020,12,Portuguese Grand Prix
+RIC,Renault,39.0,2.0,MEDIUM,25.0,True,1,7.0,True,,82.508,False,False,20.5,25.9,67.8,1006.9,4.3,False,2020,12,Portuguese Grand Prix
+RIC,Renault,40.0,2.0,MEDIUM,26.0,True,1,7.0,True,,82.233,False,False,20.5,25.9,67.8,1006.9,4.3,False,2020,12,Portuguese Grand Prix
+RIC,Renault,41.0,2.0,MEDIUM,27.0,True,1,7.0,True,,81.934,False,False,20.5,25.9,68.8,1007.1,5.1,False,2020,12,Portuguese Grand Prix
+RIC,Renault,42.0,2.0,MEDIUM,28.0,True,1,7.0,True,,82.109,False,False,20.5,25.9,68.6,1007.0,4.2,False,2020,12,Portuguese Grand Prix
+RIC,Renault,43.0,2.0,MEDIUM,29.0,True,1,7.0,True,,82.22,False,False,20.4,25.7,69.2,1006.9,5.8,False,2020,12,Portuguese Grand Prix
+RIC,Renault,44.0,2.0,MEDIUM,30.0,True,1,7.0,True,,82.158,False,False,20.3,25.3,69.6,1006.8,6.4,False,2020,12,Portuguese Grand Prix
+RIC,Renault,45.0,2.0,MEDIUM,31.0,True,1,8.0,True,,83.736,False,False,20.3,25.3,69.6,1006.8,6.4,False,2020,12,Portuguese Grand Prix
+RIC,Renault,46.0,2.0,MEDIUM,32.0,True,1,8.0,True,,82.23,False,False,20.2,25.1,70.0,1006.9,5.1,False,2020,12,Portuguese Grand Prix
+RIC,Renault,47.0,2.0,MEDIUM,33.0,True,1,9.0,True,,82.858,False,False,20.3,25.2,69.8,1006.7,5.2,False,2020,12,Portuguese Grand Prix
+RIC,Renault,48.0,2.0,MEDIUM,34.0,True,1,9.0,True,,82.115,False,False,20.4,25.5,69.3,1006.9,4.7,False,2020,12,Portuguese Grand Prix
+RIC,Renault,49.0,2.0,MEDIUM,35.0,True,1,9.0,True,,81.941,False,False,20.4,25.5,69.0,1006.8,4.0,False,2020,12,Portuguese Grand Prix
+RIC,Renault,50.0,2.0,MEDIUM,36.0,True,1,9.0,True,,81.924,False,False,20.5,25.7,68.8,1006.7,4.4,False,2020,12,Portuguese Grand Prix
+RIC,Renault,51.0,2.0,MEDIUM,37.0,True,1,9.0,True,,81.879,False,False,20.5,25.6,68.6,1006.7,4.3,False,2020,12,Portuguese Grand Prix
+RIC,Renault,52.0,2.0,MEDIUM,38.0,True,1,9.0,True,,83.226,False,False,20.4,25.2,69.1,1006.6,6.1,False,2020,12,Portuguese Grand Prix
+RIC,Renault,53.0,2.0,MEDIUM,39.0,True,1,9.0,True,,81.362,False,False,20.2,24.7,70.7,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+RIC,Renault,54.0,2.0,MEDIUM,40.0,True,1,9.0,True,,82.935,False,False,20.2,24.7,70.8,1006.6,4.4,False,2020,12,Portuguese Grand Prix
+RIC,Renault,55.0,2.0,MEDIUM,41.0,True,1,9.0,True,,81.468,False,False,20.2,24.7,71.0,1006.6,3.1,False,2020,12,Portuguese Grand Prix
+RIC,Renault,56.0,2.0,MEDIUM,42.0,True,1,9.0,True,,81.234,False,False,20.2,24.7,70.9,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+RIC,Renault,57.0,2.0,MEDIUM,43.0,True,1,9.0,True,,81.09,False,False,20.2,24.5,71.3,1006.5,2.7,False,2020,12,Portuguese Grand Prix
+RIC,Renault,58.0,2.0,MEDIUM,44.0,True,1,9.0,True,,81.246,False,False,20.2,24.4,71.2,1006.6,3.2,False,2020,12,Portuguese Grand Prix
+RIC,Renault,59.0,2.0,MEDIUM,45.0,True,1,9.0,True,,81.057,False,False,20.2,24.4,71.2,1006.6,3.2,False,2020,12,Portuguese Grand Prix
+RIC,Renault,60.0,2.0,MEDIUM,46.0,True,1,9.0,True,,81.023,False,False,20.2,24.4,71.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+RIC,Renault,61.0,2.0,MEDIUM,47.0,True,1,9.0,True,,80.906,False,False,20.1,24.4,71.9,1006.5,3.0,False,2020,12,Portuguese Grand Prix
+RIC,Renault,62.0,2.0,MEDIUM,48.0,True,1,9.0,True,,80.998,False,False,20.1,24.2,72.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+RIC,Renault,63.0,2.0,MEDIUM,49.0,True,1,9.0,True,,81.126,False,False,20.1,24.2,72.7,1006.6,3.0,False,2020,12,Portuguese Grand Prix
+RIC,Renault,64.0,2.0,MEDIUM,50.0,True,1,9.0,True,,81.37,False,False,20.0,24.2,72.9,1006.5,3.4,False,2020,12,Portuguese Grand Prix
+RIC,Renault,65.0,2.0,MEDIUM,51.0,True,1,9.0,True,,80.923,False,False,20.0,24.1,73.0,1006.6,3.3,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,1.0,1.0,MEDIUM,5.0,False,12,15.0,False,,102.017,False,False,20.5,25.3,66.9,1007.8,4.4,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,2.0,1.0,MEDIUM,6.0,False,1,16.0,True,,91.476,False,False,20.4,25.4,67.3,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,3.0,1.0,MEDIUM,7.0,False,1,16.0,True,,87.082,False,False,20.5,25.4,67.9,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,4.0,1.0,MEDIUM,8.0,False,1,16.0,True,,85.314,False,False,20.5,25.0,67.7,1007.7,5.0,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,5.0,1.0,MEDIUM,9.0,False,1,16.0,True,,84.17,False,False,20.5,25.4,67.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,6.0,1.0,MEDIUM,10.0,False,1,16.0,True,,83.35,False,False,20.5,25.4,67.6,1007.8,2.5,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,7.0,1.0,MEDIUM,11.0,False,1,15.0,True,,83.104,False,False,20.5,25.5,66.8,1007.8,4.0,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,8.0,1.0,MEDIUM,12.0,False,1,15.0,True,,83.742,False,False,20.6,25.6,66.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,9.0,1.0,MEDIUM,13.0,False,1,15.0,True,,83.885,False,False,20.6,25.7,66.9,1007.7,2.7,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,10.0,1.0,MEDIUM,14.0,False,1,15.0,True,,84.061,False,False,20.7,26.5,66.7,1007.6,2.5,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,11.0,1.0,MEDIUM,15.0,False,1,15.0,True,,84.116,False,False,20.8,26.6,66.6,1007.6,3.0,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,12.0,1.0,MEDIUM,16.0,False,1,13.0,True,,83.829,False,False,20.9,26.6,66.4,1007.6,2.3,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,13.0,1.0,MEDIUM,17.0,False,1,13.0,True,,84.722,False,False,21.0,27.0,66.2,1007.5,3.7,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,14.0,1.0,MEDIUM,18.0,False,1,12.0,True,,82.828,False,False,21.0,27.1,66.2,1007.4,4.3,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,15.0,1.0,MEDIUM,19.0,False,1,11.0,True,,83.155,False,False,21.0,27.4,65.9,1007.4,2.9,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,16.0,1.0,MEDIUM,20.0,False,1,11.0,True,,83.054,False,False,20.9,27.5,66.5,1007.5,3.8,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,17.0,1.0,MEDIUM,21.0,False,1,11.0,True,,82.817,False,False,21.0,27.5,66.6,1007.4,2.6,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,18.0,1.0,MEDIUM,22.0,False,1,10.0,True,,83.509,False,False,21.0,27.1,66.0,1007.4,3.5,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,19.0,1.0,MEDIUM,23.0,False,1,8.0,True,,82.604,False,False,20.8,26.8,66.0,1007.3,3.2,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,20.0,1.0,MEDIUM,24.0,False,1,8.0,True,,82.858,False,False,20.6,26.4,66.0,1007.3,6.4,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,21.0,1.0,MEDIUM,25.0,False,1,8.0,True,,84.053,False,False,20.5,26.1,67.1,1007.4,3.9,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,22.0,1.0,MEDIUM,26.0,False,1,8.0,True,,83.108,False,False,20.6,26.0,67.5,1007.3,2.6,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,23.0,1.0,MEDIUM,27.0,False,1,8.0,True,,82.779,False,False,20.7,25.8,67.8,1007.3,3.0,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,24.0,1.0,MEDIUM,28.0,False,1,8.0,True,,82.529,False,False,20.6,25.8,68.3,1007.3,4.4,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,25.0,1.0,MEDIUM,29.0,False,1,8.0,True,,82.99,False,False,20.5,25.8,68.1,1007.2,4.8,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,26.0,1.0,MEDIUM,30.0,False,1,8.0,True,,82.849,False,False,20.5,25.8,67.6,1007.2,5.8,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,27.0,1.0,MEDIUM,31.0,False,1,8.0,False,,86.987,True,False,20.5,25.6,67.8,1007.3,4.1,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,28.0,2.0,HARD,1.0,True,1,15.0,False,,106.766,False,True,20.5,25.5,68.2,1007.4,4.7,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,29.0,2.0,HARD,2.0,True,1,14.0,True,,84.01,False,False,20.4,25.4,69.0,1007.1,6.0,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,30.0,2.0,HARD,3.0,True,1,14.0,True,,82.051,False,False,20.3,25.3,68.1,1007.1,5.4,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,31.0,2.0,HARD,4.0,True,1,14.0,True,,81.982,False,False,20.4,25.6,66.9,1007.2,4.2,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,32.0,2.0,HARD,5.0,True,1,13.0,True,,81.988,False,False,20.4,25.7,67.5,1007.1,2.8,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,33.0,2.0,HARD,6.0,True,1,13.0,True,,81.908,False,False,20.5,25.7,67.5,1007.1,3.1,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,34.0,2.0,HARD,7.0,True,1,13.0,True,,82.473,False,False,20.5,25.7,67.5,1007.1,3.9,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,35.0,2.0,HARD,8.0,True,1,13.0,True,,83.587,False,False,20.5,25.9,67.7,1007.1,3.1,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,36.0,2.0,HARD,9.0,True,1,13.0,True,,82.368,False,False,20.5,26.0,67.8,1007.0,3.5,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,37.0,2.0,HARD,10.0,True,1,12.0,True,,82.125,False,False,20.6,26.1,67.5,1007.0,2.5,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,38.0,2.0,HARD,11.0,True,1,12.0,True,,82.217,False,False,20.6,26.1,67.5,1007.0,2.5,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,39.0,2.0,HARD,12.0,True,1,12.0,True,,81.805,False,False,20.5,25.9,67.8,1006.9,4.3,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,40.0,2.0,HARD,13.0,True,1,12.0,True,,81.828,False,False,20.5,25.8,68.3,1007.0,3.3,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,41.0,2.0,HARD,14.0,True,1,12.0,True,,82.088,False,False,20.5,25.9,68.8,1007.1,5.1,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,42.0,2.0,HARD,15.0,True,1,12.0,True,,81.745,False,False,20.5,25.9,68.6,1007.0,4.2,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,43.0,2.0,HARD,16.0,True,1,12.0,True,,81.844,False,False,20.4,25.7,69.2,1006.9,5.8,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,44.0,2.0,HARD,17.0,True,1,12.0,True,,81.923,False,False,20.3,25.3,69.6,1006.8,6.4,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,45.0,2.0,HARD,18.0,True,1,12.0,True,,81.592,False,False,20.3,25.3,69.6,1006.8,6.4,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,46.0,2.0,HARD,19.0,True,1,11.0,True,,81.372,False,False,20.2,25.1,70.0,1006.9,5.1,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,47.0,2.0,HARD,20.0,True,1,11.0,True,,81.266,False,False,20.3,25.2,69.8,1006.7,5.2,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,48.0,2.0,HARD,21.0,True,1,11.0,True,,81.806,False,False,20.4,25.5,69.3,1006.9,4.7,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,49.0,2.0,HARD,22.0,True,1,11.0,True,,81.618,False,False,20.4,25.5,69.0,1006.8,4.0,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,50.0,2.0,HARD,23.0,True,1,11.0,True,,84.015,False,False,20.5,25.7,68.8,1006.7,4.4,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,51.0,2.0,HARD,24.0,True,1,11.0,True,,81.34,False,False,20.5,25.6,68.6,1006.7,4.3,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,52.0,2.0,HARD,25.0,True,1,11.0,True,,82.223,False,False,20.4,25.2,69.1,1006.6,6.1,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,53.0,2.0,HARD,26.0,True,1,11.0,True,,81.074,False,False,20.2,24.7,70.7,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,54.0,2.0,HARD,27.0,True,1,10.0,True,,81.575,False,False,20.2,24.7,70.8,1006.6,4.4,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,55.0,2.0,HARD,28.0,True,1,10.0,True,,81.525,False,False,20.2,24.7,71.0,1006.6,3.1,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,56.0,2.0,HARD,29.0,True,1,10.0,True,,81.431,False,False,20.2,24.7,70.9,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,57.0,2.0,HARD,30.0,True,1,10.0,True,,80.893,False,False,20.2,24.5,71.3,1006.5,2.7,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,58.0,2.0,HARD,31.0,True,1,10.0,True,,81.118,False,False,20.2,24.4,71.2,1006.6,3.2,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,59.0,2.0,HARD,32.0,True,1,10.0,True,,82.062,False,False,20.2,24.4,71.2,1006.6,3.2,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,60.0,2.0,HARD,33.0,True,1,10.0,True,,81.144,False,False,20.2,24.4,71.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,61.0,2.0,HARD,34.0,True,1,10.0,True,,80.877,False,False,20.1,24.4,71.9,1006.5,3.0,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,62.0,2.0,HARD,35.0,True,1,10.0,True,,80.731,False,False,20.1,24.2,72.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,63.0,2.0,HARD,36.0,True,1,10.0,True,,80.996,False,False,20.1,24.2,72.7,1006.6,3.0,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,64.0,2.0,HARD,37.0,True,1,10.0,True,,80.91,False,False,20.0,24.2,72.9,1006.5,3.4,False,2020,12,Portuguese Grand Prix
+VET,Ferrari,65.0,2.0,HARD,38.0,True,1,10.0,True,,81.027,False,False,20.0,24.1,73.0,1006.6,3.3,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,1.0,1.0,SOFT,1.0,True,12,7.0,False,,98.918,False,False,20.5,25.3,66.9,1007.8,4.4,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,2.0,1.0,SOFT,2.0,True,1,6.0,True,,87.931,False,False,20.4,25.4,67.3,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,3.0,1.0,SOFT,3.0,True,1,6.0,True,,84.229,False,False,20.5,25.4,67.9,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,4.0,1.0,SOFT,4.0,True,1,6.0,True,,83.523,False,False,20.5,25.0,67.7,1007.7,5.0,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,5.0,1.0,SOFT,5.0,True,1,6.0,True,,84.307,False,False,20.5,25.4,67.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,6.0,1.0,SOFT,6.0,True,1,6.0,True,,83.922,False,False,20.5,25.4,67.6,1007.8,2.5,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,7.0,1.0,SOFT,7.0,True,1,6.0,True,,84.227,False,False,20.5,25.5,67.4,1007.8,3.7,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,8.0,1.0,SOFT,8.0,True,1,7.0,True,,85.642,False,False,20.6,25.6,66.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,9.0,1.0,SOFT,9.0,True,1,8.0,True,,85.108,False,False,20.6,25.7,66.9,1007.7,2.7,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,10.0,1.0,SOFT,10.0,True,1,9.0,True,,85.059,False,False,20.7,26.5,66.7,1007.6,2.5,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,11.0,1.0,SOFT,11.0,True,1,12.0,False,,88.357,True,False,20.8,26.6,66.6,1007.6,3.0,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,12.0,2.0,MEDIUM,1.0,True,1,20.0,False,,108.303,False,True,20.9,26.6,66.4,1007.6,2.3,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,13.0,2.0,MEDIUM,2.0,True,1,20.0,True,,82.67,False,False,21.0,27.0,66.2,1007.5,3.7,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,14.0,2.0,MEDIUM,3.0,True,1,20.0,True,,82.176,False,False,21.0,27.2,65.8,1007.5,3.1,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,15.0,2.0,MEDIUM,4.0,True,1,20.0,True,,82.794,False,False,21.0,27.4,65.9,1007.4,2.9,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,16.0,2.0,MEDIUM,5.0,True,1,20.0,True,,83.449,False,False,20.9,27.5,66.5,1007.5,3.8,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,17.0,2.0,MEDIUM,6.0,True,1,20.0,True,,82.978,False,False,21.0,27.3,66.6,1007.4,2.5,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,18.0,2.0,MEDIUM,7.0,True,1,20.0,True,,82.867,False,False,21.0,27.1,66.0,1007.4,3.5,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,19.0,2.0,MEDIUM,8.0,True,1,18.0,True,,83.13,False,False,20.7,26.5,66.4,1007.3,4.6,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,20.0,2.0,MEDIUM,9.0,True,1,17.0,True,,82.885,False,False,20.6,26.4,66.0,1007.3,6.4,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,21.0,2.0,MEDIUM,10.0,True,1,17.0,True,,82.883,False,False,20.5,26.1,67.1,1007.4,3.9,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,22.0,2.0,MEDIUM,11.0,True,1,17.0,True,,82.512,False,False,20.6,26.0,68.0,1007.4,2.8,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,23.0,2.0,MEDIUM,12.0,True,1,17.0,True,,82.471,False,False,20.7,25.8,67.8,1007.3,3.0,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,24.0,2.0,MEDIUM,13.0,True,1,16.0,True,,82.598,False,False,20.6,25.8,68.3,1007.3,4.4,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,25.0,2.0,MEDIUM,14.0,True,1,16.0,True,,82.972,False,False,20.5,25.8,68.1,1007.2,4.8,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,26.0,2.0,MEDIUM,15.0,True,1,15.0,True,,82.677,False,False,20.5,25.8,67.6,1007.2,5.8,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,27.0,2.0,MEDIUM,16.0,True,1,13.0,True,,82.556,False,False,20.4,25.6,68.1,1007.3,3.9,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,28.0,2.0,MEDIUM,17.0,True,1,11.0,True,,82.504,False,False,20.5,25.5,68.2,1007.4,4.7,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,29.0,2.0,MEDIUM,18.0,True,1,10.0,True,,82.466,False,False,20.5,25.4,68.4,1007.4,5.5,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,30.0,2.0,MEDIUM,19.0,True,1,10.0,True,,83.639,False,False,20.3,25.3,68.1,1007.1,5.4,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,31.0,2.0,MEDIUM,20.0,True,1,10.0,True,,82.59,False,False,20.4,25.6,66.9,1007.2,4.2,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,32.0,2.0,MEDIUM,21.0,True,1,10.0,True,,84.116,False,False,20.4,25.6,66.9,1007.2,4.2,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,33.0,2.0,MEDIUM,22.0,True,1,11.0,True,,84.054,False,False,20.5,25.7,67.5,1007.1,3.1,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,34.0,2.0,MEDIUM,23.0,True,1,11.0,True,,82.868,False,False,20.5,25.7,67.5,1007.1,3.9,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,35.0,2.0,MEDIUM,24.0,True,1,11.0,True,,82.601,False,False,20.5,25.9,67.7,1007.1,3.1,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,36.0,2.0,MEDIUM,25.0,True,1,11.0,True,,82.668,False,False,20.5,26.0,67.8,1007.0,3.5,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,37.0,2.0,MEDIUM,26.0,True,1,10.0,True,,82.447,False,False,20.6,26.1,67.4,1007.0,3.7,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,38.0,2.0,MEDIUM,27.0,True,1,10.0,True,,83.699,False,False,20.6,26.1,67.5,1007.0,2.5,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,39.0,2.0,MEDIUM,28.0,True,1,10.0,True,,82.024,False,False,20.5,25.9,67.8,1006.9,4.3,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,40.0,2.0,MEDIUM,29.0,True,1,10.0,True,,82.006,False,False,20.5,25.8,68.3,1007.0,3.3,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,41.0,2.0,MEDIUM,30.0,True,1,10.0,True,,82.42,False,False,20.5,25.9,68.8,1007.1,5.1,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,42.0,2.0,MEDIUM,31.0,True,1,10.0,True,,81.932,False,False,20.5,25.9,68.6,1007.0,4.2,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,43.0,2.0,MEDIUM,32.0,True,1,10.0,True,,81.696,False,False,20.4,25.7,69.2,1006.9,5.8,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,44.0,2.0,MEDIUM,33.0,True,1,10.0,True,,81.814,False,False,20.3,25.3,69.6,1006.8,6.4,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,45.0,2.0,MEDIUM,34.0,True,1,10.0,True,,82.126,False,False,20.3,25.3,69.6,1006.8,6.4,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,46.0,2.0,MEDIUM,35.0,True,1,10.0,True,,81.785,False,False,20.2,25.1,70.0,1006.9,5.1,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,47.0,2.0,MEDIUM,36.0,True,1,10.0,True,,82.076,False,False,20.3,25.2,69.8,1006.7,5.2,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,48.0,2.0,MEDIUM,37.0,True,1,10.0,True,,81.475,False,False,20.4,25.5,69.3,1006.9,4.7,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,49.0,2.0,MEDIUM,38.0,True,1,10.0,True,,82.051,False,False,20.4,25.5,69.0,1006.8,4.0,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,50.0,2.0,MEDIUM,39.0,True,1,10.0,True,,82.321,False,False,20.5,25.7,68.8,1006.7,4.4,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,51.0,2.0,MEDIUM,40.0,True,1,10.0,True,,83.474,False,False,20.5,25.6,68.6,1006.7,4.3,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,52.0,2.0,MEDIUM,41.0,True,1,10.0,True,,81.507,False,False,20.4,25.2,69.1,1006.6,6.1,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,53.0,2.0,MEDIUM,42.0,True,1,10.0,True,,82.103,False,False,20.2,24.7,70.7,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,54.0,2.0,MEDIUM,43.0,True,1,11.0,True,,82.666,False,False,20.2,24.7,70.8,1006.6,4.4,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,55.0,2.0,MEDIUM,44.0,True,1,11.0,True,,81.581,False,False,20.2,24.7,71.0,1006.6,3.1,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,56.0,2.0,MEDIUM,45.0,True,1,11.0,True,,81.461,False,False,20.2,24.7,70.9,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,57.0,2.0,MEDIUM,46.0,True,1,11.0,True,,81.729,False,False,20.2,24.5,71.3,1006.5,2.7,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,58.0,2.0,MEDIUM,47.0,True,1,11.0,True,,81.497,False,False,20.2,24.4,71.2,1006.6,3.2,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,59.0,2.0,MEDIUM,48.0,True,1,11.0,True,,81.3,False,False,20.2,24.4,71.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,60.0,2.0,MEDIUM,49.0,True,1,11.0,True,,81.058,False,False,20.2,24.4,71.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,61.0,2.0,MEDIUM,50.0,True,1,11.0,True,,81.67,False,False,20.1,24.4,71.9,1006.5,3.0,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,62.0,2.0,MEDIUM,51.0,True,1,11.0,True,,81.719,False,False,20.1,24.2,72.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,63.0,2.0,MEDIUM,52.0,True,1,11.0,True,,83.379,False,False,20.1,24.2,72.7,1006.6,3.0,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,64.0,2.0,MEDIUM,53.0,True,1,11.0,True,,81.819,False,False,20.0,24.2,72.9,1006.5,3.4,False,2020,12,Portuguese Grand Prix
+RAI,Alfa Romeo Racing,65.0,2.0,MEDIUM,54.0,True,1,11.0,True,,81.325,False,False,20.0,24.1,73.0,1006.6,3.3,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,1.0,1.0,SOFT,6.0,False,12,9.0,False,,100.073,False,False,20.5,25.3,66.9,1007.8,4.4,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,2.0,1.0,SOFT,7.0,False,1,12.0,True,,91.533,False,False,20.4,25.4,67.3,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,3.0,1.0,SOFT,8.0,False,1,11.0,True,,86.173,False,False,20.5,25.4,67.9,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,4.0,1.0,SOFT,9.0,False,1,11.0,True,,84.409,False,False,20.5,25.0,67.7,1007.7,5.0,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,5.0,1.0,SOFT,10.0,False,1,11.0,True,,83.858,False,False,20.5,25.4,67.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,6.0,1.0,SOFT,11.0,False,1,11.0,True,,83.331,False,False,20.5,25.4,67.6,1007.8,2.5,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,7.0,1.0,SOFT,12.0,False,1,11.0,True,,83.402,False,False,20.5,25.5,67.4,1007.8,3.7,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,8.0,1.0,SOFT,13.0,False,1,11.0,True,,83.078,False,False,20.6,25.6,66.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,9.0,1.0,SOFT,14.0,False,1,11.0,True,,83.587,False,False,20.6,25.7,66.9,1007.7,2.7,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,10.0,1.0,SOFT,15.0,False,1,11.0,True,,84.429,False,False,20.7,26.5,66.7,1007.6,2.5,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,11.0,1.0,SOFT,16.0,False,1,10.0,True,,84.528,False,False,20.8,26.6,66.6,1007.6,3.0,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,12.0,1.0,SOFT,17.0,False,1,11.0,True,,84.036,False,False,20.9,26.6,66.4,1007.6,2.3,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,13.0,1.0,SOFT,18.0,False,1,11.0,True,,83.596,False,False,21.0,27.0,66.2,1007.5,3.7,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,14.0,1.0,SOFT,19.0,False,1,10.0,True,,83.956,False,False,21.0,27.1,66.2,1007.4,4.3,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,15.0,1.0,SOFT,20.0,False,1,10.0,True,,83.693,False,False,21.0,27.4,65.9,1007.4,2.9,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,16.0,1.0,SOFT,21.0,False,1,10.0,True,,83.917,False,False,20.9,27.5,66.5,1007.5,3.8,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,17.0,1.0,SOFT,22.0,False,1,10.0,True,,83.28,False,False,21.0,27.5,66.6,1007.4,2.6,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,18.0,1.0,SOFT,23.0,False,1,8.0,True,,83.679,False,False,21.0,27.1,66.0,1007.4,3.5,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,19.0,1.0,SOFT,24.0,False,1,9.0,False,,87.293,True,False,20.8,26.8,66.0,1007.3,3.2,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,20.0,2.0,MEDIUM,6.0,False,1,18.0,False,,107.112,False,True,20.6,26.4,66.0,1007.3,6.4,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,21.0,2.0,MEDIUM,7.0,False,1,18.0,True,,83.539,False,False,20.5,26.1,67.1,1007.4,3.9,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,22.0,2.0,MEDIUM,8.0,False,1,18.0,True,,81.935,False,False,20.6,26.0,68.0,1007.4,2.8,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,23.0,2.0,MEDIUM,9.0,False,1,18.0,True,,81.831,False,False,20.7,25.8,67.8,1007.3,3.0,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,24.0,2.0,MEDIUM,10.0,False,1,18.0,True,,82.356,False,False,20.5,25.8,68.1,1007.2,4.8,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,25.0,2.0,MEDIUM,11.0,False,1,17.0,True,,82.249,False,False,20.5,25.8,68.1,1007.2,4.8,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,26.0,2.0,MEDIUM,12.0,False,1,16.0,True,,82.061,False,False,20.5,25.8,67.6,1007.2,5.8,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,27.0,2.0,MEDIUM,13.0,False,1,15.0,True,,82.318,False,False,20.4,25.6,68.1,1007.3,3.9,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,28.0,2.0,MEDIUM,14.0,False,1,14.0,True,,82.146,False,False,20.5,25.5,68.2,1007.4,4.7,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,29.0,2.0,MEDIUM,15.0,False,1,13.0,True,,82.678,False,False,20.5,25.4,68.4,1007.4,5.5,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,30.0,2.0,MEDIUM,16.0,False,1,13.0,True,,83.215,False,False,20.3,25.3,68.1,1007.1,5.4,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,31.0,2.0,MEDIUM,17.0,False,1,12.0,True,,81.794,False,False,20.4,25.6,66.9,1007.2,4.2,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,32.0,2.0,MEDIUM,18.0,False,1,12.0,True,,82.58,False,False,20.4,25.7,67.5,1007.1,2.8,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,33.0,2.0,MEDIUM,19.0,False,1,12.0,True,,83.672,False,False,20.5,25.7,67.5,1007.1,3.1,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,34.0,2.0,MEDIUM,20.0,False,1,12.0,True,,82.7,False,False,20.5,25.7,67.5,1007.1,3.9,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,35.0,2.0,MEDIUM,21.0,False,1,12.0,True,,82.673,False,False,20.5,25.9,67.7,1007.1,3.1,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,36.0,2.0,MEDIUM,22.0,False,1,12.0,True,,82.664,False,False,20.5,26.0,67.8,1007.0,3.5,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,37.0,2.0,MEDIUM,23.0,False,1,11.0,True,,82.861,False,False,20.6,26.1,67.4,1007.0,3.7,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,38.0,2.0,MEDIUM,24.0,False,1,11.0,True,,83.579,False,False,20.6,26.1,67.5,1007.0,2.5,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,39.0,2.0,MEDIUM,25.0,False,1,11.0,True,,81.977,False,False,20.5,25.9,67.8,1006.9,4.3,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,40.0,2.0,MEDIUM,26.0,False,1,11.0,True,,82.198,False,False,20.5,25.8,68.3,1007.0,3.3,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,41.0,2.0,MEDIUM,27.0,False,1,11.0,True,,82.0,False,False,20.5,25.9,68.8,1007.1,5.1,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,42.0,2.0,MEDIUM,28.0,False,1,11.0,True,,81.813,False,False,20.5,25.9,68.6,1007.0,4.2,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,43.0,2.0,MEDIUM,29.0,False,1,11.0,True,,81.799,False,False,20.4,25.7,69.2,1006.9,5.8,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,44.0,2.0,MEDIUM,30.0,False,1,11.0,True,,81.728,False,False,20.3,25.3,69.6,1006.8,6.4,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,45.0,2.0,MEDIUM,31.0,False,1,11.0,True,,82.357,False,False,20.3,25.3,69.6,1006.8,6.4,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,46.0,2.0,MEDIUM,32.0,False,1,12.0,False,,85.697,True,False,20.2,25.1,70.0,1006.9,5.1,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,47.0,3.0,SOFT,3.0,False,1,12.0,False,,103.44,False,True,20.3,25.2,69.8,1006.7,5.2,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,48.0,3.0,SOFT,4.0,False,1,12.0,True,,81.286,False,False,20.4,25.5,69.3,1006.9,4.7,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,49.0,3.0,SOFT,5.0,False,1,12.0,True,,80.997,False,False,20.4,25.5,69.0,1006.8,4.0,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,50.0,3.0,SOFT,6.0,False,1,12.0,True,,83.982,False,False,20.5,25.7,68.8,1006.8,3.5,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,51.0,3.0,SOFT,7.0,False,1,12.0,True,,80.981,False,False,20.5,25.6,68.6,1006.7,4.3,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,52.0,3.0,SOFT,8.0,False,1,12.0,True,,81.356,False,False,20.4,25.2,69.1,1006.6,6.1,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,53.0,3.0,SOFT,9.0,False,1,12.0,True,,80.704,False,False,20.2,24.7,70.7,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,54.0,3.0,SOFT,10.0,False,1,12.0,True,,80.854,False,False,20.2,24.7,70.8,1006.6,4.4,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,55.0,3.0,SOFT,11.0,False,1,12.0,True,,80.603,False,False,20.2,24.7,71.0,1006.6,3.1,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,56.0,3.0,SOFT,12.0,False,1,12.0,True,,80.871,False,False,20.2,24.5,71.1,1006.6,2.0,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,57.0,3.0,SOFT,13.0,False,1,12.0,True,,80.416,False,False,20.2,24.5,71.3,1006.5,2.7,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,58.0,3.0,SOFT,14.0,False,1,12.0,True,,80.579,False,False,20.2,24.4,71.2,1006.6,3.2,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,59.0,3.0,SOFT,15.0,False,1,12.0,True,,80.212,False,False,20.2,24.4,71.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,60.0,3.0,SOFT,16.0,False,1,12.0,True,,80.535,False,False,20.2,24.4,71.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,61.0,3.0,SOFT,17.0,False,1,12.0,True,,79.89,False,False,20.1,24.4,71.9,1006.5,3.0,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,62.0,3.0,SOFT,18.0,False,1,12.0,True,,80.074,False,False,20.1,24.2,72.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,63.0,3.0,SOFT,19.0,False,1,12.0,True,,80.148,False,False,20.1,24.2,72.7,1006.6,3.0,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,64.0,3.0,SOFT,20.0,False,1,12.0,True,,80.69,False,False,20.0,24.2,72.9,1006.5,3.4,False,2020,12,Portuguese Grand Prix
+ALB,Red Bull Racing,65.0,3.0,SOFT,21.0,False,1,12.0,True,,80.048,False,False,20.0,24.1,73.0,1006.6,3.3,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,1.0,1.0,SOFT,5.0,False,12,4.0,False,,98.586,False,False,20.5,25.3,66.9,1007.8,4.4,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,2.0,1.0,SOFT,6.0,False,1,4.0,True,,86.656,False,False,20.4,25.4,67.3,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,3.0,1.0,SOFT,7.0,False,1,4.0,True,,84.028,False,False,20.5,25.4,67.9,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,4.0,1.0,SOFT,8.0,False,1,4.0,True,,83.867,False,False,20.5,25.0,67.7,1007.7,5.0,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,5.0,1.0,SOFT,9.0,False,1,5.0,True,,84.859,False,False,20.5,25.4,67.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,6.0,1.0,SOFT,10.0,False,1,5.0,True,,83.963,False,False,20.5,25.4,67.6,1007.8,2.5,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,7.0,1.0,SOFT,11.0,False,1,5.0,True,,83.894,False,False,20.5,25.5,67.4,1007.8,3.7,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,8.0,1.0,SOFT,12.0,False,1,5.0,True,,83.783,False,False,20.6,25.6,66.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,9.0,1.0,SOFT,13.0,False,1,6.0,True,,84.987,False,False,20.6,25.7,66.9,1007.7,2.7,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,10.0,1.0,SOFT,14.0,False,1,6.0,True,,84.013,False,False,20.7,26.5,66.7,1007.6,2.5,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,11.0,1.0,SOFT,15.0,False,1,6.0,True,,83.7,False,False,20.8,26.6,66.6,1007.6,3.0,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,12.0,1.0,SOFT,16.0,False,1,6.0,True,,83.431,False,False,20.9,26.6,66.4,1007.6,2.3,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,13.0,1.0,SOFT,17.0,False,1,7.0,True,,84.848,False,False,21.0,27.0,66.2,1007.5,3.7,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,14.0,1.0,SOFT,18.0,False,1,7.0,True,,84.056,False,False,21.0,27.1,66.2,1007.4,4.3,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,15.0,1.0,SOFT,19.0,False,1,7.0,True,,83.665,False,False,21.0,27.4,65.9,1007.4,2.9,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,16.0,1.0,SOFT,20.0,False,1,7.0,True,,83.693,False,False,20.9,27.5,66.5,1007.5,3.8,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,17.0,1.0,SOFT,21.0,False,1,7.0,True,,83.45,False,False,21.0,27.5,66.6,1007.4,2.6,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,18.0,1.0,SOFT,22.0,False,1,9.0,False,,89.148,True,False,21.0,27.1,66.0,1007.4,3.5,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,19.0,2.0,HARD,1.0,True,1,19.0,False,,114.715,False,True,20.8,26.8,66.0,1007.3,3.2,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,20.0,2.0,HARD,2.0,True,1,19.0,True,,84.002,False,False,20.6,26.4,66.0,1007.3,6.4,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,21.0,2.0,HARD,3.0,True,1,19.0,True,,83.664,False,False,20.6,26.0,67.5,1007.3,2.6,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,22.0,2.0,HARD,4.0,True,1,19.0,True,,82.844,False,False,20.6,26.0,68.0,1007.4,2.8,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,23.0,2.0,HARD,5.0,True,1,19.0,True,,82.513,False,False,20.7,25.8,67.8,1007.3,3.0,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,24.0,2.0,HARD,6.0,True,1,19.0,True,,82.668,False,False,20.5,25.8,68.1,1007.2,4.8,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,25.0,2.0,HARD,7.0,True,1,18.0,True,,82.645,False,False,20.5,25.8,68.1,1007.2,4.8,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,26.0,2.0,HARD,8.0,True,1,17.0,True,,82.952,False,False,20.5,25.8,67.6,1007.2,5.8,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,27.0,2.0,HARD,9.0,True,1,16.0,True,,83.192,False,False,20.4,25.6,68.1,1007.3,3.9,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,28.0,2.0,HARD,10.0,True,1,16.0,True,,83.536,False,False,20.5,25.5,68.2,1007.4,4.7,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,29.0,2.0,HARD,11.0,True,1,15.0,True,,82.468,False,False,20.4,25.4,69.0,1007.1,6.0,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,30.0,2.0,HARD,12.0,True,1,15.0,True,,82.402,False,False,20.3,25.3,68.1,1007.1,5.4,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,31.0,2.0,HARD,13.0,True,1,15.0,True,,82.426,False,False,20.4,25.6,66.9,1007.2,4.2,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,32.0,2.0,HARD,14.0,True,1,14.0,True,,83.682,False,False,20.4,25.7,67.5,1007.1,2.8,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,33.0,2.0,HARD,15.0,True,1,14.0,True,,82.229,False,False,20.5,25.7,67.5,1007.1,3.1,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,34.0,2.0,HARD,16.0,True,1,14.0,True,,82.676,False,False,20.5,25.7,67.5,1007.1,3.9,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,35.0,2.0,HARD,17.0,True,1,14.0,True,,82.448,False,False,20.5,25.9,67.7,1007.1,3.1,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,36.0,2.0,HARD,18.0,True,1,14.0,True,,83.131,False,False,20.5,26.0,67.8,1007.0,3.5,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,37.0,2.0,HARD,19.0,True,1,13.0,True,,82.475,False,False,20.6,26.1,67.5,1007.0,2.5,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,38.0,2.0,HARD,20.0,True,1,13.0,True,,83.142,False,False,20.6,26.1,67.5,1007.0,2.5,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,39.0,2.0,HARD,21.0,True,1,13.0,True,,82.705,False,False,20.5,25.9,67.8,1006.9,4.3,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,40.0,2.0,HARD,22.0,True,1,13.0,True,,82.305,False,False,20.5,25.8,68.3,1007.0,3.3,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,41.0,2.0,HARD,23.0,True,1,13.0,True,,82.332,False,False,20.5,25.9,68.8,1007.1,5.1,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,42.0,2.0,HARD,24.0,True,1,13.0,True,,82.306,False,False,20.5,25.9,68.6,1007.0,4.2,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,43.0,2.0,HARD,25.0,True,1,13.0,False,,86.691,True,False,20.4,25.7,69.2,1006.9,5.8,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,44.0,3.0,MEDIUM,1.0,True,1,17.0,False,,106.318,False,True,20.3,25.3,69.6,1006.8,6.4,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,45.0,3.0,MEDIUM,2.0,True,1,17.0,True,,81.79,False,False,20.3,25.2,69.5,1007.0,4.9,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,46.0,3.0,MEDIUM,3.0,True,1,17.0,True,,81.285,False,False,20.2,25.1,70.0,1006.9,5.1,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,47.0,3.0,MEDIUM,4.0,True,1,17.0,True,,81.352,False,False,20.4,25.5,69.3,1006.9,4.7,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,48.0,3.0,MEDIUM,5.0,True,1,17.0,True,,81.092,False,False,20.4,25.5,69.3,1006.9,4.7,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,49.0,3.0,MEDIUM,6.0,True,1,17.0,True,,81.261,False,False,20.4,25.5,69.0,1006.8,4.0,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,50.0,3.0,MEDIUM,7.0,True,1,17.0,True,,81.457,False,False,20.5,25.7,68.8,1006.8,3.5,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,51.0,3.0,MEDIUM,8.0,True,1,17.0,True,,81.053,False,False,20.5,25.6,68.6,1006.7,4.3,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,52.0,3.0,MEDIUM,9.0,True,1,17.0,True,,81.237,False,False,20.2,24.7,70.7,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,53.0,3.0,MEDIUM,10.0,True,1,16.0,True,,81.667,False,False,20.2,24.7,70.7,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,54.0,3.0,MEDIUM,11.0,True,1,15.0,True,,81.508,False,False,20.2,24.7,70.8,1006.6,4.4,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,55.0,3.0,MEDIUM,12.0,True,1,14.0,True,,80.4,False,False,20.2,24.7,70.9,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,56.0,3.0,MEDIUM,13.0,True,1,14.0,True,,81.124,False,False,20.2,24.5,71.1,1006.6,2.0,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,57.0,3.0,MEDIUM,14.0,True,1,14.0,True,,80.726,False,False,20.2,24.5,71.3,1006.5,2.7,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,58.0,3.0,MEDIUM,15.0,True,1,13.0,True,,82.302,False,False,20.2,24.4,71.2,1006.6,3.2,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,59.0,3.0,MEDIUM,16.0,True,1,13.0,True,,80.621,False,False,20.2,24.4,71.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,60.0,3.0,MEDIUM,17.0,True,1,13.0,True,,80.595,False,False,20.2,24.4,71.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,61.0,3.0,MEDIUM,18.0,True,1,13.0,True,,80.436,False,False,20.1,24.3,72.3,1006.6,2.7,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,62.0,3.0,MEDIUM,19.0,True,1,13.0,True,,80.285,False,False,20.1,24.2,72.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,63.0,3.0,MEDIUM,20.0,True,1,13.0,True,,80.343,False,False,20.1,24.2,72.7,1006.6,3.0,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,64.0,3.0,MEDIUM,21.0,True,1,13.0,True,,80.45,False,False,20.0,24.2,72.9,1006.5,3.4,False,2020,12,Portuguese Grand Prix
+NOR,McLaren,65.0,3.0,MEDIUM,22.0,True,1,13.0,True,,79.36,False,False,20.0,24.1,73.0,1006.6,3.3,False,2020,12,Portuguese Grand Prix
+RUS,Williams,1.0,1.0,MEDIUM,1.0,True,12,13.0,False,,101.407,False,False,20.5,25.3,66.9,1007.8,4.4,False,2020,12,Portuguese Grand Prix
+RUS,Williams,2.0,1.0,MEDIUM,2.0,True,1,13.0,True,,90.752,False,False,20.4,25.4,67.3,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+RUS,Williams,3.0,1.0,MEDIUM,3.0,True,1,13.0,True,,86.337,False,False,20.5,25.4,67.9,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+RUS,Williams,4.0,1.0,MEDIUM,4.0,True,1,13.0,True,,85.251,False,False,20.5,25.0,67.7,1007.7,5.0,False,2020,12,Portuguese Grand Prix
+RUS,Williams,5.0,1.0,MEDIUM,5.0,True,1,13.0,True,,83.914,False,False,20.5,25.4,67.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+RUS,Williams,6.0,1.0,MEDIUM,6.0,True,1,13.0,True,,83.729,False,False,20.5,25.4,67.6,1007.8,2.5,False,2020,12,Portuguese Grand Prix
+RUS,Williams,7.0,1.0,MEDIUM,7.0,True,1,13.0,True,,83.65,False,False,20.5,25.5,67.4,1007.8,3.7,False,2020,12,Portuguese Grand Prix
+RUS,Williams,8.0,1.0,MEDIUM,8.0,True,1,13.0,True,,84.076,False,False,20.6,25.6,66.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+RUS,Williams,9.0,1.0,MEDIUM,9.0,True,1,13.0,True,,84.013,False,False,20.6,25.7,66.9,1007.7,2.7,False,2020,12,Portuguese Grand Prix
+RUS,Williams,10.0,1.0,MEDIUM,10.0,True,1,13.0,True,,84.184,False,False,20.7,26.5,66.7,1007.6,2.5,False,2020,12,Portuguese Grand Prix
+RUS,Williams,11.0,1.0,MEDIUM,11.0,True,1,13.0,True,,84.198,False,False,20.8,26.6,66.6,1007.6,3.0,False,2020,12,Portuguese Grand Prix
+RUS,Williams,12.0,1.0,MEDIUM,12.0,True,1,12.0,True,,84.228,False,False,20.9,26.6,66.4,1007.6,2.3,False,2020,12,Portuguese Grand Prix
+RUS,Williams,13.0,1.0,MEDIUM,13.0,True,1,12.0,True,,84.893,False,False,21.0,27.0,66.2,1007.5,3.7,False,2020,12,Portuguese Grand Prix
+RUS,Williams,14.0,1.0,MEDIUM,14.0,True,1,13.0,True,,84.704,False,False,21.0,27.1,66.2,1007.4,4.3,False,2020,12,Portuguese Grand Prix
+RUS,Williams,15.0,1.0,MEDIUM,15.0,True,1,12.0,True,,83.851,False,False,21.0,27.4,65.9,1007.4,2.9,False,2020,12,Portuguese Grand Prix
+RUS,Williams,16.0,1.0,MEDIUM,16.0,True,1,12.0,True,,83.904,False,False,20.9,27.5,66.5,1007.5,3.8,False,2020,12,Portuguese Grand Prix
+RUS,Williams,17.0,1.0,MEDIUM,17.0,True,1,12.0,True,,83.774,False,False,21.0,27.3,66.6,1007.4,2.5,False,2020,12,Portuguese Grand Prix
+RUS,Williams,18.0,1.0,MEDIUM,18.0,True,1,11.0,True,,84.045,False,False,21.0,27.1,66.0,1007.4,3.5,False,2020,12,Portuguese Grand Prix
+RUS,Williams,19.0,1.0,MEDIUM,19.0,True,1,10.0,True,,82.887,False,False,20.8,26.8,66.0,1007.3,3.2,False,2020,12,Portuguese Grand Prix
+RUS,Williams,20.0,1.0,MEDIUM,20.0,True,1,9.0,True,,83.268,False,False,20.6,26.4,66.0,1007.3,6.4,False,2020,12,Portuguese Grand Prix
+RUS,Williams,21.0,1.0,MEDIUM,21.0,True,1,9.0,True,,83.658,False,False,20.5,26.1,67.1,1007.4,3.9,False,2020,12,Portuguese Grand Prix
+RUS,Williams,22.0,1.0,MEDIUM,22.0,True,1,9.0,True,,83.226,False,False,20.6,26.0,67.5,1007.3,2.6,False,2020,12,Portuguese Grand Prix
+RUS,Williams,23.0,1.0,MEDIUM,23.0,True,1,9.0,True,,83.112,False,False,20.7,25.8,67.8,1007.3,3.0,False,2020,12,Portuguese Grand Prix
+RUS,Williams,24.0,1.0,MEDIUM,24.0,True,1,9.0,True,,83.184,False,False,20.6,25.8,68.3,1007.3,4.4,False,2020,12,Portuguese Grand Prix
+RUS,Williams,25.0,1.0,MEDIUM,25.0,True,1,10.0,True,,83.952,False,False,20.5,25.8,68.1,1007.2,4.8,False,2020,12,Portuguese Grand Prix
+RUS,Williams,26.0,1.0,MEDIUM,26.0,True,1,10.0,True,,83.205,False,False,20.5,25.8,67.6,1007.2,5.8,False,2020,12,Portuguese Grand Prix
+RUS,Williams,27.0,1.0,MEDIUM,27.0,True,1,9.0,True,,83.666,False,False,20.5,25.6,67.8,1007.3,4.1,False,2020,12,Portuguese Grand Prix
+RUS,Williams,28.0,1.0,MEDIUM,28.0,True,1,8.0,True,,82.824,False,False,20.5,25.5,68.2,1007.4,4.7,False,2020,12,Portuguese Grand Prix
+RUS,Williams,29.0,1.0,MEDIUM,29.0,True,1,7.0,True,,82.948,False,False,20.5,25.4,68.4,1007.4,5.5,False,2020,12,Portuguese Grand Prix
+RUS,Williams,30.0,1.0,MEDIUM,30.0,True,1,7.0,True,,82.668,False,False,20.3,25.3,68.1,1007.1,5.4,False,2020,12,Portuguese Grand Prix
+RUS,Williams,31.0,1.0,MEDIUM,31.0,True,1,7.0,True,,82.763,False,False,20.4,25.6,66.9,1007.2,4.2,False,2020,12,Portuguese Grand Prix
+RUS,Williams,32.0,1.0,MEDIUM,32.0,True,1,7.0,True,,82.864,False,False,20.4,25.6,66.9,1007.2,4.2,False,2020,12,Portuguese Grand Prix
+RUS,Williams,33.0,1.0,MEDIUM,33.0,True,1,7.0,True,,82.509,False,False,20.5,25.7,67.5,1007.1,3.1,False,2020,12,Portuguese Grand Prix
+RUS,Williams,34.0,1.0,MEDIUM,34.0,True,1,7.0,True,,83.006,False,False,20.5,25.7,67.5,1007.1,3.9,False,2020,12,Portuguese Grand Prix
+RUS,Williams,35.0,1.0,MEDIUM,35.0,True,1,7.0,True,,83.337,False,False,20.6,25.8,67.5,1007.0,3.7,False,2020,12,Portuguese Grand Prix
+RUS,Williams,36.0,1.0,MEDIUM,36.0,True,1,7.0,False,,87.433,True,False,20.5,26.0,67.8,1007.0,3.5,False,2020,12,Portuguese Grand Prix
+RUS,Williams,37.0,2.0,HARD,1.0,True,1,15.0,False,,113.167,False,True,20.6,26.1,67.4,1007.0,3.7,False,2020,12,Portuguese Grand Prix
+RUS,Williams,38.0,2.0,HARD,2.0,True,1,15.0,True,,82.841,False,False,20.6,26.1,67.5,1007.0,2.5,False,2020,12,Portuguese Grand Prix
+RUS,Williams,39.0,2.0,HARD,3.0,True,1,15.0,True,,82.392,False,False,20.5,25.9,67.8,1006.9,4.3,False,2020,12,Portuguese Grand Prix
+RUS,Williams,40.0,2.0,HARD,4.0,True,1,15.0,True,,81.887,False,False,20.5,25.8,68.3,1007.0,3.3,False,2020,12,Portuguese Grand Prix
+RUS,Williams,41.0,2.0,HARD,5.0,True,1,15.0,True,,83.321,False,False,20.5,25.9,68.8,1007.1,5.1,False,2020,12,Portuguese Grand Prix
+RUS,Williams,42.0,2.0,HARD,6.0,True,1,15.0,True,,82.11,False,False,20.4,25.7,69.2,1006.9,5.8,False,2020,12,Portuguese Grand Prix
+RUS,Williams,43.0,2.0,HARD,7.0,True,1,15.0,True,,83.065,False,False,20.4,25.7,69.2,1006.9,5.8,False,2020,12,Portuguese Grand Prix
+RUS,Williams,44.0,2.0,HARD,8.0,True,1,14.0,True,,83.956,False,False,20.3,25.3,69.6,1006.8,6.4,False,2020,12,Portuguese Grand Prix
+RUS,Williams,45.0,2.0,HARD,9.0,True,1,14.0,True,,82.303,False,False,20.3,25.2,69.5,1007.0,4.9,False,2020,12,Portuguese Grand Prix
+RUS,Williams,46.0,2.0,HARD,10.0,True,1,14.0,True,,81.861,False,False,20.2,25.1,70.0,1006.9,5.1,False,2020,12,Portuguese Grand Prix
+RUS,Williams,47.0,2.0,HARD,11.0,True,1,14.0,True,,82.522,False,False,20.4,25.5,69.3,1006.9,4.7,False,2020,12,Portuguese Grand Prix
+RUS,Williams,48.0,2.0,HARD,12.0,True,1,14.0,True,,84.205,False,False,20.4,25.5,69.3,1006.9,4.7,False,2020,12,Portuguese Grand Prix
+RUS,Williams,49.0,2.0,HARD,13.0,True,1,14.0,True,,83.007,False,False,20.4,25.5,69.0,1006.8,4.0,False,2020,12,Portuguese Grand Prix
+RUS,Williams,50.0,2.0,HARD,14.0,True,1,14.0,True,,82.195,False,False,20.5,25.7,68.8,1006.8,3.5,False,2020,12,Portuguese Grand Prix
+RUS,Williams,51.0,2.0,HARD,15.0,True,1,13.0,True,,81.469,False,False,20.5,25.6,68.6,1006.7,4.3,False,2020,12,Portuguese Grand Prix
+RUS,Williams,52.0,2.0,HARD,16.0,True,1,13.0,True,,82.242,False,False,20.4,25.2,69.1,1006.6,6.1,False,2020,12,Portuguese Grand Prix
+RUS,Williams,53.0,2.0,HARD,17.0,True,1,13.0,True,,81.943,False,False,20.2,24.7,70.7,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+RUS,Williams,54.0,2.0,HARD,18.0,True,1,13.0,True,,81.662,False,False,20.2,24.7,70.8,1006.6,4.4,False,2020,12,Portuguese Grand Prix
+RUS,Williams,55.0,2.0,HARD,19.0,True,1,13.0,True,,81.515,False,False,20.2,24.7,70.9,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+RUS,Williams,56.0,2.0,HARD,20.0,True,1,13.0,True,,81.865,False,False,20.2,24.5,71.1,1006.6,2.0,False,2020,12,Portuguese Grand Prix
+RUS,Williams,57.0,2.0,HARD,21.0,True,1,13.0,True,,81.563,False,False,20.2,24.5,71.3,1006.5,2.7,False,2020,12,Portuguese Grand Prix
+RUS,Williams,58.0,2.0,HARD,22.0,True,1,14.0,True,,83.867,False,False,20.2,24.4,71.2,1006.6,3.2,False,2020,12,Portuguese Grand Prix
+RUS,Williams,59.0,2.0,HARD,23.0,True,1,14.0,True,,81.943,False,False,20.2,24.4,71.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+RUS,Williams,60.0,2.0,HARD,24.0,True,1,14.0,True,,81.478,False,False,20.2,24.4,71.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+RUS,Williams,61.0,2.0,HARD,25.0,True,1,14.0,True,,80.884,False,False,20.1,24.3,72.3,1006.6,2.7,False,2020,12,Portuguese Grand Prix
+RUS,Williams,62.0,2.0,HARD,26.0,True,1,14.0,True,,80.882,False,False,20.1,24.2,72.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+RUS,Williams,63.0,2.0,HARD,27.0,True,1,14.0,True,,81.047,False,False,20.1,24.2,72.7,1006.6,3.0,False,2020,12,Portuguese Grand Prix
+RUS,Williams,64.0,2.0,HARD,28.0,True,1,14.0,True,,81.019,False,False,20.0,24.2,72.9,1006.5,3.4,False,2020,12,Portuguese Grand Prix
+RUS,Williams,65.0,2.0,HARD,29.0,True,1,14.0,True,,81.41,False,False,20.0,24.1,73.0,1006.6,3.3,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,1.0,1.0,MEDIUM,1.0,True,12,14.0,False,,101.422,False,False,20.5,25.3,66.9,1007.8,4.4,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,2.0,1.0,MEDIUM,2.0,True,1,14.0,True,,91.39,False,False,20.4,25.4,67.3,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,3.0,1.0,MEDIUM,3.0,True,1,14.0,True,,86.635,False,False,20.5,25.4,67.9,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,4.0,1.0,MEDIUM,4.0,True,1,14.0,True,,85.466,False,False,20.5,25.0,67.7,1007.7,5.0,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,5.0,1.0,MEDIUM,5.0,True,1,14.0,True,,83.742,False,False,20.5,25.4,67.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,6.0,1.0,MEDIUM,6.0,True,1,14.0,True,,83.586,False,False,20.5,25.4,67.6,1007.8,2.5,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,7.0,1.0,MEDIUM,7.0,True,1,14.0,True,,83.366,False,False,20.5,25.5,67.4,1007.8,3.7,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,8.0,1.0,MEDIUM,8.0,True,1,14.0,True,,84.182,False,False,20.6,25.6,66.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,9.0,1.0,MEDIUM,9.0,True,1,14.0,True,,83.95,False,False,20.6,25.7,66.9,1007.7,2.7,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,10.0,1.0,MEDIUM,10.0,True,1,14.0,True,,83.963,False,False,20.7,26.5,66.7,1007.6,2.5,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,11.0,1.0,MEDIUM,11.0,True,1,14.0,True,,84.459,False,False,20.8,26.6,66.6,1007.6,3.0,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,12.0,1.0,MEDIUM,12.0,True,1,14.0,True,,85.013,False,False,20.9,26.6,66.4,1007.6,2.3,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,13.0,1.0,MEDIUM,13.0,True,1,14.0,True,,84.469,False,False,21.0,27.0,66.2,1007.5,3.7,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,14.0,1.0,MEDIUM,14.0,True,1,14.0,True,,84.337,False,False,21.0,27.1,66.2,1007.4,4.3,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,15.0,1.0,MEDIUM,15.0,True,1,13.0,True,,84.08,False,False,21.0,27.4,65.9,1007.4,2.9,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,16.0,1.0,MEDIUM,16.0,True,1,13.0,True,,83.827,False,False,20.9,27.5,66.5,1007.5,3.8,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,17.0,1.0,MEDIUM,17.0,True,1,13.0,True,,83.651,False,False,21.0,27.3,66.6,1007.4,2.5,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,18.0,1.0,MEDIUM,18.0,True,1,12.0,True,,84.181,False,False,21.0,27.1,66.0,1007.4,3.5,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,19.0,1.0,MEDIUM,19.0,True,1,11.0,True,,83.215,False,False,20.8,26.8,66.0,1007.3,3.2,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,20.0,1.0,MEDIUM,20.0,True,1,10.0,True,,83.705,False,False,20.6,26.4,66.0,1007.3,6.4,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,21.0,1.0,MEDIUM,21.0,True,1,10.0,True,,83.989,False,False,20.5,26.1,67.1,1007.4,3.9,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,22.0,1.0,MEDIUM,22.0,True,1,10.0,True,,83.223,False,False,20.6,26.0,67.5,1007.3,2.6,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,23.0,1.0,MEDIUM,23.0,True,1,11.0,True,,84.759,False,False,20.7,25.8,67.8,1007.3,3.0,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,24.0,1.0,MEDIUM,24.0,True,1,12.0,True,,83.961,False,False,20.6,25.8,68.3,1007.3,4.4,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,25.0,1.0,MEDIUM,25.0,True,1,11.0,True,,83.442,False,False,20.5,25.8,68.1,1007.2,4.8,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,26.0,1.0,MEDIUM,26.0,True,1,11.0,True,,83.519,False,False,20.5,25.8,67.6,1007.2,5.8,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,27.0,1.0,MEDIUM,27.0,True,1,10.0,True,,83.831,False,False,20.5,25.6,67.8,1007.3,4.1,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,28.0,1.0,MEDIUM,28.0,True,1,10.0,False,,87.016,True,False,20.5,25.5,68.2,1007.4,4.7,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,29.0,2.0,HARD,1.0,True,1,16.0,False,,107.791,False,True,20.5,25.4,68.4,1007.4,5.5,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,30.0,2.0,HARD,2.0,True,1,16.0,True,,83.491,False,False,20.3,25.3,68.1,1007.1,5.4,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,31.0,2.0,HARD,3.0,True,1,16.0,True,,82.769,False,False,20.4,25.6,66.9,1007.2,4.2,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,32.0,2.0,HARD,4.0,True,1,15.0,True,,82.435,False,False,20.4,25.7,67.5,1007.1,2.8,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,33.0,2.0,HARD,5.0,True,1,15.0,True,,82.321,False,False,20.5,25.7,67.5,1007.1,3.1,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,34.0,2.0,HARD,6.0,True,1,15.0,True,,82.945,False,False,20.6,25.8,67.5,1007.0,3.7,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,35.0,2.0,HARD,7.0,True,1,15.0,True,,82.598,False,False,20.5,25.9,67.7,1007.1,3.1,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,36.0,2.0,HARD,8.0,True,1,15.0,True,,82.886,False,False,20.5,26.0,67.8,1007.0,3.5,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,37.0,2.0,HARD,9.0,True,1,14.0,True,,83.815,False,False,20.6,26.1,67.5,1007.0,2.5,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,38.0,2.0,HARD,10.0,True,1,14.0,True,,82.789,False,False,20.6,26.1,67.5,1007.0,2.5,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,39.0,2.0,HARD,11.0,True,1,14.0,True,,82.42,False,False,20.5,25.9,67.8,1006.9,4.3,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,40.0,2.0,HARD,12.0,True,1,14.0,True,,82.301,False,False,20.5,25.8,68.3,1007.0,3.3,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,41.0,2.0,HARD,13.0,True,1,14.0,True,,82.825,False,False,20.5,25.9,68.8,1007.1,5.1,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,42.0,2.0,HARD,14.0,True,1,14.0,True,,82.702,False,False,20.4,25.7,69.2,1006.9,5.8,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,43.0,2.0,HARD,15.0,True,1,14.0,True,,82.447,False,False,20.4,25.7,69.2,1006.9,5.8,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,44.0,2.0,HARD,16.0,True,1,13.0,True,,84.095,False,False,20.3,25.3,69.6,1006.8,6.4,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,45.0,2.0,HARD,17.0,True,1,13.0,True,,82.401,False,False,20.3,25.2,69.5,1007.0,4.9,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,46.0,2.0,HARD,18.0,True,1,13.0,True,,81.893,False,False,20.2,25.1,70.0,1006.9,5.1,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,47.0,2.0,HARD,19.0,True,1,13.0,True,,82.953,False,False,20.4,25.5,69.3,1006.9,4.7,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,48.0,2.0,HARD,20.0,True,1,13.0,True,,84.18,False,False,20.4,25.5,69.3,1006.9,4.7,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,49.0,2.0,HARD,21.0,True,1,13.0,True,,82.537,False,False,20.4,25.5,69.0,1006.8,4.0,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,50.0,2.0,HARD,22.0,True,1,13.0,True,,82.872,False,False,20.5,25.7,68.8,1006.8,3.5,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,51.0,2.0,HARD,23.0,True,1,14.0,True,,83.262,False,False,20.5,25.6,68.6,1006.7,4.3,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,52.0,2.0,HARD,24.0,True,1,14.0,True,,82.375,False,False,20.2,24.7,70.7,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,53.0,2.0,HARD,25.0,True,1,14.0,True,,82.451,False,False,20.2,24.7,70.7,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,54.0,2.0,HARD,26.0,True,1,14.0,True,,82.452,False,False,20.2,24.7,70.8,1006.6,4.4,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,55.0,2.0,HARD,27.0,True,1,15.0,True,,83.157,False,False,20.2,24.7,70.9,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,56.0,2.0,HARD,28.0,True,1,15.0,True,,82.475,False,False,20.2,24.5,71.1,1006.6,2.0,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,57.0,2.0,HARD,29.0,True,1,15.0,True,,82.294,False,False,20.2,24.5,71.3,1006.5,2.7,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,58.0,2.0,HARD,30.0,True,1,15.0,True,,82.254,False,False,20.2,24.4,71.2,1006.6,3.2,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,59.0,2.0,HARD,31.0,True,1,15.0,True,,82.022,False,False,20.2,24.4,71.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,60.0,2.0,HARD,32.0,True,1,15.0,True,,84.005,False,False,20.2,24.4,71.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,61.0,2.0,HARD,33.0,True,1,15.0,True,,82.783,False,False,20.1,24.3,72.3,1006.6,2.7,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,62.0,2.0,HARD,34.0,True,1,15.0,True,,82.038,False,False,20.1,24.2,72.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,63.0,2.0,HARD,35.0,True,1,15.0,True,,82.248,False,False,20.0,24.2,72.9,1006.5,3.4,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,64.0,2.0,HARD,36.0,True,1,15.0,True,,81.995,False,False,20.0,24.2,72.9,1006.5,3.4,False,2020,12,Portuguese Grand Prix
+GIO,Alfa Romeo Racing,65.0,2.0,HARD,37.0,True,1,15.0,True,,81.965,False,False,20.0,24.1,73.0,1006.6,3.3,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,1.0,1.0,HARD,1.0,True,12,17.0,False,,102.744,False,False,20.5,25.3,66.9,1007.8,4.4,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,2.0,1.0,HARD,2.0,True,1,18.0,True,,91.474,False,False,20.4,25.4,67.3,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,3.0,1.0,HARD,3.0,True,1,18.0,True,,87.604,False,False,20.5,25.4,67.9,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,4.0,1.0,HARD,4.0,True,1,18.0,True,,85.867,False,False,20.5,25.0,67.7,1007.7,5.0,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,5.0,1.0,HARD,5.0,True,1,19.0,True,,86.385,False,False,20.5,25.4,67.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,6.0,1.0,HARD,6.0,True,1,19.0,True,,84.574,False,False,20.5,25.4,67.6,1007.8,2.5,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,7.0,1.0,HARD,7.0,True,1,19.0,True,,84.628,False,False,20.5,25.5,66.8,1007.8,4.0,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,8.0,1.0,HARD,8.0,True,1,19.0,True,,84.032,False,False,20.6,25.6,66.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,9.0,1.0,HARD,9.0,True,1,19.0,True,,84.188,False,False,20.6,25.7,66.9,1007.7,2.7,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,10.0,1.0,HARD,10.0,True,1,19.0,True,,83.679,False,False,20.7,26.5,66.7,1007.6,2.5,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,11.0,1.0,HARD,11.0,True,1,19.0,True,,83.575,False,False,20.8,26.6,66.6,1007.6,3.0,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,12.0,1.0,HARD,12.0,True,1,18.0,True,,83.713,False,False,21.0,26.7,66.0,1007.5,2.7,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,13.0,1.0,HARD,13.0,True,1,17.0,True,,83.094,False,False,21.0,27.0,66.2,1007.5,3.7,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,14.0,1.0,HARD,14.0,True,1,17.0,True,,84.032,False,False,21.0,27.1,66.2,1007.4,4.3,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,15.0,1.0,HARD,15.0,True,1,17.0,True,,84.58,False,False,21.0,27.4,65.9,1007.4,2.9,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,16.0,1.0,HARD,16.0,True,1,17.0,True,,84.254,False,False,20.9,27.5,66.5,1007.5,3.8,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,17.0,1.0,HARD,17.0,True,1,17.0,True,,84.084,False,False,21.0,27.3,66.6,1007.4,2.5,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,18.0,1.0,HARD,18.0,True,1,17.0,True,,84.185,False,False,21.0,27.1,66.0,1007.4,3.5,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,19.0,1.0,HARD,19.0,True,1,15.0,True,,84.025,False,False,20.8,26.8,66.0,1007.3,3.2,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,20.0,1.0,HARD,20.0,True,1,14.0,True,,83.831,False,False,20.6,26.4,66.0,1007.3,6.4,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,21.0,1.0,HARD,21.0,True,1,14.0,True,,83.727,False,False,20.5,26.1,67.1,1007.4,3.9,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,22.0,1.0,HARD,22.0,True,1,14.0,True,,83.338,False,False,20.6,26.0,68.0,1007.4,2.8,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,23.0,1.0,HARD,23.0,True,1,14.0,True,,83.362,False,False,20.7,25.8,67.8,1007.3,3.0,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,24.0,1.0,HARD,24.0,True,1,14.0,True,,83.742,False,False,20.6,25.8,68.3,1007.3,4.4,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,25.0,1.0,HARD,25.0,True,1,14.0,True,,83.614,False,False,20.5,25.8,68.1,1007.2,4.8,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,26.0,1.0,HARD,26.0,True,1,12.0,True,,83.626,False,False,20.5,25.8,67.6,1007.2,5.8,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,27.0,1.0,HARD,27.0,True,1,11.0,True,,83.972,False,False,20.4,25.6,68.1,1007.3,3.9,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,28.0,1.0,HARD,28.0,True,1,12.0,True,,84.907,False,False,20.5,25.5,68.2,1007.4,4.7,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,29.0,1.0,HARD,29.0,True,1,11.0,True,,83.688,False,False,20.5,25.4,68.4,1007.4,5.5,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,30.0,1.0,HARD,30.0,True,1,12.0,True,,84.385,False,False,20.3,25.3,68.1,1007.1,5.4,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,31.0,1.0,HARD,31.0,True,1,13.0,False,,87.858,True,False,20.4,25.6,66.9,1007.2,4.2,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,32.0,2.0,MEDIUM,1.0,True,1,18.0,False,,108.107,False,True,20.4,25.7,67.5,1007.1,2.8,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,33.0,2.0,MEDIUM,2.0,True,1,19.0,True,,83.837,False,False,20.5,25.7,67.5,1007.1,3.1,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,34.0,2.0,MEDIUM,3.0,True,1,19.0,True,,83.048,False,False,20.6,25.8,67.5,1007.0,3.7,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,35.0,2.0,MEDIUM,4.0,True,1,19.0,True,,84.1,False,False,20.5,25.9,67.7,1007.1,3.1,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,36.0,2.0,MEDIUM,5.0,True,1,19.0,True,,83.296,False,False,20.6,26.1,67.4,1007.0,3.7,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,37.0,2.0,MEDIUM,6.0,True,1,19.0,True,,83.719,False,False,20.6,26.1,67.5,1007.0,2.5,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,38.0,2.0,MEDIUM,7.0,True,1,18.0,True,,83.472,False,False,20.6,26.1,67.5,1007.0,2.5,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,39.0,2.0,MEDIUM,8.0,True,1,18.0,True,,82.755,False,False,20.5,25.9,67.8,1006.9,4.3,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,40.0,2.0,MEDIUM,9.0,True,1,18.0,True,,84.17,False,False,20.5,25.8,68.3,1007.0,3.3,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,41.0,2.0,MEDIUM,10.0,True,1,18.0,True,,82.625,False,False,20.5,25.9,68.6,1007.0,4.2,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,42.0,2.0,MEDIUM,11.0,True,1,18.0,True,,82.428,False,False,20.4,25.7,69.2,1006.9,5.8,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,43.0,2.0,MEDIUM,12.0,True,1,18.0,True,,82.504,False,False,20.4,25.7,69.2,1006.9,5.8,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,44.0,2.0,MEDIUM,13.0,True,1,18.0,True,,83.481,False,False,20.3,25.3,69.6,1006.8,6.4,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,45.0,2.0,MEDIUM,14.0,True,1,18.0,True,,82.354,False,False,20.3,25.2,69.5,1007.0,4.9,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,46.0,2.0,MEDIUM,15.0,True,1,18.0,True,,82.496,False,False,20.2,25.1,70.0,1006.9,5.1,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,47.0,2.0,MEDIUM,16.0,True,1,18.0,True,,82.308,False,False,20.4,25.5,69.3,1006.9,4.7,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,48.0,2.0,MEDIUM,17.0,True,1,18.0,True,,83.538,False,False,20.4,25.5,69.3,1006.9,4.7,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,49.0,2.0,MEDIUM,18.0,True,1,18.0,True,,82.218,False,False,20.5,25.7,68.8,1006.7,4.4,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,50.0,2.0,MEDIUM,19.0,True,1,18.0,True,,82.793,False,False,20.5,25.7,68.8,1006.8,3.5,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,51.0,2.0,MEDIUM,20.0,True,1,18.0,True,,82.188,False,False,20.5,25.6,68.6,1006.7,4.3,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,52.0,2.0,MEDIUM,21.0,True,1,18.0,True,,81.946,False,False,20.2,24.7,70.7,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,53.0,2.0,MEDIUM,22.0,True,1,18.0,True,,81.917,False,False,20.2,24.7,70.7,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,54.0,2.0,MEDIUM,23.0,True,1,18.0,True,,81.789,False,False,20.2,24.7,70.8,1006.6,4.4,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,55.0,2.0,MEDIUM,24.0,True,1,18.0,True,,81.721,False,False,20.2,24.7,70.9,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,56.0,2.0,MEDIUM,25.0,True,1,17.0,True,,82.003,False,False,20.2,24.5,71.1,1006.6,2.0,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,57.0,2.0,MEDIUM,26.0,True,1,17.0,True,,82.367,False,False,20.2,24.4,71.2,1006.6,3.2,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,58.0,2.0,MEDIUM,27.0,True,1,17.0,True,,81.609,False,False,20.2,24.4,71.2,1006.6,3.2,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,59.0,2.0,MEDIUM,28.0,True,1,17.0,True,,81.667,False,False,20.2,24.4,71.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,60.0,2.0,MEDIUM,29.0,True,1,17.0,True,,81.715,False,False,20.1,24.4,71.9,1006.5,3.0,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,61.0,2.0,MEDIUM,30.0,True,1,17.0,True,,81.478,False,False,20.1,24.3,72.3,1006.6,2.7,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,62.0,2.0,MEDIUM,31.0,True,1,17.0,True,,81.465,False,False,20.1,24.2,72.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,63.0,2.0,MEDIUM,32.0,True,1,17.0,True,,81.46,False,False,20.0,24.2,72.9,1006.5,3.4,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,64.0,2.0,MEDIUM,33.0,True,1,17.0,True,,81.712,False,False,20.0,24.2,72.9,1006.5,3.4,False,2020,12,Portuguese Grand Prix
+MAG,Haas F1 Team,65.0,2.0,MEDIUM,34.0,True,1,17.0,True,,81.822,False,False,20.0,24.1,73.0,1006.6,3.3,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,1.0,1.0,MEDIUM,1.0,True,12,16.0,False,,102.259,False,False,20.5,25.3,66.9,1007.8,4.4,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,2.0,1.0,MEDIUM,2.0,True,1,15.0,True,,90.64,False,False,20.4,25.4,67.3,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,3.0,1.0,MEDIUM,3.0,True,1,15.0,True,,87.253,False,False,20.5,25.4,67.9,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,4.0,1.0,MEDIUM,4.0,True,1,15.0,True,,85.324,False,False,20.5,25.0,67.7,1007.7,5.0,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,5.0,1.0,MEDIUM,5.0,True,1,15.0,True,,84.184,False,False,20.5,25.4,67.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,6.0,1.0,MEDIUM,6.0,True,1,15.0,True,,83.674,False,False,20.5,25.4,67.6,1007.8,2.5,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,7.0,1.0,MEDIUM,7.0,True,1,16.0,True,,84.655,False,False,20.5,25.5,66.8,1007.8,4.0,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,8.0,1.0,MEDIUM,8.0,True,1,16.0,True,,84.229,False,False,20.6,25.6,66.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,9.0,1.0,MEDIUM,9.0,True,1,17.0,True,,84.958,False,False,20.6,25.7,66.9,1007.7,2.7,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,10.0,1.0,MEDIUM,10.0,True,1,17.0,True,,84.612,False,False,20.7,26.5,66.7,1007.6,2.5,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,11.0,1.0,MEDIUM,11.0,True,1,17.0,True,,83.542,False,False,20.8,26.6,66.6,1007.6,3.0,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,12.0,1.0,MEDIUM,12.0,True,1,16.0,True,,84.391,False,False,21.0,26.7,66.0,1007.5,2.7,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,13.0,1.0,MEDIUM,13.0,True,1,16.0,True,,83.959,False,False,21.0,27.0,66.2,1007.5,3.7,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,14.0,1.0,MEDIUM,14.0,True,1,16.0,True,,84.404,False,False,21.0,27.1,66.2,1007.4,4.3,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,15.0,1.0,MEDIUM,15.0,True,1,15.0,True,,84.036,False,False,21.0,27.4,65.9,1007.4,2.9,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,16.0,1.0,MEDIUM,16.0,True,1,16.0,True,,84.621,False,False,20.9,27.5,66.5,1007.5,3.8,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,17.0,1.0,MEDIUM,17.0,True,1,16.0,True,,83.195,False,False,21.0,27.3,66.6,1007.4,2.5,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,18.0,1.0,MEDIUM,18.0,True,1,15.0,True,,83.767,False,False,21.0,27.1,66.0,1007.4,3.5,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,19.0,1.0,MEDIUM,19.0,True,1,14.0,True,,83.854,False,False,20.8,26.8,66.0,1007.3,3.2,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,20.0,1.0,MEDIUM,20.0,True,1,13.0,True,,83.675,False,False,20.6,26.4,66.0,1007.3,6.4,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,21.0,1.0,MEDIUM,21.0,True,1,13.0,True,,83.72,False,False,20.5,26.1,67.1,1007.4,3.9,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,22.0,1.0,MEDIUM,22.0,True,1,13.0,True,,83.201,False,False,20.6,26.0,68.0,1007.4,2.8,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,23.0,1.0,MEDIUM,23.0,True,1,13.0,True,,83.873,False,False,20.7,25.8,67.8,1007.3,3.0,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,24.0,1.0,MEDIUM,24.0,True,1,13.0,True,,83.43,False,False,20.6,25.8,68.3,1007.3,4.4,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,25.0,1.0,MEDIUM,25.0,True,1,12.0,True,,83.253,False,False,20.5,25.8,68.1,1007.2,4.8,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,26.0,1.0,MEDIUM,26.0,True,1,13.0,False,,87.519,True,False,20.5,25.8,67.6,1007.2,5.8,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,27.0,2.0,HARD,1.0,True,1,17.0,False,,107.973,False,True,20.4,25.6,68.1,1007.3,3.9,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,28.0,2.0,HARD,2.0,True,1,17.0,True,,83.814,False,False,20.5,25.5,68.2,1007.4,4.7,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,29.0,2.0,HARD,3.0,True,1,17.0,True,,82.653,False,False,20.4,25.4,69.0,1007.1,6.0,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,30.0,2.0,HARD,4.0,True,1,17.0,True,,84.05,False,False,20.3,25.3,68.1,1007.1,5.4,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,31.0,2.0,HARD,5.0,True,1,17.0,True,,82.901,False,False,20.4,25.6,66.9,1007.2,4.2,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,32.0,2.0,HARD,6.0,True,1,16.0,True,,82.877,False,False,20.4,25.7,67.5,1007.1,2.8,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,33.0,2.0,HARD,7.0,True,1,16.0,True,,83.382,False,False,20.5,25.7,67.5,1007.1,3.1,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,34.0,2.0,HARD,8.0,True,1,16.0,True,,83.261,False,False,20.6,25.8,67.5,1007.0,3.7,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,35.0,2.0,HARD,9.0,True,1,16.0,True,,82.529,False,False,20.5,25.9,67.7,1007.1,3.1,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,36.0,2.0,HARD,10.0,True,1,16.0,True,,82.989,False,False,20.5,26.0,67.8,1007.0,3.5,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,37.0,2.0,HARD,11.0,True,1,16.0,True,,82.552,False,False,20.6,26.1,67.5,1007.0,2.5,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,38.0,2.0,HARD,12.0,True,1,16.0,True,,83.231,False,False,20.6,26.1,67.5,1007.0,2.5,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,39.0,2.0,HARD,13.0,True,1,16.0,True,,82.565,False,False,20.5,25.9,67.8,1006.9,4.3,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,40.0,2.0,HARD,14.0,True,1,16.0,True,,82.486,False,False,20.5,25.8,68.3,1007.0,3.3,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,41.0,2.0,HARD,15.0,True,1,17.0,True,,85.019,False,False,20.5,25.9,68.8,1007.1,5.1,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,42.0,2.0,HARD,16.0,True,1,17.0,True,,83.239,False,False,20.4,25.7,69.2,1006.9,5.8,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,43.0,2.0,HARD,17.0,True,1,17.0,True,,82.646,False,False,20.4,25.7,69.2,1006.9,5.8,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,44.0,2.0,HARD,18.0,True,1,16.0,True,,82.588,False,False,20.3,25.3,69.6,1006.8,6.4,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,45.0,2.0,HARD,19.0,True,1,16.0,True,,82.251,False,False,20.3,25.2,69.5,1007.0,4.9,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,46.0,2.0,HARD,20.0,True,1,16.0,True,,84.521,False,False,20.2,25.1,70.0,1006.9,5.1,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,47.0,2.0,HARD,21.0,True,1,16.0,True,,81.989,False,False,20.4,25.5,69.3,1006.9,4.7,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,48.0,2.0,HARD,22.0,True,1,16.0,True,,82.04,False,False,20.4,25.5,69.3,1006.9,4.7,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,49.0,2.0,HARD,23.0,True,1,16.0,True,,82.72,False,False,20.4,25.5,69.0,1006.8,4.0,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,50.0,2.0,HARD,24.0,True,1,16.0,True,,82.255,False,False,20.5,25.7,68.8,1006.8,3.5,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,51.0,2.0,HARD,25.0,True,1,16.0,True,,81.985,False,False,20.5,25.6,68.6,1006.7,4.3,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,52.0,2.0,HARD,26.0,True,1,16.0,True,,82.678,False,False,20.2,24.7,70.7,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,53.0,2.0,HARD,27.0,True,1,17.0,True,,83.071,False,False,20.2,24.7,70.7,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,54.0,2.0,HARD,28.0,True,1,17.0,True,,82.115,False,False,20.2,24.7,70.8,1006.6,4.4,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,55.0,2.0,HARD,29.0,True,1,16.0,True,,82.819,False,False,20.2,24.7,70.9,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,56.0,2.0,HARD,30.0,True,1,16.0,True,,82.675,False,False,20.2,24.5,71.1,1006.6,2.0,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,57.0,2.0,HARD,31.0,True,1,16.0,True,,84.093,False,False,20.2,24.5,71.3,1006.5,2.7,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,58.0,2.0,HARD,32.0,True,1,16.0,True,,82.12,False,False,20.2,24.4,71.2,1006.6,3.2,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,59.0,2.0,HARD,33.0,True,1,16.0,True,,81.664,False,False,20.2,24.4,71.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,60.0,2.0,HARD,34.0,True,1,16.0,True,,81.868,False,False,20.1,24.4,71.9,1006.5,3.0,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,61.0,2.0,HARD,35.0,True,1,16.0,True,,82.244,False,False,20.1,24.3,72.3,1006.6,2.7,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,62.0,2.0,HARD,36.0,True,1,16.0,True,,81.819,False,False,20.1,24.2,72.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,63.0,2.0,HARD,37.0,True,1,16.0,True,,82.786,False,False,20.0,24.2,72.9,1006.5,3.4,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,64.0,2.0,HARD,38.0,True,1,16.0,True,,81.775,False,False,20.0,24.2,72.9,1006.5,3.4,False,2020,12,Portuguese Grand Prix
+GRO,Haas F1 Team,65.0,2.0,HARD,39.0,True,1,16.0,True,,82.001,False,False,20.0,24.1,73.0,1006.6,3.3,False,2020,12,Portuguese Grand Prix
+LAT,Williams,1.0,1.0,MEDIUM,1.0,True,12,18.0,False,,102.799,False,False,20.5,25.3,66.9,1007.8,4.4,False,2020,12,Portuguese Grand Prix
+LAT,Williams,2.0,1.0,MEDIUM,2.0,True,1,17.0,True,,90.786,False,False,20.4,25.4,67.3,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+LAT,Williams,3.0,1.0,MEDIUM,3.0,True,1,17.0,True,,87.829,False,False,20.5,25.4,67.9,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+LAT,Williams,4.0,1.0,MEDIUM,4.0,True,1,17.0,True,,85.193,False,False,20.5,25.0,67.7,1007.7,5.0,False,2020,12,Portuguese Grand Prix
+LAT,Williams,5.0,1.0,MEDIUM,5.0,True,1,17.0,True,,85.061,False,False,20.5,25.4,67.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+LAT,Williams,6.0,1.0,MEDIUM,6.0,True,1,17.0,True,,84.577,False,False,20.5,25.4,67.6,1007.8,2.5,False,2020,12,Portuguese Grand Prix
+LAT,Williams,7.0,1.0,MEDIUM,7.0,True,1,18.0,True,,85.431,False,False,20.5,25.5,66.8,1007.8,4.0,False,2020,12,Portuguese Grand Prix
+LAT,Williams,8.0,1.0,MEDIUM,8.0,True,1,18.0,True,,84.404,False,False,20.6,25.6,66.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+LAT,Williams,9.0,1.0,MEDIUM,9.0,True,1,18.0,True,,84.616,False,False,20.6,25.7,66.9,1007.7,2.7,False,2020,12,Portuguese Grand Prix
+LAT,Williams,10.0,1.0,MEDIUM,10.0,True,1,18.0,True,,83.853,False,False,20.7,26.5,66.7,1007.6,2.5,False,2020,12,Portuguese Grand Prix
+LAT,Williams,11.0,1.0,MEDIUM,11.0,True,1,18.0,True,,83.639,False,False,20.8,26.6,66.6,1007.6,3.0,False,2020,12,Portuguese Grand Prix
+LAT,Williams,12.0,1.0,MEDIUM,12.0,True,1,17.0,True,,83.973,False,False,21.0,26.7,66.0,1007.5,2.7,False,2020,12,Portuguese Grand Prix
+LAT,Williams,13.0,1.0,MEDIUM,13.0,True,1,19.0,True,,85.672,False,False,21.0,27.0,66.2,1007.5,3.7,False,2020,12,Portuguese Grand Prix
+LAT,Williams,14.0,1.0,MEDIUM,14.0,True,1,19.0,True,,84.099,False,False,21.0,27.1,66.2,1007.4,4.3,False,2020,12,Portuguese Grand Prix
+LAT,Williams,15.0,1.0,MEDIUM,15.0,True,1,18.0,True,,84.167,False,False,21.0,27.4,65.9,1007.4,2.9,False,2020,12,Portuguese Grand Prix
+LAT,Williams,16.0,1.0,MEDIUM,16.0,True,1,18.0,True,,84.051,False,False,20.9,27.5,66.5,1007.5,3.8,False,2020,12,Portuguese Grand Prix
+LAT,Williams,17.0,1.0,MEDIUM,17.0,True,1,18.0,True,,83.896,False,False,21.0,27.3,66.6,1007.4,2.5,False,2020,12,Portuguese Grand Prix
+LAT,Williams,18.0,1.0,MEDIUM,18.0,True,1,18.0,True,,84.178,False,False,21.0,27.1,66.0,1007.4,3.5,False,2020,12,Portuguese Grand Prix
+LAT,Williams,19.0,1.0,MEDIUM,19.0,True,1,16.0,True,,83.866,False,False,20.8,26.8,66.0,1007.3,3.2,False,2020,12,Portuguese Grand Prix
+LAT,Williams,20.0,1.0,MEDIUM,20.0,True,1,15.0,True,,84.312,False,False,20.6,26.4,66.0,1007.3,6.4,False,2020,12,Portuguese Grand Prix
+LAT,Williams,21.0,1.0,MEDIUM,21.0,True,1,15.0,True,,83.886,False,False,20.5,26.1,67.1,1007.4,3.9,False,2020,12,Portuguese Grand Prix
+LAT,Williams,22.0,1.0,MEDIUM,22.0,True,1,15.0,True,,83.804,False,False,20.6,26.0,68.0,1007.4,2.8,False,2020,12,Portuguese Grand Prix
+LAT,Williams,23.0,1.0,MEDIUM,23.0,True,1,15.0,True,,83.614,False,False,20.7,25.8,67.8,1007.3,3.0,False,2020,12,Portuguese Grand Prix
+LAT,Williams,24.0,1.0,MEDIUM,24.0,True,1,17.0,False,,87.384,True,False,20.6,25.8,68.3,1007.3,4.4,False,2020,12,Portuguese Grand Prix
+LAT,Williams,25.0,2.0,HARD,1.0,True,1,19.0,False,,106.986,False,True,20.5,25.8,68.1,1007.2,4.8,False,2020,12,Portuguese Grand Prix
+LAT,Williams,26.0,2.0,HARD,2.0,True,1,19.0,True,,84.723,False,False,20.5,25.6,67.8,1007.3,4.1,False,2020,12,Portuguese Grand Prix
+LAT,Williams,27.0,2.0,HARD,3.0,True,1,19.0,True,,83.955,False,False,20.4,25.6,68.1,1007.3,3.9,False,2020,12,Portuguese Grand Prix
+LAT,Williams,28.0,2.0,HARD,4.0,True,1,19.0,True,,83.357,False,False,20.5,25.5,68.2,1007.4,4.7,False,2020,12,Portuguese Grand Prix
+LAT,Williams,29.0,2.0,HARD,5.0,True,1,19.0,True,,83.029,False,False,20.4,25.4,69.0,1007.1,6.0,False,2020,12,Portuguese Grand Prix
+LAT,Williams,30.0,2.0,HARD,6.0,True,1,19.0,True,,83.635,False,False,20.3,25.3,68.1,1007.1,5.4,False,2020,12,Portuguese Grand Prix
+LAT,Williams,31.0,2.0,HARD,7.0,True,1,19.0,True,,84.284,False,False,20.4,25.6,66.9,1007.2,4.2,False,2020,12,Portuguese Grand Prix
+LAT,Williams,32.0,2.0,HARD,8.0,True,1,19.0,True,,84.185,False,False,20.4,25.7,67.5,1007.1,2.8,False,2020,12,Portuguese Grand Prix
+LAT,Williams,33.0,2.0,HARD,9.0,True,1,18.0,True,,82.636,False,False,20.5,25.7,67.5,1007.1,3.1,False,2020,12,Portuguese Grand Prix
+LAT,Williams,34.0,2.0,HARD,10.0,True,1,18.0,True,,83.34,False,False,20.6,25.8,67.5,1007.0,3.7,False,2020,12,Portuguese Grand Prix
+LAT,Williams,35.0,2.0,HARD,11.0,True,1,18.0,True,,83.921,False,False,20.5,25.9,67.7,1007.1,3.1,False,2020,12,Portuguese Grand Prix
+LAT,Williams,36.0,2.0,HARD,12.0,True,1,18.0,True,,83.539,False,False,20.6,26.1,67.4,1007.0,3.7,False,2020,12,Portuguese Grand Prix
+LAT,Williams,37.0,2.0,HARD,13.0,True,1,18.0,True,,83.91,False,False,20.6,26.1,67.5,1007.0,2.5,False,2020,12,Portuguese Grand Prix
+LAT,Williams,38.0,2.0,HARD,14.0,True,1,19.0,True,,85.975,False,False,20.6,26.1,67.5,1007.0,2.5,False,2020,12,Portuguese Grand Prix
+LAT,Williams,39.0,2.0,HARD,15.0,True,1,19.0,True,,84.376,False,False,20.5,25.9,67.8,1006.9,4.3,False,2020,12,Portuguese Grand Prix
+LAT,Williams,40.0,2.0,HARD,16.0,True,1,19.0,True,,82.91,False,False,20.5,25.8,68.3,1007.0,3.3,False,2020,12,Portuguese Grand Prix
+LAT,Williams,41.0,2.0,HARD,17.0,True,1,19.0,True,,82.818,False,False,20.5,25.9,68.6,1007.0,4.2,False,2020,12,Portuguese Grand Prix
+LAT,Williams,42.0,2.0,HARD,18.0,True,1,19.0,True,,82.78,False,False,20.4,25.7,69.2,1006.9,5.8,False,2020,12,Portuguese Grand Prix
+LAT,Williams,43.0,2.0,HARD,19.0,True,1,19.0,True,,82.803,False,False,20.4,25.7,69.2,1006.9,5.8,False,2020,12,Portuguese Grand Prix
+LAT,Williams,44.0,2.0,HARD,20.0,True,1,19.0,True,,82.665,False,False,20.3,25.3,69.6,1006.8,6.4,False,2020,12,Portuguese Grand Prix
+LAT,Williams,45.0,2.0,HARD,21.0,True,1,19.0,True,,82.63,False,False,20.3,25.2,69.5,1007.0,4.9,False,2020,12,Portuguese Grand Prix
+LAT,Williams,46.0,2.0,HARD,22.0,True,1,19.0,True,,83.565,False,False,20.3,25.2,69.8,1006.7,5.2,False,2020,12,Portuguese Grand Prix
+LAT,Williams,47.0,2.0,HARD,23.0,True,1,19.0,True,,82.077,False,False,20.4,25.5,69.3,1006.9,4.7,False,2020,12,Portuguese Grand Prix
+LAT,Williams,48.0,2.0,HARD,24.0,True,1,19.0,True,,82.523,False,False,20.4,25.5,69.3,1006.9,4.7,False,2020,12,Portuguese Grand Prix
+LAT,Williams,49.0,2.0,HARD,25.0,True,1,19.0,True,,82.337,False,False,20.5,25.7,68.8,1006.7,4.4,False,2020,12,Portuguese Grand Prix
+LAT,Williams,50.0,2.0,HARD,26.0,True,1,19.0,True,,82.415,False,False,20.5,25.7,68.8,1006.8,3.5,False,2020,12,Portuguese Grand Prix
+LAT,Williams,51.0,2.0,HARD,27.0,True,1,19.0,True,,82.339,False,False,20.5,25.6,68.6,1006.7,4.3,False,2020,12,Portuguese Grand Prix
+LAT,Williams,52.0,2.0,HARD,28.0,True,1,19.0,True,,82.546,False,False,20.2,24.7,70.7,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+LAT,Williams,53.0,2.0,HARD,29.0,True,1,19.0,True,,81.859,False,False,20.2,24.7,70.7,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+LAT,Williams,54.0,2.0,HARD,30.0,True,1,19.0,True,,82.03,False,False,20.2,24.7,71.0,1006.6,3.1,False,2020,12,Portuguese Grand Prix
+LAT,Williams,55.0,2.0,HARD,31.0,True,1,19.0,True,,82.715,False,False,20.2,24.7,70.9,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+LAT,Williams,56.0,2.0,HARD,32.0,True,1,18.0,True,,82.357,False,False,20.2,24.5,71.1,1006.6,2.0,False,2020,12,Portuguese Grand Prix
+LAT,Williams,57.0,2.0,HARD,33.0,True,1,18.0,True,,82.127,False,False,20.2,24.4,71.2,1006.6,3.2,False,2020,12,Portuguese Grand Prix
+LAT,Williams,58.0,2.0,HARD,34.0,True,1,18.0,True,,82.15,False,False,20.2,24.4,71.2,1006.6,3.2,False,2020,12,Portuguese Grand Prix
+LAT,Williams,59.0,2.0,HARD,35.0,True,1,18.0,True,,82.321,False,False,20.2,24.4,71.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+LAT,Williams,60.0,2.0,HARD,36.0,True,1,18.0,True,,82.851,False,False,20.1,24.4,71.9,1006.5,3.0,False,2020,12,Portuguese Grand Prix
+LAT,Williams,61.0,2.0,HARD,37.0,True,1,18.0,True,,82.552,False,False,20.1,24.3,72.3,1006.6,2.7,False,2020,12,Portuguese Grand Prix
+LAT,Williams,62.0,2.0,HARD,38.0,True,1,18.0,True,,82.453,False,False,20.1,24.2,72.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+LAT,Williams,63.0,2.0,HARD,39.0,True,1,18.0,True,,83.571,False,False,20.0,24.2,72.9,1006.5,3.4,False,2020,12,Portuguese Grand Prix
+LAT,Williams,64.0,2.0,HARD,40.0,True,1,18.0,True,,82.743,False,False,20.0,24.2,72.9,1006.5,3.4,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,1.0,1.0,MEDIUM,1.0,True,12,19.0,False,,103.591,False,False,20.5,25.3,66.9,1007.8,4.4,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,2.0,1.0,MEDIUM,2.0,True,1,19.0,True,,91.246,False,False,20.4,25.4,67.3,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,3.0,1.0,MEDIUM,3.0,True,1,19.0,True,,87.981,False,False,20.5,25.4,67.9,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,4.0,1.0,MEDIUM,4.0,True,1,19.0,True,,84.951,False,False,20.5,25.0,67.7,1007.7,5.0,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,5.0,1.0,MEDIUM,5.0,True,1,18.0,True,,84.324,False,False,20.5,25.4,67.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,6.0,1.0,MEDIUM,6.0,True,1,18.0,True,,84.446,False,False,20.5,25.4,67.6,1007.8,2.5,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,7.0,1.0,MEDIUM,7.0,True,1,17.0,True,,82.838,False,False,20.5,25.5,66.8,1007.8,4.0,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,8.0,1.0,MEDIUM,8.0,True,1,17.0,True,,83.145,False,False,20.6,25.6,66.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,9.0,1.0,MEDIUM,9.0,True,1,16.0,True,,82.903,False,False,20.6,25.7,66.9,1007.7,2.7,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,10.0,1.0,MEDIUM,10.0,True,1,16.0,True,,83.459,False,False,20.7,26.5,66.7,1007.6,2.5,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,11.0,1.0,MEDIUM,11.0,True,1,16.0,True,,84.553,False,False,20.8,26.6,66.6,1007.6,3.0,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,12.0,1.0,MEDIUM,12.0,True,1,15.0,True,,84.155,False,False,21.0,26.7,66.0,1007.5,2.7,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,13.0,1.0,MEDIUM,13.0,True,1,15.0,True,,84.431,False,False,21.0,27.0,66.2,1007.5,3.7,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,14.0,1.0,MEDIUM,14.0,True,1,15.0,True,,84.3,False,False,21.0,27.1,66.2,1007.4,4.3,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,15.0,1.0,MEDIUM,15.0,True,1,14.0,True,,84.254,False,False,21.0,27.4,65.9,1007.4,2.9,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,16.0,1.0,MEDIUM,16.0,True,1,14.0,True,,83.846,False,False,20.9,27.5,66.5,1007.5,3.8,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,17.0,1.0,MEDIUM,17.0,True,1,14.0,True,,83.869,False,False,21.0,27.3,66.6,1007.4,2.5,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,18.0,1.0,MEDIUM,18.0,True,1,13.0,True,,84.06,False,False,21.0,27.1,66.0,1007.4,3.5,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,19.0,1.0,MEDIUM,19.0,True,1,12.0,True,,83.622,False,False,20.8,26.8,66.0,1007.3,3.2,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,20.0,1.0,MEDIUM,20.0,True,1,11.0,True,,83.814,False,False,20.6,26.4,66.0,1007.3,6.4,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,21.0,1.0,MEDIUM,21.0,True,1,12.0,True,,84.565,False,False,20.5,26.1,67.1,1007.4,3.9,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,22.0,1.0,MEDIUM,22.0,True,1,12.0,True,,83.239,False,False,20.6,26.0,68.0,1007.4,2.8,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,23.0,1.0,MEDIUM,23.0,True,1,12.0,True,,83.463,False,False,20.7,25.8,67.8,1007.3,3.0,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,24.0,1.0,MEDIUM,24.0,True,1,11.0,True,,82.633,False,False,20.6,25.8,68.3,1007.3,4.4,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,25.0,1.0,MEDIUM,25.0,True,1,13.0,False,,86.608,True,False,20.5,25.8,68.1,1007.2,4.8,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,26.0,2.0,HARD,2.0,False,1,18.0,False,,113.451,False,True,20.5,25.8,67.6,1007.2,5.8,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,27.0,2.0,HARD,3.0,False,1,18.0,True,,84.647,False,False,20.4,25.6,68.1,1007.3,3.9,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,28.0,2.0,HARD,4.0,False,1,18.0,True,,83.664,False,False,20.5,25.5,68.2,1007.4,4.7,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,29.0,2.0,HARD,5.0,False,1,18.0,True,,83.449,False,False,20.4,25.4,69.0,1007.1,6.0,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,30.0,2.0,HARD,6.0,False,1,18.0,True,,82.754,False,False,20.3,25.3,68.1,1007.1,5.4,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,31.0,2.0,HARD,7.0,False,1,18.0,True,,82.855,False,False,20.4,25.6,66.9,1007.2,4.2,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,32.0,2.0,HARD,8.0,False,1,17.0,True,,82.594,False,False,20.4,25.7,67.5,1007.1,2.8,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,33.0,2.0,HARD,9.0,False,1,17.0,True,,82.44,False,False,20.5,25.7,67.5,1007.1,3.1,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,34.0,2.0,HARD,10.0,False,1,17.0,True,,82.799,False,False,20.6,25.8,67.5,1007.0,3.7,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,35.0,2.0,HARD,11.0,False,1,17.0,True,,82.3,False,False,20.5,25.9,67.7,1007.1,3.1,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,36.0,2.0,HARD,12.0,False,1,17.0,True,,82.612,False,False,20.5,26.0,67.8,1007.0,3.5,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,37.0,2.0,HARD,13.0,False,1,17.0,True,,82.708,False,False,20.6,26.1,67.5,1007.0,2.5,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,38.0,2.0,HARD,14.0,False,1,17.0,True,,82.613,False,False,20.6,26.1,67.5,1007.0,2.5,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,39.0,2.0,HARD,15.0,False,1,17.0,True,,82.485,False,False,20.5,25.9,67.8,1006.9,4.3,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,40.0,2.0,HARD,16.0,False,1,17.0,True,,82.35,False,False,20.5,25.8,68.3,1007.0,3.3,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,41.0,2.0,HARD,17.0,False,1,16.0,True,,83.194,False,False,20.5,25.9,68.8,1007.1,5.1,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,42.0,2.0,HARD,18.0,False,1,16.0,True,,83.863,False,False,20.4,25.7,69.2,1006.9,5.8,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,43.0,2.0,HARD,19.0,False,1,16.0,True,,82.391,False,False,20.4,25.7,69.2,1006.9,5.8,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,44.0,2.0,HARD,20.0,False,1,15.0,True,,82.419,False,False,20.3,25.3,69.6,1006.8,6.4,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,45.0,2.0,HARD,21.0,False,1,15.0,True,,81.645,False,False,20.3,25.2,69.5,1007.0,4.9,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,46.0,2.0,HARD,22.0,False,1,15.0,True,,82.093,False,False,20.2,25.1,70.0,1006.9,5.1,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,47.0,2.0,HARD,23.0,False,1,15.0,True,,83.572,False,False,20.4,25.5,69.3,1006.9,4.7,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,48.0,2.0,HARD,24.0,False,1,15.0,True,,83.253,False,False,20.4,25.5,69.3,1006.9,4.7,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,49.0,2.0,HARD,25.0,False,1,15.0,True,,82.49,False,False,20.4,25.5,69.0,1006.8,4.0,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,50.0,2.0,HARD,26.0,False,1,15.0,True,,83.136,False,False,20.5,25.7,68.8,1006.8,3.5,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,51.0,2.0,HARD,27.0,False,1,15.0,True,,82.086,False,False,20.5,25.6,68.6,1006.7,4.3,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,52.0,2.0,HARD,28.0,False,1,15.0,True,,82.3,False,False,20.2,24.7,70.7,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,53.0,2.0,HARD,29.0,False,1,15.0,True,,82.763,False,False,20.2,24.7,70.7,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,54.0,2.0,HARD,30.0,False,1,16.0,True,,82.76,False,False,20.2,24.7,70.8,1006.6,4.4,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,55.0,2.0,HARD,31.0,False,1,17.0,False,,86.581,True,False,20.2,24.7,70.9,1006.6,4.2,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,56.0,3.0,SOFT,1.0,True,1,19.0,False,,120.063,False,True,20.2,24.5,71.1,1006.6,2.0,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,57.0,3.0,SOFT,2.0,True,1,19.0,True,,88.027,False,False,20.2,24.4,71.2,1006.6,3.2,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,58.0,3.0,SOFT,3.0,True,1,19.0,True,,81.229,False,False,20.2,24.4,71.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,59.0,3.0,SOFT,4.0,True,1,19.0,True,,80.449,False,False,20.2,24.4,71.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,60.0,3.0,SOFT,5.0,True,1,19.0,True,,80.825,False,False,20.1,24.4,71.9,1006.5,3.0,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,61.0,3.0,SOFT,6.0,True,1,19.0,True,,84.906,False,False,20.1,24.2,72.7,1006.6,3.5,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,62.0,3.0,SOFT,7.0,True,1,19.0,True,,81.976,False,False,20.1,24.2,72.7,1006.6,3.0,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,63.0,3.0,SOFT,8.0,True,1,19.0,True,,81.268,False,False,20.0,24.2,72.9,1006.5,3.4,False,2020,12,Portuguese Grand Prix
+KVY,AlphaTauri,64.0,3.0,SOFT,9.0,True,1,19.0,True,,80.863,False,False,20.0,24.1,73.0,1006.6,3.3,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,1.0,1.0,MEDIUM,1.0,True,12,11.0,False,,101.139,False,False,20.5,25.3,66.9,1007.8,4.4,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,2.0,1.0,MEDIUM,2.0,True,1,10.0,True,,89.459,False,False,20.4,25.4,67.3,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,3.0,1.0,MEDIUM,3.0,True,1,10.0,True,,85.267,False,False,20.5,25.4,67.9,1007.8,3.8,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,4.0,1.0,MEDIUM,4.0,True,1,10.0,True,,84.44,False,False,20.5,25.0,67.7,1007.7,5.0,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,5.0,1.0,MEDIUM,5.0,True,1,10.0,True,,83.43,False,False,20.5,25.4,67.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,6.0,1.0,MEDIUM,6.0,True,1,10.0,True,,83.86,False,False,20.5,25.4,67.6,1007.8,2.5,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,7.0,1.0,MEDIUM,7.0,True,1,10.0,True,,83.346,False,False,20.5,25.5,67.4,1007.8,3.7,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,8.0,1.0,MEDIUM,8.0,True,1,10.0,True,,83.352,False,False,20.6,25.6,66.6,1007.8,2.6,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,9.0,1.0,MEDIUM,9.0,True,1,10.0,True,,84.314,False,False,20.6,25.7,66.9,1007.7,2.7,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,10.0,1.0,MEDIUM,10.0,True,1,10.0,True,,84.633,False,False,20.7,26.5,66.7,1007.6,2.5,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,11.0,1.0,MEDIUM,11.0,True,1,9.0,True,,83.16,False,False,20.8,26.6,66.6,1007.6,3.0,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,12.0,1.0,MEDIUM,12.0,True,1,9.0,True,,83.339,False,False,20.9,26.6,66.4,1007.6,2.3,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,13.0,1.0,MEDIUM,13.0,True,1,8.0,True,,82.708,False,False,21.0,27.0,66.2,1007.5,3.7,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,14.0,1.0,MEDIUM,14.0,True,1,8.0,True,,83.037,False,False,21.0,27.1,66.2,1007.4,4.3,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,15.0,1.0,MEDIUM,15.0,True,1,8.0,True,,83.44,False,False,21.0,27.4,65.9,1007.4,2.9,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,16.0,1.0,MEDIUM,16.0,True,1,8.0,True,,83.807,False,False,20.9,27.5,66.5,1007.5,3.8,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,17.0,1.0,MEDIUM,17.0,True,1,8.0,True,,83.369,False,False,21.0,27.5,66.6,1007.4,2.6,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,18.0,1.0,MEDIUM,18.0,True,1,16.0,False,,98.849,True,False,21.0,27.1,66.0,1007.4,3.5,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,19.0,2.0,HARD,1.0,True,1,20.0,False,,116.458,False,True,20.8,26.8,66.0,1007.3,3.2,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,20.0,2.0,HARD,2.0,True,1,20.0,True,,87.278,False,False,20.6,26.4,66.0,1007.3,6.4,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,21.0,2.0,HARD,3.0,True,1,20.0,True,,83.993,False,False,20.6,26.0,67.5,1007.3,2.6,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,22.0,2.0,HARD,4.0,True,1,20.0,True,,82.594,False,False,20.6,26.0,68.0,1007.4,2.8,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,23.0,2.0,HARD,5.0,True,1,20.0,True,,82.515,False,False,20.6,25.8,68.3,1007.3,4.4,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,24.0,2.0,HARD,6.0,True,1,20.0,True,,82.844,False,False,20.5,25.8,68.1,1007.2,4.8,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,25.0,2.0,HARD,7.0,True,1,20.0,True,,82.904,False,False,20.5,25.8,68.1,1007.2,4.8,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,26.0,2.0,HARD,8.0,True,1,20.0,True,,84.636,False,False,20.5,25.6,67.8,1007.3,4.1,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,27.0,2.0,HARD,9.0,True,1,20.0,True,,83.935,False,False,20.4,25.6,68.1,1007.3,3.9,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,28.0,2.0,HARD,10.0,True,1,20.0,True,,83.366,False,False,20.5,25.5,68.2,1007.4,4.7,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,29.0,2.0,HARD,11.0,True,1,20.0,True,,82.961,False,False,20.4,25.4,69.0,1007.1,6.0,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,30.0,2.0,HARD,12.0,True,1,20.0,True,,85.537,False,False,20.3,25.3,68.1,1007.1,5.4,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,31.0,2.0,HARD,13.0,True,1,20.0,True,,82.947,False,False,20.4,25.6,66.9,1007.2,4.2,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,32.0,2.0,HARD,14.0,True,1,20.0,True,,83.832,False,False,20.4,25.7,67.5,1007.1,2.8,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,33.0,2.0,HARD,15.0,True,1,20.0,True,,82.793,False,False,20.5,25.7,67.5,1007.1,3.1,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,34.0,2.0,HARD,16.0,True,1,20.0,False,,86.991,True,False,20.6,25.8,67.5,1007.0,3.7,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,35.0,3.0,SOFT,1.0,True,1,20.0,False,,115.574,False,True,20.5,25.9,67.7,1007.1,3.1,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,36.0,3.0,SOFT,2.0,True,1,20.0,True,,82.272,False,False,20.6,26.1,67.4,1007.0,3.7,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,37.0,3.0,SOFT,3.0,True,1,20.0,True,,82.359,False,False,20.6,26.1,67.5,1007.0,2.5,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,38.0,3.0,SOFT,4.0,True,1,20.0,True,,82.45,False,False,20.5,25.9,67.8,1006.9,4.3,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,39.0,3.0,SOFT,5.0,True,1,20.0,True,,82.283,False,False,20.5,25.9,67.8,1006.9,4.3,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,40.0,3.0,SOFT,6.0,True,1,20.0,True,,82.343,False,False,20.5,25.9,68.8,1007.1,5.1,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,41.0,3.0,SOFT,7.0,True,1,20.0,True,,81.92,False,False,20.5,25.9,68.6,1007.0,4.2,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,42.0,3.0,SOFT,8.0,True,1,20.0,True,,81.796,False,False,20.4,25.7,69.2,1006.9,5.8,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,43.0,3.0,SOFT,9.0,True,1,20.0,True,,82.058,False,False,20.3,25.3,69.6,1006.8,6.4,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,44.0,3.0,SOFT,10.0,True,1,20.0,True,,82.091,False,False,20.3,25.3,69.6,1006.8,6.4,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,45.0,3.0,SOFT,11.0,True,1,20.0,True,,81.694,False,False,20.2,25.1,70.0,1006.9,5.1,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,46.0,3.0,SOFT,12.0,True,1,20.0,True,,82.387,False,False,20.3,25.2,69.8,1006.7,5.2,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,47.0,3.0,SOFT,13.0,True,1,20.0,True,,81.763,False,False,20.4,25.5,69.3,1006.9,4.7,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,48.0,3.0,SOFT,14.0,True,1,20.0,True,,82.35,False,False,20.4,25.5,69.0,1006.8,4.0,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,49.0,3.0,SOFT,15.0,True,1,20.0,True,,82.301,False,False,20.5,25.7,68.8,1006.7,4.4,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,50.0,3.0,SOFT,16.0,True,1,20.0,True,,82.053,False,False,20.5,25.7,68.8,1006.8,3.5,False,2020,12,Portuguese Grand Prix
+STR,Racing Point,51.0,3.0,SOFT,17.0,True,1,20.0,False,,86.268,True,False,20.4,25.2,69.1,1006.6,6.1,False,2020,12,Portuguese Grand Prix

@@ -1,0 +1,1265 @@
+Driver,Team,LapNumber,Stint,Compound,TyreLife,FreshTyre,TrackStatus,Position,IsAccurate,Deleted,LapTimeSec,PitInLap,PitOutLap,AirTemp,TrackTemp,Humidity,Pressure,WindSpeed,Rainfall,Year,Round,EventName
+VER,Red Bull Racing,1.0,1.0,MEDIUM,1.0,True,1,1.0,False,,83.396,False,False,20.2,41.7,29.0,1012.5,3.5,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,2.0,1.0,MEDIUM,2.0,True,1,1.0,True,,78.96,False,False,20.5,41.7,29.0,1012.5,3.9,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,3.0,1.0,MEDIUM,3.0,True,1,1.0,True,,78.818,False,False,20.5,42.0,27.0,1012.4,4.1,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,4.0,1.0,MEDIUM,4.0,True,1,1.0,True,,78.393,False,False,20.6,41.8,28.0,1012.5,4.3,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,5.0,1.0,MEDIUM,5.0,True,1,1.0,True,,78.293,False,False,20.7,41.8,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,6.0,1.0,MEDIUM,6.0,True,1,1.0,True,,78.275,False,False,20.6,41.3,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,7.0,1.0,MEDIUM,7.0,True,1,1.0,True,,77.828,False,False,20.7,41.2,28.0,1012.5,4.6,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,8.0,1.0,MEDIUM,8.0,True,1,1.0,True,,77.757,False,False,20.6,41.2,28.0,1012.5,2.7,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,9.0,1.0,MEDIUM,9.0,True,126,3.0,False,,112.842,True,False,20.5,41.2,28.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,10.0,2.0,HARD,1.0,True,671,3.0,False,,104.647,False,True,20.8,41.6,29.0,1012.4,4.5,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,11.0,2.0,HARD,2.0,True,1,3.0,True,,77.808,False,False,20.9,41.5,31.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,12.0,2.0,HARD,3.0,True,1,3.0,True,,77.37,False,False,20.9,41.8,29.0,1012.4,3.2,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,13.0,2.0,HARD,4.0,True,1,3.0,True,,77.518,False,False,21.0,41.7,30.0,1012.2,3.7,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,14.0,2.0,HARD,5.0,True,1,3.0,True,,77.791,False,False,21.2,41.7,30.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,15.0,2.0,HARD,6.0,True,1,2.0,True,,78.076,False,False,21.3,41.7,29.0,1012.5,3.7,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,16.0,2.0,HARD,7.0,True,1,2.0,True,,77.457,False,False,21.3,41.6,30.0,1012.4,2.2,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,17.0,2.0,HARD,8.0,True,1,2.0,True,,77.356,False,False,21.4,41.6,31.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,18.0,2.0,HARD,9.0,True,1,2.0,True,,77.45,False,False,21.4,41.9,30.0,1012.2,2.4,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,19.0,2.0,HARD,10.0,True,12,2.0,True,,77.458,False,False,21.4,42.0,29.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,20.0,2.0,HARD,11.0,True,267,1.0,False,,106.72,False,False,21.3,42.2,31.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,21.0,2.0,HARD,12.0,True,71,1.0,False,,79.307,False,False,21.3,42.5,29.0,1012.2,2.0,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,22.0,2.0,HARD,13.0,True,1,1.0,True,,77.592,False,False,21.2,42.2,26.0,1012.5,4.8,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,23.0,2.0,HARD,14.0,True,1,1.0,True,,77.634,False,False,21.0,42.1,27.0,1012.4,5.5,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,24.0,2.0,HARD,15.0,True,1,1.0,True,,77.581,False,False,20.9,41.7,28.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,25.0,2.0,HARD,16.0,True,1,1.0,True,,77.676,False,False,21.1,41.8,27.0,1012.4,4.5,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,26.0,2.0,HARD,17.0,True,1,1.0,True,,77.418,False,False,21.1,41.8,27.0,1012.4,4.0,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,27.0,2.0,HARD,18.0,True,1,1.0,True,,77.528,False,False,21.2,41.8,27.0,1012.2,3.9,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,28.0,2.0,HARD,19.0,True,1,1.0,True,,77.43,False,False,21.4,41.9,26.0,1012.2,4.4,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,29.0,2.0,HARD,20.0,True,1,1.0,True,,77.426,False,False,21.2,41.9,27.0,1012.2,4.5,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,30.0,2.0,HARD,21.0,True,1,1.0,True,,77.541,False,False,21.1,41.9,27.0,1012.2,4.4,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,31.0,2.0,HARD,22.0,True,1,1.0,True,,77.458,False,False,21.2,41.9,26.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,32.0,2.0,HARD,23.0,True,1,1.0,True,,77.866,False,False,21.2,41.9,28.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,33.0,2.0,HARD,24.0,True,1,1.0,True,,77.724,False,False,21.3,41.9,30.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,34.0,2.0,HARD,25.0,True,1,1.0,True,,77.595,False,False,21.3,41.9,28.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,35.0,2.0,HARD,26.0,True,1,1.0,True,,77.634,False,False,21.6,41.8,28.0,1012.2,3.9,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,36.0,2.0,HARD,27.0,True,1,1.0,True,,77.817,False,False,21.6,42.0,27.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,37.0,2.0,HARD,28.0,True,1,1.0,True,,77.722,False,False,21.6,41.8,27.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,38.0,2.0,HARD,29.0,True,1,1.0,True,,77.695,False,False,21.6,41.8,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,39.0,2.0,HARD,30.0,True,1,1.0,True,,77.707,False,False,21.7,41.9,29.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,40.0,2.0,HARD,31.0,True,1,1.0,True,,77.809,False,False,21.7,42.0,28.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,41.0,2.0,HARD,32.0,True,1,1.0,True,,78.371,False,False,21.8,42.0,28.0,1012.2,2.4,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,42.0,2.0,HARD,33.0,True,1,1.0,True,,78.191,False,False,22.0,42.1,28.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,43.0,2.0,HARD,34.0,True,1,2.0,False,,93.478,True,False,22.0,42.4,26.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,44.0,3.0,HARD,1.0,True,1,2.0,False,,79.629,False,True,22.1,42.4,27.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,45.0,3.0,HARD,2.0,True,1,2.0,True,,76.959,False,False,21.9,42.4,25.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,46.0,3.0,HARD,3.0,True,1,2.0,True,,76.83,False,False,21.8,42.4,26.0,1012.0,4.4,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,47.0,3.0,HARD,4.0,True,1,2.0,True,,77.087,False,False,21.8,42.2,25.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,48.0,3.0,HARD,5.0,True,1,2.0,True,,76.759,False,False,21.8,42.2,25.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,49.0,3.0,HARD,6.0,True,124,1.0,False,,85.267,False,False,21.8,42.2,26.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,50.0,3.0,HARD,7.0,True,4,1.0,False,,118.968,False,False,21.7,41.9,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,51.0,3.0,HARD,8.0,True,4,1.0,False,,120.304,False,False,21.8,41.8,27.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,52.0,3.0,HARD,9.0,True,4,1.0,False,,127.872,False,False,21.7,41.8,25.0,1012.2,5.1,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,53.0,3.0,HARD,10.0,True,4,1.0,False,,124.402,False,False,21.9,41.8,27.0,1012.2,2.9,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,54.0,3.0,HARD,11.0,True,41,1.0,False,,140.984,False,False,21.8,41.8,25.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,55.0,3.0,HARD,12.0,True,1,1.0,True,,76.971,False,False,21.8,41.7,26.0,1012.0,3.2,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,56.0,3.0,HARD,13.0,True,1,1.0,True,,76.293,False,False,21.7,41.7,26.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,57.0,3.0,HARD,14.0,True,1,1.0,True,,76.389,False,False,21.9,41.7,26.0,1012.0,2.0,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,58.0,3.0,HARD,15.0,True,1,1.0,True,,76.268,False,False,21.9,41.9,26.0,1012.2,2.5,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,59.0,3.0,HARD,16.0,True,1,1.0,True,,76.196,False,False,22.0,41.9,26.0,1012.0,3.0,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,60.0,3.0,HARD,17.0,True,1,1.0,True,,76.063,False,False,22.1,41.9,27.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,61.0,3.0,HARD,18.0,True,1,1.0,True,,76.027,False,False,22.1,42.2,26.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,62.0,3.0,HARD,19.0,True,1,1.0,True,,76.09,False,False,22.2,42.2,24.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,63.0,3.0,HARD,20.0,True,1,1.0,True,,76.062,False,False,22.2,42.1,27.0,1012.0,4.1,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,64.0,3.0,HARD,21.0,True,1,1.0,True,,75.839,False,False,22.1,41.6,27.0,1012.2,1.8,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,65.0,3.0,HARD,22.0,True,1,1.0,True,,75.924,False,False,22.2,41.9,27.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,66.0,3.0,HARD,23.0,True,1,1.0,True,,75.98,False,False,22.1,42.1,27.0,1012.0,2.7,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,67.0,3.0,HARD,24.0,True,1,1.0,True,,75.93,False,False,22.0,42.1,26.0,1012.0,4.1,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,68.0,3.0,HARD,25.0,True,1,1.0,True,,76.338,False,False,22.0,41.6,27.0,1011.9,4.1,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,69.0,3.0,HARD,26.0,True,1,1.0,True,,75.997,False,False,22.1,41.8,27.0,1011.9,3.7,False,2022,9,Canadian Grand Prix
+VER,Red Bull Racing,70.0,3.0,HARD,27.0,True,1,1.0,True,,75.916,False,False,22.3,41.8,26.0,1012.0,4.4,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,1.0,1.0,MEDIUM,1.0,True,1,17.0,False,,93.394,False,False,20.2,41.7,29.0,1012.5,3.5,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,2.0,1.0,MEDIUM,2.0,True,1,18.0,True,,83.231,False,False,20.5,41.7,29.0,1012.5,3.9,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,3.0,1.0,MEDIUM,3.0,True,1,18.0,True,,80.406,False,False,20.5,42.0,27.0,1012.4,4.1,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,4.0,1.0,MEDIUM,4.0,True,1,18.0,True,,80.01,False,False,20.6,41.8,28.0,1012.5,4.3,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,5.0,1.0,MEDIUM,5.0,True,1,20.0,False,,95.629,True,False,20.6,41.2,29.0,1012.5,3.5,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,6.0,2.0,HARD,1.0,True,1,20.0,False,,81.958,False,True,20.6,41.3,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,7.0,2.0,HARD,2.0,True,1,19.0,True,,78.941,False,False,20.7,41.2,28.0,1012.5,4.6,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,8.0,2.0,HARD,3.0,True,126,18.0,False,,85.744,False,False,20.5,41.2,28.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,9.0,2.0,HARD,4.0,True,6,17.0,False,,108.3,False,False,20.7,41.6,30.0,1012.2,4.9,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,10.0,2.0,HARD,5.0,True,671,17.0,False,,93.442,False,False,20.9,41.5,30.0,1012.4,4.1,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,11.0,2.0,HARD,6.0,True,1,17.0,True,,78.739,False,False,20.9,41.8,29.0,1012.4,3.2,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,12.0,2.0,HARD,7.0,True,1,17.0,True,,78.675,False,False,20.9,41.7,30.0,1012.2,3.7,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,13.0,2.0,HARD,8.0,True,1,17.0,True,,78.549,False,False,21.0,41.7,30.0,1012.2,3.7,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,14.0,2.0,HARD,9.0,True,1,17.0,True,,79.232,False,False,21.3,41.7,29.0,1012.5,3.7,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,15.0,2.0,HARD,10.0,True,1,17.0,True,,78.631,False,False,21.2,41.6,30.0,1012.5,2.0,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,16.0,2.0,HARD,11.0,True,1,17.0,True,,78.645,False,False,21.3,41.6,30.0,1012.4,2.2,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,17.0,2.0,HARD,12.0,True,1,17.0,True,,78.677,False,False,21.4,41.6,31.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,18.0,2.0,HARD,13.0,True,1,16.0,True,,78.993,False,False,21.4,42.0,29.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,19.0,2.0,HARD,14.0,True,126,13.0,False,,93.085,False,False,21.3,42.1,28.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,20.0,2.0,HARD,15.0,True,671,13.0,False,,93.501,False,False,21.3,42.5,29.0,1012.2,2.0,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,21.0,2.0,HARD,16.0,True,1,13.0,True,,78.792,False,False,21.3,42.1,27.0,1012.4,4.3,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,22.0,2.0,HARD,17.0,True,1,13.0,True,,79.086,False,False,21.0,42.1,27.0,1012.4,5.5,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,23.0,2.0,HARD,18.0,True,1,13.0,True,,79.153,False,False,20.9,41.7,28.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,24.0,2.0,HARD,19.0,True,1,13.0,True,,79.21,False,False,21.0,41.7,27.0,1012.2,5.6,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,25.0,2.0,HARD,20.0,True,1,13.0,True,,79.227,False,False,21.1,41.8,27.0,1012.4,4.5,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,26.0,2.0,HARD,21.0,True,1,13.0,True,,78.764,False,False,21.2,41.8,27.0,1012.2,3.9,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,27.0,2.0,HARD,22.0,True,1,13.0,True,,79.171,False,False,21.4,41.7,27.0,1012.4,3.7,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,28.0,2.0,HARD,23.0,True,1,13.0,True,,79.315,False,False,21.4,41.9,26.0,1012.2,4.4,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,29.0,2.0,HARD,24.0,True,1,13.0,True,,79.405,False,False,21.1,41.9,27.0,1012.2,4.4,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,30.0,2.0,HARD,25.0,True,1,14.0,True,,80.179,False,False,21.2,41.9,26.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,31.0,2.0,HARD,26.0,True,1,14.0,True,,80.584,False,False,21.2,42.0,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,32.0,2.0,HARD,27.0,True,1,14.0,True,,80.165,False,False,21.3,41.9,30.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,33.0,2.0,HARD,28.0,True,1,14.0,True,,79.604,False,False,21.3,41.9,28.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,34.0,2.0,HARD,29.0,True,1,14.0,True,,79.559,False,False,21.5,41.9,28.0,1012.2,4.5,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,35.0,2.0,HARD,30.0,True,1,14.0,True,,79.375,False,False,21.6,42.0,27.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,36.0,2.0,HARD,31.0,True,1,17.0,False,,95.091,True,False,21.6,41.8,27.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,37.0,3.0,HARD,1.0,True,1,17.0,False,,82.058,False,True,21.6,41.9,27.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,38.0,3.0,HARD,2.0,True,1,17.0,True,,78.945,False,False,21.7,41.9,29.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,39.0,3.0,HARD,3.0,True,1,17.0,True,,78.835,False,False,21.7,42.0,28.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,40.0,3.0,HARD,4.0,True,1,17.0,True,,79.632,False,False,21.9,42.1,28.0,1012.2,3.9,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,41.0,3.0,HARD,5.0,True,1,17.0,True,,79.827,False,False,22.0,42.1,28.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,42.0,3.0,HARD,6.0,True,1,16.0,True,,78.491,False,False,22.0,42.4,26.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,43.0,3.0,HARD,7.0,True,1,16.0,True,,78.904,False,False,22.1,42.4,27.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,44.0,3.0,HARD,8.0,True,1,16.0,True,,78.733,False,False,21.9,42.4,25.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,45.0,3.0,HARD,9.0,True,1,16.0,True,,78.667,False,False,21.8,42.4,26.0,1012.0,4.4,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,46.0,3.0,HARD,10.0,True,1,16.0,True,,78.194,False,False,21.9,42.0,27.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,47.0,3.0,HARD,11.0,True,1,16.0,True,,78.275,False,False,21.8,42.2,25.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,48.0,3.0,HARD,12.0,True,124,14.0,False,,90.372,False,False,21.8,42.2,26.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,49.0,3.0,HARD,13.0,True,4,14.0,False,,108.323,False,False,21.7,41.8,26.0,1012.0,5.0,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,50.0,3.0,HARD,14.0,True,4,14.0,False,,121.761,False,False,21.8,41.8,27.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,51.0,3.0,HARD,15.0,True,4,14.0,False,,126.133,False,False,21.7,41.8,25.0,1012.2,5.1,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,52.0,3.0,HARD,16.0,True,4,14.0,False,,91.945,False,False,21.9,41.8,27.0,1012.2,2.9,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,53.0,3.0,HARD,17.0,True,4,14.0,False,,80.377,False,False,21.9,41.9,26.0,1012.2,2.4,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,54.0,3.0,HARD,18.0,True,41,14.0,False,,95.5,False,False,21.8,41.8,25.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,55.0,3.0,HARD,19.0,True,1,14.0,True,,80.36,False,False,21.8,41.7,26.0,1012.0,3.2,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,56.0,3.0,HARD,20.0,True,1,14.0,True,,79.669,False,False,21.7,41.7,26.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,57.0,3.0,HARD,21.0,True,1,15.0,True,,80.988,False,False,21.9,41.7,26.0,1012.0,2.0,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,58.0,3.0,HARD,22.0,True,1,14.0,True,,77.913,False,False,21.9,41.9,26.0,1012.2,2.5,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,59.0,3.0,HARD,23.0,True,1,14.0,True,,78.065,False,False,22.0,41.9,26.0,1012.0,3.0,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,60.0,3.0,HARD,24.0,True,1,14.0,True,,77.81,False,False,22.1,41.9,25.0,1012.0,3.7,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,61.0,3.0,HARD,25.0,True,1,14.0,True,,78.198,False,False,22.1,42.2,26.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,62.0,3.0,HARD,26.0,True,1,14.0,True,,78.094,False,False,22.2,42.2,24.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,63.0,3.0,HARD,27.0,True,1,14.0,True,,78.081,False,False,22.1,41.6,27.0,1012.2,1.8,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,64.0,3.0,HARD,28.0,True,1,14.0,True,,77.938,False,False,22.1,41.6,27.0,1012.0,2.7,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,65.0,3.0,HARD,29.0,True,1,14.0,True,,78.114,False,False,22.2,41.9,27.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,66.0,3.0,HARD,30.0,True,1,14.0,True,,78.521,False,False,22.1,42.1,27.0,1012.0,2.7,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,67.0,3.0,HARD,31.0,True,1,14.0,True,,78.806,False,False,22.0,41.6,27.0,1011.9,4.1,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,68.0,3.0,HARD,32.0,True,1,14.0,True,,78.64,False,False,22.1,41.8,26.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,69.0,3.0,HARD,33.0,True,1,14.0,True,,78.07,False,False,22.1,41.8,27.0,1011.9,3.7,False,2022,9,Canadian Grand Prix
+GAS,AlphaTauri,70.0,3.0,HARD,34.0,True,1,14.0,True,,78.239,False,False,22.3,41.8,26.0,1012.2,5.3,False,2022,9,Canadian Grand Prix
+PER,Red Bull Racing,1.0,1.0,HARD,1.0,True,1,11.0,False,,91.21,False,False,20.2,41.7,29.0,1012.5,3.5,False,2022,9,Canadian Grand Prix
+PER,Red Bull Racing,2.0,1.0,HARD,2.0,True,1,11.0,True,,81.239,False,False,20.5,41.7,29.0,1012.5,3.9,False,2022,9,Canadian Grand Prix
+PER,Red Bull Racing,3.0,1.0,HARD,3.0,True,1,11.0,True,,79.654,False,False,20.5,42.0,27.0,1012.4,4.1,False,2022,9,Canadian Grand Prix
+PER,Red Bull Racing,4.0,1.0,HARD,4.0,True,1,11.0,True,,79.428,False,False,20.6,41.8,28.0,1012.5,4.3,False,2022,9,Canadian Grand Prix
+PER,Red Bull Racing,5.0,1.0,HARD,5.0,True,1,11.0,True,,79.787,False,False,20.7,41.8,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+PER,Red Bull Racing,6.0,1.0,HARD,6.0,True,1,11.0,True,,79.4,False,False,20.6,41.3,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+PER,Red Bull Racing,7.0,1.0,HARD,7.0,True,1,10.0,True,,78.844,False,False,20.7,41.2,28.0,1012.5,4.6,False,2022,9,Canadian Grand Prix
+PER,Red Bull Racing,8.0,1.0,HARD,8.0,True,126,,False,,,False,False,20.6,41.2,28.0,1012.5,2.7,False,2022,9,Canadian Grand Prix
+ALO,Alpine,1.0,1.0,MEDIUM,1.0,True,1,2.0,False,,84.435,False,False,20.2,41.7,29.0,1012.5,3.5,False,2022,9,Canadian Grand Prix
+ALO,Alpine,2.0,1.0,MEDIUM,2.0,True,1,2.0,True,,79.603,False,False,20.5,41.7,29.0,1012.5,3.9,False,2022,9,Canadian Grand Prix
+ALO,Alpine,3.0,1.0,MEDIUM,3.0,True,1,3.0,True,,80.136,False,False,20.5,42.0,27.0,1012.4,4.1,False,2022,9,Canadian Grand Prix
+ALO,Alpine,4.0,1.0,MEDIUM,4.0,True,1,3.0,True,,78.98,False,False,20.6,41.8,28.0,1012.5,4.3,False,2022,9,Canadian Grand Prix
+ALO,Alpine,5.0,1.0,MEDIUM,5.0,True,1,3.0,True,,78.455,False,False,20.7,41.8,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+ALO,Alpine,6.0,1.0,MEDIUM,6.0,True,1,3.0,True,,78.053,False,False,20.6,41.3,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+ALO,Alpine,7.0,1.0,MEDIUM,7.0,True,1,3.0,True,,77.868,False,False,20.7,41.2,28.0,1012.5,4.6,False,2022,9,Canadian Grand Prix
+ALO,Alpine,8.0,1.0,MEDIUM,8.0,True,12,3.0,True,,78.387,False,False,20.6,41.2,28.0,1012.5,2.7,False,2022,9,Canadian Grand Prix
+ALO,Alpine,9.0,1.0,MEDIUM,9.0,True,26,2.0,False,,102.327,False,False,20.7,41.6,30.0,1012.2,4.9,False,2022,9,Canadian Grand Prix
+ALO,Alpine,10.0,1.0,MEDIUM,10.0,True,671,2.0,False,,105.992,False,False,20.8,41.6,29.0,1012.4,4.5,False,2022,9,Canadian Grand Prix
+ALO,Alpine,11.0,1.0,MEDIUM,11.0,True,1,2.0,True,,78.773,False,False,20.9,41.5,31.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+ALO,Alpine,12.0,1.0,MEDIUM,12.0,True,1,2.0,True,,78.499,False,False,20.9,41.8,29.0,1012.4,3.2,False,2022,9,Canadian Grand Prix
+ALO,Alpine,13.0,1.0,MEDIUM,13.0,True,1,2.0,True,,78.783,False,False,21.0,41.7,30.0,1012.2,3.7,False,2022,9,Canadian Grand Prix
+ALO,Alpine,14.0,1.0,MEDIUM,14.0,True,1,2.0,True,,78.671,False,False,21.2,41.7,30.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+ALO,Alpine,15.0,1.0,MEDIUM,15.0,True,1,3.0,True,,79.534,False,False,21.3,41.7,29.0,1012.5,3.7,False,2022,9,Canadian Grand Prix
+ALO,Alpine,16.0,1.0,MEDIUM,16.0,True,1,3.0,True,,78.973,False,False,21.3,41.6,30.0,1012.4,2.2,False,2022,9,Canadian Grand Prix
+ALO,Alpine,17.0,1.0,MEDIUM,17.0,True,1,3.0,True,,78.975,False,False,21.4,41.6,31.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+ALO,Alpine,18.0,1.0,MEDIUM,18.0,True,1,3.0,True,,79.256,False,False,21.4,41.9,30.0,1012.2,2.4,False,2022,9,Canadian Grand Prix
+ALO,Alpine,19.0,1.0,MEDIUM,19.0,True,12,3.0,True,,79.279,False,False,21.3,42.1,28.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+ALO,Alpine,20.0,1.0,MEDIUM,20.0,True,2671,2.0,False,,107.108,False,False,21.3,42.2,31.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+ALO,Alpine,21.0,1.0,MEDIUM,21.0,True,1,2.0,True,,79.228,False,False,21.3,42.1,27.0,1012.4,4.3,False,2022,9,Canadian Grand Prix
+ALO,Alpine,22.0,1.0,MEDIUM,22.0,True,1,3.0,True,,79.991,False,False,21.2,42.2,26.0,1012.5,4.8,False,2022,9,Canadian Grand Prix
+ALO,Alpine,23.0,1.0,MEDIUM,23.0,True,1,4.0,True,,79.879,False,False,21.0,42.1,27.0,1012.4,5.5,False,2022,9,Canadian Grand Prix
+ALO,Alpine,24.0,1.0,MEDIUM,24.0,True,1,4.0,True,,79.672,False,False,21.0,41.7,27.0,1012.2,5.6,False,2022,9,Canadian Grand Prix
+ALO,Alpine,25.0,1.0,MEDIUM,25.0,True,1,4.0,True,,79.566,False,False,21.1,41.8,27.0,1012.4,4.5,False,2022,9,Canadian Grand Prix
+ALO,Alpine,26.0,1.0,MEDIUM,26.0,True,1,4.0,True,,79.759,False,False,21.1,41.8,27.0,1012.4,4.0,False,2022,9,Canadian Grand Prix
+ALO,Alpine,27.0,1.0,MEDIUM,27.0,True,1,4.0,True,,79.874,False,False,21.4,41.7,27.0,1012.4,3.7,False,2022,9,Canadian Grand Prix
+ALO,Alpine,28.0,1.0,MEDIUM,28.0,True,1,6.0,False,,95.395,True,False,21.4,41.9,26.0,1012.2,4.4,False,2022,9,Canadian Grand Prix
+ALO,Alpine,29.0,2.0,HARD,1.0,True,1,7.0,False,,81.81,False,True,21.2,41.9,27.0,1012.2,4.5,False,2022,9,Canadian Grand Prix
+ALO,Alpine,30.0,2.0,HARD,2.0,True,1,7.0,True,,78.769,False,False,21.2,41.9,26.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+ALO,Alpine,31.0,2.0,HARD,3.0,True,1,7.0,True,,78.713,False,False,21.2,42.0,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+ALO,Alpine,32.0,2.0,HARD,4.0,True,1,7.0,True,,78.749,False,False,21.2,41.9,28.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+ALO,Alpine,33.0,2.0,HARD,5.0,True,1,7.0,True,,78.323,False,False,21.3,41.9,28.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+ALO,Alpine,34.0,2.0,HARD,6.0,True,1,7.0,True,,78.24,False,False,21.5,41.9,28.0,1012.2,4.5,False,2022,9,Canadian Grand Prix
+ALO,Alpine,35.0,2.0,HARD,7.0,True,1,7.0,True,,78.146,False,False,21.6,41.8,28.0,1012.2,3.9,False,2022,9,Canadian Grand Prix
+ALO,Alpine,36.0,2.0,HARD,8.0,True,1,7.0,True,,78.062,False,False,21.6,41.8,27.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+ALO,Alpine,37.0,2.0,HARD,9.0,True,1,7.0,True,,78.291,False,False,21.6,41.8,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+ALO,Alpine,38.0,2.0,HARD,10.0,True,1,7.0,True,,78.481,False,False,21.6,41.9,27.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+ALO,Alpine,39.0,2.0,HARD,11.0,True,1,7.0,True,,78.791,False,False,21.7,42.0,28.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+ALO,Alpine,40.0,2.0,HARD,12.0,True,1,7.0,True,,78.198,False,False,21.8,42.0,28.0,1012.2,2.4,False,2022,9,Canadian Grand Prix
+ALO,Alpine,41.0,2.0,HARD,13.0,True,1,6.0,True,,78.44,False,False,21.9,42.1,28.0,1012.2,3.9,False,2022,9,Canadian Grand Prix
+ALO,Alpine,42.0,2.0,HARD,14.0,True,1,6.0,True,,78.466,False,False,22.0,42.4,26.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+ALO,Alpine,43.0,2.0,HARD,15.0,True,1,6.0,True,,78.479,False,False,22.0,42.4,28.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+ALO,Alpine,44.0,2.0,HARD,16.0,True,1,6.0,True,,78.757,False,False,22.1,42.4,27.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+ALO,Alpine,45.0,2.0,HARD,17.0,True,1,6.0,True,,78.655,False,False,21.9,42.4,25.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+ALO,Alpine,46.0,2.0,HARD,18.0,True,1,6.0,True,,78.569,False,False,21.8,42.2,25.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+ALO,Alpine,47.0,2.0,HARD,19.0,True,1,6.0,True,,78.44,False,False,21.9,42.0,27.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+ALO,Alpine,48.0,2.0,HARD,20.0,True,12,6.0,True,,78.185,False,False,21.8,42.2,25.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+ALO,Alpine,49.0,2.0,HARD,21.0,True,24,6.0,False,,124.106,True,False,21.7,41.9,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+ALO,Alpine,50.0,3.0,MEDIUM,1.0,True,4,6.0,False,,103.678,False,True,21.8,41.8,27.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+ALO,Alpine,51.0,3.0,MEDIUM,2.0,True,4,6.0,False,,90.076,False,False,21.7,41.8,25.0,1012.2,5.1,False,2022,9,Canadian Grand Prix
+ALO,Alpine,52.0,3.0,MEDIUM,3.0,True,4,6.0,False,,106.901,False,False,21.7,41.7,26.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+ALO,Alpine,53.0,3.0,MEDIUM,4.0,True,4,6.0,False,,114.518,False,False,21.9,41.8,27.0,1012.2,2.9,False,2022,9,Canadian Grand Prix
+ALO,Alpine,54.0,3.0,MEDIUM,5.0,True,41,6.0,False,,137.944,False,False,21.8,41.8,25.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+ALO,Alpine,55.0,3.0,MEDIUM,6.0,True,1,6.0,True,,79.472,False,False,21.8,41.7,26.0,1012.0,3.2,False,2022,9,Canadian Grand Prix
+ALO,Alpine,56.0,3.0,MEDIUM,7.0,True,1,6.0,True,,77.7,False,False,21.7,41.7,26.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+ALO,Alpine,57.0,3.0,MEDIUM,8.0,True,1,6.0,True,,77.221,False,False,21.9,41.7,26.0,1012.0,2.0,False,2022,9,Canadian Grand Prix
+ALO,Alpine,58.0,3.0,MEDIUM,9.0,True,1,7.0,True,,77.777,False,False,21.9,41.9,26.0,1012.2,2.5,False,2022,9,Canadian Grand Prix
+ALO,Alpine,59.0,3.0,MEDIUM,10.0,True,1,7.0,True,,78.184,False,False,22.0,41.9,26.0,1012.0,3.0,False,2022,9,Canadian Grand Prix
+ALO,Alpine,60.0,3.0,MEDIUM,11.0,True,1,7.0,True,,77.028,False,False,22.1,41.9,27.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+ALO,Alpine,61.0,3.0,MEDIUM,12.0,True,1,7.0,True,,77.382,False,False,22.1,42.2,26.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+ALO,Alpine,62.0,3.0,MEDIUM,13.0,True,1,7.0,True,,77.273,False,False,22.2,42.2,24.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+ALO,Alpine,63.0,3.0,MEDIUM,14.0,True,1,7.0,True,,77.156,False,False,22.2,42.1,27.0,1012.0,4.1,False,2022,9,Canadian Grand Prix
+ALO,Alpine,64.0,3.0,MEDIUM,15.0,True,1,7.0,True,,77.01,False,False,22.1,41.6,27.0,1012.0,2.7,False,2022,9,Canadian Grand Prix
+ALO,Alpine,65.0,3.0,MEDIUM,16.0,True,1,7.0,True,,77.272,False,False,22.2,41.9,27.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+ALO,Alpine,66.0,3.0,MEDIUM,17.0,True,1,7.0,True,,77.423,False,False,22.1,42.1,27.0,1012.0,2.7,False,2022,9,Canadian Grand Prix
+ALO,Alpine,67.0,3.0,MEDIUM,18.0,True,1,7.0,True,,77.644,False,False,22.0,41.6,27.0,1011.9,4.1,False,2022,9,Canadian Grand Prix
+ALO,Alpine,68.0,3.0,MEDIUM,19.0,True,1,7.0,True,,77.358,False,False,22.1,41.8,26.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+ALO,Alpine,69.0,3.0,MEDIUM,20.0,True,1,7.0,True,,77.407,False,False,22.1,41.8,27.0,1011.9,3.7,False,2022,9,Canadian Grand Prix
+ALO,Alpine,70.0,3.0,MEDIUM,21.0,True,1,7.0,True,,78.157,False,False,22.3,41.8,26.0,1012.0,4.4,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,1.0,1.0,HARD,1.0,True,1,18.0,False,,93.701,False,False,20.2,41.7,29.0,1012.5,3.5,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,2.0,1.0,HARD,2.0,True,1,17.0,True,,82.27,False,False,20.5,41.7,29.0,1012.5,3.9,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,3.0,1.0,HARD,3.0,True,1,16.0,True,,80.117,False,False,20.5,42.0,27.0,1012.4,4.1,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,4.0,1.0,HARD,4.0,True,1,16.0,True,,79.397,False,False,20.6,41.8,28.0,1012.5,4.3,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,5.0,1.0,HARD,5.0,True,1,15.0,True,,79.294,False,False,20.7,41.8,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,6.0,1.0,HARD,6.0,True,1,15.0,True,,79.075,False,False,20.6,41.3,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,7.0,1.0,HARD,7.0,True,1,14.0,True,,79.588,False,False,20.7,41.2,28.0,1012.5,4.6,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,8.0,1.0,HARD,8.0,True,12,13.0,True,,79.445,False,False,20.6,41.2,28.0,1012.5,2.7,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,9.0,1.0,HARD,9.0,True,26,13.0,False,,110.618,False,False,20.7,41.6,30.0,1012.2,4.9,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,10.0,1.0,HARD,10.0,True,671,13.0,False,,98.449,False,False,20.9,41.5,30.0,1012.4,4.1,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,11.0,1.0,HARD,11.0,True,1,13.0,True,,79.065,False,False,20.9,41.5,31.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,12.0,1.0,HARD,12.0,True,1,13.0,True,,79.245,False,False,20.9,41.7,30.0,1012.2,3.7,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,13.0,1.0,HARD,13.0,True,1,12.0,True,,79.277,False,False,21.0,41.7,30.0,1012.2,3.7,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,14.0,1.0,HARD,14.0,True,1,12.0,True,,79.232,False,False,21.2,41.7,30.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,15.0,1.0,HARD,15.0,True,1,12.0,True,,79.631,False,False,21.2,41.6,30.0,1012.5,2.0,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,16.0,1.0,HARD,16.0,True,1,12.0,True,,80.453,False,False,21.3,41.6,30.0,1012.4,2.2,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,17.0,1.0,HARD,17.0,True,1,11.0,True,,80.294,False,False,21.4,41.6,31.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,18.0,1.0,HARD,18.0,True,1,11.0,True,,78.702,False,False,21.4,42.0,29.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,19.0,1.0,HARD,19.0,True,126,8.0,False,,89.248,False,False,21.3,42.1,28.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,20.0,1.0,HARD,20.0,True,671,8.0,False,,99.707,False,False,21.3,42.2,31.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,21.0,1.0,HARD,21.0,True,1,7.0,True,,80.077,False,False,21.3,42.1,27.0,1012.4,4.3,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,22.0,1.0,HARD,22.0,True,1,7.0,True,,78.895,False,False,21.2,42.2,26.0,1012.5,4.8,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,23.0,1.0,HARD,23.0,True,1,7.0,True,,78.242,False,False,20.9,41.7,28.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,24.0,1.0,HARD,24.0,True,1,7.0,True,,77.901,False,False,21.0,41.7,27.0,1012.2,5.6,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,25.0,1.0,HARD,25.0,True,1,7.0,True,,77.977,False,False,21.1,41.8,27.0,1012.4,4.5,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,26.0,1.0,HARD,26.0,True,1,7.0,True,,78.07,False,False,21.2,41.8,27.0,1012.2,3.9,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,27.0,1.0,HARD,27.0,True,1,7.0,True,,78.603,False,False,21.4,41.7,27.0,1012.4,3.7,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,28.0,1.0,HARD,28.0,True,1,7.0,True,,79.043,False,False,21.4,41.9,26.0,1012.2,4.4,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,29.0,1.0,HARD,29.0,True,1,6.0,True,,78.727,False,False,21.1,41.9,27.0,1012.2,4.4,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,30.0,1.0,HARD,30.0,True,1,6.0,True,,78.567,False,False,21.2,41.9,26.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,31.0,1.0,HARD,31.0,True,1,6.0,True,,78.673,False,False,21.2,42.0,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,32.0,1.0,HARD,32.0,True,1,6.0,True,,78.574,False,False,21.2,41.9,28.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,33.0,1.0,HARD,33.0,True,1,6.0,True,,78.323,False,False,21.3,41.9,28.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,34.0,1.0,HARD,34.0,True,1,6.0,True,,78.647,False,False,21.5,41.9,28.0,1012.2,4.5,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,35.0,1.0,HARD,35.0,True,1,6.0,True,,78.504,False,False,21.6,41.8,28.0,1012.2,3.9,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,36.0,1.0,HARD,36.0,True,1,6.0,True,,78.339,False,False,21.6,41.8,27.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,37.0,1.0,HARD,37.0,True,1,6.0,True,,78.645,False,False,21.6,41.8,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,38.0,1.0,HARD,38.0,True,1,6.0,True,,78.087,False,False,21.6,41.9,27.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,39.0,1.0,HARD,39.0,True,1,6.0,True,,78.434,False,False,21.7,42.0,28.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,40.0,1.0,HARD,40.0,True,1,6.0,True,,78.651,False,False,21.8,42.0,28.0,1012.2,2.4,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,41.0,1.0,HARD,41.0,True,1,9.0,False,,97.332,True,False,21.9,42.1,28.0,1012.2,3.9,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,42.0,2.0,MEDIUM,1.0,True,1,12.0,False,,80.636,False,True,22.0,42.4,26.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,43.0,2.0,MEDIUM,2.0,True,1,11.0,True,,79.4,False,False,22.0,42.4,28.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,44.0,2.0,MEDIUM,3.0,True,1,10.0,True,,79.167,False,False,22.1,42.4,27.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,45.0,2.0,MEDIUM,4.0,True,1,10.0,True,,77.854,False,False,21.8,42.4,26.0,1012.0,4.4,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,46.0,2.0,MEDIUM,5.0,True,1,10.0,True,,78.006,False,False,21.8,42.2,25.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,47.0,2.0,MEDIUM,6.0,True,1,8.0,True,,78.2,False,False,21.9,42.0,27.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,48.0,2.0,MEDIUM,7.0,True,124,8.0,False,,77.187,False,False,21.8,42.2,26.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,49.0,2.0,MEDIUM,8.0,True,4,7.0,False,,110.23,False,False,21.7,41.9,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,50.0,2.0,MEDIUM,9.0,True,4,7.0,False,,109.927,False,False,21.8,41.8,27.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,51.0,2.0,MEDIUM,10.0,True,4,7.0,False,,83.91,False,False,21.7,41.8,25.0,1012.2,5.1,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,52.0,2.0,MEDIUM,11.0,True,4,7.0,False,,105.88,False,False,21.7,41.7,26.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,53.0,2.0,MEDIUM,12.0,True,4,7.0,False,,113.567,False,False,21.9,41.8,27.0,1012.2,2.9,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,54.0,2.0,MEDIUM,13.0,True,41,7.0,False,,136.735,False,False,21.8,41.8,25.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,55.0,2.0,MEDIUM,14.0,True,1,7.0,True,,79.258,False,False,21.8,41.7,26.0,1012.0,3.2,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,56.0,2.0,MEDIUM,15.0,True,1,7.0,True,,77.667,False,False,21.7,41.7,26.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,57.0,2.0,MEDIUM,16.0,True,1,7.0,True,,77.185,False,False,21.9,41.7,26.0,1012.0,2.0,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,58.0,2.0,MEDIUM,17.0,True,1,6.0,True,,76.93,False,False,21.9,41.9,26.0,1012.2,2.5,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,59.0,2.0,MEDIUM,18.0,True,1,6.0,True,,77.795,False,False,22.0,41.9,26.0,1012.0,3.0,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,60.0,2.0,MEDIUM,19.0,True,1,5.0,True,,76.611,False,False,22.1,41.9,27.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,61.0,2.0,MEDIUM,20.0,True,1,5.0,True,,76.767,False,False,22.1,42.2,26.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,62.0,2.0,MEDIUM,21.0,True,1,5.0,True,,75.901,False,False,22.2,42.2,24.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,63.0,2.0,MEDIUM,22.0,True,1,5.0,True,,76.189,False,False,22.2,42.1,27.0,1012.0,4.1,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,64.0,2.0,MEDIUM,23.0,True,1,5.0,True,,76.308,False,False,22.1,41.6,27.0,1012.0,2.7,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,65.0,2.0,MEDIUM,24.0,True,1,5.0,True,,76.482,False,False,22.2,41.9,27.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,66.0,2.0,MEDIUM,25.0,True,1,5.0,True,,76.706,False,False,22.1,42.1,27.0,1012.0,2.7,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,67.0,2.0,MEDIUM,26.0,True,1,5.0,True,,76.784,False,False,22.0,42.1,26.0,1012.0,4.1,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,68.0,2.0,MEDIUM,27.0,True,1,5.0,True,,76.772,False,False,22.1,41.8,26.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,69.0,2.0,MEDIUM,28.0,True,1,5.0,True,,76.708,False,False,22.1,41.8,27.0,1011.9,3.7,False,2022,9,Canadian Grand Prix
+LEC,Ferrari,70.0,2.0,MEDIUM,29.0,True,1,5.0,True,,77.044,False,False,22.3,41.8,26.0,1012.0,4.4,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,1.0,1.0,HARD,1.0,True,1,16.0,False,,93.179,False,False,20.2,41.7,29.0,1012.5,3.5,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,2.0,1.0,HARD,2.0,True,1,16.0,True,,82.423,False,False,20.5,41.7,29.0,1012.5,3.9,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,3.0,1.0,HARD,3.0,True,1,17.0,True,,80.762,False,False,20.5,42.0,27.0,1012.4,4.1,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,4.0,1.0,HARD,4.0,True,1,17.0,True,,80.067,False,False,20.6,41.8,28.0,1012.5,4.3,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,5.0,1.0,HARD,5.0,True,1,16.0,True,,79.595,False,False,20.6,41.2,29.0,1012.5,3.5,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,6.0,1.0,HARD,6.0,True,1,16.0,True,,79.951,False,False,20.6,41.3,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,7.0,1.0,HARD,7.0,True,1,15.0,True,,79.559,False,False,20.7,41.2,28.0,1012.5,4.6,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,8.0,1.0,HARD,8.0,True,12,14.0,True,,79.659,False,False,20.5,41.2,28.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,9.0,1.0,HARD,9.0,True,26,14.0,False,,109.067,False,False,20.7,41.6,30.0,1012.2,4.9,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,10.0,1.0,HARD,10.0,True,671,14.0,False,,99.17,False,False,20.9,41.5,30.0,1012.4,4.1,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,11.0,1.0,HARD,11.0,True,1,14.0,True,,79.571,False,False,20.9,41.5,31.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,12.0,1.0,HARD,12.0,True,1,14.0,True,,79.815,False,False,20.9,41.7,30.0,1012.2,3.7,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,13.0,1.0,HARD,13.0,True,1,14.0,True,,79.372,False,False,21.0,41.7,30.0,1012.2,3.7,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,14.0,1.0,HARD,14.0,True,1,14.0,True,,79.444,False,False,21.2,41.7,30.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,15.0,1.0,HARD,15.0,True,1,14.0,True,,79.575,False,False,21.2,41.6,30.0,1012.5,2.0,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,16.0,1.0,HARD,16.0,True,1,14.0,True,,79.939,False,False,21.3,41.6,30.0,1012.4,2.2,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,17.0,1.0,HARD,17.0,True,1,14.0,True,,79.825,False,False,21.4,41.6,31.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,18.0,1.0,HARD,18.0,True,1,13.0,True,,79.94,False,False,21.4,42.0,29.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,19.0,1.0,HARD,19.0,True,126,9.0,False,,90.523,False,False,21.3,42.1,28.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,20.0,1.0,HARD,20.0,True,671,9.0,False,,97.629,False,False,21.3,42.2,31.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,21.0,1.0,HARD,21.0,True,1,9.0,True,,79.445,False,False,21.3,42.1,27.0,1012.4,4.3,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,22.0,1.0,HARD,22.0,True,1,9.0,True,,79.85,False,False,21.2,42.2,26.0,1012.5,4.8,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,23.0,1.0,HARD,23.0,True,1,9.0,True,,79.447,False,False,20.9,41.7,28.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,24.0,1.0,HARD,24.0,True,1,9.0,True,,79.259,False,False,21.0,41.7,27.0,1012.2,5.6,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,25.0,1.0,HARD,25.0,True,1,9.0,True,,78.908,False,False,21.1,41.8,27.0,1012.4,4.5,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,26.0,1.0,HARD,26.0,True,1,9.0,True,,79.022,False,False,21.2,41.8,27.0,1012.2,3.9,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,27.0,1.0,HARD,27.0,True,1,9.0,True,,79.302,False,False,21.4,41.7,27.0,1012.4,3.7,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,28.0,1.0,HARD,28.0,True,1,9.0,True,,79.547,False,False,21.4,41.9,26.0,1012.2,4.4,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,29.0,1.0,HARD,29.0,True,1,9.0,True,,79.708,False,False,21.1,41.9,27.0,1012.2,4.4,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,30.0,1.0,HARD,30.0,True,1,9.0,True,,79.805,False,False,21.2,41.9,26.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,31.0,1.0,HARD,31.0,True,1,9.0,True,,79.27,False,False,21.2,42.0,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,32.0,1.0,HARD,32.0,True,1,9.0,True,,79.083,False,False,21.3,41.9,30.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,33.0,1.0,HARD,33.0,True,1,9.0,True,,78.916,False,False,21.3,41.9,28.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,34.0,1.0,HARD,34.0,True,1,9.0,True,,79.412,False,False,21.5,41.9,28.0,1012.2,4.5,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,35.0,1.0,HARD,35.0,True,1,9.0,True,,79.254,False,False,21.6,42.0,27.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,36.0,1.0,HARD,36.0,True,1,9.0,True,,79.47,False,False,21.6,41.8,27.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,37.0,1.0,HARD,37.0,True,1,9.0,True,,79.513,False,False,21.6,41.8,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,38.0,1.0,HARD,38.0,True,1,9.0,True,,79.294,False,False,21.7,41.9,29.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,39.0,1.0,HARD,39.0,True,1,9.0,True,,79.042,False,False,21.7,42.0,28.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,40.0,1.0,HARD,40.0,True,1,9.0,True,,78.911,False,False,21.8,42.0,28.0,1012.2,2.4,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,41.0,1.0,HARD,41.0,True,1,8.0,True,,79.057,False,False,22.0,42.1,28.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,42.0,1.0,HARD,42.0,True,1,8.0,True,,79.097,False,False,22.0,42.4,26.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,43.0,1.0,HARD,43.0,True,1,8.0,True,,79.152,False,False,22.0,42.4,28.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,44.0,1.0,HARD,44.0,True,1,8.0,True,,78.707,False,False,22.1,42.4,27.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,45.0,1.0,HARD,45.0,True,1,8.0,True,,79.0,False,False,21.8,42.4,26.0,1012.0,4.4,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,46.0,1.0,HARD,46.0,True,1,8.0,True,,78.911,False,False,21.8,42.2,25.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,47.0,1.0,HARD,47.0,True,1,13.0,False,,96.353,True,False,21.9,42.0,27.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,48.0,2.0,MEDIUM,2.0,False,124,13.0,False,,92.19,False,True,21.8,42.2,26.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,49.0,2.0,MEDIUM,3.0,False,4,13.0,False,,114.399,False,False,21.7,41.8,26.0,1012.0,5.0,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,50.0,2.0,MEDIUM,4.0,False,4,13.0,False,,121.614,False,False,21.8,41.8,27.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,51.0,2.0,MEDIUM,5.0,False,4,13.0,False,,126.858,False,False,21.7,41.8,25.0,1012.2,5.1,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,52.0,2.0,MEDIUM,6.0,False,4,13.0,False,,90.504,False,False,21.9,41.8,27.0,1012.2,2.9,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,53.0,2.0,MEDIUM,7.0,False,4,13.0,False,,79.025,False,False,21.9,41.9,26.0,1012.2,2.4,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,54.0,2.0,MEDIUM,8.0,False,41,13.0,False,,98.688,False,False,21.8,41.8,25.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,55.0,2.0,MEDIUM,9.0,False,1,13.0,True,,80.385,False,False,21.8,41.7,26.0,1012.0,3.2,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,56.0,2.0,MEDIUM,10.0,False,1,13.0,True,,79.748,False,False,21.7,41.7,26.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,57.0,2.0,MEDIUM,11.0,False,1,12.0,True,,79.085,False,False,21.9,41.7,26.0,1012.0,2.0,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,58.0,2.0,MEDIUM,12.0,False,1,12.0,True,,77.871,False,False,21.9,41.9,26.0,1012.2,2.5,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,59.0,2.0,MEDIUM,13.0,False,1,12.0,True,,77.932,False,False,22.0,41.9,26.0,1012.0,3.0,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,60.0,2.0,MEDIUM,14.0,False,1,11.0,True,,77.689,False,False,22.1,41.9,25.0,1012.0,3.7,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,61.0,2.0,MEDIUM,15.0,False,1,11.0,True,,77.606,False,False,22.1,42.2,26.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,62.0,2.0,MEDIUM,16.0,False,1,11.0,True,,77.427,False,False,22.2,42.2,24.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,63.0,2.0,MEDIUM,17.0,False,1,10.0,True,,77.834,False,False,22.1,41.6,27.0,1012.2,1.8,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,64.0,2.0,MEDIUM,18.0,False,1,10.0,True,,77.421,False,False,22.1,41.6,27.0,1012.0,2.7,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,65.0,2.0,MEDIUM,19.0,False,1,10.0,True,,77.554,False,False,22.2,41.9,27.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,66.0,2.0,MEDIUM,20.0,False,1,10.0,True,,77.725,False,False,22.1,42.1,27.0,1012.0,2.7,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,67.0,2.0,MEDIUM,21.0,False,1,10.0,True,,77.83,False,False,22.0,41.6,27.0,1011.9,4.1,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,68.0,2.0,MEDIUM,22.0,False,1,10.0,True,,78.052,False,False,22.1,41.8,26.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,69.0,2.0,MEDIUM,23.0,False,1,10.0,True,,77.698,False,False,22.1,41.8,27.0,1011.9,3.7,False,2022,9,Canadian Grand Prix
+STR,Aston Martin,70.0,2.0,MEDIUM,24.0,False,1,10.0,True,,79.044,False,False,22.3,41.8,26.0,1012.2,5.3,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,1.0,1.0,MEDIUM,1.0,True,1,5.0,False,,87.088,False,False,20.2,41.7,29.0,1012.5,3.5,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,2.0,1.0,MEDIUM,2.0,True,1,5.0,True,,80.105,False,False,20.5,41.7,29.0,1012.5,3.9,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,3.0,1.0,MEDIUM,3.0,True,1,5.0,True,,79.833,False,False,20.5,42.0,27.0,1012.4,4.1,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,4.0,1.0,MEDIUM,4.0,True,1,5.0,True,,79.729,False,False,20.6,41.8,28.0,1012.5,4.3,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,5.0,1.0,MEDIUM,5.0,True,1,6.0,True,,80.233,False,False,20.7,41.8,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,6.0,1.0,MEDIUM,6.0,True,1,6.0,True,,79.808,False,False,20.6,41.3,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,7.0,1.0,MEDIUM,7.0,True,1,20.0,False,,109.469,True,False,20.7,41.2,28.0,1012.5,4.6,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,8.0,2.0,HARD,1.0,True,126,19.0,False,,91.282,False,True,20.5,41.2,28.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,9.0,2.0,HARD,2.0,True,6,19.0,False,,109.87,False,False,20.7,41.6,30.0,1012.2,4.9,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,10.0,2.0,HARD,3.0,True,671,19.0,False,,90.606,False,False,20.9,41.5,30.0,1012.4,4.1,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,11.0,2.0,HARD,4.0,True,1,19.0,True,,78.046,False,False,20.9,41.8,29.0,1012.4,3.2,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,12.0,2.0,HARD,5.0,True,1,19.0,True,,78.458,False,False,20.9,41.7,30.0,1012.2,3.7,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,13.0,2.0,HARD,6.0,True,1,19.0,True,,78.461,False,False,21.0,41.7,30.0,1012.2,3.7,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,14.0,2.0,HARD,7.0,True,1,19.0,True,,79.056,False,False,21.3,41.7,29.0,1012.5,3.7,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,15.0,2.0,HARD,8.0,True,1,18.0,True,,79.404,False,False,21.2,41.6,30.0,1012.5,2.0,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,16.0,2.0,HARD,9.0,True,1,18.0,True,,79.171,False,False,21.3,41.6,30.0,1012.4,2.2,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,17.0,2.0,HARD,10.0,True,1,18.0,True,,78.908,False,False,21.4,41.9,30.0,1012.2,2.4,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,18.0,2.0,HARD,11.0,True,1,18.0,True,,78.641,False,False,21.4,42.0,29.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,19.0,2.0,HARD,12.0,True,126,15.0,False,,95.118,False,False,21.3,42.1,28.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,20.0,2.0,HARD,13.0,True,671,15.0,False,,91.98,False,False,21.3,42.5,29.0,1012.2,2.0,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,21.0,2.0,HARD,14.0,True,1,15.0,True,,78.58,False,False,21.3,42.1,27.0,1012.4,4.3,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,22.0,2.0,HARD,15.0,True,1,15.0,True,,78.717,False,False,21.0,42.1,27.0,1012.4,5.5,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,23.0,2.0,HARD,16.0,True,1,15.0,True,,78.753,False,False,20.9,41.7,28.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,24.0,2.0,HARD,17.0,True,1,15.0,True,,78.954,False,False,21.0,41.7,27.0,1012.2,5.6,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,25.0,2.0,HARD,18.0,True,1,15.0,True,,78.864,False,False,21.1,41.8,27.0,1012.4,4.0,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,26.0,2.0,HARD,19.0,True,1,15.0,True,,78.814,False,False,21.2,41.8,27.0,1012.2,3.9,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,27.0,2.0,HARD,20.0,True,1,15.0,True,,79.108,False,False,21.4,41.7,27.0,1012.4,3.7,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,28.0,2.0,HARD,21.0,True,1,15.0,True,,78.973,False,False,21.2,41.9,27.0,1012.2,4.5,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,29.0,2.0,HARD,22.0,True,1,15.0,True,,79.099,False,False,21.1,41.9,27.0,1012.2,4.4,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,30.0,2.0,HARD,23.0,True,1,15.0,True,,79.055,False,False,21.2,41.9,26.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,31.0,2.0,HARD,24.0,True,1,15.0,True,,79.569,False,False,21.2,42.0,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,32.0,2.0,HARD,25.0,True,1,15.0,True,,79.516,False,False,21.3,41.9,30.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,33.0,2.0,HARD,26.0,True,1,15.0,True,,79.208,False,False,21.3,41.9,28.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,34.0,2.0,HARD,27.0,True,1,15.0,True,,79.222,False,False,21.5,41.9,28.0,1012.2,4.5,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,35.0,2.0,HARD,28.0,True,1,15.0,True,,79.263,False,False,21.6,42.0,27.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,36.0,2.0,HARD,29.0,True,1,14.0,True,,79.632,False,False,21.6,41.8,27.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,37.0,2.0,HARD,30.0,True,1,14.0,True,,78.8,False,False,21.6,41.8,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,38.0,2.0,HARD,31.0,True,1,14.0,True,,78.931,False,False,21.7,41.9,29.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,39.0,2.0,HARD,32.0,True,1,14.0,True,,78.858,False,False,21.7,42.0,28.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,40.0,2.0,HARD,33.0,True,1,14.0,True,,81.211,False,False,21.8,42.0,28.0,1012.2,2.4,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,41.0,2.0,HARD,34.0,True,1,14.0,True,,79.371,False,False,22.0,42.1,28.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,42.0,2.0,HARD,35.0,True,1,14.0,True,,79.488,False,False,22.0,42.4,26.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,43.0,2.0,HARD,36.0,True,1,14.0,True,,79.91,False,False,22.0,42.4,28.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,44.0,2.0,HARD,37.0,True,1,14.0,True,,79.791,False,False,21.9,42.4,25.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,45.0,2.0,HARD,38.0,True,1,14.0,True,,79.042,False,False,21.8,42.4,26.0,1012.0,4.4,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,46.0,2.0,HARD,39.0,True,1,14.0,True,,79.139,False,False,21.8,42.2,25.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,47.0,2.0,HARD,40.0,True,1,12.0,True,,79.869,False,False,21.8,42.2,25.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,48.0,2.0,HARD,41.0,True,124,12.0,False,,90.4,False,False,21.8,42.2,26.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,49.0,2.0,HARD,42.0,True,4,12.0,False,,115.894,False,False,21.7,41.9,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,50.0,2.0,HARD,43.0,True,4,12.0,False,,121.129,False,False,21.8,41.8,27.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,51.0,2.0,HARD,44.0,True,4,12.0,False,,127.02,False,False,21.7,41.8,25.0,1012.2,5.1,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,52.0,2.0,HARD,45.0,True,4,12.0,False,,87.571,False,False,21.9,41.8,27.0,1012.2,2.9,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,53.0,2.0,HARD,46.0,True,4,12.0,False,,78.842,False,False,21.9,41.9,26.0,1012.2,2.4,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,54.0,2.0,HARD,47.0,True,41,12.0,False,,102.521,False,False,21.8,41.8,25.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,55.0,2.0,HARD,48.0,True,1,12.0,True,,80.909,False,False,21.8,41.7,26.0,1012.0,3.2,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,56.0,2.0,HARD,49.0,True,1,12.0,True,,79.853,False,False,21.7,41.7,26.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,57.0,2.0,HARD,50.0,True,1,14.0,True,,81.192,False,False,21.9,41.7,26.0,1012.0,2.0,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,58.0,2.0,HARD,51.0,True,1,16.0,True,,81.014,False,False,21.9,41.9,26.0,1012.2,2.5,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,59.0,2.0,HARD,52.0,True,1,17.0,True,,80.279,False,False,22.0,41.9,26.0,1012.0,3.0,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,60.0,2.0,HARD,53.0,True,1,17.0,True,,79.601,False,False,22.1,41.9,25.0,1012.0,3.7,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,61.0,2.0,HARD,54.0,True,1,17.0,True,,79.468,False,False,22.1,42.2,26.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,62.0,2.0,HARD,55.0,True,1,17.0,True,,79.687,False,False,22.2,42.2,24.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,63.0,2.0,HARD,56.0,True,1,17.0,True,,79.498,False,False,22.1,41.6,27.0,1012.2,1.8,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,64.0,2.0,HARD,57.0,True,1,17.0,True,,79.474,False,False,22.1,41.6,27.0,1012.0,2.7,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,65.0,2.0,HARD,58.0,True,1,17.0,True,,79.792,False,False,22.2,41.9,27.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,66.0,2.0,HARD,59.0,True,1,17.0,True,,79.974,False,False,22.0,42.1,26.0,1012.0,4.1,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,67.0,2.0,HARD,60.0,True,1,17.0,True,,80.193,False,False,22.0,41.6,27.0,1011.9,4.1,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,68.0,2.0,HARD,61.0,True,1,17.0,True,,79.929,False,False,22.1,41.8,26.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,69.0,2.0,HARD,62.0,True,1,17.0,True,,80.177,False,False,22.3,41.8,26.0,1012.0,4.4,False,2022,9,Canadian Grand Prix
+MAG,Haas F1 Team,70.0,2.0,HARD,63.0,True,1,17.0,True,,80.517,False,False,22.3,41.8,26.0,1012.2,5.3,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,1.0,1.0,MEDIUM,1.0,True,1,19.0,False,,94.569,False,False,20.2,41.7,29.0,1012.5,3.5,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,2.0,1.0,MEDIUM,2.0,True,1,19.0,True,,82.382,False,False,20.5,41.7,29.0,1012.5,3.9,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,3.0,1.0,MEDIUM,3.0,True,1,19.0,True,,80.513,False,False,20.5,42.0,27.0,1012.4,4.1,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,4.0,1.0,MEDIUM,4.0,True,1,19.0,True,,80.11,False,False,20.6,41.8,28.0,1012.5,4.3,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,5.0,1.0,MEDIUM,5.0,True,1,17.0,True,,80.065,False,False,20.6,41.2,29.0,1012.5,3.5,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,6.0,1.0,MEDIUM,6.0,True,1,17.0,True,,78.981,False,False,20.6,41.3,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,7.0,1.0,MEDIUM,7.0,True,1,16.0,True,,79.796,False,False,20.7,41.2,28.0,1012.5,4.6,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,8.0,1.0,MEDIUM,8.0,True,12,15.0,True,,79.348,False,False,20.5,41.2,28.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,9.0,1.0,MEDIUM,9.0,True,26,15.0,False,,122.57,True,False,20.7,41.6,30.0,1012.2,4.9,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,10.0,2.0,HARD,1.0,True,671,15.0,False,,96.651,False,True,20.9,41.5,30.0,1012.4,4.1,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,11.0,2.0,HARD,2.0,True,1,15.0,True,,79.884,False,False,20.9,41.5,31.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,12.0,2.0,HARD,3.0,True,1,15.0,True,,78.532,False,False,20.9,41.7,30.0,1012.2,3.7,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,13.0,2.0,HARD,4.0,True,1,15.0,True,,78.608,False,False,21.0,41.7,30.0,1012.2,3.7,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,14.0,2.0,HARD,5.0,True,1,15.0,True,,78.66,False,False,21.2,41.7,30.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,15.0,2.0,HARD,6.0,True,1,15.0,True,,78.309,False,False,21.2,41.6,30.0,1012.5,2.0,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,16.0,2.0,HARD,7.0,True,1,15.0,True,,78.549,False,False,21.3,41.6,30.0,1012.4,2.2,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,17.0,2.0,HARD,8.0,True,1,15.0,True,,78.493,False,False,21.4,41.6,31.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,18.0,2.0,HARD,9.0,True,1,14.0,True,,78.721,False,False,21.4,42.0,29.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,19.0,2.0,HARD,10.0,True,126,11.0,False,,90.601,False,False,21.3,42.1,28.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,20.0,2.0,HARD,11.0,True,671,11.0,False,,96.253,False,False,21.3,42.2,31.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,21.0,2.0,HARD,12.0,True,1,11.0,True,,78.444,False,False,21.3,42.1,27.0,1012.4,4.3,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,22.0,2.0,HARD,13.0,True,1,11.0,True,,79.235,False,False,21.2,42.2,26.0,1012.5,4.8,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,23.0,2.0,HARD,14.0,True,1,11.0,True,,79.431,False,False,20.9,41.7,28.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,24.0,2.0,HARD,15.0,True,1,11.0,True,,79.238,False,False,21.0,41.7,27.0,1012.2,5.6,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,25.0,2.0,HARD,16.0,True,1,11.0,True,,79.611,False,False,21.1,41.8,27.0,1012.4,4.5,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,26.0,2.0,HARD,17.0,True,1,11.0,True,,78.892,False,False,21.2,41.8,27.0,1012.2,3.9,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,27.0,2.0,HARD,18.0,True,1,11.0,True,,79.003,False,False,21.4,41.7,27.0,1012.4,3.7,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,28.0,2.0,HARD,19.0,True,1,11.0,True,,79.287,False,False,21.4,41.9,26.0,1012.2,4.4,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,29.0,2.0,HARD,20.0,True,1,11.0,True,,79.506,False,False,21.1,41.9,27.0,1012.2,4.4,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,30.0,2.0,HARD,21.0,True,1,11.0,True,,79.804,False,False,21.2,41.9,26.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,31.0,2.0,HARD,22.0,True,1,11.0,True,,79.535,False,False,21.2,42.0,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,32.0,2.0,HARD,23.0,True,1,11.0,True,,79.37,False,False,21.3,41.9,30.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,33.0,2.0,HARD,24.0,True,1,11.0,True,,78.96,False,False,21.3,41.9,28.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,34.0,2.0,HARD,25.0,True,1,11.0,True,,79.07,False,False,21.5,41.9,28.0,1012.2,4.5,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,35.0,2.0,HARD,26.0,True,1,11.0,True,,79.179,False,False,21.6,42.0,27.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,36.0,2.0,HARD,27.0,True,1,11.0,True,,79.489,False,False,21.6,41.8,27.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,37.0,2.0,HARD,28.0,True,1,11.0,True,,79.434,False,False,21.6,41.8,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,38.0,2.0,HARD,29.0,True,1,11.0,True,,79.517,False,False,21.7,41.9,29.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,39.0,2.0,HARD,30.0,True,1,11.0,True,,79.505,False,False,21.7,42.0,28.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,40.0,2.0,HARD,31.0,True,1,11.0,True,,78.766,False,False,21.8,42.0,28.0,1012.2,2.4,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,41.0,2.0,HARD,32.0,True,1,11.0,True,,79.139,False,False,22.0,42.1,28.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,42.0,2.0,HARD,33.0,True,1,10.0,True,,79.311,False,False,22.0,42.4,26.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,43.0,2.0,HARD,34.0,True,1,10.0,True,,79.608,False,False,22.0,42.4,28.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,44.0,2.0,HARD,35.0,True,1,11.0,True,,79.788,False,False,22.1,42.4,27.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,45.0,2.0,HARD,36.0,True,1,11.0,True,,79.423,False,False,21.8,42.4,26.0,1012.0,4.4,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,46.0,2.0,HARD,37.0,True,1,12.0,True,,79.656,False,False,21.8,42.2,25.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+TSU,AlphaTauri,47.0,2.0,HARD,38.0,True,1,15.0,False,,95.346,True,False,21.9,42.0,27.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+ALB,Williams,1.0,1.0,MEDIUM,1.0,True,1,12.0,False,,91.675,False,False,20.2,41.7,29.0,1012.5,3.5,False,2022,9,Canadian Grand Prix
+ALB,Williams,2.0,1.0,MEDIUM,2.0,True,1,12.0,True,,81.297,False,False,20.5,41.7,29.0,1012.5,3.9,False,2022,9,Canadian Grand Prix
+ALB,Williams,3.0,1.0,MEDIUM,3.0,True,1,12.0,True,,80.304,False,False,20.5,42.0,27.0,1012.4,4.1,False,2022,9,Canadian Grand Prix
+ALB,Williams,4.0,1.0,MEDIUM,4.0,True,1,12.0,True,,79.484,False,False,20.6,41.8,28.0,1012.5,4.3,False,2022,9,Canadian Grand Prix
+ALB,Williams,5.0,1.0,MEDIUM,5.0,True,1,12.0,True,,79.69,False,False,20.7,41.8,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+ALB,Williams,6.0,1.0,MEDIUM,6.0,True,1,12.0,True,,79.682,False,False,20.6,41.3,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+ALB,Williams,7.0,1.0,MEDIUM,7.0,True,1,11.0,True,,79.727,False,False,20.7,41.2,28.0,1012.5,4.6,False,2022,9,Canadian Grand Prix
+ALB,Williams,8.0,1.0,MEDIUM,8.0,True,12,10.0,True,,79.811,False,False,20.6,41.2,28.0,1012.5,2.7,False,2022,9,Canadian Grand Prix
+ALB,Williams,9.0,1.0,MEDIUM,9.0,True,26,10.0,False,,108.251,False,False,20.7,41.6,30.0,1012.2,4.9,False,2022,9,Canadian Grand Prix
+ALB,Williams,10.0,1.0,MEDIUM,10.0,True,671,10.0,False,,100.051,False,False,20.9,41.5,30.0,1012.4,4.1,False,2022,9,Canadian Grand Prix
+ALB,Williams,11.0,1.0,MEDIUM,11.0,True,1,10.0,True,,79.354,False,False,20.9,41.5,31.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+ALB,Williams,12.0,1.0,MEDIUM,12.0,True,1,10.0,True,,79.472,False,False,20.9,41.7,30.0,1012.2,3.7,False,2022,9,Canadian Grand Prix
+ALB,Williams,13.0,1.0,MEDIUM,13.0,True,1,10.0,True,,79.72,False,False,21.0,41.7,30.0,1012.2,3.7,False,2022,9,Canadian Grand Prix
+ALB,Williams,14.0,1.0,MEDIUM,14.0,True,1,10.0,True,,79.436,False,False,21.2,41.7,30.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+ALB,Williams,15.0,1.0,MEDIUM,15.0,True,1,10.0,True,,79.849,False,False,21.2,41.6,30.0,1012.5,2.0,False,2022,9,Canadian Grand Prix
+ALB,Williams,16.0,1.0,MEDIUM,16.0,True,1,10.0,True,,80.496,False,False,21.3,41.6,30.0,1012.4,2.2,False,2022,9,Canadian Grand Prix
+ALB,Williams,17.0,1.0,MEDIUM,17.0,True,1,12.0,True,,80.927,False,False,21.4,41.6,31.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+ALB,Williams,18.0,1.0,MEDIUM,18.0,True,1,17.0,False,,96.605,True,False,21.4,42.0,29.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+ALB,Williams,19.0,2.0,HARD,1.0,True,126,16.0,False,,99.132,False,True,21.3,42.1,28.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+ALB,Williams,20.0,2.0,HARD,2.0,True,671,16.0,False,,91.737,False,False,21.3,42.5,29.0,1012.2,2.0,False,2022,9,Canadian Grand Prix
+ALB,Williams,21.0,2.0,HARD,3.0,True,1,16.0,True,,79.373,False,False,21.3,42.1,27.0,1012.4,4.3,False,2022,9,Canadian Grand Prix
+ALB,Williams,22.0,2.0,HARD,4.0,True,1,16.0,True,,79.518,False,False,21.0,42.1,27.0,1012.4,5.5,False,2022,9,Canadian Grand Prix
+ALB,Williams,23.0,2.0,HARD,5.0,True,1,16.0,True,,79.514,False,False,20.9,41.7,28.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+ALB,Williams,24.0,2.0,HARD,6.0,True,1,16.0,True,,79.111,False,False,21.0,41.7,27.0,1012.2,5.6,False,2022,9,Canadian Grand Prix
+ALB,Williams,25.0,2.0,HARD,7.0,True,1,16.0,True,,79.049,False,False,21.1,41.8,27.0,1012.4,4.0,False,2022,9,Canadian Grand Prix
+ALB,Williams,26.0,2.0,HARD,8.0,True,1,16.0,True,,79.115,False,False,21.2,41.8,27.0,1012.2,3.9,False,2022,9,Canadian Grand Prix
+ALB,Williams,27.0,2.0,HARD,9.0,True,1,16.0,True,,79.006,False,False,21.4,41.7,27.0,1012.4,3.7,False,2022,9,Canadian Grand Prix
+ALB,Williams,28.0,2.0,HARD,10.0,True,1,16.0,True,,79.248,False,False,21.2,41.9,27.0,1012.2,4.5,False,2022,9,Canadian Grand Prix
+ALB,Williams,29.0,2.0,HARD,11.0,True,1,16.0,True,,79.244,False,False,21.1,41.9,27.0,1012.2,4.4,False,2022,9,Canadian Grand Prix
+ALB,Williams,30.0,2.0,HARD,12.0,True,1,16.0,True,,79.225,False,False,21.2,41.9,26.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+ALB,Williams,31.0,2.0,HARD,13.0,True,1,16.0,True,,79.254,False,False,21.2,41.9,28.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+ALB,Williams,32.0,2.0,HARD,14.0,True,1,16.0,True,,79.155,False,False,21.3,41.9,30.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+ALB,Williams,33.0,2.0,HARD,15.0,True,1,16.0,True,,78.934,False,False,21.3,41.9,28.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+ALB,Williams,34.0,2.0,HARD,16.0,True,1,16.0,True,,79.184,False,False,21.6,41.8,28.0,1012.2,3.9,False,2022,9,Canadian Grand Prix
+ALB,Williams,35.0,2.0,HARD,17.0,True,1,16.0,True,,79.201,False,False,21.6,42.0,27.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+ALB,Williams,36.0,2.0,HARD,18.0,True,1,15.0,True,,79.268,False,False,21.6,41.8,27.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+ALB,Williams,37.0,2.0,HARD,19.0,True,1,15.0,True,,80.493,False,False,21.6,41.8,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+ALB,Williams,38.0,2.0,HARD,20.0,True,1,15.0,True,,79.027,False,False,21.7,41.9,29.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+ALB,Williams,39.0,2.0,HARD,21.0,True,1,15.0,True,,79.068,False,False,21.7,42.0,28.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+ALB,Williams,40.0,2.0,HARD,22.0,True,1,15.0,True,,80.948,False,False,21.8,42.0,28.0,1012.2,2.4,False,2022,9,Canadian Grand Prix
+ALB,Williams,41.0,2.0,HARD,23.0,True,1,15.0,True,,79.58,False,False,22.0,42.1,28.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+ALB,Williams,42.0,2.0,HARD,24.0,True,1,15.0,True,,79.004,False,False,22.0,42.4,26.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+ALB,Williams,43.0,2.0,HARD,25.0,True,1,15.0,True,,79.511,False,False,22.0,42.4,28.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+ALB,Williams,44.0,2.0,HARD,26.0,True,1,15.0,True,,79.262,False,False,21.9,42.4,25.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+ALB,Williams,45.0,2.0,HARD,27.0,True,1,15.0,True,,79.196,False,False,21.8,42.4,26.0,1012.0,4.4,False,2022,9,Canadian Grand Prix
+ALB,Williams,46.0,2.0,HARD,28.0,True,1,15.0,True,,79.919,False,False,21.8,42.2,25.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+ALB,Williams,47.0,2.0,HARD,29.0,True,1,14.0,True,,78.941,False,False,21.8,42.2,25.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+ALB,Williams,48.0,2.0,HARD,30.0,True,124,15.0,False,,104.349,True,False,21.8,42.2,26.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+ALB,Williams,49.0,3.0,HARD,1.0,True,4,15.0,False,,108.042,False,True,21.7,41.8,26.0,1012.0,5.0,False,2022,9,Canadian Grand Prix
+ALB,Williams,50.0,3.0,HARD,2.0,True,4,15.0,False,,114.901,False,False,21.8,41.8,26.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+ALB,Williams,51.0,3.0,HARD,3.0,True,4,15.0,False,,127.356,False,False,21.7,41.7,26.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+ALB,Williams,52.0,3.0,HARD,4.0,True,4,15.0,False,,91.112,False,False,21.9,41.8,27.0,1012.2,2.9,False,2022,9,Canadian Grand Prix
+ALB,Williams,53.0,3.0,HARD,5.0,True,4,15.0,False,,81.692,False,False,21.9,41.9,26.0,1012.2,2.4,False,2022,9,Canadian Grand Prix
+ALB,Williams,54.0,3.0,HARD,6.0,True,41,15.0,False,,93.434,False,False,21.6,41.7,25.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+ALB,Williams,55.0,3.0,HARD,7.0,True,1,15.0,True,,80.263,False,False,21.8,41.7,26.0,1012.0,3.2,False,2022,9,Canadian Grand Prix
+ALB,Williams,56.0,3.0,HARD,8.0,True,1,15.0,True,,79.776,False,False,21.7,41.7,26.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+ALB,Williams,57.0,3.0,HARD,9.0,True,1,13.0,True,,79.638,False,False,21.9,41.7,26.0,1012.0,2.0,False,2022,9,Canadian Grand Prix
+ALB,Williams,58.0,3.0,HARD,10.0,True,1,13.0,True,,78.161,False,False,21.9,41.9,26.0,1012.2,2.5,False,2022,9,Canadian Grand Prix
+ALB,Williams,59.0,3.0,HARD,11.0,True,1,13.0,True,,77.951,False,False,22.0,41.9,26.0,1012.0,3.0,False,2022,9,Canadian Grand Prix
+ALB,Williams,60.0,3.0,HARD,12.0,True,1,13.0,True,,78.067,False,False,22.1,41.9,25.0,1012.0,3.7,False,2022,9,Canadian Grand Prix
+ALB,Williams,61.0,3.0,HARD,13.0,True,1,13.0,True,,78.25,False,False,22.1,42.2,26.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+ALB,Williams,62.0,3.0,HARD,14.0,True,1,13.0,True,,77.964,False,False,22.2,42.2,24.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+ALB,Williams,63.0,3.0,HARD,15.0,True,1,13.0,True,,78.086,False,False,22.1,41.6,27.0,1012.2,1.8,False,2022,9,Canadian Grand Prix
+ALB,Williams,64.0,3.0,HARD,16.0,True,1,13.0,True,,78.007,False,False,22.1,41.6,27.0,1012.0,2.7,False,2022,9,Canadian Grand Prix
+ALB,Williams,65.0,3.0,HARD,17.0,True,1,13.0,True,,78.185,False,False,22.2,41.9,27.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+ALB,Williams,66.0,3.0,HARD,18.0,True,1,13.0,True,,78.572,False,False,22.1,42.1,27.0,1012.0,2.7,False,2022,9,Canadian Grand Prix
+ALB,Williams,67.0,3.0,HARD,19.0,True,1,13.0,True,,78.792,False,False,22.0,41.6,27.0,1011.9,4.1,False,2022,9,Canadian Grand Prix
+ALB,Williams,68.0,3.0,HARD,20.0,True,1,13.0,True,,78.569,False,False,22.1,41.8,26.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+ALB,Williams,69.0,3.0,HARD,21.0,True,1,13.0,True,,78.087,False,False,22.1,41.8,27.0,1011.9,3.7,False,2022,9,Canadian Grand Prix
+ALB,Williams,70.0,3.0,HARD,22.0,True,1,13.0,True,,78.348,False,False,22.3,41.8,26.0,1012.2,5.3,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,1.0,1.0,MEDIUM,1.0,True,1,10.0,False,,90.286,False,False,20.2,41.7,29.0,1012.5,3.5,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,2.0,1.0,MEDIUM,2.0,True,1,10.0,True,,81.166,False,False,20.5,41.7,29.0,1012.5,3.9,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,3.0,1.0,MEDIUM,3.0,True,1,10.0,True,,79.583,False,False,20.5,42.0,27.0,1012.4,4.1,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,4.0,1.0,MEDIUM,4.0,True,1,9.0,True,,79.457,False,False,20.6,41.8,28.0,1012.5,4.3,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,5.0,1.0,MEDIUM,5.0,True,1,9.0,True,,79.573,False,False,20.7,41.8,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,6.0,1.0,MEDIUM,6.0,True,1,9.0,True,,79.046,False,False,20.6,41.3,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,7.0,1.0,MEDIUM,7.0,True,1,8.0,True,,78.943,False,False,20.7,41.2,28.0,1012.5,4.6,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,8.0,1.0,MEDIUM,8.0,True,12,8.0,True,,79.358,False,False,20.6,41.2,28.0,1012.5,2.7,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,9.0,1.0,MEDIUM,9.0,True,26,8.0,False,,106.997,False,False,20.7,41.6,30.0,1012.2,4.9,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,10.0,1.0,MEDIUM,10.0,True,671,8.0,False,,102.772,False,False,20.8,41.6,29.0,1012.4,4.5,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,11.0,1.0,MEDIUM,11.0,True,1,8.0,True,,79.243,False,False,20.9,41.5,31.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,12.0,1.0,MEDIUM,12.0,True,1,8.0,True,,79.642,False,False,20.9,41.7,30.0,1012.2,3.7,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,13.0,1.0,MEDIUM,13.0,True,1,8.0,True,,79.012,False,False,21.0,41.7,30.0,1012.2,3.7,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,14.0,1.0,MEDIUM,14.0,True,1,8.0,True,,78.923,False,False,21.2,41.7,30.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,15.0,1.0,MEDIUM,15.0,True,1,8.0,True,,79.52,False,False,21.3,41.7,29.0,1012.5,3.7,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,16.0,1.0,MEDIUM,16.0,True,1,8.0,True,,79.506,False,False,21.3,41.6,30.0,1012.4,2.2,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,17.0,1.0,MEDIUM,17.0,True,1,8.0,True,,79.954,False,False,21.4,41.6,31.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,18.0,1.0,MEDIUM,18.0,True,1,8.0,True,,79.23,False,False,21.4,41.9,30.0,1012.2,2.4,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,19.0,1.0,MEDIUM,19.0,True,126,10.0,False,,101.392,True,False,21.3,42.1,28.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,20.0,2.0,HARD,1.0,True,671,10.0,False,,97.141,False,True,21.3,42.2,31.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,21.0,2.0,HARD,2.0,True,1,10.0,True,,78.683,False,False,21.3,42.1,27.0,1012.4,4.3,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,22.0,2.0,HARD,3.0,True,1,10.0,True,,79.1,False,False,21.2,42.2,26.0,1012.5,4.8,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,23.0,2.0,HARD,4.0,True,1,10.0,True,,79.468,False,False,20.9,41.7,28.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,24.0,2.0,HARD,5.0,True,1,10.0,True,,79.461,False,False,21.0,41.7,27.0,1012.2,5.6,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,25.0,2.0,HARD,6.0,True,1,10.0,True,,78.884,False,False,21.1,41.8,27.0,1012.4,4.5,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,26.0,2.0,HARD,7.0,True,1,10.0,True,,79.11,False,False,21.2,41.8,27.0,1012.2,3.9,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,27.0,2.0,HARD,8.0,True,1,10.0,True,,79.283,False,False,21.4,41.7,27.0,1012.4,3.7,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,28.0,2.0,HARD,9.0,True,1,10.0,True,,79.354,False,False,21.4,41.9,26.0,1012.2,4.4,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,29.0,2.0,HARD,10.0,True,1,10.0,True,,79.724,False,False,21.1,41.9,27.0,1012.2,4.4,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,30.0,2.0,HARD,11.0,True,1,10.0,True,,79.828,False,False,21.2,41.9,26.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,31.0,2.0,HARD,12.0,True,1,10.0,True,,79.458,False,False,21.2,42.0,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,32.0,2.0,HARD,13.0,True,1,10.0,True,,79.188,False,False,21.3,41.9,30.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,33.0,2.0,HARD,14.0,True,1,10.0,True,,78.881,False,False,21.3,41.9,28.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,34.0,2.0,HARD,15.0,True,1,10.0,True,,79.286,False,False,21.5,41.9,28.0,1012.2,4.5,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,35.0,2.0,HARD,16.0,True,1,10.0,True,,79.244,False,False,21.6,42.0,27.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,36.0,2.0,HARD,17.0,True,1,10.0,True,,79.494,False,False,21.6,41.8,27.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,37.0,2.0,HARD,18.0,True,1,10.0,True,,79.432,False,False,21.6,41.8,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,38.0,2.0,HARD,19.0,True,1,10.0,True,,79.501,False,False,21.7,41.9,29.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,39.0,2.0,HARD,20.0,True,1,10.0,True,,79.295,False,False,21.7,42.0,28.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,40.0,2.0,HARD,21.0,True,1,10.0,True,,78.638,False,False,21.8,42.0,28.0,1012.2,2.4,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,41.0,2.0,HARD,22.0,True,1,10.0,True,,79.101,False,False,22.0,42.1,28.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,42.0,2.0,HARD,23.0,True,1,9.0,True,,78.909,False,False,22.0,42.4,26.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,43.0,2.0,HARD,24.0,True,1,9.0,True,,79.308,False,False,22.0,42.4,28.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,44.0,2.0,HARD,25.0,True,1,9.0,True,,78.976,False,False,22.1,42.4,27.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,45.0,2.0,HARD,26.0,True,1,9.0,True,,78.675,False,False,21.8,42.4,26.0,1012.0,4.4,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,46.0,2.0,HARD,27.0,True,1,9.0,True,,79.041,False,False,21.8,42.2,25.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,47.0,2.0,HARD,28.0,True,1,9.0,True,,79.967,False,False,21.9,42.0,27.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,48.0,2.0,HARD,29.0,True,124,9.0,False,,79.721,False,False,21.8,42.2,26.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,49.0,2.0,HARD,30.0,True,4,10.0,False,,123.273,True,False,21.7,41.9,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,50.0,3.0,HARD,1.0,True,4,10.0,False,,109.531,False,True,21.8,41.8,27.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,51.0,3.0,HARD,2.0,True,4,10.0,False,,89.885,False,False,21.7,41.8,25.0,1012.2,5.1,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,52.0,3.0,HARD,3.0,True,4,10.0,False,,94.51,False,False,21.7,41.7,26.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,53.0,3.0,HARD,4.0,True,4,10.0,False,,106.885,False,False,21.9,41.8,27.0,1012.2,2.9,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,54.0,3.0,HARD,5.0,True,41,10.0,False,,133.502,False,False,21.8,41.8,25.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,55.0,3.0,HARD,6.0,True,1,10.0,True,,79.918,False,False,21.8,41.7,26.0,1012.0,3.2,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,56.0,3.0,HARD,7.0,True,1,10.0,True,,79.061,False,False,21.7,41.7,26.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,57.0,3.0,HARD,8.0,True,1,9.0,True,,78.05,False,False,21.9,41.7,26.0,1012.0,2.0,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,58.0,3.0,HARD,9.0,True,1,9.0,True,,76.757,False,False,21.9,41.9,26.0,1012.2,2.5,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,59.0,3.0,HARD,10.0,True,1,9.0,True,,76.799,False,False,22.0,41.9,26.0,1012.0,3.0,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,60.0,3.0,HARD,11.0,True,1,9.0,True,,77.087,False,False,22.1,41.9,25.0,1012.0,3.7,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,61.0,3.0,HARD,12.0,True,1,9.0,True,,77.15,False,False,22.1,42.2,26.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,62.0,3.0,HARD,13.0,True,1,9.0,True,,77.049,False,False,22.2,42.2,24.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,63.0,3.0,HARD,14.0,True,1,9.0,True,,76.578,False,False,22.2,42.1,27.0,1012.0,4.1,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,64.0,3.0,HARD,15.0,True,1,9.0,True,,76.947,False,False,22.1,41.6,27.0,1012.0,2.7,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,65.0,3.0,HARD,16.0,True,1,9.0,True,,77.24,False,False,22.2,41.9,27.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,66.0,3.0,HARD,17.0,True,1,9.0,True,,77.436,False,False,22.1,42.1,27.0,1012.0,2.7,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,67.0,3.0,HARD,18.0,True,1,9.0,True,,77.604,False,False,22.0,41.6,27.0,1011.9,4.1,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,68.0,3.0,HARD,19.0,True,1,9.0,True,,78.456,False,False,22.1,41.8,26.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,69.0,3.0,HARD,20.0,True,1,9.0,True,,77.634,False,False,22.1,41.8,27.0,1011.9,3.7,False,2022,9,Canadian Grand Prix
+ZHO,Alfa Romeo,70.0,3.0,HARD,21.0,True,1,9.0,True,,77.603,False,False,22.3,41.8,26.0,1012.0,4.4,False,2022,9,Canadian Grand Prix
+RIC,McLaren,1.0,1.0,MEDIUM,1.0,True,1,9.0,False,,89.928,False,False,20.2,41.7,29.0,1012.5,3.5,False,2022,9,Canadian Grand Prix
+RIC,McLaren,2.0,1.0,MEDIUM,2.0,True,1,9.0,True,,81.014,False,False,20.5,41.7,29.0,1012.5,3.9,False,2022,9,Canadian Grand Prix
+RIC,McLaren,3.0,1.0,MEDIUM,3.0,True,1,9.0,True,,79.773,False,False,20.5,42.0,27.0,1012.4,4.1,False,2022,9,Canadian Grand Prix
+RIC,McLaren,4.0,1.0,MEDIUM,4.0,True,1,10.0,True,,80.389,False,False,20.6,41.8,28.0,1012.5,4.3,False,2022,9,Canadian Grand Prix
+RIC,McLaren,5.0,1.0,MEDIUM,5.0,True,1,10.0,True,,79.655,False,False,20.7,41.8,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+RIC,McLaren,6.0,1.0,MEDIUM,6.0,True,1,10.0,True,,79.451,False,False,20.6,41.3,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+RIC,McLaren,7.0,1.0,MEDIUM,7.0,True,1,9.0,True,,78.931,False,False,20.7,41.2,28.0,1012.5,4.6,False,2022,9,Canadian Grand Prix
+RIC,McLaren,8.0,1.0,MEDIUM,8.0,True,12,9.0,True,,79.154,False,False,20.6,41.2,28.0,1012.5,2.7,False,2022,9,Canadian Grand Prix
+RIC,McLaren,9.0,1.0,MEDIUM,9.0,True,26,9.0,False,,107.368,False,False,20.7,41.6,30.0,1012.2,4.9,False,2022,9,Canadian Grand Prix
+RIC,McLaren,10.0,1.0,MEDIUM,10.0,True,671,9.0,False,,101.988,False,False,20.9,41.5,30.0,1012.4,4.1,False,2022,9,Canadian Grand Prix
+RIC,McLaren,11.0,1.0,MEDIUM,11.0,True,1,9.0,True,,79.735,False,False,20.9,41.5,31.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+RIC,McLaren,12.0,1.0,MEDIUM,12.0,True,1,9.0,True,,79.601,False,False,20.9,41.7,30.0,1012.2,3.7,False,2022,9,Canadian Grand Prix
+RIC,McLaren,13.0,1.0,MEDIUM,13.0,True,1,9.0,True,,79.157,False,False,21.0,41.7,30.0,1012.2,3.7,False,2022,9,Canadian Grand Prix
+RIC,McLaren,14.0,1.0,MEDIUM,14.0,True,1,9.0,True,,79.523,False,False,21.2,41.7,30.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+RIC,McLaren,15.0,1.0,MEDIUM,15.0,True,1,9.0,True,,79.57,False,False,21.2,41.6,30.0,1012.5,2.0,False,2022,9,Canadian Grand Prix
+RIC,McLaren,16.0,1.0,MEDIUM,16.0,True,1,9.0,True,,79.509,False,False,21.3,41.6,30.0,1012.4,2.2,False,2022,9,Canadian Grand Prix
+RIC,McLaren,17.0,1.0,MEDIUM,17.0,True,1,9.0,True,,79.643,False,False,21.4,41.6,31.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+RIC,McLaren,18.0,1.0,MEDIUM,18.0,True,1,9.0,True,,79.444,False,False,21.4,41.9,30.0,1012.2,2.4,False,2022,9,Canadian Grand Prix
+RIC,McLaren,19.0,1.0,MEDIUM,19.0,True,126,12.0,False,,105.448,True,False,21.3,42.1,28.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+RIC,McLaren,20.0,2.0,HARD,1.0,True,671,12.0,False,,94.705,False,True,21.3,42.5,29.0,1012.2,2.0,False,2022,9,Canadian Grand Prix
+RIC,McLaren,21.0,2.0,HARD,2.0,True,1,12.0,True,,79.162,False,False,21.3,42.1,27.0,1012.4,4.3,False,2022,9,Canadian Grand Prix
+RIC,McLaren,22.0,2.0,HARD,3.0,True,1,12.0,True,,79.312,False,False,21.2,42.2,26.0,1012.5,4.8,False,2022,9,Canadian Grand Prix
+RIC,McLaren,23.0,2.0,HARD,4.0,True,1,12.0,True,,79.076,False,False,20.9,41.7,28.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+RIC,McLaren,24.0,2.0,HARD,5.0,True,1,12.0,True,,79.235,False,False,21.0,41.7,27.0,1012.2,5.6,False,2022,9,Canadian Grand Prix
+RIC,McLaren,25.0,2.0,HARD,6.0,True,1,12.0,True,,79.091,False,False,21.1,41.8,27.0,1012.4,4.5,False,2022,9,Canadian Grand Prix
+RIC,McLaren,26.0,2.0,HARD,7.0,True,1,12.0,True,,79.014,False,False,21.2,41.8,27.0,1012.2,3.9,False,2022,9,Canadian Grand Prix
+RIC,McLaren,27.0,2.0,HARD,8.0,True,1,12.0,True,,79.018,False,False,21.4,41.7,27.0,1012.4,3.7,False,2022,9,Canadian Grand Prix
+RIC,McLaren,28.0,2.0,HARD,9.0,True,1,12.0,True,,78.86,False,False,21.4,41.9,26.0,1012.2,4.4,False,2022,9,Canadian Grand Prix
+RIC,McLaren,29.0,2.0,HARD,10.0,True,1,12.0,True,,79.023,False,False,21.1,41.9,27.0,1012.2,4.4,False,2022,9,Canadian Grand Prix
+RIC,McLaren,30.0,2.0,HARD,11.0,True,1,12.0,True,,79.524,False,False,21.2,41.9,26.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+RIC,McLaren,31.0,2.0,HARD,12.0,True,1,12.0,True,,79.13,False,False,21.2,42.0,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+RIC,McLaren,32.0,2.0,HARD,13.0,True,1,12.0,True,,79.329,False,False,21.3,41.9,30.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+RIC,McLaren,33.0,2.0,HARD,14.0,True,1,12.0,True,,79.019,False,False,21.3,41.9,28.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+RIC,McLaren,34.0,2.0,HARD,15.0,True,1,12.0,True,,79.159,False,False,21.5,41.9,28.0,1012.2,4.5,False,2022,9,Canadian Grand Prix
+RIC,McLaren,35.0,2.0,HARD,16.0,True,1,12.0,True,,79.082,False,False,21.6,42.0,27.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+RIC,McLaren,36.0,2.0,HARD,17.0,True,1,12.0,True,,79.278,False,False,21.6,41.8,27.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+RIC,McLaren,37.0,2.0,HARD,18.0,True,1,12.0,True,,79.225,False,False,21.6,41.8,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+RIC,McLaren,38.0,2.0,HARD,19.0,True,1,12.0,True,,79.538,False,False,21.7,41.9,29.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+RIC,McLaren,39.0,2.0,HARD,20.0,True,1,12.0,True,,79.526,False,False,21.7,42.0,28.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+RIC,McLaren,40.0,2.0,HARD,21.0,True,1,12.0,True,,78.978,False,False,21.8,42.0,28.0,1012.2,2.4,False,2022,9,Canadian Grand Prix
+RIC,McLaren,41.0,2.0,HARD,22.0,True,1,12.0,True,,78.932,False,False,22.0,42.1,28.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+RIC,McLaren,42.0,2.0,HARD,23.0,True,1,11.0,True,,79.011,False,False,22.0,42.4,26.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+RIC,McLaren,43.0,2.0,HARD,24.0,True,1,12.0,True,,80.593,False,False,22.0,42.4,28.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+RIC,McLaren,44.0,2.0,HARD,25.0,True,1,12.0,True,,79.004,False,False,21.9,42.4,25.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+RIC,McLaren,45.0,2.0,HARD,26.0,True,1,12.0,True,,79.432,False,False,21.8,42.4,26.0,1012.0,4.4,False,2022,9,Canadian Grand Prix
+RIC,McLaren,46.0,2.0,HARD,27.0,True,1,11.0,True,,78.918,False,False,21.8,42.2,25.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+RIC,McLaren,47.0,2.0,HARD,28.0,True,1,10.0,True,,79.314,False,False,21.9,42.0,27.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+RIC,McLaren,48.0,2.0,HARD,29.0,True,124,10.0,False,,84.258,False,False,21.8,42.2,26.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+RIC,McLaren,49.0,2.0,HARD,30.0,True,4,11.0,False,,121.58,True,False,21.7,41.9,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+RIC,McLaren,50.0,3.0,HARD,1.0,True,4,11.0,False,,109.016,False,True,21.8,41.8,27.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+RIC,McLaren,51.0,3.0,HARD,2.0,True,4,11.0,False,,88.673,False,False,21.7,41.8,25.0,1012.2,5.1,False,2022,9,Canadian Grand Prix
+RIC,McLaren,52.0,3.0,HARD,3.0,True,4,11.0,False,,93.488,False,False,21.8,41.7,27.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+RIC,McLaren,53.0,3.0,HARD,4.0,True,4,11.0,False,,106.972,False,False,21.9,41.8,27.0,1012.2,2.9,False,2022,9,Canadian Grand Prix
+RIC,McLaren,54.0,3.0,HARD,5.0,True,41,11.0,False,,131.316,False,False,21.8,41.8,25.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+RIC,McLaren,55.0,3.0,HARD,6.0,True,1,11.0,True,,79.745,False,False,21.8,41.7,26.0,1012.0,3.2,False,2022,9,Canadian Grand Prix
+RIC,McLaren,56.0,3.0,HARD,7.0,True,1,11.0,True,,79.482,False,False,21.7,41.7,26.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+RIC,McLaren,57.0,3.0,HARD,8.0,True,1,10.0,True,,78.661,False,False,21.9,41.7,26.0,1012.0,2.0,False,2022,9,Canadian Grand Prix
+RIC,McLaren,58.0,3.0,HARD,9.0,True,1,10.0,True,,78.074,False,False,21.9,41.9,26.0,1012.2,2.5,False,2022,9,Canadian Grand Prix
+RIC,McLaren,59.0,3.0,HARD,10.0,True,1,10.0,True,,77.932,False,False,22.0,41.9,26.0,1012.0,3.0,False,2022,9,Canadian Grand Prix
+RIC,McLaren,60.0,3.0,HARD,11.0,True,1,10.0,True,,78.153,False,False,22.1,41.9,25.0,1012.0,3.7,False,2022,9,Canadian Grand Prix
+RIC,McLaren,61.0,3.0,HARD,12.0,True,1,10.0,True,,78.121,False,False,22.1,42.2,26.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+RIC,McLaren,62.0,3.0,HARD,13.0,True,1,10.0,True,,78.155,False,False,22.2,42.2,24.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+RIC,McLaren,63.0,3.0,HARD,14.0,True,1,11.0,True,,78.926,False,False,22.1,41.6,27.0,1012.2,1.8,False,2022,9,Canadian Grand Prix
+RIC,McLaren,64.0,3.0,HARD,15.0,True,1,11.0,True,,78.39,False,False,22.1,41.6,27.0,1012.0,2.7,False,2022,9,Canadian Grand Prix
+RIC,McLaren,65.0,3.0,HARD,16.0,True,1,11.0,True,,78.183,False,False,22.2,41.9,27.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+RIC,McLaren,66.0,3.0,HARD,17.0,True,1,11.0,True,,78.495,False,False,22.1,42.1,27.0,1012.0,2.7,False,2022,9,Canadian Grand Prix
+RIC,McLaren,67.0,3.0,HARD,18.0,True,1,11.0,True,,78.624,False,False,22.0,41.6,27.0,1011.9,4.1,False,2022,9,Canadian Grand Prix
+RIC,McLaren,68.0,3.0,HARD,19.0,True,1,11.0,True,,78.503,False,False,22.1,41.8,26.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+RIC,McLaren,69.0,3.0,HARD,20.0,True,1,11.0,True,,78.427,False,False,22.1,41.8,27.0,1011.9,3.7,False,2022,9,Canadian Grand Prix
+RIC,McLaren,70.0,3.0,HARD,21.0,True,1,11.0,True,,78.861,False,False,22.3,41.8,26.0,1012.2,5.3,False,2022,9,Canadian Grand Prix
+OCO,Alpine,1.0,1.0,MEDIUM,1.0,True,1,6.0,False,,87.881,False,False,20.2,41.7,29.0,1012.5,3.5,False,2022,9,Canadian Grand Prix
+OCO,Alpine,2.0,1.0,MEDIUM,2.0,True,1,6.0,True,,80.334,False,False,20.5,41.7,29.0,1012.5,3.9,False,2022,9,Canadian Grand Prix
+OCO,Alpine,3.0,1.0,MEDIUM,3.0,True,1,7.0,True,,80.692,False,False,20.5,42.0,27.0,1012.4,4.1,False,2022,9,Canadian Grand Prix
+OCO,Alpine,4.0,1.0,MEDIUM,4.0,True,1,7.0,True,,79.474,False,False,20.6,41.8,28.0,1012.5,4.3,False,2022,9,Canadian Grand Prix
+OCO,Alpine,5.0,1.0,MEDIUM,5.0,True,1,7.0,True,,79.384,False,False,20.7,41.8,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+OCO,Alpine,6.0,1.0,MEDIUM,6.0,True,1,7.0,True,,79.383,False,False,20.6,41.3,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+OCO,Alpine,7.0,1.0,MEDIUM,7.0,True,1,6.0,True,,79.11,False,False,20.7,41.2,28.0,1012.5,4.6,False,2022,9,Canadian Grand Prix
+OCO,Alpine,8.0,1.0,MEDIUM,8.0,True,12,6.0,True,,79.143,False,False,20.6,41.2,28.0,1012.5,2.7,False,2022,9,Canadian Grand Prix
+OCO,Alpine,9.0,1.0,MEDIUM,9.0,True,26,5.0,False,,106.385,False,False,20.7,41.6,30.0,1012.2,4.9,False,2022,9,Canadian Grand Prix
+OCO,Alpine,10.0,1.0,MEDIUM,10.0,True,671,5.0,False,,103.13,False,False,20.8,41.6,29.0,1012.4,4.5,False,2022,9,Canadian Grand Prix
+OCO,Alpine,11.0,1.0,MEDIUM,11.0,True,1,5.0,True,,79.457,False,False,20.9,41.5,31.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+OCO,Alpine,12.0,1.0,MEDIUM,12.0,True,1,6.0,True,,79.847,False,False,20.9,41.8,29.0,1012.4,3.2,False,2022,9,Canadian Grand Prix
+OCO,Alpine,13.0,1.0,MEDIUM,13.0,True,1,6.0,True,,78.946,False,False,21.0,41.7,30.0,1012.2,3.7,False,2022,9,Canadian Grand Prix
+OCO,Alpine,14.0,1.0,MEDIUM,14.0,True,1,6.0,True,,78.808,False,False,21.2,41.7,30.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+OCO,Alpine,15.0,1.0,MEDIUM,15.0,True,1,6.0,True,,79.096,False,False,21.3,41.7,29.0,1012.5,3.7,False,2022,9,Canadian Grand Prix
+OCO,Alpine,16.0,1.0,MEDIUM,16.0,True,1,6.0,True,,78.915,False,False,21.3,41.6,30.0,1012.4,2.2,False,2022,9,Canadian Grand Prix
+OCO,Alpine,17.0,1.0,MEDIUM,17.0,True,1,6.0,True,,78.902,False,False,21.4,41.6,31.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+OCO,Alpine,18.0,1.0,MEDIUM,18.0,True,1,6.0,True,,79.088,False,False,21.4,41.9,30.0,1012.2,2.4,False,2022,9,Canadian Grand Prix
+OCO,Alpine,19.0,1.0,MEDIUM,19.0,True,126,7.0,False,,98.624,True,False,21.3,42.1,28.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+OCO,Alpine,20.0,2.0,HARD,1.0,True,671,6.0,False,,99.319,False,True,21.3,42.2,31.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+OCO,Alpine,21.0,2.0,HARD,2.0,True,1,6.0,True,,78.547,False,False,21.3,42.1,27.0,1012.4,4.3,False,2022,9,Canadian Grand Prix
+OCO,Alpine,22.0,2.0,HARD,3.0,True,1,6.0,True,,78.732,False,False,21.2,42.2,26.0,1012.5,4.8,False,2022,9,Canadian Grand Prix
+OCO,Alpine,23.0,2.0,HARD,4.0,True,1,6.0,True,,78.816,False,False,20.9,41.7,28.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+OCO,Alpine,24.0,2.0,HARD,5.0,True,1,6.0,True,,78.822,False,False,21.0,41.7,27.0,1012.2,5.6,False,2022,9,Canadian Grand Prix
+OCO,Alpine,25.0,2.0,HARD,6.0,True,1,6.0,True,,78.664,False,False,21.1,41.8,27.0,1012.4,4.5,False,2022,9,Canadian Grand Prix
+OCO,Alpine,26.0,2.0,HARD,7.0,True,1,6.0,True,,78.163,False,False,21.2,41.8,27.0,1012.2,3.9,False,2022,9,Canadian Grand Prix
+OCO,Alpine,27.0,2.0,HARD,8.0,True,1,6.0,True,,78.543,False,False,21.4,41.7,27.0,1012.4,3.7,False,2022,9,Canadian Grand Prix
+OCO,Alpine,28.0,2.0,HARD,9.0,True,1,5.0,True,,78.826,False,False,21.4,41.9,26.0,1012.2,4.4,False,2022,9,Canadian Grand Prix
+OCO,Alpine,29.0,2.0,HARD,10.0,True,1,5.0,True,,78.854,False,False,21.2,41.9,27.0,1012.2,4.5,False,2022,9,Canadian Grand Prix
+OCO,Alpine,30.0,2.0,HARD,11.0,True,1,5.0,True,,78.594,False,False,21.2,41.9,26.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+OCO,Alpine,31.0,2.0,HARD,12.0,True,1,5.0,True,,78.811,False,False,21.2,42.0,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+OCO,Alpine,32.0,2.0,HARD,13.0,True,1,5.0,True,,78.511,False,False,21.2,41.9,28.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+OCO,Alpine,33.0,2.0,HARD,14.0,True,1,5.0,True,,78.371,False,False,21.3,41.9,28.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+OCO,Alpine,34.0,2.0,HARD,15.0,True,1,5.0,True,,78.507,False,False,21.5,41.9,28.0,1012.2,4.5,False,2022,9,Canadian Grand Prix
+OCO,Alpine,35.0,2.0,HARD,16.0,True,1,5.0,True,,78.382,False,False,21.6,41.8,28.0,1012.2,3.9,False,2022,9,Canadian Grand Prix
+OCO,Alpine,36.0,2.0,HARD,17.0,True,1,5.0,True,,78.435,False,False,21.6,41.8,27.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+OCO,Alpine,37.0,2.0,HARD,18.0,True,1,5.0,True,,78.396,False,False,21.6,41.8,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+OCO,Alpine,38.0,2.0,HARD,19.0,True,1,5.0,True,,78.321,False,False,21.6,41.9,27.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+OCO,Alpine,39.0,2.0,HARD,20.0,True,1,5.0,True,,78.611,False,False,21.7,42.0,28.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+OCO,Alpine,40.0,2.0,HARD,21.0,True,1,5.0,True,,78.51,False,False,21.8,42.0,28.0,1012.2,2.4,False,2022,9,Canadian Grand Prix
+OCO,Alpine,41.0,2.0,HARD,22.0,True,1,5.0,True,,78.538,False,False,21.9,42.1,28.0,1012.2,3.9,False,2022,9,Canadian Grand Prix
+OCO,Alpine,42.0,2.0,HARD,23.0,True,1,5.0,True,,78.59,False,False,22.0,42.4,26.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+OCO,Alpine,43.0,2.0,HARD,24.0,True,1,5.0,True,,78.834,False,False,22.0,42.4,28.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+OCO,Alpine,44.0,2.0,HARD,25.0,True,1,5.0,True,,78.6,False,False,22.1,42.4,27.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+OCO,Alpine,45.0,2.0,HARD,26.0,True,1,5.0,True,,78.569,False,False,21.9,42.4,25.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+OCO,Alpine,46.0,2.0,HARD,27.0,True,1,5.0,True,,78.644,False,False,21.8,42.2,25.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+OCO,Alpine,47.0,2.0,HARD,28.0,True,1,5.0,True,,78.415,False,False,21.9,42.0,27.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+OCO,Alpine,48.0,2.0,HARD,29.0,True,12,5.0,True,,79.014,False,False,21.8,42.2,25.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+OCO,Alpine,49.0,2.0,HARD,30.0,True,24,5.0,False,,116.379,True,False,21.7,41.9,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+OCO,Alpine,50.0,3.0,MEDIUM,1.0,True,4,5.0,False,,107.909,False,True,21.8,41.8,27.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+OCO,Alpine,51.0,3.0,MEDIUM,2.0,True,4,5.0,False,,83.144,False,False,21.8,41.8,26.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+OCO,Alpine,52.0,3.0,MEDIUM,3.0,True,4,5.0,False,,116.201,False,False,21.7,41.7,26.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+OCO,Alpine,53.0,3.0,MEDIUM,4.0,True,4,5.0,False,,116.168,False,False,21.9,41.8,27.0,1012.2,2.9,False,2022,9,Canadian Grand Prix
+OCO,Alpine,54.0,3.0,MEDIUM,5.0,True,41,5.0,False,,138.756,False,False,21.8,41.8,25.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+OCO,Alpine,55.0,3.0,MEDIUM,6.0,True,1,5.0,True,,78.947,False,False,21.8,41.7,26.0,1012.0,3.2,False,2022,9,Canadian Grand Prix
+OCO,Alpine,56.0,3.0,MEDIUM,7.0,True,1,5.0,True,,77.351,False,False,21.7,41.7,26.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+OCO,Alpine,57.0,3.0,MEDIUM,8.0,True,1,5.0,True,,77.671,False,False,21.9,41.7,26.0,1012.0,2.0,False,2022,9,Canadian Grand Prix
+OCO,Alpine,58.0,3.0,MEDIUM,9.0,True,1,5.0,True,,77.318,False,False,21.9,41.9,26.0,1012.2,2.5,False,2022,9,Canadian Grand Prix
+OCO,Alpine,59.0,3.0,MEDIUM,10.0,True,1,5.0,True,,77.602,False,False,22.0,41.9,26.0,1012.0,3.0,False,2022,9,Canadian Grand Prix
+OCO,Alpine,60.0,3.0,MEDIUM,11.0,True,1,6.0,True,,78.133,False,False,22.1,41.9,27.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+OCO,Alpine,61.0,3.0,MEDIUM,12.0,True,1,6.0,True,,77.481,False,False,22.1,42.2,26.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+OCO,Alpine,62.0,3.0,MEDIUM,13.0,True,1,6.0,True,,77.11,False,False,22.2,42.2,24.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+OCO,Alpine,63.0,3.0,MEDIUM,14.0,True,1,6.0,True,,77.147,False,False,22.2,42.1,27.0,1012.0,4.1,False,2022,9,Canadian Grand Prix
+OCO,Alpine,64.0,3.0,MEDIUM,15.0,True,1,6.0,True,,77.11,False,False,22.1,41.6,27.0,1012.0,2.7,False,2022,9,Canadian Grand Prix
+OCO,Alpine,65.0,3.0,MEDIUM,16.0,True,1,6.0,True,,77.342,False,False,22.2,41.9,27.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+OCO,Alpine,66.0,3.0,MEDIUM,17.0,True,1,6.0,True,,77.282,False,False,22.1,42.1,27.0,1012.0,2.7,False,2022,9,Canadian Grand Prix
+OCO,Alpine,67.0,3.0,MEDIUM,18.0,True,1,6.0,True,,77.559,False,False,22.0,42.1,26.0,1012.0,4.1,False,2022,9,Canadian Grand Prix
+OCO,Alpine,68.0,3.0,MEDIUM,19.0,True,1,6.0,True,,77.403,False,False,22.1,41.8,26.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+OCO,Alpine,69.0,3.0,MEDIUM,20.0,True,1,6.0,True,,77.586,False,False,22.1,41.8,27.0,1011.9,3.7,False,2022,9,Canadian Grand Prix
+OCO,Alpine,70.0,3.0,MEDIUM,21.0,True,1,6.0,True,,77.51,False,False,22.3,41.8,26.0,1012.0,4.4,False,2022,9,Canadian Grand Prix
+NOR,McLaren,1.0,1.0,HARD,1.0,True,1,14.0,False,,92.333,False,False,20.2,41.7,29.0,1012.5,3.5,False,2022,9,Canadian Grand Prix
+NOR,McLaren,2.0,1.0,HARD,2.0,True,1,14.0,True,,82.278,False,False,20.5,41.7,29.0,1012.5,3.9,False,2022,9,Canadian Grand Prix
+NOR,McLaren,3.0,1.0,HARD,3.0,True,1,14.0,True,,79.98,False,False,20.5,42.0,27.0,1012.4,4.1,False,2022,9,Canadian Grand Prix
+NOR,McLaren,4.0,1.0,HARD,4.0,True,1,14.0,True,,79.663,False,False,20.6,41.8,28.0,1012.5,4.3,False,2022,9,Canadian Grand Prix
+NOR,McLaren,5.0,1.0,HARD,5.0,True,1,14.0,True,,79.602,False,False,20.7,41.8,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+NOR,McLaren,6.0,1.0,HARD,6.0,True,1,14.0,True,,79.644,False,False,20.6,41.3,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+NOR,McLaren,7.0,1.0,HARD,7.0,True,1,13.0,True,,79.603,False,False,20.7,41.2,28.0,1012.5,4.6,False,2022,9,Canadian Grand Prix
+NOR,McLaren,8.0,1.0,HARD,8.0,True,12,12.0,True,,79.428,False,False,20.6,41.2,28.0,1012.5,2.7,False,2022,9,Canadian Grand Prix
+NOR,McLaren,9.0,1.0,HARD,9.0,True,26,12.0,False,,110.613,False,False,20.7,41.6,30.0,1012.2,4.9,False,2022,9,Canadian Grand Prix
+NOR,McLaren,10.0,1.0,HARD,10.0,True,671,12.0,False,,97.801,False,False,20.9,41.5,30.0,1012.4,4.1,False,2022,9,Canadian Grand Prix
+NOR,McLaren,11.0,1.0,HARD,11.0,True,1,12.0,True,,79.648,False,False,20.9,41.5,31.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+NOR,McLaren,12.0,1.0,HARD,12.0,True,1,12.0,True,,79.465,False,False,20.9,41.7,30.0,1012.2,3.7,False,2022,9,Canadian Grand Prix
+NOR,McLaren,13.0,1.0,HARD,13.0,True,1,13.0,True,,79.973,False,False,21.0,41.7,30.0,1012.2,3.7,False,2022,9,Canadian Grand Prix
+NOR,McLaren,14.0,1.0,HARD,14.0,True,1,13.0,True,,79.826,False,False,21.2,41.7,30.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+NOR,McLaren,15.0,1.0,HARD,15.0,True,1,13.0,True,,79.787,False,False,21.2,41.6,30.0,1012.5,2.0,False,2022,9,Canadian Grand Prix
+NOR,McLaren,16.0,1.0,HARD,16.0,True,1,13.0,True,,80.241,False,False,21.3,41.6,30.0,1012.4,2.2,False,2022,9,Canadian Grand Prix
+NOR,McLaren,17.0,1.0,HARD,17.0,True,1,13.0,True,,79.862,False,False,21.4,41.6,31.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+NOR,McLaren,18.0,1.0,HARD,18.0,True,1,12.0,True,,80.362,False,False,21.4,42.0,29.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+NOR,McLaren,19.0,1.0,HARD,19.0,True,126,18.0,False,,122.715,True,False,21.3,42.1,28.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+NOR,McLaren,20.0,2.0,HARD,1.0,True,671,18.0,False,,87.203,False,True,21.3,42.5,29.0,1012.2,2.0,False,2022,9,Canadian Grand Prix
+NOR,McLaren,21.0,2.0,HARD,2.0,True,1,17.0,True,,79.373,False,False,21.3,42.1,27.0,1012.4,4.3,False,2022,9,Canadian Grand Prix
+NOR,McLaren,22.0,2.0,HARD,3.0,True,1,17.0,True,,79.317,False,False,21.0,42.1,27.0,1012.4,5.5,False,2022,9,Canadian Grand Prix
+NOR,McLaren,23.0,2.0,HARD,4.0,True,1,17.0,True,,78.699,False,False,20.9,41.7,28.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+NOR,McLaren,24.0,2.0,HARD,5.0,True,1,17.0,True,,78.71,False,False,21.0,41.7,27.0,1012.2,5.6,False,2022,9,Canadian Grand Prix
+NOR,McLaren,25.0,2.0,HARD,6.0,True,1,17.0,True,,78.643,False,False,21.1,41.8,27.0,1012.4,4.0,False,2022,9,Canadian Grand Prix
+NOR,McLaren,26.0,2.0,HARD,7.0,True,1,17.0,True,,78.861,False,False,21.2,41.8,27.0,1012.2,3.9,False,2022,9,Canadian Grand Prix
+NOR,McLaren,27.0,2.0,HARD,8.0,True,1,17.0,True,,78.342,False,False,21.4,41.7,27.0,1012.4,3.7,False,2022,9,Canadian Grand Prix
+NOR,McLaren,28.0,2.0,HARD,9.0,True,1,17.0,True,,79.123,False,False,21.2,41.9,27.0,1012.2,4.5,False,2022,9,Canadian Grand Prix
+NOR,McLaren,29.0,2.0,HARD,10.0,True,1,17.0,True,,79.166,False,False,21.1,41.9,27.0,1012.2,4.4,False,2022,9,Canadian Grand Prix
+NOR,McLaren,30.0,2.0,HARD,11.0,True,1,17.0,True,,79.378,False,False,21.2,41.9,26.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+NOR,McLaren,31.0,2.0,HARD,12.0,True,1,17.0,True,,79.268,False,False,21.2,41.9,28.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+NOR,McLaren,32.0,2.0,HARD,13.0,True,1,17.0,True,,79.271,False,False,21.3,41.9,30.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+NOR,McLaren,33.0,2.0,HARD,14.0,True,1,17.0,True,,78.962,False,False,21.3,41.9,28.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+NOR,McLaren,34.0,2.0,HARD,15.0,True,1,17.0,True,,79.025,False,False,21.6,41.8,28.0,1012.2,3.9,False,2022,9,Canadian Grand Prix
+NOR,McLaren,35.0,2.0,HARD,16.0,True,1,17.0,True,,79.276,False,False,21.6,42.0,27.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+NOR,McLaren,36.0,2.0,HARD,17.0,True,1,16.0,True,,80.554,False,False,21.6,41.8,27.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+NOR,McLaren,37.0,2.0,HARD,18.0,True,1,16.0,True,,79.134,False,False,21.6,41.9,27.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+NOR,McLaren,38.0,2.0,HARD,19.0,True,1,16.0,True,,79.187,False,False,21.7,41.9,29.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+NOR,McLaren,39.0,2.0,HARD,20.0,True,1,16.0,True,,79.202,False,False,21.7,42.0,28.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+NOR,McLaren,40.0,2.0,HARD,21.0,True,1,16.0,True,,80.548,False,False,21.8,42.0,28.0,1012.2,2.4,False,2022,9,Canadian Grand Prix
+NOR,McLaren,41.0,2.0,HARD,22.0,True,1,16.0,True,,79.875,False,False,22.0,42.1,28.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+NOR,McLaren,42.0,2.0,HARD,23.0,True,1,17.0,False,,96.06,True,False,22.0,42.4,26.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+NOR,McLaren,43.0,3.0,MEDIUM,1.0,True,1,17.0,False,,80.745,False,True,22.1,42.4,27.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+NOR,McLaren,44.0,3.0,MEDIUM,2.0,True,1,17.0,True,,78.114,False,False,21.9,42.4,25.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+NOR,McLaren,45.0,3.0,MEDIUM,3.0,True,1,17.0,True,,77.726,False,False,21.8,42.4,26.0,1012.0,4.4,False,2022,9,Canadian Grand Prix
+NOR,McLaren,46.0,3.0,MEDIUM,4.0,True,1,17.0,True,,77.968,False,False,21.9,42.0,27.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+NOR,McLaren,47.0,3.0,MEDIUM,5.0,True,12,17.0,True,,78.084,False,False,21.8,42.2,25.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+NOR,McLaren,48.0,3.0,MEDIUM,6.0,True,24,16.0,False,,93.78,False,False,21.8,42.2,26.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+NOR,McLaren,49.0,3.0,MEDIUM,7.0,True,4,16.0,False,,107.356,False,False,21.7,41.8,26.0,1012.0,5.0,False,2022,9,Canadian Grand Prix
+NOR,McLaren,50.0,3.0,MEDIUM,8.0,True,4,16.0,False,,114.791,False,False,21.8,41.8,26.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+NOR,McLaren,51.0,3.0,MEDIUM,9.0,True,4,16.0,False,,127.138,False,False,21.7,41.7,26.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+NOR,McLaren,52.0,3.0,MEDIUM,10.0,True,4,16.0,False,,89.875,False,False,21.9,41.8,27.0,1012.2,2.9,False,2022,9,Canadian Grand Prix
+NOR,McLaren,53.0,3.0,MEDIUM,11.0,True,4,16.0,False,,81.664,False,False,21.9,41.9,26.0,1012.2,2.4,False,2022,9,Canadian Grand Prix
+NOR,McLaren,54.0,3.0,MEDIUM,12.0,True,41,16.0,False,,93.047,False,False,21.6,41.7,25.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+NOR,McLaren,55.0,3.0,MEDIUM,13.0,True,1,16.0,True,,80.262,False,False,21.8,41.7,26.0,1012.0,3.2,False,2022,9,Canadian Grand Prix
+NOR,McLaren,56.0,3.0,MEDIUM,14.0,True,1,16.0,True,,80.08,False,False,21.7,41.7,26.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+NOR,McLaren,57.0,3.0,MEDIUM,15.0,True,1,16.0,True,,80.316,False,False,21.9,41.7,26.0,1012.0,2.0,False,2022,9,Canadian Grand Prix
+NOR,McLaren,58.0,3.0,MEDIUM,16.0,True,1,15.0,True,,79.486,False,False,21.9,41.9,26.0,1012.2,2.5,False,2022,9,Canadian Grand Prix
+NOR,McLaren,59.0,3.0,MEDIUM,17.0,True,1,15.0,True,,77.89,False,False,22.0,41.9,26.0,1012.0,3.0,False,2022,9,Canadian Grand Prix
+NOR,McLaren,60.0,3.0,MEDIUM,18.0,True,1,15.0,True,,78.148,False,False,22.1,41.9,25.0,1012.0,3.7,False,2022,9,Canadian Grand Prix
+NOR,McLaren,61.0,3.0,MEDIUM,19.0,True,1,15.0,True,,77.78,False,False,22.1,42.2,26.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+NOR,McLaren,62.0,3.0,MEDIUM,20.0,True,1,15.0,True,,77.613,False,False,22.2,42.2,24.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+NOR,McLaren,63.0,3.0,MEDIUM,21.0,True,1,15.0,True,,77.495,False,False,22.1,41.6,27.0,1012.2,1.8,False,2022,9,Canadian Grand Prix
+NOR,McLaren,64.0,3.0,MEDIUM,22.0,True,1,15.0,True,,77.896,False,False,22.1,41.6,27.0,1012.0,2.7,False,2022,9,Canadian Grand Prix
+NOR,McLaren,65.0,3.0,MEDIUM,23.0,True,1,15.0,True,,78.081,False,False,22.2,41.9,27.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+NOR,McLaren,66.0,3.0,MEDIUM,24.0,True,1,15.0,True,,78.439,False,False,22.1,42.1,27.0,1012.0,2.7,False,2022,9,Canadian Grand Prix
+NOR,McLaren,67.0,3.0,MEDIUM,25.0,True,1,15.0,True,,79.134,False,False,22.0,41.6,27.0,1011.9,4.1,False,2022,9,Canadian Grand Prix
+NOR,McLaren,68.0,3.0,MEDIUM,26.0,True,1,15.0,True,,78.432,False,False,22.1,41.8,26.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+NOR,McLaren,69.0,3.0,MEDIUM,27.0,True,1,15.0,True,,78.601,False,False,22.1,41.8,27.0,1011.9,3.7,False,2022,9,Canadian Grand Prix
+NOR,McLaren,70.0,3.0,MEDIUM,28.0,True,1,15.0,True,,78.96,False,False,22.3,41.8,26.0,1012.2,5.3,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,1.0,1.0,MEDIUM,1.0,True,1,4.0,False,,86.209,False,False,20.2,41.7,29.0,1012.5,3.5,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,2.0,1.0,MEDIUM,2.0,True,1,4.0,True,,79.549,False,False,20.5,41.7,29.0,1012.5,3.9,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,3.0,1.0,MEDIUM,3.0,True,1,4.0,True,,79.013,False,False,20.5,42.0,27.0,1012.4,4.1,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,4.0,1.0,MEDIUM,4.0,True,1,4.0,True,,79.158,False,False,20.6,41.8,28.0,1012.5,4.3,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,5.0,1.0,MEDIUM,5.0,True,1,4.0,True,,78.66,False,False,20.7,41.8,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,6.0,1.0,MEDIUM,6.0,True,1,4.0,True,,78.591,False,False,20.6,41.3,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,7.0,1.0,MEDIUM,7.0,True,1,4.0,True,,78.386,False,False,20.7,41.2,28.0,1012.5,4.6,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,8.0,1.0,MEDIUM,8.0,True,12,4.0,True,,78.163,False,False,20.6,41.2,28.0,1012.5,2.7,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,9.0,1.0,MEDIUM,9.0,True,26,6.0,False,,115.793,True,False,20.7,41.6,30.0,1012.2,4.9,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,10.0,2.0,HARD,1.0,True,671,6.0,False,,102.149,False,True,20.8,41.6,29.0,1012.4,4.5,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,11.0,2.0,HARD,2.0,True,1,6.0,True,,78.734,False,False,20.9,41.5,31.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,12.0,2.0,HARD,3.0,True,1,5.0,True,,78.187,False,False,20.9,41.8,29.0,1012.4,3.2,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,13.0,2.0,HARD,4.0,True,1,5.0,True,,77.973,False,False,21.0,41.7,30.0,1012.2,3.7,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,14.0,2.0,HARD,5.0,True,1,5.0,True,,77.726,False,False,21.2,41.7,30.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,15.0,2.0,HARD,6.0,True,1,5.0,True,,77.82,False,False,21.3,41.7,29.0,1012.5,3.7,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,16.0,2.0,HARD,7.0,True,1,5.0,True,,77.904,False,False,21.3,41.6,30.0,1012.4,2.2,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,17.0,2.0,HARD,8.0,True,1,5.0,True,,78.019,False,False,21.4,41.6,31.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,18.0,2.0,HARD,9.0,True,1,5.0,True,,77.855,False,False,21.4,41.9,30.0,1012.2,2.4,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,19.0,2.0,HARD,10.0,True,126,4.0,False,,77.926,False,False,21.3,42.1,28.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,20.0,2.0,HARD,11.0,True,671,4.0,False,,106.918,False,False,21.3,42.2,31.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,21.0,2.0,HARD,12.0,True,1,4.0,True,,78.711,False,False,21.3,42.1,27.0,1012.4,4.3,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,22.0,2.0,HARD,13.0,True,1,4.0,True,,78.438,False,False,21.2,42.2,26.0,1012.5,4.8,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,23.0,2.0,HARD,14.0,True,1,3.0,True,,78.758,False,False,21.0,42.1,27.0,1012.4,5.5,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,24.0,2.0,HARD,15.0,True,1,3.0,True,,78.099,False,False,21.0,41.7,27.0,1012.2,5.6,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,25.0,2.0,HARD,16.0,True,1,3.0,True,,77.996,False,False,21.1,41.8,27.0,1012.4,4.5,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,26.0,2.0,HARD,17.0,True,1,3.0,True,,77.793,False,False,21.1,41.8,27.0,1012.4,4.0,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,27.0,2.0,HARD,18.0,True,1,3.0,True,,78.03,False,False,21.2,41.8,27.0,1012.2,3.9,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,28.0,2.0,HARD,19.0,True,1,3.0,True,,77.885,False,False,21.4,41.9,26.0,1012.2,4.4,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,29.0,2.0,HARD,20.0,True,1,3.0,True,,77.739,False,False,21.2,41.9,27.0,1012.2,4.5,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,30.0,2.0,HARD,21.0,True,1,3.0,True,,77.811,False,False,21.1,41.9,27.0,1012.2,4.4,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,31.0,2.0,HARD,22.0,True,1,3.0,True,,78.137,False,False,21.2,42.0,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,32.0,2.0,HARD,23.0,True,1,3.0,True,,78.299,False,False,21.2,41.9,28.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,33.0,2.0,HARD,24.0,True,1,3.0,True,,78.104,False,False,21.3,41.9,30.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,34.0,2.0,HARD,25.0,True,1,3.0,True,,77.793,False,False,21.5,41.9,28.0,1012.2,4.5,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,35.0,2.0,HARD,26.0,True,1,3.0,True,,77.923,False,False,21.6,41.8,28.0,1012.2,3.9,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,36.0,2.0,HARD,27.0,True,1,3.0,True,,78.092,False,False,21.6,42.0,27.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,37.0,2.0,HARD,28.0,True,1,3.0,True,,78.179,False,False,21.6,41.8,27.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,38.0,2.0,HARD,29.0,True,1,3.0,True,,77.695,False,False,21.6,41.9,27.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,39.0,2.0,HARD,30.0,True,1,3.0,True,,77.878,False,False,21.7,41.9,29.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,40.0,2.0,HARD,31.0,True,1,3.0,True,,77.605,False,False,21.7,42.0,28.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,41.0,2.0,HARD,32.0,True,1,3.0,True,,78.16,False,False,21.9,42.1,28.0,1012.2,3.9,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,42.0,2.0,HARD,33.0,True,1,3.0,True,,77.949,False,False,22.0,42.1,28.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,43.0,2.0,HARD,34.0,True,1,3.0,True,,78.25,False,False,22.0,42.4,26.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,44.0,2.0,HARD,35.0,True,1,4.0,False,,95.224,True,False,22.1,42.4,27.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,45.0,3.0,HARD,1.0,True,1,3.0,False,,79.878,False,True,21.9,42.4,25.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,46.0,3.0,HARD,2.0,True,1,3.0,True,,76.769,False,False,21.8,42.4,26.0,1012.0,4.4,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,47.0,3.0,HARD,3.0,True,1,3.0,True,,76.891,False,False,21.9,42.0,27.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,48.0,3.0,HARD,4.0,True,12,3.0,True,,76.549,False,False,21.8,42.2,25.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,49.0,3.0,HARD,5.0,True,24,3.0,False,,92.952,False,False,21.8,42.2,26.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,50.0,3.0,HARD,6.0,True,4,3.0,False,,108.856,False,False,21.7,41.8,26.0,1012.0,5.0,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,51.0,3.0,HARD,7.0,True,4,3.0,False,,112.627,False,False,21.8,41.8,26.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,52.0,3.0,HARD,8.0,True,4,3.0,False,,127.201,False,False,21.7,41.7,26.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,53.0,3.0,HARD,9.0,True,4,3.0,False,,116.938,False,False,21.9,41.8,27.0,1012.2,2.9,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,54.0,3.0,HARD,10.0,True,41,3.0,False,,140.31,False,False,21.8,41.8,25.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,55.0,3.0,HARD,11.0,True,1,3.0,True,,77.885,False,False,21.8,41.7,26.0,1012.0,3.2,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,56.0,3.0,HARD,12.0,True,1,3.0,True,,76.784,False,False,21.7,41.7,26.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,57.0,3.0,HARD,13.0,True,1,3.0,True,,76.272,False,False,21.9,41.7,26.0,1012.0,2.0,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,58.0,3.0,HARD,14.0,True,1,3.0,True,,76.291,False,False,21.9,41.9,26.0,1012.2,2.5,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,59.0,3.0,HARD,15.0,True,1,3.0,True,,76.231,False,False,22.0,41.9,26.0,1012.0,3.0,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,60.0,3.0,HARD,16.0,True,1,3.0,True,,76.394,False,False,22.1,41.9,27.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,61.0,3.0,HARD,17.0,True,1,3.0,True,,76.316,False,False,22.1,42.2,26.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,62.0,3.0,HARD,18.0,True,1,3.0,True,,76.23,False,False,22.2,42.2,24.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,63.0,3.0,HARD,19.0,True,1,3.0,True,,76.468,False,False,22.2,42.1,27.0,1012.0,4.1,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,64.0,3.0,HARD,20.0,True,1,3.0,True,,76.283,False,False,22.1,41.6,27.0,1012.2,1.8,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,65.0,3.0,HARD,21.0,True,1,3.0,True,,76.333,False,False,22.2,41.9,27.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,66.0,3.0,HARD,22.0,True,1,3.0,True,,76.716,False,False,22.1,42.1,27.0,1012.0,2.7,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,67.0,3.0,HARD,23.0,True,1,3.0,True,,76.625,False,False,22.0,42.1,26.0,1012.0,4.1,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,68.0,3.0,HARD,24.0,True,1,3.0,True,,76.937,False,False,22.1,41.8,26.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,69.0,3.0,HARD,25.0,True,1,3.0,True,,76.167,False,False,22.1,41.8,27.0,1011.9,3.7,False,2022,9,Canadian Grand Prix
+HAM,Mercedes,70.0,3.0,HARD,26.0,True,1,3.0,True,,76.579,False,False,22.3,41.8,26.0,1012.0,4.4,False,2022,9,Canadian Grand Prix
+MSC,Haas F1 Team,1.0,1.0,MEDIUM,1.0,True,1,8.0,False,,89.342,False,False,20.2,41.7,29.0,1012.5,3.5,False,2022,9,Canadian Grand Prix
+MSC,Haas F1 Team,2.0,1.0,MEDIUM,2.0,True,1,8.0,True,,80.785,False,False,20.5,41.7,29.0,1012.5,3.9,False,2022,9,Canadian Grand Prix
+MSC,Haas F1 Team,3.0,1.0,MEDIUM,3.0,True,1,8.0,True,,79.589,False,False,20.5,42.0,27.0,1012.4,4.1,False,2022,9,Canadian Grand Prix
+MSC,Haas F1 Team,4.0,1.0,MEDIUM,4.0,True,1,8.0,True,,79.195,False,False,20.6,41.8,28.0,1012.5,4.3,False,2022,9,Canadian Grand Prix
+MSC,Haas F1 Team,5.0,1.0,MEDIUM,5.0,True,1,8.0,True,,80.064,False,False,20.7,41.8,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+MSC,Haas F1 Team,6.0,1.0,MEDIUM,6.0,True,1,8.0,True,,79.502,False,False,20.6,41.3,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+MSC,Haas F1 Team,7.0,1.0,MEDIUM,7.0,True,1,7.0,True,,79.213,False,False,20.7,41.2,28.0,1012.5,4.6,False,2022,9,Canadian Grand Prix
+MSC,Haas F1 Team,8.0,1.0,MEDIUM,8.0,True,12,7.0,True,,79.247,False,False,20.6,41.2,28.0,1012.5,2.7,False,2022,9,Canadian Grand Prix
+MSC,Haas F1 Team,9.0,1.0,MEDIUM,9.0,True,26,7.0,False,,106.691,False,False,20.7,41.6,30.0,1012.2,4.9,False,2022,9,Canadian Grand Prix
+MSC,Haas F1 Team,10.0,1.0,MEDIUM,10.0,True,671,7.0,False,,102.964,False,False,20.8,41.6,29.0,1012.4,4.5,False,2022,9,Canadian Grand Prix
+MSC,Haas F1 Team,11.0,1.0,MEDIUM,11.0,True,1,7.0,True,,79.589,False,False,20.9,41.5,31.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+MSC,Haas F1 Team,12.0,1.0,MEDIUM,12.0,True,1,7.0,True,,79.402,False,False,20.9,41.7,30.0,1012.2,3.7,False,2022,9,Canadian Grand Prix
+MSC,Haas F1 Team,13.0,1.0,MEDIUM,13.0,True,1,7.0,True,,78.967,False,False,21.0,41.7,30.0,1012.2,3.7,False,2022,9,Canadian Grand Prix
+MSC,Haas F1 Team,14.0,1.0,MEDIUM,14.0,True,1,7.0,True,,79.238,False,False,21.2,41.7,30.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+MSC,Haas F1 Team,15.0,1.0,MEDIUM,15.0,True,1,7.0,True,,79.252,False,False,21.3,41.7,29.0,1012.5,3.7,False,2022,9,Canadian Grand Prix
+MSC,Haas F1 Team,16.0,1.0,MEDIUM,16.0,True,1,7.0,True,,79.83,False,False,21.3,41.6,30.0,1012.4,2.2,False,2022,9,Canadian Grand Prix
+MSC,Haas F1 Team,17.0,1.0,MEDIUM,17.0,True,1,7.0,True,,79.598,False,False,21.4,41.6,31.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+MSC,Haas F1 Team,18.0,1.0,MEDIUM,18.0,True,1,7.0,True,,79.142,False,False,21.4,41.9,30.0,1012.2,2.4,False,2022,9,Canadian Grand Prix
+MSC,Haas F1 Team,19.0,1.0,MEDIUM,19.0,True,126,,False,,,False,False,21.3,42.1,28.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,1.0,1.0,MEDIUM,2.0,False,1,15.0,False,,92.647,False,False,20.2,41.7,29.0,1012.5,3.5,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,2.0,1.0,MEDIUM,3.0,False,1,15.0,True,,82.343,False,False,20.5,41.7,29.0,1012.5,3.9,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,3.0,1.0,MEDIUM,4.0,False,1,15.0,True,,80.173,False,False,20.5,42.0,27.0,1012.4,4.1,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,4.0,1.0,MEDIUM,5.0,False,1,15.0,True,,79.529,False,False,20.6,41.8,28.0,1012.5,4.3,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,5.0,1.0,MEDIUM,6.0,False,1,19.0,False,,95.658,True,False,20.7,41.8,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,6.0,2.0,HARD,1.0,False,1,19.0,False,,81.159,False,True,20.6,41.3,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,7.0,2.0,HARD,2.0,False,1,18.0,True,,78.429,False,False,20.7,41.2,28.0,1012.5,4.6,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,8.0,2.0,HARD,3.0,False,126,17.0,False,,85.031,False,False,20.5,41.2,28.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,9.0,2.0,HARD,4.0,False,6,16.0,False,,107.867,False,False,20.7,41.6,30.0,1012.2,4.9,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,10.0,2.0,HARD,5.0,False,671,16.0,False,,94.32,False,False,20.9,41.5,30.0,1012.4,4.1,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,11.0,2.0,HARD,6.0,False,1,16.0,True,,79.033,False,False,20.9,41.8,29.0,1012.4,3.2,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,12.0,2.0,HARD,7.0,False,1,16.0,True,,78.691,False,False,20.9,41.7,30.0,1012.2,3.7,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,13.0,2.0,HARD,8.0,False,1,16.0,True,,78.991,False,False,21.0,41.7,30.0,1012.2,3.7,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,14.0,2.0,HARD,9.0,False,1,16.0,True,,78.87,False,False,21.2,41.7,30.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,15.0,2.0,HARD,10.0,False,1,16.0,True,,78.654,False,False,21.2,41.6,30.0,1012.5,2.0,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,16.0,2.0,HARD,11.0,False,1,16.0,True,,78.642,False,False,21.3,41.6,30.0,1012.4,2.2,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,17.0,2.0,HARD,12.0,False,1,16.0,True,,78.859,False,False,21.4,41.6,31.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,18.0,2.0,HARD,13.0,False,1,15.0,True,,78.975,False,False,21.4,42.0,29.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,19.0,2.0,HARD,14.0,False,126,14.0,False,,105.322,True,False,21.3,42.1,28.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,20.0,3.0,HARD,1.0,False,671,14.0,False,,89.725,False,True,21.3,42.5,29.0,1012.2,2.0,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,21.0,3.0,HARD,2.0,False,1,14.0,True,,78.31,False,False,21.3,42.1,27.0,1012.4,4.3,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,22.0,3.0,HARD,3.0,False,1,14.0,True,,78.498,False,False,21.0,42.1,27.0,1012.4,5.5,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,23.0,3.0,HARD,4.0,False,1,14.0,True,,78.501,False,False,20.9,41.7,28.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,24.0,3.0,HARD,5.0,False,1,14.0,True,,78.483,False,False,21.0,41.7,27.0,1012.2,5.6,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,25.0,3.0,HARD,6.0,False,1,14.0,True,,78.744,False,False,21.1,41.8,27.0,1012.4,4.0,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,26.0,3.0,HARD,7.0,False,1,14.0,True,,78.651,False,False,21.2,41.8,27.0,1012.2,3.9,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,27.0,3.0,HARD,8.0,False,1,14.0,True,,78.745,False,False,21.4,41.7,27.0,1012.4,3.7,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,28.0,3.0,HARD,9.0,False,1,14.0,True,,78.908,False,False,21.4,41.9,26.0,1012.2,4.4,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,29.0,3.0,HARD,10.0,False,1,14.0,True,,78.571,False,False,21.1,41.9,27.0,1012.2,4.4,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,30.0,3.0,HARD,11.0,False,1,13.0,True,,79.567,False,False,21.2,41.9,26.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,31.0,3.0,HARD,12.0,False,1,13.0,True,,79.036,False,False,21.2,42.0,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,32.0,3.0,HARD,13.0,False,1,13.0,True,,78.728,False,False,21.3,41.9,30.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,33.0,3.0,HARD,14.0,False,1,13.0,True,,78.638,False,False,21.3,41.9,28.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,34.0,3.0,HARD,15.0,False,1,13.0,True,,79.035,False,False,21.5,41.9,28.0,1012.2,4.5,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,35.0,3.0,HARD,16.0,False,1,13.0,True,,78.662,False,False,21.6,42.0,27.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,36.0,3.0,HARD,17.0,False,1,13.0,True,,78.815,False,False,21.6,41.8,27.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,37.0,3.0,HARD,18.0,False,1,13.0,True,,79.053,False,False,21.6,41.8,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,38.0,3.0,HARD,19.0,False,1,13.0,True,,79.088,False,False,21.7,41.9,29.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,39.0,3.0,HARD,20.0,False,1,13.0,True,,79.072,False,False,21.7,42.0,28.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,40.0,3.0,HARD,21.0,False,1,13.0,True,,79.175,False,False,21.8,42.0,28.0,1012.2,2.4,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,41.0,3.0,HARD,22.0,False,1,13.0,True,,79.109,False,False,22.0,42.1,28.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,42.0,3.0,HARD,23.0,False,1,13.0,True,,79.1,False,False,22.0,42.4,26.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,43.0,3.0,HARD,24.0,False,1,13.0,True,,79.289,False,False,22.0,42.4,28.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,44.0,3.0,HARD,25.0,False,1,13.0,True,,79.156,False,False,21.9,42.4,25.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,45.0,3.0,HARD,26.0,False,1,13.0,True,,79.363,False,False,21.8,42.4,26.0,1012.0,4.4,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,46.0,3.0,HARD,27.0,False,1,13.0,True,,79.214,False,False,21.8,42.2,25.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,47.0,3.0,HARD,28.0,False,1,11.0,True,,79.482,False,False,21.9,42.0,27.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,48.0,3.0,HARD,29.0,False,124,11.0,False,,85.022,False,False,21.8,42.2,26.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,49.0,3.0,HARD,30.0,False,4,9.0,False,,106.954,False,False,21.7,41.9,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,50.0,3.0,HARD,31.0,False,4,9.0,False,,109.605,False,False,21.8,41.8,27.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,51.0,3.0,HARD,32.0,False,4,9.0,False,,94.383,False,False,21.7,41.8,25.0,1012.2,5.1,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,52.0,3.0,HARD,33.0,False,4,9.0,False,,95.858,False,False,21.7,41.7,26.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,53.0,3.0,HARD,34.0,False,4,9.0,False,,106.965,False,False,21.9,41.8,27.0,1012.2,2.9,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,54.0,3.0,HARD,35.0,False,41,9.0,False,,134.159,False,False,21.8,41.8,25.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,55.0,3.0,HARD,36.0,False,1,9.0,True,,80.244,False,False,21.8,41.7,26.0,1012.0,3.2,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,56.0,3.0,HARD,37.0,False,1,9.0,True,,79.176,False,False,21.7,41.7,26.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,57.0,3.0,HARD,38.0,False,1,11.0,True,,80.045,False,False,21.9,41.7,26.0,1012.0,2.0,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,58.0,3.0,HARD,39.0,False,1,11.0,True,,78.757,False,False,21.9,41.9,26.0,1012.2,2.5,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,59.0,3.0,HARD,40.0,False,1,11.0,True,,78.143,False,False,22.0,41.9,26.0,1012.0,3.0,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,60.0,3.0,HARD,41.0,False,1,12.0,True,,79.322,False,False,22.1,41.9,25.0,1012.0,3.7,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,61.0,3.0,HARD,42.0,False,1,12.0,True,,78.412,False,False,22.1,42.2,26.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,62.0,3.0,HARD,43.0,False,1,12.0,True,,78.203,False,False,22.2,42.2,24.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,63.0,3.0,HARD,44.0,False,1,12.0,True,,77.956,False,False,22.1,41.6,27.0,1012.2,1.8,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,64.0,3.0,HARD,45.0,False,1,12.0,True,,78.074,False,False,22.1,41.6,27.0,1012.0,2.7,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,65.0,3.0,HARD,46.0,False,1,12.0,True,,78.322,False,False,22.2,41.9,27.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,66.0,3.0,HARD,47.0,False,1,12.0,True,,78.482,False,False,22.1,42.1,27.0,1012.0,2.7,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,67.0,3.0,HARD,48.0,False,1,12.0,True,,78.511,False,False,22.0,41.6,27.0,1011.9,4.1,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,68.0,3.0,HARD,49.0,False,1,12.0,True,,78.463,False,False,22.1,41.8,26.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,69.0,3.0,HARD,50.0,False,1,12.0,True,,78.301,False,False,22.1,41.8,27.0,1011.9,3.7,False,2022,9,Canadian Grand Prix
+VET,Aston Martin,70.0,3.0,HARD,51.0,False,1,12.0,True,,78.734,False,False,22.3,41.8,26.0,1012.2,5.3,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,1.0,1.0,MEDIUM,1.0,True,1,3.0,False,,85.16,False,False,20.2,41.7,29.0,1012.5,3.5,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,2.0,1.0,MEDIUM,2.0,True,1,3.0,True,,79.339,False,False,20.5,41.7,29.0,1012.5,3.9,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,3.0,1.0,MEDIUM,3.0,True,1,2.0,True,,79.147,False,False,20.5,42.0,27.0,1012.4,4.1,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,4.0,1.0,MEDIUM,4.0,True,1,2.0,True,,79.086,False,False,20.6,41.8,28.0,1012.5,4.3,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,5.0,1.0,MEDIUM,5.0,True,1,2.0,True,,78.214,False,False,20.7,41.8,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,6.0,1.0,MEDIUM,6.0,True,1,2.0,True,,77.974,False,False,20.6,41.3,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,7.0,1.0,MEDIUM,7.0,True,1,2.0,True,,77.963,False,False,20.7,41.2,28.0,1012.5,4.6,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,8.0,1.0,MEDIUM,8.0,True,12,2.0,True,,77.466,False,False,20.6,41.2,28.0,1012.5,2.7,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,9.0,1.0,MEDIUM,9.0,True,26,1.0,False,,102.472,False,False,20.5,41.2,28.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,10.0,1.0,MEDIUM,10.0,True,671,1.0,False,,105.981,False,False,20.8,41.6,29.0,1012.4,4.5,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,11.0,1.0,MEDIUM,11.0,True,1,1.0,True,,77.654,False,False,20.9,41.5,31.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,12.0,1.0,MEDIUM,12.0,True,1,1.0,True,,77.48,False,False,20.9,41.8,29.0,1012.4,3.2,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,13.0,1.0,MEDIUM,13.0,True,1,1.0,True,,77.675,False,False,21.0,41.7,30.0,1012.2,3.7,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,14.0,1.0,MEDIUM,14.0,True,1,1.0,True,,78.361,False,False,21.2,41.7,30.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,15.0,1.0,MEDIUM,15.0,True,1,1.0,True,,78.073,False,False,21.3,41.7,29.0,1012.5,3.7,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,16.0,1.0,MEDIUM,16.0,True,1,1.0,True,,77.764,False,False,21.2,41.6,30.0,1012.5,2.0,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,17.0,1.0,MEDIUM,17.0,True,1,1.0,True,,77.706,False,False,21.4,41.6,31.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,18.0,1.0,MEDIUM,18.0,True,1,1.0,True,,77.851,False,False,21.4,41.9,30.0,1012.2,2.4,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,19.0,1.0,MEDIUM,19.0,True,12,1.0,True,,77.765,False,False,21.4,42.0,29.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,20.0,1.0,MEDIUM,20.0,True,2671,3.0,False,,119.333,True,False,21.3,42.2,31.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,21.0,2.0,HARD,1.0,True,1,3.0,False,,80.548,False,True,21.3,42.1,27.0,1012.4,4.3,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,22.0,2.0,HARD,2.0,True,1,2.0,True,,77.533,False,False,21.2,42.2,26.0,1012.5,4.8,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,23.0,2.0,HARD,3.0,True,1,2.0,True,,77.564,False,False,21.0,42.1,27.0,1012.4,5.5,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,24.0,2.0,HARD,4.0,True,1,2.0,True,,77.534,False,False,21.0,41.7,27.0,1012.2,5.6,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,25.0,2.0,HARD,5.0,True,1,2.0,True,,77.458,False,False,21.1,41.8,27.0,1012.4,4.5,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,26.0,2.0,HARD,6.0,True,1,2.0,True,,77.21,False,False,21.1,41.8,27.0,1012.4,4.0,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,27.0,2.0,HARD,7.0,True,1,2.0,True,,77.351,False,False,21.2,41.8,27.0,1012.2,3.9,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,28.0,2.0,HARD,8.0,True,1,2.0,True,,77.258,False,False,21.4,41.9,26.0,1012.2,4.4,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,29.0,2.0,HARD,9.0,True,1,2.0,True,,77.343,False,False,21.2,41.9,27.0,1012.2,4.5,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,30.0,2.0,HARD,10.0,True,1,2.0,True,,77.311,False,False,21.1,41.9,27.0,1012.2,4.4,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,31.0,2.0,HARD,11.0,True,1,2.0,True,,77.533,False,False,21.2,42.0,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,32.0,2.0,HARD,12.0,True,1,2.0,True,,77.675,False,False,21.2,41.9,28.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,33.0,2.0,HARD,13.0,True,1,2.0,True,,77.666,False,False,21.3,41.9,30.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,34.0,2.0,HARD,14.0,True,1,2.0,True,,77.707,False,False,21.3,41.9,28.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,35.0,2.0,HARD,15.0,True,1,2.0,True,,77.474,False,False,21.6,41.8,28.0,1012.2,3.9,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,36.0,2.0,HARD,16.0,True,1,2.0,True,,77.298,False,False,21.6,42.0,27.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,37.0,2.0,HARD,17.0,True,1,2.0,True,,77.673,False,False,21.6,41.8,27.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,38.0,2.0,HARD,18.0,True,1,2.0,True,,77.38,False,False,21.6,41.9,27.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,39.0,2.0,HARD,19.0,True,1,2.0,True,,77.5,False,False,21.7,41.9,29.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,40.0,2.0,HARD,20.0,True,1,2.0,True,,77.362,False,False,21.7,42.0,28.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,41.0,2.0,HARD,21.0,True,1,2.0,True,,77.847,False,False,21.8,42.0,28.0,1012.2,2.4,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,42.0,2.0,HARD,22.0,True,1,2.0,True,,78.352,False,False,22.0,42.1,28.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,43.0,2.0,HARD,23.0,True,1,1.0,True,,77.972,False,False,22.0,42.4,26.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,44.0,2.0,HARD,24.0,True,1,1.0,True,,78.224,False,False,22.0,42.4,28.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,45.0,2.0,HARD,25.0,True,1,1.0,True,,77.892,False,False,21.9,42.4,25.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,46.0,2.0,HARD,26.0,True,1,1.0,True,,77.832,False,False,21.8,42.4,26.0,1012.0,4.4,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,47.0,2.0,HARD,27.0,True,1,1.0,True,,77.451,False,False,21.8,42.2,25.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,48.0,2.0,HARD,28.0,True,1,1.0,True,,77.508,False,False,21.8,42.2,25.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,49.0,2.0,HARD,29.0,True,124,2.0,False,,96.178,True,False,21.8,42.2,26.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,50.0,3.0,HARD,1.0,True,4,2.0,False,,116.554,False,True,21.7,41.9,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,51.0,3.0,HARD,2.0,True,4,2.0,False,,120.701,False,False,21.8,41.8,27.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,52.0,3.0,HARD,3.0,True,4,2.0,False,,127.534,False,False,21.7,41.8,25.0,1012.2,5.1,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,53.0,3.0,HARD,4.0,True,4,2.0,False,,124.253,False,False,21.9,41.8,27.0,1012.2,2.9,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,54.0,3.0,HARD,5.0,True,41,2.0,False,,140.583,False,False,21.8,41.8,25.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,55.0,3.0,HARD,6.0,True,1,2.0,True,,77.59,False,False,21.8,41.7,26.0,1012.0,3.2,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,56.0,3.0,HARD,7.0,True,1,2.0,True,,76.287,False,False,21.7,41.7,26.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,57.0,3.0,HARD,8.0,True,1,2.0,True,,75.897,False,False,21.9,41.7,26.0,1012.0,2.0,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,58.0,3.0,HARD,9.0,True,1,2.0,True,,76.422,False,False,21.9,41.9,26.0,1012.2,2.5,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,59.0,3.0,HARD,10.0,True,1,2.0,True,,75.998,False,False,22.0,41.9,26.0,1012.0,3.0,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,60.0,3.0,HARD,11.0,True,1,2.0,True,,76.159,False,False,22.1,41.9,27.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,61.0,3.0,HARD,12.0,True,1,2.0,True,,76.033,False,False,22.1,42.2,26.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,62.0,3.0,HARD,13.0,True,1,2.0,True,,76.397,False,False,22.2,42.2,24.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,63.0,3.0,HARD,14.0,True,1,2.0,True,,75.749,False,False,22.2,42.1,27.0,1012.0,4.1,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,64.0,3.0,HARD,15.0,True,1,2.0,True,,75.94,False,False,22.1,41.6,27.0,1012.2,1.8,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,65.0,3.0,HARD,16.0,True,1,2.0,True,,75.962,False,False,22.2,41.9,27.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,66.0,3.0,HARD,17.0,True,1,2.0,True,,75.992,False,False,22.1,42.1,27.0,1012.0,2.7,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,67.0,3.0,HARD,18.0,True,1,2.0,True,,76.051,False,False,22.0,42.1,26.0,1012.0,4.1,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,68.0,3.0,HARD,19.0,True,1,2.0,True,,76.268,False,False,22.0,41.6,27.0,1011.9,4.1,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,69.0,3.0,HARD,20.0,True,1,2.0,True,,75.84,False,False,22.1,41.8,27.0,1011.9,3.7,False,2022,9,Canadian Grand Prix
+SAI,Ferrari,70.0,3.0,HARD,21.0,True,1,2.0,True,,76.442,False,False,22.3,41.8,26.0,1012.0,4.4,False,2022,9,Canadian Grand Prix
+LAT,Williams,1.0,1.0,MEDIUM,1.0,True,1,20.0,False,,95.457,False,False,20.2,41.7,29.0,1012.5,3.5,False,2022,9,Canadian Grand Prix
+LAT,Williams,2.0,1.0,MEDIUM,2.0,True,1,20.0,True,,82.432,False,False,20.5,41.8,28.0,1012.5,4.3,False,2022,9,Canadian Grand Prix
+LAT,Williams,3.0,1.0,MEDIUM,3.0,True,1,20.0,True,,81.123,False,False,20.5,42.0,27.0,1012.4,4.1,False,2022,9,Canadian Grand Prix
+LAT,Williams,4.0,1.0,MEDIUM,4.0,True,1,20.0,True,,80.61,False,False,20.6,41.8,28.0,1012.5,4.3,False,2022,9,Canadian Grand Prix
+LAT,Williams,5.0,1.0,MEDIUM,5.0,True,1,18.0,True,,80.483,False,False,20.6,41.2,29.0,1012.5,3.5,False,2022,9,Canadian Grand Prix
+LAT,Williams,6.0,1.0,MEDIUM,6.0,True,1,18.0,True,,80.257,False,False,20.6,41.3,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+LAT,Williams,7.0,1.0,MEDIUM,7.0,True,1,17.0,True,,81.099,False,False,20.7,41.2,28.0,1012.5,4.6,False,2022,9,Canadian Grand Prix
+LAT,Williams,8.0,1.0,MEDIUM,8.0,True,126,16.0,False,,85.144,False,False,20.5,41.2,28.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+LAT,Williams,9.0,1.0,MEDIUM,9.0,True,6,18.0,False,,121.354,True,False,20.7,41.6,30.0,1012.2,4.9,False,2022,9,Canadian Grand Prix
+LAT,Williams,10.0,2.0,HARD,1.0,True,671,18.0,False,,93.955,False,True,20.9,41.5,30.0,1012.4,4.1,False,2022,9,Canadian Grand Prix
+LAT,Williams,11.0,2.0,HARD,2.0,True,1,18.0,True,,80.548,False,False,20.9,41.8,29.0,1012.4,3.2,False,2022,9,Canadian Grand Prix
+LAT,Williams,12.0,2.0,HARD,3.0,True,1,18.0,True,,79.765,False,False,20.9,41.7,30.0,1012.2,3.7,False,2022,9,Canadian Grand Prix
+LAT,Williams,13.0,2.0,HARD,4.0,True,1,18.0,True,,79.429,False,False,21.0,41.7,30.0,1012.2,3.7,False,2022,9,Canadian Grand Prix
+LAT,Williams,14.0,2.0,HARD,5.0,True,1,18.0,True,,79.934,False,False,21.3,41.7,29.0,1012.5,3.7,False,2022,9,Canadian Grand Prix
+LAT,Williams,15.0,2.0,HARD,6.0,True,1,19.0,True,,80.591,False,False,21.2,41.6,30.0,1012.5,2.0,False,2022,9,Canadian Grand Prix
+LAT,Williams,16.0,2.0,HARD,7.0,True,1,19.0,True,,80.172,False,False,21.3,41.6,30.0,1012.4,2.2,False,2022,9,Canadian Grand Prix
+LAT,Williams,17.0,2.0,HARD,8.0,True,1,19.0,True,,79.952,False,False,21.4,41.9,30.0,1012.2,2.4,False,2022,9,Canadian Grand Prix
+LAT,Williams,18.0,2.0,HARD,9.0,True,1,19.0,True,,79.869,False,False,21.4,42.0,29.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+LAT,Williams,19.0,2.0,HARD,10.0,True,126,17.0,False,,98.027,False,False,21.3,42.1,28.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+LAT,Williams,20.0,2.0,HARD,11.0,True,671,17.0,False,,89.388,False,False,21.3,42.5,29.0,1012.2,2.0,False,2022,9,Canadian Grand Prix
+LAT,Williams,21.0,2.0,HARD,12.0,True,1,18.0,True,,80.283,False,False,21.3,42.1,27.0,1012.4,4.3,False,2022,9,Canadian Grand Prix
+LAT,Williams,22.0,2.0,HARD,13.0,True,1,18.0,True,,80.347,False,False,21.0,42.1,27.0,1012.4,5.5,False,2022,9,Canadian Grand Prix
+LAT,Williams,23.0,2.0,HARD,14.0,True,1,18.0,True,,79.941,False,False,20.9,41.7,28.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+LAT,Williams,24.0,2.0,HARD,15.0,True,1,18.0,True,,79.553,False,False,21.0,41.7,27.0,1012.2,5.6,False,2022,9,Canadian Grand Prix
+LAT,Williams,25.0,2.0,HARD,16.0,True,1,18.0,True,,79.629,False,False,21.1,41.8,27.0,1012.4,4.0,False,2022,9,Canadian Grand Prix
+LAT,Williams,26.0,2.0,HARD,17.0,True,1,18.0,True,,79.806,False,False,21.2,41.8,27.0,1012.2,3.9,False,2022,9,Canadian Grand Prix
+LAT,Williams,27.0,2.0,HARD,18.0,True,1,18.0,True,,79.796,False,False,21.4,41.7,27.0,1012.4,3.7,False,2022,9,Canadian Grand Prix
+LAT,Williams,28.0,2.0,HARD,19.0,True,1,18.0,True,,79.897,False,False,21.2,41.9,27.0,1012.2,4.5,False,2022,9,Canadian Grand Prix
+LAT,Williams,29.0,2.0,HARD,20.0,True,1,18.0,True,,80.247,False,False,21.1,41.9,27.0,1012.2,4.4,False,2022,9,Canadian Grand Prix
+LAT,Williams,30.0,2.0,HARD,21.0,True,1,18.0,True,,81.537,False,False,21.2,41.9,26.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+LAT,Williams,31.0,2.0,HARD,22.0,True,1,18.0,True,,80.673,False,False,21.2,41.9,28.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+LAT,Williams,32.0,2.0,HARD,23.0,True,1,18.0,True,,80.264,False,False,21.3,41.9,30.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+LAT,Williams,33.0,2.0,HARD,24.0,True,1,18.0,True,,81.802,False,False,21.3,41.9,28.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+LAT,Williams,34.0,2.0,HARD,25.0,True,1,18.0,True,,80.124,False,False,21.6,41.8,28.0,1012.2,3.9,False,2022,9,Canadian Grand Prix
+LAT,Williams,35.0,2.0,HARD,26.0,True,1,18.0,True,,82.06,False,False,21.6,42.0,27.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+LAT,Williams,36.0,2.0,HARD,27.0,True,1,18.0,True,,80.185,False,False,21.6,41.8,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+LAT,Williams,37.0,2.0,HARD,28.0,True,1,18.0,False,,101.659,True,False,21.6,41.9,27.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+LAT,Williams,38.0,3.0,HARD,1.0,True,1,18.0,False,,86.728,False,True,21.7,42.0,28.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+LAT,Williams,39.0,3.0,HARD,2.0,True,1,18.0,True,,79.052,False,False,21.8,42.0,28.0,1012.2,2.4,False,2022,9,Canadian Grand Prix
+LAT,Williams,40.0,3.0,HARD,3.0,True,1,18.0,True,,78.779,False,False,21.9,42.1,28.0,1012.2,3.9,False,2022,9,Canadian Grand Prix
+LAT,Williams,41.0,3.0,HARD,4.0,True,1,18.0,True,,78.738,False,False,22.0,42.4,26.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+LAT,Williams,42.0,3.0,HARD,5.0,True,1,18.0,True,,79.142,False,False,22.0,42.4,28.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+LAT,Williams,43.0,3.0,HARD,6.0,True,1,18.0,True,,79.242,False,False,22.1,42.4,27.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+LAT,Williams,44.0,3.0,HARD,7.0,True,1,18.0,True,,78.899,False,False,21.8,42.4,26.0,1012.0,4.4,False,2022,9,Canadian Grand Prix
+LAT,Williams,45.0,3.0,HARD,8.0,True,1,18.0,True,,79.122,False,False,21.8,42.2,25.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+LAT,Williams,46.0,3.0,HARD,9.0,True,1,18.0,True,,78.928,False,False,21.9,42.0,27.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+LAT,Williams,47.0,3.0,HARD,10.0,True,12,18.0,True,,81.585,False,False,21.8,42.2,26.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+LAT,Williams,48.0,3.0,HARD,11.0,True,24,17.0,False,,107.404,False,False,21.7,41.9,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+LAT,Williams,49.0,3.0,HARD,12.0,True,4,17.0,False,,108.482,False,False,21.8,41.8,27.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+LAT,Williams,50.0,3.0,HARD,13.0,True,4,17.0,False,,84.575,False,False,21.8,41.8,26.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+LAT,Williams,51.0,3.0,HARD,14.0,True,4,17.0,False,,113.29,False,False,21.7,41.7,26.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+LAT,Williams,52.0,3.0,HARD,15.0,True,4,17.0,False,,86.995,False,False,21.9,41.8,27.0,1012.2,2.9,False,2022,9,Canadian Grand Prix
+LAT,Williams,53.0,3.0,HARD,16.0,True,4,17.0,False,,80.65,False,False,21.9,41.9,26.0,1012.2,2.4,False,2022,9,Canadian Grand Prix
+LAT,Williams,54.0,3.0,HARD,17.0,True,41,17.0,False,,91.819,False,False,21.6,41.7,25.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+LAT,Williams,55.0,3.0,HARD,18.0,True,1,17.0,True,,80.631,False,False,21.8,41.7,26.0,1012.0,3.2,False,2022,9,Canadian Grand Prix
+LAT,Williams,56.0,3.0,HARD,19.0,True,1,17.0,True,,80.07,False,False,21.7,41.7,26.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+LAT,Williams,57.0,3.0,HARD,20.0,True,1,17.0,True,,80.057,False,False,21.9,41.7,26.0,1012.0,2.0,False,2022,9,Canadian Grand Prix
+LAT,Williams,58.0,3.0,HARD,21.0,True,1,17.0,True,,79.926,False,False,21.9,41.9,26.0,1012.2,2.5,False,2022,9,Canadian Grand Prix
+LAT,Williams,59.0,3.0,HARD,22.0,True,1,16.0,True,,79.477,False,False,22.0,41.9,26.0,1012.0,3.0,False,2022,9,Canadian Grand Prix
+LAT,Williams,60.0,3.0,HARD,23.0,True,1,16.0,True,,79.514,False,False,22.1,41.9,25.0,1012.0,3.7,False,2022,9,Canadian Grand Prix
+LAT,Williams,61.0,3.0,HARD,24.0,True,1,16.0,True,,78.54,False,False,22.1,42.2,26.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+LAT,Williams,62.0,3.0,HARD,25.0,True,1,16.0,True,,79.143,False,False,22.2,42.2,24.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+LAT,Williams,63.0,3.0,HARD,26.0,True,1,16.0,True,,79.066,False,False,22.1,41.6,27.0,1012.2,1.8,False,2022,9,Canadian Grand Prix
+LAT,Williams,64.0,3.0,HARD,27.0,True,1,16.0,True,,78.823,False,False,22.1,41.6,27.0,1012.0,2.7,False,2022,9,Canadian Grand Prix
+LAT,Williams,65.0,3.0,HARD,28.0,True,1,16.0,True,,79.143,False,False,22.2,41.9,27.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+LAT,Williams,66.0,3.0,HARD,29.0,True,1,16.0,True,,79.156,False,False,22.0,42.1,26.0,1012.0,4.1,False,2022,9,Canadian Grand Prix
+LAT,Williams,67.0,3.0,HARD,30.0,True,1,16.0,True,,79.159,False,False,22.0,41.6,27.0,1011.9,4.1,False,2022,9,Canadian Grand Prix
+LAT,Williams,68.0,3.0,HARD,31.0,True,1,16.0,True,,79.249,False,False,22.1,41.8,26.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+LAT,Williams,69.0,3.0,HARD,32.0,True,1,16.0,True,,79.483,False,False,22.3,41.8,26.0,1012.0,4.4,False,2022,9,Canadian Grand Prix
+LAT,Williams,70.0,3.0,HARD,33.0,True,1,16.0,True,,79.476,False,False,22.3,41.8,26.0,1012.2,5.3,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,1.0,1.0,MEDIUM,1.0,True,1,7.0,False,,88.761,False,False,20.2,41.7,29.0,1012.5,3.5,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,2.0,1.0,MEDIUM,2.0,True,1,7.0,True,,80.352,False,False,20.5,41.7,29.0,1012.5,3.9,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,3.0,1.0,MEDIUM,3.0,True,1,6.0,True,,79.238,False,False,20.5,42.0,27.0,1012.4,4.1,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,4.0,1.0,MEDIUM,4.0,True,1,6.0,True,,79.154,False,False,20.6,41.8,28.0,1012.5,4.3,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,5.0,1.0,MEDIUM,5.0,True,1,5.0,True,,78.867,False,False,20.7,41.8,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,6.0,1.0,MEDIUM,6.0,True,1,5.0,True,,79.419,False,False,20.6,41.3,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,7.0,1.0,MEDIUM,7.0,True,1,5.0,True,,78.53,False,False,20.7,41.2,28.0,1012.5,4.6,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,8.0,1.0,MEDIUM,8.0,True,12,5.0,True,,78.987,False,False,20.6,41.2,28.0,1012.5,2.7,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,9.0,1.0,MEDIUM,9.0,True,26,4.0,False,,104.714,False,False,20.7,41.6,30.0,1012.2,4.9,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,10.0,1.0,MEDIUM,10.0,True,671,4.0,False,,104.903,False,False,20.8,41.6,29.0,1012.4,4.5,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,11.0,1.0,MEDIUM,11.0,True,1,4.0,True,,78.951,False,False,20.9,41.5,31.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,12.0,1.0,MEDIUM,12.0,True,1,4.0,True,,78.261,False,False,20.9,41.8,29.0,1012.4,3.2,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,13.0,1.0,MEDIUM,13.0,True,1,4.0,True,,78.052,False,False,21.0,41.7,30.0,1012.2,3.7,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,14.0,1.0,MEDIUM,14.0,True,1,4.0,True,,77.773,False,False,21.2,41.7,30.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,15.0,1.0,MEDIUM,15.0,True,1,4.0,True,,78.125,False,False,21.3,41.7,29.0,1012.5,3.7,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,16.0,1.0,MEDIUM,16.0,True,1,4.0,True,,78.019,False,False,21.3,41.6,30.0,1012.4,2.2,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,17.0,1.0,MEDIUM,17.0,True,1,4.0,True,,78.152,False,False,21.4,41.6,31.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,18.0,1.0,MEDIUM,18.0,True,1,4.0,True,,77.873,False,False,21.4,41.9,30.0,1012.2,2.4,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,19.0,1.0,MEDIUM,19.0,True,126,5.0,False,,94.337,True,False,21.3,42.1,28.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,20.0,2.0,HARD,1.0,True,671,5.0,False,,102.984,False,True,21.3,42.2,31.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,21.0,2.0,HARD,2.0,True,1,5.0,True,,78.708,False,False,21.3,42.1,27.0,1012.4,4.3,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,22.0,2.0,HARD,3.0,True,1,5.0,True,,78.52,False,False,21.2,42.2,26.0,1012.5,4.8,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,23.0,2.0,HARD,4.0,True,1,5.0,True,,78.129,False,False,21.0,42.1,27.0,1012.4,5.5,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,24.0,2.0,HARD,5.0,True,1,5.0,True,,77.735,False,False,21.0,41.7,27.0,1012.2,5.6,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,25.0,2.0,HARD,6.0,True,1,5.0,True,,77.795,False,False,21.1,41.8,27.0,1012.4,4.5,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,26.0,2.0,HARD,7.0,True,1,5.0,True,,77.895,False,False,21.1,41.8,27.0,1012.4,4.0,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,27.0,2.0,HARD,8.0,True,1,5.0,True,,78.234,False,False,21.4,41.7,27.0,1012.4,3.7,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,28.0,2.0,HARD,9.0,True,1,4.0,True,,78.137,False,False,21.4,41.9,26.0,1012.2,4.4,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,29.0,2.0,HARD,10.0,True,1,4.0,True,,77.955,False,False,21.2,41.9,27.0,1012.2,4.5,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,30.0,2.0,HARD,11.0,True,1,4.0,True,,77.955,False,False,21.2,41.9,26.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,31.0,2.0,HARD,12.0,True,1,4.0,True,,78.398,False,False,21.2,42.0,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,32.0,2.0,HARD,13.0,True,1,4.0,True,,77.915,False,False,21.2,41.9,28.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,33.0,2.0,HARD,14.0,True,1,4.0,True,,77.891,False,False,21.3,41.9,30.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,34.0,2.0,HARD,15.0,True,1,4.0,True,,77.945,False,False,21.5,41.9,28.0,1012.2,4.5,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,35.0,2.0,HARD,16.0,True,1,4.0,True,,77.836,False,False,21.6,41.8,28.0,1012.2,3.9,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,36.0,2.0,HARD,17.0,True,1,4.0,True,,77.671,False,False,21.6,42.0,27.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,37.0,2.0,HARD,18.0,True,1,4.0,True,,77.649,False,False,21.6,41.8,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,38.0,2.0,HARD,19.0,True,1,4.0,True,,77.565,False,False,21.6,41.9,27.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,39.0,2.0,HARD,20.0,True,1,4.0,True,,77.786,False,False,21.7,41.9,29.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,40.0,2.0,HARD,21.0,True,1,4.0,True,,77.4,False,False,21.8,42.0,28.0,1012.2,2.4,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,41.0,2.0,HARD,22.0,True,1,4.0,True,,77.389,False,False,21.9,42.1,28.0,1012.2,3.9,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,42.0,2.0,HARD,23.0,True,1,4.0,True,,77.968,False,False,22.0,42.1,28.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,43.0,2.0,HARD,24.0,True,1,4.0,True,,77.676,False,False,22.0,42.4,26.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,44.0,2.0,HARD,25.0,True,1,3.0,True,,77.709,False,False,22.1,42.4,27.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,45.0,2.0,HARD,26.0,True,1,4.0,False,,93.94,True,False,21.9,42.4,25.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,46.0,3.0,HARD,1.0,True,1,4.0,False,,80.579,False,True,21.8,42.2,25.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,47.0,3.0,HARD,2.0,True,1,4.0,True,,77.284,False,False,21.9,42.0,27.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,48.0,3.0,HARD,3.0,True,12,4.0,True,,77.056,False,False,21.8,42.2,25.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,49.0,3.0,HARD,4.0,True,24,4.0,False,,96.724,False,False,21.8,42.2,26.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,50.0,3.0,HARD,5.0,True,4,4.0,False,,109.147,False,False,21.7,41.8,26.0,1012.0,5.0,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,51.0,3.0,HARD,6.0,True,4,4.0,False,,102.764,False,False,21.8,41.8,26.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,52.0,3.0,HARD,7.0,True,4,4.0,False,,125.748,False,False,21.7,41.7,26.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,53.0,3.0,HARD,8.0,True,4,4.0,False,,116.346,False,False,21.9,41.8,27.0,1012.2,2.9,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,54.0,3.0,HARD,9.0,True,41,4.0,False,,139.907,False,False,21.8,41.8,25.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,55.0,3.0,HARD,10.0,True,1,4.0,True,,78.629,False,False,21.8,41.7,26.0,1012.0,3.2,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,56.0,3.0,HARD,11.0,True,1,4.0,True,,76.899,False,False,21.7,41.7,26.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,57.0,3.0,HARD,12.0,True,1,4.0,True,,76.793,False,False,21.9,41.7,26.0,1012.0,2.0,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,58.0,3.0,HARD,13.0,True,1,4.0,True,,76.854,False,False,21.9,41.9,26.0,1012.2,2.5,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,59.0,3.0,HARD,14.0,True,1,4.0,True,,76.882,False,False,22.0,41.9,26.0,1012.0,3.0,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,60.0,3.0,HARD,15.0,True,1,4.0,True,,76.655,False,False,22.1,41.9,27.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,61.0,3.0,HARD,16.0,True,1,4.0,True,,76.672,False,False,22.1,42.2,26.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,62.0,3.0,HARD,17.0,True,1,4.0,True,,76.865,False,False,22.2,42.2,24.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,63.0,3.0,HARD,18.0,True,1,4.0,True,,76.418,False,False,22.2,42.1,27.0,1012.0,4.1,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,64.0,3.0,HARD,19.0,True,1,4.0,True,,76.468,False,False,22.1,41.6,27.0,1012.0,2.7,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,65.0,3.0,HARD,20.0,True,1,4.0,True,,76.487,False,False,22.2,41.9,27.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,66.0,3.0,HARD,21.0,True,1,4.0,True,,76.648,False,False,22.1,42.1,27.0,1012.0,2.7,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,67.0,3.0,HARD,22.0,True,1,4.0,True,,76.578,False,False,22.0,42.1,26.0,1012.0,4.1,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,68.0,3.0,HARD,23.0,True,1,4.0,True,,76.88,False,False,22.1,41.8,26.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,69.0,3.0,HARD,24.0,True,1,4.0,True,,76.749,False,False,22.1,41.8,27.0,1011.9,3.7,False,2022,9,Canadian Grand Prix
+RUS,Mercedes,70.0,3.0,HARD,25.0,True,1,4.0,True,,76.785,False,False,22.3,41.8,26.0,1012.0,4.4,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,1.0,1.0,HARD,1.0,True,1,13.0,False,,91.719,False,False,20.2,41.7,29.0,1012.5,3.5,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,2.0,1.0,HARD,2.0,True,1,13.0,True,,81.92,False,False,20.5,41.7,29.0,1012.5,3.9,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,3.0,1.0,HARD,3.0,True,1,13.0,True,,80.082,False,False,20.5,42.0,27.0,1012.4,4.1,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,4.0,1.0,HARD,4.0,True,1,13.0,True,,79.433,False,False,20.6,41.8,28.0,1012.5,4.3,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,5.0,1.0,HARD,5.0,True,1,13.0,True,,79.942,False,False,20.7,41.8,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,6.0,1.0,HARD,6.0,True,1,13.0,True,,79.262,False,False,20.6,41.3,28.0,1012.5,4.5,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,7.0,1.0,HARD,7.0,True,1,12.0,True,,79.998,False,False,20.7,41.2,28.0,1012.5,4.6,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,8.0,1.0,HARD,8.0,True,12,11.0,True,,79.512,False,False,20.6,41.2,28.0,1012.5,2.7,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,9.0,1.0,HARD,9.0,True,26,11.0,False,,108.885,False,False,20.7,41.6,30.0,1012.2,4.9,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,10.0,1.0,HARD,10.0,True,671,11.0,False,,99.626,False,False,20.9,41.5,30.0,1012.4,4.1,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,11.0,1.0,HARD,11.0,True,1,11.0,True,,79.51,False,False,20.9,41.5,31.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,12.0,1.0,HARD,12.0,True,1,11.0,True,,79.355,False,False,20.9,41.7,30.0,1012.2,3.7,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,13.0,1.0,HARD,13.0,True,1,11.0,True,,79.584,False,False,21.0,41.7,30.0,1012.2,3.7,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,14.0,1.0,HARD,14.0,True,1,11.0,True,,79.661,False,False,21.2,41.7,30.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,15.0,1.0,HARD,15.0,True,1,11.0,True,,79.506,False,False,21.2,41.6,30.0,1012.5,2.0,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,16.0,1.0,HARD,16.0,True,1,11.0,True,,80.545,False,False,21.3,41.6,30.0,1012.4,2.2,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,17.0,1.0,HARD,17.0,True,1,10.0,True,,79.765,False,False,21.4,41.6,31.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,18.0,1.0,HARD,18.0,True,1,10.0,True,,79.258,False,False,21.4,42.0,29.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,19.0,1.0,HARD,19.0,True,126,6.0,False,,88.829,False,False,21.3,42.1,28.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,20.0,1.0,HARD,20.0,True,671,7.0,False,,100.06,False,False,21.3,42.2,31.0,1012.4,2.5,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,21.0,1.0,HARD,21.0,True,1,8.0,True,,80.584,False,False,21.3,42.1,27.0,1012.4,4.3,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,22.0,1.0,HARD,22.0,True,1,8.0,True,,80.11,False,False,21.2,42.2,26.0,1012.5,4.8,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,23.0,1.0,HARD,23.0,True,1,8.0,True,,79.214,False,False,20.9,41.7,28.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,24.0,1.0,HARD,24.0,True,1,8.0,True,,78.935,False,False,21.0,41.7,27.0,1012.2,5.6,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,25.0,1.0,HARD,25.0,True,1,8.0,True,,78.67,False,False,21.1,41.8,27.0,1012.4,4.5,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,26.0,1.0,HARD,26.0,True,1,8.0,True,,78.744,False,False,21.2,41.8,27.0,1012.2,3.9,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,27.0,1.0,HARD,27.0,True,1,8.0,True,,78.902,False,False,21.4,41.7,27.0,1012.4,3.7,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,28.0,1.0,HARD,28.0,True,1,8.0,True,,78.831,False,False,21.4,41.9,26.0,1012.2,4.4,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,29.0,1.0,HARD,29.0,True,1,8.0,True,,78.921,False,False,21.1,41.9,27.0,1012.2,4.4,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,30.0,1.0,HARD,30.0,True,1,8.0,True,,79.042,False,False,21.2,41.9,26.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,31.0,1.0,HARD,31.0,True,1,8.0,True,,78.948,False,False,21.2,42.0,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,32.0,1.0,HARD,32.0,True,1,8.0,True,,78.992,False,False,21.3,41.9,30.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,33.0,1.0,HARD,33.0,True,1,8.0,True,,78.725,False,False,21.3,41.9,28.0,1012.2,4.8,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,34.0,1.0,HARD,34.0,True,1,8.0,True,,78.86,False,False,21.5,41.9,28.0,1012.2,4.5,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,35.0,1.0,HARD,35.0,True,1,8.0,True,,78.793,False,False,21.6,41.8,28.0,1012.2,3.9,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,36.0,1.0,HARD,36.0,True,1,8.0,True,,79.016,False,False,21.6,41.8,27.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,37.0,1.0,HARD,37.0,True,1,8.0,True,,78.861,False,False,21.6,41.8,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,38.0,1.0,HARD,38.0,True,1,8.0,True,,78.732,False,False,21.6,41.9,27.0,1012.2,3.2,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,39.0,1.0,HARD,39.0,True,1,8.0,True,,78.75,False,False,21.7,42.0,28.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,40.0,1.0,HARD,40.0,True,1,8.0,True,,78.503,False,False,21.8,42.0,28.0,1012.2,2.4,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,41.0,1.0,HARD,41.0,True,1,7.0,True,,78.691,False,False,21.9,42.1,28.0,1012.2,3.9,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,42.0,1.0,HARD,42.0,True,1,7.0,True,,78.815,False,False,22.0,42.4,26.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,43.0,1.0,HARD,43.0,True,1,7.0,True,,78.749,False,False,22.0,42.4,28.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,44.0,1.0,HARD,44.0,True,1,7.0,True,,78.668,False,False,22.1,42.4,27.0,1012.2,2.7,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,45.0,1.0,HARD,45.0,True,1,7.0,True,,78.828,False,False,21.8,42.4,26.0,1012.0,4.4,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,46.0,1.0,HARD,46.0,True,1,7.0,True,,78.489,False,False,21.8,42.2,25.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,47.0,1.0,HARD,47.0,True,1,7.0,True,,78.796,False,False,21.9,42.0,27.0,1012.2,3.5,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,48.0,1.0,HARD,48.0,True,12,7.0,True,,79.152,False,False,21.8,42.2,26.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,49.0,1.0,HARD,49.0,True,24,8.0,False,,124.303,True,False,21.7,41.9,27.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,50.0,2.0,MEDIUM,1.0,True,4,8.0,False,,109.499,False,True,21.8,41.8,27.0,1012.2,5.0,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,51.0,2.0,MEDIUM,2.0,True,4,8.0,False,,89.565,False,False,21.7,41.8,25.0,1012.2,5.1,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,52.0,2.0,MEDIUM,3.0,True,4,8.0,False,,96.8,False,False,21.7,41.7,26.0,1012.2,4.0,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,53.0,2.0,MEDIUM,4.0,True,4,8.0,False,,113.577,False,False,21.9,41.8,27.0,1012.2,2.9,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,54.0,2.0,MEDIUM,5.0,True,41,8.0,False,,135.927,False,False,21.8,41.8,25.0,1012.2,4.1,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,55.0,2.0,MEDIUM,6.0,True,1,8.0,True,,79.561,False,False,21.8,41.7,26.0,1012.0,3.2,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,56.0,2.0,MEDIUM,7.0,True,1,8.0,True,,78.145,False,False,21.7,41.7,26.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,57.0,2.0,MEDIUM,8.0,True,1,8.0,True,,77.783,False,False,21.9,41.7,26.0,1012.0,2.0,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,58.0,2.0,MEDIUM,9.0,True,1,8.0,True,,77.359,False,False,21.9,41.9,26.0,1012.2,2.5,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,59.0,2.0,MEDIUM,10.0,True,1,8.0,True,,77.069,False,False,22.0,41.9,26.0,1012.0,3.0,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,60.0,2.0,MEDIUM,11.0,True,1,8.0,True,,76.927,False,False,22.1,41.9,25.0,1012.0,3.7,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,61.0,2.0,MEDIUM,12.0,True,1,8.0,True,,77.349,False,False,22.1,42.2,26.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,62.0,2.0,MEDIUM,13.0,True,1,8.0,True,,77.431,False,False,22.2,42.2,24.0,1012.0,4.5,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,63.0,2.0,MEDIUM,14.0,True,1,8.0,True,,76.986,False,False,22.2,42.1,27.0,1012.0,4.1,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,64.0,2.0,MEDIUM,15.0,True,1,8.0,True,,77.054,False,False,22.1,41.6,27.0,1012.0,2.7,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,65.0,2.0,MEDIUM,16.0,True,1,8.0,True,,77.257,False,False,22.2,41.9,27.0,1012.2,3.4,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,66.0,2.0,MEDIUM,17.0,True,1,8.0,True,,77.246,False,False,22.1,42.1,27.0,1012.0,2.7,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,67.0,2.0,MEDIUM,18.0,True,1,8.0,True,,77.57,False,False,22.0,41.6,27.0,1011.9,4.1,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,68.0,2.0,MEDIUM,19.0,True,1,8.0,True,,77.557,False,False,22.1,41.8,26.0,1012.0,4.0,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,69.0,2.0,MEDIUM,20.0,True,1,8.0,True,,77.289,False,False,22.1,41.8,27.0,1011.9,3.7,False,2022,9,Canadian Grand Prix
+BOT,Alfa Romeo,70.0,2.0,MEDIUM,21.0,True,1,8.0,True,,77.977,False,False,22.3,41.8,26.0,1012.0,4.4,False,2022,9,Canadian Grand Prix

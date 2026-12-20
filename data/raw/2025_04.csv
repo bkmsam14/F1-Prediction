@@ -1,0 +1,1129 @@
+Driver,Team,LapNumber,Stint,Compound,TyreLife,FreshTyre,TrackStatus,Position,IsAccurate,Deleted,LapTimeSec,PitInLap,PitOutLap,AirTemp,TrackTemp,Humidity,Pressure,WindSpeed,Rainfall,Year,Round,EventName
+PIA,McLaren,1.0,1.0,SOFT,4.0,False,1,1.0,False,,98.693,False,False,27.2,31.9,44.0,1008.0,3.6,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,2.0,1.0,SOFT,5.0,False,1,1.0,True,,97.492,False,False,27.2,31.9,44.0,1008.0,3.2,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,3.0,1.0,SOFT,6.0,False,1,1.0,True,,98.083,False,False,27.1,31.8,45.0,1008.0,2.8,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,4.0,1.0,SOFT,7.0,False,1,1.0,True,,98.133,False,False,27.1,31.9,46.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,5.0,1.0,SOFT,8.0,False,1,1.0,True,,98.043,False,False,27.0,31.6,46.0,1008.0,2.1,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,6.0,1.0,SOFT,9.0,False,1,1.0,True,,98.363,False,False,27.0,31.9,46.0,1008.0,1.2,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,7.0,1.0,SOFT,10.0,False,1,1.0,True,,98.498,False,False,27.0,32.0,46.0,1008.1,2.4,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,8.0,1.0,SOFT,11.0,False,1,1.0,True,,98.567,False,False,27.0,32.0,46.0,1008.1,2.6,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,9.0,1.0,SOFT,12.0,False,1,1.0,True,,98.8,False,False,27.0,32.0,45.0,1008.0,2.6,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,10.0,1.0,SOFT,13.0,False,1,1.0,True,,98.549,False,False,27.0,31.8,45.0,1008.1,1.9,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,11.0,1.0,SOFT,14.0,False,1,1.0,True,,98.681,False,False,27.0,31.7,46.0,1008.0,2.5,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,12.0,1.0,SOFT,15.0,False,1,1.0,True,,99.028,False,False,26.9,31.5,46.0,1008.0,1.9,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,13.0,1.0,SOFT,16.0,False,1,1.0,True,,98.763,False,False,26.9,31.9,46.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,14.0,1.0,SOFT,17.0,False,1,1.0,False,,101.297,True,False,26.9,31.9,46.0,1008.0,1.1,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,15.0,2.0,MEDIUM,1.0,True,1,3.0,False,,118.856,False,True,26.9,31.7,47.0,1008.1,2.0,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,16.0,2.0,MEDIUM,2.0,True,1,3.0,True,,98.063,False,False,26.8,31.4,47.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,17.0,2.0,MEDIUM,3.0,True,1,3.0,True,,97.733,False,False,26.8,31.2,48.0,1008.0,2.6,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,18.0,2.0,MEDIUM,4.0,True,1,1.0,True,,97.688,False,False,26.7,31.2,48.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,19.0,2.0,MEDIUM,5.0,True,1,1.0,True,,97.891,False,False,26.8,31.1,48.0,1008.1,2.1,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,20.0,2.0,MEDIUM,6.0,True,1,1.0,True,,97.504,False,False,26.7,31.1,48.0,1008.1,2.3,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,21.0,2.0,MEDIUM,7.0,True,1,1.0,True,,97.712,False,False,26.7,31.0,48.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,22.0,2.0,MEDIUM,8.0,True,1,1.0,True,,97.142,False,False,26.7,31.2,47.0,1008.2,1.1,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,23.0,2.0,MEDIUM,9.0,True,1,1.0,True,,97.933,False,False,26.7,31.2,47.0,1008.3,0.7,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,24.0,2.0,MEDIUM,10.0,True,1,1.0,True,,97.634,False,False,26.7,31.1,47.0,1008.2,2.0,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,25.0,2.0,MEDIUM,11.0,True,1,1.0,True,,97.811,False,False,26.7,31.1,46.0,1008.2,1.9,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,26.0,2.0,MEDIUM,12.0,True,1,1.0,True,,97.39,False,False,26.7,31.1,46.0,1008.1,2.1,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,27.0,2.0,MEDIUM,13.0,True,1,1.0,True,,97.579,False,False,26.7,30.8,47.0,1008.1,2.0,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,28.0,2.0,MEDIUM,14.0,True,1,1.0,True,,97.693,False,False,26.7,30.9,47.0,1008.1,2.3,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,29.0,2.0,MEDIUM,15.0,True,1,1.0,True,,97.677,False,False,26.7,31.1,46.0,1008.2,2.7,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,30.0,2.0,MEDIUM,16.0,True,1,1.0,True,,97.811,False,False,26.7,31.2,47.0,1008.3,1.1,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,31.0,2.0,MEDIUM,17.0,True,1,1.0,True,,97.556,False,False,26.8,31.3,46.0,1008.3,1.4,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,32.0,2.0,MEDIUM,18.0,True,14,1.0,False,,108.702,True,False,26.8,31.0,46.0,1008.3,1.0,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,33.0,3.0,MEDIUM,1.0,True,4,1.0,False,,166.07,False,True,26.9,30.9,45.0,1008.3,1.8,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,34.0,3.0,MEDIUM,2.0,True,4,1.0,False,,140.563,False,False,26.8,30.8,46.0,1008.3,1.9,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,35.0,3.0,MEDIUM,3.0,True,41,1.0,False,,146.233,False,False,26.7,30.6,46.0,1008.4,2.9,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,36.0,3.0,MEDIUM,4.0,True,1,1.0,True,,95.14,False,False,26.6,30.8,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,37.0,3.0,MEDIUM,5.0,True,1,1.0,True,,95.375,False,False,26.7,30.9,46.0,1008.2,1.7,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,38.0,3.0,MEDIUM,6.0,True,1,1.0,True,,95.997,False,False,26.7,30.7,45.0,1008.3,2.4,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,39.0,3.0,MEDIUM,7.0,True,1,1.0,True,,96.174,False,False,26.8,30.7,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,40.0,3.0,MEDIUM,8.0,True,1,1.0,True,,96.36,False,False,26.8,30.5,45.0,1008.4,2.5,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,41.0,3.0,MEDIUM,9.0,True,1,1.0,True,,96.326,False,False,26.8,30.6,46.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,42.0,3.0,MEDIUM,10.0,True,1,1.0,True,,96.249,False,False,26.7,30.6,46.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,43.0,3.0,MEDIUM,11.0,True,1,1.0,True,,96.118,False,False,26.8,30.6,46.0,1008.4,1.7,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,44.0,3.0,MEDIUM,12.0,True,1,1.0,True,,96.289,False,False,26.7,30.6,46.0,1008.4,2.3,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,45.0,3.0,MEDIUM,13.0,True,1,1.0,True,,96.035,False,False,26.8,30.5,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,46.0,3.0,MEDIUM,14.0,True,1,1.0,True,,95.898,False,False,26.8,30.6,45.0,1008.4,2.3,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,47.0,3.0,MEDIUM,15.0,True,1,1.0,True,,96.09,False,False,26.8,30.5,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,48.0,3.0,MEDIUM,16.0,True,1,1.0,True,,96.357,False,False,26.8,30.5,45.0,1008.3,1.6,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,49.0,3.0,MEDIUM,17.0,True,1,1.0,True,,96.815,False,False,26.8,30.4,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,50.0,3.0,MEDIUM,18.0,True,1,1.0,True,,96.263,False,False,26.8,30.5,45.0,1008.4,1.5,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,51.0,3.0,MEDIUM,19.0,True,1,1.0,True,,96.105,False,False,26.9,30.4,45.0,1008.4,1.5,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,52.0,3.0,MEDIUM,20.0,True,1,1.0,True,,95.961,False,False,26.9,30.4,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,53.0,3.0,MEDIUM,21.0,True,1,1.0,True,,96.333,False,False,26.9,30.2,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,54.0,3.0,MEDIUM,22.0,True,1,1.0,True,,96.229,False,False,26.9,30.4,44.0,1008.4,1.5,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,55.0,3.0,MEDIUM,23.0,True,1,1.0,True,,96.259,False,False,26.9,30.3,44.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,56.0,3.0,MEDIUM,24.0,True,1,1.0,True,,96.243,False,False,26.9,30.3,43.0,1008.4,1.2,False,2025,4,Bahrain Grand Prix
+PIA,McLaren,57.0,3.0,MEDIUM,25.0,True,1,1.0,True,,96.588,False,False,26.9,30.4,43.0,1008.4,1.4,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,1.0,1.0,SOFT,4.0,False,1,2.0,False,,99.582,False,False,27.2,31.9,44.0,1008.0,3.6,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,2.0,1.0,SOFT,5.0,False,1,2.0,True,,97.817,False,False,27.2,31.9,44.0,1008.0,3.2,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,3.0,1.0,SOFT,6.0,False,1,2.0,True,,98.286,False,False,27.1,31.8,45.0,1008.0,2.8,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,4.0,1.0,SOFT,7.0,False,1,2.0,True,,98.378,False,False,27.1,31.9,46.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,5.0,1.0,SOFT,8.0,False,1,2.0,True,,98.604,False,False,27.0,31.6,46.0,1008.0,2.1,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,6.0,1.0,SOFT,9.0,False,1,2.0,True,,98.467,False,False,27.0,31.9,46.0,1008.0,1.2,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,7.0,1.0,SOFT,10.0,False,1,2.0,True,,98.686,False,False,27.0,32.0,46.0,1008.1,2.4,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,8.0,1.0,SOFT,11.0,False,1,2.0,True,,99.007,False,False,27.0,32.0,46.0,1008.1,2.6,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,9.0,1.0,SOFT,12.0,False,1,2.0,True,,98.9,False,False,27.0,32.0,45.0,1008.0,2.6,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,10.0,1.0,SOFT,13.0,False,1,2.0,True,,98.889,False,False,27.0,31.8,45.0,1008.1,1.9,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,11.0,1.0,SOFT,14.0,False,1,2.0,True,,99.152,False,False,27.0,31.7,46.0,1008.0,2.5,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,12.0,1.0,SOFT,15.0,False,1,2.0,True,,99.098,False,False,26.9,31.5,46.0,1008.0,1.9,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,13.0,1.0,SOFT,16.0,False,1,3.0,False,,101.867,True,False,26.9,31.9,46.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,14.0,2.0,MEDIUM,1.0,True,1,6.0,False,,117.315,False,True,26.9,31.9,46.0,1008.0,1.1,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,15.0,2.0,MEDIUM,2.0,True,1,4.0,True,,97.828,False,False,26.9,31.7,47.0,1008.1,2.0,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,16.0,2.0,MEDIUM,3.0,True,1,4.0,True,,98.067,False,False,26.8,31.4,47.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,17.0,2.0,MEDIUM,4.0,True,1,4.0,True,,98.193,False,False,26.8,31.1,48.0,1008.1,2.6,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,18.0,2.0,MEDIUM,5.0,True,1,2.0,True,,98.383,False,False,26.7,31.2,48.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,19.0,2.0,MEDIUM,6.0,True,1,2.0,True,,98.162,False,False,26.8,31.1,48.0,1008.1,2.1,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,20.0,2.0,MEDIUM,7.0,True,1,2.0,True,,98.148,False,False,26.7,31.1,48.0,1008.1,2.3,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,21.0,2.0,MEDIUM,8.0,True,1,2.0,True,,97.841,False,False,26.7,31.0,48.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,22.0,2.0,MEDIUM,9.0,True,1,2.0,True,,97.806,False,False,26.7,31.2,47.0,1008.2,1.1,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,23.0,2.0,MEDIUM,10.0,True,1,2.0,True,,98.018,False,False,26.7,31.2,47.0,1008.3,0.7,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,24.0,2.0,MEDIUM,11.0,True,1,2.0,True,,97.784,False,False,26.7,31.1,47.0,1008.2,2.0,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,25.0,2.0,MEDIUM,12.0,True,1,2.0,True,,98.076,False,False,26.7,31.1,46.0,1008.2,2.4,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,26.0,2.0,MEDIUM,13.0,True,1,2.0,True,,98.045,False,False,26.7,31.1,46.0,1008.1,2.1,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,27.0,2.0,MEDIUM,14.0,True,1,2.0,True,,97.929,False,False,26.7,30.8,47.0,1008.1,2.0,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,28.0,2.0,MEDIUM,15.0,True,1,2.0,True,,97.996,False,False,26.7,30.9,47.0,1008.1,2.3,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,29.0,2.0,MEDIUM,16.0,True,1,2.0,True,,97.777,False,False,26.7,31.1,46.0,1008.2,2.7,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,30.0,2.0,MEDIUM,17.0,True,1,2.0,True,,97.653,False,False,26.7,31.2,47.0,1008.3,1.1,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,31.0,2.0,MEDIUM,18.0,True,1,2.0,True,,98.084,False,False,26.8,31.3,46.0,1008.3,1.4,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,32.0,2.0,MEDIUM,19.0,True,14,2.0,False,,111.016,True,False,26.8,31.0,46.0,1008.3,1.0,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,33.0,3.0,SOFT,4.0,False,4,2.0,False,,157.804,False,True,26.9,30.9,45.0,1008.3,1.8,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,34.0,3.0,SOFT,5.0,False,4,2.0,False,,140.52,False,False,26.8,30.8,46.0,1008.3,1.9,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,35.0,3.0,SOFT,6.0,False,41,2.0,False,,145.529,False,False,26.7,30.6,46.0,1008.4,2.9,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,36.0,3.0,SOFT,7.0,False,1,2.0,True,,95.518,False,False,26.6,30.8,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,37.0,3.0,SOFT,8.0,False,1,2.0,True,,95.842,False,False,26.7,30.9,46.0,1008.2,1.7,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,38.0,3.0,SOFT,9.0,False,1,2.0,False,,96.207,False,False,26.7,30.7,45.0,1008.3,2.4,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,39.0,3.0,SOFT,10.0,False,1,2.0,False,,96.398,False,False,26.8,30.7,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,40.0,3.0,SOFT,11.0,False,1,2.0,False,,96.471,False,False,26.8,30.5,45.0,1008.4,2.5,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,41.0,3.0,SOFT,12.0,False,1,2.0,False,,96.391,False,False,26.8,30.6,46.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,42.0,3.0,SOFT,13.0,False,1,2.0,False,,96.28,False,False,26.7,30.6,46.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,43.0,3.0,SOFT,14.0,False,1,2.0,False,,96.665,False,False,26.8,30.6,46.0,1008.4,1.7,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,44.0,3.0,SOFT,15.0,False,1,2.0,False,,96.885,False,False,26.7,30.6,46.0,1008.4,2.3,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,45.0,3.0,SOFT,16.0,False,1,2.0,False,,96.746,False,False,26.8,30.5,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,46.0,3.0,SOFT,17.0,False,1,2.0,False,,96.456,False,False,26.8,30.6,45.0,1008.4,2.3,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,47.0,3.0,SOFT,18.0,False,1,2.0,False,,96.708,False,False,26.8,30.5,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,48.0,3.0,SOFT,19.0,False,1,2.0,False,,96.746,False,False,26.8,30.7,45.0,1008.4,1.7,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,49.0,3.0,SOFT,20.0,False,1,2.0,False,,97.315,False,False,26.8,30.4,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,50.0,3.0,SOFT,21.0,False,1,2.0,False,,96.973,False,False,26.8,30.5,45.0,1008.4,1.5,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,51.0,3.0,SOFT,22.0,False,1,2.0,False,,97.377,False,False,26.9,30.4,45.0,1008.4,1.5,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,52.0,3.0,SOFT,23.0,False,1,2.0,False,,97.281,False,False,26.9,30.4,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,53.0,3.0,SOFT,24.0,False,1,2.0,False,,97.412,False,False,26.9,30.2,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,54.0,3.0,SOFT,25.0,False,1,2.0,False,,97.369,False,False,26.9,30.4,44.0,1008.4,1.5,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,55.0,3.0,SOFT,26.0,False,1,2.0,False,,97.387,False,False,26.9,30.3,44.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,56.0,3.0,SOFT,27.0,False,1,2.0,False,,97.844,False,False,26.9,30.3,43.0,1008.4,1.2,False,2025,4,Bahrain Grand Prix
+RUS,Mercedes,57.0,3.0,SOFT,28.0,False,1,2.0,False,,97.956,False,False,26.9,30.4,43.0,1008.4,1.4,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,1.0,1.0,SOFT,4.0,False,1,3.0,False,,100.424,False,False,27.2,31.9,44.0,1008.0,3.6,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,2.0,1.0,SOFT,5.0,False,1,3.0,True,,97.91,False,False,27.1,31.9,45.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,3.0,1.0,SOFT,6.0,False,1,3.0,True,,98.417,False,False,27.1,31.8,45.0,1008.0,2.8,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,4.0,1.0,SOFT,7.0,False,1,3.0,True,,98.235,False,False,27.1,31.9,46.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,5.0,1.0,SOFT,8.0,False,1,3.0,True,,98.604,False,False,27.0,31.6,46.0,1008.0,2.1,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,6.0,1.0,SOFT,9.0,False,1,3.0,True,,98.57,False,False,27.0,31.9,46.0,1008.0,1.2,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,7.0,1.0,SOFT,10.0,False,1,3.0,True,,98.468,False,False,27.0,32.0,46.0,1008.1,2.4,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,8.0,1.0,SOFT,11.0,False,1,3.0,True,,98.97,False,False,27.0,32.0,46.0,1008.1,2.6,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,9.0,1.0,SOFT,12.0,False,1,3.0,True,,99.104,False,False,27.0,32.0,45.0,1008.0,2.6,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,10.0,1.0,SOFT,13.0,False,1,4.0,False,,101.534,True,False,27.0,31.8,45.0,1008.1,1.9,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,11.0,2.0,MEDIUM,1.0,True,1,14.0,False,,122.851,False,True,27.0,31.7,46.0,1008.0,2.5,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,12.0,2.0,MEDIUM,2.0,True,1,11.0,True,,97.867,False,False,26.9,31.5,46.0,1008.0,1.9,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,13.0,2.0,MEDIUM,3.0,True,1,10.0,True,,97.453,False,False,26.9,31.9,46.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,14.0,2.0,MEDIUM,4.0,True,1,9.0,True,,98.773,False,False,26.9,31.7,46.0,1008.1,1.8,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,15.0,2.0,MEDIUM,5.0,True,1,6.0,True,,97.747,False,False,26.9,31.7,47.0,1008.1,2.0,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,16.0,2.0,MEDIUM,6.0,True,1,5.0,True,,98.394,False,False,26.8,31.4,47.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,17.0,2.0,MEDIUM,7.0,True,1,5.0,True,,97.567,False,False,26.8,31.1,48.0,1008.1,2.6,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,18.0,2.0,MEDIUM,8.0,True,1,3.0,True,,97.67,False,False,26.7,31.2,48.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,19.0,2.0,MEDIUM,9.0,True,1,3.0,True,,97.655,False,False,26.8,31.1,48.0,1008.1,2.1,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,20.0,2.0,MEDIUM,10.0,True,1,3.0,True,,97.926,False,False,26.7,31.1,48.0,1008.1,2.3,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,21.0,2.0,MEDIUM,11.0,True,1,3.0,True,,97.983,False,False,26.7,31.0,48.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,22.0,2.0,MEDIUM,12.0,True,1,3.0,True,,97.787,False,False,26.7,31.2,47.0,1008.2,1.1,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,23.0,2.0,MEDIUM,13.0,True,1,3.0,True,,98.134,False,False,26.7,31.2,47.0,1008.3,0.7,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,24.0,2.0,MEDIUM,14.0,True,1,3.0,True,,97.983,False,False,26.7,31.1,47.0,1008.2,2.0,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,25.0,2.0,MEDIUM,15.0,True,1,4.0,True,,99.29,False,False,26.7,31.1,46.0,1008.2,2.4,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,26.0,2.0,MEDIUM,16.0,True,1,4.0,True,,98.215,False,False,26.7,31.1,46.0,1008.1,2.1,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,27.0,2.0,MEDIUM,17.0,True,1,4.0,True,,97.97,False,False,26.7,30.8,47.0,1008.1,2.0,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,28.0,2.0,MEDIUM,18.0,True,1,4.0,True,,97.949,False,False,26.7,31.0,47.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,29.0,2.0,MEDIUM,19.0,True,1,4.0,True,,98.13,False,False,26.7,31.1,46.0,1008.2,2.7,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,30.0,2.0,MEDIUM,20.0,True,1,4.0,True,,97.736,False,False,26.7,31.2,47.0,1008.3,1.1,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,31.0,2.0,MEDIUM,21.0,True,1,4.0,True,,97.927,False,False,26.8,31.3,46.0,1008.3,1.4,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,32.0,2.0,MEDIUM,22.0,True,14,4.0,False,,111.704,True,False,26.8,31.0,46.0,1008.3,1.0,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,33.0,3.0,MEDIUM,1.0,True,4,4.0,False,,156.604,False,True,26.9,30.9,45.0,1008.3,1.8,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,34.0,3.0,MEDIUM,2.0,True,4,4.0,False,,139.679,False,False,26.8,30.8,46.0,1008.3,1.6,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,35.0,3.0,MEDIUM,3.0,True,41,4.0,False,,144.498,False,False,26.7,30.6,46.0,1008.4,2.9,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,36.0,3.0,MEDIUM,4.0,True,1,4.0,True,,96.505,False,False,26.6,30.8,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,37.0,3.0,MEDIUM,5.0,True,1,5.0,True,,97.967,False,False,26.7,30.9,46.0,1008.2,1.7,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,38.0,3.0,MEDIUM,6.0,True,1,4.0,True,,95.728,False,False,26.8,30.8,46.0,1008.3,1.3,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,39.0,3.0,MEDIUM,7.0,True,1,4.0,True,,96.259,False,False,26.8,30.7,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,40.0,3.0,MEDIUM,8.0,True,1,4.0,True,,96.121,False,False,26.8,30.5,45.0,1008.4,2.5,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,41.0,3.0,MEDIUM,9.0,True,1,4.0,True,,96.259,False,False,26.8,30.6,46.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,42.0,3.0,MEDIUM,10.0,True,1,4.0,True,,96.143,False,False,26.7,30.6,46.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,43.0,3.0,MEDIUM,11.0,True,1,4.0,True,,96.042,False,False,26.7,30.6,46.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,44.0,3.0,MEDIUM,12.0,True,1,4.0,True,,96.452,False,False,26.7,30.6,46.0,1008.4,2.3,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,45.0,3.0,MEDIUM,13.0,True,1,4.0,True,,96.594,False,False,26.8,30.5,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,46.0,3.0,MEDIUM,14.0,True,1,4.0,True,,97.651,False,False,26.8,30.6,45.0,1008.4,2.3,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,47.0,3.0,MEDIUM,15.0,True,1,4.0,True,,96.315,False,False,26.8,30.5,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,48.0,3.0,MEDIUM,16.0,True,1,4.0,True,,96.579,False,False,26.8,30.7,45.0,1008.4,1.7,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,49.0,3.0,MEDIUM,17.0,True,1,4.0,True,,97.861,False,False,26.8,30.4,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,50.0,3.0,MEDIUM,18.0,True,1,4.0,True,,97.036,False,False,26.8,30.5,45.0,1008.4,1.5,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,51.0,3.0,MEDIUM,19.0,True,1,4.0,True,,97.083,False,False,26.9,30.4,45.0,1008.4,1.5,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,52.0,3.0,MEDIUM,20.0,True,1,3.0,True,,96.325,False,False,26.9,30.4,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,53.0,3.0,MEDIUM,21.0,True,1,3.0,True,,96.737,False,False,26.9,30.2,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,54.0,3.0,MEDIUM,22.0,True,1,3.0,True,,97.127,False,False,26.9,30.4,44.0,1008.4,1.5,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,55.0,3.0,MEDIUM,23.0,True,1,3.0,True,,97.34,False,False,26.9,30.3,44.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,56.0,3.0,MEDIUM,24.0,True,1,3.0,True,,97.727,False,False,26.9,30.3,43.0,1008.4,1.2,False,2025,4,Bahrain Grand Prix
+NOR,McLaren,57.0,3.0,MEDIUM,25.0,True,1,3.0,True,,98.129,False,False,26.9,30.4,43.0,1008.4,1.4,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,1.0,1.0,MEDIUM,1.0,True,1,4.0,False,,101.332,False,False,27.2,31.9,44.0,1008.0,3.6,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,2.0,1.0,MEDIUM,2.0,True,1,4.0,True,,98.048,False,False,27.1,31.9,45.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,3.0,1.0,MEDIUM,3.0,True,1,4.0,True,,98.463,False,False,27.1,31.8,45.0,1008.0,2.8,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,4.0,1.0,MEDIUM,4.0,True,1,4.0,True,,98.273,False,False,27.1,31.9,46.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,5.0,1.0,MEDIUM,5.0,True,1,4.0,True,,98.427,False,False,27.0,31.6,46.0,1008.0,2.1,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,6.0,1.0,MEDIUM,6.0,True,1,4.0,True,,98.784,False,False,27.0,31.9,46.0,1008.0,1.2,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,7.0,1.0,MEDIUM,7.0,True,1,4.0,True,,98.68,False,False,27.0,32.0,46.0,1008.1,2.4,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,8.0,1.0,MEDIUM,8.0,True,1,4.0,True,,99.133,False,False,27.0,32.0,46.0,1008.1,2.6,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,9.0,1.0,MEDIUM,9.0,True,1,4.0,True,,99.164,False,False,27.0,32.0,45.0,1008.0,2.6,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,10.0,1.0,MEDIUM,10.0,True,1,3.0,True,,98.881,False,False,27.0,31.8,45.0,1008.1,1.9,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,11.0,1.0,MEDIUM,11.0,True,1,3.0,True,,99.185,False,False,27.0,31.7,46.0,1008.0,2.5,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,12.0,1.0,MEDIUM,12.0,True,1,3.0,True,,98.973,False,False,26.9,31.5,46.0,1008.0,1.9,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,13.0,1.0,MEDIUM,13.0,True,1,2.0,True,,98.721,False,False,26.9,31.9,46.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,14.0,1.0,MEDIUM,14.0,True,1,2.0,True,,98.87,False,False,26.9,31.9,46.0,1008.0,1.1,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,15.0,1.0,MEDIUM,15.0,True,1,1.0,True,,98.856,False,False,26.9,31.7,47.0,1008.1,2.0,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,16.0,1.0,MEDIUM,16.0,True,1,1.0,True,,99.061,False,False,26.8,31.4,47.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,17.0,1.0,MEDIUM,17.0,True,1,1.0,False,,101.56,True,False,26.8,31.2,48.0,1008.0,2.6,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,18.0,2.0,MEDIUM,1.0,True,1,4.0,False,,117.817,False,True,26.7,31.2,48.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,19.0,2.0,MEDIUM,2.0,True,1,4.0,True,,96.876,False,False,26.8,31.1,48.0,1008.1,2.1,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,20.0,2.0,MEDIUM,3.0,True,1,4.0,True,,97.206,False,False,26.7,31.1,48.0,1008.1,2.3,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,21.0,2.0,MEDIUM,4.0,True,1,4.0,True,,97.393,False,False,26.7,31.0,48.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,22.0,2.0,MEDIUM,5.0,True,1,4.0,True,,97.363,False,False,26.7,31.2,47.0,1008.2,1.1,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,23.0,2.0,MEDIUM,6.0,True,1,4.0,True,,97.666,False,False,26.7,31.2,47.0,1008.3,0.7,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,24.0,2.0,MEDIUM,7.0,True,1,4.0,True,,98.013,False,False,26.7,31.1,47.0,1008.2,2.0,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,25.0,2.0,MEDIUM,8.0,True,1,3.0,True,,97.452,False,False,26.7,31.1,46.0,1008.2,2.4,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,26.0,2.0,MEDIUM,9.0,True,1,3.0,True,,97.476,False,False,26.7,31.1,46.0,1008.1,2.1,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,27.0,2.0,MEDIUM,10.0,True,1,3.0,True,,97.947,False,False,26.7,30.8,47.0,1008.1,2.0,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,28.0,2.0,MEDIUM,11.0,True,1,3.0,True,,98.105,False,False,26.7,30.9,47.0,1008.1,2.3,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,29.0,2.0,MEDIUM,12.0,True,1,3.0,True,,97.781,False,False,26.7,31.1,46.0,1008.2,2.7,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,30.0,2.0,MEDIUM,13.0,True,1,3.0,True,,97.619,False,False,26.7,31.2,47.0,1008.3,1.1,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,31.0,2.0,MEDIUM,14.0,True,1,3.0,True,,98.048,False,False,26.8,31.3,46.0,1008.3,1.4,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,32.0,2.0,MEDIUM,15.0,True,14,3.0,False,,111.116,True,False,26.8,31.0,46.0,1008.3,1.0,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,33.0,3.0,HARD,1.0,True,4,3.0,False,,158.07,False,True,26.9,30.9,45.0,1008.3,1.8,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,34.0,3.0,HARD,2.0,True,4,3.0,False,,139.711,False,False,26.8,30.8,46.0,1008.3,1.6,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,35.0,3.0,HARD,3.0,True,41,3.0,False,,145.578,False,False,26.7,30.6,46.0,1008.4,2.9,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,36.0,3.0,HARD,4.0,True,1,3.0,True,,96.132,False,False,26.6,30.8,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,37.0,3.0,HARD,5.0,True,1,3.0,True,,96.324,False,False,26.7,30.9,46.0,1008.2,1.7,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,38.0,3.0,HARD,6.0,True,1,3.0,True,,96.142,False,False,26.7,30.7,45.0,1008.3,2.4,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,39.0,3.0,HARD,7.0,True,1,3.0,True,,96.198,False,False,26.8,30.7,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,40.0,3.0,HARD,8.0,True,1,3.0,True,,96.28,False,False,26.8,30.5,45.0,1008.4,2.5,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,41.0,3.0,HARD,9.0,True,1,3.0,True,,96.493,False,False,26.8,30.6,46.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,42.0,3.0,HARD,10.0,True,1,3.0,True,,96.304,False,False,26.7,30.6,46.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,43.0,3.0,HARD,11.0,True,1,3.0,True,,96.506,False,False,26.8,30.6,46.0,1008.4,1.7,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,44.0,3.0,HARD,12.0,True,1,3.0,True,,96.547,False,False,26.7,30.6,46.0,1008.4,2.3,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,45.0,3.0,HARD,13.0,True,1,3.0,True,,96.7,False,False,26.8,30.5,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,46.0,3.0,HARD,14.0,True,1,3.0,True,,96.894,False,False,26.8,30.6,45.0,1008.4,2.3,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,47.0,3.0,HARD,15.0,True,1,3.0,True,,96.774,False,False,26.8,30.5,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,48.0,3.0,HARD,16.0,True,1,3.0,True,,96.954,False,False,26.8,30.7,45.0,1008.4,1.7,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,49.0,3.0,HARD,17.0,True,1,3.0,True,,97.658,False,False,26.8,30.4,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,50.0,3.0,HARD,18.0,True,1,3.0,True,,96.956,False,False,26.8,30.5,45.0,1008.4,1.5,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,51.0,3.0,HARD,19.0,True,1,3.0,True,,97.279,False,False,26.9,30.4,45.0,1008.4,1.5,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,52.0,3.0,HARD,20.0,True,1,4.0,True,,98.423,False,False,26.9,30.4,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,53.0,3.0,HARD,21.0,True,1,4.0,True,,97.583,False,False,26.9,30.2,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,54.0,3.0,HARD,22.0,True,1,4.0,True,,97.794,False,False,26.9,30.4,44.0,1008.4,1.5,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,55.0,3.0,HARD,23.0,True,1,4.0,True,,97.586,False,False,26.9,30.3,44.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,56.0,3.0,HARD,24.0,True,1,4.0,True,,97.666,False,False,26.9,30.3,43.0,1008.5,1.8,False,2025,4,Bahrain Grand Prix
+LEC,Ferrari,57.0,3.0,HARD,25.0,True,1,4.0,True,,98.273,False,False,26.9,30.4,43.0,1008.4,1.4,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,1.0,1.0,MEDIUM,1.0,True,1,9.0,False,,104.568,False,False,27.2,31.9,44.0,1008.0,3.6,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,2.0,1.0,MEDIUM,2.0,True,1,9.0,True,,98.566,False,False,27.1,31.9,45.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,3.0,1.0,MEDIUM,3.0,True,1,9.0,True,,98.419,False,False,27.1,31.8,45.0,1008.0,2.8,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,4.0,1.0,MEDIUM,4.0,True,1,9.0,True,,98.654,False,False,27.1,31.9,46.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,5.0,1.0,MEDIUM,5.0,True,1,9.0,True,,99.465,False,False,27.0,31.8,46.0,1008.0,1.9,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,6.0,1.0,MEDIUM,6.0,True,1,9.0,True,,99.104,False,False,27.0,31.9,46.0,1008.0,1.2,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,7.0,1.0,MEDIUM,7.0,True,1,9.0,True,,99.279,False,False,27.0,32.0,46.0,1008.1,2.4,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,8.0,1.0,MEDIUM,8.0,True,1,9.0,True,,99.743,False,False,27.0,32.0,46.0,1008.1,2.6,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,9.0,1.0,MEDIUM,9.0,True,1,8.0,True,,100.945,False,False,27.0,32.0,45.0,1008.0,2.6,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,10.0,1.0,MEDIUM,10.0,True,1,8.0,True,,99.297,False,False,27.0,31.8,45.0,1008.1,1.9,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,11.0,1.0,MEDIUM,11.0,True,1,5.0,True,,99.146,False,False,27.0,31.7,46.0,1008.0,2.5,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,12.0,1.0,MEDIUM,12.0,True,1,5.0,True,,98.885,False,False,26.9,31.5,46.0,1008.0,1.9,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,13.0,1.0,MEDIUM,13.0,True,1,4.0,True,,98.903,False,False,26.9,31.9,46.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,14.0,1.0,MEDIUM,14.0,True,1,3.0,True,,99.127,False,False,26.9,31.9,46.0,1008.0,1.1,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,15.0,1.0,MEDIUM,15.0,True,1,2.0,True,,99.276,False,False,26.9,31.7,47.0,1008.1,2.0,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,16.0,1.0,MEDIUM,16.0,True,1,2.0,True,,99.486,False,False,26.8,31.4,47.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,17.0,1.0,MEDIUM,17.0,True,1,2.0,False,,101.684,True,False,26.8,31.2,48.0,1008.0,2.6,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,18.0,2.0,MEDIUM,1.0,True,1,11.0,False,,117.887,False,True,26.7,31.2,48.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,19.0,2.0,MEDIUM,2.0,True,1,10.0,True,,96.798,False,False,26.8,31.1,48.0,1008.1,2.1,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,20.0,2.0,MEDIUM,3.0,True,1,10.0,True,,97.326,False,False,26.7,31.1,47.0,1008.2,2.3,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,21.0,2.0,MEDIUM,4.0,True,1,10.0,True,,98.43,False,False,26.7,31.0,48.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,22.0,2.0,MEDIUM,5.0,True,1,8.0,True,,98.01,False,False,26.7,31.2,47.0,1008.2,1.1,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,23.0,2.0,MEDIUM,6.0,True,1,8.0,True,,97.924,False,False,26.8,31.2,47.0,1008.3,1.7,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,24.0,2.0,MEDIUM,7.0,True,1,8.0,True,,98.526,False,False,26.7,31.1,47.0,1008.2,2.0,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,25.0,2.0,MEDIUM,8.0,True,1,7.0,True,,97.663,False,False,26.7,31.1,46.0,1008.2,2.4,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,26.0,2.0,MEDIUM,9.0,True,1,6.0,True,,97.385,False,False,26.7,31.1,46.0,1008.1,2.1,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,27.0,2.0,MEDIUM,10.0,True,1,6.0,True,,97.695,False,False,26.7,30.8,47.0,1008.1,2.0,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,28.0,2.0,MEDIUM,11.0,True,1,5.0,True,,97.674,False,False,26.7,31.0,47.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,29.0,2.0,MEDIUM,12.0,True,1,5.0,True,,97.288,False,False,26.7,31.1,46.0,1008.2,2.7,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,30.0,2.0,MEDIUM,13.0,True,1,5.0,True,,97.517,False,False,26.7,31.2,47.0,1008.3,1.1,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,31.0,2.0,MEDIUM,14.0,True,1,5.0,True,,97.598,False,False,26.8,31.4,46.0,1008.3,1.9,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,32.0,2.0,MEDIUM,15.0,True,14,5.0,False,,115.663,True,False,26.8,31.0,46.0,1008.3,1.0,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,33.0,3.0,HARD,1.0,True,4,5.0,False,,152.194,False,True,26.9,30.9,45.0,1008.3,1.8,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,34.0,3.0,HARD,2.0,True,4,5.0,False,,132.851,False,False,26.8,30.8,46.0,1008.3,1.6,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,35.0,3.0,HARD,3.0,True,41,5.0,False,,143.064,False,False,26.7,30.6,46.0,1008.4,2.9,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,36.0,3.0,HARD,4.0,True,1,5.0,True,,97.514,False,False,26.6,30.8,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,37.0,3.0,HARD,5.0,True,1,4.0,True,,96.235,False,False,26.7,30.9,46.0,1008.2,1.7,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,38.0,3.0,HARD,6.0,True,1,5.0,True,,97.198,False,False,26.7,30.7,45.0,1008.3,2.4,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,39.0,3.0,HARD,7.0,True,1,5.0,True,,96.32,False,False,26.8,30.7,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,40.0,3.0,HARD,8.0,True,1,5.0,True,,96.659,False,False,26.8,30.5,45.0,1008.4,2.5,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,41.0,3.0,HARD,9.0,True,1,5.0,True,,96.848,False,False,26.8,30.6,46.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,42.0,3.0,HARD,10.0,True,1,5.0,True,,97.115,False,False,26.7,30.6,46.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,43.0,3.0,HARD,11.0,True,1,5.0,True,,96.756,False,False,26.7,30.6,46.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,44.0,3.0,HARD,12.0,True,1,5.0,True,,97.001,False,False,26.7,30.6,46.0,1008.4,2.3,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,45.0,3.0,HARD,13.0,True,1,5.0,True,,97.034,False,False,26.8,30.5,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,46.0,3.0,HARD,14.0,True,1,5.0,True,,97.025,False,False,26.8,30.6,45.0,1008.4,2.3,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,47.0,3.0,HARD,15.0,True,1,5.0,True,,96.882,False,False,26.8,30.5,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,48.0,3.0,HARD,16.0,True,1,5.0,True,,97.017,False,False,26.8,30.7,45.0,1008.4,1.7,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,49.0,3.0,HARD,17.0,True,1,5.0,True,,97.633,False,False,26.8,30.4,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,50.0,3.0,HARD,18.0,True,1,5.0,True,,97.576,False,False,26.8,30.5,45.0,1008.4,1.5,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,51.0,3.0,HARD,19.0,True,1,5.0,True,,98.112,False,False,26.9,30.4,44.0,1008.4,2.2,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,52.0,3.0,HARD,20.0,True,1,5.0,True,,97.747,False,False,26.9,30.4,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,53.0,3.0,HARD,21.0,True,1,5.0,True,,98.162,False,False,26.9,30.2,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,54.0,3.0,HARD,22.0,True,1,5.0,True,,98.028,False,False,26.9,30.4,44.0,1008.4,1.5,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,55.0,3.0,HARD,23.0,True,1,5.0,True,,98.026,False,False,26.9,30.3,44.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,56.0,3.0,HARD,24.0,True,1,5.0,True,,98.062,False,False,26.9,30.3,43.0,1008.5,1.8,False,2025,4,Bahrain Grand Prix
+HAM,Ferrari,57.0,3.0,HARD,25.0,True,1,5.0,True,,98.438,False,False,26.9,30.4,43.0,1008.4,1.4,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,1.0,1.0,SOFT,4.0,False,1,8.0,False,,103.877,False,False,27.2,31.9,44.0,1008.0,3.6,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,2.0,1.0,SOFT,5.0,False,1,8.0,True,,98.403,False,False,27.1,31.9,45.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,3.0,1.0,SOFT,6.0,False,1,8.0,True,,98.475,False,False,27.1,31.8,45.0,1008.0,2.8,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,4.0,1.0,SOFT,7.0,False,1,8.0,True,,98.549,False,False,27.1,31.9,46.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,5.0,1.0,SOFT,8.0,False,1,7.0,True,,98.76,False,False,27.0,31.6,46.0,1008.0,2.1,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,6.0,1.0,SOFT,9.0,False,1,7.0,True,,98.593,False,False,27.0,31.9,46.0,1008.0,1.2,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,7.0,1.0,SOFT,10.0,False,1,7.0,True,,98.929,False,False,27.0,32.0,46.0,1008.1,2.4,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,8.0,1.0,SOFT,11.0,False,1,7.0,True,,99.385,False,False,27.0,32.0,46.0,1008.1,2.6,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,9.0,1.0,SOFT,12.0,False,1,7.0,True,,99.67,False,False,27.0,32.0,45.0,1008.0,2.6,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,10.0,1.0,SOFT,13.0,False,1,7.0,False,,103.293,True,False,27.0,31.8,45.0,1008.1,1.9,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,11.0,2.0,HARD,1.0,True,1,17.0,False,,119.918,False,True,27.0,31.7,46.0,1008.0,2.5,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,12.0,2.0,HARD,2.0,True,1,16.0,True,,97.204,False,False,26.9,31.5,46.0,1008.0,1.9,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,13.0,2.0,HARD,3.0,True,1,13.0,True,,98.327,False,False,26.9,31.9,46.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,14.0,2.0,HARD,4.0,True,1,12.0,True,,98.087,False,False,26.9,31.7,46.0,1008.1,1.8,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,15.0,2.0,HARD,5.0,True,1,10.0,True,,98.287,False,False,26.9,31.7,47.0,1008.1,2.0,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,16.0,2.0,HARD,6.0,True,1,9.0,True,,99.303,False,False,26.8,31.4,47.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,17.0,2.0,HARD,7.0,True,1,8.0,True,,98.408,False,False,26.8,31.1,48.0,1008.1,2.6,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,18.0,2.0,HARD,8.0,True,1,7.0,True,,98.553,False,False,26.7,31.2,48.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,19.0,2.0,HARD,9.0,True,1,7.0,True,,98.515,False,False,26.8,31.1,48.0,1008.1,2.1,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,20.0,2.0,HARD,10.0,True,1,8.0,True,,100.427,False,False,26.7,31.1,47.0,1008.2,2.3,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,21.0,2.0,HARD,11.0,True,1,8.0,True,,98.948,False,False,26.7,31.0,48.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,22.0,2.0,HARD,12.0,True,1,9.0,True,,100.076,False,False,26.7,31.2,47.0,1008.2,1.1,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,23.0,2.0,HARD,13.0,True,1,9.0,True,,98.433,False,False,26.8,31.2,47.0,1008.3,1.7,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,24.0,2.0,HARD,14.0,True,1,9.0,True,,98.871,False,False,26.7,31.1,47.0,1008.2,2.0,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,25.0,2.0,HARD,15.0,True,1,9.0,True,,99.492,False,False,26.7,31.1,46.0,1008.2,2.4,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,26.0,2.0,HARD,16.0,True,1,11.0,False,,102.488,True,False,26.7,31.1,46.0,1008.2,2.2,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,27.0,3.0,MEDIUM,1.0,True,1,19.0,False,,120.045,False,True,26.7,30.8,47.0,1008.1,2.0,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,28.0,3.0,MEDIUM,2.0,True,1,17.0,True,,97.09,False,False,26.7,31.0,47.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,29.0,3.0,MEDIUM,3.0,True,1,14.0,True,,96.167,False,False,26.7,31.0,47.0,1008.2,1.8,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,30.0,3.0,MEDIUM,4.0,True,1,14.0,True,,96.694,False,False,26.7,31.2,47.0,1008.3,1.1,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,31.0,3.0,MEDIUM,5.0,True,1,14.0,True,,98.04,False,False,26.8,31.4,46.0,1008.3,1.9,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,32.0,3.0,MEDIUM,6.0,True,14,13.0,False,,124.237,False,False,26.8,30.9,46.0,1008.2,2.0,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,33.0,3.0,MEDIUM,7.0,True,4,8.0,False,,132.451,False,False,26.9,30.8,46.0,1008.3,2.5,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,34.0,3.0,MEDIUM,8.0,True,4,8.0,False,,120.369,False,False,26.8,30.8,46.0,1008.3,1.6,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,35.0,3.0,MEDIUM,9.0,True,41,8.0,False,,139.15,False,False,26.7,30.6,46.0,1008.4,2.9,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,36.0,3.0,MEDIUM,10.0,True,1,8.0,True,,98.622,False,False,26.6,30.8,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,37.0,3.0,MEDIUM,11.0,True,1,8.0,True,,97.345,False,False,26.7,30.9,46.0,1008.2,1.7,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,38.0,3.0,MEDIUM,12.0,True,1,7.0,True,,96.171,False,False,26.8,30.8,46.0,1008.3,1.3,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,39.0,3.0,MEDIUM,13.0,True,1,7.0,True,,96.67,False,False,26.8,30.7,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,40.0,3.0,MEDIUM,14.0,True,1,7.0,True,,97.059,False,False,26.8,30.5,45.0,1008.4,2.5,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,41.0,3.0,MEDIUM,15.0,True,1,7.0,True,,96.922,False,False,26.8,30.6,46.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,42.0,3.0,MEDIUM,16.0,True,1,7.0,True,,97.163,False,False,26.7,30.6,46.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,43.0,3.0,MEDIUM,17.0,True,1,7.0,True,,97.095,False,False,26.7,30.6,46.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,44.0,3.0,MEDIUM,18.0,True,1,7.0,True,,97.038,False,False,26.7,30.6,46.0,1008.4,2.3,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,45.0,3.0,MEDIUM,19.0,True,1,7.0,True,,97.385,False,False,26.8,30.5,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,46.0,3.0,MEDIUM,20.0,True,1,7.0,True,,97.351,False,False,26.8,30.6,45.0,1008.4,2.3,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,47.0,3.0,MEDIUM,21.0,True,1,7.0,True,,97.369,False,False,26.8,30.5,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,48.0,3.0,MEDIUM,22.0,True,1,7.0,True,,97.484,False,False,26.8,30.7,45.0,1008.4,1.7,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,49.0,3.0,MEDIUM,23.0,True,1,7.0,True,,97.62,False,False,26.8,30.4,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,50.0,3.0,MEDIUM,24.0,True,1,7.0,True,,97.684,False,False,26.8,30.5,45.0,1008.4,1.5,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,51.0,3.0,MEDIUM,25.0,True,1,7.0,True,,98.075,False,False,26.9,30.4,44.0,1008.4,2.2,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,52.0,3.0,MEDIUM,26.0,True,1,7.0,True,,98.065,False,False,26.9,30.4,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,53.0,3.0,MEDIUM,27.0,True,1,7.0,True,,98.435,False,False,26.9,30.2,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,54.0,3.0,MEDIUM,28.0,True,1,7.0,True,,98.398,False,False,26.9,30.5,44.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,55.0,3.0,MEDIUM,29.0,True,1,7.0,True,,98.687,False,False,26.9,30.3,44.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,56.0,3.0,MEDIUM,30.0,True,1,7.0,True,,98.016,False,False,26.9,30.3,43.0,1008.5,1.8,False,2025,4,Bahrain Grand Prix
+VER,Red Bull Racing,57.0,3.0,MEDIUM,31.0,True,1,6.0,True,,97.662,False,False,26.9,30.4,43.0,1008.4,1.4,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,1.0,1.0,SOFT,4.0,False,1,5.0,False,,102.05,False,False,27.2,31.9,44.0,1008.0,3.6,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,2.0,1.0,SOFT,5.0,False,1,5.0,True,,98.064,False,False,27.1,31.9,45.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,3.0,1.0,SOFT,6.0,False,1,5.0,True,,98.418,False,False,27.1,31.8,45.0,1008.0,2.8,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,4.0,1.0,SOFT,7.0,False,1,5.0,True,,98.312,False,False,27.1,31.9,46.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,5.0,1.0,SOFT,8.0,False,1,5.0,True,,98.616,False,False,27.0,31.6,46.0,1008.0,2.1,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,6.0,1.0,SOFT,9.0,False,1,5.0,True,,98.867,False,False,27.0,31.9,46.0,1008.0,1.2,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,7.0,1.0,SOFT,10.0,False,1,5.0,True,,99.003,False,False,27.0,32.0,46.0,1008.1,2.4,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,8.0,1.0,SOFT,11.0,False,1,5.0,True,,99.431,False,False,27.0,32.0,46.0,1008.1,2.6,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,9.0,1.0,SOFT,12.0,False,1,5.0,True,,100.096,False,False,27.0,32.0,45.0,1008.0,2.6,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,10.0,1.0,SOFT,13.0,False,1,6.0,False,,104.215,True,False,27.0,31.8,45.0,1008.1,1.9,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,11.0,2.0,MEDIUM,1.0,True,1,15.0,False,,117.86,False,True,27.0,31.7,46.0,1008.0,2.5,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,12.0,2.0,MEDIUM,2.0,True,1,13.0,True,,97.388,False,False,26.9,31.5,46.0,1008.0,1.9,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,13.0,2.0,MEDIUM,3.0,True,1,11.0,True,,97.668,False,False,26.9,31.9,46.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,14.0,2.0,MEDIUM,4.0,True,1,10.0,True,,99.69,False,False,26.9,31.7,46.0,1008.1,1.8,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,15.0,2.0,MEDIUM,5.0,True,1,8.0,True,,98.045,False,False,26.9,31.7,47.0,1008.1,2.0,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,16.0,2.0,MEDIUM,6.0,True,1,7.0,True,,98.181,False,False,26.8,31.4,47.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,17.0,2.0,MEDIUM,7.0,True,1,6.0,True,,98.198,False,False,26.8,31.1,48.0,1008.1,2.6,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,18.0,2.0,MEDIUM,8.0,True,1,5.0,True,,99.151,False,False,26.7,31.2,48.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,19.0,2.0,MEDIUM,9.0,True,1,5.0,True,,98.112,False,False,26.8,31.1,48.0,1008.1,2.1,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,20.0,2.0,MEDIUM,10.0,True,1,5.0,True,,98.441,False,False,26.7,31.1,47.0,1008.2,2.3,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,21.0,2.0,MEDIUM,11.0,True,1,5.0,True,,98.193,False,False,26.7,31.0,48.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,22.0,2.0,MEDIUM,12.0,True,1,5.0,True,,98.346,False,False,26.7,31.2,47.0,1008.2,1.1,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,23.0,2.0,MEDIUM,13.0,True,1,5.0,True,,98.616,False,False,26.7,31.2,47.0,1008.3,0.7,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,24.0,2.0,MEDIUM,14.0,True,1,5.0,True,,98.44,False,False,26.7,31.1,47.0,1008.2,2.0,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,25.0,2.0,MEDIUM,15.0,True,1,5.0,True,,98.695,False,False,26.7,31.1,46.0,1008.2,2.4,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,26.0,2.0,MEDIUM,16.0,True,1,5.0,True,,98.898,False,False,26.7,31.1,46.0,1008.1,2.1,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,27.0,2.0,MEDIUM,17.0,True,1,5.0,True,,98.752,False,False,26.7,30.8,47.0,1008.1,2.0,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,28.0,2.0,MEDIUM,18.0,True,1,6.0,False,,101.166,True,False,26.7,31.0,47.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,29.0,3.0,HARD,1.0,True,1,10.0,False,,118.183,False,True,26.7,31.1,46.0,1008.2,2.7,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,30.0,3.0,HARD,2.0,True,1,10.0,True,,97.268,False,False,26.7,31.2,47.0,1008.3,1.1,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,31.0,3.0,HARD,3.0,True,1,10.0,True,,97.691,False,False,26.8,31.4,46.0,1008.3,1.9,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,32.0,3.0,HARD,4.0,True,14,8.0,False,,123.784,False,False,26.8,30.9,46.0,1008.2,2.0,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,33.0,3.0,HARD,5.0,True,4,6.0,False,,131.036,False,False,26.9,30.8,46.0,1008.3,2.5,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,34.0,3.0,HARD,6.0,True,4,6.0,False,,126.18,False,False,26.8,30.8,46.0,1008.3,1.6,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,35.0,3.0,HARD,7.0,True,41,6.0,False,,141.833,False,False,26.7,30.6,46.0,1008.4,2.9,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,36.0,3.0,HARD,8.0,True,1,6.0,True,,97.431,False,False,26.6,30.8,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,37.0,3.0,HARD,9.0,True,1,6.0,True,,97.189,False,False,26.7,30.9,46.0,1008.2,1.7,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,38.0,3.0,HARD,10.0,True,1,6.0,True,,96.682,False,False,26.8,30.8,46.0,1008.3,1.3,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,39.0,3.0,HARD,11.0,True,1,6.0,True,,96.531,False,False,26.8,30.7,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,40.0,3.0,HARD,12.0,True,1,6.0,True,,96.981,False,False,26.8,30.5,45.0,1008.4,2.5,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,41.0,3.0,HARD,13.0,True,1,6.0,True,,96.869,False,False,26.8,30.6,46.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,42.0,3.0,HARD,14.0,True,1,6.0,True,,97.257,False,False,26.7,30.6,46.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,43.0,3.0,HARD,15.0,True,1,6.0,True,,97.185,False,False,26.7,30.6,46.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,44.0,3.0,HARD,16.0,True,1,6.0,True,,97.232,False,False,26.7,30.6,46.0,1008.4,2.3,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,45.0,3.0,HARD,17.0,True,1,6.0,True,,97.358,False,False,26.8,30.5,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,46.0,3.0,HARD,18.0,True,1,6.0,True,,97.227,False,False,26.8,30.6,45.0,1008.4,2.3,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,47.0,3.0,HARD,19.0,True,1,6.0,True,,97.499,False,False,26.8,30.5,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,48.0,3.0,HARD,20.0,True,1,6.0,True,,97.667,False,False,26.8,30.7,45.0,1008.4,1.7,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,49.0,3.0,HARD,21.0,True,1,6.0,True,,97.762,False,False,26.8,30.4,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,50.0,3.0,HARD,22.0,True,1,6.0,True,,97.898,False,False,26.8,30.5,45.0,1008.4,1.5,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,51.0,3.0,HARD,23.0,True,1,6.0,True,,97.907,False,False,26.9,30.4,44.0,1008.4,2.2,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,52.0,3.0,HARD,24.0,True,1,6.0,True,,98.227,False,False,26.9,30.4,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,53.0,3.0,HARD,25.0,True,1,6.0,True,,98.389,False,False,26.9,30.2,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,54.0,3.0,HARD,26.0,True,1,6.0,True,,98.496,False,False,26.9,30.4,44.0,1008.4,1.5,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,55.0,3.0,HARD,27.0,True,1,6.0,True,,98.613,False,False,26.9,30.3,44.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,56.0,3.0,HARD,28.0,True,1,6.0,True,,98.204,False,False,26.9,30.3,43.0,1008.5,1.8,False,2025,4,Bahrain Grand Prix
+GAS,Alpine,57.0,3.0,HARD,29.0,True,1,7.0,True,,99.946,False,False,26.9,30.4,43.0,1008.4,1.4,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,1.0,1.0,SOFT,1.0,True,1,13.0,False,,106.156,False,False,27.2,31.9,44.0,1008.0,3.6,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,2.0,1.0,SOFT,2.0,True,1,12.0,True,,98.883,False,False,27.1,31.9,45.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,3.0,1.0,SOFT,3.0,True,1,12.0,True,,98.726,False,False,27.1,31.8,45.0,1008.0,2.8,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,4.0,1.0,SOFT,4.0,True,1,12.0,True,,98.766,False,False,27.1,31.9,46.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,5.0,1.0,SOFT,5.0,True,1,12.0,True,,99.24,False,False,27.0,31.8,46.0,1008.0,1.9,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,6.0,1.0,SOFT,6.0,True,1,12.0,True,,99.447,False,False,27.0,31.9,46.0,1008.0,1.2,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,7.0,1.0,SOFT,7.0,True,1,12.0,True,,99.408,False,False,27.0,32.0,46.0,1008.1,2.4,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,8.0,1.0,SOFT,8.0,True,1,13.0,False,,102.51,True,False,27.0,32.0,46.0,1008.0,1.5,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,9.0,2.0,MEDIUM,1.0,True,1,18.0,False,,117.716,False,True,27.0,32.0,45.0,1008.0,2.6,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,10.0,2.0,MEDIUM,2.0,True,1,17.0,True,,97.553,False,False,27.0,31.8,45.0,1008.1,1.9,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,11.0,2.0,MEDIUM,3.0,True,1,16.0,True,,98.172,False,False,27.0,31.5,46.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,12.0,2.0,MEDIUM,4.0,True,1,15.0,True,,97.817,False,False,26.9,31.5,46.0,1008.0,1.9,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,13.0,2.0,MEDIUM,5.0,True,1,12.0,True,,98.425,False,False,26.9,31.9,46.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,14.0,2.0,MEDIUM,6.0,True,1,11.0,True,,97.99,False,False,26.9,31.7,46.0,1008.1,1.8,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,15.0,2.0,MEDIUM,7.0,True,1,9.0,True,,98.239,False,False,26.9,31.7,47.0,1008.1,2.0,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,16.0,2.0,MEDIUM,8.0,True,1,8.0,True,,99.288,False,False,26.8,31.4,47.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,17.0,2.0,MEDIUM,9.0,True,1,7.0,True,,98.275,False,False,26.8,31.1,48.0,1008.1,2.6,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,18.0,2.0,MEDIUM,10.0,True,1,6.0,True,,98.465,False,False,26.7,31.2,48.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,19.0,2.0,MEDIUM,11.0,True,1,6.0,True,,98.4,False,False,26.8,31.1,48.0,1008.1,2.1,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,20.0,2.0,MEDIUM,12.0,True,1,6.0,True,,98.619,False,False,26.7,31.1,47.0,1008.2,2.3,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,21.0,2.0,MEDIUM,13.0,True,1,6.0,True,,98.787,False,False,26.7,31.0,48.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,22.0,2.0,MEDIUM,14.0,True,1,6.0,True,,98.632,False,False,26.7,31.2,47.0,1008.2,1.1,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,23.0,2.0,MEDIUM,15.0,True,1,6.0,True,,98.918,False,False,26.7,31.2,47.0,1008.3,0.7,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,24.0,2.0,MEDIUM,16.0,True,1,6.0,True,,98.84,False,False,26.7,31.1,47.0,1008.2,2.0,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,25.0,2.0,MEDIUM,17.0,True,1,6.0,True,,99.405,False,False,26.7,31.1,46.0,1008.2,2.4,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,26.0,2.0,MEDIUM,18.0,True,1,7.0,True,,99.882,False,False,26.7,31.1,46.0,1008.1,2.1,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,27.0,2.0,MEDIUM,19.0,True,1,7.0,False,,101.961,True,False,26.7,30.8,47.0,1008.1,2.0,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,28.0,3.0,HARD,1.0,True,1,14.0,False,,118.472,False,True,26.7,31.0,47.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,29.0,3.0,HARD,2.0,True,1,12.0,True,,97.161,False,False,26.7,31.0,47.0,1008.2,1.8,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,30.0,3.0,HARD,3.0,True,1,12.0,True,,97.098,False,False,26.7,31.2,47.0,1008.3,1.1,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,31.0,3.0,HARD,4.0,True,1,11.0,True,,97.53,False,False,26.8,31.4,46.0,1008.3,1.9,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,32.0,3.0,HARD,5.0,True,14,11.0,False,,124.359,False,False,26.8,30.9,46.0,1008.2,2.0,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,33.0,3.0,HARD,6.0,True,4,7.0,False,,133.039,False,False,26.9,30.8,46.0,1008.3,2.5,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,34.0,3.0,HARD,7.0,True,4,7.0,False,,120.882,False,False,26.8,30.8,46.0,1008.3,1.6,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,35.0,3.0,HARD,8.0,True,41,7.0,False,,140.271,False,False,26.7,30.6,46.0,1008.4,2.9,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,36.0,3.0,HARD,9.0,True,1,7.0,True,,98.212,False,False,26.6,30.8,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,37.0,3.0,HARD,10.0,True,1,7.0,True,,97.401,False,False,26.7,30.9,46.0,1008.2,1.7,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,38.0,3.0,HARD,11.0,True,1,8.0,True,,98.081,False,False,26.8,30.8,46.0,1008.3,1.3,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,39.0,3.0,HARD,12.0,True,1,8.0,True,,97.541,False,False,26.8,30.7,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,40.0,3.0,HARD,13.0,True,1,8.0,True,,97.48,False,False,26.8,30.5,45.0,1008.4,2.5,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,41.0,3.0,HARD,14.0,True,1,8.0,True,,97.447,False,False,26.8,30.6,46.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,42.0,3.0,HARD,15.0,True,1,8.0,True,,97.716,False,False,26.7,30.6,46.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,43.0,3.0,HARD,16.0,True,1,8.0,True,,97.703,False,False,26.7,30.6,46.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,44.0,3.0,HARD,17.0,True,1,8.0,True,,97.955,False,False,26.7,30.6,46.0,1008.4,2.3,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,45.0,3.0,HARD,18.0,True,1,8.0,True,,97.639,False,False,26.8,30.5,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,46.0,3.0,HARD,19.0,True,1,8.0,True,,97.66,False,False,26.8,30.6,45.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,47.0,3.0,HARD,20.0,True,1,8.0,True,,97.842,False,False,26.8,30.5,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,48.0,3.0,HARD,21.0,True,1,8.0,True,,97.874,False,False,26.8,30.7,45.0,1008.4,1.7,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,49.0,3.0,HARD,22.0,True,1,8.0,True,,97.806,False,False,26.8,30.4,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,50.0,3.0,HARD,23.0,True,1,8.0,True,,98.191,False,False,26.8,30.5,45.0,1008.4,1.5,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,51.0,3.0,HARD,24.0,True,1,8.0,True,,98.332,False,False,26.9,30.4,44.0,1008.4,2.2,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,52.0,3.0,HARD,25.0,True,1,8.0,True,,98.395,False,False,26.9,30.4,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,53.0,3.0,HARD,26.0,True,1,8.0,True,,98.432,False,False,26.9,30.2,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,54.0,3.0,HARD,27.0,True,1,8.0,True,,98.413,False,False,26.9,30.5,44.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,55.0,3.0,HARD,28.0,True,1,8.0,True,,98.573,False,False,26.9,30.3,44.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,56.0,3.0,HARD,29.0,True,1,8.0,True,,98.555,False,False,26.9,30.3,43.0,1008.5,1.8,False,2025,4,Bahrain Grand Prix
+OCO,Haas F1 Team,57.0,3.0,HARD,30.0,True,1,8.0,True,,99.099,False,False,26.9,30.4,43.0,1008.5,1.7,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,1.0,1.0,SOFT,4.0,False,1,10.0,False,,104.935,False,False,27.2,31.9,44.0,1008.0,3.6,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,2.0,1.0,SOFT,5.0,False,1,10.0,True,,98.959,False,False,27.1,31.9,45.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,3.0,1.0,SOFT,6.0,False,1,10.0,True,,98.565,False,False,27.1,31.8,45.0,1008.0,2.8,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,4.0,1.0,SOFT,7.0,False,1,10.0,True,,98.612,False,False,27.1,31.9,46.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,5.0,1.0,SOFT,8.0,False,1,10.0,True,,99.37,False,False,27.0,31.8,46.0,1008.0,1.9,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,6.0,1.0,SOFT,9.0,False,1,10.0,True,,99.245,False,False,27.0,31.9,46.0,1008.0,1.2,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,7.0,1.0,SOFT,10.0,False,1,10.0,True,,99.366,False,False,27.0,32.0,46.0,1008.1,2.4,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,8.0,1.0,SOFT,11.0,False,1,10.0,True,,99.686,False,False,27.0,32.0,46.0,1008.1,2.6,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,9.0,1.0,SOFT,12.0,False,1,9.0,True,,100.727,False,False,27.0,32.0,45.0,1008.0,2.6,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,10.0,1.0,SOFT,13.0,False,1,9.0,True,,99.687,False,False,27.0,31.8,45.0,1008.1,1.9,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,11.0,1.0,SOFT,14.0,False,1,7.0,False,,102.023,True,False,27.0,31.7,46.0,1008.0,2.5,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,12.0,2.0,MEDIUM,1.0,True,1,19.0,False,,120.904,False,True,26.9,31.5,46.0,1008.0,1.9,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,13.0,2.0,MEDIUM,2.0,True,1,18.0,True,,98.009,False,False,26.9,31.9,46.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,14.0,2.0,MEDIUM,3.0,True,1,16.0,True,,98.081,False,False,26.9,31.7,46.0,1008.1,1.8,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,15.0,2.0,MEDIUM,4.0,True,1,13.0,True,,98.323,False,False,26.9,31.7,47.0,1008.1,2.0,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,16.0,2.0,MEDIUM,5.0,True,1,13.0,True,,98.491,False,False,26.8,31.4,47.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,17.0,2.0,MEDIUM,6.0,True,1,11.0,True,,98.658,False,False,26.8,31.1,48.0,1008.1,2.6,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,18.0,2.0,MEDIUM,7.0,True,1,10.0,True,,98.535,False,False,26.7,31.2,48.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,19.0,2.0,MEDIUM,8.0,True,1,11.0,True,,98.914,False,False,26.8,31.1,48.0,1008.1,2.1,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,20.0,2.0,MEDIUM,9.0,True,1,11.0,True,,98.351,False,False,26.7,31.1,47.0,1008.2,2.3,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,21.0,2.0,MEDIUM,10.0,True,1,11.0,True,,98.68,False,False,26.7,31.0,48.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,22.0,2.0,MEDIUM,11.0,True,1,11.0,True,,98.713,False,False,26.7,31.2,47.0,1008.2,1.1,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,23.0,2.0,MEDIUM,12.0,True,1,11.0,True,,98.888,False,False,26.8,31.2,47.0,1008.3,1.7,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,24.0,2.0,MEDIUM,13.0,True,1,11.0,True,,99.031,False,False,26.7,31.1,47.0,1008.2,2.0,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,25.0,2.0,MEDIUM,14.0,True,1,11.0,True,,99.067,False,False,26.7,31.1,46.0,1008.2,2.4,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,26.0,2.0,MEDIUM,15.0,True,1,10.0,True,,99.367,False,False,26.7,31.1,46.0,1008.2,2.2,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,27.0,2.0,MEDIUM,16.0,True,1,10.0,True,,99.528,False,False,26.7,30.8,47.0,1008.1,2.0,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,28.0,2.0,MEDIUM,17.0,True,1,7.0,True,,99.387,False,False,26.7,31.0,47.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,29.0,2.0,MEDIUM,18.0,True,1,6.0,True,,98.71,False,False,26.7,31.0,47.0,1008.2,1.8,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,30.0,2.0,MEDIUM,19.0,True,1,7.0,True,,100.754,False,False,26.7,31.2,47.0,1008.3,1.1,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,31.0,2.0,MEDIUM,20.0,True,1,7.0,True,,100.477,False,False,26.8,31.4,46.0,1008.3,1.9,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,32.0,2.0,MEDIUM,21.0,True,14,7.0,False,,123.721,True,False,26.8,30.9,46.0,1008.2,2.0,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,33.0,3.0,SOFT,4.0,False,4,11.0,False,,151.51,False,True,26.9,30.8,46.0,1008.3,2.5,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,34.0,3.0,SOFT,5.0,False,4,11.0,False,,116.047,False,False,26.8,30.8,46.0,1008.3,1.6,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,35.0,3.0,SOFT,6.0,False,41,11.0,False,,135.51,False,False,26.7,30.6,46.0,1008.4,2.9,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,36.0,3.0,SOFT,7.0,False,1,10.0,True,,98.242,False,False,26.6,30.8,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,37.0,3.0,SOFT,8.0,False,1,10.0,True,,97.64,False,False,26.7,30.9,46.0,1008.2,1.7,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,38.0,3.0,SOFT,9.0,False,1,10.0,True,,98.329,False,False,26.8,30.8,46.0,1008.3,1.3,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,39.0,3.0,SOFT,10.0,False,1,10.0,True,,97.814,False,False,26.8,30.7,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,40.0,3.0,SOFT,11.0,False,1,10.0,True,,97.303,False,False,26.8,30.5,45.0,1008.4,2.5,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,41.0,3.0,SOFT,12.0,False,1,10.0,True,,97.495,False,False,26.8,30.6,46.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,42.0,3.0,SOFT,13.0,False,1,10.0,True,,97.607,False,False,26.7,30.6,46.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,43.0,3.0,SOFT,14.0,False,1,10.0,True,,97.727,False,False,26.7,30.6,46.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,44.0,3.0,SOFT,15.0,False,1,10.0,True,,97.838,False,False,26.7,30.6,46.0,1008.4,2.3,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,45.0,3.0,SOFT,16.0,False,1,9.0,True,,97.225,False,False,26.8,30.5,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,46.0,3.0,SOFT,17.0,False,1,9.0,True,,97.736,False,False,26.8,30.6,45.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,47.0,3.0,SOFT,18.0,False,1,9.0,True,,97.646,False,False,26.8,30.5,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,48.0,3.0,SOFT,19.0,False,1,9.0,True,,97.714,False,False,26.8,30.7,45.0,1008.4,1.7,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,49.0,3.0,SOFT,20.0,False,1,9.0,True,,97.831,False,False,26.8,30.4,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,50.0,3.0,SOFT,21.0,False,1,9.0,True,,97.834,False,False,26.8,30.5,45.0,1008.4,1.5,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,51.0,3.0,SOFT,22.0,False,1,9.0,True,,98.273,False,False,26.9,30.4,44.0,1008.4,2.2,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,52.0,3.0,SOFT,23.0,False,1,9.0,True,,98.497,False,False,26.9,30.4,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,53.0,3.0,SOFT,24.0,False,1,9.0,True,,98.399,False,False,26.9,30.2,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,54.0,3.0,SOFT,25.0,False,1,9.0,True,,98.526,False,False,26.9,30.5,44.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,55.0,3.0,SOFT,26.0,False,1,9.0,True,,98.539,False,False,26.9,30.3,44.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,56.0,3.0,SOFT,27.0,False,1,9.0,True,,98.589,False,False,26.9,30.3,43.0,1008.5,1.8,False,2025,4,Bahrain Grand Prix
+TSU,Red Bull Racing,57.0,3.0,SOFT,28.0,False,1,9.0,True,,98.861,False,False,26.9,30.4,43.0,1008.5,1.7,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,1.0,1.0,SOFT,1.0,True,1,15.0,False,,106.874,False,False,27.2,31.9,44.0,1008.0,3.6,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,2.0,1.0,SOFT,2.0,True,1,15.0,True,,100.265,False,False,27.1,31.9,45.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,3.0,1.0,SOFT,3.0,True,1,15.0,True,,99.586,False,False,27.1,31.8,45.0,1008.0,2.8,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,4.0,1.0,SOFT,4.0,True,1,15.0,True,,99.262,False,False,27.1,31.9,46.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,5.0,1.0,SOFT,5.0,True,1,14.0,True,,99.246,False,False,27.0,31.8,46.0,1008.0,1.9,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,6.0,1.0,SOFT,6.0,True,1,14.0,True,,99.303,False,False,27.0,31.9,46.0,1008.0,1.2,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,7.0,1.0,SOFT,7.0,True,1,14.0,True,,99.507,False,False,27.0,32.0,46.0,1008.1,2.4,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,8.0,1.0,SOFT,8.0,True,1,14.0,True,,99.699,False,False,27.0,32.0,46.0,1008.0,1.5,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,9.0,1.0,SOFT,9.0,True,1,13.0,True,,100.284,False,False,27.0,32.0,45.0,1008.0,2.6,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,10.0,1.0,SOFT,10.0,True,1,12.0,True,,99.839,False,False,27.0,31.8,45.0,1008.1,1.9,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,11.0,1.0,SOFT,11.0,True,1,9.0,True,,99.791,False,False,27.0,31.5,46.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,12.0,1.0,SOFT,12.0,True,1,8.0,True,,99.85,False,False,26.9,31.5,46.0,1008.0,1.9,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,13.0,1.0,SOFT,13.0,True,1,7.0,True,,100.101,False,False,26.9,31.9,46.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,14.0,1.0,SOFT,14.0,True,1,7.0,False,,102.596,True,False,26.9,31.7,46.0,1008.1,1.8,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,15.0,2.0,HARD,1.0,True,1,17.0,False,,117.289,False,True,26.9,31.7,47.0,1008.1,2.0,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,16.0,2.0,HARD,2.0,True,1,17.0,True,,98.402,False,False,26.8,31.4,47.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,17.0,2.0,HARD,3.0,True,1,14.0,True,,97.48,False,False,26.8,31.1,48.0,1008.1,2.6,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,18.0,2.0,HARD,4.0,True,1,14.0,True,,98.033,False,False,26.7,31.2,48.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,19.0,2.0,HARD,5.0,True,1,14.0,True,,98.516,False,False,26.8,31.1,48.0,1008.1,2.1,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,20.0,2.0,HARD,6.0,True,1,14.0,True,,98.626,False,False,26.7,31.1,47.0,1008.2,2.3,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,21.0,2.0,HARD,7.0,True,1,13.0,True,,98.636,False,False,26.7,31.0,48.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,22.0,2.0,HARD,8.0,True,1,13.0,True,,98.566,False,False,26.7,31.2,47.0,1008.2,1.1,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,23.0,2.0,HARD,9.0,True,1,13.0,True,,98.505,False,False,26.8,31.2,47.0,1008.3,1.7,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,24.0,2.0,HARD,10.0,True,1,13.0,True,,98.69,False,False,26.7,31.1,47.0,1008.2,2.0,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,25.0,2.0,HARD,11.0,True,1,13.0,True,,98.967,False,False,26.7,31.1,46.0,1008.2,2.4,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,26.0,2.0,HARD,12.0,True,1,13.0,True,,98.77,False,False,26.7,31.1,46.0,1008.2,2.2,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,27.0,2.0,HARD,13.0,True,1,12.0,True,,99.158,False,False,26.7,30.8,47.0,1008.1,2.0,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,28.0,2.0,HARD,14.0,True,1,10.0,True,,99.019,False,False,26.7,31.0,47.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,29.0,2.0,HARD,15.0,True,1,9.0,True,,100.234,False,False,26.7,31.0,47.0,1008.2,1.8,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,30.0,2.0,HARD,16.0,True,1,9.0,True,,99.239,False,False,26.7,31.2,47.0,1008.3,1.1,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,31.0,2.0,HARD,17.0,True,1,9.0,True,,99.338,False,False,26.8,31.4,46.0,1008.3,1.9,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,32.0,2.0,HARD,18.0,True,14,10.0,False,,126.958,True,False,26.8,30.9,46.0,1008.2,2.0,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,33.0,3.0,SOFT,1.0,True,4,12.0,False,,149.735,False,True,26.9,30.8,46.0,1008.3,2.5,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,34.0,3.0,SOFT,2.0,True,4,12.0,False,,113.913,False,False,26.8,30.8,46.0,1008.3,1.6,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,35.0,3.0,SOFT,3.0,True,41,12.0,False,,134.898,False,False,26.7,30.6,46.0,1008.4,2.9,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,36.0,3.0,SOFT,4.0,True,1,11.0,True,,98.294,False,False,26.6,30.8,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,37.0,3.0,SOFT,5.0,True,1,11.0,True,,97.739,False,False,26.7,30.9,46.0,1008.2,1.7,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,38.0,3.0,SOFT,6.0,True,1,11.0,True,,98.308,False,False,26.8,30.8,46.0,1008.3,1.3,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,39.0,3.0,SOFT,7.0,True,1,11.0,True,,97.908,False,False,26.8,30.7,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,40.0,3.0,SOFT,8.0,True,1,11.0,True,,97.303,False,False,26.8,30.5,45.0,1008.4,2.5,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,41.0,3.0,SOFT,9.0,True,1,11.0,True,,97.708,False,False,26.8,30.6,46.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,42.0,3.0,SOFT,10.0,True,1,11.0,True,,97.509,False,False,26.7,30.6,46.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,43.0,3.0,SOFT,11.0,True,1,11.0,True,,97.785,False,False,26.7,30.6,46.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,44.0,3.0,SOFT,12.0,True,1,11.0,True,,97.853,False,False,26.7,30.6,46.0,1008.4,2.3,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,45.0,3.0,SOFT,13.0,True,1,11.0,True,,97.867,False,False,26.8,30.5,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,46.0,3.0,SOFT,14.0,True,1,10.0,True,,97.479,False,False,26.8,30.6,45.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,47.0,3.0,SOFT,15.0,True,1,10.0,True,,97.572,False,False,26.8,30.5,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,48.0,3.0,SOFT,16.0,True,1,10.0,True,,97.656,False,False,26.8,30.7,45.0,1008.4,1.7,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,49.0,3.0,SOFT,17.0,True,1,10.0,True,,97.691,False,False,26.8,30.4,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,50.0,3.0,SOFT,18.0,True,1,10.0,True,,97.675,False,False,26.8,30.5,45.0,1008.4,1.5,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,51.0,3.0,SOFT,19.0,True,1,10.0,True,,98.339,False,False,26.9,30.4,44.0,1008.4,2.2,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,52.0,3.0,SOFT,20.0,True,1,10.0,True,,98.548,False,False,26.9,30.4,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,53.0,3.0,SOFT,21.0,True,1,10.0,True,,98.422,False,False,26.9,30.2,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,54.0,3.0,SOFT,22.0,True,1,10.0,True,,98.643,False,False,26.9,30.5,44.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,55.0,3.0,SOFT,23.0,True,1,10.0,True,,98.842,False,False,26.9,30.3,44.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,56.0,3.0,SOFT,24.0,True,1,10.0,True,,99.009,False,False,26.9,30.3,43.0,1008.5,1.8,False,2025,4,Bahrain Grand Prix
+BEA,Haas F1 Team,57.0,3.0,SOFT,25.0,True,1,10.0,True,,99.704,False,False,26.9,30.4,43.0,1008.5,1.7,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,1.0,1.0,SOFT,4.0,False,1,7.0,False,,103.363,False,False,27.2,31.9,44.0,1008.0,3.6,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,2.0,1.0,SOFT,5.0,False,1,7.0,True,,98.187,False,False,27.1,31.9,45.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,3.0,1.0,SOFT,6.0,False,1,7.0,True,,98.427,False,False,27.1,31.8,45.0,1008.0,2.8,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,4.0,1.0,SOFT,7.0,False,1,7.0,True,,98.564,False,False,27.1,31.9,46.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,5.0,1.0,SOFT,8.0,False,1,6.0,True,,98.52,False,False,27.0,31.6,46.0,1008.0,2.1,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,6.0,1.0,SOFT,9.0,False,1,6.0,True,,98.634,False,False,27.0,31.9,46.0,1008.0,1.2,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,7.0,1.0,SOFT,10.0,False,1,6.0,True,,98.905,False,False,27.0,32.0,46.0,1008.1,2.4,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,8.0,1.0,SOFT,11.0,False,1,6.0,True,,99.197,False,False,27.0,32.0,46.0,1008.1,2.6,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,9.0,1.0,SOFT,12.0,False,1,6.0,True,,99.646,False,False,27.0,32.0,45.0,1008.0,2.6,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,10.0,1.0,SOFT,13.0,False,1,5.0,True,,99.467,False,False,27.0,31.8,45.0,1008.1,1.9,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,11.0,1.0,SOFT,14.0,False,1,4.0,True,,99.667,False,False,27.0,31.7,46.0,1008.0,2.5,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,12.0,1.0,SOFT,15.0,False,1,4.0,False,,101.886,True,False,26.9,31.5,46.0,1008.0,1.9,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,13.0,2.0,MEDIUM,1.0,True,1,14.0,False,,119.713,False,True,26.9,31.9,46.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,14.0,2.0,MEDIUM,2.0,True,1,13.0,True,,97.732,False,False,26.9,31.7,46.0,1008.1,1.8,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,15.0,2.0,MEDIUM,3.0,True,1,11.0,True,,98.397,False,False,26.9,31.7,47.0,1008.1,2.0,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,16.0,2.0,MEDIUM,4.0,True,1,10.0,True,,99.069,False,False,26.8,31.4,47.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,17.0,2.0,MEDIUM,5.0,True,1,9.0,True,,98.942,False,False,26.8,31.1,48.0,1008.1,2.6,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,18.0,2.0,MEDIUM,6.0,True,1,8.0,True,,98.365,False,False,26.7,31.2,48.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,19.0,2.0,MEDIUM,7.0,True,1,8.0,True,,98.331,False,False,26.8,31.1,48.0,1008.1,2.1,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,20.0,2.0,MEDIUM,8.0,True,1,7.0,True,,98.895,False,False,26.7,31.1,47.0,1008.2,2.3,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,21.0,2.0,MEDIUM,9.0,True,1,7.0,True,,98.68,False,False,26.7,31.0,48.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,22.0,2.0,MEDIUM,10.0,True,1,7.0,True,,98.897,False,False,26.7,31.2,47.0,1008.2,1.1,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,23.0,2.0,MEDIUM,11.0,True,1,7.0,True,,98.744,False,False,26.8,31.2,47.0,1008.3,1.7,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,24.0,2.0,MEDIUM,12.0,True,1,7.0,True,,98.642,False,False,26.7,31.1,47.0,1008.2,2.0,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,25.0,2.0,MEDIUM,13.0,True,1,8.0,True,,99.729,False,False,26.7,31.1,46.0,1008.2,2.4,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,26.0,2.0,MEDIUM,14.0,True,1,8.0,True,,99.193,False,False,26.7,31.1,46.0,1008.1,2.1,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,27.0,2.0,MEDIUM,15.0,True,1,8.0,False,,101.768,True,False,26.7,30.8,47.0,1008.1,2.0,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,28.0,3.0,SOFT,4.0,False,1,15.0,False,,118.937,False,True,26.7,31.0,47.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,29.0,3.0,SOFT,5.0,False,1,13.0,True,,96.69,False,False,26.7,31.0,47.0,1008.2,1.8,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,30.0,3.0,SOFT,6.0,False,1,13.0,True,,96.69,False,False,26.7,31.2,47.0,1008.3,1.1,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,31.0,3.0,SOFT,7.0,False,1,12.0,True,,97.531,False,False,26.8,31.4,46.0,1008.3,1.9,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,32.0,3.0,SOFT,8.0,False,14,12.0,False,,124.952,True,False,26.8,30.9,46.0,1008.2,2.0,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,33.0,4.0,SOFT,4.0,False,4,14.0,False,,151.194,False,True,26.9,30.8,46.0,1008.3,2.5,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,34.0,4.0,SOFT,5.0,False,4,14.0,False,,111.006,False,False,26.8,30.8,46.0,1008.3,1.6,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,35.0,4.0,SOFT,6.0,False,41,14.0,False,,133.225,False,False,26.7,30.6,46.0,1008.4,2.9,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,36.0,4.0,SOFT,7.0,False,1,14.0,True,,99.917,False,False,26.6,30.8,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,37.0,4.0,SOFT,8.0,False,1,14.0,True,,97.717,False,False,26.7,30.9,46.0,1008.2,1.7,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,38.0,4.0,SOFT,9.0,False,1,13.0,True,,96.985,False,False,26.8,30.8,46.0,1008.3,1.3,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,39.0,4.0,SOFT,10.0,False,1,12.0,True,,97.577,False,False,26.8,30.7,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,40.0,4.0,SOFT,11.0,False,1,12.0,True,,97.273,False,False,26.8,30.5,45.0,1008.4,2.5,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,41.0,4.0,SOFT,12.0,False,1,12.0,True,,97.584,False,False,26.8,30.6,46.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,42.0,4.0,SOFT,13.0,False,1,12.0,True,,97.697,False,False,26.7,30.6,46.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,43.0,4.0,SOFT,14.0,False,1,12.0,True,,97.616,False,False,26.7,30.6,46.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,44.0,4.0,SOFT,15.0,False,1,12.0,True,,97.916,False,False,26.7,30.6,46.0,1008.4,2.3,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,45.0,4.0,SOFT,16.0,False,1,12.0,True,,97.827,False,False,26.8,30.5,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,46.0,4.0,SOFT,17.0,False,1,11.0,True,,97.738,False,False,26.8,30.6,45.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,47.0,4.0,SOFT,18.0,False,1,11.0,True,,97.687,False,False,26.8,30.5,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,48.0,4.0,SOFT,19.0,False,1,11.0,True,,97.488,False,False,26.8,30.7,45.0,1008.4,1.7,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,49.0,4.0,SOFT,20.0,False,1,11.0,True,,97.615,False,False,26.8,30.7,45.0,1008.4,1.0,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,50.0,4.0,SOFT,21.0,False,1,11.0,True,,97.74,False,False,26.8,30.5,45.0,1008.4,1.5,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,51.0,4.0,SOFT,22.0,False,1,11.0,True,,98.021,False,False,26.9,30.4,44.0,1008.4,2.2,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,52.0,4.0,SOFT,23.0,False,1,11.0,True,,98.66,False,False,26.9,30.4,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,53.0,4.0,SOFT,24.0,False,1,11.0,True,,98.416,False,False,26.9,30.2,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,54.0,4.0,SOFT,25.0,False,1,11.0,True,,98.712,False,False,26.9,30.5,44.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,55.0,4.0,SOFT,26.0,False,1,11.0,True,,98.869,False,False,26.9,30.3,44.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,56.0,4.0,SOFT,27.0,False,1,11.0,True,,99.065,False,False,26.9,30.3,43.0,1008.5,1.8,False,2025,4,Bahrain Grand Prix
+ANT,Mercedes,57.0,4.0,SOFT,28.0,False,1,11.0,True,,99.546,False,False,26.9,30.4,43.0,1008.5,1.7,False,2025,4,Bahrain Grand Prix
+ALB,Williams,1.0,1.0,SOFT,1.0,True,1,14.0,False,,106.629,False,False,27.2,31.9,44.0,1008.0,3.6,False,2025,4,Bahrain Grand Prix
+ALB,Williams,2.0,1.0,SOFT,2.0,True,1,14.0,True,,99.821,False,False,27.1,31.9,45.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+ALB,Williams,3.0,1.0,SOFT,3.0,True,1,13.0,True,,98.699,False,False,27.1,31.8,45.0,1008.0,2.8,False,2025,4,Bahrain Grand Prix
+ALB,Williams,4.0,1.0,SOFT,4.0,True,1,13.0,True,,99.056,False,False,27.1,31.9,46.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+ALB,Williams,5.0,1.0,SOFT,5.0,True,1,13.0,True,,99.257,False,False,27.0,31.8,46.0,1008.0,1.9,False,2025,4,Bahrain Grand Prix
+ALB,Williams,6.0,1.0,SOFT,6.0,True,1,13.0,True,,99.263,False,False,27.0,31.9,46.0,1008.0,1.2,False,2025,4,Bahrain Grand Prix
+ALB,Williams,7.0,1.0,SOFT,7.0,True,1,13.0,True,,99.565,False,False,27.0,32.0,46.0,1008.1,2.4,False,2025,4,Bahrain Grand Prix
+ALB,Williams,8.0,1.0,SOFT,8.0,True,1,12.0,True,,99.918,False,False,27.0,32.0,46.0,1008.0,1.5,False,2025,4,Bahrain Grand Prix
+ALB,Williams,9.0,1.0,SOFT,9.0,True,1,11.0,True,,99.735,False,False,27.0,32.0,45.0,1008.0,2.6,False,2025,4,Bahrain Grand Prix
+ALB,Williams,10.0,1.0,SOFT,10.0,True,1,11.0,True,,100.089,False,False,27.0,31.8,45.0,1008.1,1.9,False,2025,4,Bahrain Grand Prix
+ALB,Williams,11.0,1.0,SOFT,11.0,True,1,8.0,True,,99.843,False,False,27.0,31.5,46.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+ALB,Williams,12.0,1.0,SOFT,12.0,True,1,7.0,True,,99.94,False,False,26.9,31.5,46.0,1008.0,1.9,False,2025,4,Bahrain Grand Prix
+ALB,Williams,13.0,1.0,SOFT,13.0,True,1,6.0,True,,100.144,False,False,26.9,31.9,46.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+ALB,Williams,14.0,1.0,SOFT,14.0,True,1,4.0,True,,100.326,False,False,26.9,31.7,46.0,1008.1,1.8,False,2025,4,Bahrain Grand Prix
+ALB,Williams,15.0,1.0,SOFT,15.0,True,1,5.0,True,,100.821,False,False,26.9,31.7,47.0,1008.1,2.0,False,2025,4,Bahrain Grand Prix
+ALB,Williams,16.0,1.0,SOFT,16.0,True,1,6.0,False,,102.382,True,False,26.8,31.4,47.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+ALB,Williams,17.0,2.0,HARD,1.0,True,1,16.0,False,,119.592,False,True,26.8,31.1,48.0,1008.1,2.6,False,2025,4,Bahrain Grand Prix
+ALB,Williams,18.0,2.0,HARD,2.0,True,1,16.0,True,,97.209,False,False,26.7,31.2,48.0,1008.1,2.3,False,2025,4,Bahrain Grand Prix
+ALB,Williams,19.0,2.0,HARD,3.0,True,1,16.0,True,,98.209,False,False,26.8,31.1,48.0,1008.1,2.1,False,2025,4,Bahrain Grand Prix
+ALB,Williams,20.0,2.0,HARD,4.0,True,1,15.0,True,,97.673,False,False,26.7,31.1,47.0,1008.2,2.3,False,2025,4,Bahrain Grand Prix
+ALB,Williams,21.0,2.0,HARD,5.0,True,1,15.0,True,,98.047,False,False,26.7,31.0,48.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+ALB,Williams,22.0,2.0,HARD,6.0,True,1,15.0,True,,98.474,False,False,26.7,31.2,47.0,1008.2,1.1,False,2025,4,Bahrain Grand Prix
+ALB,Williams,23.0,2.0,HARD,7.0,True,1,14.0,True,,97.884,False,False,26.8,31.2,47.0,1008.3,1.7,False,2025,4,Bahrain Grand Prix
+ALB,Williams,24.0,2.0,HARD,8.0,True,1,14.0,True,,98.023,False,False,26.7,31.1,47.0,1008.2,2.0,False,2025,4,Bahrain Grand Prix
+ALB,Williams,25.0,2.0,HARD,9.0,True,1,14.0,True,,98.591,False,False,26.7,31.1,46.0,1008.2,2.4,False,2025,4,Bahrain Grand Prix
+ALB,Williams,26.0,2.0,HARD,10.0,True,1,14.0,True,,98.698,False,False,26.7,31.1,46.0,1008.2,2.2,False,2025,4,Bahrain Grand Prix
+ALB,Williams,27.0,2.0,HARD,11.0,True,1,13.0,True,,98.707,False,False,26.7,30.8,47.0,1008.1,2.0,False,2025,4,Bahrain Grand Prix
+ALB,Williams,28.0,2.0,HARD,12.0,True,1,11.0,True,,98.83,False,False,26.7,31.0,47.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+ALB,Williams,29.0,2.0,HARD,13.0,True,1,8.0,True,,98.148,False,False,26.7,31.0,47.0,1008.2,1.8,False,2025,4,Bahrain Grand Prix
+ALB,Williams,30.0,2.0,HARD,14.0,True,1,8.0,True,,99.164,False,False,26.7,31.2,47.0,1008.3,1.1,False,2025,4,Bahrain Grand Prix
+ALB,Williams,31.0,2.0,HARD,15.0,True,1,8.0,True,,99.781,False,False,26.8,31.4,46.0,1008.3,1.9,False,2025,4,Bahrain Grand Prix
+ALB,Williams,32.0,2.0,HARD,16.0,True,14,9.0,False,,127.594,True,False,26.8,30.9,46.0,1008.2,2.0,False,2025,4,Bahrain Grand Prix
+ALB,Williams,33.0,3.0,MEDIUM,1.0,True,4,13.0,False,,151.126,False,True,26.9,30.8,46.0,1008.3,2.5,False,2025,4,Bahrain Grand Prix
+ALB,Williams,34.0,3.0,MEDIUM,2.0,True,4,13.0,False,,114.496,False,False,26.8,30.8,46.0,1008.3,1.6,False,2025,4,Bahrain Grand Prix
+ALB,Williams,35.0,3.0,MEDIUM,3.0,True,41,13.0,False,,133.629,False,False,26.7,30.6,46.0,1008.4,2.9,False,2025,4,Bahrain Grand Prix
+ALB,Williams,36.0,3.0,MEDIUM,4.0,True,1,12.0,True,,99.068,False,False,26.6,30.8,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+ALB,Williams,37.0,3.0,MEDIUM,5.0,True,1,12.0,True,,97.615,False,False,26.7,30.9,46.0,1008.2,1.7,False,2025,4,Bahrain Grand Prix
+ALB,Williams,38.0,3.0,MEDIUM,6.0,True,1,12.0,True,,97.871,False,False,26.8,30.8,46.0,1008.3,1.3,False,2025,4,Bahrain Grand Prix
+ALB,Williams,39.0,3.0,MEDIUM,7.0,True,1,13.0,True,,98.87,False,False,26.8,30.7,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+ALB,Williams,40.0,3.0,MEDIUM,8.0,True,1,13.0,True,,97.631,False,False,26.8,30.5,45.0,1008.4,2.5,False,2025,4,Bahrain Grand Prix
+ALB,Williams,41.0,3.0,MEDIUM,9.0,True,1,13.0,True,,97.504,False,False,26.7,30.6,46.0,1008.5,1.9,False,2025,4,Bahrain Grand Prix
+ALB,Williams,42.0,3.0,MEDIUM,10.0,True,1,13.0,True,,97.702,False,False,26.7,30.6,46.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+ALB,Williams,43.0,3.0,MEDIUM,11.0,True,1,13.0,True,,97.667,False,False,26.7,30.6,46.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+ALB,Williams,44.0,3.0,MEDIUM,12.0,True,1,13.0,True,,97.647,False,False,26.7,30.6,46.0,1008.4,2.3,False,2025,4,Bahrain Grand Prix
+ALB,Williams,45.0,3.0,MEDIUM,13.0,True,1,13.0,True,,97.696,False,False,26.8,30.5,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+ALB,Williams,46.0,3.0,MEDIUM,14.0,True,1,13.0,True,,98.333,False,False,26.8,30.6,45.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+ALB,Williams,47.0,3.0,MEDIUM,15.0,True,1,12.0,True,,97.141,False,False,26.8,30.5,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+ALB,Williams,48.0,3.0,MEDIUM,16.0,True,1,12.0,True,,97.544,False,False,26.8,30.7,45.0,1008.4,1.7,False,2025,4,Bahrain Grand Prix
+ALB,Williams,49.0,3.0,MEDIUM,17.0,True,1,12.0,True,,97.627,False,False,26.8,30.7,45.0,1008.4,1.0,False,2025,4,Bahrain Grand Prix
+ALB,Williams,50.0,3.0,MEDIUM,18.0,True,1,12.0,True,,97.863,False,False,26.8,30.5,45.0,1008.4,1.5,False,2025,4,Bahrain Grand Prix
+ALB,Williams,51.0,3.0,MEDIUM,19.0,True,1,12.0,True,,97.81,False,False,26.9,30.4,44.0,1008.4,2.2,False,2025,4,Bahrain Grand Prix
+ALB,Williams,52.0,3.0,MEDIUM,20.0,True,1,12.0,True,,98.581,False,False,26.9,30.4,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+ALB,Williams,53.0,3.0,MEDIUM,21.0,True,1,12.0,True,,98.427,False,False,26.9,30.2,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+ALB,Williams,54.0,3.0,MEDIUM,22.0,True,1,12.0,True,,98.614,False,False,26.9,30.5,44.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+ALB,Williams,55.0,3.0,MEDIUM,23.0,True,1,12.0,True,,98.816,False,False,26.9,30.3,44.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+ALB,Williams,56.0,3.0,MEDIUM,24.0,True,1,12.0,True,,99.22,False,False,26.9,30.3,43.0,1008.5,1.8,False,2025,4,Bahrain Grand Prix
+ALB,Williams,57.0,3.0,MEDIUM,25.0,True,1,12.0,True,,99.664,False,False,26.9,30.4,43.0,1008.5,1.7,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,1.0,1.0,SOFT,1.0,True,1,16.0,False,,108.113,False,False,27.2,31.9,44.0,1008.0,3.6,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,2.0,1.0,SOFT,2.0,True,1,16.0,True,,99.603,False,False,27.1,31.9,45.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,3.0,1.0,SOFT,3.0,True,1,16.0,True,,99.767,False,False,27.1,31.8,45.0,1008.0,2.8,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,4.0,1.0,SOFT,4.0,True,1,16.0,True,,99.631,False,False,27.1,31.9,46.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,5.0,1.0,SOFT,5.0,True,1,16.0,True,,99.669,False,False,27.0,31.8,46.0,1008.0,1.9,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,6.0,1.0,SOFT,6.0,True,1,18.0,False,,102.366,True,False,27.0,31.9,46.0,1008.0,1.2,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,7.0,2.0,MEDIUM,1.0,True,1,20.0,False,,118.792,False,True,27.0,32.0,46.0,1008.1,2.4,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,8.0,2.0,MEDIUM,2.0,True,1,19.0,True,,97.392,False,False,27.0,32.0,46.0,1008.0,1.5,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,9.0,2.0,MEDIUM,3.0,True,1,19.0,True,,98.542,False,False,27.0,31.9,45.0,1008.1,2.3,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,10.0,2.0,MEDIUM,4.0,True,1,19.0,True,,99.429,False,False,27.0,31.8,45.0,1008.1,1.9,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,11.0,2.0,MEDIUM,5.0,True,1,19.0,True,,98.623,False,False,27.0,31.5,46.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,12.0,2.0,MEDIUM,6.0,True,1,18.0,True,,98.7,False,False,26.9,31.9,46.0,1008.0,1.0,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,13.0,2.0,MEDIUM,7.0,True,1,17.0,True,,98.849,False,False,26.9,31.9,46.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,14.0,2.0,MEDIUM,8.0,True,1,17.0,True,,100.03,False,False,26.9,31.7,46.0,1008.1,1.8,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,15.0,2.0,MEDIUM,9.0,True,1,14.0,True,,98.893,False,False,26.9,31.7,47.0,1008.1,2.0,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,16.0,2.0,MEDIUM,10.0,True,1,14.0,True,,99.168,False,False,26.8,31.4,47.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,17.0,2.0,MEDIUM,11.0,True,1,12.0,True,,98.749,False,False,26.8,31.1,48.0,1008.1,2.6,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,18.0,2.0,MEDIUM,12.0,True,1,13.0,True,,100.018,False,False,26.7,31.2,48.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,19.0,2.0,MEDIUM,13.0,True,1,13.0,True,,98.894,False,False,26.8,31.1,48.0,1008.1,2.1,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,20.0,2.0,MEDIUM,14.0,True,1,13.0,True,,98.873,False,False,26.7,31.1,47.0,1008.2,2.3,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,21.0,2.0,MEDIUM,15.0,True,1,14.0,True,,100.764,False,False,26.7,31.0,48.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,22.0,2.0,MEDIUM,16.0,True,1,14.0,True,,99.442,False,False,26.7,31.2,47.0,1008.2,1.1,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,23.0,2.0,MEDIUM,17.0,True,1,15.0,True,,100.365,False,False,26.8,31.2,47.0,1008.3,1.7,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,24.0,2.0,MEDIUM,18.0,True,1,15.0,True,,99.522,False,False,26.7,31.1,47.0,1008.2,2.0,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,25.0,2.0,MEDIUM,19.0,True,1,15.0,True,,99.795,False,False,26.7,31.1,46.0,1008.2,2.4,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,26.0,2.0,MEDIUM,20.0,True,1,15.0,True,,99.588,False,False,26.7,31.1,46.0,1008.2,2.2,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,27.0,2.0,MEDIUM,21.0,True,1,14.0,True,,99.465,False,False,26.7,30.8,47.0,1008.1,2.0,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,28.0,2.0,MEDIUM,22.0,True,1,13.0,False,,102.076,True,False,26.7,31.0,47.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,29.0,3.0,HARD,1.0,True,1,19.0,False,,118.186,False,True,26.7,31.0,47.0,1008.2,1.8,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,30.0,3.0,HARD,2.0,True,1,19.0,True,,96.952,False,False,26.8,31.3,46.0,1008.3,1.4,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,31.0,3.0,HARD,3.0,True,1,19.0,True,,97.158,False,False,26.8,31.4,46.0,1008.3,1.9,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,32.0,3.0,HARD,4.0,True,14,19.0,False,,129.98,False,False,26.8,30.9,46.0,1008.2,2.0,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,33.0,3.0,HARD,5.0,True,4,16.0,False,,135.283,False,False,26.9,30.8,46.0,1008.3,2.5,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,34.0,3.0,HARD,6.0,True,4,16.0,False,,112.965,False,False,26.8,30.8,46.0,1008.3,1.6,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,35.0,3.0,HARD,7.0,True,41,16.0,False,,125.508,False,False,26.7,30.6,46.0,1008.4,2.9,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,36.0,3.0,HARD,8.0,True,1,17.0,True,,100.318,False,False,26.6,30.8,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,37.0,3.0,HARD,9.0,True,1,17.0,True,,98.467,False,False,26.7,30.9,46.0,1008.2,1.7,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,38.0,3.0,HARD,10.0,True,1,17.0,True,,97.831,False,False,26.8,30.8,46.0,1008.3,1.3,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,39.0,3.0,HARD,11.0,True,1,17.0,True,,98.329,False,False,26.8,30.7,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,40.0,3.0,HARD,12.0,True,1,17.0,True,,98.342,False,False,26.8,30.5,45.0,1008.4,2.5,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,41.0,3.0,HARD,13.0,True,1,17.0,True,,98.686,False,False,26.7,30.6,46.0,1008.5,1.9,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,42.0,3.0,HARD,14.0,True,1,17.0,True,,98.561,False,False,26.7,30.6,46.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,43.0,3.0,HARD,15.0,True,1,17.0,True,,99.073,False,False,26.7,30.6,46.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,44.0,3.0,HARD,16.0,True,1,16.0,True,,97.724,False,False,26.8,30.7,45.0,1008.4,2.1,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,45.0,3.0,HARD,17.0,True,1,16.0,True,,98.019,False,False,26.8,30.5,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,46.0,3.0,HARD,18.0,True,1,16.0,True,,97.793,False,False,26.8,30.6,45.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,47.0,3.0,HARD,19.0,True,1,16.0,True,,97.762,False,False,26.8,30.5,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,48.0,3.0,HARD,20.0,True,1,16.0,True,,98.021,False,False,26.8,30.7,45.0,1008.4,1.7,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,49.0,3.0,HARD,21.0,True,1,16.0,True,,97.985,False,False,26.8,30.7,45.0,1008.4,1.0,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,50.0,3.0,HARD,22.0,True,1,16.0,True,,98.142,False,False,26.8,30.5,45.0,1008.4,1.5,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,51.0,3.0,HARD,23.0,True,1,16.0,True,,98.266,False,False,26.9,30.4,44.0,1008.4,2.2,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,52.0,3.0,HARD,24.0,True,1,16.0,True,,98.205,False,False,26.9,30.2,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,53.0,3.0,HARD,25.0,True,1,16.0,True,,98.495,False,False,26.9,30.2,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,54.0,3.0,HARD,26.0,True,1,16.0,True,,99.003,False,False,26.9,30.5,44.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,55.0,3.0,HARD,27.0,True,1,16.0,True,,98.297,False,False,26.9,30.3,44.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,56.0,3.0,HARD,28.0,True,1,16.0,True,,98.784,False,False,26.9,30.3,43.0,1008.5,1.8,False,2025,4,Bahrain Grand Prix
+HAD,Racing Bulls,57.0,3.0,HARD,29.0,True,1,16.0,True,,98.496,False,False,26.9,30.4,43.0,1008.5,1.7,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,1.0,1.0,SOFT,1.0,True,1,11.0,False,,105.172,False,False,27.2,31.9,44.0,1008.0,3.6,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,2.0,1.0,SOFT,2.0,True,1,11.0,True,,99.172,False,False,27.1,31.9,45.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,3.0,1.0,SOFT,3.0,True,1,11.0,True,,98.714,False,False,27.1,31.8,45.0,1008.0,2.8,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,4.0,1.0,SOFT,4.0,True,1,11.0,True,,98.722,False,False,27.1,31.9,46.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,5.0,1.0,SOFT,5.0,True,1,11.0,True,,99.295,False,False,27.0,31.8,46.0,1008.0,1.9,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,6.0,1.0,SOFT,6.0,True,1,11.0,True,,99.286,False,False,27.0,31.9,46.0,1008.0,1.2,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,7.0,1.0,SOFT,7.0,True,1,11.0,True,,99.457,False,False,27.0,32.0,46.0,1008.1,2.4,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,8.0,1.0,SOFT,8.0,True,1,11.0,True,,99.813,False,False,27.0,32.0,46.0,1008.1,2.6,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,9.0,1.0,SOFT,9.0,True,1,12.0,False,,103.531,True,False,27.0,32.0,45.0,1008.0,2.6,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,10.0,2.0,MEDIUM,1.0,True,1,18.0,False,,118.082,False,True,27.0,31.8,45.0,1008.1,1.9,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,11.0,2.0,MEDIUM,2.0,True,1,18.0,True,,97.745,False,False,27.0,31.5,46.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,12.0,2.0,MEDIUM,3.0,True,1,17.0,True,,98.013,False,False,26.9,31.5,46.0,1008.0,1.9,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,13.0,2.0,MEDIUM,4.0,True,1,16.0,True,,98.425,False,False,26.9,31.9,46.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,14.0,2.0,MEDIUM,5.0,True,1,15.0,True,,98.173,False,False,26.9,31.7,46.0,1008.1,1.8,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,15.0,2.0,MEDIUM,6.0,True,1,12.0,True,,98.312,False,False,26.9,31.7,47.0,1008.1,2.0,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,16.0,2.0,MEDIUM,7.0,True,1,11.0,True,,98.702,False,False,26.8,31.4,47.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,17.0,2.0,MEDIUM,8.0,True,1,10.0,True,,98.968,False,False,26.8,31.1,48.0,1008.1,2.6,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,18.0,2.0,MEDIUM,9.0,True,1,9.0,True,,98.549,False,False,26.7,31.2,48.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,19.0,2.0,MEDIUM,10.0,True,1,9.0,True,,98.298,False,False,26.8,31.1,48.0,1008.1,2.1,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,20.0,2.0,MEDIUM,11.0,True,1,9.0,True,,99.266,False,False,26.7,31.1,47.0,1008.2,2.3,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,21.0,2.0,MEDIUM,12.0,True,1,9.0,True,,98.973,False,False,26.7,31.0,48.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,22.0,2.0,MEDIUM,13.0,True,1,10.0,True,,99.897,False,False,26.7,31.2,47.0,1008.2,1.1,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,23.0,2.0,MEDIUM,14.0,True,1,10.0,True,,98.842,False,False,26.8,31.2,47.0,1008.3,1.7,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,24.0,2.0,MEDIUM,15.0,True,1,10.0,True,,99.422,False,False,26.7,31.1,47.0,1008.2,2.0,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,25.0,2.0,MEDIUM,16.0,True,1,10.0,True,,99.323,False,False,26.7,31.1,46.0,1008.2,2.4,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,26.0,2.0,MEDIUM,17.0,True,1,9.0,True,,99.752,False,False,26.7,31.1,46.0,1008.2,2.2,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,27.0,2.0,MEDIUM,18.0,True,1,9.0,True,,99.521,False,False,26.7,30.8,47.0,1008.1,2.0,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,28.0,2.0,MEDIUM,19.0,True,1,9.0,False,,101.908,True,False,26.7,31.0,47.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,29.0,3.0,HARD,1.0,True,1,17.0,False,,118.014,False,True,26.7,31.0,47.0,1008.2,1.8,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,30.0,3.0,HARD,2.0,True,1,15.0,True,,97.587,False,False,26.8,31.3,46.0,1008.3,1.4,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,31.0,3.0,HARD,3.0,True,1,15.0,True,,96.682,False,False,26.8,31.4,46.0,1008.3,1.9,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,32.0,3.0,HARD,4.0,True,14,15.0,False,,126.458,False,False,26.8,30.9,46.0,1008.2,2.0,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,33.0,3.0,HARD,5.0,True,4,9.0,False,,133.435,False,False,26.9,30.8,46.0,1008.3,2.5,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,34.0,3.0,HARD,6.0,True,4,9.0,False,,114.942,False,False,26.8,30.8,46.0,1008.3,1.6,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,35.0,3.0,HARD,7.0,True,41,9.0,False,,137.645,False,False,26.7,30.6,46.0,1008.4,2.9,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,36.0,3.0,HARD,8.0,True,1,9.0,True,,98.497,False,False,26.6,30.8,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,37.0,3.0,HARD,9.0,True,1,9.0,True,,97.578,False,False,26.7,30.9,46.0,1008.2,1.7,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,38.0,3.0,HARD,10.0,True,1,9.0,True,,98.144,False,False,26.8,30.8,46.0,1008.3,1.3,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,39.0,3.0,HARD,11.0,True,1,9.0,True,,97.529,False,False,26.8,30.7,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,40.0,3.0,HARD,12.0,True,1,9.0,True,,97.493,False,False,26.8,30.5,45.0,1008.4,2.5,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,41.0,3.0,HARD,13.0,True,1,9.0,True,,97.535,False,False,26.8,30.6,46.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,42.0,3.0,HARD,14.0,True,1,9.0,True,,97.533,False,False,26.7,30.6,46.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,43.0,3.0,HARD,15.0,True,1,9.0,True,,97.776,False,False,26.7,30.6,46.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,44.0,3.0,HARD,16.0,True,1,9.0,True,,97.882,False,False,26.7,30.6,46.0,1008.4,2.3,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,45.0,3.0,HARD,17.0,True,1,10.0,True,,99.001,False,False,26.8,30.5,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,46.0,3.0,HARD,18.0,True,1,12.0,True,,99.544,False,False,26.8,30.6,45.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,47.0,3.0,HARD,19.0,True,1,13.0,True,,98.916,False,False,26.8,30.5,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,48.0,3.0,HARD,20.0,True,1,13.0,True,,98.35,False,False,26.8,30.7,45.0,1008.4,1.7,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,49.0,3.0,HARD,21.0,True,1,13.0,True,,98.193,False,False,26.8,30.7,45.0,1008.4,1.0,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,50.0,3.0,HARD,22.0,True,1,14.0,True,,99.473,False,False,26.8,30.5,45.0,1008.4,1.5,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,51.0,3.0,HARD,23.0,True,1,14.0,True,,98.58,False,False,26.9,30.4,44.0,1008.4,2.2,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,52.0,3.0,HARD,24.0,True,1,14.0,True,,98.395,False,False,26.9,30.4,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,53.0,3.0,HARD,25.0,True,1,14.0,True,,98.434,False,False,26.9,30.2,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,54.0,3.0,HARD,26.0,True,1,14.0,True,,98.557,False,False,26.9,30.5,44.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,55.0,3.0,HARD,27.0,True,1,14.0,True,,98.557,False,False,26.9,30.3,44.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,56.0,3.0,HARD,28.0,True,1,14.0,True,,98.811,False,False,26.9,30.3,43.0,1008.5,1.8,False,2025,4,Bahrain Grand Prix
+DOO,Alpine,57.0,3.0,HARD,29.0,True,1,14.0,True,,99.367,False,False,26.9,30.4,43.0,1008.5,1.7,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,1.0,1.0,MEDIUM,1.0,True,1,12.0,False,,105.786,False,False,27.2,31.9,44.0,1008.0,3.6,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,2.0,1.0,MEDIUM,2.0,True,1,13.0,True,,100.514,False,False,27.1,31.9,45.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,3.0,1.0,MEDIUM,3.0,True,1,14.0,True,,100.017,False,False,27.1,31.8,45.0,1008.0,2.8,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,4.0,1.0,MEDIUM,4.0,True,1,14.0,True,,99.318,False,False,27.1,31.9,46.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,5.0,1.0,MEDIUM,5.0,True,1,15.0,True,,100.555,False,False,27.0,31.8,46.0,1008.0,1.9,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,6.0,1.0,MEDIUM,6.0,True,1,15.0,True,,99.589,False,False,27.0,31.9,46.0,1008.0,1.2,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,7.0,1.0,MEDIUM,7.0,True,1,15.0,True,,99.919,False,False,27.0,32.0,46.0,1008.1,2.4,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,8.0,1.0,MEDIUM,8.0,True,1,15.0,True,,100.195,False,False,27.0,32.0,46.0,1008.0,1.5,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,9.0,1.0,MEDIUM,9.0,True,1,14.0,True,,100.234,False,False,27.0,32.0,45.0,1008.0,2.6,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,10.0,1.0,MEDIUM,10.0,True,1,13.0,True,,100.369,False,False,27.0,31.8,45.0,1008.1,1.9,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,11.0,1.0,MEDIUM,11.0,True,1,10.0,True,,100.011,False,False,27.0,31.5,46.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,12.0,1.0,MEDIUM,12.0,True,1,9.0,True,,99.974,False,False,26.9,31.5,46.0,1008.0,1.9,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,13.0,1.0,MEDIUM,13.0,True,1,8.0,True,,99.751,False,False,26.9,31.9,46.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,14.0,1.0,MEDIUM,14.0,True,1,8.0,True,,100.631,False,False,26.9,31.7,46.0,1008.1,1.8,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,15.0,1.0,MEDIUM,15.0,True,1,7.0,True,,100.461,False,False,26.9,31.7,47.0,1008.1,2.0,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,16.0,1.0,MEDIUM,16.0,True,1,12.0,False,,103.567,True,False,26.8,31.4,47.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,17.0,2.0,MEDIUM,1.0,True,1,19.0,False,,118.289,False,True,26.8,31.1,48.0,1008.1,2.6,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,18.0,2.0,MEDIUM,2.0,True,1,18.0,True,,98.139,False,False,26.7,31.2,48.0,1008.1,2.3,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,19.0,2.0,MEDIUM,3.0,True,1,17.0,True,,97.955,False,False,26.8,31.1,48.0,1008.1,2.1,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,20.0,2.0,MEDIUM,4.0,True,1,17.0,True,,98.474,False,False,26.7,31.1,47.0,1008.2,2.3,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,21.0,2.0,MEDIUM,5.0,True,1,17.0,True,,99.001,False,False,26.7,31.1,47.0,1008.2,1.8,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,22.0,2.0,MEDIUM,6.0,True,1,17.0,True,,98.549,False,False,26.7,31.2,47.0,1008.2,1.1,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,23.0,2.0,MEDIUM,7.0,True,1,17.0,True,,98.508,False,False,26.8,31.2,47.0,1008.3,1.7,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,24.0,2.0,MEDIUM,8.0,True,1,17.0,True,,98.759,False,False,26.7,31.1,47.0,1008.2,2.0,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,25.0,2.0,MEDIUM,9.0,True,1,17.0,True,,99.199,False,False,26.7,31.1,46.0,1008.2,2.4,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,26.0,2.0,MEDIUM,10.0,True,1,16.0,True,,98.311,False,False,26.7,31.1,46.0,1008.2,2.2,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,27.0,2.0,MEDIUM,11.0,True,1,15.0,True,,98.679,False,False,26.7,30.8,47.0,1008.1,2.0,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,28.0,2.0,MEDIUM,12.0,True,1,12.0,True,,98.897,False,False,26.7,31.0,47.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,29.0,2.0,MEDIUM,13.0,True,1,11.0,True,,98.702,False,False,26.7,31.0,47.0,1008.2,1.8,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,30.0,2.0,MEDIUM,14.0,True,1,11.0,True,,98.477,False,False,26.7,31.2,47.0,1008.3,1.1,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,31.0,2.0,MEDIUM,15.0,True,1,13.0,True,,100.181,False,False,26.8,31.4,46.0,1008.3,1.9,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,32.0,2.0,MEDIUM,16.0,True,14,14.0,False,,126.361,True,False,26.8,30.9,46.0,1008.2,2.0,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,33.0,3.0,HARD,1.0,True,4,15.0,False,,151.707,False,True,26.9,30.8,46.0,1008.3,2.5,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,34.0,3.0,HARD,2.0,True,4,15.0,False,,111.67,False,False,26.8,30.8,46.0,1008.3,1.6,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,35.0,3.0,HARD,3.0,True,41,15.0,False,,130.361,False,False,26.7,30.6,46.0,1008.4,2.9,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,36.0,3.0,HARD,4.0,True,1,18.0,True,,100.731,False,False,26.6,30.8,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,37.0,3.0,HARD,5.0,True,1,18.0,True,,98.646,False,False,26.7,30.9,46.0,1008.2,1.7,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,38.0,3.0,HARD,6.0,True,1,18.0,True,,97.906,False,False,26.8,30.8,46.0,1008.3,1.3,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,39.0,3.0,HARD,7.0,True,1,18.0,True,,98.391,False,False,26.8,30.7,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,40.0,3.0,HARD,8.0,True,1,18.0,True,,98.388,False,False,26.8,30.5,45.0,1008.4,2.5,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,41.0,3.0,HARD,9.0,True,1,18.0,True,,98.53,False,False,26.7,30.6,46.0,1008.5,1.9,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,42.0,3.0,HARD,10.0,True,1,18.0,True,,98.683,False,False,26.7,30.6,46.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,43.0,3.0,HARD,11.0,True,1,18.0,True,,98.974,False,False,26.7,30.6,46.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,44.0,3.0,HARD,12.0,True,1,17.0,True,,98.268,False,False,26.8,30.7,45.0,1008.4,2.1,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,45.0,3.0,HARD,13.0,True,1,17.0,True,,98.421,False,False,26.8,30.5,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,46.0,3.0,HARD,14.0,True,1,17.0,True,,98.02,False,False,26.8,30.6,45.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,47.0,3.0,HARD,15.0,True,1,17.0,True,,98.118,False,False,26.8,30.5,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,48.0,3.0,HARD,16.0,True,1,17.0,True,,98.329,False,False,26.8,30.7,45.0,1008.4,1.7,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,49.0,3.0,HARD,17.0,True,1,17.0,True,,98.542,False,False,26.8,30.7,45.0,1008.4,1.0,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,50.0,3.0,HARD,18.0,True,1,17.0,True,,98.116,False,False,26.8,30.5,45.0,1008.4,1.5,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,51.0,3.0,HARD,19.0,True,1,17.0,True,,98.237,False,False,26.9,30.4,44.0,1008.4,2.2,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,52.0,3.0,HARD,20.0,True,1,17.0,True,,98.61,False,False,26.9,30.2,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,53.0,3.0,HARD,21.0,True,1,17.0,True,,98.601,False,False,26.9,30.2,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,54.0,3.0,HARD,22.0,True,1,17.0,True,,98.442,False,False,26.9,30.5,44.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,55.0,3.0,HARD,23.0,True,1,17.0,True,,98.644,False,False,26.9,30.3,43.0,1008.4,1.2,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,56.0,3.0,HARD,24.0,True,1,17.0,True,,99.318,False,False,26.9,30.3,43.0,1008.5,1.8,False,2025,4,Bahrain Grand Prix
+ALO,Aston Martin,57.0,3.0,HARD,25.0,True,1,17.0,True,,98.75,False,False,26.9,30.4,43.0,1008.5,1.7,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,1.0,1.0,MEDIUM,1.0,True,1,17.0,False,,108.467,False,False,27.2,31.9,44.0,1008.0,3.6,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,2.0,1.0,MEDIUM,2.0,True,1,17.0,True,,100.13,False,False,27.1,31.9,45.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,3.0,1.0,MEDIUM,3.0,True,1,17.0,True,,99.689,False,False,27.1,31.8,45.0,1008.0,2.8,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,4.0,1.0,MEDIUM,4.0,True,1,17.0,True,,99.641,False,False,27.1,31.9,46.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,5.0,1.0,MEDIUM,5.0,True,1,17.0,True,,99.958,False,False,27.0,31.8,46.0,1008.0,1.9,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,6.0,1.0,MEDIUM,6.0,True,1,16.0,True,,99.706,False,False,27.0,31.9,46.0,1008.0,1.2,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,7.0,1.0,MEDIUM,7.0,True,1,16.0,True,,99.609,False,False,27.0,32.0,46.0,1008.1,2.4,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,8.0,1.0,MEDIUM,8.0,True,1,16.0,True,,99.987,False,False,27.0,32.0,46.0,1008.0,1.5,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,9.0,1.0,MEDIUM,9.0,True,1,15.0,True,,100.068,False,False,27.0,32.0,45.0,1008.0,2.6,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,10.0,1.0,MEDIUM,10.0,True,1,14.0,True,,100.299,False,False,27.0,31.8,45.0,1008.1,1.9,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,11.0,1.0,MEDIUM,11.0,True,1,11.0,True,,100.264,False,False,27.0,31.5,46.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,12.0,1.0,MEDIUM,12.0,True,1,10.0,True,,100.148,False,False,26.9,31.5,46.0,1008.0,1.9,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,13.0,1.0,MEDIUM,13.0,True,1,9.0,True,,99.968,False,False,26.9,31.9,46.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,14.0,1.0,MEDIUM,14.0,True,1,14.0,False,,103.984,True,False,26.9,31.7,46.0,1008.1,1.8,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,15.0,2.0,HARD,1.0,True,1,19.0,False,,120.808,False,True,26.9,31.7,47.0,1008.1,2.0,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,16.0,2.0,HARD,2.0,True,1,19.0,True,,97.86,False,False,26.8,31.4,47.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,17.0,2.0,HARD,3.0,True,1,18.0,True,,98.194,False,False,26.8,31.1,48.0,1008.1,2.6,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,18.0,2.0,HARD,4.0,True,1,19.0,True,,99.836,False,False,26.7,31.2,48.0,1008.1,2.3,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,19.0,2.0,HARD,5.0,True,1,19.0,True,,98.942,False,False,26.8,31.1,48.0,1008.1,2.1,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,20.0,2.0,HARD,6.0,True,1,19.0,True,,98.845,False,False,26.7,31.1,47.0,1008.2,2.3,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,21.0,2.0,HARD,7.0,True,1,19.0,True,,99.003,False,False,26.7,31.1,47.0,1008.2,1.8,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,22.0,2.0,HARD,8.0,True,1,19.0,True,,99.063,False,False,26.7,31.2,47.0,1008.2,1.1,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,23.0,2.0,HARD,9.0,True,1,19.0,True,,99.189,False,False,26.8,31.2,47.0,1008.3,1.7,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,24.0,2.0,HARD,10.0,True,1,19.0,True,,99.035,False,False,26.7,31.1,46.0,1008.2,1.9,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,25.0,2.0,HARD,11.0,True,1,19.0,True,,99.146,False,False,26.7,31.1,46.0,1008.2,2.4,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,26.0,2.0,HARD,12.0,True,1,19.0,True,,99.321,False,False,26.7,31.1,46.0,1008.2,2.2,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,27.0,2.0,HARD,13.0,True,1,18.0,True,,99.316,False,False,26.7,30.9,47.0,1008.1,2.3,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,28.0,2.0,HARD,14.0,True,1,18.0,True,,100.768,False,False,26.7,31.0,47.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,29.0,2.0,HARD,15.0,True,1,16.0,True,,99.397,False,False,26.7,31.0,47.0,1008.2,1.8,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,30.0,2.0,HARD,16.0,True,1,17.0,True,,99.942,False,False,26.8,31.3,46.0,1008.3,1.4,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,31.0,2.0,HARD,17.0,True,1,17.0,True,,99.113,False,False,26.8,31.4,46.0,1008.3,1.9,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,32.0,2.0,HARD,18.0,True,14,16.0,False,,129.302,True,False,26.8,30.9,46.0,1008.2,2.0,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,33.0,3.0,SOFT,1.0,True,4,18.0,False,,152.114,False,True,26.9,30.8,46.0,1008.3,2.5,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,34.0,3.0,SOFT,2.0,True,4,18.0,False,,110.117,False,False,26.7,30.9,46.0,1008.4,2.1,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,35.0,3.0,SOFT,3.0,True,41,18.0,False,,120.46,False,False,26.7,30.6,46.0,1008.4,2.9,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,36.0,3.0,SOFT,4.0,True,1,16.0,True,,99.012,False,False,26.6,30.8,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,37.0,3.0,SOFT,5.0,True,1,16.0,True,,98.358,False,False,26.7,30.9,46.0,1008.2,1.7,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,38.0,3.0,SOFT,6.0,True,1,16.0,True,,97.827,False,False,26.8,30.8,46.0,1008.3,1.3,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,39.0,3.0,SOFT,7.0,True,1,16.0,True,,98.41,False,False,26.8,30.7,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,40.0,3.0,SOFT,8.0,True,1,16.0,True,,98.358,False,False,26.8,30.5,45.0,1008.4,2.5,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,41.0,3.0,SOFT,9.0,True,1,15.0,True,,97.69,False,False,26.7,30.6,46.0,1008.5,1.9,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,42.0,3.0,SOFT,10.0,True,1,14.0,True,,97.569,False,False,26.7,30.6,46.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,43.0,3.0,SOFT,11.0,True,1,14.0,True,,97.48,False,False,26.7,30.6,46.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,44.0,3.0,SOFT,12.0,True,1,14.0,True,,97.38,False,False,26.7,30.6,46.0,1008.4,2.3,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,45.0,3.0,SOFT,13.0,True,1,14.0,True,,97.536,False,False,26.8,30.5,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,46.0,3.0,SOFT,14.0,True,1,14.0,True,,97.727,False,False,26.8,30.6,45.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,47.0,3.0,SOFT,15.0,True,1,14.0,True,,97.934,False,False,26.8,30.5,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,48.0,3.0,SOFT,16.0,True,1,14.0,True,,97.895,False,False,26.8,30.7,45.0,1008.4,1.7,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,49.0,3.0,SOFT,17.0,True,1,14.0,True,,97.797,False,False,26.8,30.7,45.0,1008.4,1.0,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,50.0,3.0,SOFT,18.0,True,1,13.0,True,,97.732,False,False,26.8,30.5,45.0,1008.4,1.5,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,51.0,3.0,SOFT,19.0,True,1,13.0,True,,97.977,False,False,26.9,30.4,44.0,1008.4,2.2,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,52.0,3.0,SOFT,20.0,True,1,13.0,True,,97.734,False,False,26.9,30.4,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,53.0,3.0,SOFT,21.0,True,1,13.0,True,,98.149,False,False,26.9,30.2,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,54.0,3.0,SOFT,22.0,True,1,13.0,True,,98.406,False,False,26.9,30.5,44.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,55.0,3.0,SOFT,23.0,True,1,13.0,True,,98.143,False,False,26.9,30.3,44.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,56.0,3.0,SOFT,24.0,True,1,13.0,True,,98.395,False,False,26.9,30.3,43.0,1008.5,1.8,False,2025,4,Bahrain Grand Prix
+LAW,Racing Bulls,57.0,3.0,SOFT,25.0,True,1,13.0,True,,99.672,False,False,26.9,30.4,43.0,1008.5,1.7,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,1.0,1.0,SOFT,1.0,True,1,18.0,False,,108.838,False,False,27.2,31.9,44.0,1008.0,3.6,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,2.0,1.0,SOFT,2.0,True,1,18.0,True,,100.25,False,False,27.1,31.9,45.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,3.0,1.0,SOFT,3.0,True,1,18.0,True,,99.708,False,False,27.1,31.8,45.0,1008.0,2.8,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,4.0,1.0,SOFT,4.0,True,1,18.0,True,,99.844,False,False,27.1,31.9,46.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,5.0,1.0,SOFT,5.0,True,1,18.0,True,,99.974,False,False,27.0,31.8,46.0,1008.0,1.9,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,6.0,1.0,SOFT,6.0,True,1,17.0,True,,99.805,False,False,27.0,31.9,46.0,1008.0,1.2,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,7.0,1.0,SOFT,7.0,True,1,17.0,True,,99.855,False,False,27.0,32.0,46.0,1008.1,2.4,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,8.0,1.0,SOFT,8.0,True,1,17.0,True,,100.399,False,False,27.0,32.0,46.0,1008.0,1.5,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,9.0,1.0,SOFT,9.0,True,1,16.0,True,,100.148,False,False,27.0,32.0,45.0,1008.0,2.6,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,10.0,1.0,SOFT,10.0,True,1,15.0,True,,100.519,False,False,27.0,31.8,45.0,1008.1,1.9,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,11.0,1.0,SOFT,11.0,True,1,12.0,True,,100.47,False,False,27.0,31.5,46.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,12.0,1.0,SOFT,12.0,True,1,14.0,False,,102.834,True,False,26.9,31.5,46.0,1008.0,1.9,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,13.0,2.0,MEDIUM,1.0,True,1,20.0,False,,117.757,False,True,26.9,31.9,46.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,14.0,2.0,MEDIUM,2.0,True,1,19.0,True,,99.024,False,False,26.9,31.7,46.0,1008.1,1.8,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,15.0,2.0,MEDIUM,3.0,True,1,18.0,True,,99.375,False,False,26.8,31.7,47.0,1008.1,1.5,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,16.0,2.0,MEDIUM,4.0,True,1,18.0,True,,99.093,False,False,26.8,31.4,47.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,17.0,2.0,MEDIUM,5.0,True,1,17.0,True,,99.699,False,False,26.8,31.1,48.0,1008.1,2.6,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,18.0,2.0,MEDIUM,6.0,True,1,17.0,True,,99.259,False,False,26.7,31.2,48.0,1008.1,2.3,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,19.0,2.0,MEDIUM,7.0,True,1,18.0,True,,99.515,False,False,26.8,31.1,48.0,1008.1,2.1,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,20.0,2.0,MEDIUM,8.0,True,1,18.0,True,,98.667,False,False,26.7,31.1,47.0,1008.2,2.3,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,21.0,2.0,MEDIUM,9.0,True,1,18.0,True,,99.226,False,False,26.7,31.1,47.0,1008.2,1.8,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,22.0,2.0,MEDIUM,10.0,True,1,18.0,True,,99.091,False,False,26.7,31.2,47.0,1008.2,1.1,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,23.0,2.0,MEDIUM,11.0,True,1,18.0,True,,99.143,False,False,26.8,31.2,47.0,1008.3,1.7,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,24.0,2.0,MEDIUM,12.0,True,1,18.0,True,,98.927,False,False,26.7,31.1,46.0,1008.2,1.9,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,25.0,2.0,MEDIUM,13.0,True,1,18.0,True,,99.458,False,False,26.7,31.1,46.0,1008.2,2.4,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,26.0,2.0,MEDIUM,14.0,True,1,18.0,True,,99.265,False,False,26.7,31.1,46.0,1008.2,2.2,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,27.0,2.0,MEDIUM,15.0,True,1,16.0,True,,99.457,False,False,26.7,30.9,47.0,1008.1,2.3,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,28.0,2.0,MEDIUM,16.0,True,1,16.0,True,,100.283,False,False,26.7,31.0,47.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,29.0,2.0,MEDIUM,17.0,True,1,15.0,True,,99.736,False,False,26.7,31.0,47.0,1008.2,1.8,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,30.0,2.0,MEDIUM,18.0,True,1,16.0,True,,100.035,False,False,26.7,31.2,47.0,1008.3,1.1,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,31.0,2.0,MEDIUM,19.0,True,1,16.0,True,,99.387,False,False,26.8,31.4,46.0,1008.3,1.9,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,32.0,2.0,MEDIUM,20.0,True,14,17.0,False,,130.743,True,False,26.8,30.9,46.0,1008.2,2.0,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,33.0,3.0,HARD,1.0,True,4,19.0,False,,152.62,False,True,26.9,30.8,46.0,1008.3,2.5,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,34.0,3.0,HARD,2.0,True,4,19.0,False,,111.122,False,False,26.7,30.9,46.0,1008.4,2.1,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,35.0,3.0,HARD,3.0,True,41,19.0,False,,118.93,False,False,26.7,30.6,46.0,1008.4,2.9,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,36.0,3.0,HARD,4.0,True,1,19.0,True,,100.018,False,False,26.6,30.8,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,37.0,3.0,HARD,5.0,True,1,19.0,True,,98.606,False,False,26.7,30.9,46.0,1008.2,1.7,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,38.0,3.0,HARD,6.0,True,1,19.0,True,,98.064,False,False,26.8,30.8,46.0,1008.3,1.3,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,39.0,3.0,HARD,7.0,True,1,19.0,True,,98.329,False,False,26.8,30.7,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,40.0,3.0,HARD,8.0,True,1,19.0,True,,98.375,False,False,26.8,30.5,45.0,1008.4,2.5,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,41.0,3.0,HARD,9.0,True,1,19.0,True,,98.655,False,False,26.7,30.6,46.0,1008.5,1.9,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,42.0,3.0,HARD,10.0,True,1,19.0,True,,98.537,False,False,26.7,30.6,46.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,43.0,3.0,HARD,11.0,True,1,19.0,True,,98.896,False,False,26.7,30.6,46.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,44.0,3.0,HARD,12.0,True,1,18.0,True,,100.255,False,False,26.8,30.7,45.0,1008.4,2.1,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,45.0,3.0,HARD,13.0,True,1,18.0,True,,98.28,False,False,26.8,30.5,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,46.0,3.0,HARD,14.0,True,1,18.0,True,,98.295,False,False,26.8,30.6,45.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,47.0,3.0,HARD,15.0,True,1,18.0,True,,98.352,False,False,26.8,30.5,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,48.0,3.0,HARD,16.0,True,1,18.0,True,,98.413,False,False,26.8,30.7,45.0,1008.4,1.7,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,49.0,3.0,HARD,17.0,True,1,18.0,True,,98.648,False,False,26.8,30.7,45.0,1008.4,1.0,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,50.0,3.0,HARD,18.0,True,1,18.0,True,,98.725,False,False,26.8,30.5,45.0,1008.4,1.5,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,51.0,3.0,HARD,19.0,True,1,18.0,True,,98.627,False,False,26.9,30.4,44.0,1008.4,2.2,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,52.0,3.0,HARD,20.0,True,1,18.0,True,,98.694,False,False,26.9,30.2,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,53.0,3.0,HARD,21.0,True,1,18.0,True,,98.796,False,False,26.9,30.2,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,54.0,3.0,HARD,22.0,True,1,18.0,True,,98.834,False,False,26.9,30.5,44.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,55.0,3.0,HARD,23.0,True,1,18.0,True,,99.064,False,False,26.9,30.3,43.0,1008.4,1.2,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,56.0,3.0,HARD,24.0,True,1,18.0,True,,99.025,False,False,26.9,30.3,43.0,1008.5,1.8,False,2025,4,Bahrain Grand Prix
+STR,Aston Martin,57.0,3.0,HARD,25.0,True,1,18.0,True,,98.98,False,False,26.9,30.4,43.0,1008.5,1.7,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,1.0,1.0,MEDIUM,1.0,True,1,19.0,False,,109.307,False,False,27.2,31.9,44.0,1008.0,3.6,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,2.0,1.0,MEDIUM,2.0,True,1,19.0,True,,100.45,False,False,27.1,31.9,45.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,3.0,1.0,MEDIUM,3.0,True,1,19.0,True,,99.9,False,False,27.1,31.8,45.0,1008.0,2.8,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,4.0,1.0,MEDIUM,4.0,True,1,19.0,True,,100.079,False,False,27.1,31.9,46.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,5.0,1.0,MEDIUM,5.0,True,1,19.0,True,,100.726,False,False,27.0,31.8,46.0,1008.0,1.9,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,6.0,1.0,MEDIUM,6.0,True,1,19.0,True,,99.953,False,False,27.0,31.9,46.0,1008.0,1.2,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,7.0,1.0,MEDIUM,7.0,True,1,18.0,True,,99.772,False,False,27.0,32.0,46.0,1008.1,2.4,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,8.0,1.0,MEDIUM,8.0,True,1,18.0,True,,100.131,False,False,27.0,32.0,46.0,1008.0,1.5,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,9.0,1.0,MEDIUM,9.0,True,1,17.0,True,,100.325,False,False,27.0,32.0,45.0,1008.0,2.6,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,10.0,1.0,MEDIUM,10.0,True,1,16.0,True,,100.312,False,False,27.0,31.8,45.0,1008.1,1.9,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,11.0,1.0,MEDIUM,11.0,True,1,13.0,True,,100.248,False,False,27.0,31.5,46.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,12.0,1.0,MEDIUM,12.0,True,1,12.0,True,,100.903,False,False,26.9,31.5,46.0,1008.0,1.9,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,13.0,1.0,MEDIUM,13.0,True,1,15.0,False,,102.993,True,False,26.9,31.9,46.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,14.0,2.0,HARD,1.0,True,1,20.0,False,,119.074,False,True,26.9,31.7,46.0,1008.1,1.8,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,15.0,2.0,HARD,2.0,True,1,20.0,True,,99.255,False,False,26.8,31.7,47.0,1008.1,1.5,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,16.0,2.0,HARD,3.0,True,1,20.0,True,,98.456,False,False,26.8,31.4,47.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,17.0,2.0,HARD,4.0,True,1,20.0,True,,99.262,False,False,26.8,31.1,48.0,1008.1,2.6,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,18.0,2.0,HARD,5.0,True,1,20.0,True,,99.265,False,False,26.7,31.2,48.0,1008.1,2.3,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,19.0,2.0,HARD,6.0,True,1,20.0,True,,98.953,False,False,26.8,31.1,48.0,1008.1,2.1,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,20.0,2.0,HARD,7.0,True,1,20.0,True,,98.764,False,False,26.7,31.1,47.0,1008.2,2.3,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,21.0,2.0,HARD,8.0,True,1,20.0,True,,99.32,False,False,26.7,31.1,47.0,1008.2,1.8,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,22.0,2.0,HARD,9.0,True,1,20.0,True,,99.167,False,False,26.7,31.2,47.0,1008.2,1.1,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,23.0,2.0,HARD,10.0,True,1,20.0,True,,99.252,False,False,26.8,31.2,47.0,1008.3,1.7,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,24.0,2.0,HARD,11.0,True,1,20.0,True,,99.787,False,False,26.7,31.1,46.0,1008.2,1.9,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,25.0,2.0,HARD,12.0,True,1,20.0,True,,99.358,False,False,26.7,31.1,46.0,1008.2,2.4,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,26.0,2.0,HARD,13.0,True,1,20.0,True,,99.765,False,False,26.7,31.1,46.0,1008.2,2.2,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,27.0,2.0,HARD,14.0,True,1,20.0,True,,100.319,False,False,26.7,30.9,47.0,1008.1,2.3,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,28.0,2.0,HARD,15.0,True,1,19.0,True,,99.87,False,False,26.7,31.0,47.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,29.0,2.0,HARD,16.0,True,1,18.0,True,,99.853,False,False,26.7,31.0,47.0,1008.2,1.8,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,30.0,2.0,HARD,17.0,True,1,18.0,True,,99.88,False,False,26.8,31.3,46.0,1008.3,1.4,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,31.0,2.0,HARD,18.0,True,1,18.0,True,,99.929,False,False,26.8,31.4,46.0,1008.3,1.9,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,32.0,2.0,HARD,19.0,True,14,18.0,False,,132.657,True,False,26.8,30.9,46.0,1008.2,2.0,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,33.0,3.0,MEDIUM,1.0,True,4,20.0,False,,151.899,False,True,26.9,30.8,46.0,1008.3,2.5,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,34.0,3.0,MEDIUM,2.0,True,4,20.0,False,,106.476,False,False,26.7,30.9,46.0,1008.4,2.1,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,35.0,3.0,MEDIUM,3.0,True,41,20.0,False,,116.831,False,False,26.7,30.6,46.0,1008.4,2.9,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,36.0,3.0,MEDIUM,4.0,True,1,20.0,True,,100.448,False,False,26.6,30.8,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,37.0,3.0,MEDIUM,5.0,True,1,20.0,True,,98.701,False,False,26.7,30.9,46.0,1008.2,1.7,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,38.0,3.0,MEDIUM,6.0,True,1,20.0,True,,98.006,False,False,26.8,30.8,46.0,1008.3,1.3,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,39.0,3.0,MEDIUM,7.0,True,1,20.0,True,,98.433,False,False,26.8,30.7,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,40.0,3.0,MEDIUM,8.0,True,1,20.0,True,,98.311,False,False,26.8,30.5,45.0,1008.4,2.5,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,41.0,3.0,MEDIUM,9.0,True,1,20.0,True,,98.758,False,False,26.7,30.6,46.0,1008.5,1.9,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,42.0,3.0,MEDIUM,10.0,True,1,20.0,True,,98.49,False,False,26.7,30.6,46.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,43.0,3.0,MEDIUM,11.0,True,1,20.0,True,,98.919,False,False,26.7,30.6,46.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,44.0,3.0,MEDIUM,12.0,True,1,19.0,True,,100.209,False,False,26.8,30.7,45.0,1008.4,2.1,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,45.0,3.0,MEDIUM,13.0,True,1,19.0,True,,98.554,False,False,26.8,30.5,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,46.0,3.0,MEDIUM,14.0,True,1,19.0,True,,98.151,False,False,26.8,30.6,45.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,47.0,3.0,MEDIUM,15.0,True,1,19.0,True,,98.47,False,False,26.8,30.5,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,48.0,3.0,MEDIUM,16.0,True,1,19.0,True,,98.583,False,False,26.8,30.7,45.0,1008.4,1.7,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,49.0,3.0,MEDIUM,17.0,True,1,19.0,True,,98.58,False,False,26.8,30.7,45.0,1008.4,1.0,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,50.0,3.0,MEDIUM,18.0,True,1,19.0,True,,98.592,False,False,26.8,30.5,45.0,1008.4,1.5,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,51.0,3.0,MEDIUM,19.0,True,1,19.0,True,,98.706,False,False,26.9,30.4,44.0,1008.4,2.2,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,52.0,3.0,MEDIUM,20.0,True,1,19.0,True,,98.551,False,False,26.9,30.2,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,53.0,3.0,MEDIUM,21.0,True,1,19.0,True,,98.973,False,False,26.9,30.2,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,54.0,3.0,MEDIUM,22.0,True,1,19.0,True,,98.936,False,False,26.9,30.5,44.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,55.0,3.0,MEDIUM,23.0,True,1,19.0,True,,99.001,False,False,26.9,30.3,43.0,1008.4,1.2,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,56.0,3.0,MEDIUM,24.0,True,1,19.0,True,,99.381,False,False,26.9,30.3,43.0,1008.5,1.8,False,2025,4,Bahrain Grand Prix
+BOR,Kick Sauber,57.0,3.0,MEDIUM,25.0,True,1,19.0,True,,99.063,False,False,26.9,30.4,43.0,1008.5,1.7,False,2025,4,Bahrain Grand Prix
+SAI,Williams,1.0,1.0,SOFT,4.0,False,1,6.0,False,,102.77,False,False,27.2,31.9,44.0,1008.0,3.6,False,2025,4,Bahrain Grand Prix
+SAI,Williams,2.0,1.0,SOFT,5.0,False,1,6.0,True,,98.185,False,False,27.1,31.9,45.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+SAI,Williams,3.0,1.0,SOFT,6.0,False,1,6.0,True,,98.389,False,False,27.1,31.8,45.0,1008.0,2.8,False,2025,4,Bahrain Grand Prix
+SAI,Williams,4.0,1.0,SOFT,7.0,False,1,6.0,True,,98.62,False,False,27.1,31.9,46.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+SAI,Williams,5.0,1.0,SOFT,8.0,False,1,8.0,True,,101.021,False,False,27.0,31.6,46.0,1008.0,2.1,False,2025,4,Bahrain Grand Prix
+SAI,Williams,6.0,1.0,SOFT,9.0,False,1,8.0,True,,99.023,False,False,27.0,31.9,46.0,1008.0,1.2,False,2025,4,Bahrain Grand Prix
+SAI,Williams,7.0,1.0,SOFT,10.0,False,1,8.0,True,,99.33,False,False,27.0,32.0,46.0,1008.1,2.4,False,2025,4,Bahrain Grand Prix
+SAI,Williams,8.0,1.0,SOFT,11.0,False,1,8.0,True,,99.906,False,False,27.0,32.0,46.0,1008.1,2.6,False,2025,4,Bahrain Grand Prix
+SAI,Williams,9.0,1.0,SOFT,12.0,False,1,10.0,True,,102.895,False,False,27.0,32.0,45.0,1008.0,2.6,False,2025,4,Bahrain Grand Prix
+SAI,Williams,10.0,1.0,SOFT,13.0,False,1,10.0,True,,100.164,False,False,27.0,31.8,45.0,1008.1,1.9,False,2025,4,Bahrain Grand Prix
+SAI,Williams,11.0,1.0,SOFT,14.0,False,1,6.0,True,,100.015,False,False,27.0,31.5,46.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+SAI,Williams,12.0,1.0,SOFT,15.0,False,1,6.0,True,,100.25,False,False,26.9,31.5,46.0,1008.0,1.9,False,2025,4,Bahrain Grand Prix
+SAI,Williams,13.0,1.0,SOFT,16.0,False,1,5.0,True,,100.277,False,False,26.9,31.9,46.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+SAI,Williams,14.0,1.0,SOFT,17.0,False,1,5.0,False,,102.908,True,False,26.9,31.7,46.0,1008.1,1.8,False,2025,4,Bahrain Grand Prix
+SAI,Williams,15.0,2.0,MEDIUM,1.0,True,1,16.0,False,,118.303,False,True,26.9,31.7,47.0,1008.1,2.0,False,2025,4,Bahrain Grand Prix
+SAI,Williams,16.0,2.0,MEDIUM,2.0,True,1,15.0,True,,96.954,False,False,26.8,31.4,47.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+SAI,Williams,17.0,2.0,MEDIUM,3.0,True,1,13.0,True,,97.867,False,False,26.8,31.1,48.0,1008.1,2.6,False,2025,4,Bahrain Grand Prix
+SAI,Williams,18.0,2.0,MEDIUM,4.0,True,1,12.0,True,,97.809,False,False,26.7,31.2,48.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+SAI,Williams,19.0,2.0,MEDIUM,5.0,True,1,12.0,True,,98.259,False,False,26.8,31.1,48.0,1008.1,2.1,False,2025,4,Bahrain Grand Prix
+SAI,Williams,20.0,2.0,MEDIUM,6.0,True,1,12.0,True,,98.427,False,False,26.7,31.1,47.0,1008.2,2.3,False,2025,4,Bahrain Grand Prix
+SAI,Williams,21.0,2.0,MEDIUM,7.0,True,1,12.0,True,,98.718,False,False,26.7,31.0,48.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+SAI,Williams,22.0,2.0,MEDIUM,8.0,True,1,12.0,True,,98.555,False,False,26.7,31.2,47.0,1008.2,1.1,False,2025,4,Bahrain Grand Prix
+SAI,Williams,23.0,2.0,MEDIUM,9.0,True,1,12.0,True,,98.631,False,False,26.8,31.2,47.0,1008.3,1.7,False,2025,4,Bahrain Grand Prix
+SAI,Williams,24.0,2.0,MEDIUM,10.0,True,1,12.0,True,,98.782,False,False,26.7,31.1,47.0,1008.2,2.0,False,2025,4,Bahrain Grand Prix
+SAI,Williams,25.0,2.0,MEDIUM,11.0,True,1,12.0,True,,99.068,False,False,26.7,31.1,46.0,1008.2,2.4,False,2025,4,Bahrain Grand Prix
+SAI,Williams,26.0,2.0,MEDIUM,12.0,True,1,12.0,True,,99.212,False,False,26.7,31.1,46.0,1008.2,2.2,False,2025,4,Bahrain Grand Prix
+SAI,Williams,27.0,2.0,MEDIUM,13.0,True,1,11.0,True,,99.302,False,False,26.7,30.8,47.0,1008.1,2.0,False,2025,4,Bahrain Grand Prix
+SAI,Williams,28.0,2.0,MEDIUM,14.0,True,1,8.0,True,,99.236,False,False,26.7,31.0,47.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+SAI,Williams,29.0,2.0,MEDIUM,15.0,True,1,7.0,True,,98.798,False,False,26.7,31.0,47.0,1008.2,1.8,False,2025,4,Bahrain Grand Prix
+SAI,Williams,30.0,2.0,MEDIUM,16.0,True,1,6.0,True,,99.28,False,False,26.7,31.2,47.0,1008.3,1.1,False,2025,4,Bahrain Grand Prix
+SAI,Williams,31.0,2.0,MEDIUM,17.0,True,1,6.0,True,,100.485,False,False,26.8,31.4,46.0,1008.3,1.9,False,2025,4,Bahrain Grand Prix
+SAI,Williams,32.0,2.0,MEDIUM,18.0,True,14,6.0,False,,123.071,True,False,26.8,30.9,46.0,1008.2,2.0,False,2025,4,Bahrain Grand Prix
+SAI,Williams,33.0,3.0,HARD,1.0,True,4,10.0,False,,151.693,False,True,26.9,30.8,46.0,1008.3,2.5,False,2025,4,Bahrain Grand Prix
+SAI,Williams,34.0,3.0,HARD,2.0,True,4,10.0,False,,115.863,False,False,26.8,30.8,46.0,1008.3,1.6,False,2025,4,Bahrain Grand Prix
+SAI,Williams,35.0,3.0,HARD,3.0,True,41,10.0,False,,136.463,False,False,26.7,30.6,46.0,1008.4,2.9,False,2025,4,Bahrain Grand Prix
+SAI,Williams,36.0,3.0,HARD,4.0,True,1,13.0,True,,100.833,False,False,26.6,30.8,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+SAI,Williams,37.0,3.0,HARD,5.0,True,1,13.0,True,,97.832,False,False,26.7,30.9,46.0,1008.2,1.7,False,2025,4,Bahrain Grand Prix
+SAI,Williams,38.0,3.0,HARD,6.0,True,1,14.0,True,,98.624,False,False,26.8,30.8,46.0,1008.3,1.3,False,2025,4,Bahrain Grand Prix
+SAI,Williams,39.0,3.0,HARD,7.0,True,1,14.0,True,,98.292,False,False,26.8,30.7,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+SAI,Williams,40.0,3.0,HARD,8.0,True,1,14.0,True,,98.454,False,False,26.8,30.5,45.0,1008.4,2.5,False,2025,4,Bahrain Grand Prix
+SAI,Williams,41.0,3.0,HARD,9.0,True,1,14.0,True,,98.415,False,False,26.7,30.6,46.0,1008.5,1.9,False,2025,4,Bahrain Grand Prix
+SAI,Williams,42.0,3.0,HARD,10.0,True,1,15.0,True,,99.736,False,False,26.7,30.6,46.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+SAI,Williams,43.0,3.0,HARD,11.0,True,1,16.0,True,,99.607,False,False,26.7,30.6,46.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+SAI,Williams,44.0,3.0,HARD,12.0,True,1,20.0,False,,103.871,True,False,26.8,30.7,45.0,1008.4,2.1,False,2025,4,Bahrain Grand Prix
+SAI,Williams,45.0,4.0,SOFT,4.0,False,1,20.0,False,,132.35,True,True,26.8,30.5,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,1.0,1.0,SOFT,1.0,True,1,20.0,False,,109.482,False,False,27.2,31.9,44.0,1008.0,3.6,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,2.0,1.0,SOFT,2.0,True,1,20.0,True,,100.634,False,False,27.1,31.9,45.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,3.0,1.0,SOFT,3.0,True,1,20.0,True,,100.019,False,False,27.1,31.8,45.0,1008.0,2.8,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,4.0,1.0,SOFT,4.0,True,1,20.0,True,,99.829,False,False,27.1,31.9,46.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,5.0,1.0,SOFT,5.0,True,1,20.0,False,,101.958,True,False,27.0,31.8,46.0,1008.0,1.9,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,6.0,2.0,MEDIUM,1.0,True,1,20.0,False,,117.624,False,True,27.0,31.9,46.0,1008.0,1.2,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,7.0,2.0,MEDIUM,2.0,True,1,19.0,True,,97.95,False,False,27.0,32.0,46.0,1008.1,2.4,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,8.0,2.0,MEDIUM,3.0,True,1,20.0,True,,99.411,False,False,27.0,32.0,46.0,1008.0,1.5,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,9.0,2.0,MEDIUM,4.0,True,1,20.0,True,,99.247,False,False,27.0,31.9,45.0,1008.1,2.3,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,10.0,2.0,MEDIUM,5.0,True,1,20.0,True,,99.259,False,False,27.0,31.8,45.0,1008.1,1.9,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,11.0,2.0,MEDIUM,6.0,True,1,20.0,True,,99.256,False,False,27.0,31.5,46.0,1008.1,2.2,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,12.0,2.0,MEDIUM,7.0,True,1,20.0,True,,99.15,False,False,26.9,31.9,46.0,1008.0,1.0,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,13.0,2.0,MEDIUM,8.0,True,1,19.0,True,,99.037,False,False,26.9,31.9,46.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,14.0,2.0,MEDIUM,9.0,True,1,18.0,True,,99.472,False,False,26.9,31.7,46.0,1008.1,1.8,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,15.0,2.0,MEDIUM,10.0,True,1,15.0,True,,99.389,False,False,26.8,31.7,47.0,1008.1,1.5,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,16.0,2.0,MEDIUM,11.0,True,1,16.0,True,,99.945,False,False,26.8,31.4,47.0,1008.0,2.7,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,17.0,2.0,MEDIUM,12.0,True,1,15.0,True,,99.883,False,False,26.8,31.1,48.0,1008.1,2.6,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,18.0,2.0,MEDIUM,13.0,True,1,15.0,True,,99.272,False,False,26.7,31.2,48.0,1008.1,2.3,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,19.0,2.0,MEDIUM,14.0,True,1,15.0,True,,99.402,False,False,26.8,31.1,48.0,1008.1,2.1,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,20.0,2.0,MEDIUM,15.0,True,1,16.0,True,,99.772,False,False,26.7,31.1,47.0,1008.2,2.3,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,21.0,2.0,MEDIUM,16.0,True,1,16.0,True,,99.525,False,False,26.7,31.1,47.0,1008.2,1.8,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,22.0,2.0,MEDIUM,17.0,True,1,16.0,True,,99.39,False,False,26.7,31.2,47.0,1008.2,1.1,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,23.0,2.0,MEDIUM,18.0,True,1,16.0,True,,99.462,False,False,26.8,31.2,47.0,1008.3,1.7,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,24.0,2.0,MEDIUM,19.0,True,1,16.0,True,,99.521,False,False,26.7,31.1,47.0,1008.2,2.0,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,25.0,2.0,MEDIUM,20.0,True,1,16.0,True,,99.6,False,False,26.7,31.1,46.0,1008.2,2.4,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,26.0,2.0,MEDIUM,21.0,True,1,17.0,True,,100.521,False,False,26.7,31.1,46.0,1008.2,2.2,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,27.0,2.0,MEDIUM,22.0,True,1,17.0,False,,102.461,True,False,26.7,30.8,47.0,1008.1,2.0,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,28.0,3.0,MEDIUM,1.0,True,1,20.0,False,,118.812,False,True,26.7,31.0,47.0,1008.1,1.2,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,29.0,3.0,MEDIUM,2.0,True,1,20.0,True,,97.753,False,False,26.7,31.0,47.0,1008.2,1.8,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,30.0,3.0,MEDIUM,3.0,True,1,20.0,True,,97.338,False,False,26.8,31.3,46.0,1008.3,1.4,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,31.0,3.0,MEDIUM,4.0,True,1,20.0,True,,97.758,False,False,26.8,31.4,46.0,1008.3,1.9,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,32.0,3.0,MEDIUM,5.0,True,14,20.0,False,,131.307,False,False,26.8,30.9,46.0,1008.2,2.0,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,33.0,3.0,MEDIUM,6.0,True,4,17.0,False,,134.03,False,False,26.9,30.8,46.0,1008.3,2.5,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,34.0,3.0,MEDIUM,7.0,True,4,17.0,False,,112.118,False,False,26.8,30.8,46.0,1008.3,1.6,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,35.0,3.0,MEDIUM,8.0,True,41,17.0,False,,121.755,False,False,26.7,30.6,46.0,1008.4,2.9,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,36.0,3.0,MEDIUM,9.0,True,1,15.0,True,,98.943,False,False,26.6,30.8,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,37.0,3.0,MEDIUM,10.0,True,1,15.0,True,,98.15,False,False,26.7,30.9,46.0,1008.2,1.7,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,38.0,3.0,MEDIUM,11.0,True,1,15.0,True,,97.91,False,False,26.8,30.8,46.0,1008.3,1.3,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,39.0,3.0,MEDIUM,12.0,True,1,15.0,True,,98.276,False,False,26.8,30.7,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,40.0,3.0,MEDIUM,13.0,True,1,15.0,True,,98.662,False,False,26.8,30.5,45.0,1008.4,2.5,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,41.0,3.0,MEDIUM,14.0,True,1,16.0,True,,99.119,False,False,26.7,30.6,46.0,1008.5,1.9,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,42.0,3.0,MEDIUM,15.0,True,1,16.0,True,,98.678,False,False,26.7,30.6,46.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,43.0,3.0,MEDIUM,16.0,True,1,15.0,True,,97.459,False,False,26.7,30.6,46.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,44.0,3.0,MEDIUM,17.0,True,1,15.0,True,,97.839,False,False,26.7,30.6,46.0,1008.4,2.3,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,45.0,3.0,MEDIUM,18.0,True,1,15.0,True,,97.924,False,False,26.8,30.5,46.0,1008.4,2.0,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,46.0,3.0,MEDIUM,19.0,True,1,15.0,True,,97.61,False,False,26.8,30.6,45.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,47.0,3.0,MEDIUM,20.0,True,1,15.0,True,,97.925,False,False,26.8,30.5,45.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,48.0,3.0,MEDIUM,21.0,True,1,15.0,True,,98.15,False,False,26.8,30.7,45.0,1008.4,1.7,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,49.0,3.0,MEDIUM,22.0,True,1,15.0,True,,98.014,False,False,26.8,30.7,45.0,1008.4,1.0,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,50.0,3.0,MEDIUM,23.0,True,1,15.0,True,,97.886,False,False,26.8,30.5,45.0,1008.4,1.5,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,51.0,3.0,MEDIUM,24.0,True,1,15.0,True,,97.992,False,False,26.9,30.4,44.0,1008.4,2.2,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,52.0,3.0,MEDIUM,25.0,True,1,15.0,True,,98.025,False,False,26.9,30.2,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,53.0,3.0,MEDIUM,26.0,True,1,15.0,True,,98.26,False,False,26.9,30.2,44.0,1008.4,1.8,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,54.0,3.0,MEDIUM,27.0,True,1,15.0,True,,98.498,False,False,26.9,30.5,44.0,1008.4,1.9,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,55.0,3.0,MEDIUM,28.0,True,1,15.0,True,,98.424,False,False,26.9,30.3,44.0,1008.4,1.6,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,56.0,3.0,MEDIUM,29.0,True,1,15.0,True,,98.998,False,False,26.9,30.3,43.0,1008.5,1.8,False,2025,4,Bahrain Grand Prix
+HUL,Kick Sauber,57.0,3.0,MEDIUM,30.0,True,1,15.0,True,,98.823,False,False,26.9,30.4,43.0,1008.5,1.7,False,2025,4,Bahrain Grand Prix

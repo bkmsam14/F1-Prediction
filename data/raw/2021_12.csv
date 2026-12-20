@@ -1,0 +1,61 @@
+Driver,Team,LapNumber,Stint,Compound,TyreLife,FreshTyre,TrackStatus,Position,IsAccurate,Deleted,LapTimeSec,PitInLap,PitOutLap,AirTemp,TrackTemp,Humidity,Pressure,WindSpeed,Rainfall,Year,Round,EventName
+VER,Red Bull Racing,1.0,1.0,UNKNOWN,1.0,False,1,1.0,False,,207.071,False,True,13.3,15.3,96.2,969.7,0.6,False,2021,12,Belgian Grand Prix
+VER,Red Bull Racing,2.0,1.0,UNKNOWN,2.0,False,1,1.0,True,,198.374,False,False,13.4,15.3,96.2,969.7,0.5,True,2021,12,Belgian Grand Prix
+VER,Red Bull Racing,3.0,1.0,UNKNOWN,3.0,False,15,1.0,False,,203.998,True,False,13.4,15.2,96.6,969.6,0.6,True,2021,12,Belgian Grand Prix
+RUS,Williams,1.0,1.0,UNKNOWN,1.0,False,1,2.0,False,,209.066,False,True,13.3,15.3,96.2,969.7,0.6,False,2021,12,Belgian Grand Prix
+RUS,Williams,2.0,1.0,UNKNOWN,2.0,False,1,2.0,True,,198.804,False,False,13.4,15.3,96.2,969.7,0.5,True,2021,12,Belgian Grand Prix
+RUS,Williams,3.0,1.0,UNKNOWN,3.0,False,15,2.0,False,,203.386,True,False,13.4,15.2,96.6,969.6,0.6,True,2021,12,Belgian Grand Prix
+HAM,Mercedes,1.0,1.0,UNKNOWN,1.0,False,1,3.0,False,,209.672,False,True,13.3,15.3,96.2,969.7,0.6,False,2021,12,Belgian Grand Prix
+HAM,Mercedes,2.0,1.0,UNKNOWN,2.0,False,1,3.0,True,,199.101,False,False,13.4,15.3,96.2,969.7,0.5,True,2021,12,Belgian Grand Prix
+HAM,Mercedes,3.0,1.0,UNKNOWN,3.0,False,15,3.0,False,,205.16,True,False,13.4,15.2,96.6,969.6,0.6,True,2021,12,Belgian Grand Prix
+RIC,McLaren,1.0,1.0,UNKNOWN,1.0,False,1,4.0,False,,211.567,False,True,13.3,15.3,96.2,969.7,0.6,False,2021,12,Belgian Grand Prix
+RIC,McLaren,2.0,1.0,UNKNOWN,2.0,False,1,4.0,True,,199.187,False,False,13.4,15.3,96.2,969.7,0.5,True,2021,12,Belgian Grand Prix
+RIC,McLaren,3.0,1.0,UNKNOWN,3.0,False,15,4.0,False,,206.47,True,False,13.4,15.2,96.6,969.6,0.6,True,2021,12,Belgian Grand Prix
+VET,Aston Martin,1.0,1.0,UNKNOWN,1.0,False,1,5.0,False,,214.55,False,True,13.3,15.3,96.2,969.7,0.6,False,2021,12,Belgian Grand Prix
+VET,Aston Martin,2.0,1.0,UNKNOWN,2.0,False,1,5.0,True,,198.496,False,False,13.4,15.3,96.2,969.7,0.5,True,2021,12,Belgian Grand Prix
+VET,Aston Martin,3.0,1.0,UNKNOWN,3.0,False,15,5.0,False,,208.481,True,False,13.4,15.2,96.6,969.6,0.6,True,2021,12,Belgian Grand Prix
+GAS,AlphaTauri,1.0,1.0,UNKNOWN,1.0,False,1,6.0,False,,217.248,False,True,13.3,15.3,96.2,969.7,0.6,False,2021,12,Belgian Grand Prix
+GAS,AlphaTauri,2.0,1.0,UNKNOWN,2.0,False,1,6.0,True,,199.284,False,False,13.4,15.3,96.2,969.7,0.5,True,2021,12,Belgian Grand Prix
+GAS,AlphaTauri,3.0,1.0,UNKNOWN,3.0,False,15,6.0,False,,209.238,True,False,13.4,15.2,96.6,969.6,0.6,True,2021,12,Belgian Grand Prix
+OCO,Alpine,1.0,1.0,UNKNOWN,1.0,False,1,7.0,False,,218.65,False,True,13.3,15.3,96.2,969.7,0.6,False,2021,12,Belgian Grand Prix
+OCO,Alpine,2.0,1.0,UNKNOWN,2.0,False,1,7.0,True,,198.52,False,False,13.4,15.3,96.2,969.7,0.5,True,2021,12,Belgian Grand Prix
+OCO,Alpine,3.0,1.0,UNKNOWN,3.0,False,15,7.0,False,,210.103,True,False,13.4,15.2,96.6,969.6,0.6,True,2021,12,Belgian Grand Prix
+LEC,Ferrari,1.0,1.0,UNKNOWN,1.0,False,1,8.0,False,,219.679,False,True,13.3,15.3,96.2,969.7,0.6,False,2021,12,Belgian Grand Prix
+LEC,Ferrari,2.0,1.0,UNKNOWN,2.0,False,1,8.0,True,,199.181,False,False,13.4,15.3,96.2,969.7,0.5,True,2021,12,Belgian Grand Prix
+LEC,Ferrari,3.0,1.0,UNKNOWN,3.0,False,15,8.0,False,,211.245,True,False,13.4,15.2,96.6,969.6,0.6,True,2021,12,Belgian Grand Prix
+LAT,Williams,1.0,1.0,UNKNOWN,1.0,False,1,9.0,False,,222.556,False,True,13.3,15.3,96.2,969.7,0.6,False,2021,12,Belgian Grand Prix
+LAT,Williams,2.0,1.0,UNKNOWN,2.0,False,1,9.0,True,,198.867,False,False,13.4,15.3,96.2,969.7,0.5,True,2021,12,Belgian Grand Prix
+LAT,Williams,3.0,1.0,UNKNOWN,3.0,False,15,9.0,False,,210.39,True,False,13.4,15.2,96.6,969.6,0.6,True,2021,12,Belgian Grand Prix
+SAI,Ferrari,1.0,1.0,UNKNOWN,1.0,False,1,10.0,False,,223.237,False,True,13.3,15.3,96.2,969.7,0.6,False,2021,12,Belgian Grand Prix
+SAI,Ferrari,2.0,1.0,UNKNOWN,2.0,False,1,10.0,True,,198.926,False,False,13.4,15.3,96.2,969.7,0.5,True,2021,12,Belgian Grand Prix
+SAI,Ferrari,3.0,1.0,UNKNOWN,3.0,False,15,10.0,False,,211.098,True,False,13.4,15.2,96.6,969.6,0.6,True,2021,12,Belgian Grand Prix
+ALO,Alpine,1.0,1.0,UNKNOWN,1.0,False,1,11.0,False,,227.661,False,True,13.3,15.3,96.2,969.7,0.6,False,2021,12,Belgian Grand Prix
+ALO,Alpine,2.0,1.0,UNKNOWN,2.0,False,1,11.0,True,,198.069,False,False,13.4,15.3,96.2,969.7,0.5,True,2021,12,Belgian Grand Prix
+ALO,Alpine,3.0,1.0,UNKNOWN,3.0,False,15,11.0,False,,211.617,True,False,13.4,15.2,96.6,969.6,0.6,True,2021,12,Belgian Grand Prix
+BOT,Mercedes,1.0,1.0,UNKNOWN,1.0,False,1,12.0,False,,229.485,False,True,13.3,15.3,96.2,969.7,0.6,False,2021,12,Belgian Grand Prix
+BOT,Mercedes,2.0,1.0,UNKNOWN,2.0,False,1,12.0,True,,198.036,False,False,13.4,15.3,96.2,969.7,0.5,True,2021,12,Belgian Grand Prix
+BOT,Mercedes,3.0,1.0,UNKNOWN,3.0,False,15,12.0,False,,211.763,True,False,13.4,15.2,96.6,969.6,0.6,True,2021,12,Belgian Grand Prix
+GIO,Alfa Romeo Racing,1.0,1.0,UNKNOWN,1.0,False,1,13.0,False,,231.234,False,True,13.3,15.3,96.2,969.7,0.6,False,2021,12,Belgian Grand Prix
+GIO,Alfa Romeo Racing,2.0,1.0,UNKNOWN,2.0,False,1,13.0,True,,198.202,False,False,13.4,15.3,96.2,969.7,0.5,True,2021,12,Belgian Grand Prix
+GIO,Alfa Romeo Racing,3.0,1.0,UNKNOWN,3.0,False,15,13.0,False,,212.596,True,False,13.4,15.2,96.6,969.6,0.6,True,2021,12,Belgian Grand Prix
+NOR,McLaren,1.0,1.0,UNKNOWN,1.0,False,1,14.0,False,,234.181,False,True,13.3,15.3,96.2,969.7,0.6,False,2021,12,Belgian Grand Prix
+NOR,McLaren,2.0,1.0,UNKNOWN,2.0,False,1,14.0,True,,198.477,False,False,13.4,15.3,96.2,969.7,0.5,True,2021,12,Belgian Grand Prix
+NOR,McLaren,3.0,1.0,UNKNOWN,3.0,False,15,14.0,False,,215.833,True,False,13.4,15.2,96.6,969.6,0.6,True,2021,12,Belgian Grand Prix
+TSU,AlphaTauri,1.0,1.0,UNKNOWN,1.0,False,1,15.0,False,,235.4,False,True,13.3,15.3,96.2,969.7,0.6,False,2021,12,Belgian Grand Prix
+TSU,AlphaTauri,2.0,1.0,UNKNOWN,2.0,False,1,15.0,True,,198.308,False,False,13.4,15.3,96.2,969.7,0.5,True,2021,12,Belgian Grand Prix
+TSU,AlphaTauri,3.0,1.0,UNKNOWN,3.0,False,15,15.0,False,,221.155,True,False,13.4,15.2,96.6,969.6,0.6,True,2021,12,Belgian Grand Prix
+MSC,Haas F1 Team,1.0,1.0,UNKNOWN,1.0,False,1,16.0,False,,236.578,False,True,13.3,15.3,96.2,969.7,0.6,False,2021,12,Belgian Grand Prix
+MSC,Haas F1 Team,2.0,1.0,UNKNOWN,2.0,False,1,16.0,True,,198.833,False,False,13.4,15.3,96.2,969.7,0.5,True,2021,12,Belgian Grand Prix
+MSC,Haas F1 Team,3.0,1.0,UNKNOWN,3.0,False,15,16.0,False,,229.806,True,False,13.4,15.2,96.6,969.6,0.6,True,2021,12,Belgian Grand Prix
+MAZ,Haas F1 Team,1.0,1.0,UNKNOWN,1.0,False,1,17.0,False,,239.064,False,True,13.3,15.3,96.2,969.7,0.6,False,2021,12,Belgian Grand Prix
+MAZ,Haas F1 Team,2.0,1.0,UNKNOWN,2.0,False,1,17.0,True,,198.016,False,False,13.4,15.3,96.2,969.7,0.5,True,2021,12,Belgian Grand Prix
+MAZ,Haas F1 Team,3.0,1.0,UNKNOWN,3.0,False,15,17.0,False,,235.048,True,False,13.4,15.2,96.6,969.6,0.6,True,2021,12,Belgian Grand Prix
+RAI,Alfa Romeo Racing,1.0,1.0,UNKNOWN,1.0,False,1,19.0,False,,243.125,False,True,13.3,15.3,96.2,969.7,0.6,False,2021,12,Belgian Grand Prix
+RAI,Alfa Romeo Racing,2.0,1.0,UNKNOWN,2.0,False,1,19.0,True,,198.963,False,False,13.4,15.3,96.2,969.7,0.5,True,2021,12,Belgian Grand Prix
+RAI,Alfa Romeo Racing,3.0,1.0,UNKNOWN,3.0,False,15,19.0,False,,,True,False,13.4,15.2,97.0,969.6,0.3,True,2021,12,Belgian Grand Prix
+PER,Red Bull Racing,1.0,1.0,UNKNOWN,1.0,False,1,20.0,False,,245.276,False,True,13.3,15.3,96.2,969.7,0.6,False,2021,12,Belgian Grand Prix
+PER,Red Bull Racing,2.0,1.0,UNKNOWN,2.0,False,1,20.0,True,,199.44,False,False,13.4,15.3,96.2,969.7,0.5,True,2021,12,Belgian Grand Prix
+PER,Red Bull Racing,3.0,1.0,UNKNOWN,3.0,False,15,20.0,False,,,True,False,13.4,15.2,97.0,969.6,0.3,True,2021,12,Belgian Grand Prix
+STR,Aston Martin,1.0,1.0,UNKNOWN,1.0,False,1,18.0,False,,241.179,False,True,13.3,15.3,96.2,969.7,0.6,False,2021,12,Belgian Grand Prix
+STR,Aston Martin,2.0,1.0,UNKNOWN,2.0,False,1,18.0,True,,198.033,False,False,13.4,15.3,96.2,969.7,0.5,True,2021,12,Belgian Grand Prix
+STR,Aston Martin,3.0,1.0,UNKNOWN,3.0,False,15,18.0,False,,242.677,True,False,13.4,15.2,97.0,969.6,0.3,True,2021,12,Belgian Grand Prix

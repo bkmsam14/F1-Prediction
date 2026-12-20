@@ -1,0 +1,946 @@
+Driver,Team,LapNumber,Stint,Compound,TyreLife,FreshTyre,TrackStatus,Position,IsAccurate,Deleted,LapTimeSec,PitInLap,PitOutLap,AirTemp,TrackTemp,Humidity,Pressure,WindSpeed,Rainfall,Year,Round,EventName
+VER,Red Bull Racing,1.0,1.0,INTERMEDIATE,1.0,True,12,12.0,False,,138.601,False,False,26.8,30.1,82.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,2.0,1.0,INTERMEDIATE,2.0,True,1,10.0,True,,124.389,False,False,26.8,29.5,82.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,3.0,1.0,INTERMEDIATE,3.0,True,1,9.0,True,,123.369,False,False,26.9,29.8,83.0,1008.0,1.3,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,4.0,1.0,INTERMEDIATE,4.0,True,1,9.0,True,,123.238,False,False,26.8,29.6,83.0,1007.9,0.6,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,5.0,1.0,INTERMEDIATE,5.0,True,1,9.0,True,,122.703,False,False,26.9,29.4,83.0,1008.0,1.2,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,6.0,1.0,INTERMEDIATE,6.0,True,1,9.0,True,,123.027,False,False,26.9,29.4,83.0,1008.0,1.7,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,7.0,1.0,INTERMEDIATE,7.0,True,12,9.0,True,,123.289,False,False,26.9,29.6,83.0,1008.0,2.2,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,8.0,1.0,INTERMEDIATE,8.0,True,24,9.0,False,,143.24,False,False,27.1,29.4,83.0,1008.0,1.8,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,9.0,1.0,INTERMEDIATE,9.0,True,4,9.0,False,,162.69,False,False,27.1,28.8,83.0,1008.0,1.6,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,10.0,1.0,INTERMEDIATE,10.0,True,41,9.0,False,,158.596,False,False,27.2,29.0,83.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,11.0,1.0,INTERMEDIATE,11.0,True,1,7.0,True,,121.612,False,False,27.1,29.0,83.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,12.0,1.0,INTERMEDIATE,12.0,True,1,7.0,True,,120.967,False,False,27.1,29.4,84.0,1008.0,0.3,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,13.0,1.0,INTERMEDIATE,13.0,True,1,7.0,True,,121.842,False,False,27.2,29.4,84.0,1008.0,1.6,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,14.0,1.0,INTERMEDIATE,14.0,True,1,7.0,True,,121.558,False,False,27.3,29.1,83.0,1008.2,1.3,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,15.0,1.0,INTERMEDIATE,15.0,True,1,7.0,True,,121.407,False,False,27.3,29.1,84.0,1008.2,1.6,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,16.0,1.0,INTERMEDIATE,16.0,True,1,7.0,True,,121.138,False,False,27.3,28.7,84.0,1008.2,1.7,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,17.0,1.0,INTERMEDIATE,17.0,True,1,7.0,True,,120.909,False,False,27.3,29.0,84.0,1008.2,1.7,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,18.0,1.0,INTERMEDIATE,18.0,True,1,7.0,True,,120.807,False,False,27.3,28.8,84.0,1008.2,2.2,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,19.0,1.0,INTERMEDIATE,19.0,True,1,7.0,True,,120.52,False,False,27.3,28.6,84.0,1008.4,1.2,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,20.0,1.0,INTERMEDIATE,20.0,True,1,7.0,True,,120.559,False,False,27.3,27.8,84.0,1008.4,1.6,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,21.0,1.0,INTERMEDIATE,21.0,True,126,6.0,False,,129.641,False,False,27.3,27.6,85.0,1008.4,1.2,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,22.0,1.0,INTERMEDIATE,22.0,True,671,6.0,False,,155.288,False,False,27.2,27.5,86.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,23.0,1.0,INTERMEDIATE,23.0,True,1,6.0,True,,118.377,False,False,27.3,27.8,86.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,24.0,1.0,INTERMEDIATE,24.0,True,1,6.0,True,,118.784,False,False,27.3,27.6,86.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,25.0,1.0,INTERMEDIATE,25.0,True,12,6.0,True,,119.689,False,False,27.2,27.6,87.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,26.0,1.0,INTERMEDIATE,26.0,True,1267,6.0,False,,142.695,False,False,27.2,27.6,87.0,1008.5,1.1,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,27.0,1.0,INTERMEDIATE,27.0,True,712,6.0,False,,120.464,False,False,27.1,27.3,88.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,28.0,1.0,INTERMEDIATE,28.0,True,26,6.0,False,,133.5,False,False,27.2,27.3,88.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,29.0,1.0,INTERMEDIATE,29.0,True,6,6.0,False,,160.814,False,False,27.1,27.3,88.0,1008.5,0.5,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,30.0,1.0,INTERMEDIATE,30.0,True,671,6.0,False,,128.953,False,False,27.1,27.5,89.0,1008.5,0.5,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,31.0,1.0,INTERMEDIATE,31.0,True,1,6.0,True,,119.035,False,False,27.1,27.9,89.0,1008.7,1.2,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,32.0,1.0,INTERMEDIATE,32.0,True,1,6.0,True,,118.925,False,False,27.1,27.6,89.0,1008.7,0.8,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,33.0,1.0,INTERMEDIATE,33.0,True,12,6.0,True,,119.987,False,False,27.1,27.9,89.0,1008.7,1.0,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,34.0,1.0,INTERMEDIATE,34.0,True,1,5.0,True,,119.73,False,False,27.1,28.0,89.0,1008.7,1.7,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,35.0,1.0,INTERMEDIATE,35.0,True,1,5.0,False,,125.082,True,False,27.1,28.5,89.0,1008.7,1.0,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,36.0,2.0,MEDIUM,1.0,True,124,6.0,False,,175.179,False,True,27.1,28.2,89.0,1008.7,0.6,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,37.0,2.0,MEDIUM,2.0,True,4,5.0,False,,157.134,False,False,27.2,28.4,89.0,1008.7,0.4,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,38.0,2.0,MEDIUM,3.0,True,4,5.0,False,,167.754,False,False,27.2,29.0,89.0,1008.9,0.0,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,39.0,2.0,MEDIUM,4.0,True,41,5.0,False,,148.08,False,False,27.0,28.8,89.0,1009.0,0.5,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,40.0,2.0,MEDIUM,5.0,True,1,13.0,False,,133.541,True,False,27.0,28.7,88.0,1008.9,0.8,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,41.0,3.0,SOFT,1.0,True,1,12.0,False,,138.778,False,True,27.0,28.9,88.0,1009.0,0.5,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,42.0,3.0,SOFT,2.0,True,1,12.0,True,,113.17,False,False,27.0,29.3,88.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,43.0,3.0,SOFT,3.0,True,1,12.0,True,,111.37,False,False,27.1,29.7,88.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,44.0,3.0,SOFT,4.0,True,1,12.0,True,,110.616,False,False,27.2,29.7,88.0,1009.0,0.8,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,45.0,3.0,SOFT,5.0,True,1,12.0,True,,110.049,False,False,27.2,29.5,87.0,1009.0,1.5,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,46.0,3.0,SOFT,6.0,True,1,12.0,True,,111.824,False,False,27.3,29.7,87.0,1009.0,1.1,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,47.0,3.0,SOFT,7.0,True,1,11.0,True,,111.455,False,False,27.3,29.4,86.0,1009.2,0.6,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,48.0,3.0,SOFT,8.0,True,1,11.0,True,,110.508,False,False,27.3,29.4,86.0,1009.2,1.1,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,49.0,3.0,SOFT,9.0,True,1,11.0,True,,109.944,False,False,27.4,29.3,86.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,50.0,3.0,SOFT,10.0,True,1,10.0,True,,110.25,False,False,27.5,28.8,86.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,51.0,3.0,SOFT,11.0,True,1,9.0,True,,109.846,False,False,27.5,28.8,87.0,1009.2,1.2,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,52.0,3.0,SOFT,12.0,True,1,9.0,True,,109.142,False,False,27.6,28.7,87.0,1009.2,1.2,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,53.0,3.0,SOFT,13.0,True,1,9.0,True,,109.979,False,False,27.6,28.5,87.0,1009.0,1.0,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,54.0,3.0,SOFT,14.0,True,1,9.0,True,,110.89,False,False,27.6,28.5,87.0,1009.2,0.6,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,55.0,3.0,SOFT,15.0,True,1,9.0,True,,110.878,False,False,27.6,28.5,87.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,56.0,3.0,SOFT,16.0,True,1,9.0,True,,110.652,False,False,27.5,29.1,87.0,1009.2,1.3,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,57.0,3.0,SOFT,17.0,True,1,8.0,True,,110.934,False,False,27.5,29.2,87.0,1009.2,0.6,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,58.0,3.0,SOFT,18.0,True,1,8.0,True,,110.597,False,False,27.6,29.4,87.0,1009.2,1.6,False,2022,17,Singapore Grand Prix
+VER,Red Bull Racing,59.0,3.0,SOFT,19.0,True,1,7.0,True,,111.068,False,False,27.6,29.5,87.0,1009.2,1.1,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,1.0,1.0,INTERMEDIATE,4.0,False,12,7.0,False,,134.359,False,False,26.8,30.1,82.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,2.0,1.0,INTERMEDIATE,5.0,False,1,7.0,True,,125.132,False,False,26.8,29.5,82.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,3.0,1.0,INTERMEDIATE,6.0,False,1,7.0,True,,123.844,False,False,26.9,29.9,82.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,4.0,1.0,INTERMEDIATE,7.0,False,1,7.0,True,,123.402,False,False,26.8,29.6,83.0,1007.9,0.6,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,5.0,1.0,INTERMEDIATE,8.0,False,1,7.0,True,,123.659,False,False,26.9,29.4,83.0,1008.0,1.2,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,6.0,1.0,INTERMEDIATE,9.0,False,1,7.0,True,,123.653,False,False,26.9,29.4,83.0,1008.0,1.7,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,7.0,1.0,INTERMEDIATE,10.0,False,12,7.0,True,,123.128,False,False,26.9,29.6,83.0,1008.0,2.2,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,8.0,1.0,INTERMEDIATE,11.0,False,24,7.0,False,,139.609,False,False,27.1,29.4,83.0,1008.0,1.8,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,9.0,1.0,INTERMEDIATE,12.0,False,4,7.0,False,,163.943,False,False,27.1,28.8,83.0,1008.0,1.6,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,10.0,1.0,INTERMEDIATE,13.0,False,41,7.0,False,,161.36,False,False,27.2,29.0,83.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,11.0,1.0,INTERMEDIATE,14.0,False,1,8.0,True,,124.843,False,False,27.1,29.0,83.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,12.0,1.0,INTERMEDIATE,15.0,False,1,8.0,True,,123.028,False,False,27.1,29.4,84.0,1008.0,0.3,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,13.0,1.0,INTERMEDIATE,16.0,False,1,8.0,True,,122.941,False,False,27.2,29.4,84.0,1008.0,1.6,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,14.0,1.0,INTERMEDIATE,17.0,False,1,8.0,True,,122.308,False,False,27.3,29.1,83.0,1008.2,1.3,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,15.0,1.0,INTERMEDIATE,18.0,False,1,8.0,True,,121.994,False,False,27.3,29.1,84.0,1008.2,1.6,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,16.0,1.0,INTERMEDIATE,19.0,False,1,8.0,True,,121.484,False,False,27.3,28.7,84.0,1008.2,1.7,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,17.0,1.0,INTERMEDIATE,20.0,False,1,8.0,True,,121.533,False,False,27.3,29.0,84.0,1008.2,1.7,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,18.0,1.0,INTERMEDIATE,21.0,False,1,8.0,True,,121.284,False,False,27.3,28.8,84.0,1008.2,2.2,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,19.0,1.0,INTERMEDIATE,22.0,False,1,8.0,True,,121.02,False,False,27.3,28.6,84.0,1008.4,1.2,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,20.0,1.0,INTERMEDIATE,23.0,False,1,8.0,True,,120.747,False,False,27.3,27.8,84.0,1008.4,1.6,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,21.0,1.0,INTERMEDIATE,24.0,False,126,7.0,False,,132.248,False,False,27.3,27.6,85.0,1008.4,1.2,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,22.0,1.0,INTERMEDIATE,25.0,False,671,7.0,False,,151.864,False,False,27.2,27.5,86.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,23.0,1.0,INTERMEDIATE,26.0,False,1,7.0,True,,120.568,False,False,27.3,27.7,87.0,1008.5,0.8,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,24.0,1.0,INTERMEDIATE,27.0,False,1,7.0,True,,120.254,False,False,27.2,27.7,87.0,1008.5,0.8,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,25.0,1.0,INTERMEDIATE,28.0,False,12,7.0,True,,119.829,False,False,27.2,27.6,87.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,26.0,1.0,INTERMEDIATE,29.0,False,2671,7.0,False,,142.811,False,False,27.1,27.7,88.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,27.0,1.0,INTERMEDIATE,30.0,False,12,7.0,True,,120.028,False,False,27.1,27.3,88.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,28.0,1.0,INTERMEDIATE,31.0,False,26,7.0,False,,136.203,False,False,27.2,27.3,88.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,29.0,1.0,INTERMEDIATE,32.0,False,6,7.0,False,,158.033,False,False,27.1,27.3,88.0,1008.5,0.5,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,30.0,1.0,INTERMEDIATE,33.0,False,671,7.0,False,,126.509,False,False,27.1,27.5,89.0,1008.5,0.5,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,31.0,1.0,INTERMEDIATE,34.0,False,1,7.0,True,,119.033,False,False,27.1,27.9,89.0,1008.7,1.2,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,32.0,1.0,INTERMEDIATE,35.0,False,1,7.0,True,,118.769,False,False,27.1,27.6,89.0,1008.7,0.8,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,33.0,1.0,INTERMEDIATE,36.0,False,12,9.0,False,,127.555,True,False,27.1,27.9,89.0,1008.7,1.0,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,34.0,2.0,MEDIUM,1.0,True,1,11.0,False,,149.129,False,True,27.1,28.0,89.0,1008.7,1.7,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,35.0,2.0,MEDIUM,2.0,True,12,10.0,True,,121.565,False,False,27.1,28.2,89.0,1008.9,0.0,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,36.0,2.0,MEDIUM,3.0,True,24,10.0,False,,155.635,False,False,27.1,28.0,89.0,1008.9,0.5,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,37.0,2.0,MEDIUM,4.0,True,4,10.0,False,,158.164,False,False,27.2,28.4,89.0,1008.7,0.4,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,38.0,2.0,MEDIUM,5.0,True,4,10.0,False,,157.571,False,False,27.1,29.0,89.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,39.0,2.0,MEDIUM,6.0,True,41,10.0,False,,144.004,False,False,27.0,28.8,89.0,1009.0,0.5,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,40.0,2.0,MEDIUM,7.0,True,1,9.0,True,,120.093,False,False,27.0,28.7,88.0,1008.9,0.8,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,41.0,2.0,MEDIUM,8.0,True,1,9.0,True,,116.624,False,False,27.0,28.9,88.0,1009.0,0.5,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,42.0,2.0,MEDIUM,9.0,True,1,9.0,True,,115.031,False,False,27.0,29.3,88.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,43.0,2.0,MEDIUM,10.0,True,1,9.0,True,,114.342,False,False,27.1,29.7,88.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,44.0,2.0,MEDIUM,11.0,True,1,9.0,True,,113.713,False,False,27.2,29.7,88.0,1009.0,0.8,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,45.0,2.0,MEDIUM,12.0,True,1,9.0,True,,115.876,False,False,27.2,29.5,87.0,1009.0,1.5,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,46.0,2.0,MEDIUM,13.0,True,1,9.0,True,,113.497,False,False,27.3,29.6,87.0,1009.0,1.1,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,47.0,2.0,MEDIUM,14.0,True,1,9.0,True,,112.934,False,False,27.3,29.6,86.0,1009.0,1.1,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,48.0,2.0,MEDIUM,15.0,True,1,9.0,True,,112.678,False,False,27.3,29.4,86.0,1009.2,1.1,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,49.0,2.0,MEDIUM,16.0,True,1,9.0,True,,114.531,False,False,27.4,29.3,86.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,50.0,2.0,MEDIUM,17.0,True,1,9.0,True,,112.307,False,False,27.5,28.8,86.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,51.0,2.0,MEDIUM,18.0,True,1,10.0,True,,114.699,False,False,27.5,28.8,87.0,1009.2,1.2,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,52.0,2.0,MEDIUM,19.0,True,1,10.0,True,,111.753,False,False,27.6,28.7,87.0,1009.2,1.2,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,53.0,2.0,MEDIUM,20.0,True,1,10.0,True,,111.349,False,False,27.6,28.5,87.0,1009.0,1.0,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,54.0,2.0,MEDIUM,21.0,True,1,10.0,True,,110.728,False,False,27.6,28.6,87.0,1009.2,1.1,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,55.0,2.0,MEDIUM,22.0,True,1,10.0,True,,110.836,False,False,27.6,28.5,87.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,56.0,2.0,MEDIUM,23.0,True,1,10.0,True,,110.569,False,False,27.5,29.1,87.0,1009.2,1.3,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,57.0,2.0,MEDIUM,24.0,True,1,10.0,True,,111.662,False,False,27.5,29.2,87.0,1009.2,0.6,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,58.0,2.0,MEDIUM,25.0,True,1,10.0,True,,110.894,False,False,27.6,29.4,87.0,1009.2,1.6,False,2022,17,Singapore Grand Prix
+GAS,AlphaTauri,59.0,2.0,MEDIUM,26.0,True,1,10.0,True,,112.655,False,False,27.6,29.5,87.0,1009.2,1.1,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,1.0,1.0,INTERMEDIATE,1.0,True,12,1.0,False,,125.369,False,False,26.8,30.1,82.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,2.0,1.0,INTERMEDIATE,2.0,True,1,1.0,True,,121.358,False,False,26.8,29.5,82.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,3.0,1.0,INTERMEDIATE,3.0,True,1,1.0,True,,120.875,False,False,26.9,29.9,82.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,4.0,1.0,INTERMEDIATE,4.0,True,1,1.0,True,,120.31,False,False,26.9,29.8,82.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,5.0,1.0,INTERMEDIATE,5.0,True,1,1.0,True,,120.267,False,False,26.8,29.4,82.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,6.0,1.0,INTERMEDIATE,6.0,True,1,1.0,True,,120.094,False,False,26.9,29.3,83.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,7.0,1.0,INTERMEDIATE,7.0,True,12,1.0,True,,120.714,False,False,27.0,29.4,83.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,8.0,1.0,INTERMEDIATE,8.0,True,24,1.0,False,,135.73,False,False,27.0,29.4,82.0,1008.0,1.1,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,9.0,1.0,INTERMEDIATE,9.0,True,4,1.0,False,,182.306,False,False,27.1,28.8,83.0,1008.0,1.6,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,10.0,1.0,INTERMEDIATE,10.0,True,41,1.0,False,,169.136,False,False,27.2,29.0,83.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,11.0,1.0,INTERMEDIATE,11.0,True,1,1.0,True,,119.58,False,False,27.0,28.8,83.0,1008.0,0.5,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,12.0,1.0,INTERMEDIATE,12.0,True,1,1.0,True,,119.473,False,False,27.0,29.1,84.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,13.0,1.0,INTERMEDIATE,13.0,True,1,1.0,True,,119.434,False,False,27.2,29.5,84.0,1008.2,1.2,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,14.0,1.0,INTERMEDIATE,14.0,True,1,1.0,True,,119.429,False,False,27.2,29.1,83.0,1008.2,0.6,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,15.0,1.0,INTERMEDIATE,15.0,True,1,1.0,True,,119.018,False,False,27.3,29.1,83.0,1008.2,0.6,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,16.0,1.0,INTERMEDIATE,16.0,True,1,1.0,True,,119.358,False,False,27.3,28.7,83.0,1008.2,0.8,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,17.0,1.0,INTERMEDIATE,17.0,True,1,1.0,True,,119.238,False,False,27.3,28.7,83.0,1008.2,1.2,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,18.0,1.0,INTERMEDIATE,18.0,True,1,1.0,True,,118.905,False,False,27.3,28.7,83.0,1008.2,1.3,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,19.0,1.0,INTERMEDIATE,19.0,True,1,1.0,True,,118.717,False,False,27.3,28.6,83.0,1008.4,0.6,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,20.0,1.0,INTERMEDIATE,20.0,True,1,1.0,True,,118.519,False,False,27.3,28.1,84.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,21.0,1.0,INTERMEDIATE,21.0,True,12,1.0,True,,118.78,False,False,27.3,27.7,85.0,1008.4,1.1,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,22.0,1.0,INTERMEDIATE,22.0,True,26,1.0,False,,159.777,False,False,27.2,27.6,85.0,1008.4,0.8,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,23.0,1.0,INTERMEDIATE,23.0,True,671,1.0,False,,123.986,False,False,27.3,27.8,86.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,24.0,1.0,INTERMEDIATE,24.0,True,1,1.0,True,,118.332,False,False,27.3,27.6,86.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,25.0,1.0,INTERMEDIATE,25.0,True,1,1.0,True,,118.161,False,False,27.2,27.6,87.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,26.0,1.0,INTERMEDIATE,26.0,True,126,1.0,False,,134.801,False,False,27.2,27.6,87.0,1008.5,1.1,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,27.0,1.0,INTERMEDIATE,27.0,True,671,1.0,False,,126.003,False,False,27.1,27.5,88.0,1008.5,1.1,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,28.0,1.0,INTERMEDIATE,28.0,True,126,1.0,False,,122.874,False,False,27.2,27.3,88.0,1008.7,0.5,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,29.0,1.0,INTERMEDIATE,29.0,True,6,1.0,False,,159.8,False,False,27.1,27.3,88.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,30.0,1.0,INTERMEDIATE,30.0,True,671,1.0,False,,137.858,False,False,27.1,27.3,88.0,1008.7,1.3,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,31.0,1.0,INTERMEDIATE,31.0,True,1,1.0,True,,117.451,False,False,27.1,27.7,89.0,1008.7,0.5,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,32.0,1.0,INTERMEDIATE,32.0,True,1,1.0,True,,117.603,False,False,27.1,27.7,89.0,1008.7,0.5,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,33.0,1.0,INTERMEDIATE,33.0,True,12,1.0,True,,116.945,False,False,27.0,27.7,89.0,1008.7,0.5,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,34.0,1.0,INTERMEDIATE,34.0,True,1,1.0,True,,116.267,False,False,27.1,27.7,89.0,1008.7,0.5,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,35.0,1.0,INTERMEDIATE,35.0,True,1,1.0,False,,126.352,True,False,27.1,28.0,89.0,1008.7,0.6,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,36.0,2.0,MEDIUM,1.0,True,124,1.0,False,,163.256,False,True,27.1,28.2,89.0,1008.9,0.0,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,37.0,2.0,MEDIUM,2.0,True,4,1.0,False,,186.473,False,False,27.1,28.1,89.0,1008.9,0.4,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,38.0,2.0,MEDIUM,3.0,True,4,1.0,False,,182.549,False,False,27.2,29.0,89.0,1008.9,0.0,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,39.0,2.0,MEDIUM,4.0,True,41,1.0,False,,155.49,False,False,27.0,28.8,89.0,1009.0,0.5,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,40.0,2.0,MEDIUM,5.0,True,1,1.0,True,,116.34,False,False,27.0,28.7,88.0,1008.9,0.8,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,41.0,2.0,MEDIUM,6.0,True,1,1.0,True,,113.693,False,False,27.0,28.9,88.0,1009.0,0.5,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,42.0,2.0,MEDIUM,7.0,True,1,1.0,True,,112.701,False,False,27.0,29.2,88.0,1009.0,0.5,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,43.0,2.0,MEDIUM,8.0,True,1,1.0,True,,111.903,False,False,27.1,29.4,88.0,1009.0,0.0,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,44.0,2.0,MEDIUM,9.0,True,1,1.0,True,,111.355,False,False,27.1,29.6,88.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,45.0,2.0,MEDIUM,10.0,True,1,1.0,True,,110.538,False,False,27.2,29.6,87.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,46.0,2.0,MEDIUM,11.0,True,1,1.0,True,,110.363,False,False,27.3,29.6,87.0,1009.0,1.1,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,47.0,2.0,MEDIUM,12.0,True,1,1.0,True,,110.501,False,False,27.3,29.6,86.0,1009.0,1.1,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,48.0,2.0,MEDIUM,13.0,True,1,1.0,True,,109.5,False,False,27.3,29.4,86.0,1009.2,1.1,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,49.0,2.0,MEDIUM,14.0,True,1,1.0,True,,109.189,False,False,27.4,29.3,86.0,1009.2,0.4,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,50.0,2.0,MEDIUM,15.0,True,1,1.0,True,,109.285,False,False,27.5,29.2,86.0,1009.0,0.8,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,51.0,2.0,MEDIUM,16.0,True,1,1.0,True,,109.565,False,False,27.5,28.8,87.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,52.0,2.0,MEDIUM,17.0,True,1,1.0,True,,108.841,False,False,27.6,28.8,87.0,1009.0,0.8,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,53.0,2.0,MEDIUM,18.0,True,1,1.0,True,,108.578,False,False,27.6,28.5,87.0,1009.2,1.2,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,54.0,2.0,MEDIUM,19.0,True,1,1.0,True,,108.576,False,False,27.6,28.5,87.0,1009.2,0.6,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,55.0,2.0,MEDIUM,20.0,True,1,1.0,True,,108.645,False,False,27.6,28.6,87.0,1009.2,1.1,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,56.0,2.0,MEDIUM,21.0,True,1,1.0,True,,108.251,False,False,27.5,28.6,88.0,1009.2,1.5,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,57.0,2.0,MEDIUM,22.0,True,1,1.0,True,,108.165,False,False,27.5,29.2,88.0,1009.2,1.2,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,58.0,2.0,MEDIUM,23.0,True,1,1.0,True,,109.009,False,False,27.5,29.3,87.0,1009.2,1.1,False,2022,17,Singapore Grand Prix
+PER,Red Bull Racing,59.0,2.0,MEDIUM,24.0,True,1,1.0,True,,109.652,False,False,27.6,29.5,87.0,1009.2,1.3,False,2022,17,Singapore Grand Prix
+ALO,Alpine,1.0,1.0,INTERMEDIATE,1.0,True,12,6.0,False,,132.818,False,False,26.8,30.1,82.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+ALO,Alpine,2.0,1.0,INTERMEDIATE,2.0,True,1,6.0,True,,124.847,False,False,26.8,29.5,82.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+ALO,Alpine,3.0,1.0,INTERMEDIATE,3.0,True,1,6.0,True,,123.306,False,False,26.9,29.9,82.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+ALO,Alpine,4.0,1.0,INTERMEDIATE,4.0,True,1,6.0,True,,122.935,False,False,26.9,29.8,82.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+ALO,Alpine,5.0,1.0,INTERMEDIATE,5.0,True,1,6.0,True,,122.858,False,False,26.9,29.4,83.0,1008.0,1.2,False,2022,17,Singapore Grand Prix
+ALO,Alpine,6.0,1.0,INTERMEDIATE,6.0,True,1,6.0,True,,122.447,False,False,26.9,29.4,83.0,1008.0,1.7,False,2022,17,Singapore Grand Prix
+ALO,Alpine,7.0,1.0,INTERMEDIATE,7.0,True,12,6.0,True,,122.399,False,False,26.9,29.6,83.0,1008.0,2.2,False,2022,17,Singapore Grand Prix
+ALO,Alpine,8.0,1.0,INTERMEDIATE,8.0,True,24,6.0,False,,137.774,False,False,27.1,29.4,83.0,1008.0,1.8,False,2022,17,Singapore Grand Prix
+ALO,Alpine,9.0,1.0,INTERMEDIATE,9.0,True,4,6.0,False,,168.597,False,False,27.1,28.8,83.0,1008.0,1.6,False,2022,17,Singapore Grand Prix
+ALO,Alpine,10.0,1.0,INTERMEDIATE,10.0,True,41,6.0,False,,162.37,False,False,27.2,29.0,83.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+ALO,Alpine,11.0,1.0,INTERMEDIATE,11.0,True,1,6.0,True,,122.788,False,False,27.0,28.8,83.0,1008.0,0.5,False,2022,17,Singapore Grand Prix
+ALO,Alpine,12.0,1.0,INTERMEDIATE,12.0,True,1,6.0,True,,121.994,False,False,27.1,29.4,84.0,1008.0,0.3,False,2022,17,Singapore Grand Prix
+ALO,Alpine,13.0,1.0,INTERMEDIATE,13.0,True,1,6.0,True,,121.844,False,False,27.2,29.4,84.0,1008.0,1.6,False,2022,17,Singapore Grand Prix
+ALO,Alpine,14.0,1.0,INTERMEDIATE,14.0,True,1,6.0,True,,121.474,False,False,27.3,29.1,83.0,1008.2,1.3,False,2022,17,Singapore Grand Prix
+ALO,Alpine,15.0,1.0,INTERMEDIATE,15.0,True,1,6.0,True,,121.425,False,False,27.3,29.1,84.0,1008.2,1.6,False,2022,17,Singapore Grand Prix
+ALO,Alpine,16.0,1.0,INTERMEDIATE,16.0,True,1,6.0,True,,120.911,False,False,27.3,28.7,84.0,1008.2,1.7,False,2022,17,Singapore Grand Prix
+ALO,Alpine,17.0,1.0,INTERMEDIATE,17.0,True,1,6.0,True,,120.964,False,False,27.3,29.0,84.0,1008.2,1.7,False,2022,17,Singapore Grand Prix
+ALO,Alpine,18.0,1.0,INTERMEDIATE,18.0,True,1,6.0,True,,120.709,False,False,27.3,28.8,84.0,1008.2,2.2,False,2022,17,Singapore Grand Prix
+ALO,Alpine,19.0,1.0,INTERMEDIATE,19.0,True,1,6.0,True,,120.463,False,False,27.3,28.6,84.0,1008.4,1.2,False,2022,17,Singapore Grand Prix
+ALO,Alpine,20.0,1.0,INTERMEDIATE,20.0,True,1,6.0,True,,120.64,False,False,27.3,27.8,84.0,1008.4,1.6,False,2022,17,Singapore Grand Prix
+ALO,Alpine,21.0,1.0,INTERMEDIATE,21.0,True,126,,False,,,False,False,27.3,27.6,85.0,1008.4,1.2,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,1.0,1.0,INTERMEDIATE,1.0,True,12,2.0,False,,126.402,False,False,26.8,30.1,82.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,2.0,1.0,INTERMEDIATE,2.0,True,1,2.0,True,,121.214,False,False,26.8,29.5,82.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,3.0,1.0,INTERMEDIATE,3.0,True,1,2.0,True,,120.939,False,False,26.9,29.9,82.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,4.0,1.0,INTERMEDIATE,4.0,True,1,2.0,True,,120.734,False,False,26.9,29.8,82.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,5.0,1.0,INTERMEDIATE,5.0,True,1,2.0,True,,120.219,False,False,26.8,29.4,82.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,6.0,1.0,INTERMEDIATE,6.0,True,1,2.0,True,,120.229,False,False,26.9,29.3,83.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,7.0,1.0,INTERMEDIATE,7.0,True,12,2.0,True,,120.138,False,False,27.0,29.4,83.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,8.0,1.0,INTERMEDIATE,8.0,True,24,2.0,False,,136.598,False,False,27.0,29.4,82.0,1008.0,1.1,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,9.0,1.0,INTERMEDIATE,9.0,True,4,2.0,False,,182.958,False,False,27.1,28.8,83.0,1008.0,1.6,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,10.0,1.0,INTERMEDIATE,10.0,True,41,2.0,False,,167.301,False,False,27.2,29.0,83.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,11.0,1.0,INTERMEDIATE,11.0,True,1,2.0,True,,120.177,False,False,27.0,28.8,83.0,1008.0,0.5,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,12.0,1.0,INTERMEDIATE,12.0,True,1,2.0,True,,119.328,False,False,27.0,29.1,84.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,13.0,1.0,INTERMEDIATE,13.0,True,1,2.0,True,,119.653,False,False,27.2,29.5,84.0,1008.2,1.2,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,14.0,1.0,INTERMEDIATE,14.0,True,1,2.0,True,,119.603,False,False,27.2,29.1,83.0,1008.2,0.6,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,15.0,1.0,INTERMEDIATE,15.0,True,1,2.0,True,,119.357,False,False,27.3,29.1,83.0,1008.2,0.6,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,16.0,1.0,INTERMEDIATE,16.0,True,1,2.0,True,,119.359,False,False,27.3,28.7,83.0,1008.2,0.8,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,17.0,1.0,INTERMEDIATE,17.0,True,1,2.0,True,,118.983,False,False,27.3,28.7,83.0,1008.2,1.2,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,18.0,1.0,INTERMEDIATE,18.0,True,1,2.0,True,,119.115,False,False,27.3,28.7,83.0,1008.2,1.3,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,19.0,1.0,INTERMEDIATE,19.0,True,1,2.0,True,,119.176,False,False,27.3,28.6,83.0,1008.4,0.6,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,20.0,1.0,INTERMEDIATE,20.0,True,1,2.0,True,,119.107,False,False,27.3,28.1,84.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,21.0,1.0,INTERMEDIATE,21.0,True,12,2.0,True,,119.446,False,False,27.3,27.7,85.0,1008.4,1.1,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,22.0,1.0,INTERMEDIATE,22.0,True,26,2.0,False,,159.789,False,False,27.2,27.6,85.0,1008.4,0.8,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,23.0,1.0,INTERMEDIATE,23.0,True,671,2.0,False,,123.112,False,False,27.3,27.8,86.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,24.0,1.0,INTERMEDIATE,24.0,True,1,2.0,True,,118.443,False,False,27.3,27.6,86.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,25.0,1.0,INTERMEDIATE,25.0,True,12,2.0,True,,118.576,False,False,27.2,27.6,87.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,26.0,1.0,INTERMEDIATE,26.0,True,216,2.0,False,,135.018,False,False,27.2,27.6,87.0,1008.5,1.1,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,27.0,1.0,INTERMEDIATE,27.0,True,671,2.0,False,,126.478,False,False,27.1,27.5,88.0,1008.5,1.1,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,28.0,1.0,INTERMEDIATE,28.0,True,126,2.0,False,,124.95,False,False,27.2,27.3,88.0,1008.7,0.5,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,29.0,1.0,INTERMEDIATE,29.0,True,6,2.0,False,,160.754,False,False,27.1,27.3,88.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,30.0,1.0,INTERMEDIATE,30.0,True,671,2.0,False,,135.377,False,False,27.1,27.3,88.0,1008.7,1.3,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,31.0,1.0,INTERMEDIATE,31.0,True,1,2.0,True,,116.259,False,False,27.1,27.7,89.0,1008.7,0.5,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,32.0,1.0,INTERMEDIATE,32.0,True,1,2.0,True,,117.226,False,False,27.1,27.7,89.0,1008.7,0.5,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,33.0,1.0,INTERMEDIATE,33.0,True,12,2.0,True,,116.811,False,False,27.0,27.7,89.0,1008.7,0.5,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,34.0,1.0,INTERMEDIATE,34.0,True,1,2.0,False,,125.037,True,False,27.1,27.7,89.0,1008.7,0.5,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,35.0,2.0,MEDIUM,1.0,True,1,3.0,False,,147.541,False,True,27.1,28.0,89.0,1008.7,0.6,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,36.0,2.0,MEDIUM,2.0,True,124,2.0,False,,137.673,False,False,27.1,28.2,89.0,1008.7,0.6,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,37.0,2.0,MEDIUM,3.0,True,4,2.0,False,,181.111,False,False,27.1,28.1,89.0,1008.9,0.4,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,38.0,2.0,MEDIUM,4.0,True,4,2.0,False,,183.916,False,False,27.2,29.0,89.0,1008.9,0.0,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,39.0,2.0,MEDIUM,5.0,True,41,2.0,False,,153.178,False,False,27.0,28.8,89.0,1009.0,0.5,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,40.0,2.0,MEDIUM,6.0,True,1,2.0,True,,116.709,False,False,27.0,28.7,88.0,1008.9,0.8,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,41.0,2.0,MEDIUM,7.0,True,1,2.0,True,,113.302,False,False,27.0,28.9,88.0,1009.0,0.5,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,42.0,2.0,MEDIUM,8.0,True,1,2.0,True,,112.533,False,False,27.0,29.2,88.0,1009.0,0.5,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,43.0,2.0,MEDIUM,9.0,True,1,2.0,True,,111.724,False,False,27.1,29.4,88.0,1009.0,0.0,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,44.0,2.0,MEDIUM,10.0,True,1,2.0,True,,111.582,False,False,27.1,29.6,88.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,45.0,2.0,MEDIUM,11.0,True,1,2.0,True,,110.328,False,False,27.2,29.6,87.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,46.0,2.0,MEDIUM,12.0,True,1,2.0,True,,110.798,False,False,27.3,29.6,87.0,1009.0,1.1,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,47.0,2.0,MEDIUM,13.0,True,1,2.0,True,,110.151,False,False,27.3,29.6,86.0,1009.0,1.1,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,48.0,2.0,MEDIUM,14.0,True,1,2.0,True,,110.469,False,False,27.3,29.4,86.0,1009.2,1.1,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,49.0,2.0,MEDIUM,15.0,True,1,2.0,True,,109.177,False,False,27.4,29.3,86.0,1009.2,0.4,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,50.0,2.0,MEDIUM,16.0,True,1,2.0,True,,109.336,False,False,27.5,29.2,86.0,1009.0,0.8,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,51.0,2.0,MEDIUM,17.0,True,1,2.0,True,,110.099,False,False,27.5,28.8,87.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,52.0,2.0,MEDIUM,18.0,True,1,2.0,True,,109.557,False,False,27.6,28.8,87.0,1009.0,0.8,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,53.0,2.0,MEDIUM,19.0,True,1,2.0,True,,108.839,False,False,27.6,28.5,87.0,1009.2,1.2,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,54.0,2.0,MEDIUM,20.0,True,1,2.0,True,,108.753,False,False,27.6,28.5,87.0,1009.2,0.6,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,55.0,2.0,MEDIUM,21.0,True,1,2.0,True,,109.016,False,False,27.6,28.6,87.0,1009.2,1.1,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,56.0,2.0,MEDIUM,22.0,True,1,2.0,True,,109.012,False,False,27.5,28.6,88.0,1009.2,1.5,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,57.0,2.0,MEDIUM,23.0,True,1,2.0,True,,109.069,False,False,27.5,29.2,88.0,1009.2,1.2,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,58.0,2.0,MEDIUM,24.0,True,1,2.0,True,,111.181,False,False,27.5,29.3,87.0,1009.2,1.1,False,2022,17,Singapore Grand Prix
+LEC,Ferrari,59.0,2.0,MEDIUM,25.0,True,1,2.0,True,,109.913,False,False,27.6,29.5,87.0,1009.2,1.3,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,1.0,1.0,INTERMEDIATE,1.0,True,12,10.0,False,,137.575,False,False,26.8,30.1,82.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,2.0,1.0,INTERMEDIATE,2.0,True,1,11.0,True,,128.661,False,False,26.8,29.5,82.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,3.0,1.0,INTERMEDIATE,3.0,True,1,11.0,True,,125.367,False,False,26.9,29.8,83.0,1008.0,1.3,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,4.0,1.0,INTERMEDIATE,4.0,True,1,11.0,True,,124.71,False,False,26.8,29.6,83.0,1007.9,0.6,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,5.0,1.0,INTERMEDIATE,5.0,True,1,11.0,True,,124.403,False,False,26.9,29.4,83.0,1008.0,1.2,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,6.0,1.0,INTERMEDIATE,6.0,True,1,11.0,True,,123.964,False,False,26.9,29.4,83.0,1008.0,1.7,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,7.0,1.0,INTERMEDIATE,7.0,True,12,11.0,True,,123.323,False,False,26.9,29.6,83.0,1008.0,2.2,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,8.0,1.0,INTERMEDIATE,8.0,True,24,11.0,False,,144.03,False,False,27.1,29.4,83.0,1008.0,1.8,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,9.0,1.0,INTERMEDIATE,9.0,True,4,11.0,False,,157.465,False,False,27.1,28.8,83.0,1008.0,1.6,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,10.0,1.0,INTERMEDIATE,10.0,True,41,11.0,False,,157.318,False,False,27.2,29.0,83.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,11.0,1.0,INTERMEDIATE,11.0,True,1,11.0,True,,123.997,False,False,27.1,29.0,83.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,12.0,1.0,INTERMEDIATE,12.0,True,1,11.0,True,,123.049,False,False,27.1,29.4,84.0,1008.0,0.3,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,13.0,1.0,INTERMEDIATE,13.0,True,1,11.0,True,,123.193,False,False,27.2,29.4,84.0,1008.0,1.6,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,14.0,1.0,INTERMEDIATE,14.0,True,1,11.0,True,,122.999,False,False,27.3,29.1,83.0,1008.2,1.3,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,15.0,1.0,INTERMEDIATE,15.0,True,1,11.0,True,,122.272,False,False,27.3,29.1,84.0,1008.2,1.6,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,16.0,1.0,INTERMEDIATE,16.0,True,1,11.0,True,,122.335,False,False,27.3,28.7,84.0,1008.2,1.7,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,17.0,1.0,INTERMEDIATE,17.0,True,1,11.0,True,,122.808,False,False,27.3,29.0,84.0,1008.2,1.7,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,18.0,1.0,INTERMEDIATE,18.0,True,1,11.0,True,,122.165,False,False,27.3,28.8,84.0,1008.2,2.2,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,19.0,1.0,INTERMEDIATE,19.0,True,1,11.0,True,,121.428,False,False,27.3,28.6,84.0,1008.4,1.2,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,20.0,1.0,INTERMEDIATE,20.0,True,1,11.0,True,,121.25,False,False,27.3,27.8,84.0,1008.4,1.6,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,21.0,1.0,INTERMEDIATE,21.0,True,126,9.0,False,,136.746,False,False,27.3,27.6,85.0,1008.4,1.2,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,22.0,1.0,INTERMEDIATE,22.0,True,671,9.0,False,,149.236,False,False,27.2,27.5,86.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,23.0,1.0,INTERMEDIATE,23.0,True,1,9.0,True,,119.592,False,False,27.3,27.7,87.0,1008.5,0.8,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,24.0,1.0,INTERMEDIATE,24.0,True,1,9.0,True,,119.199,False,False,27.2,27.7,87.0,1008.5,0.8,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,25.0,1.0,INTERMEDIATE,25.0,True,12,9.0,True,,119.695,False,False,27.2,27.6,87.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,26.0,1.0,INTERMEDIATE,26.0,True,2671,9.0,False,,142.271,False,False,27.1,27.7,88.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,27.0,1.0,INTERMEDIATE,27.0,True,12,9.0,True,,119.002,False,False,27.1,27.3,88.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,28.0,1.0,INTERMEDIATE,28.0,True,26,9.0,False,,139.004,False,False,27.2,27.3,88.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,29.0,1.0,INTERMEDIATE,29.0,True,6,9.0,False,,157.291,False,False,27.1,27.3,88.0,1008.5,0.5,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,30.0,1.0,INTERMEDIATE,30.0,True,671,9.0,False,,124.724,False,False,27.1,27.5,89.0,1008.5,0.5,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,31.0,1.0,INTERMEDIATE,31.0,True,1,9.0,True,,119.26,False,False,27.1,27.9,89.0,1008.7,1.2,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,32.0,1.0,INTERMEDIATE,32.0,True,1,9.0,True,,118.733,False,False,27.1,27.6,89.0,1008.7,0.8,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,33.0,1.0,INTERMEDIATE,33.0,True,12,8.0,True,,118.974,False,False,27.1,27.9,89.0,1008.7,1.0,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,34.0,1.0,INTERMEDIATE,34.0,True,1,7.0,True,,119.151,False,False,27.1,28.0,89.0,1008.7,1.7,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,35.0,1.0,INTERMEDIATE,35.0,True,12,7.0,False,,126.733,True,False,27.1,28.5,89.0,1008.7,1.0,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,36.0,2.0,MEDIUM,1.0,True,24,7.0,False,,175.69,False,True,27.1,28.2,89.0,1008.7,0.6,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,37.0,2.0,MEDIUM,2.0,True,4,7.0,False,,157.344,False,False,27.2,28.4,89.0,1008.7,0.4,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,38.0,2.0,MEDIUM,3.0,True,4,7.0,False,,158.824,False,False,27.1,29.0,89.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,39.0,2.0,MEDIUM,4.0,True,41,7.0,False,,142.974,False,False,27.0,28.8,89.0,1009.0,0.5,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,40.0,2.0,MEDIUM,5.0,True,1,6.0,True,,119.611,False,False,27.0,28.7,88.0,1008.9,0.8,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,41.0,2.0,MEDIUM,6.0,True,1,6.0,True,,117.095,False,False,27.0,28.9,88.0,1009.0,0.5,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,42.0,2.0,MEDIUM,7.0,True,1,6.0,True,,116.169,False,False,27.0,29.3,88.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,43.0,2.0,MEDIUM,8.0,True,1,6.0,True,,115.502,False,False,27.1,29.7,88.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,44.0,2.0,MEDIUM,9.0,True,1,6.0,True,,114.765,False,False,27.2,29.7,88.0,1009.0,0.8,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,45.0,2.0,MEDIUM,10.0,True,1,6.0,True,,115.74,False,False,27.2,29.6,87.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,46.0,2.0,MEDIUM,11.0,True,1,6.0,True,,112.756,False,False,27.3,29.6,87.0,1009.0,1.1,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,47.0,2.0,MEDIUM,12.0,True,1,6.0,True,,112.27,False,False,27.3,29.6,86.0,1009.0,1.1,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,48.0,2.0,MEDIUM,13.0,True,1,6.0,True,,111.564,False,False,27.3,29.4,86.0,1009.2,1.1,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,49.0,2.0,MEDIUM,14.0,True,1,6.0,True,,111.854,False,False,27.4,29.3,86.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,50.0,2.0,MEDIUM,15.0,True,1,6.0,True,,111.786,False,False,27.5,28.8,86.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,51.0,2.0,MEDIUM,16.0,True,1,6.0,True,,112.587,False,False,27.5,28.8,87.0,1009.2,1.2,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,52.0,2.0,MEDIUM,17.0,True,1,6.0,True,,111.511,False,False,27.6,28.7,87.0,1009.2,1.2,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,53.0,2.0,MEDIUM,18.0,True,1,6.0,True,,110.823,False,False,27.6,28.5,87.0,1009.2,1.2,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,54.0,2.0,MEDIUM,19.0,True,1,6.0,True,,111.337,False,False,27.6,28.5,87.0,1009.2,0.6,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,55.0,2.0,MEDIUM,20.0,True,1,6.0,True,,111.074,False,False,27.6,28.5,87.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,56.0,2.0,MEDIUM,21.0,True,1,6.0,True,,110.708,False,False,27.5,29.1,87.0,1009.2,1.3,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,57.0,2.0,MEDIUM,22.0,True,1,6.0,True,,110.42,False,False,27.5,29.2,87.0,1009.2,0.6,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,58.0,2.0,MEDIUM,23.0,True,1,6.0,True,,110.283,False,False,27.6,29.4,87.0,1009.2,1.6,False,2022,17,Singapore Grand Prix
+STR,Aston Martin,59.0,2.0,MEDIUM,24.0,True,1,6.0,True,,111.958,False,False,27.6,29.5,87.0,1009.2,1.1,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,1.0,1.0,INTERMEDIATE,1.0,True,12,11.0,False,,138.153,False,False,26.8,30.1,82.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,2.0,1.0,INTERMEDIATE,2.0,True,1,12.0,True,,128.617,False,False,26.8,29.5,82.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,3.0,1.0,INTERMEDIATE,3.0,True,1,12.0,True,,125.679,False,False,26.9,29.8,83.0,1008.0,1.3,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,4.0,1.0,INTERMEDIATE,4.0,True,1,12.0,True,,124.881,False,False,26.8,29.6,83.0,1007.9,0.6,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,5.0,1.0,INTERMEDIATE,5.0,True,1,12.0,True,,124.36,False,False,26.9,29.4,83.0,1008.0,1.2,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,6.0,1.0,INTERMEDIATE,6.0,True,1,12.0,True,,124.122,False,False,26.9,29.4,83.0,1008.0,1.7,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,7.0,1.0,INTERMEDIATE,7.0,True,12,16.0,False,,131.492,True,False,26.9,29.6,83.0,1008.0,2.2,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,8.0,2.0,INTERMEDIATE,4.0,False,24,18.0,False,,186.525,False,True,27.1,29.4,83.0,1008.0,1.8,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,9.0,2.0,INTERMEDIATE,5.0,False,4,18.0,False,,155.888,False,False,27.1,28.8,83.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,10.0,2.0,INTERMEDIATE,6.0,False,41,18.0,False,,124.183,False,False,27.1,29.0,82.0,1008.0,0.5,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,11.0,2.0,INTERMEDIATE,7.0,False,1,18.0,True,,121.895,False,False,27.1,29.0,83.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,12.0,2.0,INTERMEDIATE,8.0,False,1,18.0,True,,122.043,False,False,27.1,29.4,84.0,1008.0,0.3,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,13.0,2.0,INTERMEDIATE,9.0,False,1,18.0,True,,122.299,False,False,27.2,29.4,84.0,1008.0,1.6,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,14.0,2.0,INTERMEDIATE,10.0,False,1,18.0,True,,122.769,False,False,27.3,29.1,83.0,1008.2,1.3,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,15.0,2.0,INTERMEDIATE,11.0,False,1,18.0,True,,122.496,False,False,27.3,29.1,84.0,1008.2,1.6,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,16.0,2.0,INTERMEDIATE,12.0,False,1,18.0,True,,122.777,False,False,27.3,28.7,84.0,1008.2,1.7,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,17.0,2.0,INTERMEDIATE,13.0,False,1,18.0,True,,122.798,False,False,27.3,29.0,84.0,1008.2,1.7,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,18.0,2.0,INTERMEDIATE,14.0,False,1,18.0,True,,122.811,False,False,27.3,28.8,84.0,1008.2,2.2,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,19.0,2.0,INTERMEDIATE,15.0,False,1,18.0,True,,122.761,False,False,27.3,28.6,84.0,1008.4,1.2,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,20.0,2.0,INTERMEDIATE,16.0,False,1,18.0,True,,123.088,False,False,27.3,27.8,84.0,1008.4,1.6,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,21.0,2.0,INTERMEDIATE,17.0,False,126,17.0,False,,140.564,False,False,27.3,27.6,85.0,1008.4,1.2,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,22.0,2.0,INTERMEDIATE,18.0,False,671,15.0,False,,147.787,False,False,27.2,27.8,86.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,23.0,2.0,INTERMEDIATE,19.0,False,1,15.0,True,,120.849,False,False,27.3,27.7,87.0,1008.5,0.8,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,24.0,2.0,INTERMEDIATE,20.0,False,1,15.0,True,,120.292,False,False,27.2,27.7,87.0,1008.5,0.8,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,25.0,2.0,INTERMEDIATE,21.0,False,12,15.0,True,,120.86,False,False,27.2,27.6,87.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,26.0,2.0,INTERMEDIATE,22.0,False,2671,15.0,False,,145.279,False,False,27.1,27.7,88.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,27.0,2.0,INTERMEDIATE,23.0,False,12,14.0,True,,119.948,False,False,27.2,27.3,88.0,1008.7,0.5,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,28.0,2.0,INTERMEDIATE,24.0,False,26,14.0,False,,146.924,False,False,27.1,27.3,88.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,29.0,2.0,INTERMEDIATE,25.0,False,671,14.0,False,,153.043,False,False,27.1,27.5,88.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,30.0,2.0,INTERMEDIATE,26.0,False,1,14.0,True,,118.71,False,False,27.1,27.7,89.0,1008.7,0.5,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,31.0,2.0,INTERMEDIATE,27.0,False,1,14.0,True,,118.604,False,False,27.1,27.7,89.0,1008.7,0.5,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,32.0,2.0,INTERMEDIATE,28.0,False,12,14.0,True,,118.696,False,False,27.0,27.7,89.0,1008.7,0.5,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,33.0,2.0,INTERMEDIATE,29.0,False,1,14.0,False,,127.629,True,False,27.1,27.9,89.0,1008.7,1.0,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,34.0,3.0,MEDIUM,1.0,True,1,14.0,False,,151.683,False,True,27.1,28.0,89.0,1008.7,0.6,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,35.0,3.0,MEDIUM,2.0,True,124,13.0,False,,130.97,False,False,27.1,28.2,89.0,1008.9,0.0,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,36.0,3.0,MEDIUM,3.0,True,4,13.0,False,,156.74,False,False,27.1,28.0,89.0,1008.9,0.5,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,37.0,3.0,MEDIUM,4.0,True,4,13.0,False,,129.626,False,False,27.2,28.8,89.0,1008.9,0.0,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,38.0,3.0,MEDIUM,5.0,True,4,13.0,False,,145.49,False,False,27.1,29.0,89.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,39.0,3.0,MEDIUM,6.0,True,41,13.0,False,,142.108,False,False,27.1,28.8,89.0,1009.0,0.5,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,40.0,3.0,MEDIUM,7.0,True,1,14.0,True,,121.971,False,False,27.0,28.7,88.0,1008.9,0.8,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,41.0,3.0,MEDIUM,8.0,True,1,11.0,True,,118.852,False,False,27.0,28.9,88.0,1009.0,0.5,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,42.0,3.0,MEDIUM,9.0,True,1,11.0,True,,115.979,False,False,27.0,29.3,88.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,43.0,3.0,MEDIUM,10.0,True,1,11.0,True,,116.5,False,False,27.1,29.7,88.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,44.0,3.0,MEDIUM,11.0,True,1,11.0,True,,115.982,False,False,27.2,29.7,88.0,1009.0,0.8,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,45.0,3.0,MEDIUM,12.0,True,1,11.0,True,,113.827,False,False,27.2,29.5,87.0,1009.0,1.5,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,46.0,3.0,MEDIUM,13.0,True,1,11.0,True,,114.003,False,False,27.3,29.7,87.0,1009.0,1.1,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,47.0,3.0,MEDIUM,14.0,True,1,12.0,True,,115.269,False,False,27.3,29.4,86.0,1009.2,0.6,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,48.0,3.0,MEDIUM,15.0,True,1,12.0,True,,113.596,False,False,27.3,29.4,86.0,1009.2,1.1,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,49.0,3.0,MEDIUM,16.0,True,1,12.0,True,,112.081,False,False,27.4,29.3,86.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,50.0,3.0,MEDIUM,17.0,True,1,12.0,True,,112.54,False,False,27.5,28.8,86.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,51.0,3.0,MEDIUM,18.0,True,1,12.0,True,,113.138,False,False,27.5,28.8,87.0,1009.2,1.2,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,52.0,3.0,MEDIUM,19.0,True,1,12.0,True,,112.514,False,False,27.6,28.7,87.0,1009.2,1.2,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,53.0,3.0,MEDIUM,20.0,True,1,12.0,True,,112.228,False,False,27.6,28.5,87.0,1009.0,1.0,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,54.0,3.0,MEDIUM,21.0,True,1,12.0,True,,113.317,False,False,27.6,28.6,87.0,1009.2,1.1,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,55.0,3.0,MEDIUM,22.0,True,1,12.0,True,,112.66,False,False,27.5,28.6,88.0,1009.2,1.5,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,56.0,3.0,MEDIUM,23.0,True,1,12.0,True,,113.041,False,False,27.5,29.1,87.0,1009.2,1.3,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,57.0,3.0,MEDIUM,24.0,True,1,12.0,True,,113.585,False,False,27.5,29.2,87.0,1009.2,0.6,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,58.0,3.0,MEDIUM,25.0,True,1,12.0,True,,114.259,False,False,27.6,29.4,87.0,1009.2,1.6,False,2022,17,Singapore Grand Prix
+MAG,Haas F1 Team,59.0,3.0,MEDIUM,26.0,True,1,12.0,True,,112.067,False,False,27.6,29.5,87.0,1009.2,1.1,False,2022,17,Singapore Grand Prix
+TSU,AlphaTauri,1.0,1.0,INTERMEDIATE,7.0,False,12,9.0,False,,136.171,False,False,26.8,30.1,82.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+TSU,AlphaTauri,2.0,1.0,INTERMEDIATE,8.0,False,1,9.0,True,,126.485,False,False,26.8,29.5,82.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+TSU,AlphaTauri,3.0,1.0,INTERMEDIATE,9.0,False,1,10.0,True,,125.476,False,False,26.9,29.8,83.0,1008.0,1.3,False,2022,17,Singapore Grand Prix
+TSU,AlphaTauri,4.0,1.0,INTERMEDIATE,10.0,False,1,10.0,True,,124.333,False,False,26.8,29.6,83.0,1007.9,0.6,False,2022,17,Singapore Grand Prix
+TSU,AlphaTauri,5.0,1.0,INTERMEDIATE,11.0,False,1,10.0,True,,123.862,False,False,26.9,29.4,83.0,1008.0,1.2,False,2022,17,Singapore Grand Prix
+TSU,AlphaTauri,6.0,1.0,INTERMEDIATE,12.0,False,1,10.0,True,,123.803,False,False,26.9,29.4,83.0,1008.0,1.7,False,2022,17,Singapore Grand Prix
+TSU,AlphaTauri,7.0,1.0,INTERMEDIATE,13.0,False,12,10.0,True,,123.162,False,False,26.9,29.6,83.0,1008.0,2.2,False,2022,17,Singapore Grand Prix
+TSU,AlphaTauri,8.0,1.0,INTERMEDIATE,14.0,False,24,10.0,False,,142.256,False,False,27.1,29.4,83.0,1008.0,1.8,False,2022,17,Singapore Grand Prix
+TSU,AlphaTauri,9.0,1.0,INTERMEDIATE,15.0,False,4,10.0,False,,161.673,False,False,27.1,28.8,83.0,1008.0,1.6,False,2022,17,Singapore Grand Prix
+TSU,AlphaTauri,10.0,1.0,INTERMEDIATE,16.0,False,41,10.0,False,,158.012,False,False,27.2,29.0,83.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+TSU,AlphaTauri,11.0,1.0,INTERMEDIATE,17.0,False,1,10.0,True,,123.513,False,False,27.1,29.0,83.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+TSU,AlphaTauri,12.0,1.0,INTERMEDIATE,18.0,False,1,10.0,True,,123.167,False,False,27.1,29.4,84.0,1008.0,0.3,False,2022,17,Singapore Grand Prix
+TSU,AlphaTauri,13.0,1.0,INTERMEDIATE,19.0,False,1,10.0,True,,123.129,False,False,27.2,29.4,84.0,1008.0,1.6,False,2022,17,Singapore Grand Prix
+TSU,AlphaTauri,14.0,1.0,INTERMEDIATE,20.0,False,1,10.0,True,,123.167,False,False,27.3,29.1,83.0,1008.2,1.3,False,2022,17,Singapore Grand Prix
+TSU,AlphaTauri,15.0,1.0,INTERMEDIATE,21.0,False,1,10.0,True,,122.582,False,False,27.3,29.1,84.0,1008.2,1.6,False,2022,17,Singapore Grand Prix
+TSU,AlphaTauri,16.0,1.0,INTERMEDIATE,22.0,False,1,10.0,True,,122.443,False,False,27.3,28.7,84.0,1008.2,1.7,False,2022,17,Singapore Grand Prix
+TSU,AlphaTauri,17.0,1.0,INTERMEDIATE,23.0,False,1,10.0,True,,122.801,False,False,27.3,29.0,84.0,1008.2,1.7,False,2022,17,Singapore Grand Prix
+TSU,AlphaTauri,18.0,1.0,INTERMEDIATE,24.0,False,1,10.0,True,,121.737,False,False,27.3,28.8,84.0,1008.2,2.2,False,2022,17,Singapore Grand Prix
+TSU,AlphaTauri,19.0,1.0,INTERMEDIATE,25.0,False,1,10.0,True,,121.24,False,False,27.3,28.6,84.0,1008.4,1.2,False,2022,17,Singapore Grand Prix
+TSU,AlphaTauri,20.0,1.0,INTERMEDIATE,26.0,False,1,10.0,True,,121.304,False,False,27.3,27.8,84.0,1008.4,1.6,False,2022,17,Singapore Grand Prix
+TSU,AlphaTauri,21.0,1.0,INTERMEDIATE,27.0,False,126,12.0,False,,148.641,False,False,27.3,27.6,85.0,1008.4,1.2,False,2022,17,Singapore Grand Prix
+TSU,AlphaTauri,22.0,1.0,INTERMEDIATE,28.0,False,671,12.0,False,,148.707,False,False,27.2,27.5,86.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+TSU,AlphaTauri,23.0,1.0,INTERMEDIATE,29.0,False,1,12.0,True,,121.296,False,False,27.3,27.7,87.0,1008.5,0.8,False,2022,17,Singapore Grand Prix
+TSU,AlphaTauri,24.0,1.0,INTERMEDIATE,30.0,False,1,12.0,True,,120.864,False,False,27.2,27.7,87.0,1008.5,0.8,False,2022,17,Singapore Grand Prix
+TSU,AlphaTauri,25.0,1.0,INTERMEDIATE,31.0,False,12,12.0,True,,120.402,False,False,27.2,27.6,87.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+TSU,AlphaTauri,26.0,1.0,INTERMEDIATE,32.0,False,2671,12.0,False,,145.39,False,False,27.1,27.7,88.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+TSU,AlphaTauri,27.0,1.0,INTERMEDIATE,33.0,False,12,12.0,True,,120.193,False,False,27.1,27.3,88.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+TSU,AlphaTauri,28.0,1.0,INTERMEDIATE,34.0,False,26,12.0,False,,143.205,False,False,27.2,27.3,88.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+TSU,AlphaTauri,29.0,1.0,INTERMEDIATE,35.0,False,671,12.0,False,,158.491,False,False,27.1,27.5,88.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+TSU,AlphaTauri,30.0,1.0,INTERMEDIATE,36.0,False,1,12.0,True,,119.934,False,False,27.1,27.5,89.0,1008.5,0.5,False,2022,17,Singapore Grand Prix
+TSU,AlphaTauri,31.0,1.0,INTERMEDIATE,37.0,False,1,12.0,True,,119.622,False,False,27.1,27.9,89.0,1008.7,1.2,False,2022,17,Singapore Grand Prix
+TSU,AlphaTauri,32.0,1.0,INTERMEDIATE,38.0,False,12,12.0,True,,118.716,False,False,27.1,27.6,89.0,1008.7,0.8,False,2022,17,Singapore Grand Prix
+TSU,AlphaTauri,33.0,1.0,INTERMEDIATE,39.0,False,1,12.0,False,,126.961,True,False,27.1,27.9,89.0,1008.7,1.0,False,2022,17,Singapore Grand Prix
+TSU,AlphaTauri,34.0,2.0,MEDIUM,1.0,True,1,12.0,False,,150.183,False,True,27.1,28.0,89.0,1008.7,0.6,False,2022,17,Singapore Grand Prix
+TSU,AlphaTauri,35.0,2.0,MEDIUM,2.0,True,124,,False,,,False,False,27.1,28.2,89.0,1008.9,0.0,False,2022,17,Singapore Grand Prix
+ALB,Williams,1.0,1.0,INTERMEDIATE,1.0,True,12,20.0,False,,145.33,False,False,26.8,30.1,82.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+ALB,Williams,2.0,1.0,INTERMEDIATE,2.0,True,1,20.0,True,,129.436,False,False,26.8,29.5,82.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+ALB,Williams,3.0,1.0,INTERMEDIATE,3.0,True,1,20.0,True,,127.765,False,False,26.9,29.8,83.0,1008.0,1.3,False,2022,17,Singapore Grand Prix
+ALB,Williams,4.0,1.0,INTERMEDIATE,4.0,True,1,20.0,True,,126.625,False,False,26.8,29.6,83.0,1007.9,0.6,False,2022,17,Singapore Grand Prix
+ALB,Williams,5.0,1.0,INTERMEDIATE,5.0,True,1,20.0,True,,125.513,False,False,26.9,29.4,83.0,1008.0,1.2,False,2022,17,Singapore Grand Prix
+ALB,Williams,6.0,1.0,INTERMEDIATE,6.0,True,1,20.0,True,,125.889,False,False,26.9,29.4,83.0,1008.0,1.7,False,2022,17,Singapore Grand Prix
+ALB,Williams,7.0,1.0,INTERMEDIATE,7.0,True,12,18.0,True,,124.953,False,False,26.9,29.6,83.0,1008.0,2.2,False,2022,17,Singapore Grand Prix
+ALB,Williams,8.0,1.0,INTERMEDIATE,8.0,True,24,17.0,False,,147.674,False,False,27.1,29.4,83.0,1008.0,1.8,False,2022,17,Singapore Grand Prix
+ALB,Williams,9.0,1.0,INTERMEDIATE,9.0,True,4,17.0,False,,156.241,False,False,27.1,28.8,83.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+ALB,Williams,10.0,1.0,INTERMEDIATE,10.0,True,41,17.0,False,,147.761,False,False,27.2,29.0,83.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+ALB,Williams,11.0,1.0,INTERMEDIATE,11.0,True,1,17.0,True,,123.609,False,False,27.1,29.0,83.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+ALB,Williams,12.0,1.0,INTERMEDIATE,12.0,True,1,17.0,True,,123.271,False,False,27.1,29.4,84.0,1008.0,0.3,False,2022,17,Singapore Grand Prix
+ALB,Williams,13.0,1.0,INTERMEDIATE,13.0,True,1,17.0,True,,122.652,False,False,27.2,29.4,84.0,1008.0,1.6,False,2022,17,Singapore Grand Prix
+ALB,Williams,14.0,1.0,INTERMEDIATE,14.0,True,1,17.0,True,,123.222,False,False,27.3,29.1,83.0,1008.2,1.3,False,2022,17,Singapore Grand Prix
+ALB,Williams,15.0,1.0,INTERMEDIATE,15.0,True,1,17.0,True,,123.057,False,False,27.3,29.1,84.0,1008.2,1.6,False,2022,17,Singapore Grand Prix
+ALB,Williams,16.0,1.0,INTERMEDIATE,16.0,True,1,17.0,True,,123.125,False,False,27.3,28.7,84.0,1008.2,1.7,False,2022,17,Singapore Grand Prix
+ALB,Williams,17.0,1.0,INTERMEDIATE,17.0,True,1,17.0,True,,123.446,False,False,27.3,29.0,84.0,1008.2,1.7,False,2022,17,Singapore Grand Prix
+ALB,Williams,18.0,1.0,INTERMEDIATE,18.0,True,1,17.0,True,,123.364,False,False,27.3,28.8,84.0,1008.2,2.2,False,2022,17,Singapore Grand Prix
+ALB,Williams,19.0,1.0,INTERMEDIATE,19.0,True,1,17.0,True,,122.806,False,False,27.3,28.6,84.0,1008.4,1.2,False,2022,17,Singapore Grand Prix
+ALB,Williams,20.0,1.0,INTERMEDIATE,20.0,True,1,17.0,True,,123.093,False,False,27.3,27.8,84.0,1008.4,1.6,False,2022,17,Singapore Grand Prix
+ALB,Williams,21.0,1.0,INTERMEDIATE,21.0,True,126,16.0,False,,140.921,False,False,27.3,27.6,85.0,1008.4,1.2,False,2022,17,Singapore Grand Prix
+ALB,Williams,22.0,1.0,INTERMEDIATE,22.0,True,671,16.0,False,,149.359,False,False,27.2,27.8,86.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+ALB,Williams,23.0,1.0,INTERMEDIATE,23.0,True,1,16.0,True,,123.038,False,False,27.3,27.7,87.0,1008.5,0.8,False,2022,17,Singapore Grand Prix
+ALB,Williams,24.0,1.0,INTERMEDIATE,24.0,True,1,16.0,True,,122.121,False,False,27.2,27.7,87.0,1008.5,0.8,False,2022,17,Singapore Grand Prix
+ALB,Williams,25.0,1.0,INTERMEDIATE,25.0,True,126,17.0,False,,170.661,True,False,27.2,27.6,87.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+ZHO,Alfa Romeo,1.0,1.0,INTERMEDIATE,1.0,True,12,18.0,False,,144.151,False,False,26.8,30.1,82.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+ZHO,Alfa Romeo,2.0,1.0,INTERMEDIATE,2.0,True,1,19.0,True,,129.958,False,False,26.8,29.5,82.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+ZHO,Alfa Romeo,3.0,1.0,INTERMEDIATE,3.0,True,1,19.0,True,,127.541,False,False,26.9,29.8,83.0,1008.0,1.3,False,2022,17,Singapore Grand Prix
+ZHO,Alfa Romeo,4.0,1.0,INTERMEDIATE,4.0,True,1,19.0,True,,126.289,False,False,26.8,29.6,83.0,1007.9,0.6,False,2022,17,Singapore Grand Prix
+ZHO,Alfa Romeo,5.0,1.0,INTERMEDIATE,5.0,True,1,19.0,True,,125.556,False,False,26.9,29.4,83.0,1008.0,1.2,False,2022,17,Singapore Grand Prix
+ZHO,Alfa Romeo,6.0,1.0,INTERMEDIATE,6.0,True,1,19.0,True,,126.105,False,False,26.9,29.4,83.0,1008.0,1.7,False,2022,17,Singapore Grand Prix
+ZHO,Alfa Romeo,7.0,1.0,INTERMEDIATE,7.0,True,12,,False,,,False,False,26.9,29.6,83.0,1008.0,2.2,False,2022,17,Singapore Grand Prix
+RIC,McLaren,1.0,1.0,INTERMEDIATE,1.0,True,12,13.0,False,,139.234,False,False,26.8,30.1,82.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+RIC,McLaren,2.0,1.0,INTERMEDIATE,2.0,True,1,13.0,True,,128.435,False,False,26.8,29.5,82.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+RIC,McLaren,3.0,1.0,INTERMEDIATE,3.0,True,1,13.0,True,,125.767,False,False,26.9,29.8,83.0,1008.0,1.3,False,2022,17,Singapore Grand Prix
+RIC,McLaren,4.0,1.0,INTERMEDIATE,4.0,True,1,13.0,True,,124.551,False,False,26.8,29.6,83.0,1007.9,0.6,False,2022,17,Singapore Grand Prix
+RIC,McLaren,5.0,1.0,INTERMEDIATE,5.0,True,1,13.0,True,,124.656,False,False,26.9,29.4,83.0,1008.0,1.2,False,2022,17,Singapore Grand Prix
+RIC,McLaren,6.0,1.0,INTERMEDIATE,6.0,True,1,13.0,True,,123.973,False,False,26.9,29.4,83.0,1008.0,1.7,False,2022,17,Singapore Grand Prix
+RIC,McLaren,7.0,1.0,INTERMEDIATE,7.0,True,12,12.0,True,,123.816,False,False,26.9,29.6,83.0,1008.0,2.2,False,2022,17,Singapore Grand Prix
+RIC,McLaren,8.0,1.0,INTERMEDIATE,8.0,True,24,12.0,False,,142.957,False,False,27.1,29.4,83.0,1008.0,1.8,False,2022,17,Singapore Grand Prix
+RIC,McLaren,9.0,1.0,INTERMEDIATE,9.0,True,4,12.0,False,,158.839,False,False,27.1,28.8,83.0,1008.0,1.6,False,2022,17,Singapore Grand Prix
+RIC,McLaren,10.0,1.0,INTERMEDIATE,10.0,True,41,12.0,False,,156.441,False,False,27.2,29.0,83.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+RIC,McLaren,11.0,1.0,INTERMEDIATE,11.0,True,1,12.0,True,,123.032,False,False,27.1,29.0,83.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+RIC,McLaren,12.0,1.0,INTERMEDIATE,12.0,True,1,12.0,True,,122.862,False,False,27.1,29.4,84.0,1008.0,0.3,False,2022,17,Singapore Grand Prix
+RIC,McLaren,13.0,1.0,INTERMEDIATE,13.0,True,1,12.0,True,,123.083,False,False,27.2,29.4,84.0,1008.0,1.6,False,2022,17,Singapore Grand Prix
+RIC,McLaren,14.0,1.0,INTERMEDIATE,14.0,True,1,12.0,True,,123.193,False,False,27.3,29.1,83.0,1008.2,1.3,False,2022,17,Singapore Grand Prix
+RIC,McLaren,15.0,1.0,INTERMEDIATE,15.0,True,1,12.0,True,,122.9,False,False,27.3,29.1,84.0,1008.2,1.6,False,2022,17,Singapore Grand Prix
+RIC,McLaren,16.0,1.0,INTERMEDIATE,16.0,True,1,12.0,True,,122.186,False,False,27.3,28.7,84.0,1008.2,1.7,False,2022,17,Singapore Grand Prix
+RIC,McLaren,17.0,1.0,INTERMEDIATE,17.0,True,1,12.0,True,,122.632,False,False,27.3,29.0,84.0,1008.2,1.7,False,2022,17,Singapore Grand Prix
+RIC,McLaren,18.0,1.0,INTERMEDIATE,18.0,True,1,12.0,True,,122.034,False,False,27.3,28.8,84.0,1008.2,2.2,False,2022,17,Singapore Grand Prix
+RIC,McLaren,19.0,1.0,INTERMEDIATE,19.0,True,1,12.0,True,,121.884,False,False,27.3,28.6,84.0,1008.4,1.2,False,2022,17,Singapore Grand Prix
+RIC,McLaren,20.0,1.0,INTERMEDIATE,20.0,True,1,12.0,True,,121.471,False,False,27.3,27.8,84.0,1008.4,1.6,False,2022,17,Singapore Grand Prix
+RIC,McLaren,21.0,1.0,INTERMEDIATE,21.0,True,126,10.0,False,,136.073,False,False,27.3,27.6,85.0,1008.4,1.2,False,2022,17,Singapore Grand Prix
+RIC,McLaren,22.0,1.0,INTERMEDIATE,22.0,True,671,10.0,False,,149.699,False,False,27.2,27.5,86.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+RIC,McLaren,23.0,1.0,INTERMEDIATE,23.0,True,1,10.0,True,,121.076,False,False,27.3,27.7,87.0,1008.5,0.8,False,2022,17,Singapore Grand Prix
+RIC,McLaren,24.0,1.0,INTERMEDIATE,24.0,True,1,10.0,True,,120.897,False,False,27.2,27.7,87.0,1008.5,0.8,False,2022,17,Singapore Grand Prix
+RIC,McLaren,25.0,1.0,INTERMEDIATE,25.0,True,12,10.0,True,,120.839,False,False,27.2,27.6,87.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+RIC,McLaren,26.0,1.0,INTERMEDIATE,26.0,True,2671,10.0,False,,143.917,False,False,27.1,27.7,88.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+RIC,McLaren,27.0,1.0,INTERMEDIATE,27.0,True,12,10.0,True,,120.418,False,False,27.1,27.3,88.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+RIC,McLaren,28.0,1.0,INTERMEDIATE,28.0,True,26,10.0,False,,140.556,False,False,27.2,27.3,88.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+RIC,McLaren,29.0,1.0,INTERMEDIATE,29.0,True,67,10.0,False,,157.841,False,False,27.1,27.5,88.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+RIC,McLaren,30.0,1.0,INTERMEDIATE,30.0,True,71,10.0,False,,121.087,False,False,27.1,27.5,89.0,1008.5,0.5,False,2022,17,Singapore Grand Prix
+RIC,McLaren,31.0,1.0,INTERMEDIATE,31.0,True,1,10.0,True,,119.291,False,False,27.1,27.9,89.0,1008.7,1.2,False,2022,17,Singapore Grand Prix
+RIC,McLaren,32.0,1.0,INTERMEDIATE,32.0,True,12,10.0,True,,119.098,False,False,27.1,27.6,89.0,1008.7,0.8,False,2022,17,Singapore Grand Prix
+RIC,McLaren,33.0,1.0,INTERMEDIATE,33.0,True,21,10.0,True,,119.323,False,False,27.1,27.9,89.0,1008.7,1.0,False,2022,17,Singapore Grand Prix
+RIC,McLaren,34.0,1.0,INTERMEDIATE,34.0,True,1,9.0,True,,118.69,False,False,27.1,28.0,89.0,1008.7,1.7,False,2022,17,Singapore Grand Prix
+RIC,McLaren,35.0,1.0,INTERMEDIATE,35.0,True,12,6.0,True,,119.07,False,False,27.1,28.5,89.0,1008.7,1.0,False,2022,17,Singapore Grand Prix
+RIC,McLaren,36.0,1.0,INTERMEDIATE,36.0,True,24,5.0,False,,153.6,True,False,27.1,28.2,89.0,1008.7,0.6,False,2022,17,Singapore Grand Prix
+RIC,McLaren,37.0,2.0,SOFT,1.0,True,4,6.0,False,,176.617,False,True,27.2,28.4,89.0,1008.7,0.4,False,2022,17,Singapore Grand Prix
+RIC,McLaren,38.0,2.0,SOFT,2.0,True,4,6.0,False,,158.596,False,False,27.1,29.0,89.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+RIC,McLaren,39.0,2.0,SOFT,3.0,True,41,6.0,False,,144.18,False,False,27.0,28.8,89.0,1009.0,0.5,False,2022,17,Singapore Grand Prix
+RIC,McLaren,40.0,2.0,SOFT,4.0,True,1,5.0,True,,118.5,False,False,27.0,28.7,88.0,1008.9,0.8,False,2022,17,Singapore Grand Prix
+RIC,McLaren,41.0,2.0,SOFT,5.0,True,1,5.0,True,,116.357,False,False,27.0,28.9,88.0,1009.0,0.5,False,2022,17,Singapore Grand Prix
+RIC,McLaren,42.0,2.0,SOFT,6.0,True,1,5.0,True,,115.744,False,False,27.0,29.3,88.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+RIC,McLaren,43.0,2.0,SOFT,7.0,True,1,5.0,True,,115.095,False,False,27.1,29.7,88.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+RIC,McLaren,44.0,2.0,SOFT,8.0,True,1,5.0,True,,114.728,False,False,27.1,29.6,88.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+RIC,McLaren,45.0,2.0,SOFT,9.0,True,1,5.0,True,,113.419,False,False,27.2,29.6,87.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+RIC,McLaren,46.0,2.0,SOFT,10.0,True,1,5.0,True,,113.508,False,False,27.3,29.6,87.0,1009.0,1.1,False,2022,17,Singapore Grand Prix
+RIC,McLaren,47.0,2.0,SOFT,11.0,True,1,5.0,True,,111.975,False,False,27.3,29.6,86.0,1009.0,1.1,False,2022,17,Singapore Grand Prix
+RIC,McLaren,48.0,2.0,SOFT,12.0,True,1,5.0,True,,112.198,False,False,27.3,29.4,86.0,1009.2,1.1,False,2022,17,Singapore Grand Prix
+RIC,McLaren,49.0,2.0,SOFT,13.0,True,1,5.0,True,,112.162,False,False,27.4,29.3,86.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+RIC,McLaren,50.0,2.0,SOFT,14.0,True,1,5.0,True,,111.589,False,False,27.5,28.8,86.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+RIC,McLaren,51.0,2.0,SOFT,15.0,True,1,5.0,True,,111.688,False,False,27.5,28.8,87.0,1009.2,1.2,False,2022,17,Singapore Grand Prix
+RIC,McLaren,52.0,2.0,SOFT,16.0,True,1,5.0,True,,111.621,False,False,27.6,28.8,87.0,1009.0,0.8,False,2022,17,Singapore Grand Prix
+RIC,McLaren,53.0,2.0,SOFT,17.0,True,1,5.0,True,,111.076,False,False,27.6,28.5,87.0,1009.2,1.2,False,2022,17,Singapore Grand Prix
+RIC,McLaren,54.0,2.0,SOFT,18.0,True,1,5.0,True,,111.061,False,False,27.6,28.5,87.0,1009.2,0.6,False,2022,17,Singapore Grand Prix
+RIC,McLaren,55.0,2.0,SOFT,19.0,True,1,5.0,True,,111.197,False,False,27.6,28.5,87.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+RIC,McLaren,56.0,2.0,SOFT,20.0,True,1,5.0,True,,111.176,False,False,27.5,29.1,87.0,1009.2,1.3,False,2022,17,Singapore Grand Prix
+RIC,McLaren,57.0,2.0,SOFT,21.0,True,1,5.0,True,,111.006,False,False,27.5,29.2,87.0,1009.2,0.6,False,2022,17,Singapore Grand Prix
+RIC,McLaren,58.0,2.0,SOFT,22.0,True,1,5.0,True,,112.526,False,False,27.6,29.4,87.0,1009.2,1.6,False,2022,17,Singapore Grand Prix
+RIC,McLaren,59.0,2.0,SOFT,23.0,True,1,5.0,True,,112.08,False,False,27.6,29.5,87.0,1009.2,1.3,False,2022,17,Singapore Grand Prix
+OCO,Alpine,1.0,1.0,INTERMEDIATE,1.0,True,12,15.0,False,,140.797,False,False,26.8,30.1,82.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+OCO,Alpine,2.0,1.0,INTERMEDIATE,2.0,True,1,15.0,True,,128.739,False,False,26.8,29.5,82.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+OCO,Alpine,3.0,1.0,INTERMEDIATE,3.0,True,1,15.0,True,,126.079,False,False,26.9,29.8,83.0,1008.0,1.3,False,2022,17,Singapore Grand Prix
+OCO,Alpine,4.0,1.0,INTERMEDIATE,4.0,True,1,15.0,True,,124.482,False,False,26.8,29.6,83.0,1007.9,0.6,False,2022,17,Singapore Grand Prix
+OCO,Alpine,5.0,1.0,INTERMEDIATE,5.0,True,1,15.0,True,,124.592,False,False,26.9,29.4,83.0,1008.0,1.2,False,2022,17,Singapore Grand Prix
+OCO,Alpine,6.0,1.0,INTERMEDIATE,6.0,True,1,15.0,True,,124.209,False,False,26.9,29.4,83.0,1008.0,1.7,False,2022,17,Singapore Grand Prix
+OCO,Alpine,7.0,1.0,INTERMEDIATE,7.0,True,12,14.0,True,,124.065,False,False,26.9,29.6,83.0,1008.0,2.2,False,2022,17,Singapore Grand Prix
+OCO,Alpine,8.0,1.0,INTERMEDIATE,8.0,True,24,14.0,False,,144.525,False,False,27.1,29.4,83.0,1008.0,1.8,False,2022,17,Singapore Grand Prix
+OCO,Alpine,9.0,1.0,INTERMEDIATE,9.0,True,4,14.0,False,,158.253,False,False,27.1,28.8,83.0,1008.0,1.6,False,2022,17,Singapore Grand Prix
+OCO,Alpine,10.0,1.0,INTERMEDIATE,10.0,True,41,14.0,False,,155.211,False,False,27.2,29.0,83.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+OCO,Alpine,11.0,1.0,INTERMEDIATE,11.0,True,1,14.0,True,,123.222,False,False,27.1,29.0,83.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+OCO,Alpine,12.0,1.0,INTERMEDIATE,12.0,True,1,14.0,True,,122.811,False,False,27.1,29.4,84.0,1008.0,0.3,False,2022,17,Singapore Grand Prix
+OCO,Alpine,13.0,1.0,INTERMEDIATE,13.0,True,1,14.0,True,,122.665,False,False,27.2,29.4,84.0,1008.0,1.6,False,2022,17,Singapore Grand Prix
+OCO,Alpine,14.0,1.0,INTERMEDIATE,14.0,True,1,14.0,True,,123.245,False,False,27.3,29.1,83.0,1008.2,1.3,False,2022,17,Singapore Grand Prix
+OCO,Alpine,15.0,1.0,INTERMEDIATE,15.0,True,1,14.0,True,,122.831,False,False,27.3,29.1,84.0,1008.2,1.6,False,2022,17,Singapore Grand Prix
+OCO,Alpine,16.0,1.0,INTERMEDIATE,16.0,True,1,14.0,True,,122.983,False,False,27.3,28.7,84.0,1008.2,1.7,False,2022,17,Singapore Grand Prix
+OCO,Alpine,17.0,1.0,INTERMEDIATE,17.0,True,1,14.0,True,,122.641,False,False,27.3,29.0,84.0,1008.2,1.7,False,2022,17,Singapore Grand Prix
+OCO,Alpine,18.0,1.0,INTERMEDIATE,18.0,True,1,14.0,True,,122.501,False,False,27.3,28.8,84.0,1008.2,2.2,False,2022,17,Singapore Grand Prix
+OCO,Alpine,19.0,1.0,INTERMEDIATE,19.0,True,1,14.0,True,,122.158,False,False,27.3,28.6,84.0,1008.4,1.2,False,2022,17,Singapore Grand Prix
+OCO,Alpine,20.0,1.0,INTERMEDIATE,20.0,True,1,14.0,True,,122.038,False,False,27.3,27.8,84.0,1008.4,1.6,False,2022,17,Singapore Grand Prix
+OCO,Alpine,21.0,1.0,INTERMEDIATE,21.0,True,126,13.0,False,,141.871,False,False,27.3,27.6,85.0,1008.4,1.2,False,2022,17,Singapore Grand Prix
+OCO,Alpine,22.0,1.0,INTERMEDIATE,22.0,True,671,13.0,False,,148.09,False,False,27.2,27.5,86.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+OCO,Alpine,23.0,1.0,INTERMEDIATE,23.0,True,1,13.0,True,,121.732,False,False,27.3,27.7,87.0,1008.5,0.8,False,2022,17,Singapore Grand Prix
+OCO,Alpine,24.0,1.0,INTERMEDIATE,24.0,True,1,13.0,True,,121.105,False,False,27.2,27.7,87.0,1008.5,0.8,False,2022,17,Singapore Grand Prix
+OCO,Alpine,25.0,1.0,INTERMEDIATE,25.0,True,12,13.0,True,,121.171,False,False,27.2,27.6,87.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+OCO,Alpine,26.0,1.0,INTERMEDIATE,26.0,True,2671,13.0,False,,144.936,False,False,27.1,27.7,88.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+OCO,Alpine,27.0,1.0,INTERMEDIATE,27.0,True,12,,False,,,False,False,27.1,27.3,88.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+NOR,McLaren,1.0,1.0,INTERMEDIATE,1.0,True,12,5.0,False,,132.029,False,False,26.8,30.1,82.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+NOR,McLaren,2.0,1.0,INTERMEDIATE,2.0,True,1,5.0,True,,124.065,False,False,26.8,29.5,82.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+NOR,McLaren,3.0,1.0,INTERMEDIATE,3.0,True,1,5.0,True,,122.717,False,False,26.9,29.9,82.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+NOR,McLaren,4.0,1.0,INTERMEDIATE,4.0,True,1,5.0,True,,122.313,False,False,26.9,29.8,82.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+NOR,McLaren,5.0,1.0,INTERMEDIATE,5.0,True,1,5.0,True,,122.322,False,False,26.8,29.4,82.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+NOR,McLaren,6.0,1.0,INTERMEDIATE,6.0,True,1,5.0,True,,122.022,False,False,26.9,29.4,83.0,1008.0,1.7,False,2022,17,Singapore Grand Prix
+NOR,McLaren,7.0,1.0,INTERMEDIATE,7.0,True,12,5.0,True,,122.009,False,False,26.9,29.6,83.0,1008.0,2.2,False,2022,17,Singapore Grand Prix
+NOR,McLaren,8.0,1.0,INTERMEDIATE,8.0,True,24,5.0,False,,138.617,False,False,27.1,29.4,83.0,1008.0,1.8,False,2022,17,Singapore Grand Prix
+NOR,McLaren,9.0,1.0,INTERMEDIATE,9.0,True,4,5.0,False,,169.938,False,False,27.1,28.8,83.0,1008.0,1.6,False,2022,17,Singapore Grand Prix
+NOR,McLaren,10.0,1.0,INTERMEDIATE,10.0,True,41,5.0,False,,163.014,False,False,27.2,29.0,83.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+NOR,McLaren,11.0,1.0,INTERMEDIATE,11.0,True,1,5.0,True,,123.436,False,False,27.0,28.8,83.0,1008.0,0.5,False,2022,17,Singapore Grand Prix
+NOR,McLaren,12.0,1.0,INTERMEDIATE,12.0,True,1,5.0,True,,121.307,False,False,27.1,29.4,84.0,1008.0,0.3,False,2022,17,Singapore Grand Prix
+NOR,McLaren,13.0,1.0,INTERMEDIATE,13.0,True,1,5.0,True,,121.11,False,False,27.2,29.4,84.0,1008.0,1.6,False,2022,17,Singapore Grand Prix
+NOR,McLaren,14.0,1.0,INTERMEDIATE,14.0,True,1,5.0,True,,121.304,False,False,27.3,29.1,83.0,1008.2,1.3,False,2022,17,Singapore Grand Prix
+NOR,McLaren,15.0,1.0,INTERMEDIATE,15.0,True,1,5.0,True,,121.074,False,False,27.3,29.1,84.0,1008.2,1.6,False,2022,17,Singapore Grand Prix
+NOR,McLaren,16.0,1.0,INTERMEDIATE,16.0,True,1,5.0,True,,121.026,False,False,27.3,28.7,84.0,1008.2,1.7,False,2022,17,Singapore Grand Prix
+NOR,McLaren,17.0,1.0,INTERMEDIATE,17.0,True,1,5.0,True,,120.715,False,False,27.3,29.0,84.0,1008.2,1.7,False,2022,17,Singapore Grand Prix
+NOR,McLaren,18.0,1.0,INTERMEDIATE,18.0,True,1,5.0,True,,120.524,False,False,27.3,28.8,84.0,1008.2,2.2,False,2022,17,Singapore Grand Prix
+NOR,McLaren,19.0,1.0,INTERMEDIATE,19.0,True,1,5.0,True,,120.932,False,False,27.3,28.6,84.0,1008.4,1.2,False,2022,17,Singapore Grand Prix
+NOR,McLaren,20.0,1.0,INTERMEDIATE,20.0,True,1,5.0,True,,120.536,False,False,27.3,27.8,84.0,1008.4,1.6,False,2022,17,Singapore Grand Prix
+NOR,McLaren,21.0,1.0,INTERMEDIATE,21.0,True,126,5.0,False,,128.476,False,False,27.3,27.6,85.0,1008.4,1.2,False,2022,17,Singapore Grand Prix
+NOR,McLaren,22.0,1.0,INTERMEDIATE,22.0,True,671,5.0,False,,156.906,False,False,27.2,27.5,86.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+NOR,McLaren,23.0,1.0,INTERMEDIATE,23.0,True,1,5.0,True,,119.786,False,False,27.3,27.8,86.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+NOR,McLaren,24.0,1.0,INTERMEDIATE,24.0,True,1,5.0,True,,119.302,False,False,27.3,27.6,86.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+NOR,McLaren,25.0,1.0,INTERMEDIATE,25.0,True,12,5.0,True,,120.145,False,False,27.2,27.6,87.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+NOR,McLaren,26.0,1.0,INTERMEDIATE,26.0,True,1267,5.0,False,,142.891,False,False,27.2,27.6,87.0,1008.5,1.1,False,2022,17,Singapore Grand Prix
+NOR,McLaren,27.0,1.0,INTERMEDIATE,27.0,True,712,5.0,False,,119.951,False,False,27.1,27.3,88.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+NOR,McLaren,28.0,1.0,INTERMEDIATE,28.0,True,26,5.0,False,,133.595,False,False,27.2,27.3,88.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+NOR,McLaren,29.0,1.0,INTERMEDIATE,29.0,True,6,5.0,False,,161.231,False,False,27.1,27.3,88.0,1008.5,0.5,False,2022,17,Singapore Grand Prix
+NOR,McLaren,30.0,1.0,INTERMEDIATE,30.0,True,671,5.0,False,,128.887,False,False,27.1,27.5,89.0,1008.5,0.5,False,2022,17,Singapore Grand Prix
+NOR,McLaren,31.0,1.0,INTERMEDIATE,31.0,True,1,5.0,True,,118.834,False,False,27.1,27.9,89.0,1008.7,1.2,False,2022,17,Singapore Grand Prix
+NOR,McLaren,32.0,1.0,INTERMEDIATE,32.0,True,1,5.0,True,,118.753,False,False,27.1,27.6,89.0,1008.7,0.8,False,2022,17,Singapore Grand Prix
+NOR,McLaren,33.0,1.0,INTERMEDIATE,33.0,True,12,4.0,True,,119.385,False,False,27.1,27.9,89.0,1008.7,1.0,False,2022,17,Singapore Grand Prix
+NOR,McLaren,34.0,1.0,INTERMEDIATE,34.0,True,1,4.0,True,,118.369,False,False,27.1,28.0,89.0,1008.7,1.7,False,2022,17,Singapore Grand Prix
+NOR,McLaren,35.0,1.0,INTERMEDIATE,35.0,True,1,4.0,True,,118.746,False,False,27.1,28.5,89.0,1008.7,1.0,False,2022,17,Singapore Grand Prix
+NOR,McLaren,36.0,1.0,INTERMEDIATE,36.0,True,124,3.0,False,,146.728,True,False,27.1,28.2,89.0,1008.7,0.6,False,2022,17,Singapore Grand Prix
+NOR,McLaren,37.0,2.0,MEDIUM,1.0,True,4,4.0,False,,180.514,False,True,27.1,28.1,89.0,1008.9,0.4,False,2022,17,Singapore Grand Prix
+NOR,McLaren,38.0,2.0,MEDIUM,2.0,True,4,4.0,False,,180.513,False,False,27.2,29.0,89.0,1008.9,0.0,False,2022,17,Singapore Grand Prix
+NOR,McLaren,39.0,2.0,MEDIUM,3.0,True,41,4.0,False,,149.021,False,False,27.0,28.8,89.0,1009.0,0.5,False,2022,17,Singapore Grand Prix
+NOR,McLaren,40.0,2.0,MEDIUM,4.0,True,1,4.0,True,,119.591,False,False,27.0,28.7,88.0,1008.9,0.8,False,2022,17,Singapore Grand Prix
+NOR,McLaren,41.0,2.0,MEDIUM,5.0,True,1,4.0,True,,114.999,False,False,27.0,28.9,88.0,1009.0,0.5,False,2022,17,Singapore Grand Prix
+NOR,McLaren,42.0,2.0,MEDIUM,6.0,True,1,4.0,True,,113.336,False,False,27.0,29.3,88.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+NOR,McLaren,43.0,2.0,MEDIUM,7.0,True,1,4.0,True,,113.478,False,False,27.1,29.4,88.0,1009.0,0.0,False,2022,17,Singapore Grand Prix
+NOR,McLaren,44.0,2.0,MEDIUM,8.0,True,1,4.0,True,,112.396,False,False,27.1,29.6,88.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+NOR,McLaren,45.0,2.0,MEDIUM,9.0,True,1,4.0,True,,111.109,False,False,27.2,29.6,87.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+NOR,McLaren,46.0,2.0,MEDIUM,10.0,True,1,4.0,True,,111.071,False,False,27.3,29.6,87.0,1009.0,1.1,False,2022,17,Singapore Grand Prix
+NOR,McLaren,47.0,2.0,MEDIUM,11.0,True,1,4.0,True,,110.56,False,False,27.3,29.6,86.0,1009.0,1.1,False,2022,17,Singapore Grand Prix
+NOR,McLaren,48.0,2.0,MEDIUM,12.0,True,1,4.0,True,,111.165,False,False,27.3,29.4,86.0,1009.2,1.1,False,2022,17,Singapore Grand Prix
+NOR,McLaren,49.0,2.0,MEDIUM,13.0,True,1,4.0,True,,110.139,False,False,27.4,29.3,86.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+NOR,McLaren,50.0,2.0,MEDIUM,14.0,True,1,4.0,True,,109.684,False,False,27.5,29.2,86.0,1009.0,0.8,False,2022,17,Singapore Grand Prix
+NOR,McLaren,51.0,2.0,MEDIUM,15.0,True,1,4.0,True,,109.993,False,False,27.5,28.8,87.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+NOR,McLaren,52.0,2.0,MEDIUM,16.0,True,1,4.0,True,,110.472,False,False,27.6,28.8,87.0,1009.0,0.8,False,2022,17,Singapore Grand Prix
+NOR,McLaren,53.0,2.0,MEDIUM,17.0,True,1,4.0,True,,110.253,False,False,27.6,28.5,87.0,1009.2,1.2,False,2022,17,Singapore Grand Prix
+NOR,McLaren,54.0,2.0,MEDIUM,18.0,True,1,4.0,True,,109.929,False,False,27.6,28.5,87.0,1009.2,0.6,False,2022,17,Singapore Grand Prix
+NOR,McLaren,55.0,2.0,MEDIUM,19.0,True,1,4.0,True,,110.427,False,False,27.6,28.5,87.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+NOR,McLaren,56.0,2.0,MEDIUM,20.0,True,1,4.0,True,,109.212,False,False,27.5,28.6,88.0,1009.2,1.5,False,2022,17,Singapore Grand Prix
+NOR,McLaren,57.0,2.0,MEDIUM,21.0,True,1,4.0,True,,109.749,False,False,27.5,29.2,88.0,1009.2,1.2,False,2022,17,Singapore Grand Prix
+NOR,McLaren,58.0,2.0,MEDIUM,22.0,True,1,4.0,True,,110.014,False,False,27.5,29.3,87.0,1009.2,1.1,False,2022,17,Singapore Grand Prix
+NOR,McLaren,59.0,2.0,MEDIUM,23.0,True,1,4.0,True,,110.751,False,False,27.6,29.5,87.0,1009.2,1.3,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,1.0,1.0,INTERMEDIATE,1.0,True,12,4.0,False,,130.437,False,False,26.8,30.1,82.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,2.0,1.0,INTERMEDIATE,2.0,True,1,4.0,True,,122.92,False,False,26.8,29.5,82.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,3.0,1.0,INTERMEDIATE,3.0,True,1,4.0,True,,121.712,False,False,26.9,29.9,82.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,4.0,1.0,INTERMEDIATE,4.0,True,1,4.0,True,,121.585,False,False,26.9,29.8,82.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,5.0,1.0,INTERMEDIATE,5.0,True,1,4.0,True,,121.454,False,False,26.8,29.4,82.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,6.0,1.0,INTERMEDIATE,6.0,True,1,4.0,True,,120.981,False,False,26.9,29.3,83.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,7.0,1.0,INTERMEDIATE,7.0,True,12,4.0,True,,120.46,False,False,27.0,29.4,83.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,8.0,1.0,INTERMEDIATE,8.0,True,24,4.0,False,,133.316,False,False,27.0,29.4,82.0,1008.0,1.1,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,9.0,1.0,INTERMEDIATE,9.0,True,4,4.0,False,,179.421,False,False,27.1,28.8,83.0,1008.0,1.6,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,10.0,1.0,INTERMEDIATE,10.0,True,41,4.0,False,,165.752,False,False,27.2,29.0,83.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,11.0,1.0,INTERMEDIATE,11.0,True,1,4.0,True,,122.192,False,False,27.0,28.8,83.0,1008.0,0.5,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,12.0,1.0,INTERMEDIATE,12.0,True,1,4.0,True,,120.26,False,False,27.0,29.1,84.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,13.0,1.0,INTERMEDIATE,13.0,True,1,4.0,True,,120.603,False,False,27.2,29.5,84.0,1008.2,1.2,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,14.0,1.0,INTERMEDIATE,14.0,True,1,4.0,True,,120.81,False,False,27.2,29.1,83.0,1008.2,0.6,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,15.0,1.0,INTERMEDIATE,15.0,True,1,4.0,True,,120.576,False,False,27.3,29.1,83.0,1008.2,0.6,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,16.0,1.0,INTERMEDIATE,16.0,True,1,4.0,True,,120.436,False,False,27.3,28.7,84.0,1008.2,1.7,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,17.0,1.0,INTERMEDIATE,17.0,True,1,4.0,True,,120.32,False,False,27.3,29.0,84.0,1008.2,1.7,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,18.0,1.0,INTERMEDIATE,18.0,True,1,4.0,True,,120.161,False,False,27.3,28.8,84.0,1008.2,2.2,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,19.0,1.0,INTERMEDIATE,19.0,True,1,4.0,True,,119.706,False,False,27.3,28.6,84.0,1008.4,1.2,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,20.0,1.0,INTERMEDIATE,20.0,True,1,4.0,True,,119.735,False,False,27.3,27.8,84.0,1008.4,1.6,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,21.0,1.0,INTERMEDIATE,21.0,True,126,4.0,False,,126.741,False,False,27.3,27.6,85.0,1008.4,1.2,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,22.0,1.0,INTERMEDIATE,22.0,True,67,4.0,False,,156.072,False,False,27.2,27.5,86.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,23.0,1.0,INTERMEDIATE,23.0,True,71,4.0,False,,121.904,False,False,27.3,27.8,86.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,24.0,1.0,INTERMEDIATE,24.0,True,1,4.0,True,,119.451,False,False,27.3,27.6,86.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,25.0,1.0,INTERMEDIATE,25.0,True,12,4.0,True,,119.195,False,False,27.2,27.6,87.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,26.0,1.0,INTERMEDIATE,26.0,True,216,4.0,False,,137.933,False,False,27.2,27.6,87.0,1008.5,1.1,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,27.0,1.0,INTERMEDIATE,27.0,True,671,4.0,False,,124.014,False,False,27.1,27.3,88.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,28.0,1.0,INTERMEDIATE,28.0,True,126,4.0,False,,129.534,False,False,27.2,27.3,88.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,29.0,1.0,INTERMEDIATE,29.0,True,6,4.0,False,,158.755,False,False,27.1,27.3,88.0,1008.5,0.5,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,30.0,1.0,INTERMEDIATE,30.0,True,671,4.0,False,,133.306,False,False,27.1,27.3,88.0,1008.7,1.3,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,31.0,1.0,INTERMEDIATE,31.0,True,1,4.0,True,,117.601,False,False,27.1,27.9,89.0,1008.7,1.2,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,32.0,1.0,INTERMEDIATE,32.0,True,1,4.0,True,,117.973,False,False,27.1,27.6,89.0,1008.7,0.8,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,33.0,1.0,INTERMEDIATE,33.0,True,12,5.0,True,,134.994,False,False,27.1,27.9,89.0,1008.7,1.0,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,34.0,1.0,INTERMEDIATE,34.0,True,1,6.0,False,,127.369,True,False,27.1,28.0,89.0,1008.7,1.7,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,35.0,2.0,MEDIUM,1.0,True,12,9.0,False,,158.829,False,True,27.1,28.5,89.0,1008.7,1.0,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,36.0,2.0,MEDIUM,2.0,True,24,9.0,False,,156.164,False,False,27.1,28.0,89.0,1008.9,0.5,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,37.0,2.0,MEDIUM,3.0,True,4,9.0,False,,156.898,False,False,27.2,28.4,89.0,1008.7,0.4,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,38.0,2.0,MEDIUM,4.0,True,4,9.0,False,,157.773,False,False,27.1,29.0,89.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,39.0,2.0,MEDIUM,5.0,True,41,9.0,False,,143.575,False,False,27.0,28.8,89.0,1009.0,0.5,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,40.0,2.0,MEDIUM,6.0,True,1,8.0,True,,120.25,False,False,27.0,28.7,88.0,1008.9,0.8,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,41.0,2.0,MEDIUM,7.0,True,1,8.0,True,,116.067,False,False,27.0,28.9,88.0,1009.0,0.5,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,42.0,2.0,MEDIUM,8.0,True,1,8.0,True,,114.858,False,False,27.0,29.3,88.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,43.0,2.0,MEDIUM,9.0,True,1,8.0,True,,115.027,False,False,27.1,29.7,88.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,44.0,2.0,MEDIUM,10.0,True,1,8.0,True,,114.632,False,False,27.2,29.7,88.0,1009.0,0.8,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,45.0,2.0,MEDIUM,11.0,True,1,8.0,True,,115.941,False,False,27.2,29.6,87.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,46.0,2.0,MEDIUM,12.0,True,1,8.0,True,,113.348,False,False,27.3,29.6,87.0,1009.0,1.1,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,47.0,2.0,MEDIUM,13.0,True,1,8.0,True,,112.403,False,False,27.3,29.6,86.0,1009.0,1.1,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,48.0,2.0,MEDIUM,14.0,True,1,8.0,True,,112.736,False,False,27.3,29.4,86.0,1009.2,1.1,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,49.0,2.0,MEDIUM,15.0,True,1,8.0,True,,111.903,False,False,27.4,29.3,86.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,50.0,2.0,MEDIUM,16.0,True,1,8.0,True,,111.363,False,False,27.5,28.8,86.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,51.0,2.0,MEDIUM,17.0,True,1,8.0,True,,111.935,False,False,27.5,28.8,87.0,1009.2,1.2,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,52.0,2.0,MEDIUM,18.0,True,1,8.0,True,,110.994,False,False,27.6,28.7,87.0,1009.2,1.2,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,53.0,2.0,MEDIUM,19.0,True,1,8.0,True,,111.249,False,False,27.6,28.5,87.0,1009.0,1.0,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,54.0,2.0,MEDIUM,20.0,True,1,8.0,True,,110.798,False,False,27.6,28.5,87.0,1009.2,0.6,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,55.0,2.0,MEDIUM,21.0,True,1,8.0,True,,110.794,False,False,27.6,28.5,87.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,56.0,2.0,MEDIUM,22.0,True,1,8.0,True,,110.75,False,False,27.5,29.1,87.0,1009.2,1.3,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,57.0,2.0,MEDIUM,23.0,True,1,9.0,True,,114.064,False,False,27.5,29.2,87.0,1009.2,0.6,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,58.0,2.0,MEDIUM,24.0,True,1,9.0,True,,110.622,False,False,27.6,29.4,87.0,1009.2,1.6,False,2022,17,Singapore Grand Prix
+HAM,Mercedes,59.0,2.0,MEDIUM,25.0,True,1,9.0,True,,111.101,False,False,27.6,29.5,87.0,1009.2,1.1,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,1.0,1.0,INTERMEDIATE,1.0,True,12,14.0,False,,140.04,False,False,26.8,30.1,82.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,2.0,1.0,INTERMEDIATE,2.0,True,1,14.0,True,,128.586,False,False,26.8,29.5,82.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,3.0,1.0,INTERMEDIATE,3.0,True,1,14.0,True,,125.628,False,False,26.9,29.8,83.0,1008.0,1.3,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,4.0,1.0,INTERMEDIATE,4.0,True,1,14.0,True,,124.531,False,False,26.8,29.6,83.0,1007.9,0.6,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,5.0,1.0,INTERMEDIATE,5.0,True,1,14.0,True,,124.601,False,False,26.9,29.4,83.0,1008.0,1.2,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,6.0,1.0,INTERMEDIATE,6.0,True,1,14.0,True,,123.975,False,False,26.9,29.4,83.0,1008.0,1.7,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,7.0,1.0,INTERMEDIATE,7.0,True,12,13.0,True,,124.039,False,False,26.9,29.6,83.0,1008.0,2.2,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,8.0,1.0,INTERMEDIATE,8.0,True,24,13.0,False,,143.615,False,False,27.1,29.4,83.0,1008.0,1.8,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,9.0,1.0,INTERMEDIATE,9.0,True,4,13.0,False,,157.698,False,False,27.1,28.8,83.0,1008.0,1.6,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,10.0,1.0,INTERMEDIATE,10.0,True,41,13.0,False,,156.977,False,False,27.2,29.0,83.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,11.0,1.0,INTERMEDIATE,11.0,True,1,13.0,True,,122.944,False,False,27.1,29.0,83.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,12.0,1.0,INTERMEDIATE,12.0,True,1,13.0,True,,122.854,False,False,27.1,29.4,84.0,1008.0,0.3,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,13.0,1.0,INTERMEDIATE,13.0,True,1,13.0,True,,123.17,False,False,27.2,29.4,84.0,1008.0,1.6,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,14.0,1.0,INTERMEDIATE,14.0,True,1,13.0,True,,123.1,False,False,27.3,29.1,83.0,1008.2,1.3,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,15.0,1.0,INTERMEDIATE,15.0,True,1,13.0,True,,122.944,False,False,27.3,29.1,84.0,1008.2,1.6,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,16.0,1.0,INTERMEDIATE,16.0,True,1,13.0,True,,123.052,False,False,27.3,28.7,84.0,1008.2,1.7,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,17.0,1.0,INTERMEDIATE,17.0,True,1,13.0,True,,122.455,False,False,27.3,29.0,84.0,1008.2,1.7,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,18.0,1.0,INTERMEDIATE,18.0,True,1,13.0,True,,122.454,False,False,27.3,28.8,84.0,1008.2,2.2,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,19.0,1.0,INTERMEDIATE,19.0,True,1,13.0,True,,122.038,False,False,27.3,28.6,84.0,1008.4,1.2,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,20.0,1.0,INTERMEDIATE,20.0,True,1,13.0,True,,121.78,False,False,27.3,27.8,84.0,1008.4,1.6,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,21.0,1.0,INTERMEDIATE,21.0,True,126,11.0,False,,140.12,False,False,27.3,27.6,85.0,1008.4,1.2,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,22.0,1.0,INTERMEDIATE,22.0,True,671,11.0,False,,148.565,False,False,27.2,27.5,86.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,23.0,1.0,INTERMEDIATE,23.0,True,1,11.0,True,,120.362,False,False,27.3,27.7,87.0,1008.5,0.8,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,24.0,1.0,INTERMEDIATE,24.0,True,1,11.0,True,,120.225,False,False,27.2,27.7,87.0,1008.5,0.8,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,25.0,1.0,INTERMEDIATE,25.0,True,12,11.0,True,,120.487,False,False,27.2,27.6,87.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,26.0,1.0,INTERMEDIATE,26.0,True,2671,11.0,False,,143.638,False,False,27.1,27.7,88.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,27.0,1.0,INTERMEDIATE,27.0,True,12,11.0,True,,120.664,False,False,27.1,27.3,88.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,28.0,1.0,INTERMEDIATE,28.0,True,26,11.0,False,,142.204,False,False,27.2,27.3,88.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,29.0,1.0,INTERMEDIATE,29.0,True,67,11.0,False,,156.902,False,False,27.1,27.5,88.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,30.0,1.0,INTERMEDIATE,30.0,True,71,11.0,False,,121.745,False,False,27.1,27.5,89.0,1008.5,0.5,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,31.0,1.0,INTERMEDIATE,31.0,True,1,11.0,True,,118.777,False,False,27.1,27.9,89.0,1008.7,1.2,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,32.0,1.0,INTERMEDIATE,32.0,True,12,11.0,True,,118.692,False,False,27.1,27.6,89.0,1008.7,0.8,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,33.0,1.0,INTERMEDIATE,33.0,True,21,11.0,True,,119.069,False,False,27.1,27.9,89.0,1008.7,1.0,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,34.0,1.0,INTERMEDIATE,34.0,True,1,10.0,False,,127.583,True,False,27.1,28.0,89.0,1008.7,1.7,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,35.0,2.0,MEDIUM,1.0,True,124,11.0,False,,154.532,False,True,27.1,28.5,89.0,1008.7,1.0,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,36.0,2.0,MEDIUM,2.0,True,4,11.0,False,,156.563,False,False,27.1,28.0,89.0,1008.9,0.5,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,37.0,2.0,MEDIUM,3.0,True,4,11.0,False,,140.553,False,False,27.2,28.8,89.0,1008.9,0.0,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,38.0,2.0,MEDIUM,4.0,True,4,11.0,False,,152.841,False,False,27.1,29.0,89.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,39.0,2.0,MEDIUM,5.0,True,41,11.0,False,,144.621,False,False,27.0,28.8,89.0,1009.0,0.5,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,40.0,2.0,MEDIUM,6.0,True,1,10.0,True,,120.769,False,False,27.0,28.7,88.0,1008.9,0.8,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,41.0,2.0,MEDIUM,7.0,True,1,13.0,False,,181.053,True,False,27.0,28.9,88.0,1009.0,0.5,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,42.0,3.0,SOFT,1.0,True,1,13.0,False,,152.828,False,True,27.1,29.4,88.0,1009.0,0.0,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,43.0,3.0,SOFT,2.0,True,1,13.0,True,,119.502,False,False,27.1,29.6,88.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,44.0,3.0,SOFT,3.0,True,1,13.0,True,,121.846,False,False,27.2,29.6,87.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,45.0,3.0,SOFT,4.0,True,1,13.0,True,,117.253,False,False,27.3,29.6,87.0,1009.0,1.1,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,46.0,3.0,SOFT,5.0,True,1,14.0,True,,115.624,False,False,27.3,29.6,86.0,1009.0,1.1,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,47.0,3.0,SOFT,6.0,True,1,14.0,True,,115.088,False,False,27.3,29.4,86.0,1009.2,1.1,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,48.0,3.0,SOFT,7.0,True,1,14.0,True,,112.651,False,False,27.4,29.3,86.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,49.0,3.0,SOFT,8.0,True,1,14.0,True,,112.416,False,False,27.5,28.8,86.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,50.0,3.0,SOFT,9.0,True,1,14.0,True,,111.132,False,False,27.5,28.8,87.0,1009.2,1.2,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,51.0,3.0,SOFT,10.0,True,1,13.0,True,,112.195,False,False,27.6,28.7,87.0,1009.2,1.2,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,52.0,3.0,SOFT,11.0,True,1,13.0,True,,110.731,False,False,27.6,28.5,87.0,1009.0,1.0,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,53.0,3.0,SOFT,12.0,True,1,13.0,True,,111.607,False,False,27.6,28.6,87.0,1009.2,1.1,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,54.0,3.0,SOFT,13.0,True,1,13.0,True,,112.194,False,False,27.6,28.5,87.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,55.0,3.0,SOFT,14.0,True,1,13.0,True,,111.917,False,False,27.5,29.1,87.0,1009.2,1.3,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,56.0,3.0,SOFT,15.0,True,1,13.0,True,,112.865,False,False,27.5,29.2,87.0,1009.2,0.6,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,57.0,3.0,SOFT,16.0,True,1,13.0,True,,111.193,False,False,27.6,29.4,87.0,1009.2,1.6,False,2022,17,Singapore Grand Prix
+MSC,Haas F1 Team,58.0,3.0,SOFT,17.0,True,1,13.0,True,,110.29,False,False,27.6,29.5,87.0,1009.2,1.1,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,1.0,1.0,INTERMEDIATE,1.0,True,12,8.0,False,,135.374,False,False,26.8,30.1,82.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,2.0,1.0,INTERMEDIATE,2.0,True,1,8.0,True,,125.79,False,False,26.8,29.5,82.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,3.0,1.0,INTERMEDIATE,3.0,True,1,8.0,True,,124.098,False,False,26.9,29.9,82.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,4.0,1.0,INTERMEDIATE,4.0,True,1,8.0,True,,123.184,False,False,26.8,29.6,83.0,1007.9,0.6,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,5.0,1.0,INTERMEDIATE,5.0,True,1,8.0,True,,123.366,False,False,26.9,29.4,83.0,1008.0,1.2,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,6.0,1.0,INTERMEDIATE,6.0,True,1,8.0,True,,123.052,False,False,26.9,29.4,83.0,1008.0,1.7,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,7.0,1.0,INTERMEDIATE,7.0,True,12,8.0,True,,123.297,False,False,26.9,29.6,83.0,1008.0,2.2,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,8.0,1.0,INTERMEDIATE,8.0,True,24,8.0,False,,141.496,False,False,27.1,29.4,83.0,1008.0,1.8,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,9.0,1.0,INTERMEDIATE,9.0,True,4,8.0,False,,163.215,False,False,27.1,28.8,83.0,1008.0,1.6,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,10.0,1.0,INTERMEDIATE,10.0,True,41,8.0,False,,159.865,False,False,27.2,29.0,83.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,11.0,1.0,INTERMEDIATE,11.0,True,1,9.0,True,,124.9,False,False,27.1,29.0,83.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,12.0,1.0,INTERMEDIATE,12.0,True,1,9.0,True,,122.91,False,False,27.1,29.4,84.0,1008.0,0.3,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,13.0,1.0,INTERMEDIATE,13.0,True,1,9.0,True,,122.938,False,False,27.2,29.4,84.0,1008.0,1.6,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,14.0,1.0,INTERMEDIATE,14.0,True,1,9.0,True,,122.701,False,False,27.3,29.1,83.0,1008.2,1.3,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,15.0,1.0,INTERMEDIATE,15.0,True,1,9.0,True,,122.067,False,False,27.3,29.1,84.0,1008.2,1.6,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,16.0,1.0,INTERMEDIATE,16.0,True,1,9.0,True,,121.664,False,False,27.3,28.7,84.0,1008.2,1.7,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,17.0,1.0,INTERMEDIATE,17.0,True,1,9.0,True,,121.69,False,False,27.3,29.0,84.0,1008.2,1.7,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,18.0,1.0,INTERMEDIATE,18.0,True,1,9.0,True,,121.285,False,False,27.3,28.8,84.0,1008.2,2.2,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,19.0,1.0,INTERMEDIATE,19.0,True,1,9.0,True,,121.333,False,False,27.3,28.6,84.0,1008.4,1.2,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,20.0,1.0,INTERMEDIATE,20.0,True,1,9.0,True,,121.365,False,False,27.3,27.8,84.0,1008.4,1.6,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,21.0,1.0,INTERMEDIATE,21.0,True,126,8.0,False,,134.128,False,False,27.3,27.6,85.0,1008.4,1.2,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,22.0,1.0,INTERMEDIATE,22.0,True,671,8.0,False,,150.735,False,False,27.2,27.5,86.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,23.0,1.0,INTERMEDIATE,23.0,True,1,8.0,True,,119.802,False,False,27.3,27.7,87.0,1008.5,0.8,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,24.0,1.0,INTERMEDIATE,24.0,True,1,8.0,True,,120.07,False,False,27.2,27.7,87.0,1008.5,0.8,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,25.0,1.0,INTERMEDIATE,25.0,True,12,8.0,True,,119.714,False,False,27.2,27.6,87.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,26.0,1.0,INTERMEDIATE,26.0,True,2671,8.0,False,,141.882,False,False,27.1,27.7,88.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,27.0,1.0,INTERMEDIATE,27.0,True,12,8.0,True,,119.805,False,False,27.1,27.3,88.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,28.0,1.0,INTERMEDIATE,28.0,True,26,8.0,False,,137.203,False,False,27.2,27.3,88.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,29.0,1.0,INTERMEDIATE,29.0,True,6,8.0,False,,157.487,False,False,27.1,27.3,88.0,1008.5,0.5,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,30.0,1.0,INTERMEDIATE,30.0,True,671,8.0,False,,127.022,False,False,27.1,27.5,89.0,1008.5,0.5,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,31.0,1.0,INTERMEDIATE,31.0,True,1,8.0,True,,118.68,False,False,27.1,27.9,89.0,1008.7,1.2,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,32.0,1.0,INTERMEDIATE,32.0,True,1,8.0,True,,118.943,False,False,27.1,27.6,89.0,1008.7,0.8,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,33.0,1.0,INTERMEDIATE,33.0,True,12,7.0,True,,118.895,False,False,27.1,27.9,89.0,1008.7,1.0,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,34.0,1.0,INTERMEDIATE,34.0,True,1,8.0,False,,126.308,True,False,27.1,28.0,89.0,1008.7,1.7,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,35.0,2.0,MEDIUM,1.0,True,12,8.0,False,,148.18,False,True,27.1,28.5,89.0,1008.7,1.0,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,36.0,2.0,MEDIUM,2.0,True,24,8.0,False,,155.422,False,False,27.1,28.0,89.0,1008.9,0.5,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,37.0,2.0,MEDIUM,3.0,True,4,8.0,False,,157.784,False,False,27.2,28.4,89.0,1008.7,0.4,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,38.0,2.0,MEDIUM,4.0,True,4,8.0,False,,158.552,False,False,27.1,29.0,89.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,39.0,2.0,MEDIUM,5.0,True,41,8.0,False,,143.272,False,False,27.0,28.8,89.0,1009.0,0.5,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,40.0,2.0,MEDIUM,6.0,True,1,7.0,True,,119.228,False,False,27.0,28.7,88.0,1008.9,0.8,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,41.0,2.0,MEDIUM,7.0,True,1,7.0,True,,117.462,False,False,27.0,28.9,88.0,1009.0,0.5,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,42.0,2.0,MEDIUM,8.0,True,1,7.0,True,,115.313,False,False,27.0,29.3,88.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,43.0,2.0,MEDIUM,9.0,True,1,7.0,True,,114.864,False,False,27.1,29.7,88.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,44.0,2.0,MEDIUM,10.0,True,1,7.0,True,,114.654,False,False,27.2,29.7,88.0,1009.0,0.8,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,45.0,2.0,MEDIUM,11.0,True,1,7.0,True,,115.825,False,False,27.2,29.6,87.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,46.0,2.0,MEDIUM,12.0,True,1,7.0,True,,113.467,False,False,27.3,29.6,87.0,1009.0,1.1,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,47.0,2.0,MEDIUM,13.0,True,1,7.0,True,,112.259,False,False,27.3,29.6,86.0,1009.0,1.1,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,48.0,2.0,MEDIUM,14.0,True,1,7.0,True,,112.233,False,False,27.3,29.4,86.0,1009.2,1.1,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,49.0,2.0,MEDIUM,15.0,True,1,7.0,True,,111.999,False,False,27.4,29.3,86.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,50.0,2.0,MEDIUM,16.0,True,1,7.0,True,,111.319,False,False,27.5,28.8,86.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,51.0,2.0,MEDIUM,17.0,True,1,7.0,True,,111.799,False,False,27.5,28.8,87.0,1009.2,1.2,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,52.0,2.0,MEDIUM,18.0,True,1,7.0,True,,111.396,False,False,27.6,28.7,87.0,1009.2,1.2,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,53.0,2.0,MEDIUM,19.0,True,1,7.0,True,,111.311,False,False,27.6,28.5,87.0,1009.2,1.2,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,54.0,2.0,MEDIUM,20.0,True,1,7.0,True,,111.04,False,False,27.6,28.5,87.0,1009.2,0.6,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,55.0,2.0,MEDIUM,21.0,True,1,7.0,True,,111.022,False,False,27.6,28.5,87.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,56.0,2.0,MEDIUM,22.0,True,1,7.0,True,,110.759,False,False,27.5,29.1,87.0,1009.2,1.3,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,57.0,2.0,MEDIUM,23.0,True,1,7.0,True,,111.449,False,False,27.5,29.2,87.0,1009.2,0.6,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,58.0,2.0,MEDIUM,24.0,True,1,7.0,True,,110.669,False,False,27.6,29.4,87.0,1009.2,1.6,False,2022,17,Singapore Grand Prix
+VET,Aston Martin,59.0,2.0,MEDIUM,25.0,True,1,8.0,True,,112.728,False,False,27.6,29.5,87.0,1009.2,1.1,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,1.0,1.0,INTERMEDIATE,1.0,True,12,3.0,False,,128.353,False,False,26.8,30.1,82.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,2.0,1.0,INTERMEDIATE,2.0,True,1,3.0,True,,122.702,False,False,26.8,29.5,82.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,3.0,1.0,INTERMEDIATE,3.0,True,1,3.0,True,,121.872,False,False,26.9,29.9,82.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,4.0,1.0,INTERMEDIATE,4.0,True,1,3.0,True,,121.488,False,False,26.9,29.8,82.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,5.0,1.0,INTERMEDIATE,5.0,True,1,3.0,True,,121.111,False,False,26.8,29.4,82.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,6.0,1.0,INTERMEDIATE,6.0,True,1,3.0,True,,120.428,False,False,26.9,29.3,83.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,7.0,1.0,INTERMEDIATE,7.0,True,12,3.0,True,,120.833,False,False,27.0,29.4,83.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,8.0,1.0,INTERMEDIATE,8.0,True,24,3.0,False,,134.044,False,False,27.0,29.4,82.0,1008.0,1.1,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,9.0,1.0,INTERMEDIATE,9.0,True,4,3.0,False,,180.236,False,False,27.1,28.8,83.0,1008.0,1.6,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,10.0,1.0,INTERMEDIATE,10.0,True,41,3.0,False,,166.483,False,False,27.2,29.0,83.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,11.0,1.0,INTERMEDIATE,11.0,True,1,3.0,True,,121.252,False,False,27.0,28.8,83.0,1008.0,0.5,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,12.0,1.0,INTERMEDIATE,12.0,True,1,3.0,True,,120.463,False,False,27.0,29.1,84.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,13.0,1.0,INTERMEDIATE,13.0,True,1,3.0,True,,120.631,False,False,27.2,29.5,84.0,1008.2,1.2,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,14.0,1.0,INTERMEDIATE,14.0,True,1,3.0,True,,120.917,False,False,27.2,29.1,83.0,1008.2,0.6,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,15.0,1.0,INTERMEDIATE,15.0,True,1,3.0,True,,120.439,False,False,27.3,29.1,83.0,1008.2,0.6,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,16.0,1.0,INTERMEDIATE,16.0,True,1,3.0,True,,120.389,False,False,27.3,28.7,83.0,1008.2,0.8,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,17.0,1.0,INTERMEDIATE,17.0,True,1,3.0,True,,120.144,False,False,27.3,28.7,83.0,1008.2,1.2,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,18.0,1.0,INTERMEDIATE,18.0,True,1,3.0,True,,120.061,False,False,27.3,28.7,83.0,1008.2,1.3,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,19.0,1.0,INTERMEDIATE,19.0,True,1,3.0,True,,119.869,False,False,27.3,28.6,83.0,1008.4,0.6,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,20.0,1.0,INTERMEDIATE,20.0,True,1,3.0,True,,120.003,False,False,27.3,28.1,84.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,21.0,1.0,INTERMEDIATE,21.0,True,126,3.0,False,,126.78,False,False,27.3,27.7,85.0,1008.4,1.1,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,22.0,1.0,INTERMEDIATE,22.0,True,67,3.0,False,,156.659,False,False,27.2,27.5,86.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,23.0,1.0,INTERMEDIATE,23.0,True,71,3.0,False,,121.685,False,False,27.3,27.8,86.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,24.0,1.0,INTERMEDIATE,24.0,True,1,3.0,True,,118.94,False,False,27.3,27.6,86.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,25.0,1.0,INTERMEDIATE,25.0,True,12,3.0,True,,119.192,False,False,27.2,27.6,87.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,26.0,1.0,INTERMEDIATE,26.0,True,216,3.0,False,,137.465,False,False,27.2,27.6,87.0,1008.5,1.1,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,27.0,1.0,INTERMEDIATE,27.0,True,671,3.0,False,,124.708,False,False,27.1,27.3,88.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,28.0,1.0,INTERMEDIATE,28.0,True,126,3.0,False,,130.081,False,False,27.2,27.3,88.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,29.0,1.0,INTERMEDIATE,29.0,True,6,3.0,False,,158.981,False,False,27.1,27.3,88.0,1008.5,0.5,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,30.0,1.0,INTERMEDIATE,30.0,True,671,3.0,False,,132.223,False,False,27.1,27.3,88.0,1008.7,1.3,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,31.0,1.0,INTERMEDIATE,31.0,True,1,3.0,True,,117.456,False,False,27.1,27.9,89.0,1008.7,1.2,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,32.0,1.0,INTERMEDIATE,32.0,True,1,3.0,True,,118.538,False,False,27.1,27.6,89.0,1008.7,0.8,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,33.0,1.0,INTERMEDIATE,33.0,True,12,3.0,True,,118.78,False,False,27.1,27.9,89.0,1008.7,1.0,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,34.0,1.0,INTERMEDIATE,34.0,True,1,3.0,True,,118.296,False,False,27.1,28.0,89.0,1008.7,1.7,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,35.0,1.0,INTERMEDIATE,35.0,True,1,2.0,False,,127.162,True,False,27.1,28.0,89.0,1008.7,0.6,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,36.0,2.0,MEDIUM,1.0,True,124,4.0,False,,169.952,False,True,27.1,28.2,89.0,1008.7,0.6,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,37.0,2.0,MEDIUM,2.0,True,4,3.0,False,,160.946,False,False,27.1,28.1,89.0,1008.9,0.4,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,38.0,2.0,MEDIUM,3.0,True,4,3.0,False,,180.885,False,False,27.2,29.0,89.0,1008.9,0.0,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,39.0,2.0,MEDIUM,4.0,True,41,3.0,False,,151.655,False,False,27.0,28.8,89.0,1009.0,0.5,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,40.0,2.0,MEDIUM,5.0,True,1,3.0,True,,118.724,False,False,27.0,28.7,88.0,1008.9,0.8,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,41.0,2.0,MEDIUM,6.0,True,1,3.0,True,,114.98,False,False,27.0,28.9,88.0,1009.0,0.5,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,42.0,2.0,MEDIUM,7.0,True,1,3.0,True,,113.471,False,False,27.0,29.3,88.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,43.0,2.0,MEDIUM,8.0,True,1,3.0,True,,114.241,False,False,27.1,29.4,88.0,1009.0,0.0,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,44.0,2.0,MEDIUM,9.0,True,1,3.0,True,,112.063,False,False,27.1,29.6,88.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,45.0,2.0,MEDIUM,10.0,True,1,3.0,True,,110.988,False,False,27.2,29.6,87.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,46.0,2.0,MEDIUM,11.0,True,1,3.0,True,,111.048,False,False,27.3,29.6,87.0,1009.0,1.1,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,47.0,2.0,MEDIUM,12.0,True,1,3.0,True,,110.34,False,False,27.3,29.6,86.0,1009.0,1.1,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,48.0,2.0,MEDIUM,13.0,True,1,3.0,True,,110.101,False,False,27.3,29.4,86.0,1009.2,1.1,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,49.0,2.0,MEDIUM,14.0,True,1,3.0,True,,110.005,False,False,27.4,29.3,86.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,50.0,2.0,MEDIUM,15.0,True,1,3.0,True,,110.096,False,False,27.5,29.2,86.0,1009.0,0.8,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,51.0,2.0,MEDIUM,16.0,True,1,3.0,True,,109.424,False,False,27.5,28.8,87.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,52.0,2.0,MEDIUM,17.0,True,1,3.0,True,,109.683,False,False,27.6,28.8,87.0,1009.0,0.8,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,53.0,2.0,MEDIUM,18.0,True,1,3.0,True,,109.42,False,False,27.6,28.5,87.0,1009.2,1.2,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,54.0,2.0,MEDIUM,19.0,True,1,3.0,True,,109.626,False,False,27.6,28.5,87.0,1009.2,0.6,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,55.0,2.0,MEDIUM,20.0,True,1,3.0,True,,109.346,False,False,27.6,28.5,87.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,56.0,2.0,MEDIUM,21.0,True,1,3.0,True,,109.013,False,False,27.5,28.6,88.0,1009.2,1.5,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,57.0,2.0,MEDIUM,22.0,True,1,3.0,True,,108.712,False,False,27.5,29.2,88.0,1009.2,1.2,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,58.0,2.0,MEDIUM,23.0,True,1,3.0,True,,108.746,False,False,27.5,29.3,87.0,1009.2,1.1,False,2022,17,Singapore Grand Prix
+SAI,Ferrari,59.0,2.0,MEDIUM,24.0,True,1,3.0,True,,108.414,False,False,27.6,29.5,87.0,1009.2,1.3,False,2022,17,Singapore Grand Prix
+LAT,Williams,1.0,1.0,INTERMEDIATE,1.0,True,12,17.0,False,,143.807,False,False,26.8,30.1,82.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+LAT,Williams,2.0,1.0,INTERMEDIATE,2.0,True,1,17.0,True,,129.155,False,False,26.8,29.5,82.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+LAT,Williams,3.0,1.0,INTERMEDIATE,3.0,True,1,17.0,True,,127.657,False,False,26.9,29.8,83.0,1008.0,1.3,False,2022,17,Singapore Grand Prix
+LAT,Williams,4.0,1.0,INTERMEDIATE,4.0,True,1,18.0,True,,126.887,False,False,26.8,29.6,83.0,1007.9,0.6,False,2022,17,Singapore Grand Prix
+LAT,Williams,5.0,1.0,INTERMEDIATE,5.0,True,1,18.0,True,,125.585,False,False,26.9,29.4,83.0,1008.0,1.2,False,2022,17,Singapore Grand Prix
+LAT,Williams,6.0,1.0,INTERMEDIATE,6.0,True,1,18.0,True,,126.2,False,False,26.9,29.4,83.0,1008.0,1.7,False,2022,17,Singapore Grand Prix
+LAT,Williams,7.0,1.0,INTERMEDIATE,7.0,True,124,19.0,False,,194.303,True,False,26.9,29.6,83.0,1008.0,2.2,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,1.0,1.0,INTERMEDIATE,1.0,True,12,19.0,False,,144.57,False,True,26.8,30.1,82.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,2.0,1.0,INTERMEDIATE,2.0,True,1,18.0,True,,128.743,False,False,26.8,29.5,82.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,3.0,1.0,INTERMEDIATE,3.0,True,1,18.0,True,,127.696,False,False,26.9,29.8,83.0,1008.0,1.3,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,4.0,1.0,INTERMEDIATE,4.0,True,1,17.0,True,,124.604,False,False,26.8,29.6,83.0,1007.9,0.6,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,5.0,1.0,INTERMEDIATE,5.0,True,1,17.0,True,,122.566,False,False,26.9,29.4,83.0,1008.0,1.2,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,6.0,1.0,INTERMEDIATE,6.0,True,1,17.0,True,,123.817,False,False,26.9,29.4,83.0,1008.0,1.7,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,7.0,1.0,INTERMEDIATE,7.0,True,12,17.0,True,,130.503,False,False,26.9,29.6,83.0,1008.0,2.2,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,8.0,1.0,INTERMEDIATE,8.0,True,24,16.0,False,,143.222,False,False,27.1,29.4,83.0,1008.0,1.8,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,9.0,1.0,INTERMEDIATE,9.0,True,4,16.0,False,,158.861,False,False,27.1,28.8,83.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,10.0,1.0,INTERMEDIATE,10.0,True,41,16.0,False,,148.349,False,False,27.2,29.0,83.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,11.0,1.0,INTERMEDIATE,11.0,True,1,16.0,True,,123.247,False,False,27.1,29.0,83.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,12.0,1.0,INTERMEDIATE,12.0,True,1,16.0,True,,122.443,False,False,27.1,29.4,84.0,1008.0,0.3,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,13.0,1.0,INTERMEDIATE,13.0,True,1,16.0,True,,122.647,False,False,27.2,29.4,84.0,1008.0,1.6,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,14.0,1.0,INTERMEDIATE,14.0,True,1,16.0,True,,123.31,False,False,27.3,29.1,83.0,1008.2,1.3,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,15.0,1.0,INTERMEDIATE,15.0,True,1,16.0,True,,122.758,False,False,27.3,29.1,84.0,1008.2,1.6,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,16.0,1.0,INTERMEDIATE,16.0,True,1,16.0,True,,122.75,False,False,27.3,28.7,84.0,1008.2,1.7,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,17.0,1.0,INTERMEDIATE,17.0,True,1,16.0,True,,122.744,False,False,27.3,29.0,84.0,1008.2,1.7,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,18.0,1.0,INTERMEDIATE,18.0,True,1,16.0,True,,122.454,False,False,27.3,28.8,84.0,1008.2,2.2,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,19.0,1.0,INTERMEDIATE,19.0,True,1,16.0,True,,122.174,False,False,27.3,28.6,84.0,1008.4,1.2,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,20.0,1.0,INTERMEDIATE,20.0,True,1,16.0,True,,122.244,False,False,27.3,27.8,84.0,1008.4,1.6,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,21.0,1.0,INTERMEDIATE,21.0,True,126,15.0,False,,147.932,True,False,27.3,27.6,85.0,1008.4,1.2,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,22.0,2.0,MEDIUM,1.0,True,671,17.0,False,,165.912,False,True,27.2,27.8,86.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,23.0,2.0,MEDIUM,2.0,True,1,17.0,True,,129.869,False,False,27.3,27.7,87.0,1008.5,0.8,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,24.0,2.0,MEDIUM,3.0,True,1,17.0,True,,125.338,False,False,27.2,27.6,87.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,25.0,2.0,MEDIUM,4.0,True,126,16.0,False,,133.65,False,False,27.2,27.6,87.0,1008.5,1.1,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,26.0,2.0,MEDIUM,5.0,True,671,16.0,False,,140.493,False,False,27.1,27.5,88.0,1008.5,1.1,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,27.0,2.0,MEDIUM,6.0,True,126,15.0,False,,125.212,False,False,27.2,27.3,88.0,1008.7,0.5,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,28.0,2.0,MEDIUM,7.0,True,6,15.0,False,,157.252,False,False,27.1,27.3,88.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,29.0,2.0,MEDIUM,8.0,True,671,15.0,False,,149.586,False,False,27.1,27.3,88.0,1008.7,1.3,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,30.0,2.0,MEDIUM,9.0,True,1,15.0,True,,122.097,False,False,27.1,27.7,89.0,1008.7,0.5,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,31.0,2.0,MEDIUM,10.0,True,1,15.0,True,,119.791,False,False,27.1,27.7,89.0,1008.7,0.5,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,32.0,2.0,MEDIUM,11.0,True,12,15.0,True,,117.392,False,False,27.0,27.7,89.0,1008.7,0.5,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,33.0,2.0,MEDIUM,12.0,True,1,15.0,True,,116.177,False,False,27.1,27.7,89.0,1008.7,0.5,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,34.0,2.0,MEDIUM,13.0,True,1,15.0,True,,114.795,False,False,27.1,28.0,89.0,1008.7,0.6,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,35.0,2.0,MEDIUM,14.0,True,124,14.0,False,,134.468,True,False,27.1,28.2,89.0,1008.9,0.0,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,36.0,3.0,MEDIUM,1.0,True,4,14.0,False,,172.303,False,True,27.1,28.0,89.0,1008.9,0.5,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,37.0,3.0,MEDIUM,2.0,True,4,14.0,False,,122.336,False,False,27.2,28.8,89.0,1008.9,0.0,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,38.0,3.0,MEDIUM,3.0,True,4,14.0,False,,131.341,False,False,27.1,29.0,89.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,39.0,3.0,MEDIUM,4.0,True,41,14.0,False,,139.959,False,False,27.1,28.8,89.0,1009.0,0.5,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,40.0,3.0,MEDIUM,5.0,True,1,11.0,True,,119.931,False,False,27.0,28.7,88.0,1008.9,0.8,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,41.0,3.0,MEDIUM,6.0,True,1,14.0,False,,192.235,True,False,27.0,28.9,88.0,1009.0,0.5,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,42.0,4.0,SOFT,1.0,True,1,14.0,False,,145.466,False,True,27.1,29.4,88.0,1009.0,0.0,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,43.0,4.0,SOFT,2.0,True,1,14.0,True,,115.808,False,False,27.2,29.7,88.0,1009.0,0.8,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,44.0,4.0,SOFT,3.0,True,1,14.0,True,,124.133,False,False,27.2,29.6,87.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,45.0,4.0,SOFT,4.0,True,1,14.0,True,,115.047,False,False,27.3,29.7,87.0,1009.0,1.1,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,46.0,4.0,SOFT,5.0,True,1,13.0,True,,113.64,False,False,27.3,29.6,86.0,1009.0,1.1,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,47.0,4.0,SOFT,6.0,True,1,13.0,True,,110.505,False,False,27.3,29.4,86.0,1009.2,1.1,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,48.0,4.0,SOFT,7.0,True,1,13.0,True,,111.603,False,False,27.4,29.3,86.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,49.0,4.0,SOFT,8.0,True,1,13.0,True,,118.702,False,False,27.5,28.8,86.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,50.0,4.0,SOFT,9.0,True,1,13.0,True,,109.567,False,False,27.5,28.8,87.0,1009.2,1.2,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,51.0,4.0,SOFT,10.0,True,1,14.0,False,,121.663,True,False,27.6,28.7,87.0,1009.2,1.2,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,52.0,5.0,SOFT,1.0,True,1,14.0,False,,136.484,False,True,27.6,28.5,87.0,1009.0,1.0,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,53.0,5.0,SOFT,2.0,True,1,14.0,True,,110.349,False,False,27.6,28.6,87.0,1009.2,1.1,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,54.0,5.0,SOFT,3.0,True,1,14.0,True,,106.458,False,False,27.5,28.6,88.0,1009.2,1.5,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,55.0,5.0,SOFT,4.0,True,1,14.0,True,,111.674,False,False,27.5,29.2,88.0,1009.2,1.2,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,56.0,5.0,SOFT,5.0,True,1,14.0,True,,115.95,False,False,27.5,29.3,87.0,1009.2,1.1,False,2022,17,Singapore Grand Prix
+RUS,Mercedes,57.0,5.0,SOFT,6.0,True,1,14.0,True,,111.903,False,False,27.6,29.5,87.0,1009.2,1.3,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,1.0,1.0,INTERMEDIATE,1.0,True,12,16.0,False,,141.779,False,False,26.8,30.1,82.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,2.0,1.0,INTERMEDIATE,2.0,True,1,16.0,True,,129.037,False,False,26.8,29.5,82.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,3.0,1.0,INTERMEDIATE,3.0,True,1,16.0,True,,126.307,False,False,26.9,29.8,83.0,1008.0,1.3,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,4.0,1.0,INTERMEDIATE,4.0,True,1,16.0,True,,125.3,False,False,26.8,29.6,83.0,1007.9,0.6,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,5.0,1.0,INTERMEDIATE,5.0,True,1,16.0,True,,124.635,False,False,26.9,29.4,83.0,1008.0,1.2,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,6.0,1.0,INTERMEDIATE,6.0,True,1,16.0,True,,124.208,False,False,26.9,29.4,83.0,1008.0,1.7,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,7.0,1.0,INTERMEDIATE,7.0,True,12,15.0,True,,125.534,False,False,26.9,29.6,83.0,1008.0,2.2,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,8.0,1.0,INTERMEDIATE,8.0,True,24,15.0,False,,145.828,False,False,27.1,29.4,83.0,1008.0,1.8,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,9.0,1.0,INTERMEDIATE,9.0,True,4,15.0,False,,157.459,False,False,27.1,28.8,83.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,10.0,1.0,INTERMEDIATE,10.0,True,41,15.0,False,,152.122,False,False,27.2,29.0,83.0,1008.0,0.6,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,11.0,1.0,INTERMEDIATE,11.0,True,1,15.0,True,,123.254,False,False,27.1,29.0,83.0,1008.0,0.8,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,12.0,1.0,INTERMEDIATE,12.0,True,1,15.0,True,,122.395,False,False,27.1,29.4,84.0,1008.0,0.3,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,13.0,1.0,INTERMEDIATE,13.0,True,1,15.0,True,,122.81,False,False,27.2,29.4,84.0,1008.0,1.6,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,14.0,1.0,INTERMEDIATE,14.0,True,1,15.0,True,,123.152,False,False,27.3,29.1,83.0,1008.2,1.3,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,15.0,1.0,INTERMEDIATE,15.0,True,1,15.0,True,,122.841,False,False,27.3,29.1,84.0,1008.2,1.6,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,16.0,1.0,INTERMEDIATE,16.0,True,1,15.0,True,,122.98,False,False,27.3,28.7,84.0,1008.2,1.7,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,17.0,1.0,INTERMEDIATE,17.0,True,1,15.0,True,,122.744,False,False,27.3,29.0,84.0,1008.2,1.7,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,18.0,1.0,INTERMEDIATE,18.0,True,1,15.0,True,,122.374,False,False,27.3,28.8,84.0,1008.2,2.2,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,19.0,1.0,INTERMEDIATE,19.0,True,1,15.0,True,,122.142,False,False,27.3,28.6,84.0,1008.4,1.2,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,20.0,1.0,INTERMEDIATE,20.0,True,1,15.0,True,,122.065,False,False,27.3,27.8,84.0,1008.4,1.6,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,21.0,1.0,INTERMEDIATE,21.0,True,126,14.0,False,,141.775,False,False,27.3,27.6,85.0,1008.4,1.2,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,22.0,1.0,INTERMEDIATE,22.0,True,671,14.0,False,,148.554,False,False,27.2,27.5,86.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,23.0,1.0,INTERMEDIATE,23.0,True,1,14.0,True,,121.548,False,False,27.3,27.7,87.0,1008.5,0.8,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,24.0,1.0,INTERMEDIATE,24.0,True,1,14.0,True,,121.628,False,False,27.2,27.7,87.0,1008.5,0.8,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,25.0,1.0,INTERMEDIATE,25.0,True,12,14.0,True,,120.992,False,False,27.2,27.6,87.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,26.0,1.0,INTERMEDIATE,26.0,True,2671,14.0,False,,145.028,False,False,27.1,27.7,88.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,27.0,1.0,INTERMEDIATE,27.0,True,12,13.0,True,,121.219,False,False,27.1,27.3,88.0,1008.5,1.2,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,28.0,1.0,INTERMEDIATE,28.0,True,26,13.0,False,,144.225,False,False,27.2,27.3,88.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,29.0,1.0,INTERMEDIATE,29.0,True,671,13.0,False,,156.017,False,False,27.1,27.5,88.0,1008.5,0.6,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,30.0,1.0,INTERMEDIATE,30.0,True,1,13.0,True,,119.285,False,False,27.1,27.5,89.0,1008.5,0.5,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,31.0,1.0,INTERMEDIATE,31.0,True,1,13.0,True,,119.572,False,False,27.1,27.9,89.0,1008.7,1.2,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,32.0,1.0,INTERMEDIATE,32.0,True,12,13.0,True,,119.484,False,False,27.1,27.6,89.0,1008.7,0.8,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,33.0,1.0,INTERMEDIATE,33.0,True,1,13.0,False,,127.048,True,False,27.1,27.9,89.0,1008.7,1.0,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,34.0,2.0,SOFT,1.0,True,1,13.0,False,,152.611,False,True,27.1,28.0,89.0,1008.7,0.6,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,35.0,2.0,SOFT,2.0,True,124,12.0,False,,131.632,False,False,27.1,28.2,89.0,1008.9,0.0,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,36.0,2.0,SOFT,3.0,True,4,12.0,False,,156.79,False,False,27.1,28.0,89.0,1008.9,0.5,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,37.0,2.0,SOFT,4.0,True,4,12.0,False,,129.167,False,False,27.2,28.8,89.0,1008.9,0.0,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,38.0,2.0,SOFT,5.0,True,4,12.0,False,,145.762,False,False,27.1,29.0,89.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,39.0,2.0,SOFT,6.0,True,41,12.0,False,,143.782,False,False,27.0,28.8,89.0,1009.0,0.5,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,40.0,2.0,SOFT,7.0,True,1,12.0,True,,121.914,False,False,27.0,28.7,88.0,1008.9,0.8,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,41.0,2.0,SOFT,8.0,True,1,10.0,True,,117.085,False,False,27.0,28.9,88.0,1009.0,0.5,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,42.0,2.0,SOFT,9.0,True,1,10.0,True,,114.236,False,False,27.0,29.3,88.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,43.0,2.0,SOFT,10.0,True,1,10.0,True,,114.129,False,False,27.1,29.7,88.0,1009.0,0.6,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,44.0,2.0,SOFT,11.0,True,1,10.0,True,,113.723,False,False,27.2,29.7,88.0,1009.0,0.8,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,45.0,2.0,SOFT,12.0,True,1,10.0,True,,114.985,False,False,27.2,29.5,87.0,1009.0,1.5,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,46.0,2.0,SOFT,13.0,True,1,10.0,True,,113.728,False,False,27.3,29.6,87.0,1009.0,1.1,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,47.0,2.0,SOFT,14.0,True,1,10.0,True,,112.736,False,False,27.3,29.6,86.0,1009.0,1.1,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,48.0,2.0,SOFT,15.0,True,1,10.0,True,,112.579,False,False,27.3,29.4,86.0,1009.2,1.1,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,49.0,2.0,SOFT,16.0,True,1,10.0,True,,113.071,False,False,27.4,29.3,86.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,50.0,2.0,SOFT,17.0,True,1,11.0,True,,114.301,False,False,27.5,28.8,86.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,51.0,2.0,SOFT,18.0,True,1,11.0,True,,113.656,False,False,27.5,28.8,87.0,1009.2,1.2,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,52.0,2.0,SOFT,19.0,True,1,11.0,True,,111.864,False,False,27.6,28.7,87.0,1009.2,1.2,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,53.0,2.0,SOFT,20.0,True,1,11.0,True,,112.899,False,False,27.6,28.5,87.0,1009.0,1.0,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,54.0,2.0,SOFT,21.0,True,1,11.0,True,,112.228,False,False,27.6,28.6,87.0,1009.2,1.1,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,55.0,2.0,SOFT,22.0,True,1,11.0,True,,112.335,False,False,27.6,28.5,87.0,1009.2,0.8,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,56.0,2.0,SOFT,23.0,True,1,11.0,True,,112.262,False,False,27.5,29.1,87.0,1009.2,1.3,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,57.0,2.0,SOFT,24.0,True,1,11.0,True,,113.276,False,False,27.5,29.2,87.0,1009.2,0.6,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,58.0,2.0,SOFT,25.0,True,1,11.0,True,,116.931,False,False,27.6,29.4,87.0,1009.2,1.6,False,2022,17,Singapore Grand Prix
+BOT,Alfa Romeo,59.0,2.0,SOFT,26.0,True,1,11.0,True,,116.059,False,False,27.6,29.5,87.0,1009.2,1.1,False,2022,17,Singapore Grand Prix

@@ -1,0 +1,787 @@
+Driver,Team,LapNumber,Stint,Compound,TyreLife,FreshTyre,TrackStatus,Position,IsAccurate,Deleted,LapTimeSec,PitInLap,PitOutLap,AirTemp,TrackTemp,Humidity,Pressure,WindSpeed,Rainfall,Year,Round,EventName
+GAS,AlphaTauri,1.0,1.0,SOFT,1.0,True,124,,False,,,False,False,30.1,45.5,38.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,1.0,1.0,SOFT,4.0,False,124,7.0,False,,117.098,False,False,30.1,45.5,38.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,2.0,1.0,SOFT,5.0,False,4,7.0,False,,145.389,False,False,30.3,45.5,39.4,993.6,3.4,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,3.0,1.0,SOFT,6.0,False,4,7.0,False,,137.193,False,False,30.1,45.2,39.3,993.6,3.0,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,4.0,1.0,SOFT,7.0,False,4,7.0,False,,134.942,False,False,30.1,45.3,39.5,993.6,2.7,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,5.0,1.0,SOFT,8.0,False,4,7.0,False,,132.602,False,False,30.3,45.3,39.1,993.6,2.3,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,6.0,1.0,SOFT,9.0,False,41,7.0,False,,137.36,False,False,30.4,45.2,38.1,993.6,2.3,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,7.0,1.0,SOFT,10.0,False,124,7.0,False,,129.425,True,False,30.3,45.1,38.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,8.0,2.0,SOFT,11.0,False,451,8.0,False,,,True,True,30.4,45.5,38.2,993.5,2.4,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,9.0,3.0,SOFT,4.0,False,1,7.0,False,,196.716,False,True,30.1,43.9,39.6,993.5,4.4,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,10.0,3.0,SOFT,5.0,False,1,5.0,True,,87.526,False,False,30.1,44.1,40.4,993.6,3.3,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,11.0,3.0,SOFT,6.0,False,1,5.0,True,,83.762,False,False,30.1,43.6,41.0,993.6,3.8,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,12.0,3.0,SOFT,7.0,False,1,5.0,True,,84.23,False,False,30.1,43.6,40.2,993.7,2.4,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,13.0,3.0,SOFT,8.0,False,1,5.0,True,,83.875,False,False,30.3,43.9,40.3,993.7,2.3,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,14.0,3.0,SOFT,9.0,False,1,5.0,True,,83.793,False,False,30.0,43.8,40.4,993.6,2.3,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,15.0,3.0,SOFT,10.0,False,1,6.0,True,,85.014,False,False,30.1,43.4,40.4,993.6,1.9,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,16.0,3.0,SOFT,11.0,False,1,6.0,True,,84.279,False,False,30.1,43.5,40.8,993.6,1.6,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,17.0,3.0,SOFT,12.0,False,1,6.0,True,,84.202,False,False,30.4,44.3,40.0,993.5,2.8,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,18.0,3.0,SOFT,13.0,False,1,7.0,True,,85.413,False,False,30.2,44.3,39.7,993.5,2.7,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,19.0,3.0,SOFT,14.0,False,1,7.0,True,,84.282,False,False,30.2,43.7,39.9,993.6,1.4,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,20.0,3.0,SOFT,15.0,False,1,7.0,True,,84.837,False,False,30.3,44.0,40.1,993.7,1.8,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,21.0,3.0,SOFT,16.0,False,1,6.0,True,,84.373,False,False,30.4,43.7,40.0,993.6,3.2,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,22.0,3.0,SOFT,17.0,False,1,6.0,True,,84.546,False,False,30.4,43.6,39.5,993.6,1.2,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,23.0,3.0,SOFT,18.0,False,1,6.0,True,,85.151,False,False,30.5,43.6,39.8,993.6,2.1,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,24.0,3.0,SOFT,19.0,False,1,6.0,True,,84.699,False,False,30.4,43.0,40.0,993.6,2.8,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,25.0,3.0,SOFT,20.0,False,1,6.0,True,,85.114,False,False,30.3,43.0,40.5,993.6,2.3,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,26.0,3.0,SOFT,21.0,False,1,6.0,True,,85.305,False,False,30.4,43.3,39.8,993.6,2.6,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,27.0,3.0,SOFT,22.0,False,1,5.0,True,,85.559,False,False,30.3,43.0,40.2,993.6,3.4,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,28.0,3.0,SOFT,23.0,False,1,9.0,False,,104.649,True,False,30.0,42.8,40.3,993.4,3.8,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,29.0,4.0,MEDIUM,1.0,True,1,8.0,False,,86.963,False,True,29.9,42.3,40.8,993.6,3.1,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,30.0,4.0,MEDIUM,2.0,True,1,6.0,True,,82.111,False,False,30.0,42.6,40.3,993.6,3.6,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,31.0,4.0,MEDIUM,3.0,True,1,6.0,True,,83.15,False,False,29.9,42.2,40.8,993.6,2.6,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,32.0,4.0,MEDIUM,4.0,True,1,6.0,True,,83.284,False,False,30.2,42.5,40.6,993.5,2.0,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,33.0,4.0,MEDIUM,5.0,True,1,6.0,True,,83.271,False,False,30.3,42.5,39.7,993.7,1.8,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,34.0,4.0,MEDIUM,6.0,True,1,6.0,True,,82.922,False,False,30.2,42.5,40.4,993.6,2.3,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,35.0,4.0,MEDIUM,7.0,True,1,6.0,True,,82.814,False,False,30.3,42.3,40.2,993.5,2.8,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,36.0,4.0,MEDIUM,8.0,True,1,6.0,True,,83.623,False,False,30.0,41.7,40.8,993.5,2.3,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,37.0,4.0,MEDIUM,9.0,True,1,6.0,True,,82.988,False,False,30.0,41.9,41.2,993.6,1.8,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,38.0,4.0,MEDIUM,10.0,True,1,6.0,True,,82.873,False,False,30.2,42.3,40.8,993.5,0.8,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,39.0,4.0,MEDIUM,11.0,True,1,6.0,True,,82.657,False,False,30.4,42.4,40.2,993.6,1.3,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,40.0,4.0,MEDIUM,12.0,True,1,6.0,True,,83.133,False,False,30.5,42.3,40.5,993.5,2.6,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,41.0,4.0,MEDIUM,13.0,True,1,6.0,True,,82.67,False,False,30.2,42.0,40.2,993.5,1.7,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,42.0,4.0,MEDIUM,14.0,True,1,6.0,True,,82.618,False,False,30.1,41.9,40.6,993.6,2.3,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,43.0,4.0,MEDIUM,15.0,True,124,5.0,False,,113.975,True,False,30.1,41.8,40.3,993.6,1.6,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,44.0,5.0,SOFT,4.0,False,4,5.0,False,,110.473,False,True,30.4,41.9,39.7,993.7,1.5,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,45.0,5.0,SOFT,5.0,False,451,5.0,False,,,True,False,30.4,41.6,39.4,993.7,2.2,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,46.0,6.0,SOFT,4.0,False,1,5.0,False,,,False,True,29.7,39.8,41.3,993.6,3.2,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,47.0,6.0,SOFT,5.0,False,1,5.0,True,,85.772,False,False,29.8,40.0,41.2,993.7,2.4,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,48.0,6.0,SOFT,6.0,False,1,5.0,True,,81.827,False,False,29.9,39.9,41.3,993.7,2.6,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,49.0,6.0,SOFT,7.0,False,1,5.0,True,,81.352,False,False,30.0,39.9,40.9,993.7,2.4,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,50.0,6.0,SOFT,8.0,False,1,5.0,True,,81.083,False,False,29.9,39.9,40.7,993.7,1.6,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,51.0,6.0,SOFT,9.0,False,1,5.0,True,,81.492,False,False,30.0,39.7,40.5,993.7,1.2,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,52.0,6.0,SOFT,10.0,False,1,5.0,True,,81.456,False,False,29.9,39.7,40.8,993.7,1.2,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,53.0,6.0,SOFT,11.0,False,1,5.0,True,,81.556,False,False,30.2,39.7,40.5,993.7,0.8,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,54.0,6.0,SOFT,12.0,False,1,5.0,True,,81.62,False,False,30.0,39.5,40.5,993.7,1.5,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,55.0,6.0,SOFT,13.0,False,1,5.0,True,,81.222,False,False,29.9,39.5,40.9,993.6,1.4,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,56.0,6.0,SOFT,14.0,False,1,5.0,True,,81.12,False,False,30.0,39.2,40.6,993.6,2.2,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,57.0,6.0,SOFT,15.0,False,1,5.0,True,,81.236,False,False,29.8,39.2,41.4,993.6,1.1,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,58.0,6.0,SOFT,16.0,False,1,5.0,True,,81.2,False,False,29.9,38.9,41.3,993.6,1.8,False,2020,9,Tuscan Grand Prix
+PER,Racing Point,59.0,6.0,SOFT,17.0,False,1,5.0,True,,80.632,False,False,29.9,39.3,41.1,993.7,1.3,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,1.0,1.0,SOFT,4.0,False,124,3.0,False,,111.398,False,False,30.1,45.5,38.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,2.0,1.0,SOFT,5.0,False,4,3.0,False,,146.424,False,False,30.3,45.5,39.4,993.6,3.4,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,3.0,1.0,SOFT,6.0,False,4,3.0,False,,136.385,False,False,30.1,45.2,39.3,993.6,3.0,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,4.0,1.0,SOFT,7.0,False,4,3.0,False,,135.131,False,False,30.1,45.3,39.5,993.6,2.7,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,5.0,1.0,SOFT,8.0,False,4,3.0,False,,133.4,False,False,30.3,45.3,39.1,993.6,2.3,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,6.0,1.0,SOFT,9.0,False,41,3.0,False,,140.751,False,False,30.4,45.2,38.1,993.6,2.3,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,7.0,1.0,SOFT,10.0,False,124,3.0,False,,124.466,True,False,30.3,45.1,38.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,8.0,2.0,SOFT,11.0,False,451,4.0,False,,,True,True,30.4,45.3,38.6,993.6,1.9,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,9.0,3.0,SOFT,4.0,False,1,3.0,False,,206.509,False,True,30.1,43.9,39.6,993.5,4.4,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,10.0,3.0,SOFT,5.0,False,1,3.0,True,,86.608,False,False,30.1,44.1,40.4,993.6,3.3,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,11.0,3.0,SOFT,6.0,False,1,3.0,True,,83.692,False,False,30.1,43.6,41.0,993.6,3.8,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,12.0,3.0,SOFT,7.0,False,1,3.0,True,,83.631,False,False,30.1,43.6,40.2,993.7,2.4,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,13.0,3.0,SOFT,8.0,False,1,3.0,True,,83.491,False,False,30.3,43.9,40.3,993.7,2.3,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,14.0,3.0,SOFT,9.0,False,1,3.0,True,,84.153,False,False,30.0,43.8,40.4,993.6,2.3,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,15.0,3.0,SOFT,10.0,False,1,3.0,True,,84.096,False,False,30.1,43.4,40.4,993.6,1.9,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,16.0,3.0,SOFT,11.0,False,1,3.0,True,,84.39,False,False,30.1,43.5,40.8,993.6,1.6,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,17.0,3.0,SOFT,12.0,False,1,3.0,True,,84.457,False,False,30.4,44.3,40.0,993.5,2.8,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,18.0,3.0,SOFT,13.0,False,1,4.0,True,,85.338,False,False,30.2,44.3,39.7,993.5,2.7,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,19.0,3.0,SOFT,14.0,False,1,5.0,True,,85.738,False,False,30.2,43.7,39.9,993.6,1.4,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,20.0,3.0,SOFT,15.0,False,1,6.0,True,,86.026,False,False,30.3,44.0,40.1,993.7,1.8,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,21.0,3.0,SOFT,16.0,False,1,12.0,False,,104.937,True,False,30.4,43.7,40.0,993.6,3.2,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,22.0,4.0,HARD,1.0,True,1,13.0,False,,90.69,False,True,30.4,43.6,39.5,993.6,1.2,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,23.0,4.0,HARD,2.0,True,1,13.0,True,,84.083,False,False,30.5,43.6,39.8,993.6,2.1,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,24.0,4.0,HARD,3.0,True,1,13.0,True,,84.285,False,False,30.4,43.0,40.0,993.6,2.8,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,25.0,4.0,HARD,4.0,True,1,13.0,True,,85.001,False,False,30.3,43.3,40.7,993.6,1.7,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,26.0,4.0,HARD,5.0,True,1,12.0,True,,83.698,False,False,30.4,43.3,39.8,993.6,2.6,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,27.0,4.0,HARD,6.0,True,1,11.0,True,,84.165,False,False,30.1,42.5,40.2,993.6,2.3,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,28.0,4.0,HARD,7.0,True,1,10.0,True,,84.718,False,False,30.0,42.8,40.3,993.4,3.8,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,29.0,4.0,HARD,8.0,True,1,7.0,True,,84.574,False,False,29.9,42.3,40.8,993.6,3.1,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,30.0,4.0,HARD,9.0,True,1,7.0,True,,85.442,False,False,30.0,42.6,40.3,993.6,3.6,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,31.0,4.0,HARD,10.0,True,1,7.0,True,,84.327,False,False,29.9,42.2,40.8,993.6,2.6,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,32.0,4.0,HARD,11.0,True,1,7.0,True,,83.93,False,False,30.2,42.5,40.6,993.5,2.0,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,33.0,4.0,HARD,12.0,True,1,8.0,True,,86.03,False,False,30.3,42.5,39.7,993.7,1.8,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,34.0,4.0,HARD,13.0,True,1,8.0,True,,83.973,False,False,30.2,42.5,40.4,993.6,2.3,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,35.0,4.0,HARD,14.0,True,1,8.0,True,,83.862,False,False,30.3,42.3,40.2,993.5,2.8,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,36.0,4.0,HARD,15.0,True,1,8.0,True,,83.488,False,False,30.0,41.7,40.8,993.5,2.3,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,37.0,4.0,HARD,16.0,True,1,11.0,False,,102.659,True,False,30.0,41.9,41.2,993.6,1.8,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,38.0,5.0,MEDIUM,1.0,True,1,11.0,False,,88.418,False,True,30.2,42.3,40.8,993.5,0.8,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,39.0,5.0,MEDIUM,2.0,True,1,11.0,True,,82.506,False,False,30.5,42.4,40.1,993.6,1.6,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,40.0,5.0,MEDIUM,3.0,True,1,11.0,True,,82.695,False,False,30.5,42.3,40.5,993.5,2.6,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,41.0,5.0,MEDIUM,4.0,True,1,11.0,True,,82.827,False,False,30.1,41.9,40.6,993.6,2.3,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,42.0,5.0,MEDIUM,5.0,True,12,11.0,True,,83.342,False,False,30.1,41.9,41.1,993.6,2.5,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,43.0,5.0,MEDIUM,6.0,True,24,8.0,False,,107.675,False,False,30.1,41.8,40.3,993.6,1.6,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,44.0,5.0,MEDIUM,7.0,True,4,8.0,False,,109.406,False,False,30.4,41.9,39.7,993.7,1.5,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,45.0,5.0,MEDIUM,8.0,True,451,10.0,False,,,True,False,30.4,41.6,39.4,993.7,2.2,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,46.0,6.0,SOFT,12.0,False,1,8.0,False,,185.903,False,True,29.7,39.8,41.3,993.6,3.2,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,47.0,6.0,SOFT,13.0,False,1,10.0,True,,89.573,False,False,29.8,40.0,41.2,993.7,2.4,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,48.0,6.0,SOFT,14.0,False,1,10.0,True,,82.942,False,False,29.9,39.9,41.3,993.7,2.6,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,49.0,6.0,SOFT,15.0,False,1,9.0,True,,82.717,False,False,30.0,39.9,40.9,993.7,2.4,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,50.0,6.0,SOFT,16.0,False,1,9.0,True,,81.229,False,False,29.9,39.9,40.7,993.7,1.6,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,51.0,6.0,SOFT,17.0,False,1,9.0,True,,82.079,False,False,30.0,39.7,40.5,993.7,1.2,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,52.0,6.0,SOFT,18.0,False,1,9.0,True,,82.146,False,False,29.9,39.7,40.8,993.7,1.2,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,53.0,6.0,SOFT,19.0,False,1,9.0,True,,82.218,False,False,30.2,39.8,40.0,993.6,1.9,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,54.0,6.0,SOFT,20.0,False,1,9.0,True,,82.203,False,False,30.0,39.5,40.5,993.7,1.5,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,55.0,6.0,SOFT,21.0,False,1,9.0,True,,81.889,False,False,29.9,39.5,40.9,993.6,1.4,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,56.0,6.0,SOFT,22.0,False,1,9.0,True,,81.653,False,False,29.9,39.5,40.7,993.6,2.1,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,57.0,6.0,SOFT,23.0,False,1,9.0,True,,81.936,False,False,29.8,39.2,41.4,993.6,1.1,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,58.0,6.0,SOFT,24.0,False,1,9.0,True,,81.236,False,False,29.9,38.9,41.3,993.6,1.8,False,2020,9,Tuscan Grand Prix
+LEC,Ferrari,59.0,6.0,SOFT,25.0,False,1,9.0,True,,81.994,False,False,29.9,39.3,41.1,993.7,1.3,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,1.0,1.0,SOFT,4.0,False,124,5.0,False,,113.996,False,False,30.1,45.5,38.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,2.0,1.0,SOFT,5.0,False,4,5.0,False,,145.696,False,False,30.3,45.5,39.4,993.6,3.4,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,3.0,1.0,SOFT,6.0,False,4,5.0,False,,137.382,False,False,30.1,45.2,39.3,993.6,3.0,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,4.0,1.0,SOFT,7.0,False,4,5.0,False,,134.242,False,False,30.1,45.3,39.5,993.6,2.7,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,5.0,1.0,SOFT,8.0,False,4,5.0,False,,133.467,False,False,30.3,45.3,39.1,993.6,2.3,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,6.0,1.0,SOFT,9.0,False,41,5.0,False,,138.951,False,False,30.4,45.2,38.1,993.6,2.3,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,7.0,1.0,SOFT,10.0,False,124,5.0,False,,127.138,True,False,30.3,45.1,38.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,8.0,2.0,SOFT,11.0,False,451,6.0,False,,,True,True,30.4,45.5,38.2,993.5,2.4,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,9.0,3.0,SOFT,3.0,False,1,4.0,False,,201.318,False,True,30.1,43.9,39.6,993.5,4.4,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,10.0,3.0,SOFT,4.0,False,1,4.0,True,,86.695,False,False,30.1,44.1,40.4,993.6,3.3,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,11.0,3.0,SOFT,5.0,False,1,4.0,True,,84.052,False,False,30.1,43.6,41.0,993.6,3.8,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,12.0,3.0,SOFT,6.0,False,1,4.0,True,,83.888,False,False,30.1,43.6,40.2,993.7,2.4,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,13.0,3.0,SOFT,7.0,False,1,4.0,True,,83.332,False,False,30.3,43.9,40.3,993.7,2.3,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,14.0,3.0,SOFT,8.0,False,1,4.0,True,,84.125,False,False,30.0,43.8,40.4,993.6,2.3,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,15.0,3.0,SOFT,9.0,False,1,4.0,True,,83.885,False,False,30.1,43.4,40.4,993.6,1.9,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,16.0,3.0,SOFT,10.0,False,1,4.0,True,,84.507,False,False,30.1,43.5,40.8,993.6,1.6,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,17.0,3.0,SOFT,11.0,False,1,4.0,True,,84.194,False,False,30.4,44.3,40.0,993.5,2.8,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,18.0,3.0,SOFT,12.0,False,1,3.0,True,,83.259,False,False,30.2,44.3,39.7,993.5,2.7,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,19.0,3.0,SOFT,13.0,False,1,3.0,True,,83.637,False,False,30.2,43.7,39.9,993.6,1.4,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,20.0,3.0,SOFT,14.0,False,1,3.0,True,,83.623,False,False,30.3,44.0,40.1,993.7,1.8,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,21.0,3.0,SOFT,15.0,False,1,3.0,True,,83.821,False,False,30.4,43.7,40.0,993.6,3.2,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,22.0,3.0,SOFT,16.0,False,1,3.0,True,,83.815,False,False,30.4,43.6,39.5,993.6,1.2,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,23.0,3.0,SOFT,17.0,False,1,3.0,True,,83.76,False,False,30.4,43.5,39.5,993.6,1.1,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,24.0,3.0,SOFT,18.0,False,1,3.0,True,,83.919,False,False,30.4,43.0,40.0,993.6,2.8,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,25.0,3.0,SOFT,19.0,False,1,3.0,True,,84.078,False,False,30.3,43.0,40.5,993.6,2.3,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,26.0,3.0,SOFT,20.0,False,1,3.0,True,,84.07,False,False,30.4,43.3,39.8,993.6,2.6,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,27.0,3.0,SOFT,21.0,False,1,3.0,True,,84.301,False,False,30.3,43.0,40.2,993.6,3.4,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,28.0,3.0,SOFT,22.0,False,1,3.0,True,,84.222,False,False,30.1,42.5,40.2,993.6,2.3,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,29.0,3.0,SOFT,23.0,False,1,3.0,True,,84.649,False,False,29.9,42.3,40.8,993.6,3.1,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,30.0,3.0,SOFT,24.0,False,1,4.0,False,,101.836,True,False,30.0,42.2,41.3,993.5,2.5,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,31.0,4.0,MEDIUM,1.0,True,1,5.0,False,,88.311,False,True,29.9,42.2,40.8,993.6,2.6,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,32.0,4.0,MEDIUM,2.0,True,1,5.0,True,,83.117,False,False,30.2,42.2,41.1,993.6,2.6,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,33.0,4.0,MEDIUM,3.0,True,1,4.0,True,,83.153,False,False,30.3,42.5,39.7,993.7,1.8,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,34.0,4.0,MEDIUM,4.0,True,1,4.0,True,,83.238,False,False,30.2,42.5,40.4,993.6,2.3,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,35.0,4.0,MEDIUM,5.0,True,1,4.0,True,,83.021,False,False,30.3,42.3,40.2,993.5,2.8,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,36.0,4.0,MEDIUM,6.0,True,1,4.0,True,,83.034,False,False,30.0,41.7,40.8,993.5,2.3,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,37.0,4.0,MEDIUM,7.0,True,1,4.0,True,,82.739,False,False,30.0,41.7,40.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,38.0,4.0,MEDIUM,8.0,True,1,4.0,True,,82.323,False,False,30.2,42.3,40.8,993.5,0.8,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,39.0,4.0,MEDIUM,9.0,True,1,4.0,True,,82.399,False,False,30.4,42.4,40.2,993.6,1.3,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,40.0,4.0,MEDIUM,10.0,True,1,4.0,True,,82.544,False,False,30.5,42.4,40.1,993.6,1.6,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,41.0,4.0,MEDIUM,11.0,True,1,4.0,True,,82.176,False,False,30.2,42.0,40.2,993.5,1.7,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,42.0,4.0,MEDIUM,12.0,True,1,4.0,True,,82.068,False,False,30.1,41.9,40.6,993.6,2.3,False,2020,9,Tuscan Grand Prix
+STR,Racing Point,43.0,4.0,MEDIUM,13.0,True,124,,False,,,False,False,30.1,41.8,40.3,993.6,1.6,False,2020,9,Tuscan Grand Prix
+MAG,Haas F1 Team,1.0,1.0,SOFT,1.0,True,124,12.0,False,,128.433,False,False,30.1,45.5,38.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+MAG,Haas F1 Team,2.0,1.0,SOFT,2.0,True,4,12.0,False,,142.262,False,False,30.3,45.5,39.4,993.6,3.4,False,2020,9,Tuscan Grand Prix
+MAG,Haas F1 Team,3.0,1.0,SOFT,3.0,True,4,12.0,False,,137.241,False,False,30.2,45.1,39.3,993.5,3.2,False,2020,9,Tuscan Grand Prix
+MAG,Haas F1 Team,4.0,1.0,SOFT,4.0,True,4,12.0,False,,133.812,False,False,30.1,45.3,39.5,993.6,2.7,False,2020,9,Tuscan Grand Prix
+MAG,Haas F1 Team,5.0,1.0,SOFT,5.0,True,4,12.0,False,,134.825,False,False,30.3,45.3,39.1,993.6,2.3,False,2020,9,Tuscan Grand Prix
+MAG,Haas F1 Team,6.0,1.0,SOFT,6.0,True,412,,False,,,False,False,30.4,45.2,38.1,993.6,2.3,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,1.0,1.0,SOFT,4.0,False,124,4.0,False,,112.724,False,False,30.1,45.5,38.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,2.0,1.0,SOFT,5.0,False,4,4.0,False,,145.96,False,False,30.3,45.5,39.4,993.6,3.4,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,3.0,1.0,SOFT,6.0,False,4,4.0,False,,136.967,False,False,30.1,45.2,39.3,993.6,3.0,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,4.0,1.0,SOFT,7.0,False,4,4.0,False,,134.65,False,False,30.1,45.3,39.5,993.6,2.7,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,5.0,1.0,SOFT,8.0,False,4,4.0,False,,133.442,False,False,30.3,45.3,39.1,993.6,2.3,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,6.0,1.0,SOFT,9.0,False,41,4.0,False,,139.882,False,False,30.4,45.2,38.1,993.6,2.3,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,7.0,1.0,SOFT,10.0,False,124,4.0,False,,126.021,True,False,30.3,45.1,38.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,8.0,2.0,SOFT,11.0,False,451,5.0,False,,,True,True,30.4,45.5,38.2,993.5,2.4,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,9.0,3.0,SOFT,3.0,False,1,5.0,False,,203.245,False,True,30.1,43.9,39.6,993.5,4.4,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,10.0,3.0,SOFT,4.0,False,1,7.0,True,,89.369,False,False,30.1,44.1,40.4,993.6,3.3,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,11.0,3.0,SOFT,5.0,False,1,7.0,True,,84.054,False,False,30.1,43.6,41.0,993.6,3.8,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,12.0,3.0,SOFT,6.0,False,1,7.0,True,,84.049,False,False,30.1,43.6,40.2,993.7,2.4,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,13.0,3.0,SOFT,7.0,False,1,7.0,True,,83.966,False,False,30.3,43.9,40.3,993.7,2.3,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,14.0,3.0,SOFT,8.0,False,1,7.0,True,,83.793,False,False,30.0,43.8,40.4,993.6,2.3,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,15.0,3.0,SOFT,9.0,False,1,7.0,True,,83.917,False,False,30.1,43.4,40.4,993.6,1.9,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,16.0,3.0,SOFT,10.0,False,1,7.0,True,,84.336,False,False,30.1,43.5,40.8,993.6,1.6,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,17.0,3.0,SOFT,11.0,False,1,7.0,True,,84.072,False,False,30.4,44.3,40.0,993.5,2.8,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,18.0,3.0,SOFT,12.0,False,1,6.0,True,,83.39,False,False,30.2,44.3,39.7,993.5,2.7,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,19.0,3.0,SOFT,13.0,False,1,6.0,True,,84.621,False,False,30.2,43.7,39.9,993.6,1.4,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,20.0,3.0,SOFT,14.0,False,1,5.0,True,,83.206,False,False,30.3,44.0,40.1,993.7,1.8,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,21.0,3.0,SOFT,15.0,False,1,5.0,True,,83.787,False,False,30.4,43.7,40.0,993.6,3.2,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,22.0,3.0,SOFT,16.0,False,1,5.0,True,,83.628,False,False,30.4,43.6,39.5,993.6,1.2,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,23.0,3.0,SOFT,17.0,False,1,5.0,True,,83.899,False,False,30.4,43.5,39.5,993.6,1.1,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,24.0,3.0,SOFT,18.0,False,1,5.0,True,,83.732,False,False,30.4,43.0,40.0,993.6,2.8,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,25.0,3.0,SOFT,19.0,False,1,5.0,True,,83.779,False,False,30.3,43.0,40.5,993.6,2.3,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,26.0,3.0,SOFT,20.0,False,1,5.0,True,,84.076,False,False,30.4,43.3,39.8,993.6,2.6,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,27.0,3.0,SOFT,21.0,False,1,4.0,True,,83.927,False,False,30.3,43.0,40.2,993.6,3.4,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,28.0,3.0,SOFT,22.0,False,1,4.0,True,,83.675,False,False,30.1,42.5,40.2,993.6,2.3,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,29.0,3.0,SOFT,23.0,False,1,4.0,True,,84.459,False,False,29.9,42.3,40.8,993.6,3.1,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,30.0,3.0,SOFT,24.0,False,1,3.0,True,,84.313,False,False,30.0,42.2,41.3,993.5,2.5,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,31.0,3.0,SOFT,25.0,False,1,2.0,True,,85.24,False,False,29.9,42.2,40.8,993.6,2.6,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,32.0,3.0,SOFT,26.0,False,1,4.0,False,,100.967,True,False,30.2,42.2,41.1,993.6,2.6,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,33.0,4.0,MEDIUM,1.0,True,1,5.0,False,,88.884,False,True,30.3,42.5,39.7,993.7,1.8,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,34.0,4.0,MEDIUM,2.0,True,1,5.0,True,,82.119,False,False,30.2,42.5,40.4,993.6,2.3,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,35.0,4.0,MEDIUM,3.0,True,1,5.0,True,,82.684,False,False,30.3,42.3,40.2,993.5,2.8,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,36.0,4.0,MEDIUM,4.0,True,1,5.0,True,,82.314,False,False,30.0,41.7,40.8,993.5,2.3,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,37.0,4.0,MEDIUM,5.0,True,1,5.0,True,,81.917,False,False,30.0,41.7,40.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,38.0,4.0,MEDIUM,6.0,True,1,5.0,True,,82.562,False,False,30.2,42.3,40.8,993.5,0.8,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,39.0,4.0,MEDIUM,7.0,True,1,5.0,True,,81.756,False,False,30.4,42.4,40.2,993.6,1.3,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,40.0,4.0,MEDIUM,8.0,True,1,5.0,True,,82.154,False,False,30.5,42.4,40.1,993.6,1.6,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,41.0,4.0,MEDIUM,9.0,True,1,5.0,True,,82.242,False,False,30.2,42.0,40.2,993.5,1.7,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,42.0,4.0,MEDIUM,10.0,True,1,5.0,True,,82.038,False,False,30.1,41.9,40.6,993.6,2.3,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,43.0,4.0,MEDIUM,11.0,True,124,4.0,False,,110.967,True,False,30.1,41.8,40.3,993.6,1.6,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,44.0,5.0,SOFT,4.0,False,4,4.0,False,,110.321,False,True,30.3,42.1,39.9,993.7,1.3,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,45.0,5.0,SOFT,5.0,False,451,4.0,False,,,True,False,30.3,41.6,39.7,993.7,1.6,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,46.0,6.0,SOFT,6.0,False,1,4.0,False,,,False,True,29.7,39.8,41.3,993.6,3.2,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,47.0,6.0,SOFT,7.0,False,1,4.0,True,,85.553,False,False,29.8,40.0,41.2,993.7,2.4,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,48.0,6.0,SOFT,8.0,False,1,4.0,True,,80.854,False,False,29.9,39.9,41.3,993.7,2.6,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,49.0,6.0,SOFT,9.0,False,1,4.0,True,,81.037,False,False,30.0,39.9,40.9,993.7,2.4,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,50.0,6.0,SOFT,10.0,False,1,4.0,True,,80.464,False,False,29.9,39.9,40.7,993.7,1.6,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,51.0,6.0,SOFT,11.0,False,1,3.0,True,,80.039,False,False,30.0,39.7,40.5,993.7,1.2,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,52.0,6.0,SOFT,12.0,False,1,3.0,True,,80.642,False,False,29.9,39.7,40.8,993.7,1.2,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,53.0,6.0,SOFT,13.0,False,1,3.0,True,,80.83,False,False,30.2,39.7,40.5,993.7,0.8,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,54.0,6.0,SOFT,14.0,False,1,3.0,True,,80.977,False,False,30.0,39.5,40.5,993.7,1.5,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,55.0,6.0,SOFT,15.0,False,1,3.0,True,,80.665,False,False,29.9,39.5,40.9,993.6,1.4,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,56.0,6.0,SOFT,16.0,False,1,3.0,True,,80.83,False,False,30.0,39.2,40.6,993.6,2.2,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,57.0,6.0,SOFT,17.0,False,1,3.0,True,,80.774,False,False,29.8,39.2,41.4,993.6,1.1,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,58.0,6.0,SOFT,18.0,False,1,3.0,True,,80.18,False,False,29.9,38.9,41.3,993.6,1.8,False,2020,9,Tuscan Grand Prix
+ALB,Red Bull Racing,59.0,6.0,SOFT,19.0,False,1,3.0,True,,81.273,False,False,29.9,39.4,41.2,993.7,2.2,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,1.0,1.0,MEDIUM,1.0,True,124,9.0,False,,122.355,False,False,30.1,45.5,38.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,2.0,1.0,MEDIUM,2.0,True,4,9.0,False,,144.13,False,False,30.3,45.5,39.4,993.6,3.4,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,3.0,1.0,MEDIUM,3.0,True,4,9.0,False,,137.237,False,False,30.1,45.2,39.3,993.6,3.0,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,4.0,1.0,MEDIUM,4.0,True,4,9.0,False,,134.702,False,False,30.1,45.3,39.5,993.6,2.7,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,5.0,1.0,MEDIUM,5.0,True,4,9.0,False,,132.98,False,False,30.3,45.3,39.1,993.6,2.3,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,6.0,1.0,MEDIUM,6.0,True,41,9.0,False,,133.715,False,False,30.4,45.2,38.1,993.6,2.3,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,7.0,1.0,MEDIUM,7.0,True,124,9.0,False,,132.074,True,False,30.3,45.1,38.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,8.0,2.0,MEDIUM,8.0,False,451,10.0,False,,,True,True,30.4,45.5,38.2,993.5,2.4,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,9.0,3.0,SOFT,1.0,True,1,9.0,False,,190.172,False,True,30.1,43.9,39.6,993.5,4.4,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,10.0,3.0,SOFT,2.0,True,1,9.0,True,,90.149,False,False,30.1,44.1,40.4,993.6,3.3,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,11.0,3.0,SOFT,3.0,True,1,9.0,True,,85.065,False,False,30.1,43.6,41.0,993.6,3.8,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,12.0,3.0,SOFT,4.0,True,1,9.0,True,,84.182,False,False,30.1,43.6,40.2,993.7,2.4,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,13.0,3.0,SOFT,5.0,True,1,9.0,True,,84.505,False,False,30.3,43.9,39.6,993.7,2.2,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,14.0,3.0,SOFT,6.0,True,1,9.0,True,,84.835,False,False,30.0,43.8,40.4,993.6,2.3,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,15.0,3.0,SOFT,7.0,True,1,9.0,True,,84.22,False,False,30.1,43.4,40.4,993.6,1.9,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,16.0,3.0,SOFT,8.0,True,1,9.0,True,,84.222,False,False,30.1,43.5,40.8,993.6,1.6,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,17.0,3.0,SOFT,9.0,True,1,9.0,True,,84.695,False,False,30.4,44.3,40.0,993.5,2.8,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,18.0,3.0,SOFT,10.0,True,1,9.0,True,,84.453,False,False,30.2,43.3,40.2,993.7,2.6,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,19.0,3.0,SOFT,11.0,True,1,9.0,True,,84.285,False,False,30.2,43.7,39.9,993.6,1.4,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,20.0,3.0,SOFT,12.0,True,1,9.0,True,,84.311,False,False,30.3,44.0,40.1,993.7,1.8,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,21.0,3.0,SOFT,13.0,True,1,8.0,True,,85.001,False,False,30.4,43.7,40.0,993.6,3.2,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,22.0,3.0,SOFT,14.0,True,1,8.0,True,,84.437,False,False,30.4,43.6,39.5,993.6,1.2,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,23.0,3.0,SOFT,15.0,True,1,8.0,True,,84.765,False,False,30.5,43.6,39.8,993.6,2.1,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,24.0,3.0,SOFT,16.0,True,1,8.0,True,,85.354,False,False,30.4,43.0,40.0,993.6,2.8,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,25.0,3.0,SOFT,17.0,True,1,8.0,True,,85.223,False,False,30.3,43.0,40.5,993.6,2.3,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,26.0,3.0,SOFT,18.0,True,1,8.0,True,,84.951,False,False,30.4,43.3,39.8,993.6,2.6,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,27.0,3.0,SOFT,19.0,True,1,7.0,True,,85.205,False,False,30.3,43.0,40.2,993.6,3.4,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,28.0,3.0,SOFT,20.0,True,1,6.0,True,,85.689,False,False,30.0,42.8,40.3,993.4,3.8,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,29.0,3.0,SOFT,21.0,True,1,9.0,False,,103.589,True,False,29.9,42.3,40.8,993.6,3.1,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,30.0,4.0,MEDIUM,9.0,False,1,9.0,False,,90.827,False,True,30.0,42.6,40.3,993.6,3.6,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,31.0,4.0,MEDIUM,10.0,False,1,9.0,True,,83.516,False,False,29.9,42.2,40.8,993.6,2.6,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,32.0,4.0,MEDIUM,11.0,False,1,9.0,True,,83.016,False,False,30.2,42.5,40.6,993.5,2.0,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,33.0,4.0,MEDIUM,12.0,False,1,9.0,True,,83.047,False,False,30.3,42.5,39.7,993.7,1.8,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,34.0,4.0,MEDIUM,13.0,False,1,9.0,True,,83.226,False,False,30.3,42.6,40.4,993.6,2.6,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,35.0,4.0,MEDIUM,14.0,False,1,9.0,True,,83.086,False,False,30.3,42.3,40.2,993.5,2.8,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,36.0,4.0,MEDIUM,15.0,False,1,9.0,True,,82.589,False,False,30.0,41.7,40.8,993.5,2.3,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,37.0,4.0,MEDIUM,16.0,False,1,8.0,True,,84.531,False,False,30.0,41.9,41.2,993.6,1.8,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,38.0,4.0,MEDIUM,17.0,False,1,8.0,True,,83.553,False,False,30.2,42.3,40.8,993.5,0.8,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,39.0,4.0,MEDIUM,18.0,False,1,8.0,True,,83.89,False,False,30.4,42.4,40.2,993.6,1.3,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,40.0,4.0,MEDIUM,19.0,False,1,8.0,True,,83.538,False,False,30.5,42.3,40.5,993.5,2.6,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,41.0,4.0,MEDIUM,20.0,False,1,8.0,True,,83.354,False,False,30.2,42.0,40.2,993.5,1.7,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,42.0,4.0,MEDIUM,21.0,False,1,8.0,True,,83.405,False,False,30.1,41.9,41.1,993.6,2.5,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,43.0,4.0,MEDIUM,22.0,False,124,7.0,False,,119.157,True,False,30.1,41.8,40.3,993.6,1.6,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,44.0,5.0,SOFT,3.0,False,4,7.0,False,,111.464,False,True,30.4,41.9,39.7,993.7,1.5,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,45.0,5.0,SOFT,4.0,False,451,7.0,False,,,True,False,30.4,41.6,39.4,993.7,2.2,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,46.0,6.0,SOFT,5.0,False,1,7.0,False,,189.879,False,True,29.7,39.8,41.3,993.6,3.2,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,47.0,6.0,SOFT,6.0,False,1,7.0,True,,87.634,False,False,29.8,40.0,41.2,993.7,2.4,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,48.0,6.0,SOFT,7.0,False,1,7.0,True,,82.451,False,False,29.9,39.9,41.3,993.7,2.6,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,49.0,6.0,SOFT,8.0,False,1,7.0,True,,81.529,False,False,30.0,39.9,40.9,993.7,2.4,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,50.0,6.0,SOFT,9.0,False,1,7.0,True,,81.749,False,False,29.9,39.9,40.7,993.7,1.6,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,51.0,6.0,SOFT,10.0,False,1,7.0,True,,81.458,False,False,30.0,39.7,40.5,993.7,1.2,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,52.0,6.0,SOFT,11.0,False,1,7.0,True,,81.631,False,False,29.9,39.7,40.8,993.7,1.2,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,53.0,6.0,SOFT,12.0,False,1,7.0,True,,81.682,False,False,30.2,39.7,40.5,993.7,0.8,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,54.0,6.0,SOFT,13.0,False,1,7.0,True,,81.67,False,False,30.0,39.5,40.5,993.7,1.5,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,55.0,6.0,SOFT,14.0,False,1,7.0,True,,81.49,False,False,29.9,39.5,40.9,993.6,1.4,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,56.0,6.0,SOFT,15.0,False,1,7.0,True,,81.524,False,False,29.9,39.5,40.7,993.6,2.1,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,57.0,6.0,SOFT,16.0,False,1,7.0,True,,81.468,False,False,29.8,39.2,41.4,993.6,1.1,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,58.0,6.0,SOFT,17.0,False,1,7.0,True,,81.588,False,False,29.9,38.9,41.3,993.6,1.8,False,2020,9,Tuscan Grand Prix
+KVY,AlphaTauri,59.0,6.0,SOFT,18.0,False,1,7.0,True,,81.594,False,False,29.9,39.3,41.1,993.7,1.3,False,2020,9,Tuscan Grand Prix
+RIC,Renault,1.0,1.0,SOFT,4.0,False,124,6.0,False,,116.335,False,False,30.1,45.5,38.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+RIC,Renault,2.0,1.0,SOFT,5.0,False,4,6.0,False,,144.786,False,False,30.3,45.5,39.4,993.6,3.4,False,2020,9,Tuscan Grand Prix
+RIC,Renault,3.0,1.0,SOFT,6.0,False,4,6.0,False,,137.351,False,False,30.1,45.2,39.3,993.6,3.0,False,2020,9,Tuscan Grand Prix
+RIC,Renault,4.0,1.0,SOFT,7.0,False,4,6.0,False,,135.385,False,False,30.1,45.3,39.5,993.6,2.7,False,2020,9,Tuscan Grand Prix
+RIC,Renault,5.0,1.0,SOFT,8.0,False,4,6.0,False,,132.873,False,False,30.3,45.3,39.1,993.6,2.3,False,2020,9,Tuscan Grand Prix
+RIC,Renault,6.0,1.0,SOFT,9.0,False,41,6.0,False,,137.585,False,False,30.4,45.2,38.1,993.6,2.3,False,2020,9,Tuscan Grand Prix
+RIC,Renault,7.0,1.0,SOFT,10.0,False,124,6.0,False,,127.885,True,False,30.3,45.1,38.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+RIC,Renault,8.0,2.0,SOFT,11.0,False,451,7.0,False,,,True,True,30.4,45.5,38.2,993.5,2.4,False,2020,9,Tuscan Grand Prix
+RIC,Renault,9.0,3.0,SOFT,3.0,False,1,6.0,False,,198.819,False,True,30.1,43.9,39.6,993.5,4.4,False,2020,9,Tuscan Grand Prix
+RIC,Renault,10.0,3.0,SOFT,4.0,False,1,6.0,True,,88.423,False,False,30.1,44.1,40.4,993.6,3.3,False,2020,9,Tuscan Grand Prix
+RIC,Renault,11.0,3.0,SOFT,5.0,False,1,6.0,True,,84.163,False,False,30.1,43.6,41.0,993.6,3.8,False,2020,9,Tuscan Grand Prix
+RIC,Renault,12.0,3.0,SOFT,6.0,False,1,6.0,True,,83.778,False,False,30.1,43.6,40.2,993.7,2.4,False,2020,9,Tuscan Grand Prix
+RIC,Renault,13.0,3.0,SOFT,7.0,False,1,6.0,True,,84.037,False,False,30.3,43.9,40.3,993.7,2.3,False,2020,9,Tuscan Grand Prix
+RIC,Renault,14.0,3.0,SOFT,8.0,False,1,6.0,True,,83.356,False,False,30.0,43.8,40.4,993.6,2.3,False,2020,9,Tuscan Grand Prix
+RIC,Renault,15.0,3.0,SOFT,9.0,False,1,5.0,True,,83.508,False,False,30.1,43.4,40.4,993.6,1.9,False,2020,9,Tuscan Grand Prix
+RIC,Renault,16.0,3.0,SOFT,10.0,False,1,5.0,True,,83.999,False,False,30.1,43.5,40.8,993.6,1.6,False,2020,9,Tuscan Grand Prix
+RIC,Renault,17.0,3.0,SOFT,11.0,False,1,5.0,True,,84.128,False,False,30.4,44.3,40.0,993.5,2.8,False,2020,9,Tuscan Grand Prix
+RIC,Renault,18.0,3.0,SOFT,12.0,False,1,5.0,True,,84.27,False,False,30.2,44.3,39.7,993.5,2.7,False,2020,9,Tuscan Grand Prix
+RIC,Renault,19.0,3.0,SOFT,13.0,False,1,4.0,True,,83.372,False,False,30.2,43.7,39.9,993.6,1.4,False,2020,9,Tuscan Grand Prix
+RIC,Renault,20.0,3.0,SOFT,14.0,False,1,4.0,True,,83.71,False,False,30.3,44.0,40.1,993.7,1.8,False,2020,9,Tuscan Grand Prix
+RIC,Renault,21.0,3.0,SOFT,15.0,False,1,4.0,True,,83.744,False,False,30.4,43.7,40.0,993.6,3.2,False,2020,9,Tuscan Grand Prix
+RIC,Renault,22.0,3.0,SOFT,16.0,False,1,4.0,True,,83.464,False,False,30.4,43.6,39.5,993.6,1.2,False,2020,9,Tuscan Grand Prix
+RIC,Renault,23.0,3.0,SOFT,17.0,False,1,4.0,True,,83.614,False,False,30.4,43.5,39.5,993.6,1.1,False,2020,9,Tuscan Grand Prix
+RIC,Renault,24.0,3.0,SOFT,18.0,False,1,4.0,True,,83.59,False,False,30.4,43.0,40.0,993.6,2.8,False,2020,9,Tuscan Grand Prix
+RIC,Renault,25.0,3.0,SOFT,19.0,False,1,4.0,True,,84.374,False,False,30.3,43.0,40.5,993.6,2.3,False,2020,9,Tuscan Grand Prix
+RIC,Renault,26.0,3.0,SOFT,20.0,False,1,4.0,True,,84.049,False,False,30.4,43.3,39.8,993.6,2.6,False,2020,9,Tuscan Grand Prix
+RIC,Renault,27.0,3.0,SOFT,21.0,False,1,8.0,False,,101.016,True,False,30.3,43.0,40.2,993.6,3.4,False,2020,9,Tuscan Grand Prix
+RIC,Renault,28.0,4.0,MEDIUM,1.0,True,1,7.0,False,,86.729,False,True,30.0,42.8,40.3,993.4,3.8,False,2020,9,Tuscan Grand Prix
+RIC,Renault,29.0,4.0,MEDIUM,2.0,True,1,5.0,True,,84.891,False,False,29.9,42.3,40.8,993.6,3.1,False,2020,9,Tuscan Grand Prix
+RIC,Renault,30.0,4.0,MEDIUM,3.0,True,1,5.0,True,,83.257,False,False,30.0,42.6,40.3,993.6,3.6,False,2020,9,Tuscan Grand Prix
+RIC,Renault,31.0,4.0,MEDIUM,4.0,True,1,4.0,True,,83.555,False,False,29.9,42.2,40.8,993.6,2.6,False,2020,9,Tuscan Grand Prix
+RIC,Renault,32.0,4.0,MEDIUM,5.0,True,1,3.0,True,,83.662,False,False,30.2,42.2,41.1,993.6,2.6,False,2020,9,Tuscan Grand Prix
+RIC,Renault,33.0,4.0,MEDIUM,6.0,True,1,3.0,True,,83.211,False,False,30.3,42.5,39.7,993.7,1.8,False,2020,9,Tuscan Grand Prix
+RIC,Renault,34.0,4.0,MEDIUM,7.0,True,1,3.0,True,,83.264,False,False,30.2,42.5,40.4,993.6,2.3,False,2020,9,Tuscan Grand Prix
+RIC,Renault,35.0,4.0,MEDIUM,8.0,True,1,3.0,True,,83.213,False,False,30.3,42.3,40.2,993.5,2.8,False,2020,9,Tuscan Grand Prix
+RIC,Renault,36.0,4.0,MEDIUM,9.0,True,1,3.0,True,,83.137,False,False,30.0,41.7,40.8,993.5,2.3,False,2020,9,Tuscan Grand Prix
+RIC,Renault,37.0,4.0,MEDIUM,10.0,True,1,3.0,True,,82.952,False,False,30.0,41.7,40.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+RIC,Renault,38.0,4.0,MEDIUM,11.0,True,1,3.0,True,,82.503,False,False,30.2,42.3,40.8,993.5,0.8,False,2020,9,Tuscan Grand Prix
+RIC,Renault,39.0,4.0,MEDIUM,12.0,True,1,3.0,True,,82.213,False,False,30.4,42.4,40.2,993.6,1.3,False,2020,9,Tuscan Grand Prix
+RIC,Renault,40.0,4.0,MEDIUM,13.0,True,1,3.0,True,,82.591,False,False,30.5,42.4,40.1,993.6,1.6,False,2020,9,Tuscan Grand Prix
+RIC,Renault,41.0,4.0,MEDIUM,14.0,True,1,3.0,True,,82.483,False,False,30.2,42.0,40.2,993.5,1.7,False,2020,9,Tuscan Grand Prix
+RIC,Renault,42.0,4.0,MEDIUM,15.0,True,1,3.0,True,,82.152,False,False,30.1,41.9,40.6,993.6,2.3,False,2020,9,Tuscan Grand Prix
+RIC,Renault,43.0,4.0,MEDIUM,16.0,True,124,3.0,False,,107.997,True,False,30.1,41.8,40.3,993.6,1.6,False,2020,9,Tuscan Grand Prix
+RIC,Renault,44.0,5.0,SOFT,12.0,False,4,3.0,False,,110.108,False,True,30.3,42.1,39.9,993.7,1.3,False,2020,9,Tuscan Grand Prix
+RIC,Renault,45.0,5.0,SOFT,13.0,False,451,3.0,False,,,True,False,30.3,41.6,39.7,993.7,1.6,False,2020,9,Tuscan Grand Prix
+RIC,Renault,46.0,6.0,SOFT,4.0,False,1,2.0,False,,,False,True,29.7,39.8,41.3,993.6,3.2,False,2020,9,Tuscan Grand Prix
+RIC,Renault,47.0,6.0,SOFT,5.0,False,1,2.0,True,,84.727,False,False,29.8,40.0,41.2,993.7,2.4,False,2020,9,Tuscan Grand Prix
+RIC,Renault,48.0,6.0,SOFT,6.0,False,1,3.0,True,,81.53,False,False,29.9,39.9,41.3,993.7,2.6,False,2020,9,Tuscan Grand Prix
+RIC,Renault,49.0,6.0,SOFT,7.0,False,1,3.0,True,,80.712,False,False,30.0,39.9,40.9,993.7,2.4,False,2020,9,Tuscan Grand Prix
+RIC,Renault,50.0,6.0,SOFT,8.0,False,1,3.0,True,,80.856,False,False,29.9,39.9,40.7,993.7,1.6,False,2020,9,Tuscan Grand Prix
+RIC,Renault,51.0,6.0,SOFT,9.0,False,1,4.0,True,,82.229,False,False,30.0,39.7,40.5,993.7,1.2,False,2020,9,Tuscan Grand Prix
+RIC,Renault,52.0,6.0,SOFT,10.0,False,1,4.0,True,,81.333,False,False,29.9,39.7,40.8,993.7,1.2,False,2020,9,Tuscan Grand Prix
+RIC,Renault,53.0,6.0,SOFT,11.0,False,1,4.0,True,,81.138,False,False,30.2,39.7,40.5,993.7,0.8,False,2020,9,Tuscan Grand Prix
+RIC,Renault,54.0,6.0,SOFT,12.0,False,1,4.0,True,,80.919,False,False,30.0,39.5,40.5,993.7,1.5,False,2020,9,Tuscan Grand Prix
+RIC,Renault,55.0,6.0,SOFT,13.0,False,1,4.0,True,,80.656,False,False,29.9,39.5,40.9,993.6,1.4,False,2020,9,Tuscan Grand Prix
+RIC,Renault,56.0,6.0,SOFT,14.0,False,1,4.0,True,,80.628,False,False,30.0,39.2,40.6,993.6,2.2,False,2020,9,Tuscan Grand Prix
+RIC,Renault,57.0,6.0,SOFT,15.0,False,1,4.0,True,,80.426,False,False,29.8,39.2,41.4,993.6,1.1,False,2020,9,Tuscan Grand Prix
+RIC,Renault,58.0,6.0,SOFT,16.0,False,1,4.0,True,,80.643,False,False,29.9,38.9,41.3,993.6,1.8,False,2020,9,Tuscan Grand Prix
+RIC,Renault,59.0,6.0,SOFT,17.0,False,1,4.0,True,,81.096,False,False,29.9,39.4,41.2,993.7,2.2,False,2020,9,Tuscan Grand Prix
+OCO,Renault,1.0,1.0,SOFT,4.0,False,124,10.0,False,,123.478,False,False,30.1,45.5,38.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+OCO,Renault,2.0,1.0,SOFT,5.0,False,4,10.0,False,,143.856,False,False,30.3,45.5,39.4,993.6,3.4,False,2020,9,Tuscan Grand Prix
+OCO,Renault,3.0,1.0,SOFT,6.0,False,4,10.0,False,,137.987,False,False,30.1,45.2,39.3,993.6,3.0,False,2020,9,Tuscan Grand Prix
+OCO,Renault,4.0,1.0,SOFT,7.0,False,4,10.0,False,,134.439,False,False,30.1,45.3,39.5,993.6,2.7,False,2020,9,Tuscan Grand Prix
+OCO,Renault,5.0,1.0,SOFT,8.0,False,4,10.0,False,,133.705,False,False,30.3,45.3,39.1,993.6,2.3,False,2020,9,Tuscan Grand Prix
+OCO,Renault,6.0,1.0,SOFT,9.0,False,41,10.0,False,,131.793,False,False,30.4,45.2,38.1,993.6,2.3,False,2020,9,Tuscan Grand Prix
+OCO,Renault,7.0,1.0,SOFT,10.0,False,124,10.0,False,,133.823,True,False,30.3,45.1,38.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+OCO,Renault,8.0,2.0,SOFT,11.0,False,45,1.0,False,,,True,True,30.4,45.5,38.2,993.5,2.4,False,2020,9,Tuscan Grand Prix
+VER,Red Bull Racing,1.0,1.0,SOFT,4.0,False,124,,False,,,False,False,30.1,45.5,38.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,1.0,1.0,SOFT,1.0,True,124,8.0,False,,119.936,False,False,30.1,45.5,38.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,2.0,1.0,SOFT,2.0,True,4,8.0,False,,144.371,False,False,30.3,45.5,39.4,993.6,3.4,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,3.0,1.0,SOFT,3.0,True,4,8.0,False,,137.331,False,False,30.1,45.2,39.3,993.6,3.0,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,4.0,1.0,SOFT,4.0,True,4,8.0,False,,134.602,False,False,30.1,45.3,39.5,993.6,2.7,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,5.0,1.0,SOFT,5.0,True,4,8.0,False,,132.713,False,False,30.3,45.3,39.1,993.6,2.3,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,6.0,1.0,SOFT,6.0,True,41,8.0,False,,135.809,False,False,30.4,45.2,38.1,993.6,2.3,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,7.0,1.0,SOFT,7.0,True,124,8.0,False,,130.596,True,False,30.3,45.1,38.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,8.0,2.0,SOFT,8.0,False,451,9.0,False,,,True,True,30.4,45.5,38.2,993.5,2.4,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,9.0,3.0,SOFT,4.0,False,1,8.0,False,,192.654,False,True,30.1,43.9,39.6,993.5,4.4,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,10.0,3.0,SOFT,5.0,False,1,8.0,True,,89.731,False,False,30.1,44.1,40.4,993.6,3.3,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,11.0,3.0,SOFT,6.0,False,1,8.0,True,,84.739,False,False,30.1,43.6,41.0,993.6,3.8,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,12.0,3.0,SOFT,7.0,False,1,8.0,True,,83.851,False,False,30.1,43.6,40.2,993.7,2.4,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,13.0,3.0,SOFT,8.0,False,1,8.0,True,,84.469,False,False,30.3,43.9,39.6,993.7,2.2,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,14.0,3.0,SOFT,9.0,False,1,8.0,True,,84.415,False,False,30.0,43.8,40.4,993.6,2.3,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,15.0,3.0,SOFT,10.0,False,1,8.0,True,,84.197,False,False,30.1,43.4,40.4,993.6,1.9,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,16.0,3.0,SOFT,11.0,False,1,8.0,True,,84.285,False,False,30.1,43.5,40.8,993.6,1.6,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,17.0,3.0,SOFT,12.0,False,1,8.0,True,,84.314,False,False,30.4,44.3,40.0,993.5,2.8,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,18.0,3.0,SOFT,13.0,False,1,8.0,True,,84.438,False,False,30.2,43.3,40.2,993.7,2.6,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,19.0,3.0,SOFT,14.0,False,1,8.0,True,,84.554,False,False,30.2,43.7,39.9,993.6,1.4,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,20.0,3.0,SOFT,15.0,False,1,8.0,True,,84.548,False,False,30.3,44.0,40.1,993.7,1.8,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,21.0,3.0,SOFT,16.0,False,1,7.0,True,,84.704,False,False,30.4,43.7,40.0,993.6,3.2,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,22.0,3.0,SOFT,17.0,False,1,7.0,True,,84.042,False,False,30.4,43.6,39.5,993.6,1.2,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,23.0,3.0,SOFT,18.0,False,1,7.0,True,,84.437,False,False,30.5,43.6,39.8,993.6,2.1,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,24.0,3.0,SOFT,19.0,False,1,7.0,True,,84.636,False,False,30.4,43.0,40.0,993.6,2.8,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,25.0,3.0,SOFT,20.0,False,1,7.0,True,,84.958,False,False,30.3,43.0,40.5,993.6,2.3,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,26.0,3.0,SOFT,21.0,False,1,7.0,True,,85.119,False,False,30.4,43.3,39.8,993.6,2.6,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,27.0,3.0,SOFT,22.0,False,1,6.0,True,,84.868,False,False,30.3,43.0,40.2,993.6,3.4,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,28.0,3.0,SOFT,23.0,False,1,5.0,True,,84.258,False,False,30.0,42.8,40.3,993.4,3.8,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,29.0,3.0,SOFT,24.0,False,1,6.0,False,,104.423,True,False,29.9,42.3,40.8,993.6,3.1,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,30.0,4.0,MEDIUM,1.0,True,1,8.0,False,,89.431,False,True,30.0,42.6,40.3,993.6,3.6,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,31.0,4.0,MEDIUM,2.0,True,1,8.0,True,,83.202,False,False,29.9,42.2,40.8,993.6,2.6,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,32.0,4.0,MEDIUM,3.0,True,1,8.0,True,,83.407,False,False,30.2,42.5,40.6,993.5,2.0,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,33.0,4.0,MEDIUM,4.0,True,1,7.0,True,,83.067,False,False,30.3,42.5,39.7,993.7,1.8,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,34.0,4.0,MEDIUM,5.0,True,1,7.0,True,,83.021,False,False,30.2,42.5,40.4,993.6,2.3,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,35.0,4.0,MEDIUM,6.0,True,1,7.0,True,,83.299,False,False,30.3,42.3,40.2,993.5,2.8,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,36.0,4.0,MEDIUM,7.0,True,1,7.0,True,,82.784,False,False,30.0,41.7,40.8,993.5,2.3,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,37.0,4.0,MEDIUM,8.0,True,1,7.0,True,,82.583,False,False,30.0,41.9,41.2,993.6,1.8,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,38.0,4.0,MEDIUM,9.0,True,1,7.0,True,,82.978,False,False,30.2,42.3,40.8,993.5,0.8,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,39.0,4.0,MEDIUM,10.0,True,1,7.0,True,,82.886,False,False,30.4,42.4,40.2,993.6,1.3,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,40.0,4.0,MEDIUM,11.0,True,1,7.0,True,,82.641,False,False,30.5,42.3,40.5,993.5,2.6,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,41.0,4.0,MEDIUM,12.0,True,1,7.0,True,,82.878,False,False,30.2,42.0,40.2,993.5,1.7,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,42.0,4.0,MEDIUM,13.0,True,1,7.0,True,,82.698,False,False,30.1,41.9,40.6,993.6,2.3,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,43.0,4.0,MEDIUM,14.0,True,124,6.0,False,,117.116,True,False,30.1,41.8,40.3,993.6,1.6,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,44.0,5.0,SOFT,4.0,False,4,6.0,False,,112.604,False,True,30.4,41.9,39.7,993.7,1.5,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,45.0,5.0,SOFT,5.0,False,451,6.0,False,,,True,False,30.4,41.6,39.4,993.7,2.2,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,46.0,6.0,SOFT,4.0,False,1,6.0,False,,,False,True,29.7,39.8,41.3,993.6,3.2,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,47.0,6.0,SOFT,5.0,False,1,6.0,True,,86.604,False,False,29.8,40.0,41.2,993.7,2.4,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,48.0,6.0,SOFT,6.0,False,1,6.0,True,,82.581,False,False,29.9,39.9,41.3,993.7,2.6,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,49.0,6.0,SOFT,7.0,False,1,6.0,True,,81.645,False,False,30.0,39.9,40.9,993.7,2.4,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,50.0,6.0,SOFT,8.0,False,1,6.0,True,,81.291,False,False,29.9,39.9,40.7,993.7,1.6,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,51.0,6.0,SOFT,9.0,False,1,6.0,True,,81.491,False,False,30.0,39.7,40.5,993.7,1.2,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,52.0,6.0,SOFT,10.0,False,1,6.0,True,,81.443,False,False,29.9,39.7,40.8,993.7,1.2,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,53.0,6.0,SOFT,11.0,False,1,6.0,True,,81.526,False,False,30.2,39.7,40.5,993.7,0.8,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,54.0,6.0,SOFT,12.0,False,1,6.0,True,,81.594,False,False,30.0,39.5,40.5,993.7,1.5,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,55.0,6.0,SOFT,13.0,False,1,6.0,True,,81.322,False,False,29.9,39.5,40.9,993.6,1.4,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,56.0,6.0,SOFT,14.0,False,1,6.0,True,,81.236,False,False,30.0,39.2,40.6,993.6,2.2,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,57.0,6.0,SOFT,15.0,False,1,6.0,True,,81.419,False,False,29.8,39.2,41.4,993.6,1.1,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,58.0,6.0,SOFT,16.0,False,1,6.0,True,,81.269,False,False,29.9,38.9,41.3,993.6,1.8,False,2020,9,Tuscan Grand Prix
+NOR,McLaren,59.0,6.0,SOFT,17.0,False,1,6.0,True,,81.198,False,False,29.9,39.3,41.1,993.7,1.3,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,1.0,1.0,SOFT,4.0,False,124,2.0,False,,110.341,False,False,30.1,45.5,38.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,2.0,1.0,SOFT,5.0,False,4,2.0,False,,146.653,False,False,30.3,45.5,39.4,993.6,3.4,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,3.0,1.0,SOFT,6.0,False,4,2.0,False,,136.551,False,False,30.1,45.2,39.3,993.6,3.0,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,4.0,1.0,SOFT,7.0,False,4,2.0,False,,134.621,False,False,30.1,45.3,39.5,993.6,2.7,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,5.0,1.0,SOFT,8.0,False,4,2.0,False,,133.693,False,False,30.3,45.3,39.1,993.6,2.3,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,6.0,1.0,SOFT,9.0,False,41,2.0,False,,141.511,False,False,30.4,45.2,38.1,993.6,2.3,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,7.0,1.0,SOFT,10.0,False,124,2.0,False,,123.336,True,False,30.3,45.1,38.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,8.0,2.0,SOFT,11.0,False,451,3.0,False,,,True,True,30.4,45.3,38.6,993.6,1.9,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,9.0,3.0,MEDIUM,1.0,True,1,2.0,False,,,False,True,30.1,43.9,39.6,993.5,4.4,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,10.0,3.0,MEDIUM,2.0,True,1,1.0,True,,83.37,False,False,30.1,44.1,40.4,993.6,3.3,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,11.0,3.0,MEDIUM,3.0,True,1,1.0,True,,82.549,False,False,30.1,43.6,41.0,993.6,3.8,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,12.0,3.0,MEDIUM,4.0,True,1,1.0,True,,82.376,False,False,30.1,43.6,40.2,993.7,2.4,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,13.0,3.0,MEDIUM,5.0,True,1,1.0,True,,83.064,False,False,30.3,43.9,40.3,993.7,2.3,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,14.0,3.0,MEDIUM,6.0,True,1,1.0,True,,83.293,False,False,30.0,43.8,40.4,993.6,2.3,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,15.0,3.0,MEDIUM,7.0,True,1,1.0,True,,83.231,False,False,30.1,43.4,40.4,993.6,1.9,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,16.0,3.0,MEDIUM,8.0,True,1,1.0,True,,82.997,False,False,30.2,43.8,40.2,993.7,2.9,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,17.0,3.0,MEDIUM,9.0,True,1,1.0,True,,83.013,False,False,30.4,44.3,40.0,993.5,2.8,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,18.0,3.0,MEDIUM,10.0,True,1,1.0,True,,83.683,False,False,30.2,44.3,39.7,993.5,2.7,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,19.0,3.0,MEDIUM,11.0,True,1,1.0,True,,82.919,False,False,30.2,43.7,39.9,993.6,1.4,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,20.0,3.0,MEDIUM,12.0,True,1,1.0,True,,83.2,False,False,30.3,44.0,40.1,993.7,1.8,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,21.0,3.0,MEDIUM,13.0,True,1,1.0,True,,82.818,False,False,30.4,44.0,40.1,993.6,2.5,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,22.0,3.0,MEDIUM,14.0,True,1,1.0,True,,83.668,False,False,30.4,43.6,39.5,993.6,1.2,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,23.0,3.0,MEDIUM,15.0,True,1,1.0,True,,83.243,False,False,30.4,43.5,39.5,993.6,1.1,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,24.0,3.0,MEDIUM,16.0,True,1,1.0,True,,82.994,False,False,30.4,43.0,40.0,993.6,2.8,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,25.0,3.0,MEDIUM,17.0,True,1,1.0,True,,83.283,False,False,30.3,43.0,40.5,993.6,2.3,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,26.0,3.0,MEDIUM,18.0,True,1,1.0,True,,83.425,False,False,30.3,43.3,40.7,993.6,1.7,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,27.0,3.0,MEDIUM,19.0,True,1,1.0,True,,83.316,False,False,30.3,43.0,40.2,993.6,3.4,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,28.0,3.0,MEDIUM,20.0,True,1,1.0,True,,83.112,False,False,30.1,42.5,40.2,993.6,2.3,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,29.0,3.0,MEDIUM,21.0,True,1,1.0,True,,83.137,False,False,29.9,42.3,40.8,993.6,3.1,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,30.0,3.0,MEDIUM,22.0,True,1,1.0,True,,83.074,False,False,30.0,42.2,41.3,993.5,2.5,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,31.0,3.0,MEDIUM,23.0,True,1,1.0,True,,82.914,False,False,30.0,42.6,40.3,993.6,3.6,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,32.0,3.0,MEDIUM,24.0,True,1,1.0,False,,100.016,True,False,30.2,42.2,41.1,993.6,2.6,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,33.0,4.0,HARD,1.0,True,1,1.0,False,,88.882,False,True,30.2,42.5,40.6,993.5,2.0,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,34.0,4.0,HARD,2.0,True,1,1.0,True,,82.104,False,False,30.2,42.5,40.4,993.6,2.3,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,35.0,4.0,HARD,3.0,True,1,1.0,True,,82.261,False,False,30.3,42.6,40.4,993.6,2.6,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,36.0,4.0,HARD,4.0,True,1,1.0,True,,82.453,False,False,30.0,41.7,40.8,993.5,2.3,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,37.0,4.0,HARD,5.0,True,1,1.0,True,,82.015,False,False,30.0,41.7,40.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,38.0,4.0,HARD,6.0,True,1,1.0,True,,82.099,False,False,30.0,41.9,41.2,993.6,1.8,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,39.0,4.0,HARD,7.0,True,1,1.0,True,,82.305,False,False,30.4,42.4,40.2,993.6,1.3,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,40.0,4.0,HARD,8.0,True,1,1.0,True,,82.499,False,False,30.5,42.4,40.1,993.6,1.6,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,41.0,4.0,HARD,9.0,True,1,1.0,True,,82.301,False,False,30.5,42.3,40.5,993.5,2.6,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,42.0,4.0,HARD,10.0,True,1,1.0,True,,82.354,False,False,30.1,41.9,40.6,993.6,2.3,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,43.0,4.0,HARD,11.0,True,124,1.0,False,,81.965,False,False,30.1,41.9,41.1,993.6,2.5,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,44.0,4.0,HARD,12.0,True,4,1.0,False,,126.887,True,False,30.3,42.1,39.9,993.7,1.3,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,45.0,5.0,MEDIUM,1.0,True,45,1.0,False,,168.966,True,True,30.3,41.6,39.7,993.7,1.6,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,46.0,6.0,SOFT,4.0,False,1,1.0,False,,,False,True,29.7,39.8,41.3,993.6,3.2,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,47.0,6.0,SOFT,5.0,False,1,1.0,True,,84.056,False,False,29.8,40.0,41.2,993.7,2.4,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,48.0,6.0,SOFT,6.0,False,1,1.0,True,,80.072,False,False,29.9,39.9,41.3,993.7,2.6,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,49.0,6.0,SOFT,7.0,False,1,1.0,True,,80.153,False,False,30.0,39.9,40.9,993.7,2.4,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,50.0,6.0,SOFT,8.0,False,1,1.0,True,,80.655,False,False,29.9,39.9,40.7,993.7,1.6,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,51.0,6.0,SOFT,9.0,False,1,1.0,True,,79.647,False,False,30.0,39.7,40.5,993.7,1.2,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,52.0,6.0,SOFT,10.0,False,1,1.0,True,,81.451,False,False,29.9,39.7,40.8,993.7,1.2,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,53.0,6.0,SOFT,11.0,False,1,1.0,True,,80.775,False,False,30.2,39.7,40.5,993.7,0.8,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,54.0,6.0,SOFT,12.0,False,1,1.0,True,,80.655,False,False,30.0,39.5,40.5,993.7,1.5,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,55.0,6.0,SOFT,13.0,False,1,1.0,True,,80.662,False,False,29.9,39.5,40.9,993.6,1.4,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,56.0,6.0,SOFT,14.0,False,1,1.0,True,,80.518,False,False,30.0,39.2,40.6,993.6,2.2,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,57.0,6.0,SOFT,15.0,False,1,1.0,True,,80.146,False,False,29.8,39.2,41.4,993.6,1.1,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,58.0,6.0,SOFT,16.0,False,1,1.0,True,,78.833,False,False,29.9,38.9,41.3,993.6,1.8,False,2020,9,Tuscan Grand Prix
+HAM,Mercedes,59.0,6.0,SOFT,17.0,False,1,1.0,True,,79.338,False,False,29.9,39.4,41.2,993.7,2.2,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,1.0,1.0,SOFT,1.0,True,124,18.0,False,,166.818,True,False,30.1,45.5,38.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,2.0,2.0,MEDIUM,1.0,True,4,18.0,False,,112.4,False,True,30.3,45.6,39.3,993.5,2.4,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,3.0,2.0,MEDIUM,2.0,True,4,18.0,False,,135.684,False,False,30.2,45.1,39.3,993.5,3.2,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,4.0,2.0,MEDIUM,3.0,True,4,18.0,False,,136.774,False,False,30.1,45.3,39.5,993.6,2.7,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,5.0,2.0,MEDIUM,4.0,True,4,18.0,False,,132.292,False,False,30.3,45.3,39.1,993.6,2.3,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,6.0,2.0,MEDIUM,5.0,True,412,14.0,False,,127.016,False,False,30.4,45.2,38.1,993.6,2.3,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,7.0,2.0,MEDIUM,6.0,True,24,13.0,False,,131.088,True,False,30.3,45.1,38.8,993.5,2.6,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,8.0,3.0,MEDIUM,7.0,False,451,13.0,False,,,True,True,30.4,45.5,38.2,993.5,2.4,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,9.0,4.0,SOFT,4.0,False,1,12.0,False,,178.583,False,True,30.1,43.9,39.6,993.5,4.4,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,10.0,4.0,SOFT,5.0,False,1,13.0,True,,92.463,False,False,30.1,44.1,40.4,993.6,3.3,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,11.0,4.0,SOFT,6.0,False,1,12.0,True,,85.273,False,False,30.1,43.6,41.0,993.6,3.8,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,12.0,4.0,SOFT,7.0,False,1,12.0,True,,85.268,False,False,30.1,43.6,40.2,993.7,2.4,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,13.0,4.0,SOFT,8.0,False,1,12.0,True,,85.211,False,False,30.3,43.9,39.6,993.7,2.2,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,14.0,4.0,SOFT,9.0,False,1,12.0,True,,85.304,False,False,30.0,43.8,40.4,993.6,2.3,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,15.0,4.0,SOFT,10.0,False,1,12.0,True,,85.063,False,False,30.1,43.4,40.4,993.6,1.9,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,16.0,4.0,SOFT,11.0,False,1,11.0,True,,84.538,False,False,30.1,43.5,40.8,993.6,1.6,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,17.0,4.0,SOFT,12.0,False,1,11.0,True,,84.611,False,False,30.4,44.3,40.0,993.5,2.8,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,18.0,4.0,SOFT,13.0,False,1,11.0,True,,84.82,False,False,30.2,43.3,40.2,993.7,2.6,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,19.0,4.0,SOFT,14.0,False,1,11.0,True,,84.983,False,False,30.2,43.7,39.9,993.6,1.4,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,20.0,4.0,SOFT,15.0,False,1,11.0,True,,84.908,False,False,30.4,44.0,40.1,993.6,2.5,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,21.0,4.0,SOFT,16.0,False,1,10.0,True,,85.064,False,False,30.4,43.7,40.0,993.6,3.2,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,22.0,4.0,SOFT,17.0,False,1,10.0,True,,85.511,False,False,30.4,43.6,39.5,993.6,1.2,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,23.0,4.0,SOFT,18.0,False,1,10.0,True,,85.679,False,False,30.5,43.6,39.8,993.6,2.1,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,24.0,4.0,SOFT,19.0,False,1,10.0,True,,85.683,False,False,30.4,43.0,40.0,993.6,2.8,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,25.0,4.0,SOFT,20.0,False,1,10.0,True,,85.626,False,False,30.3,43.3,40.7,993.6,1.7,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,26.0,4.0,SOFT,21.0,False,1,10.0,True,,85.756,False,False,30.4,43.3,39.8,993.6,2.6,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,27.0,4.0,SOFT,22.0,False,1,10.0,True,,85.863,False,False,30.3,43.0,40.2,993.6,3.4,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,28.0,4.0,SOFT,23.0,False,1,11.0,False,,104.436,True,False,30.0,42.8,40.3,993.4,3.8,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,29.0,5.0,HARD,1.0,True,1,11.0,False,,90.303,False,True,30.0,42.2,41.3,993.5,2.5,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,30.0,5.0,HARD,2.0,True,1,11.0,True,,84.194,False,False,30.0,42.6,40.3,993.6,3.6,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,31.0,5.0,HARD,3.0,True,1,11.0,True,,84.017,False,False,30.2,42.2,41.1,993.6,2.6,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,32.0,5.0,HARD,4.0,True,1,11.0,True,,84.076,False,False,30.2,42.5,40.6,993.5,2.0,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,33.0,5.0,HARD,5.0,True,1,11.0,True,,84.235,False,False,30.3,42.5,39.7,993.7,1.8,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,34.0,5.0,HARD,6.0,True,1,11.0,True,,83.708,False,False,30.3,42.6,40.4,993.6,2.6,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,35.0,5.0,HARD,7.0,True,1,11.0,True,,84.224,False,False,30.3,42.3,40.2,993.5,2.8,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,36.0,5.0,HARD,8.0,True,1,11.0,True,,83.942,False,False,30.0,41.7,40.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,37.0,5.0,HARD,9.0,True,1,10.0,True,,83.998,False,False,30.0,41.9,41.2,993.6,1.8,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,38.0,5.0,HARD,10.0,True,1,10.0,True,,83.755,False,False,30.2,42.3,40.8,993.5,0.8,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,39.0,5.0,HARD,11.0,True,1,10.0,True,,84.103,False,False,30.5,42.4,40.1,993.6,1.6,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,40.0,5.0,HARD,12.0,True,1,10.0,True,,84.271,False,False,30.5,42.3,40.5,993.5,2.6,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,41.0,5.0,HARD,13.0,True,1,10.0,True,,84.048,False,False,30.1,41.9,40.6,993.6,2.3,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,42.0,5.0,HARD,14.0,True,12,10.0,True,,84.308,False,False,30.1,41.9,41.1,993.6,2.5,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,43.0,5.0,HARD,15.0,True,24,10.0,False,,122.831,True,False,30.1,41.8,40.3,993.6,1.6,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,44.0,6.0,SOFT,4.0,False,4,10.0,False,,111.197,False,True,30.4,41.9,39.7,993.7,1.5,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,45.0,6.0,SOFT,5.0,False,451,12.0,False,,,True,False,30.4,41.6,39.4,993.7,2.2,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,46.0,7.0,SOFT,4.0,False,1,10.0,False,,179.363,False,True,29.7,39.8,41.3,993.6,3.2,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,47.0,7.0,SOFT,5.0,False,1,11.0,True,,90.026,False,False,29.8,40.0,41.2,993.7,2.4,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,48.0,7.0,SOFT,6.0,False,1,11.0,True,,83.368,False,False,29.9,39.9,41.3,993.7,2.6,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,49.0,7.0,SOFT,7.0,False,1,11.0,True,,82.909,False,False,30.0,39.9,40.9,993.7,2.4,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,50.0,7.0,SOFT,8.0,False,1,11.0,True,,82.5,False,False,29.9,39.9,40.7,993.7,1.6,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,51.0,7.0,SOFT,9.0,False,1,10.0,True,,81.968,False,False,30.0,39.7,40.5,993.7,1.2,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,52.0,7.0,SOFT,10.0,False,1,10.0,True,,82.081,False,False,29.9,39.7,40.8,993.7,1.2,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,53.0,7.0,SOFT,11.0,False,1,10.0,True,,82.013,False,False,30.2,39.8,40.0,993.6,1.9,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,54.0,7.0,SOFT,12.0,False,1,10.0,True,,82.349,False,False,30.0,39.5,40.5,993.7,1.5,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,55.0,7.0,SOFT,13.0,False,1,10.0,True,,81.902,False,False,29.9,39.5,40.9,993.6,1.4,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,56.0,7.0,SOFT,14.0,False,1,10.0,True,,81.643,False,False,29.9,39.5,40.7,993.6,2.1,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,57.0,7.0,SOFT,15.0,False,1,10.0,True,,81.781,False,False,29.8,39.2,41.4,993.6,1.1,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,58.0,7.0,SOFT,16.0,False,1,10.0,True,,81.454,False,False,29.9,38.9,41.3,993.6,1.8,False,2020,9,Tuscan Grand Prix
+VET,Ferrari,59.0,7.0,SOFT,17.0,False,1,10.0,True,,81.202,False,False,29.9,39.3,41.1,993.7,1.3,False,2020,9,Tuscan Grand Prix
+SAI,McLaren,1.0,1.0,SOFT,4.0,False,124,15.0,False,,138.942,False,False,30.1,45.5,38.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+SAI,McLaren,2.0,1.0,SOFT,5.0,False,4,15.0,False,,135.826,False,False,30.3,45.5,39.4,993.6,3.4,False,2020,9,Tuscan Grand Prix
+SAI,McLaren,3.0,1.0,SOFT,6.0,False,4,15.0,False,,136.43,False,False,30.2,45.1,39.3,993.5,3.2,False,2020,9,Tuscan Grand Prix
+SAI,McLaren,4.0,1.0,SOFT,7.0,False,4,15.0,False,,134.153,False,False,30.1,45.3,39.5,993.6,2.7,False,2020,9,Tuscan Grand Prix
+SAI,McLaren,5.0,1.0,SOFT,8.0,False,4,15.0,False,,134.103,False,False,30.3,45.3,39.1,993.6,2.3,False,2020,9,Tuscan Grand Prix
+SAI,McLaren,6.0,1.0,SOFT,9.0,False,412,,False,,,False,False,30.4,45.2,38.1,993.6,2.3,False,2020,9,Tuscan Grand Prix
+LAT,Williams,1.0,1.0,MEDIUM,1.0,True,124,13.0,False,,129.418,False,False,30.1,45.5,38.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+LAT,Williams,2.0,1.0,MEDIUM,2.0,True,4,13.0,False,,142.833,False,False,30.3,45.5,39.4,993.6,3.4,False,2020,9,Tuscan Grand Prix
+LAT,Williams,3.0,1.0,MEDIUM,3.0,True,4,13.0,False,,137.245,False,False,30.2,45.1,39.3,993.5,3.2,False,2020,9,Tuscan Grand Prix
+LAT,Williams,4.0,1.0,MEDIUM,4.0,True,4,13.0,False,,133.727,False,False,30.1,45.3,39.5,993.6,2.7,False,2020,9,Tuscan Grand Prix
+LAT,Williams,5.0,1.0,MEDIUM,5.0,True,4,13.0,False,,134.383,False,False,30.3,45.3,39.1,993.6,2.3,False,2020,9,Tuscan Grand Prix
+LAT,Williams,6.0,1.0,MEDIUM,6.0,True,412,12.0,False,,131.365,False,False,30.4,45.2,38.1,993.6,2.3,False,2020,9,Tuscan Grand Prix
+LAT,Williams,7.0,1.0,MEDIUM,7.0,True,24,,False,,,False,False,30.3,45.1,38.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+RUS,Williams,1.0,1.0,MEDIUM,1.0,True,124,11.0,False,,124.62,False,False,30.1,45.5,38.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+RUS,Williams,2.0,1.0,MEDIUM,2.0,True,4,11.0,False,,144.48,False,False,30.3,45.5,39.4,993.6,3.4,False,2020,9,Tuscan Grand Prix
+RUS,Williams,3.0,1.0,MEDIUM,3.0,True,4,11.0,False,,137.132,False,False,30.2,45.1,39.3,993.5,3.2,False,2020,9,Tuscan Grand Prix
+RUS,Williams,4.0,1.0,MEDIUM,4.0,True,4,11.0,False,,134.898,False,False,30.1,45.3,39.5,993.6,2.7,False,2020,9,Tuscan Grand Prix
+RUS,Williams,5.0,1.0,MEDIUM,5.0,True,4,11.0,False,,133.501,False,False,30.3,45.3,39.1,993.6,2.3,False,2020,9,Tuscan Grand Prix
+RUS,Williams,6.0,1.0,MEDIUM,6.0,True,41,11.0,False,,130.896,False,False,30.4,45.2,38.1,993.6,2.3,False,2020,9,Tuscan Grand Prix
+RUS,Williams,7.0,1.0,MEDIUM,7.0,True,124,11.0,False,,134.695,True,False,30.3,45.1,38.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+RUS,Williams,8.0,2.0,MEDIUM,8.0,False,451,11.0,False,,,True,True,30.4,45.5,38.2,993.5,2.4,False,2020,9,Tuscan Grand Prix
+RUS,Williams,9.0,3.0,MEDIUM,1.0,True,1,10.0,False,,,False,True,30.1,43.9,39.6,993.5,4.4,False,2020,9,Tuscan Grand Prix
+RUS,Williams,10.0,3.0,MEDIUM,2.0,True,1,11.0,True,,91.259,False,False,30.1,44.1,40.4,993.6,3.3,False,2020,9,Tuscan Grand Prix
+RUS,Williams,11.0,3.0,MEDIUM,3.0,True,1,10.0,True,,85.35,False,False,30.1,43.6,41.0,993.6,3.8,False,2020,9,Tuscan Grand Prix
+RUS,Williams,12.0,3.0,MEDIUM,4.0,True,1,10.0,True,,84.867,False,False,30.1,43.6,40.2,993.7,2.4,False,2020,9,Tuscan Grand Prix
+RUS,Williams,13.0,3.0,MEDIUM,5.0,True,1,10.0,True,,84.8,False,False,30.3,43.9,39.6,993.7,2.2,False,2020,9,Tuscan Grand Prix
+RUS,Williams,14.0,3.0,MEDIUM,6.0,True,1,10.0,True,,85.007,False,False,30.0,43.8,40.4,993.6,2.3,False,2020,9,Tuscan Grand Prix
+RUS,Williams,15.0,3.0,MEDIUM,7.0,True,1,10.0,True,,84.89,False,False,30.1,43.4,40.4,993.6,1.9,False,2020,9,Tuscan Grand Prix
+RUS,Williams,16.0,3.0,MEDIUM,8.0,True,1,10.0,True,,84.851,False,False,30.1,43.5,40.8,993.6,1.6,False,2020,9,Tuscan Grand Prix
+RUS,Williams,17.0,3.0,MEDIUM,9.0,True,1,10.0,True,,85.358,False,False,30.4,44.3,40.0,993.5,2.8,False,2020,9,Tuscan Grand Prix
+RUS,Williams,18.0,3.0,MEDIUM,10.0,True,1,10.0,True,,85.03,False,False,30.2,43.3,40.2,993.7,2.6,False,2020,9,Tuscan Grand Prix
+RUS,Williams,19.0,3.0,MEDIUM,11.0,True,1,10.0,True,,84.71,False,False,30.2,43.7,39.9,993.6,1.4,False,2020,9,Tuscan Grand Prix
+RUS,Williams,20.0,3.0,MEDIUM,12.0,True,1,10.0,True,,84.773,False,False,30.3,44.0,40.1,993.7,1.8,False,2020,9,Tuscan Grand Prix
+RUS,Williams,21.0,3.0,MEDIUM,13.0,True,1,9.0,True,,85.2,False,False,30.4,43.7,40.0,993.6,3.2,False,2020,9,Tuscan Grand Prix
+RUS,Williams,22.0,3.0,MEDIUM,14.0,True,1,9.0,True,,85.252,False,False,30.4,43.6,39.5,993.6,1.2,False,2020,9,Tuscan Grand Prix
+RUS,Williams,23.0,3.0,MEDIUM,15.0,True,1,9.0,True,,85.511,False,False,30.5,43.6,39.8,993.6,2.1,False,2020,9,Tuscan Grand Prix
+RUS,Williams,24.0,3.0,MEDIUM,16.0,True,1,9.0,True,,85.099,False,False,30.4,43.0,40.0,993.6,2.8,False,2020,9,Tuscan Grand Prix
+RUS,Williams,25.0,3.0,MEDIUM,17.0,True,1,9.0,True,,85.406,False,False,30.3,43.3,40.7,993.6,1.7,False,2020,9,Tuscan Grand Prix
+RUS,Williams,26.0,3.0,MEDIUM,18.0,True,1,9.0,True,,85.895,False,False,30.4,43.3,39.8,993.6,2.6,False,2020,9,Tuscan Grand Prix
+RUS,Williams,27.0,3.0,MEDIUM,19.0,True,1,9.0,True,,85.396,False,False,30.3,43.0,40.2,993.6,3.4,False,2020,9,Tuscan Grand Prix
+RUS,Williams,28.0,3.0,MEDIUM,20.0,True,1,8.0,True,,85.932,False,False,30.0,42.8,40.3,993.4,3.8,False,2020,9,Tuscan Grand Prix
+RUS,Williams,29.0,3.0,MEDIUM,21.0,True,1,10.0,False,,103.575,True,False,29.9,42.3,40.8,993.6,3.1,False,2020,9,Tuscan Grand Prix
+RUS,Williams,30.0,4.0,HARD,1.0,True,1,10.0,False,,88.429,False,True,30.0,42.6,40.3,993.6,3.6,False,2020,9,Tuscan Grand Prix
+RUS,Williams,31.0,4.0,HARD,2.0,True,1,10.0,True,,83.235,False,False,29.9,42.2,40.8,993.6,2.6,False,2020,9,Tuscan Grand Prix
+RUS,Williams,32.0,4.0,HARD,3.0,True,1,10.0,True,,84.114,False,False,30.2,42.5,40.6,993.5,2.0,False,2020,9,Tuscan Grand Prix
+RUS,Williams,33.0,4.0,HARD,4.0,True,1,10.0,True,,84.2,False,False,30.3,42.5,39.7,993.7,1.8,False,2020,9,Tuscan Grand Prix
+RUS,Williams,34.0,4.0,HARD,5.0,True,1,10.0,True,,84.368,False,False,30.3,42.6,40.4,993.6,2.6,False,2020,9,Tuscan Grand Prix
+RUS,Williams,35.0,4.0,HARD,6.0,True,1,10.0,True,,84.312,False,False,30.3,42.3,40.2,993.5,2.8,False,2020,9,Tuscan Grand Prix
+RUS,Williams,36.0,4.0,HARD,7.0,True,1,10.0,True,,83.773,False,False,30.0,41.7,40.8,993.5,2.3,False,2020,9,Tuscan Grand Prix
+RUS,Williams,37.0,4.0,HARD,8.0,True,1,9.0,True,,83.795,False,False,30.0,41.9,41.2,993.6,1.8,False,2020,9,Tuscan Grand Prix
+RUS,Williams,38.0,4.0,HARD,9.0,True,1,9.0,True,,83.924,False,False,30.2,42.3,40.8,993.5,0.8,False,2020,9,Tuscan Grand Prix
+RUS,Williams,39.0,4.0,HARD,10.0,True,1,9.0,True,,84.308,False,False,30.5,42.4,40.1,993.6,1.6,False,2020,9,Tuscan Grand Prix
+RUS,Williams,40.0,4.0,HARD,11.0,True,1,9.0,True,,84.512,False,False,30.5,42.3,40.5,993.5,2.6,False,2020,9,Tuscan Grand Prix
+RUS,Williams,41.0,4.0,HARD,12.0,True,1,9.0,True,,84.022,False,False,30.2,42.0,40.2,993.5,1.7,False,2020,9,Tuscan Grand Prix
+RUS,Williams,42.0,4.0,HARD,13.0,True,12,9.0,True,,84.215,False,False,30.1,41.9,41.1,993.6,2.5,False,2020,9,Tuscan Grand Prix
+RUS,Williams,43.0,4.0,HARD,14.0,True,24,9.0,False,,123.974,True,False,30.1,41.8,40.3,993.6,1.6,False,2020,9,Tuscan Grand Prix
+RUS,Williams,44.0,5.0,SOFT,1.0,True,4,9.0,False,,111.74,False,True,30.4,41.9,39.7,993.7,1.5,False,2020,9,Tuscan Grand Prix
+RUS,Williams,45.0,5.0,SOFT,2.0,True,451,11.0,False,,,True,False,30.4,41.6,39.4,993.7,2.2,False,2020,9,Tuscan Grand Prix
+RUS,Williams,46.0,6.0,SOFT,3.0,False,1,11.0,False,,182.358,False,True,29.7,39.8,41.3,993.6,3.2,False,2020,9,Tuscan Grand Prix
+RUS,Williams,47.0,6.0,SOFT,4.0,False,1,12.0,True,,89.994,False,False,29.8,40.0,41.2,993.7,2.4,False,2020,9,Tuscan Grand Prix
+RUS,Williams,48.0,6.0,SOFT,5.0,False,1,12.0,True,,83.823,False,False,29.9,39.9,41.3,993.7,2.6,False,2020,9,Tuscan Grand Prix
+RUS,Williams,49.0,6.0,SOFT,6.0,False,1,12.0,True,,83.267,False,False,30.0,39.9,40.9,993.7,2.4,False,2020,9,Tuscan Grand Prix
+RUS,Williams,50.0,6.0,SOFT,7.0,False,1,12.0,True,,82.327,False,False,29.9,39.9,40.7,993.7,1.6,False,2020,9,Tuscan Grand Prix
+RUS,Williams,51.0,6.0,SOFT,8.0,False,1,11.0,True,,83.001,False,False,30.0,39.7,40.5,993.7,1.2,False,2020,9,Tuscan Grand Prix
+RUS,Williams,52.0,6.0,SOFT,9.0,False,1,11.0,True,,81.766,False,False,29.9,39.7,40.8,993.7,1.2,False,2020,9,Tuscan Grand Prix
+RUS,Williams,53.0,6.0,SOFT,10.0,False,1,11.0,True,,81.789,False,False,30.2,39.8,40.0,993.6,1.9,False,2020,9,Tuscan Grand Prix
+RUS,Williams,54.0,6.0,SOFT,11.0,False,1,11.0,True,,82.081,False,False,30.0,39.5,40.5,993.7,1.5,False,2020,9,Tuscan Grand Prix
+RUS,Williams,55.0,6.0,SOFT,12.0,False,1,11.0,True,,81.96,False,False,29.9,39.5,40.9,993.6,1.4,False,2020,9,Tuscan Grand Prix
+RUS,Williams,56.0,6.0,SOFT,13.0,False,1,11.0,True,,82.432,False,False,29.9,39.5,40.7,993.6,2.1,False,2020,9,Tuscan Grand Prix
+RUS,Williams,57.0,6.0,SOFT,14.0,False,1,11.0,True,,81.73,False,False,29.8,39.2,41.4,993.6,1.1,False,2020,9,Tuscan Grand Prix
+RUS,Williams,58.0,6.0,SOFT,15.0,False,1,11.0,True,,81.645,False,False,29.9,38.9,41.3,993.6,1.8,False,2020,9,Tuscan Grand Prix
+RUS,Williams,59.0,6.0,SOFT,16.0,False,1,11.0,True,,81.715,False,False,29.9,39.3,41.1,993.7,1.3,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,1.0,1.0,MEDIUM,1.0,True,124,16.0,False,,155.829,True,False,30.1,45.5,38.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,2.0,2.0,MEDIUM,1.0,False,4,17.0,False,,120.769,False,True,30.3,45.6,39.3,993.5,2.4,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,3.0,2.0,MEDIUM,2.0,False,4,17.0,False,,137.105,False,False,30.2,45.1,39.3,993.5,3.2,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,4.0,2.0,MEDIUM,3.0,False,4,17.0,False,,135.592,False,False,30.1,45.3,39.5,993.6,2.7,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,5.0,2.0,MEDIUM,4.0,False,4,17.0,False,,133.244,False,False,30.3,45.3,39.1,993.6,2.3,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,6.0,2.0,MEDIUM,5.0,False,412,13.0,False,,128.229,False,False,30.4,45.2,38.1,993.6,2.3,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,7.0,2.0,MEDIUM,6.0,False,24,12.0,False,,130.389,True,False,30.3,45.1,38.8,993.5,2.6,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,8.0,3.0,MEDIUM,7.0,False,451,12.0,False,,,True,True,30.4,45.5,38.2,993.5,2.4,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,9.0,4.0,MEDIUM,8.0,False,1,11.0,False,,180.469,False,True,30.1,43.9,39.6,993.5,4.4,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,10.0,4.0,MEDIUM,9.0,False,1,10.0,True,,90.841,False,False,30.1,44.1,40.4,993.6,3.3,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,11.0,4.0,MEDIUM,10.0,False,1,11.0,True,,85.652,False,False,30.1,43.6,41.0,993.6,3.8,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,12.0,4.0,MEDIUM,11.0,False,1,11.0,True,,85.945,False,False,30.1,43.6,40.2,993.7,2.4,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,13.0,4.0,MEDIUM,12.0,False,1,11.0,True,,85.371,False,False,30.3,43.9,39.6,993.7,2.2,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,14.0,4.0,MEDIUM,13.0,False,1,11.0,True,,85.255,False,False,30.0,43.8,40.4,993.6,2.3,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,15.0,4.0,MEDIUM,14.0,False,1,11.0,True,,85.26,False,False,30.1,43.4,40.4,993.6,1.9,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,16.0,4.0,MEDIUM,15.0,False,1,12.0,True,,86.576,False,False,30.1,43.5,40.8,993.6,1.6,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,17.0,4.0,MEDIUM,16.0,False,1,12.0,True,,85.159,False,False,30.4,44.3,40.0,993.5,2.8,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,18.0,4.0,MEDIUM,17.0,False,1,12.0,True,,84.885,False,False,30.2,43.3,40.2,993.7,2.6,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,19.0,4.0,MEDIUM,18.0,False,1,12.0,True,,85.205,False,False,30.2,43.7,39.9,993.6,1.4,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,20.0,4.0,MEDIUM,19.0,False,1,12.0,True,,85.06,False,False,30.4,44.0,40.1,993.6,2.5,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,21.0,4.0,MEDIUM,20.0,False,1,11.0,True,,85.372,False,False,30.4,43.7,40.0,993.6,3.2,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,22.0,4.0,MEDIUM,21.0,False,1,11.0,True,,85.106,False,False,30.4,43.6,39.5,993.6,1.2,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,23.0,4.0,MEDIUM,22.0,False,1,11.0,True,,85.345,False,False,30.5,43.6,39.8,993.6,2.1,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,24.0,4.0,MEDIUM,23.0,False,1,11.0,True,,85.561,False,False,30.4,43.0,40.0,993.6,2.8,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,25.0,4.0,MEDIUM,24.0,False,1,11.0,True,,85.409,False,False,30.3,43.3,40.7,993.6,1.7,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,26.0,4.0,MEDIUM,25.0,False,1,11.0,True,,85.562,False,False,30.4,43.3,39.8,993.6,2.6,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,27.0,4.0,MEDIUM,26.0,False,1,13.0,False,,113.875,True,False,30.1,42.5,40.2,993.6,2.3,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,28.0,5.0,HARD,1.0,True,1,13.0,False,,95.11,False,True,30.0,42.8,40.3,993.4,3.8,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,29.0,5.0,HARD,2.0,True,1,13.0,True,,84.055,False,False,30.0,42.2,41.3,993.5,2.5,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,30.0,5.0,HARD,3.0,True,1,13.0,True,,85.179,False,False,30.0,42.6,40.3,993.6,3.6,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,31.0,5.0,HARD,4.0,True,1,13.0,True,,83.618,False,False,30.2,42.2,41.1,993.6,2.6,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,32.0,5.0,HARD,5.0,True,1,13.0,True,,84.133,False,False,30.2,42.5,40.6,993.5,2.0,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,33.0,5.0,HARD,6.0,True,1,13.0,True,,83.955,False,False,30.2,42.5,40.4,993.6,2.3,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,34.0,5.0,HARD,7.0,True,1,12.0,True,,83.797,False,False,30.3,42.6,40.4,993.6,2.6,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,35.0,5.0,HARD,8.0,True,1,12.0,True,,83.985,False,False,30.3,42.3,40.2,993.5,2.8,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,36.0,5.0,HARD,9.0,True,1,12.0,True,,83.673,False,False,30.0,41.7,40.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,37.0,5.0,HARD,10.0,True,1,12.0,True,,83.361,False,False,30.0,41.9,41.2,993.6,1.8,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,38.0,5.0,HARD,11.0,True,1,12.0,True,,83.285,False,False,30.4,42.4,40.2,993.6,1.3,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,39.0,5.0,HARD,12.0,True,1,12.0,True,,83.761,False,False,30.5,42.4,40.1,993.6,1.6,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,40.0,5.0,HARD,13.0,True,1,12.0,True,,84.353,False,False,30.5,42.3,40.5,993.5,2.6,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,41.0,5.0,HARD,14.0,True,1,12.0,True,,85.59,False,False,30.1,41.9,40.6,993.6,2.3,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,42.0,5.0,HARD,15.0,True,124,12.0,False,,108.127,True,False,30.1,41.9,41.1,993.6,2.5,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,43.0,6.0,SOFT,1.0,True,4,11.0,False,,111.5,False,True,30.3,42.1,39.9,993.7,1.3,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,44.0,6.0,SOFT,2.0,True,45,12.0,False,,,True,False,30.3,41.6,39.7,993.7,1.6,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,45.0,7.0,SOFT,3.0,False,51,8.0,False,,,False,True,29.9,40.7,41.4,993.6,2.0,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,46.0,7.0,SOFT,4.0,False,1,9.0,True,,188.002,False,False,29.7,39.8,41.3,993.6,3.2,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,47.0,7.0,SOFT,5.0,False,1,8.0,True,,87.808,False,False,29.8,40.0,41.2,993.7,2.4,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,48.0,7.0,SOFT,6.0,False,1,8.0,True,,82.83,False,False,29.9,39.9,41.3,993.7,2.6,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,49.0,7.0,SOFT,7.0,False,1,8.0,True,,82.156,False,False,30.0,39.9,40.9,993.7,2.4,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,50.0,7.0,SOFT,8.0,False,1,8.0,True,,81.925,False,False,29.9,39.9,40.7,993.7,1.6,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,51.0,7.0,SOFT,9.0,False,1,8.0,True,,81.815,False,False,30.0,39.7,40.5,993.7,1.2,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,52.0,7.0,SOFT,10.0,False,1,8.0,True,,82.068,False,False,29.9,39.7,40.8,993.7,1.2,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,53.0,7.0,SOFT,11.0,False,1,8.0,True,,81.91,False,False,30.2,39.7,40.5,993.7,0.8,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,54.0,7.0,SOFT,12.0,False,1,8.0,True,,81.858,False,False,30.0,39.5,40.5,993.7,1.5,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,55.0,7.0,SOFT,13.0,False,1,8.0,True,,81.93,False,False,29.9,39.5,40.9,993.6,1.4,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,56.0,7.0,SOFT,14.0,False,1,8.0,True,,81.407,False,False,29.9,39.5,40.7,993.6,2.1,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,57.0,7.0,SOFT,15.0,False,1,8.0,True,,81.752,False,False,29.8,39.2,41.4,993.6,1.1,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,58.0,7.0,SOFT,16.0,False,1,8.0,True,,81.371,False,False,29.9,38.9,41.3,993.6,1.8,False,2020,9,Tuscan Grand Prix
+RAI,Alfa Romeo Racing,59.0,7.0,SOFT,17.0,False,1,8.0,True,,81.164,False,False,29.9,39.3,41.1,993.7,1.3,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,1.0,1.0,SOFT,4.0,False,124,1.0,False,,106.834,False,False,30.1,45.5,38.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,2.0,1.0,SOFT,5.0,False,4,1.0,False,,148.572,False,False,30.3,45.5,39.4,993.6,3.4,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,3.0,1.0,SOFT,6.0,False,4,1.0,False,,137.078,False,False,30.1,45.2,39.3,993.6,3.0,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,4.0,1.0,SOFT,7.0,False,4,1.0,False,,133.468,False,False,30.1,45.3,39.5,993.6,2.7,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,5.0,1.0,SOFT,8.0,False,4,1.0,False,,134.247,False,False,30.3,45.3,39.1,993.6,2.3,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,6.0,1.0,SOFT,9.0,False,41,1.0,False,,142.886,False,False,30.4,45.2,38.1,993.6,2.3,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,7.0,1.0,SOFT,10.0,False,124,1.0,False,,121.252,True,False,30.3,45.1,38.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,8.0,2.0,SOFT,11.0,False,45,2.0,False,,168.101,True,True,30.4,45.3,38.6,993.6,1.9,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,9.0,3.0,MEDIUM,1.0,True,1,1.0,False,,,False,True,30.1,43.9,39.6,993.5,4.4,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,10.0,3.0,MEDIUM,2.0,True,1,2.0,True,,84.937,False,False,30.1,44.1,40.4,993.6,3.3,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,11.0,3.0,MEDIUM,3.0,True,1,2.0,True,,82.435,False,False,30.1,43.6,41.0,993.6,3.8,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,12.0,3.0,MEDIUM,4.0,True,1,2.0,True,,83.268,False,False,30.1,43.6,40.2,993.7,2.4,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,13.0,3.0,MEDIUM,5.0,True,1,2.0,True,,82.798,False,False,30.3,43.9,40.3,993.7,2.3,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,14.0,3.0,MEDIUM,6.0,True,1,2.0,True,,83.064,False,False,30.0,43.8,40.4,993.6,2.3,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,15.0,3.0,MEDIUM,7.0,True,1,2.0,True,,83.201,False,False,30.1,43.4,40.4,993.6,1.9,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,16.0,3.0,MEDIUM,8.0,True,1,2.0,True,,82.896,False,False,30.1,43.5,40.8,993.6,1.6,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,17.0,3.0,MEDIUM,9.0,True,1,2.0,True,,83.45,False,False,30.4,44.3,40.0,993.5,2.8,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,18.0,3.0,MEDIUM,10.0,True,1,2.0,True,,83.282,False,False,30.2,44.3,39.7,993.5,2.7,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,19.0,3.0,MEDIUM,11.0,True,1,2.0,True,,83.136,False,False,30.2,43.7,39.9,993.6,1.4,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,20.0,3.0,MEDIUM,12.0,True,1,2.0,True,,83.205,False,False,30.3,44.0,40.1,993.7,1.8,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,21.0,3.0,MEDIUM,13.0,True,1,2.0,True,,83.162,False,False,30.4,44.0,40.1,993.6,2.5,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,22.0,3.0,MEDIUM,14.0,True,1,2.0,True,,83.331,False,False,30.4,43.6,39.5,993.6,1.2,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,23.0,3.0,MEDIUM,15.0,True,1,2.0,True,,83.231,False,False,30.4,43.5,39.5,993.6,1.1,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,24.0,3.0,MEDIUM,16.0,True,1,2.0,True,,83.229,False,False,30.4,43.0,40.0,993.6,2.8,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,25.0,3.0,MEDIUM,17.0,True,1,2.0,True,,83.172,False,False,30.3,43.0,40.5,993.6,2.3,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,26.0,3.0,MEDIUM,18.0,True,1,2.0,True,,83.752,False,False,30.3,43.3,40.7,993.6,1.7,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,27.0,3.0,MEDIUM,19.0,True,1,2.0,True,,83.38,False,False,30.3,43.0,40.2,993.6,3.4,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,28.0,3.0,MEDIUM,20.0,True,1,2.0,True,,83.535,False,False,30.1,42.5,40.2,993.6,2.3,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,29.0,3.0,MEDIUM,21.0,True,1,2.0,True,,84.805,False,False,29.9,42.3,40.8,993.6,3.1,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,30.0,3.0,MEDIUM,22.0,True,1,2.0,True,,84.521,False,False,30.0,42.2,41.3,993.5,2.5,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,31.0,3.0,MEDIUM,23.0,True,1,3.0,False,,103.26,True,False,30.0,42.6,40.3,993.6,3.6,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,32.0,4.0,HARD,1.0,True,1,2.0,False,,87.993,False,True,30.2,42.2,41.1,993.6,2.6,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,33.0,4.0,HARD,2.0,True,1,2.0,True,,81.874,False,False,30.3,42.5,39.7,993.7,1.8,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,34.0,4.0,HARD,3.0,True,1,2.0,True,,81.799,False,False,30.2,42.5,40.4,993.6,2.3,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,35.0,4.0,HARD,4.0,True,1,2.0,True,,81.916,False,False,30.3,42.6,40.4,993.6,2.6,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,36.0,4.0,HARD,5.0,True,1,2.0,True,,82.393,False,False,30.0,41.7,40.8,993.5,2.3,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,37.0,4.0,HARD,6.0,True,1,2.0,True,,82.076,False,False,30.0,41.7,40.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,38.0,4.0,HARD,7.0,True,1,2.0,True,,82.208,False,False,30.0,41.9,41.2,993.6,1.8,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,39.0,4.0,HARD,8.0,True,1,2.0,True,,82.278,False,False,30.4,42.4,40.2,993.6,1.3,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,40.0,4.0,HARD,9.0,True,1,2.0,True,,82.448,False,False,30.5,42.4,40.1,993.6,1.6,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,41.0,4.0,HARD,10.0,True,1,2.0,True,,82.147,False,False,30.2,42.0,40.2,993.5,1.7,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,42.0,4.0,HARD,11.0,True,1,2.0,True,,81.915,False,False,30.1,41.9,40.6,993.6,2.3,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,43.0,4.0,HARD,12.0,True,124,2.0,False,,102.623,True,False,30.1,41.9,41.1,993.6,2.5,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,44.0,5.0,MEDIUM,1.0,True,4,2.0,False,,112.694,False,True,30.3,42.1,39.9,993.7,1.3,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,45.0,5.0,MEDIUM,2.0,True,45,2.0,False,,161.22,True,False,30.3,41.6,39.7,993.7,1.6,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,46.0,6.0,SOFT,3.0,False,1,3.0,False,,,False,True,29.7,39.8,41.3,993.6,3.2,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,47.0,6.0,SOFT,4.0,False,1,3.0,True,,84.991,False,False,29.8,40.0,41.2,993.7,2.4,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,48.0,6.0,SOFT,5.0,False,1,2.0,True,,79.752,False,False,29.9,39.9,41.3,993.7,2.6,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,49.0,6.0,SOFT,6.0,False,1,2.0,True,,81.001,False,False,30.0,39.9,40.9,993.7,2.4,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,50.0,6.0,SOFT,7.0,False,1,2.0,True,,80.578,False,False,29.9,39.9,40.7,993.7,1.6,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,51.0,6.0,SOFT,8.0,False,1,2.0,True,,80.596,False,False,30.0,39.7,40.5,993.7,1.2,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,52.0,6.0,SOFT,9.0,False,1,2.0,True,,81.213,False,False,29.9,39.7,40.8,993.7,1.2,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,53.0,6.0,SOFT,10.0,False,1,2.0,True,,79.432,False,False,30.2,39.7,40.5,993.7,0.8,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,54.0,6.0,SOFT,11.0,False,1,2.0,True,,80.941,False,False,30.0,39.5,40.5,993.7,1.5,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,55.0,6.0,SOFT,12.0,False,1,2.0,True,,80.757,False,False,29.9,39.5,40.9,993.6,1.4,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,56.0,6.0,SOFT,13.0,False,1,2.0,True,,80.25,False,False,30.0,39.2,40.6,993.6,2.2,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,57.0,6.0,SOFT,14.0,False,1,2.0,True,,80.054,False,False,29.8,39.2,41.4,993.6,1.1,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,58.0,6.0,SOFT,15.0,False,1,2.0,True,,79.561,False,False,29.9,38.9,41.3,993.6,1.8,False,2020,9,Tuscan Grand Prix
+BOT,Mercedes,59.0,6.0,SOFT,16.0,False,1,2.0,True,,82.214,False,False,29.9,39.4,41.2,993.7,2.2,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,1.0,1.0,MEDIUM,1.0,True,124,17.0,False,,158.359,False,False,30.1,45.5,38.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,2.0,1.0,MEDIUM,2.0,True,4,16.0,False,,117.221,False,False,30.3,45.6,39.3,993.5,2.4,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,3.0,1.0,MEDIUM,3.0,True,4,16.0,False,,137.211,False,False,30.2,45.1,39.3,993.5,3.2,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,4.0,1.0,MEDIUM,4.0,True,4,16.0,False,,134.294,False,False,30.1,45.3,39.5,993.6,2.7,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,5.0,1.0,MEDIUM,5.0,True,4,16.0,False,,134.068,False,False,30.3,45.3,39.1,993.6,2.3,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,6.0,1.0,MEDIUM,6.0,True,412,15.0,False,,130.396,False,False,30.4,45.2,38.1,993.6,2.3,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,7.0,1.0,MEDIUM,7.0,True,24,14.0,False,,139.256,True,False,30.3,45.1,38.8,993.5,2.6,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,8.0,2.0,HARD,1.0,True,451,14.0,False,,,True,True,30.4,45.5,38.2,993.5,2.4,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,9.0,3.0,SOFT,1.0,True,1,13.0,False,,175.082,False,True,30.1,43.9,39.6,993.5,4.4,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,10.0,3.0,SOFT,2.0,True,1,12.0,True,,91.999,False,False,30.1,44.1,40.4,993.6,3.3,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,11.0,3.0,SOFT,3.0,True,1,13.0,True,,86.648,False,False,30.1,43.6,41.0,993.6,3.8,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,12.0,3.0,SOFT,4.0,True,1,13.0,True,,85.495,False,False,30.1,43.6,40.2,993.7,2.4,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,13.0,3.0,SOFT,5.0,True,1,13.0,True,,85.447,False,False,30.3,43.9,39.6,993.7,2.2,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,14.0,3.0,SOFT,6.0,True,1,13.0,True,,85.559,False,False,30.0,43.8,40.4,993.6,2.3,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,15.0,3.0,SOFT,7.0,True,1,13.0,True,,85.56,False,False,30.1,43.4,40.4,993.6,1.9,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,16.0,3.0,SOFT,8.0,True,1,13.0,True,,85.537,False,False,30.1,43.5,40.8,993.6,1.6,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,17.0,3.0,SOFT,9.0,True,1,13.0,True,,85.864,False,False,30.4,44.3,40.0,993.5,2.8,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,18.0,3.0,SOFT,10.0,True,1,13.0,True,,86.083,False,False,30.2,43.3,40.2,993.7,2.6,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,19.0,3.0,SOFT,11.0,True,1,13.0,True,,85.681,False,False,30.2,43.7,39.9,993.6,1.4,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,20.0,3.0,SOFT,12.0,True,1,13.0,True,,85.733,False,False,30.4,44.0,40.1,993.6,2.5,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,21.0,3.0,SOFT,13.0,True,1,13.0,True,,85.627,False,False,30.4,43.7,40.0,993.6,3.2,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,22.0,3.0,SOFT,14.0,True,1,12.0,True,,85.676,False,False,30.4,43.6,39.5,993.6,1.2,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,23.0,3.0,SOFT,15.0,True,1,12.0,True,,85.93,False,False,30.5,43.6,39.8,993.6,2.1,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,24.0,3.0,SOFT,16.0,True,1,12.0,True,,85.613,False,False,30.4,43.0,40.0,993.6,2.8,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,25.0,3.0,SOFT,17.0,True,1,12.0,True,,86.012,False,False,30.3,43.3,40.7,993.6,1.7,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,26.0,3.0,SOFT,18.0,True,1,13.0,True,,87.007,False,False,30.4,43.3,39.8,993.6,2.6,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,27.0,3.0,SOFT,19.0,True,1,12.0,True,,86.063,False,False,30.1,42.5,40.2,993.6,2.3,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,28.0,3.0,SOFT,20.0,True,1,12.0,False,,104.416,True,False,30.0,42.8,40.3,993.4,3.8,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,29.0,4.0,HARD,2.0,False,1,12.0,False,,92.229,False,True,30.0,42.2,41.3,993.5,2.5,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,30.0,4.0,HARD,3.0,False,1,12.0,True,,84.662,False,False,30.0,42.6,40.3,993.6,3.6,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,31.0,4.0,HARD,4.0,False,1,12.0,True,,84.652,False,False,30.2,42.2,41.1,993.6,2.6,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,32.0,4.0,HARD,5.0,False,1,12.0,True,,84.532,False,False,30.2,42.5,40.6,993.5,2.0,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,33.0,4.0,HARD,6.0,False,1,12.0,True,,84.558,False,False,30.2,42.5,40.4,993.6,2.3,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,34.0,4.0,HARD,7.0,False,1,13.0,True,,86.389,False,False,30.3,42.6,40.4,993.6,2.6,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,35.0,4.0,HARD,8.0,False,1,13.0,True,,84.717,False,False,30.3,42.3,40.2,993.5,2.8,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,36.0,4.0,HARD,9.0,False,1,13.0,True,,84.678,False,False,30.0,41.7,40.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,37.0,4.0,HARD,10.0,False,1,13.0,True,,86.816,False,False,30.0,41.9,41.2,993.6,1.8,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,38.0,4.0,HARD,11.0,False,1,13.0,True,,84.483,False,False,30.4,42.4,40.2,993.6,1.3,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,39.0,4.0,HARD,12.0,False,1,13.0,True,,86.907,False,False,30.5,42.4,40.1,993.6,1.6,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,40.0,4.0,HARD,13.0,False,1,13.0,True,,84.951,False,False,30.2,42.0,40.2,993.5,1.7,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,41.0,4.0,HARD,14.0,False,1,13.0,True,,84.346,False,False,30.1,41.9,40.6,993.6,2.3,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,42.0,4.0,HARD,15.0,False,124,13.0,False,,107.445,True,False,30.1,41.9,41.1,993.6,2.5,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,43.0,5.0,SOFT,4.0,False,4,12.0,False,,111.092,False,True,30.3,42.1,39.9,993.7,1.3,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,44.0,5.0,SOFT,5.0,False,45,11.0,False,,,True,False,30.3,41.6,39.7,993.7,1.6,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,45.0,6.0,SOFT,4.0,False,51,9.0,False,,,False,True,29.8,40.7,41.8,993.7,2.3,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,46.0,6.0,SOFT,5.0,False,1,12.0,True,,186.819,False,False,29.7,39.8,41.3,993.6,3.2,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,47.0,6.0,SOFT,6.0,False,1,9.0,True,,88.49,False,False,29.8,40.0,41.2,993.7,2.4,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,48.0,6.0,SOFT,7.0,False,1,9.0,True,,82.879,False,False,29.9,39.9,41.3,993.7,2.6,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,49.0,6.0,SOFT,8.0,False,1,10.0,True,,83.268,False,False,30.0,39.9,40.9,993.7,2.4,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,50.0,6.0,SOFT,9.0,False,1,10.0,True,,83.431,False,False,29.9,39.9,40.7,993.7,1.6,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,51.0,6.0,SOFT,10.0,False,1,12.0,True,,84.177,False,False,30.0,39.7,40.5,993.7,1.2,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,52.0,6.0,SOFT,11.0,False,1,12.0,True,,84.264,False,False,29.9,39.7,40.8,993.7,1.2,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,53.0,6.0,SOFT,12.0,False,1,12.0,True,,83.511,False,False,30.2,39.8,40.0,993.6,1.9,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,54.0,6.0,SOFT,13.0,False,1,12.0,True,,83.339,False,False,30.0,39.5,40.5,993.7,1.5,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,55.0,6.0,SOFT,14.0,False,1,12.0,True,,83.148,False,False,29.9,39.5,40.9,993.6,1.4,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,56.0,6.0,SOFT,15.0,False,1,12.0,True,,82.708,False,False,29.9,39.5,40.7,993.6,2.1,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,57.0,6.0,SOFT,16.0,False,1,12.0,True,,82.676,False,False,29.8,39.2,41.4,993.6,1.1,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,58.0,6.0,SOFT,17.0,False,1,12.0,True,,82.755,False,False,29.9,39.4,41.2,993.7,2.2,False,2020,9,Tuscan Grand Prix
+GRO,Haas F1 Team,59.0,6.0,SOFT,18.0,False,1,12.0,True,,82.263,False,False,29.9,39.3,41.1,993.7,1.3,False,2020,9,Tuscan Grand Prix
+GIO,Alfa Romeo Racing,1.0,1.0,SOFT,1.0,True,124,14.0,False,,130.612,False,False,30.1,45.5,38.9,993.6,2.0,False,2020,9,Tuscan Grand Prix
+GIO,Alfa Romeo Racing,2.0,1.0,SOFT,2.0,True,4,14.0,False,,143.099,False,False,30.3,45.5,39.4,993.6,3.4,False,2020,9,Tuscan Grand Prix
+GIO,Alfa Romeo Racing,3.0,1.0,SOFT,3.0,True,4,14.0,False,,136.806,False,False,30.2,45.1,39.3,993.5,3.2,False,2020,9,Tuscan Grand Prix
+GIO,Alfa Romeo Racing,4.0,1.0,SOFT,4.0,True,4,14.0,False,,133.809,False,False,30.1,45.3,39.5,993.6,2.7,False,2020,9,Tuscan Grand Prix
+GIO,Alfa Romeo Racing,5.0,1.0,SOFT,5.0,True,4,14.0,False,,134.22,False,False,30.3,45.3,39.1,993.6,2.3,False,2020,9,Tuscan Grand Prix
+GIO,Alfa Romeo Racing,6.0,1.0,SOFT,6.0,True,412,,False,,,False,False,30.4,45.2,38.1,993.6,2.3,False,2020,9,Tuscan Grand Prix

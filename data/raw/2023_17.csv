@@ -1,0 +1,1007 @@
+Driver,Team,LapNumber,Stint,Compound,TyreLife,FreshTyre,TrackStatus,Position,IsAccurate,Deleted,LapTimeSec,PitInLap,PitOutLap,AirTemp,TrackTemp,Humidity,Pressure,WindSpeed,Rainfall,Year,Round,EventName
+VER,Red Bull Racing,1.0,1.0,MEDIUM,4.0,False,124,1.0,False,,108.811,False,False,31.5,37.2,73.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,2.0,1.0,MEDIUM,5.0,False,4,1.0,False,,145.603,False,False,31.5,37.4,73.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,3.0,1.0,MEDIUM,6.0,False,4,1.0,False,,145.963,False,False,31.5,37.3,74.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,4.0,1.0,MEDIUM,7.0,False,41,1.0,False,,153.159,False,False,31.5,37.3,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,5.0,1.0,MEDIUM,8.0,False,1,1.0,True,,90.273,False,False,31.5,37.3,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,6.0,1.0,MEDIUM,9.0,False,1,1.0,True,,89.409,False,False,31.5,37.3,75.0,1009.7,0.4,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,7.0,1.0,MEDIUM,10.0,False,1,1.0,True,,89.083,False,False,31.5,37.2,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,8.0,1.0,MEDIUM,11.0,False,1,1.0,True,,89.362,False,False,31.5,37.4,75.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,9.0,1.0,MEDIUM,12.0,False,1,1.0,True,,89.326,False,False,31.5,36.8,75.0,1010.0,0.8,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,10.0,1.0,MEDIUM,13.0,False,1,1.0,True,,89.457,False,False,31.5,36.8,75.0,1009.9,1.8,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,11.0,1.0,MEDIUM,14.0,False,1,1.0,True,,89.357,False,False,31.5,36.9,76.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,12.0,1.0,MEDIUM,15.0,False,1,1.0,True,,89.202,False,False,31.4,37.3,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,13.0,1.0,MEDIUM,16.0,False,1,1.0,True,,89.015,False,False,31.5,36.9,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,14.0,1.0,MEDIUM,17.0,False,1,1.0,True,,89.123,False,False,31.4,37.3,76.0,1009.7,1.7,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,15.0,1.0,MEDIUM,18.0,False,1,1.0,True,,88.712,False,False,31.5,36.8,76.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,16.0,1.0,MEDIUM,19.0,False,1,1.0,True,,87.875,False,False,31.4,36.7,77.0,1010.0,1.3,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,17.0,1.0,MEDIUM,20.0,False,1,1.0,False,,92.205,True,False,31.4,36.9,77.0,1010.0,1.2,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,18.0,2.0,MEDIUM,4.0,False,1,1.0,False,,111.774,False,True,31.4,36.4,76.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,19.0,2.0,MEDIUM,5.0,False,1,1.0,True,,89.076,False,False,31.3,36.8,76.0,1010.0,0.3,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,20.0,2.0,MEDIUM,6.0,False,1,1.0,True,,88.454,False,False,31.3,36.8,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,21.0,2.0,MEDIUM,7.0,False,1,1.0,True,,88.106,False,False,31.3,36.7,76.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,22.0,2.0,MEDIUM,8.0,False,1,1.0,True,,88.024,False,False,31.2,36.5,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,23.0,2.0,MEDIUM,9.0,False,1,1.0,True,,87.891,False,False,31.2,36.5,75.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,24.0,2.0,MEDIUM,10.0,False,1,1.0,True,,87.814,False,False,31.2,36.7,75.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,25.0,2.0,MEDIUM,11.0,False,1,1.0,True,,87.775,False,False,31.2,36.7,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,26.0,2.0,MEDIUM,12.0,False,1,1.0,True,,87.768,False,False,31.3,36.5,75.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,27.0,2.0,MEDIUM,13.0,False,1,1.0,True,,87.806,False,False,31.3,37.1,74.0,1009.7,1.0,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,28.0,2.0,MEDIUM,14.0,False,1,1.0,True,,87.742,False,False,31.3,36.8,74.0,1009.7,1.0,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,29.0,2.0,MEDIUM,15.0,False,1,1.0,True,,87.588,False,False,31.3,37.1,72.0,1009.7,1.2,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,30.0,2.0,MEDIUM,16.0,False,1,1.0,True,,87.515,False,False,31.3,36.9,72.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,31.0,2.0,MEDIUM,17.0,False,1,1.0,True,,86.966,False,False,31.4,37.2,71.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,32.0,2.0,MEDIUM,18.0,False,1,1.0,True,,86.665,False,False,31.4,37.2,71.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,33.0,2.0,MEDIUM,19.0,False,12,1.0,True,,86.622,False,False,31.4,36.5,73.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,34.0,2.0,MEDIUM,20.0,False,1,1.0,False,,90.996,True,False,31.3,36.6,73.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,35.0,3.0,HARD,1.0,True,1,1.0,False,,109.802,False,True,31.3,36.3,74.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,36.0,3.0,HARD,2.0,True,1,1.0,True,,86.255,False,False,31.3,36.3,74.0,1009.9,1.7,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,37.0,3.0,HARD,3.0,True,1,1.0,True,,86.081,False,False,31.2,36.1,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,38.0,3.0,HARD,4.0,True,1,1.0,True,,85.835,False,False,31.1,36.1,74.0,1009.7,1.5,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,39.0,3.0,HARD,5.0,True,1,1.0,True,,85.815,False,False,31.2,36.3,74.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,40.0,3.0,HARD,6.0,True,1,1.0,True,,85.693,False,False,31.3,36.2,74.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,41.0,3.0,HARD,7.0,True,12,1.0,True,,85.861,False,False,31.2,36.1,74.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,42.0,3.0,HARD,8.0,True,1,1.0,True,,85.827,False,False,31.2,36.1,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,43.0,3.0,HARD,9.0,True,1,1.0,True,,85.88,False,False,31.2,36.0,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,44.0,3.0,HARD,10.0,True,1,1.0,True,,85.475,False,False,31.1,35.6,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,45.0,3.0,HARD,11.0,True,1,1.0,True,,85.621,False,False,31.1,35.6,76.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,46.0,3.0,HARD,12.0,True,1,1.0,True,,85.989,False,False,31.1,35.5,76.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,47.0,3.0,HARD,13.0,True,1,1.0,True,,85.969,False,False,31.0,35.5,76.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,48.0,3.0,HARD,14.0,True,1,1.0,True,,86.216,False,False,31.0,36.5,75.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,49.0,3.0,HARD,15.0,True,1,1.0,True,,85.977,False,False,31.1,36.4,75.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,50.0,3.0,HARD,16.0,True,1,1.0,True,,86.015,False,False,31.1,36.4,75.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,51.0,3.0,HARD,17.0,True,1,1.0,False,,90.719,True,False,31.0,36.3,74.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,52.0,4.0,MEDIUM,1.0,True,1,1.0,False,,109.948,False,True,31.0,36.3,74.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,53.0,4.0,MEDIUM,2.0,True,1,1.0,True,,85.291,False,False,31.0,36.3,74.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,54.0,4.0,MEDIUM,3.0,True,1,1.0,True,,85.037,False,False,31.0,36.3,75.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,55.0,4.0,MEDIUM,4.0,True,1,1.0,True,,85.223,False,False,31.0,35.7,75.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,56.0,4.0,MEDIUM,5.0,True,1,1.0,True,,84.319,False,False,30.9,35.5,76.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+VER,Red Bull Racing,57.0,4.0,MEDIUM,6.0,True,1,1.0,True,,85.803,False,False,30.9,35.6,76.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+PIA,McLaren,1.0,1.0,MEDIUM,7.0,False,124,2.0,False,,111.659,False,False,31.5,37.2,73.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+PIA,McLaren,2.0,1.0,MEDIUM,8.0,False,4,2.0,False,,143.629,False,False,31.5,37.4,73.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+PIA,McLaren,3.0,1.0,MEDIUM,9.0,False,4,2.0,False,,145.896,False,False,31.5,37.3,74.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+PIA,McLaren,4.0,1.0,MEDIUM,10.0,False,41,2.0,False,,153.406,False,False,31.5,37.3,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+PIA,McLaren,5.0,1.0,MEDIUM,11.0,False,1,2.0,True,,90.471,False,False,31.5,37.3,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+PIA,McLaren,6.0,1.0,MEDIUM,12.0,False,1,2.0,True,,89.328,False,False,31.5,37.3,75.0,1009.7,0.4,False,2023,17,Qatar Grand Prix
+PIA,McLaren,7.0,1.0,MEDIUM,13.0,False,1,2.0,True,,89.556,False,False,31.5,37.2,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+PIA,McLaren,8.0,1.0,MEDIUM,14.0,False,1,2.0,True,,89.847,False,False,31.5,37.4,75.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+PIA,McLaren,9.0,1.0,MEDIUM,15.0,False,1,2.0,True,,89.55,False,False,31.5,36.8,75.0,1010.0,0.8,False,2023,17,Qatar Grand Prix
+PIA,McLaren,10.0,1.0,MEDIUM,16.0,False,1,2.0,True,,89.522,False,False,31.5,36.8,75.0,1009.9,1.8,False,2023,17,Qatar Grand Prix
+PIA,McLaren,11.0,1.0,MEDIUM,17.0,False,1,2.0,True,,89.883,False,False,31.5,36.9,76.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+PIA,McLaren,12.0,1.0,MEDIUM,18.0,False,1,2.0,False,,93.032,True,False,31.4,37.3,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+PIA,McLaren,13.0,2.0,MEDIUM,8.0,False,1,13.0,False,,114.427,False,True,31.5,36.9,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+PIA,McLaren,14.0,2.0,MEDIUM,9.0,False,1,9.0,True,,90.272,False,False,31.5,37.0,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+PIA,McLaren,15.0,2.0,MEDIUM,10.0,False,1,7.0,True,,88.677,False,False,31.5,36.8,76.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+PIA,McLaren,16.0,2.0,MEDIUM,11.0,False,1,7.0,True,,89.1,False,False,31.4,36.7,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+PIA,McLaren,17.0,2.0,MEDIUM,12.0,False,1,6.0,True,,89.008,False,False,31.4,36.9,77.0,1010.0,1.2,False,2023,17,Qatar Grand Prix
+PIA,McLaren,18.0,2.0,MEDIUM,13.0,False,1,3.0,True,,88.622,False,False,31.4,36.4,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+PIA,McLaren,19.0,2.0,MEDIUM,14.0,False,1,2.0,True,,88.588,False,False,31.3,36.8,76.0,1010.0,0.3,False,2023,17,Qatar Grand Prix
+PIA,McLaren,20.0,2.0,MEDIUM,15.0,False,1,2.0,True,,88.206,False,False,31.3,36.8,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+PIA,McLaren,21.0,2.0,MEDIUM,16.0,False,1,2.0,True,,88.208,False,False,31.3,36.7,76.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+PIA,McLaren,22.0,2.0,MEDIUM,17.0,False,1,2.0,True,,88.29,False,False,31.2,36.5,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+PIA,McLaren,23.0,2.0,MEDIUM,18.0,False,1,2.0,True,,88.184,False,False,31.2,36.5,75.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+PIA,McLaren,24.0,2.0,MEDIUM,19.0,False,1,2.0,True,,87.926,False,False,31.2,36.7,75.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+PIA,McLaren,25.0,2.0,MEDIUM,20.0,False,1,2.0,False,,92.039,True,False,31.2,36.7,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+PIA,McLaren,26.0,3.0,MEDIUM,1.0,True,1,8.0,False,,111.305,False,True,31.2,36.5,75.0,1009.9,1.5,False,2023,17,Qatar Grand Prix
+PIA,McLaren,27.0,3.0,MEDIUM,2.0,True,1,6.0,True,,87.359,False,False,31.3,36.8,74.0,1009.7,1.0,False,2023,17,Qatar Grand Prix
+PIA,McLaren,28.0,3.0,MEDIUM,3.0,True,1,5.0,True,,88.135,False,False,31.3,36.8,73.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+PIA,McLaren,29.0,3.0,MEDIUM,4.0,True,1,4.0,True,,87.044,False,False,31.3,37.1,72.0,1009.7,1.2,False,2023,17,Qatar Grand Prix
+PIA,McLaren,30.0,3.0,MEDIUM,5.0,True,1,4.0,True,,87.043,False,False,31.3,36.9,71.0,1009.7,1.2,False,2023,17,Qatar Grand Prix
+PIA,McLaren,31.0,3.0,MEDIUM,6.0,True,1,3.0,True,,86.793,False,False,31.4,37.2,71.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+PIA,McLaren,32.0,3.0,MEDIUM,7.0,True,1,3.0,True,,86.308,False,False,31.4,37.2,72.0,1009.7,0.5,False,2023,17,Qatar Grand Prix
+PIA,McLaren,33.0,3.0,MEDIUM,8.0,True,12,2.0,True,,86.283,False,False,31.4,36.5,73.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+PIA,McLaren,34.0,3.0,MEDIUM,9.0,True,1,2.0,True,,86.245,False,False,31.4,36.6,73.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+PIA,McLaren,35.0,3.0,MEDIUM,10.0,True,1,2.0,True,,86.303,False,False,31.3,36.3,74.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+PIA,McLaren,36.0,3.0,MEDIUM,11.0,True,1,2.0,True,,86.549,False,False,31.3,36.3,74.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+PIA,McLaren,37.0,3.0,MEDIUM,12.0,True,1,2.0,True,,86.461,False,False,31.2,36.1,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+PIA,McLaren,38.0,3.0,MEDIUM,13.0,True,1,2.0,True,,86.42,False,False,31.1,36.1,74.0,1009.7,1.5,False,2023,17,Qatar Grand Prix
+PIA,McLaren,39.0,3.0,MEDIUM,14.0,True,1,2.0,True,,86.312,False,False,31.2,36.3,74.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+PIA,McLaren,40.0,3.0,MEDIUM,15.0,True,1,2.0,True,,86.234,False,False,31.3,36.2,74.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+PIA,McLaren,41.0,3.0,MEDIUM,16.0,True,12,2.0,True,,86.959,False,False,31.2,36.1,74.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+PIA,McLaren,42.0,3.0,MEDIUM,17.0,True,1,2.0,True,,86.876,False,False,31.2,36.1,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+PIA,McLaren,43.0,3.0,MEDIUM,18.0,True,1,3.0,False,,90.329,True,False,31.2,35.6,75.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+PIA,McLaren,44.0,4.0,HARD,1.0,True,1,4.0,False,,108.973,False,True,31.1,35.6,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+PIA,McLaren,45.0,4.0,HARD,2.0,True,1,3.0,True,,85.353,False,False,31.1,35.8,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+PIA,McLaren,46.0,4.0,HARD,3.0,True,1,3.0,True,,85.334,False,False,31.1,35.5,76.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+PIA,McLaren,47.0,4.0,HARD,4.0,True,1,3.0,True,,85.236,False,False,31.1,36.1,75.0,1009.7,0.5,False,2023,17,Qatar Grand Prix
+PIA,McLaren,48.0,4.0,HARD,5.0,True,1,3.0,True,,84.921,False,False,31.0,36.5,75.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+PIA,McLaren,49.0,4.0,HARD,6.0,True,1,3.0,True,,85.098,False,False,31.1,36.4,75.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+PIA,McLaren,50.0,4.0,HARD,7.0,True,1,3.0,True,,85.34,False,False,31.0,35.9,74.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+PIA,McLaren,51.0,4.0,HARD,8.0,True,1,2.0,True,,85.326,False,False,31.0,36.3,74.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+PIA,McLaren,52.0,4.0,HARD,9.0,True,1,2.0,True,,85.508,False,False,31.0,36.4,73.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+PIA,McLaren,53.0,4.0,HARD,10.0,True,1,2.0,True,,85.238,False,False,31.0,36.3,74.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+PIA,McLaren,54.0,4.0,HARD,11.0,True,1,2.0,True,,85.217,False,False,31.0,36.3,75.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+PIA,McLaren,55.0,4.0,HARD,12.0,True,1,2.0,True,,85.367,False,False,31.0,35.7,75.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+PIA,McLaren,56.0,4.0,HARD,13.0,True,1,2.0,True,,85.535,False,False,30.9,35.5,76.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+PIA,McLaren,57.0,4.0,HARD,14.0,True,1,2.0,True,,85.271,False,False,30.9,35.6,76.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+NOR,McLaren,1.0,1.0,MEDIUM,8.0,False,124,6.0,False,,118.297,False,False,31.5,37.2,73.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+NOR,McLaren,2.0,1.0,MEDIUM,9.0,False,4,6.0,False,,141.989,False,False,31.5,37.4,73.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+NOR,McLaren,3.0,1.0,MEDIUM,10.0,False,4,6.0,False,,146.755,False,False,31.5,37.3,74.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+NOR,McLaren,4.0,1.0,MEDIUM,11.0,False,41,6.0,False,,149.326,False,False,31.5,37.3,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+NOR,McLaren,5.0,1.0,MEDIUM,12.0,False,1,6.0,True,,92.229,False,False,31.5,37.3,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+NOR,McLaren,6.0,1.0,MEDIUM,13.0,False,1,6.0,True,,91.099,False,False,31.5,36.8,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+NOR,McLaren,7.0,1.0,MEDIUM,14.0,False,1,6.0,True,,90.384,False,False,31.5,37.2,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+NOR,McLaren,8.0,1.0,MEDIUM,15.0,False,1,6.0,True,,90.262,False,False,31.4,37.2,74.0,1010.0,0.6,False,2023,17,Qatar Grand Prix
+NOR,McLaren,9.0,1.0,MEDIUM,16.0,False,1,6.0,True,,90.04,False,False,31.5,36.8,75.0,1010.0,0.8,False,2023,17,Qatar Grand Prix
+NOR,McLaren,10.0,1.0,MEDIUM,17.0,False,1,5.0,True,,90.11,False,False,31.4,36.7,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+NOR,McLaren,11.0,1.0,MEDIUM,18.0,False,1,5.0,True,,89.396,False,False,31.5,36.9,76.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+NOR,McLaren,12.0,1.0,MEDIUM,19.0,False,1,3.0,True,,89.195,False,False,31.4,36.9,76.0,1010.0,1.2,False,2023,17,Qatar Grand Prix
+NOR,McLaren,13.0,1.0,MEDIUM,20.0,False,1,2.0,False,,92.79,True,False,31.5,36.9,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+NOR,McLaren,14.0,2.0,MEDIUM,7.0,False,1,13.0,False,,112.778,False,True,31.5,37.0,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+NOR,McLaren,15.0,2.0,MEDIUM,8.0,False,1,12.0,True,,89.171,False,False,31.5,36.8,76.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+NOR,McLaren,16.0,2.0,MEDIUM,9.0,False,1,11.0,True,,89.847,False,False,31.4,36.7,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+NOR,McLaren,17.0,2.0,MEDIUM,10.0,False,1,10.0,True,,88.917,False,False,31.4,36.9,77.0,1010.0,1.2,False,2023,17,Qatar Grand Prix
+NOR,McLaren,18.0,2.0,MEDIUM,11.0,False,1,9.0,True,,90.016,False,False,31.4,36.4,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+NOR,McLaren,19.0,2.0,MEDIUM,12.0,False,1,6.0,True,,89.019,False,False,31.3,36.8,76.0,1010.0,0.3,False,2023,17,Qatar Grand Prix
+NOR,McLaren,20.0,2.0,MEDIUM,13.0,False,1,6.0,True,,89.189,False,False,31.3,36.8,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+NOR,McLaren,21.0,2.0,MEDIUM,14.0,False,1,4.0,True,,89.169,False,False,31.3,36.7,76.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+NOR,McLaren,22.0,2.0,MEDIUM,15.0,False,1,4.0,True,,87.741,False,False,31.2,36.5,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+NOR,McLaren,23.0,2.0,MEDIUM,16.0,False,1,4.0,True,,88.034,False,False,31.2,36.5,75.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+NOR,McLaren,24.0,2.0,MEDIUM,17.0,False,1,4.0,True,,87.85,False,False,31.2,36.7,75.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+NOR,McLaren,25.0,2.0,MEDIUM,18.0,False,1,4.0,True,,87.835,False,False,31.2,36.7,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+NOR,McLaren,26.0,2.0,MEDIUM,19.0,False,1,2.0,True,,87.823,False,False,31.2,36.5,75.0,1009.9,1.5,False,2023,17,Qatar Grand Prix
+NOR,McLaren,27.0,2.0,MEDIUM,20.0,False,1,2.0,False,,91.183,True,False,31.3,37.1,74.0,1009.7,1.0,False,2023,17,Qatar Grand Prix
+NOR,McLaren,28.0,3.0,MEDIUM,1.0,True,1,7.0,False,,110.045,False,True,31.3,36.8,73.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+NOR,McLaren,29.0,3.0,MEDIUM,2.0,True,1,7.0,True,,87.074,False,False,31.3,36.9,72.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+NOR,McLaren,30.0,3.0,MEDIUM,3.0,True,1,6.0,True,,86.216,False,False,31.3,36.9,71.0,1009.7,1.2,False,2023,17,Qatar Grand Prix
+NOR,McLaren,31.0,3.0,MEDIUM,4.0,True,1,5.0,True,,86.552,False,False,31.4,37.2,71.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+NOR,McLaren,32.0,3.0,MEDIUM,5.0,True,1,4.0,True,,85.948,False,False,31.4,37.2,72.0,1009.7,0.5,False,2023,17,Qatar Grand Prix
+NOR,McLaren,33.0,3.0,MEDIUM,6.0,True,12,3.0,True,,86.086,False,False,31.4,36.5,73.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+NOR,McLaren,34.0,3.0,MEDIUM,7.0,True,1,3.0,True,,86.169,False,False,31.4,36.6,73.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+NOR,McLaren,35.0,3.0,MEDIUM,8.0,True,1,3.0,True,,86.107,False,False,31.3,36.3,74.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+NOR,McLaren,36.0,3.0,MEDIUM,9.0,True,1,3.0,True,,86.272,False,False,31.3,36.3,74.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+NOR,McLaren,37.0,3.0,MEDIUM,10.0,True,1,3.0,True,,86.238,False,False,31.2,36.1,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+NOR,McLaren,38.0,3.0,MEDIUM,11.0,True,1,3.0,True,,86.036,False,False,31.1,36.1,74.0,1009.7,1.5,False,2023,17,Qatar Grand Prix
+NOR,McLaren,39.0,3.0,MEDIUM,12.0,True,1,3.0,True,,86.202,False,False,31.2,36.3,74.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+NOR,McLaren,40.0,3.0,MEDIUM,13.0,True,1,3.0,True,,86.022,False,False,31.3,36.2,74.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+NOR,McLaren,41.0,3.0,MEDIUM,14.0,True,12,3.0,True,,86.721,False,False,31.2,36.1,74.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+NOR,McLaren,42.0,3.0,MEDIUM,15.0,True,1,3.0,True,,86.924,False,False,31.2,36.1,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+NOR,McLaren,43.0,3.0,MEDIUM,16.0,True,1,2.0,True,,85.685,False,False,31.2,35.6,75.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+NOR,McLaren,44.0,3.0,MEDIUM,17.0,True,1,2.0,False,,89.974,True,False,31.1,35.6,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+NOR,McLaren,45.0,4.0,HARD,1.0,True,1,4.0,False,,108.429,False,True,31.1,35.8,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+NOR,McLaren,46.0,4.0,HARD,2.0,True,1,4.0,True,,84.881,False,False,31.1,35.5,76.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+NOR,McLaren,47.0,4.0,HARD,3.0,True,1,4.0,True,,84.842,False,False,31.1,36.1,75.0,1009.7,0.5,False,2023,17,Qatar Grand Prix
+NOR,McLaren,48.0,4.0,HARD,4.0,True,1,4.0,True,,85.062,False,False,31.0,36.5,75.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+NOR,McLaren,49.0,4.0,HARD,5.0,True,1,4.0,True,,85.146,False,False,31.1,36.4,75.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+NOR,McLaren,50.0,4.0,HARD,6.0,True,1,4.0,True,,85.384,False,False,31.0,35.9,74.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+NOR,McLaren,51.0,4.0,HARD,7.0,True,1,3.0,True,,85.139,False,False,31.0,36.3,74.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+NOR,McLaren,52.0,4.0,HARD,8.0,True,1,3.0,True,,85.28,False,False,31.0,36.4,73.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+NOR,McLaren,53.0,4.0,HARD,9.0,True,1,3.0,True,,85.286,False,False,31.0,36.3,74.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+NOR,McLaren,54.0,4.0,HARD,10.0,True,1,3.0,True,,85.217,False,False,31.0,36.3,75.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+NOR,McLaren,55.0,4.0,HARD,11.0,True,1,3.0,True,,85.21,False,False,31.0,35.7,75.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+NOR,McLaren,56.0,4.0,HARD,12.0,True,1,3.0,True,,85.248,False,False,30.9,35.5,76.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+NOR,McLaren,57.0,4.0,HARD,13.0,True,1,3.0,True,,85.298,False,False,30.9,35.6,76.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,1.0,1.0,MEDIUM,8.0,False,124,18.0,False,,136.894,True,False,31.5,37.2,73.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,2.0,2.0,MEDIUM,8.0,False,4,18.0,False,,144.817,False,True,31.5,37.4,73.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,3.0,2.0,MEDIUM,9.0,False,4,18.0,False,,137.163,False,False,31.5,37.3,74.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,4.0,2.0,MEDIUM,10.0,False,41,14.0,False,,140.576,False,False,31.5,37.3,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,5.0,2.0,MEDIUM,11.0,False,1,14.0,True,,93.658,False,False,31.5,37.3,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,6.0,2.0,MEDIUM,12.0,False,1,13.0,True,,91.899,False,False,31.5,36.8,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,7.0,2.0,MEDIUM,13.0,False,1,13.0,True,,91.415,False,False,31.5,37.2,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,8.0,2.0,MEDIUM,14.0,False,1,12.0,True,,90.052,False,False,31.4,37.2,74.0,1010.0,0.6,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,9.0,2.0,MEDIUM,15.0,False,1,10.0,True,,90.105,False,False,31.5,36.8,75.0,1010.0,0.8,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,10.0,2.0,MEDIUM,16.0,False,1,10.0,True,,90.09,False,False,31.4,36.7,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,11.0,2.0,MEDIUM,17.0,False,1,9.0,True,,90.554,False,False,31.5,36.9,76.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,12.0,2.0,MEDIUM,18.0,False,1,6.0,True,,89.592,False,False,31.4,36.9,76.0,1010.0,1.2,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,13.0,2.0,MEDIUM,19.0,False,1,3.0,True,,88.742,False,False,31.5,36.9,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,14.0,2.0,MEDIUM,20.0,False,1,2.0,False,,92.247,True,False,31.5,37.0,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,15.0,3.0,MEDIUM,1.0,True,1,15.0,False,,112.143,False,True,31.5,36.8,76.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,16.0,3.0,MEDIUM,2.0,True,1,15.0,True,,88.65,False,False,31.4,36.7,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,17.0,3.0,MEDIUM,3.0,True,1,15.0,True,,88.961,False,False,31.4,36.4,76.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,18.0,3.0,MEDIUM,4.0,True,1,14.0,True,,90.63,False,False,31.4,36.4,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,19.0,3.0,MEDIUM,5.0,True,1,10.0,True,,88.84,False,False,31.3,36.8,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,20.0,3.0,MEDIUM,6.0,True,1,10.0,True,,88.619,False,False,31.3,36.8,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,21.0,3.0,MEDIUM,7.0,True,1,9.0,True,,89.771,False,False,31.3,36.7,76.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,22.0,3.0,MEDIUM,8.0,True,1,8.0,True,,88.728,False,False,31.2,36.5,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,23.0,3.0,MEDIUM,9.0,True,1,7.0,True,,88.234,False,False,31.2,36.5,75.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,24.0,3.0,MEDIUM,10.0,True,1,7.0,True,,88.419,False,False,31.2,36.7,75.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,25.0,3.0,MEDIUM,11.0,True,1,5.0,True,,88.661,False,False,31.2,36.7,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,26.0,3.0,MEDIUM,12.0,True,1,4.0,True,,87.114,False,False,31.2,36.5,75.0,1009.9,1.5,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,27.0,3.0,MEDIUM,13.0,True,1,3.0,True,,87.412,False,False,31.3,37.1,74.0,1009.7,1.0,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,28.0,3.0,MEDIUM,14.0,True,1,2.0,True,,87.33,False,False,31.3,36.8,73.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,29.0,3.0,MEDIUM,15.0,True,1,2.0,True,,87.214,False,False,31.3,37.1,72.0,1009.7,1.2,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,30.0,3.0,MEDIUM,16.0,True,1,2.0,True,,87.228,False,False,31.3,36.9,71.0,1009.7,1.2,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,31.0,3.0,MEDIUM,17.0,True,1,2.0,True,,86.891,False,False,31.4,37.2,71.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,32.0,3.0,MEDIUM,18.0,True,1,2.0,False,,90.771,True,False,31.4,37.2,72.0,1009.7,0.5,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,33.0,4.0,HARD,1.0,True,12,5.0,False,,110.101,False,True,31.4,36.5,73.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,34.0,4.0,HARD,2.0,True,1,5.0,True,,86.311,False,False,31.4,36.6,73.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,35.0,4.0,HARD,3.0,True,1,4.0,True,,85.77,False,False,31.3,36.3,74.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,36.0,4.0,HARD,4.0,True,1,4.0,True,,86.603,False,False,31.3,36.3,74.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,37.0,4.0,HARD,5.0,True,1,4.0,True,,86.336,False,False,31.2,36.1,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,38.0,4.0,HARD,6.0,True,1,4.0,True,,86.073,False,False,31.2,36.2,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,39.0,4.0,HARD,7.0,True,1,4.0,True,,86.271,False,False,31.2,36.3,74.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,40.0,4.0,HARD,8.0,True,1,4.0,True,,86.163,False,False,31.2,36.1,74.0,1009.9,1.1,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,41.0,4.0,HARD,9.0,True,12,4.0,True,,86.636,False,False,31.2,36.1,74.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,42.0,4.0,HARD,10.0,True,1,4.0,True,,86.066,False,False,31.2,36.1,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,43.0,4.0,HARD,11.0,True,1,4.0,True,,85.89,False,False,31.2,35.6,75.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,44.0,4.0,HARD,12.0,True,1,3.0,True,,86.008,False,False,31.1,35.6,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,45.0,4.0,HARD,13.0,True,1,2.0,True,,86.053,False,False,31.1,35.8,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,46.0,4.0,HARD,14.0,True,1,2.0,True,,86.901,False,False,31.1,35.5,76.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,47.0,4.0,HARD,15.0,True,1,2.0,True,,85.796,False,False,31.1,36.1,75.0,1009.7,0.5,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,48.0,4.0,HARD,16.0,True,1,2.0,True,,86.121,False,False,31.0,36.5,75.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,49.0,4.0,HARD,17.0,True,1,2.0,True,,85.83,False,False,31.1,36.4,75.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,50.0,4.0,HARD,18.0,True,1,2.0,False,,89.945,True,False,31.0,35.9,74.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,51.0,5.0,SOFT,4.0,False,1,4.0,False,,108.717,False,True,31.0,36.3,74.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,52.0,5.0,SOFT,5.0,False,1,4.0,True,,86.751,False,False,31.0,36.4,73.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,53.0,5.0,SOFT,6.0,False,1,4.0,True,,86.476,False,False,31.0,36.3,74.0,1009.9,1.1,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,54.0,5.0,SOFT,7.0,False,1,4.0,True,,89.939,False,False,31.0,36.3,75.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,55.0,5.0,SOFT,8.0,False,1,4.0,True,,87.05,False,False,30.9,35.4,74.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,56.0,5.0,SOFT,9.0,False,1,4.0,True,,86.256,False,False,30.9,35.5,76.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+RUS,Mercedes,57.0,5.0,SOFT,10.0,False,1,4.0,True,,85.804,False,False,30.9,35.6,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,1.0,1.0,MEDIUM,9.0,False,124,4.0,False,,115.203,False,False,31.5,37.2,73.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,2.0,1.0,MEDIUM,10.0,False,4,4.0,False,,142.066,False,False,31.5,37.4,73.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,3.0,1.0,MEDIUM,11.0,False,4,4.0,False,,147.138,False,False,31.5,37.3,74.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,4.0,1.0,MEDIUM,12.0,False,41,4.0,False,,151.175,False,False,31.5,37.3,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,5.0,1.0,MEDIUM,13.0,False,1,4.0,True,,91.447,False,False,31.5,37.3,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,6.0,1.0,MEDIUM,14.0,False,1,4.0,True,,89.949,False,False,31.5,37.3,75.0,1009.7,0.4,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,7.0,1.0,MEDIUM,15.0,False,1,4.0,True,,90.125,False,False,31.5,37.2,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,8.0,1.0,MEDIUM,16.0,False,1,4.0,True,,90.037,False,False,31.4,37.2,74.0,1010.0,0.6,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,9.0,1.0,MEDIUM,17.0,False,1,4.0,True,,89.942,False,False,31.5,36.8,75.0,1010.0,0.8,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,10.0,1.0,MEDIUM,18.0,False,1,4.0,True,,89.927,False,False,31.5,36.8,75.0,1009.9,1.8,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,11.0,1.0,MEDIUM,19.0,False,1,3.0,True,,89.602,False,False,31.5,36.9,76.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,12.0,1.0,MEDIUM,20.0,False,1,4.0,False,,93.651,True,False,31.4,37.3,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,13.0,2.0,MEDIUM,8.0,False,1,15.0,False,,113.166,False,True,31.5,36.9,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,14.0,2.0,MEDIUM,9.0,False,1,12.0,True,,89.362,False,False,31.5,37.0,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,15.0,2.0,MEDIUM,10.0,False,1,11.0,True,,90.586,False,False,31.5,36.8,76.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,16.0,2.0,MEDIUM,11.0,False,1,10.0,True,,90.016,False,False,31.4,36.7,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,17.0,2.0,MEDIUM,12.0,False,1,9.0,True,,88.778,False,False,31.4,36.9,77.0,1010.0,1.2,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,18.0,2.0,MEDIUM,13.0,False,1,8.0,True,,89.989,False,False,31.4,36.4,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,19.0,2.0,MEDIUM,14.0,False,1,7.0,True,,90.514,False,False,31.3,36.8,76.0,1010.0,0.3,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,20.0,2.0,MEDIUM,15.0,False,1,7.0,True,,89.665,False,False,31.3,36.8,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,21.0,2.0,MEDIUM,16.0,False,1,5.0,True,,89.754,False,False,31.3,36.7,76.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,22.0,2.0,MEDIUM,17.0,False,1,5.0,True,,88.63,False,False,31.2,36.5,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,23.0,2.0,MEDIUM,18.0,False,1,5.0,True,,88.649,False,False,31.2,36.5,75.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,24.0,2.0,MEDIUM,19.0,False,1,5.0,True,,88.55,False,False,31.2,36.7,75.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,25.0,2.0,MEDIUM,20.0,False,1,7.0,False,,93.572,True,False,31.2,36.7,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,26.0,3.0,HARD,1.0,True,1,14.0,False,,111.817,False,True,31.2,36.5,75.0,1009.9,1.5,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,27.0,3.0,HARD,2.0,True,1,12.0,True,,88.149,False,False,31.3,36.8,74.0,1009.7,1.0,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,28.0,3.0,HARD,3.0,True,1,11.0,True,,87.704,False,False,31.3,36.8,73.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,29.0,3.0,HARD,4.0,True,1,11.0,True,,87.484,False,False,31.3,36.9,72.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,30.0,3.0,HARD,5.0,True,1,11.0,True,,87.649,False,False,31.3,36.9,71.0,1009.7,1.2,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,31.0,3.0,HARD,6.0,True,1,10.0,True,,86.938,False,False,31.4,37.2,71.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,32.0,3.0,HARD,7.0,True,1,8.0,True,,87.349,False,False,31.4,37.2,72.0,1009.7,0.5,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,33.0,3.0,HARD,8.0,True,12,6.0,True,,87.37,False,False,31.3,36.6,73.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,34.0,3.0,HARD,9.0,True,1,6.0,True,,87.122,False,False,31.4,36.6,73.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,35.0,3.0,HARD,10.0,True,1,5.0,True,,87.199,False,False,31.3,36.3,74.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,36.0,3.0,HARD,11.0,True,1,5.0,True,,87.005,False,False,31.3,36.3,74.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,37.0,3.0,HARD,12.0,True,1,5.0,True,,87.213,False,False,31.2,36.1,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,38.0,3.0,HARD,13.0,True,1,5.0,True,,86.831,False,False,31.2,36.2,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,39.0,3.0,HARD,14.0,True,1,5.0,True,,86.627,False,False,31.2,36.3,74.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,40.0,3.0,HARD,15.0,True,1,5.0,True,,86.513,False,False,31.2,36.1,74.0,1009.9,1.1,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,41.0,3.0,HARD,16.0,True,12,5.0,True,,86.522,False,False,31.2,36.1,74.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,42.0,3.0,HARD,17.0,True,1,5.0,True,,86.547,False,False,31.2,36.0,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,43.0,3.0,HARD,18.0,True,1,5.0,False,,90.705,True,False,31.2,35.6,75.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,44.0,4.0,MEDIUM,1.0,True,1,7.0,False,,109.019,False,True,31.1,35.6,76.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,45.0,4.0,MEDIUM,2.0,True,1,5.0,True,,85.956,False,False,31.1,35.8,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,46.0,4.0,MEDIUM,3.0,True,1,5.0,True,,86.003,False,False,31.0,35.5,76.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,47.0,4.0,MEDIUM,4.0,True,1,5.0,True,,85.97,False,False,31.1,36.1,75.0,1009.7,0.5,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,48.0,4.0,MEDIUM,5.0,True,1,5.0,True,,86.005,False,False,31.1,36.4,75.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,49.0,4.0,MEDIUM,6.0,True,1,5.0,True,,86.148,False,False,31.1,36.4,75.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,50.0,4.0,MEDIUM,7.0,True,1,5.0,True,,85.944,False,False,31.0,35.9,74.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,51.0,4.0,MEDIUM,8.0,True,1,5.0,True,,86.115,False,False,31.0,36.3,74.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,52.0,4.0,MEDIUM,9.0,True,1,5.0,True,,86.465,False,False,31.0,36.4,73.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,53.0,4.0,MEDIUM,10.0,True,1,5.0,True,,86.668,False,False,31.0,36.3,74.0,1009.9,1.1,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,54.0,4.0,MEDIUM,11.0,True,1,5.0,True,,86.721,False,False,31.0,36.3,75.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,55.0,4.0,MEDIUM,12.0,True,1,5.0,True,,85.813,False,False,30.9,35.4,74.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,56.0,4.0,MEDIUM,13.0,True,1,5.0,True,,88.088,False,False,30.9,35.5,76.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+LEC,Ferrari,57.0,4.0,MEDIUM,14.0,True,1,5.0,True,,84.992,False,False,30.9,35.6,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,1.0,1.0,MEDIUM,6.0,False,124,3.0,False,,113.076,False,False,31.5,37.2,73.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,2.0,1.0,MEDIUM,7.0,False,4,3.0,False,,143.156,False,False,31.5,37.4,73.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,3.0,1.0,MEDIUM,8.0,False,4,3.0,False,,146.267,False,False,31.5,37.3,74.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,4.0,1.0,MEDIUM,9.0,False,41,3.0,False,,152.593,False,False,31.5,37.3,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,5.0,1.0,MEDIUM,10.0,False,1,3.0,True,,90.881,False,False,31.5,37.3,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,6.0,1.0,MEDIUM,11.0,False,1,3.0,True,,89.585,False,False,31.5,37.3,75.0,1009.7,0.4,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,7.0,1.0,MEDIUM,12.0,False,1,3.0,True,,90.54,False,False,31.5,37.2,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,8.0,1.0,MEDIUM,13.0,False,1,3.0,True,,90.053,False,False,31.5,37.4,75.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,9.0,1.0,MEDIUM,14.0,False,1,3.0,True,,89.604,False,False,31.5,36.8,75.0,1010.0,0.8,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,10.0,1.0,MEDIUM,15.0,False,1,3.0,True,,89.955,False,False,31.5,36.8,75.0,1009.9,1.8,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,11.0,1.0,MEDIUM,16.0,False,1,4.0,False,,94.065,True,False,31.5,36.9,76.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,12.0,2.0,MEDIUM,6.0,False,1,15.0,False,,112.578,False,True,31.4,36.9,76.0,1010.0,1.2,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,13.0,2.0,MEDIUM,7.0,False,1,14.0,True,,90.137,False,False,31.5,36.9,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,14.0,2.0,MEDIUM,8.0,False,1,11.0,True,,89.357,False,False,31.5,37.0,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,15.0,2.0,MEDIUM,9.0,False,1,9.0,True,,89.892,False,False,31.5,36.8,76.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,16.0,2.0,MEDIUM,10.0,False,1,8.0,True,,88.915,False,False,31.4,36.7,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,17.0,2.0,MEDIUM,11.0,False,1,8.0,True,,88.923,False,False,31.4,36.9,77.0,1010.0,1.2,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,18.0,2.0,MEDIUM,12.0,False,1,7.0,True,,89.997,False,False,31.4,36.4,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,19.0,2.0,MEDIUM,13.0,False,1,4.0,True,,89.212,False,False,31.3,36.8,76.0,1010.0,0.3,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,20.0,2.0,MEDIUM,14.0,False,1,3.0,True,,88.408,False,False,31.3,36.8,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,21.0,2.0,MEDIUM,15.0,False,1,3.0,True,,88.568,False,False,31.3,36.7,76.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,22.0,2.0,MEDIUM,16.0,False,1,3.0,True,,88.473,False,False,31.2,36.5,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,23.0,2.0,MEDIUM,17.0,False,1,3.0,True,,88.765,False,False,31.2,36.5,75.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,24.0,2.0,MEDIUM,18.0,False,1,3.0,True,,88.573,False,False,31.2,36.7,75.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,25.0,2.0,MEDIUM,19.0,False,1,3.0,True,,88.256,False,False,31.2,36.7,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,26.0,2.0,MEDIUM,20.0,False,1,3.0,False,,92.539,True,False,31.2,36.5,75.0,1009.9,1.5,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,27.0,3.0,HARD,1.0,True,1,8.0,False,,111.321,False,True,31.3,37.1,74.0,1009.7,1.0,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,28.0,3.0,HARD,2.0,True,1,8.0,True,,87.644,False,False,31.3,36.8,73.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,29.0,3.0,HARD,3.0,True,1,8.0,True,,87.906,False,False,31.3,36.9,72.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,30.0,3.0,HARD,4.0,True,1,8.0,True,,87.818,False,False,31.3,36.9,71.0,1009.7,1.2,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,31.0,3.0,HARD,5.0,True,1,8.0,True,,87.761,False,False,31.4,37.2,71.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,32.0,3.0,HARD,6.0,True,1,5.0,True,,86.926,False,False,31.4,37.2,72.0,1009.7,0.5,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,33.0,3.0,HARD,7.0,True,12,7.0,True,,95.885,False,False,31.4,36.5,73.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,34.0,3.0,HARD,8.0,True,1,7.0,True,,87.301,False,False,31.4,36.6,73.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,35.0,3.0,HARD,9.0,True,1,6.0,True,,87.269,False,False,31.3,36.3,74.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,36.0,3.0,HARD,10.0,True,1,6.0,True,,87.184,False,False,31.3,36.3,74.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,37.0,3.0,HARD,11.0,True,1,6.0,True,,87.223,False,False,31.2,36.1,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,38.0,3.0,HARD,12.0,True,1,6.0,True,,87.15,False,False,31.2,36.2,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,39.0,3.0,HARD,13.0,True,1,6.0,True,,86.89,False,False,31.2,36.3,74.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,40.0,3.0,HARD,14.0,True,1,6.0,True,,87.228,False,False,31.2,36.1,74.0,1009.9,1.1,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,41.0,3.0,HARD,15.0,True,12,6.0,True,,87.55,False,False,31.2,36.1,74.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,42.0,3.0,HARD,16.0,True,1,6.0,True,,87.181,False,False,31.2,36.0,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,43.0,3.0,HARD,17.0,True,1,6.0,True,,86.916,False,False,31.2,35.6,75.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,44.0,3.0,HARD,18.0,True,1,5.0,False,,91.812,True,False,31.1,35.6,76.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,45.0,4.0,MEDIUM,1.0,True,1,7.0,False,,110.466,False,True,31.1,35.8,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,46.0,4.0,MEDIUM,2.0,True,1,7.0,True,,86.791,False,False,31.0,35.5,76.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,47.0,4.0,MEDIUM,3.0,True,1,7.0,True,,86.53,False,False,31.1,36.1,75.0,1009.7,0.5,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,48.0,4.0,MEDIUM,4.0,True,1,7.0,True,,86.481,False,False,31.1,36.4,75.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,49.0,4.0,MEDIUM,5.0,True,1,7.0,True,,87.024,False,False,31.1,36.4,75.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,50.0,4.0,MEDIUM,6.0,True,1,7.0,True,,86.153,False,False,31.0,36.3,74.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,51.0,4.0,MEDIUM,7.0,True,1,7.0,True,,86.332,False,False,31.0,36.3,74.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,52.0,4.0,MEDIUM,8.0,True,1,6.0,True,,86.258,False,False,31.0,36.3,74.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,53.0,4.0,MEDIUM,9.0,True,1,6.0,True,,86.051,False,False,31.0,36.3,74.0,1009.9,1.1,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,54.0,4.0,MEDIUM,10.0,True,1,6.0,True,,86.279,False,False,31.0,36.3,75.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,55.0,4.0,MEDIUM,11.0,True,1,6.0,True,,86.31,False,False,30.9,35.4,74.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,56.0,4.0,MEDIUM,12.0,True,1,6.0,True,,86.147,False,False,30.9,35.5,76.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+ALO,Aston Martin,57.0,4.0,MEDIUM,13.0,True,1,6.0,True,,86.045,False,False,30.9,35.6,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+OCO,Alpine,1.0,1.0,MEDIUM,8.0,False,124,5.0,False,,116.609,False,False,31.5,37.2,73.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+OCO,Alpine,2.0,1.0,MEDIUM,9.0,False,4,5.0,False,,141.537,False,False,31.5,37.4,73.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+OCO,Alpine,3.0,1.0,MEDIUM,10.0,False,4,5.0,False,,147.307,False,False,31.5,37.3,74.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+OCO,Alpine,4.0,1.0,MEDIUM,11.0,False,41,5.0,False,,150.509,False,False,31.5,37.3,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+OCO,Alpine,5.0,1.0,MEDIUM,12.0,False,1,5.0,True,,91.865,False,False,31.5,37.3,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+OCO,Alpine,6.0,1.0,MEDIUM,13.0,False,1,5.0,True,,90.547,False,False,31.5,36.8,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+OCO,Alpine,7.0,1.0,MEDIUM,14.0,False,1,5.0,True,,90.422,False,False,31.5,37.2,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+OCO,Alpine,8.0,1.0,MEDIUM,15.0,False,1,5.0,True,,90.304,False,False,31.4,37.2,74.0,1010.0,0.6,False,2023,17,Qatar Grand Prix
+OCO,Alpine,9.0,1.0,MEDIUM,16.0,False,1,5.0,True,,90.301,False,False,31.5,36.8,75.0,1010.0,0.8,False,2023,17,Qatar Grand Prix
+OCO,Alpine,10.0,1.0,MEDIUM,17.0,False,1,7.0,False,,94.408,True,False,31.4,36.7,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+OCO,Alpine,11.0,2.0,MEDIUM,6.0,False,1,17.0,False,,113.637,False,True,31.5,36.9,76.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+OCO,Alpine,12.0,2.0,MEDIUM,7.0,False,1,16.0,True,,89.933,False,False,31.4,36.9,76.0,1010.0,1.2,False,2023,17,Qatar Grand Prix
+OCO,Alpine,13.0,2.0,MEDIUM,8.0,False,1,16.0,True,,89.743,False,False,31.4,37.3,76.0,1009.7,1.7,False,2023,17,Qatar Grand Prix
+OCO,Alpine,14.0,2.0,MEDIUM,9.0,False,1,14.0,True,,89.43,False,False,31.5,37.0,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+OCO,Alpine,15.0,2.0,MEDIUM,10.0,False,1,13.0,True,,89.306,False,False,31.5,36.8,76.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+OCO,Alpine,16.0,2.0,MEDIUM,11.0,False,1,13.0,True,,89.646,False,False,31.4,36.7,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+OCO,Alpine,17.0,2.0,MEDIUM,12.0,False,1,12.0,True,,89.758,False,False,31.4,36.9,77.0,1010.0,1.2,False,2023,17,Qatar Grand Prix
+OCO,Alpine,18.0,2.0,MEDIUM,13.0,False,1,10.0,True,,89.656,False,False,31.4,36.4,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+OCO,Alpine,19.0,2.0,MEDIUM,14.0,False,1,8.0,True,,89.377,False,False,31.3,36.8,76.0,1010.0,0.3,False,2023,17,Qatar Grand Prix
+OCO,Alpine,20.0,2.0,MEDIUM,15.0,False,1,8.0,True,,89.487,False,False,31.3,36.8,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+OCO,Alpine,21.0,2.0,MEDIUM,16.0,False,1,7.0,True,,89.53,False,False,31.3,36.7,76.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+OCO,Alpine,22.0,2.0,MEDIUM,17.0,False,1,6.0,True,,89.186,False,False,31.2,36.5,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+OCO,Alpine,23.0,2.0,MEDIUM,18.0,False,1,6.0,True,,88.85,False,False,31.2,36.5,75.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+OCO,Alpine,24.0,2.0,MEDIUM,19.0,False,1,6.0,True,,88.718,False,False,31.2,36.7,75.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+OCO,Alpine,25.0,2.0,MEDIUM,20.0,False,1,9.0,False,,92.909,True,False,31.2,36.7,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+OCO,Alpine,26.0,3.0,HARD,1.0,True,1,15.0,False,,112.825,False,True,31.2,36.5,75.0,1009.9,1.5,False,2023,17,Qatar Grand Prix
+OCO,Alpine,27.0,3.0,HARD,2.0,True,1,13.0,True,,88.693,False,False,31.3,36.8,74.0,1009.7,1.0,False,2023,17,Qatar Grand Prix
+OCO,Alpine,28.0,3.0,HARD,3.0,True,1,12.0,True,,87.977,False,False,31.3,36.8,73.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+OCO,Alpine,29.0,3.0,HARD,4.0,True,1,12.0,True,,87.888,False,False,31.3,36.9,72.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+OCO,Alpine,30.0,3.0,HARD,5.0,True,1,12.0,True,,87.595,False,False,31.3,36.9,71.0,1009.7,1.2,False,2023,17,Qatar Grand Prix
+OCO,Alpine,31.0,3.0,HARD,6.0,True,1,12.0,True,,87.45,False,False,31.4,37.2,71.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+OCO,Alpine,32.0,3.0,HARD,7.0,True,1,10.0,True,,87.293,False,False,31.4,37.2,72.0,1009.7,0.5,False,2023,17,Qatar Grand Prix
+OCO,Alpine,33.0,3.0,HARD,8.0,True,12,10.0,True,,88.068,False,False,31.3,36.6,73.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+OCO,Alpine,34.0,3.0,HARD,9.0,True,1,10.0,True,,87.892,False,False,31.4,36.6,73.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+OCO,Alpine,35.0,3.0,HARD,10.0,True,1,10.0,True,,87.813,False,False,31.3,36.3,74.0,1009.9,1.7,False,2023,17,Qatar Grand Prix
+OCO,Alpine,36.0,3.0,HARD,11.0,True,1,8.0,True,,87.634,False,False,31.3,36.3,74.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+OCO,Alpine,37.0,3.0,HARD,12.0,True,1,8.0,True,,88.064,False,False,31.2,36.1,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+OCO,Alpine,38.0,3.0,HARD,13.0,True,1,7.0,True,,87.265,False,False,31.2,36.2,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+OCO,Alpine,39.0,3.0,HARD,14.0,True,1,7.0,True,,87.426,False,False,31.2,36.3,74.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+OCO,Alpine,40.0,3.0,HARD,15.0,True,1,7.0,True,,86.761,False,False,31.2,36.1,74.0,1009.9,1.1,False,2023,17,Qatar Grand Prix
+OCO,Alpine,41.0,3.0,HARD,16.0,True,12,7.0,True,,86.833,False,False,31.2,36.1,74.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+OCO,Alpine,42.0,3.0,HARD,17.0,True,1,7.0,True,,86.45,False,False,31.2,36.0,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+OCO,Alpine,43.0,3.0,HARD,18.0,True,1,8.0,False,,91.198,True,False,31.2,35.6,75.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+OCO,Alpine,44.0,4.0,MEDIUM,1.0,True,1,10.0,False,,111.544,False,True,31.1,35.6,76.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+OCO,Alpine,45.0,4.0,MEDIUM,2.0,True,1,8.0,True,,87.849,False,False,31.1,35.5,76.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+OCO,Alpine,46.0,4.0,MEDIUM,3.0,True,1,8.0,True,,86.538,False,False,31.0,35.5,76.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+OCO,Alpine,47.0,4.0,MEDIUM,4.0,True,1,8.0,True,,86.737,False,False,31.1,36.1,75.0,1009.7,0.5,False,2023,17,Qatar Grand Prix
+OCO,Alpine,48.0,4.0,MEDIUM,5.0,True,1,8.0,True,,86.458,False,False,31.1,36.4,75.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+OCO,Alpine,49.0,4.0,MEDIUM,6.0,True,1,8.0,True,,86.768,False,False,31.1,36.4,75.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+OCO,Alpine,50.0,4.0,MEDIUM,7.0,True,1,8.0,True,,86.467,False,False,31.0,36.3,74.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+OCO,Alpine,51.0,4.0,MEDIUM,8.0,True,1,8.0,True,,86.887,False,False,31.0,36.3,74.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+OCO,Alpine,52.0,4.0,MEDIUM,9.0,True,1,8.0,True,,86.806,False,False,31.0,36.3,74.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+OCO,Alpine,53.0,4.0,MEDIUM,10.0,True,1,7.0,True,,86.968,False,False,31.0,36.3,74.0,1009.9,1.1,False,2023,17,Qatar Grand Prix
+OCO,Alpine,54.0,4.0,MEDIUM,11.0,True,1,7.0,True,,87.089,False,False,31.0,35.7,75.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+OCO,Alpine,55.0,4.0,MEDIUM,12.0,True,1,7.0,True,,87.24,False,False,30.9,35.4,74.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+OCO,Alpine,56.0,4.0,MEDIUM,13.0,True,1,7.0,True,,87.408,False,False,30.9,35.5,76.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+OCO,Alpine,57.0,4.0,MEDIUM,14.0,True,1,7.0,True,,88.699,False,False,30.9,35.6,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,1.0,1.0,SOFT,4.0,False,124,9.0,False,,121.644,False,False,31.5,37.2,73.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,2.0,1.0,SOFT,5.0,False,4,9.0,False,,143.53,False,False,31.5,37.4,73.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,3.0,1.0,SOFT,6.0,False,4,12.0,False,,148.157,True,False,31.5,37.3,74.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,4.0,2.0,MEDIUM,1.0,True,41,15.0,False,,146.382,False,True,31.5,37.3,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,5.0,2.0,MEDIUM,2.0,True,1,15.0,True,,94.03,False,False,31.5,37.3,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,6.0,2.0,MEDIUM,3.0,True,1,15.0,True,,92.573,False,False,31.5,36.8,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,7.0,2.0,MEDIUM,4.0,True,1,15.0,True,,91.648,False,False,31.5,37.2,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,8.0,2.0,MEDIUM,5.0,True,1,15.0,True,,91.04,False,False,31.4,37.2,74.0,1010.0,0.6,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,9.0,2.0,MEDIUM,6.0,True,1,15.0,True,,91.277,False,False,31.5,36.8,75.0,1010.0,0.8,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,10.0,2.0,MEDIUM,7.0,True,1,14.0,True,,90.958,False,False,31.4,36.7,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,11.0,2.0,MEDIUM,8.0,True,1,13.0,True,,91.227,False,False,31.5,36.9,76.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,12.0,2.0,MEDIUM,9.0,True,1,11.0,True,,91.289,False,False,31.4,36.9,76.0,1010.0,1.2,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,13.0,2.0,MEDIUM,10.0,True,1,8.0,True,,91.142,False,False,31.5,36.9,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,14.0,2.0,MEDIUM,11.0,True,1,6.0,True,,90.445,False,False,31.5,37.0,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,15.0,2.0,MEDIUM,12.0,True,1,5.0,True,,90.974,False,False,31.5,36.8,76.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,16.0,2.0,MEDIUM,13.0,True,1,5.0,True,,90.066,False,False,31.4,36.7,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,17.0,2.0,MEDIUM,14.0,True,1,5.0,True,,90.262,False,False,31.4,36.9,77.0,1010.0,1.2,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,18.0,2.0,MEDIUM,15.0,True,1,5.0,True,,91.286,False,False,31.4,36.4,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,19.0,2.0,MEDIUM,16.0,True,1,3.0,True,,90.443,False,False,31.3,36.8,76.0,1010.0,0.3,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,20.0,2.0,MEDIUM,17.0,True,1,4.0,True,,90.631,False,False,31.3,36.8,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,21.0,2.0,MEDIUM,18.0,True,1,6.0,False,,94.304,True,False,31.3,36.7,76.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,22.0,3.0,HARD,1.0,True,1,15.0,False,,112.957,False,True,31.2,36.5,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,23.0,3.0,HARD,2.0,True,1,14.0,True,,88.657,False,False,31.2,36.7,75.0,1009.7,1.1,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,24.0,3.0,HARD,3.0,True,1,14.0,True,,88.526,False,False,31.2,36.7,75.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,25.0,3.0,HARD,4.0,True,1,14.0,True,,88.325,False,False,31.3,36.5,75.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,26.0,3.0,HARD,5.0,True,1,12.0,True,,88.38,False,False,31.2,36.5,75.0,1009.9,1.5,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,27.0,3.0,HARD,6.0,True,1,9.0,True,,87.921,False,False,31.3,36.8,74.0,1009.7,1.0,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,28.0,3.0,HARD,7.0,True,1,9.0,True,,87.949,False,False,31.3,36.8,73.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,29.0,3.0,HARD,8.0,True,1,9.0,True,,87.721,False,False,31.3,36.9,72.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,30.0,3.0,HARD,9.0,True,1,9.0,True,,88.007,False,False,31.3,36.9,71.0,1009.7,1.2,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,31.0,3.0,HARD,10.0,True,1,9.0,True,,88.059,False,False,31.4,37.2,71.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,32.0,3.0,HARD,11.0,True,1,7.0,True,,88.168,False,False,31.4,37.2,72.0,1009.7,0.5,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,33.0,3.0,HARD,12.0,True,12,8.0,True,,90.68,False,False,31.3,36.6,73.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,34.0,3.0,HARD,13.0,True,1,8.0,True,,88.121,False,False,31.4,36.6,73.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,35.0,3.0,HARD,14.0,True,1,8.0,True,,88.235,False,False,31.3,36.3,74.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,36.0,3.0,HARD,15.0,True,1,7.0,True,,88.482,False,False,31.3,36.3,74.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,37.0,3.0,HARD,16.0,True,1,7.0,True,,88.212,False,False,31.2,36.1,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,38.0,3.0,HARD,17.0,True,1,8.0,True,,89.391,False,False,31.2,36.2,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,39.0,3.0,HARD,18.0,True,1,9.0,False,,92.33,True,False,31.2,36.3,74.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,40.0,4.0,HARD,2.0,False,12,13.0,False,,111.346,False,True,31.2,36.1,74.0,1009.9,1.1,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,41.0,4.0,HARD,3.0,False,1,12.0,True,,87.975,False,False,31.2,36.1,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,42.0,4.0,HARD,4.0,False,1,12.0,True,,87.557,False,False,31.2,36.0,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,43.0,4.0,HARD,5.0,False,1,12.0,True,,87.194,False,False,31.1,35.6,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,44.0,4.0,HARD,6.0,False,1,11.0,True,,87.428,False,False,31.1,35.6,76.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,45.0,4.0,HARD,7.0,False,1,9.0,True,,87.205,False,False,31.1,35.5,76.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,46.0,4.0,HARD,8.0,False,1,9.0,True,,86.819,False,False,31.0,35.5,76.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,47.0,4.0,HARD,9.0,False,1,9.0,True,,87.14,False,False,31.0,36.5,75.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,48.0,4.0,HARD,10.0,False,1,9.0,True,,86.689,False,False,31.1,36.4,75.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,49.0,4.0,HARD,11.0,False,1,9.0,True,,86.686,False,False,31.1,36.4,75.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,50.0,4.0,HARD,12.0,False,1,9.0,True,,87.113,False,False,31.0,36.3,74.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,51.0,4.0,HARD,13.0,False,1,9.0,True,,87.131,False,False,31.0,36.3,74.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,52.0,4.0,HARD,14.0,False,1,9.0,True,,87.122,False,False,31.0,36.3,74.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,53.0,4.0,HARD,15.0,False,1,8.0,True,,86.905,False,False,31.0,36.3,74.0,1009.9,1.1,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,54.0,4.0,HARD,16.0,False,1,8.0,True,,86.652,False,False,31.0,35.7,75.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,55.0,4.0,HARD,17.0,False,1,8.0,True,,86.929,False,False,30.9,35.4,74.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,56.0,4.0,HARD,18.0,False,1,8.0,True,,87.308,False,False,30.9,35.6,76.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+BOT,Alfa Romeo,57.0,4.0,HARD,19.0,False,1,8.0,True,,87.103,False,False,30.9,35.6,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,1.0,1.0,MEDIUM,1.0,True,124,16.0,False,,131.955,False,False,31.5,37.2,73.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,2.0,1.0,MEDIUM,2.0,True,4,16.0,False,,143.964,False,False,31.5,37.4,73.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,3.0,1.0,MEDIUM,3.0,True,4,13.0,False,,139.696,False,False,31.5,37.3,74.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,4.0,1.0,MEDIUM,4.0,True,41,12.0,False,,143.012,False,False,31.5,37.3,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,5.0,1.0,MEDIUM,5.0,True,1,12.0,True,,93.411,False,False,31.5,37.3,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,6.0,1.0,MEDIUM,6.0,True,1,12.0,True,,92.609,False,False,31.5,36.8,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,7.0,1.0,MEDIUM,7.0,True,1,12.0,True,,91.243,False,False,31.5,37.2,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,8.0,1.0,MEDIUM,8.0,True,1,13.0,True,,91.432,False,False,31.4,37.2,74.0,1010.0,0.6,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,9.0,1.0,MEDIUM,9.0,True,1,12.0,True,,91.072,False,False,31.5,36.8,75.0,1010.0,0.8,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,10.0,1.0,MEDIUM,10.0,True,1,12.0,True,,91.43,False,False,31.4,36.7,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,11.0,1.0,MEDIUM,11.0,True,1,11.0,True,,90.927,False,False,31.5,36.9,76.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,12.0,1.0,MEDIUM,12.0,True,1,9.0,True,,90.822,False,False,31.4,36.9,76.0,1010.0,1.2,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,13.0,1.0,MEDIUM,13.0,True,1,5.0,True,,90.606,False,False,31.5,36.9,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,14.0,1.0,MEDIUM,14.0,True,1,4.0,True,,90.2,False,False,31.5,37.0,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,15.0,1.0,MEDIUM,15.0,True,1,4.0,True,,91.165,False,False,31.5,36.8,76.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,16.0,1.0,MEDIUM,16.0,True,1,4.0,True,,89.902,False,False,31.4,36.7,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,17.0,1.0,MEDIUM,17.0,True,1,4.0,True,,89.911,False,False,31.4,36.9,77.0,1010.0,1.2,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,18.0,1.0,MEDIUM,18.0,True,1,4.0,False,,94.117,True,False,31.4,36.4,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,19.0,2.0,HARD,1.0,True,1,17.0,False,,112.731,False,True,31.3,36.8,76.0,1010.0,0.3,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,20.0,2.0,HARD,2.0,True,1,17.0,True,,88.699,False,False,31.3,36.8,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,21.0,2.0,HARD,3.0,True,1,17.0,True,,89.203,False,False,31.3,36.9,75.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,22.0,2.0,HARD,4.0,True,1,13.0,True,,88.876,False,False,31.2,36.5,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,23.0,2.0,HARD,5.0,True,1,12.0,True,,88.561,False,False,31.2,36.7,75.0,1009.7,1.1,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,24.0,2.0,HARD,6.0,True,1,12.0,True,,89.242,False,False,31.2,36.7,75.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,25.0,2.0,HARD,7.0,True,1,12.0,True,,89.395,False,False,31.3,36.5,75.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,26.0,2.0,HARD,8.0,True,1,9.0,True,,88.248,False,False,31.2,36.5,75.0,1009.9,1.5,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,27.0,2.0,HARD,9.0,True,1,7.0,True,,88.575,False,False,31.3,36.8,74.0,1009.7,1.0,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,28.0,2.0,HARD,10.0,True,1,6.0,True,,88.027,False,False,31.3,36.8,73.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,29.0,2.0,HARD,11.0,True,1,6.0,True,,87.997,False,False,31.3,36.9,72.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,30.0,2.0,HARD,12.0,True,1,7.0,True,,89.014,False,False,31.3,36.9,71.0,1009.7,1.2,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,31.0,2.0,HARD,13.0,True,1,7.0,True,,88.098,False,False,31.4,37.2,71.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,32.0,2.0,HARD,14.0,True,1,6.0,True,,89.213,False,False,31.4,37.2,72.0,1009.7,0.5,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,33.0,2.0,HARD,15.0,True,12,4.0,True,,88.262,False,False,31.4,36.5,73.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,34.0,2.0,HARD,16.0,True,1,4.0,True,,87.797,False,False,31.4,36.6,73.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,35.0,2.0,HARD,17.0,True,1,7.0,False,,92.795,True,False,31.3,36.3,74.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,36.0,3.0,HARD,1.0,True,1,15.0,False,,112.001,False,True,31.3,36.3,74.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,37.0,3.0,HARD,2.0,True,1,15.0,True,,87.511,False,False,31.1,36.1,74.0,1009.7,1.5,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,38.0,3.0,HARD,3.0,True,1,15.0,True,,87.863,False,False,31.2,36.2,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,39.0,3.0,HARD,4.0,True,1,14.0,True,,87.211,False,False,31.3,36.2,74.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,40.0,3.0,HARD,5.0,True,1,11.0,True,,87.153,False,False,31.2,36.1,74.0,1009.9,1.1,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,41.0,3.0,HARD,6.0,True,12,11.0,True,,87.17,False,False,31.2,36.1,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,42.0,3.0,HARD,7.0,True,1,11.0,True,,87.076,False,False,31.2,36.0,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,43.0,3.0,HARD,8.0,True,1,11.0,True,,86.95,False,False,31.1,35.6,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,44.0,3.0,HARD,9.0,True,1,8.0,True,,86.911,False,False,31.1,35.6,76.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,45.0,3.0,HARD,10.0,True,1,6.0,True,,86.842,False,False,31.1,35.8,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,46.0,3.0,HARD,11.0,True,1,6.0,True,,86.589,False,False,31.0,35.5,76.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,47.0,3.0,HARD,12.0,True,1,6.0,True,,86.552,False,False,31.1,36.1,75.0,1009.7,0.5,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,48.0,3.0,HARD,13.0,True,1,6.0,True,,86.74,False,False,31.1,36.4,75.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,49.0,3.0,HARD,14.0,True,1,6.0,True,,86.649,False,False,31.1,36.4,75.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,50.0,3.0,HARD,15.0,True,1,6.0,True,,86.534,False,False,31.0,36.3,74.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,51.0,3.0,HARD,16.0,True,1,6.0,True,,86.818,False,False,31.0,36.3,74.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,52.0,3.0,HARD,17.0,True,1,7.0,False,,90.6,True,False,31.0,36.3,74.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,53.0,4.0,SOFT,1.0,True,1,12.0,False,,109.166,False,True,31.0,36.3,74.0,1009.9,1.1,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,54.0,4.0,SOFT,2.0,True,1,12.0,True,,86.323,False,False,31.0,35.7,75.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,55.0,4.0,SOFT,3.0,True,1,12.0,True,,86.683,False,False,30.9,35.4,74.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,56.0,4.0,SOFT,4.0,True,1,12.0,True,,86.701,False,False,30.9,35.6,76.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+ZHO,Alfa Romeo,57.0,4.0,SOFT,5.0,True,1,12.0,True,,87.045,False,False,30.9,35.6,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,1.0,1.0,HARD,1.0,True,124,17.0,False,,134.418,False,True,31.5,37.2,73.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,2.0,1.0,HARD,2.0,True,4,17.0,False,,142.978,False,False,31.5,37.4,73.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,3.0,1.0,HARD,3.0,True,4,14.0,False,,139.667,False,False,31.5,37.3,74.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,4.0,1.0,HARD,4.0,True,41,13.0,False,,142.202,False,False,31.5,37.3,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,5.0,1.0,HARD,5.0,True,1,13.0,True,,93.391,False,False,31.5,37.3,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,6.0,1.0,HARD,6.0,True,1,14.0,True,,93.15,False,False,31.5,36.8,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,7.0,1.0,HARD,7.0,True,1,14.0,True,,91.267,False,False,31.5,37.2,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,8.0,1.0,HARD,8.0,True,1,14.0,True,,90.804,False,False,31.4,37.2,74.0,1010.0,0.6,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,9.0,1.0,HARD,9.0,True,1,13.0,True,,90.855,False,False,31.5,36.8,75.0,1010.0,0.8,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,10.0,1.0,HARD,10.0,True,1,13.0,True,,91.572,False,False,31.4,36.7,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,11.0,1.0,HARD,11.0,True,1,12.0,True,,90.817,False,False,31.5,36.9,76.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,12.0,1.0,HARD,12.0,True,1,10.0,True,,91.085,False,False,31.4,36.9,76.0,1010.0,1.2,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,13.0,1.0,HARD,13.0,True,1,7.0,True,,90.534,False,False,31.5,36.9,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,14.0,1.0,HARD,14.0,True,1,5.0,True,,90.196,False,False,31.5,37.0,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,15.0,1.0,HARD,15.0,True,1,3.0,True,,88.88,False,False,31.5,36.8,76.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,16.0,1.0,HARD,16.0,True,1,3.0,True,,88.533,False,False,31.4,36.7,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,17.0,1.0,HARD,17.0,True,1,3.0,False,,92.575,True,False,31.4,36.9,77.0,1010.0,1.2,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,18.0,2.0,MEDIUM,7.0,False,1,16.0,False,,112.141,False,True,31.4,36.4,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,19.0,2.0,MEDIUM,8.0,False,1,15.0,True,,88.481,False,False,31.3,36.8,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,20.0,2.0,MEDIUM,9.0,False,1,14.0,True,,88.319,False,False,31.3,36.8,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,21.0,2.0,MEDIUM,10.0,False,1,11.0,True,,88.817,False,False,31.3,36.9,75.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,22.0,2.0,MEDIUM,11.0,False,1,9.0,True,,87.412,False,False,31.2,36.5,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,23.0,2.0,MEDIUM,12.0,False,1,9.0,True,,87.687,False,False,31.2,36.7,75.0,1009.7,1.1,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,24.0,2.0,MEDIUM,13.0,False,1,9.0,True,,88.269,False,False,31.2,36.7,75.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,25.0,2.0,MEDIUM,14.0,False,1,8.0,True,,88.552,False,False,31.2,36.7,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,26.0,2.0,MEDIUM,15.0,False,1,5.0,True,,88.391,False,False,31.2,36.5,75.0,1009.9,1.5,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,27.0,2.0,MEDIUM,16.0,False,1,4.0,True,,87.974,False,False,31.3,37.1,74.0,1009.7,1.0,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,28.0,2.0,MEDIUM,17.0,False,1,3.0,True,,88.127,False,False,31.3,36.8,73.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,29.0,2.0,MEDIUM,18.0,False,1,3.0,True,,88.318,False,False,31.3,37.1,72.0,1009.7,1.2,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,30.0,2.0,MEDIUM,19.0,False,1,3.0,True,,88.003,False,False,31.3,36.9,71.0,1009.7,1.2,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,31.0,2.0,MEDIUM,20.0,False,1,4.0,False,,92.015,True,False,31.4,37.2,71.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,32.0,3.0,MEDIUM,7.0,False,1,12.0,False,,115.805,False,True,31.4,37.2,72.0,1009.7,0.5,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,33.0,3.0,MEDIUM,8.0,False,12,12.0,True,,88.054,False,False,31.3,36.6,73.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,34.0,3.0,MEDIUM,9.0,False,1,12.0,True,,87.287,False,False,31.4,36.6,73.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,35.0,3.0,MEDIUM,10.0,False,1,12.0,True,,87.45,False,False,31.3,36.3,74.0,1009.9,1.7,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,36.0,3.0,MEDIUM,11.0,False,1,11.0,True,,87.574,False,False,31.3,36.3,74.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,37.0,3.0,MEDIUM,12.0,False,1,11.0,True,,87.398,False,False,31.1,36.1,74.0,1009.7,1.5,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,38.0,3.0,MEDIUM,13.0,False,1,11.0,True,,87.076,False,False,31.2,36.2,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,39.0,3.0,MEDIUM,14.0,False,1,10.0,True,,87.463,False,False,31.2,36.3,74.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,40.0,3.0,MEDIUM,15.0,False,1,9.0,True,,87.256,False,False,31.2,36.1,74.0,1009.9,1.1,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,41.0,3.0,MEDIUM,16.0,False,12,9.0,True,,87.151,False,False,31.2,36.1,74.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,42.0,3.0,MEDIUM,17.0,False,1,9.0,True,,86.735,False,False,31.2,36.0,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,43.0,3.0,MEDIUM,18.0,False,1,9.0,False,,90.947,True,False,31.2,35.6,75.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,44.0,4.0,MEDIUM,1.0,True,1,13.0,False,,115.416,False,True,31.1,35.6,76.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,45.0,4.0,MEDIUM,2.0,True,1,12.0,True,,89.488,False,False,31.1,35.5,76.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,46.0,4.0,MEDIUM,3.0,True,1,12.0,True,,87.192,False,False,31.0,35.5,76.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,47.0,4.0,MEDIUM,4.0,True,1,12.0,True,,86.687,False,False,31.0,36.5,75.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,48.0,4.0,MEDIUM,5.0,True,1,12.0,True,,86.444,False,False,31.1,36.4,75.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,49.0,4.0,MEDIUM,6.0,True,1,12.0,True,,86.393,False,False,31.0,35.9,74.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,50.0,4.0,MEDIUM,7.0,True,1,12.0,True,,86.22,False,False,31.0,36.3,74.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,51.0,4.0,MEDIUM,8.0,True,1,12.0,True,,86.48,False,False,31.0,36.3,74.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,52.0,4.0,MEDIUM,9.0,True,1,12.0,True,,87.763,False,False,31.0,36.3,74.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,53.0,4.0,MEDIUM,10.0,True,1,10.0,True,,87.591,False,False,31.0,36.3,74.0,1009.9,1.1,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,54.0,4.0,MEDIUM,11.0,True,1,10.0,True,,87.013,False,False,31.0,35.7,75.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,55.0,4.0,MEDIUM,12.0,True,1,11.0,True,,88.008,False,False,30.9,35.4,74.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,56.0,4.0,MEDIUM,13.0,True,1,11.0,True,,86.845,False,False,30.9,35.6,76.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+PER,Red Bull Racing,57.0,4.0,MEDIUM,14.0,True,1,11.0,True,,87.183,False,False,30.9,35.6,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,1.0,1.0,MEDIUM,9.0,False,124,13.0,False,,127.271,False,False,31.5,37.2,73.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,2.0,1.0,MEDIUM,10.0,False,4,13.0,False,,144.388,False,False,31.5,37.4,73.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,3.0,1.0,MEDIUM,11.0,False,4,16.0,False,,146.047,True,False,31.5,37.3,74.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,4.0,2.0,MEDIUM,1.0,True,41,17.0,False,,142.823,False,True,31.5,37.3,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,5.0,2.0,MEDIUM,2.0,True,1,17.0,True,,94.323,False,False,31.5,37.3,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,6.0,2.0,MEDIUM,3.0,True,1,17.0,True,,92.814,False,False,31.5,36.8,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,7.0,2.0,MEDIUM,4.0,True,1,17.0,True,,92.026,False,False,31.5,37.2,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,8.0,2.0,MEDIUM,5.0,True,1,16.0,True,,90.857,False,False,31.4,37.2,74.0,1010.0,0.6,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,9.0,2.0,MEDIUM,6.0,True,1,16.0,True,,90.806,False,False,31.5,36.8,75.0,1010.0,0.8,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,10.0,2.0,MEDIUM,7.0,True,1,15.0,True,,90.998,False,False,31.4,36.7,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,11.0,2.0,MEDIUM,8.0,True,1,14.0,True,,90.931,False,False,31.5,36.9,76.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,12.0,2.0,MEDIUM,9.0,True,1,12.0,True,,91.406,False,False,31.4,36.9,76.0,1010.0,1.2,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,13.0,2.0,MEDIUM,10.0,True,1,10.0,True,,91.067,False,False,31.5,36.9,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,14.0,2.0,MEDIUM,11.0,True,1,7.0,True,,91.379,False,False,31.5,37.0,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,15.0,2.0,MEDIUM,12.0,True,1,6.0,True,,90.637,False,False,31.5,36.8,76.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,16.0,2.0,MEDIUM,13.0,True,1,6.0,True,,90.06,False,False,31.4,36.7,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,17.0,2.0,MEDIUM,14.0,True,1,7.0,True,,90.983,False,False,31.4,36.9,77.0,1010.0,1.2,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,18.0,2.0,MEDIUM,15.0,True,1,6.0,True,,90.723,False,False,31.4,36.4,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,19.0,2.0,MEDIUM,16.0,True,1,5.0,True,,90.533,False,False,31.3,36.8,76.0,1010.0,0.3,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,20.0,2.0,MEDIUM,17.0,True,1,5.0,True,,90.35,False,False,31.3,36.8,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,21.0,2.0,MEDIUM,18.0,True,1,10.0,False,,95.224,True,False,31.3,36.7,76.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,22.0,3.0,HARD,1.0,True,1,16.0,False,,112.111,False,True,31.2,36.5,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,23.0,3.0,HARD,2.0,True,1,15.0,True,,88.522,False,False,31.2,36.7,75.0,1009.7,1.1,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,24.0,3.0,HARD,3.0,True,1,15.0,True,,88.418,False,False,31.2,36.7,75.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,25.0,3.0,HARD,4.0,True,1,15.0,True,,88.167,False,False,31.3,36.5,75.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,26.0,3.0,HARD,5.0,True,1,13.0,True,,88.304,False,False,31.2,36.5,75.0,1009.9,1.5,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,27.0,3.0,HARD,6.0,True,1,10.0,True,,88.136,False,False,31.3,36.8,74.0,1009.7,1.0,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,28.0,3.0,HARD,7.0,True,1,10.0,True,,87.994,False,False,31.3,36.8,73.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,29.0,3.0,HARD,8.0,True,1,10.0,True,,88.6,False,False,31.3,36.9,72.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,30.0,3.0,HARD,9.0,True,1,10.0,True,,87.84,False,False,31.3,36.9,71.0,1009.7,1.2,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,31.0,3.0,HARD,10.0,True,1,11.0,True,,89.277,False,False,31.4,37.2,71.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,32.0,3.0,HARD,11.0,True,1,9.0,True,,87.943,False,False,31.4,37.2,72.0,1009.7,0.5,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,33.0,3.0,HARD,12.0,True,12,9.0,True,,88.819,False,False,31.3,36.6,73.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,34.0,3.0,HARD,13.0,True,1,9.0,True,,88.205,False,False,31.4,36.6,73.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,35.0,3.0,HARD,14.0,True,1,9.0,True,,88.077,False,False,31.3,36.3,74.0,1009.9,1.7,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,36.0,3.0,HARD,15.0,True,1,9.0,True,,89.596,False,False,31.3,36.3,74.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,37.0,3.0,HARD,16.0,True,1,10.0,True,,89.497,False,False,31.2,36.1,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,38.0,3.0,HARD,17.0,True,1,10.0,True,,88.417,False,False,31.2,36.2,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,39.0,3.0,HARD,18.0,True,1,11.0,False,,91.946,True,False,31.2,36.3,74.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,40.0,4.0,MEDIUM,1.0,True,12,14.0,False,,111.642,False,True,31.2,36.1,74.0,1009.9,1.1,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,41.0,4.0,MEDIUM,2.0,True,1,13.0,True,,87.453,False,False,31.2,36.1,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,42.0,4.0,MEDIUM,3.0,True,1,13.0,True,,87.155,False,False,31.2,36.0,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,43.0,4.0,MEDIUM,4.0,True,1,13.0,True,,87.05,False,False,31.1,35.6,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,44.0,4.0,MEDIUM,5.0,True,1,12.0,True,,87.129,False,False,31.1,35.6,76.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,45.0,4.0,MEDIUM,6.0,True,1,10.0,True,,87.346,False,False,31.1,35.5,76.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,46.0,4.0,MEDIUM,7.0,True,1,10.0,True,,87.339,False,False,31.0,35.5,76.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,47.0,4.0,MEDIUM,8.0,True,1,10.0,True,,87.087,False,False,31.0,36.5,75.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,48.0,4.0,MEDIUM,9.0,True,1,10.0,True,,87.055,False,False,31.1,36.4,75.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,49.0,4.0,MEDIUM,10.0,True,1,10.0,True,,87.096,False,False,31.1,36.4,75.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,50.0,4.0,MEDIUM,11.0,True,1,10.0,True,,88.609,False,False,31.0,36.3,74.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,51.0,4.0,MEDIUM,12.0,True,1,10.0,True,,86.857,False,False,31.0,36.3,74.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,52.0,4.0,MEDIUM,13.0,True,1,11.0,True,,90.052,False,False,31.0,36.3,74.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,53.0,4.0,MEDIUM,14.0,True,1,9.0,True,,87.224,False,False,31.0,36.3,74.0,1009.9,1.1,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,54.0,4.0,MEDIUM,15.0,True,1,9.0,True,,86.537,False,False,31.0,35.7,75.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,55.0,4.0,MEDIUM,16.0,True,1,9.0,True,,86.352,False,False,30.9,35.4,74.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,56.0,4.0,MEDIUM,17.0,True,1,9.0,True,,86.618,False,False,30.9,35.6,76.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+STR,Aston Martin,57.0,4.0,MEDIUM,18.0,True,1,9.0,True,,86.704,False,False,30.9,35.6,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+GAS,Alpine,1.0,1.0,MEDIUM,8.0,False,124,7.0,False,,119.728,False,False,31.5,37.2,73.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+GAS,Alpine,2.0,1.0,MEDIUM,9.0,False,4,7.0,False,,142.67,False,False,31.5,37.4,73.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+GAS,Alpine,3.0,1.0,MEDIUM,10.0,False,4,7.0,False,,146.279,False,False,31.5,37.3,74.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+GAS,Alpine,4.0,1.0,MEDIUM,11.0,False,41,7.0,False,,148.16,False,False,31.5,37.3,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+GAS,Alpine,5.0,1.0,MEDIUM,12.0,False,1,7.0,True,,92.599,False,False,31.5,37.3,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+GAS,Alpine,6.0,1.0,MEDIUM,13.0,False,1,7.0,True,,90.928,False,False,31.5,36.8,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+GAS,Alpine,7.0,1.0,MEDIUM,14.0,False,1,7.0,True,,90.594,False,False,31.5,37.2,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+GAS,Alpine,8.0,1.0,MEDIUM,15.0,False,1,7.0,True,,90.45,False,False,31.4,37.2,74.0,1010.0,0.6,False,2023,17,Qatar Grand Prix
+GAS,Alpine,9.0,1.0,MEDIUM,16.0,False,1,7.0,True,,90.222,False,False,31.5,36.8,75.0,1010.0,0.8,False,2023,17,Qatar Grand Prix
+GAS,Alpine,10.0,1.0,MEDIUM,17.0,False,1,6.0,True,,90.416,False,False,31.4,36.7,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+GAS,Alpine,11.0,1.0,MEDIUM,18.0,False,1,7.0,False,,94.153,True,False,31.5,36.9,76.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+GAS,Alpine,12.0,2.0,MEDIUM,6.0,False,1,17.0,False,,113.607,False,True,31.4,36.9,76.0,1010.0,1.2,False,2023,17,Qatar Grand Prix
+GAS,Alpine,13.0,2.0,MEDIUM,7.0,False,1,17.0,True,,89.18,False,False,31.4,37.3,76.0,1009.7,1.7,False,2023,17,Qatar Grand Prix
+GAS,Alpine,14.0,2.0,MEDIUM,8.0,False,1,15.0,True,,88.973,False,False,31.5,37.0,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+GAS,Alpine,15.0,2.0,MEDIUM,9.0,False,1,14.0,True,,88.739,False,False,31.4,36.7,77.0,1010.0,1.3,False,2023,17,Qatar Grand Prix
+GAS,Alpine,16.0,2.0,MEDIUM,10.0,False,1,14.0,True,,89.441,False,False,31.4,36.7,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+GAS,Alpine,17.0,2.0,MEDIUM,11.0,False,1,14.0,True,,90.631,False,False,31.4,36.9,77.0,1010.0,1.2,False,2023,17,Qatar Grand Prix
+GAS,Alpine,18.0,2.0,MEDIUM,12.0,False,1,12.0,True,,89.898,False,False,31.4,36.4,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+GAS,Alpine,19.0,2.0,MEDIUM,13.0,False,1,9.0,True,,89.107,False,False,31.3,36.8,76.0,1010.0,0.3,False,2023,17,Qatar Grand Prix
+GAS,Alpine,20.0,2.0,MEDIUM,14.0,False,1,9.0,True,,89.273,False,False,31.3,36.8,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+GAS,Alpine,21.0,2.0,MEDIUM,15.0,False,1,8.0,True,,89.599,False,False,31.3,36.7,76.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+GAS,Alpine,22.0,2.0,MEDIUM,16.0,False,1,7.0,True,,88.955,False,False,31.2,36.5,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+GAS,Alpine,23.0,2.0,MEDIUM,17.0,False,1,8.0,True,,89.671,False,False,31.2,36.5,75.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+GAS,Alpine,24.0,2.0,MEDIUM,18.0,False,1,8.0,True,,88.978,False,False,31.2,36.7,75.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+GAS,Alpine,25.0,2.0,MEDIUM,19.0,False,1,6.0,True,,88.565,False,False,31.2,36.7,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+GAS,Alpine,26.0,2.0,MEDIUM,20.0,False,1,6.0,False,,92.649,True,False,31.2,36.5,75.0,1009.9,1.5,False,2023,17,Qatar Grand Prix
+GAS,Alpine,27.0,3.0,HARD,1.0,True,1,14.0,False,,113.855,False,True,31.3,37.1,74.0,1009.7,1.0,False,2023,17,Qatar Grand Prix
+GAS,Alpine,28.0,3.0,HARD,2.0,True,1,13.0,True,,87.586,False,False,31.3,36.8,73.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+GAS,Alpine,29.0,3.0,HARD,3.0,True,1,13.0,True,,87.382,False,False,31.3,36.9,72.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+GAS,Alpine,30.0,3.0,HARD,4.0,True,1,13.0,True,,87.459,False,False,31.3,36.9,71.0,1009.7,1.2,False,2023,17,Qatar Grand Prix
+GAS,Alpine,31.0,3.0,HARD,5.0,True,1,13.0,True,,87.206,False,False,31.4,37.2,71.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+GAS,Alpine,32.0,3.0,HARD,6.0,True,1,11.0,True,,87.398,False,False,31.4,37.2,72.0,1009.7,0.5,False,2023,17,Qatar Grand Prix
+GAS,Alpine,33.0,3.0,HARD,7.0,True,12,11.0,True,,87.962,False,False,31.3,36.6,73.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+GAS,Alpine,34.0,3.0,HARD,8.0,True,1,11.0,True,,87.658,False,False,31.4,36.6,73.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+GAS,Alpine,35.0,3.0,HARD,9.0,True,1,11.0,True,,87.651,False,False,31.3,36.3,74.0,1009.9,1.7,False,2023,17,Qatar Grand Prix
+GAS,Alpine,36.0,3.0,HARD,10.0,True,1,10.0,True,,88.546,False,False,31.3,36.3,74.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+GAS,Alpine,37.0,3.0,HARD,11.0,True,1,9.0,True,,88.006,False,False,31.2,36.1,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+GAS,Alpine,38.0,3.0,HARD,12.0,True,1,9.0,True,,87.761,False,False,31.2,36.2,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+GAS,Alpine,39.0,3.0,HARD,13.0,True,1,8.0,True,,88.118,False,False,31.2,36.3,74.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+GAS,Alpine,40.0,3.0,HARD,14.0,True,1,8.0,True,,86.658,False,False,31.2,36.1,74.0,1009.9,1.1,False,2023,17,Qatar Grand Prix
+GAS,Alpine,41.0,3.0,HARD,15.0,True,12,8.0,True,,86.766,False,False,31.2,36.1,74.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+GAS,Alpine,42.0,3.0,HARD,16.0,True,1,8.0,True,,86.634,False,False,31.2,36.0,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+GAS,Alpine,43.0,3.0,HARD,17.0,True,1,7.0,True,,87.357,False,False,31.2,35.6,75.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+GAS,Alpine,44.0,3.0,HARD,18.0,True,1,6.0,False,,91.055,True,False,31.1,35.6,76.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+GAS,Alpine,45.0,4.0,MEDIUM,1.0,True,1,11.0,False,,117.415,False,True,31.1,35.8,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+GAS,Alpine,46.0,4.0,MEDIUM,2.0,True,1,11.0,True,,86.98,False,False,31.0,35.5,76.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+GAS,Alpine,47.0,4.0,MEDIUM,3.0,True,1,11.0,True,,88.84,False,False,31.0,36.5,75.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+GAS,Alpine,48.0,4.0,MEDIUM,4.0,True,1,11.0,True,,86.498,False,False,31.1,36.4,75.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+GAS,Alpine,49.0,4.0,MEDIUM,5.0,True,1,11.0,True,,86.31,False,False,31.0,35.9,74.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+GAS,Alpine,50.0,4.0,MEDIUM,6.0,True,1,11.0,True,,86.519,False,False,31.0,36.3,74.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+GAS,Alpine,51.0,4.0,MEDIUM,7.0,True,1,11.0,True,,86.623,False,False,31.0,36.3,74.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+GAS,Alpine,52.0,4.0,MEDIUM,8.0,True,1,10.0,True,,89.058,False,False,31.0,36.3,74.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+GAS,Alpine,53.0,4.0,MEDIUM,9.0,True,1,11.0,True,,89.306,False,False,31.0,36.3,74.0,1009.9,1.1,False,2023,17,Qatar Grand Prix
+GAS,Alpine,54.0,4.0,MEDIUM,10.0,True,1,11.0,True,,86.702,False,False,31.0,35.7,75.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+GAS,Alpine,55.0,4.0,MEDIUM,11.0,True,1,10.0,True,,85.793,False,False,30.9,35.4,74.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+GAS,Alpine,56.0,4.0,MEDIUM,12.0,True,1,10.0,True,,86.33,False,False,30.9,35.6,76.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+GAS,Alpine,57.0,4.0,MEDIUM,13.0,True,1,10.0,True,,86.571,False,False,30.9,35.6,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+ALB,Williams,1.0,1.0,MEDIUM,1.0,True,124,11.0,False,,124.413,False,False,31.5,37.2,73.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+ALB,Williams,2.0,1.0,MEDIUM,2.0,True,4,11.0,False,,144.139,False,False,31.5,37.4,73.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+ALB,Williams,3.0,1.0,MEDIUM,3.0,True,4,10.0,False,,143.55,False,False,31.5,37.3,74.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+ALB,Williams,4.0,1.0,MEDIUM,4.0,True,41,10.0,False,,145.619,False,False,31.5,37.3,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+ALB,Williams,5.0,1.0,MEDIUM,5.0,True,1,10.0,True,,93.057,False,False,31.5,37.3,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+ALB,Williams,6.0,1.0,MEDIUM,6.0,True,1,10.0,True,,92.71,False,False,31.5,36.8,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+ALB,Williams,7.0,1.0,MEDIUM,7.0,True,1,10.0,True,,90.726,False,False,31.5,37.2,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+ALB,Williams,8.0,1.0,MEDIUM,8.0,True,1,10.0,True,,90.614,False,False,31.4,37.2,74.0,1010.0,0.6,False,2023,17,Qatar Grand Prix
+ALB,Williams,9.0,1.0,MEDIUM,9.0,True,1,9.0,True,,91.05,False,False,31.5,36.8,75.0,1010.0,0.8,False,2023,17,Qatar Grand Prix
+ALB,Williams,10.0,1.0,MEDIUM,10.0,True,1,9.0,True,,90.245,False,False,31.4,36.7,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+ALB,Williams,11.0,1.0,MEDIUM,11.0,True,1,8.0,True,,90.521,False,False,31.5,36.9,76.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+ALB,Williams,12.0,1.0,MEDIUM,12.0,True,1,7.0,True,,91.693,False,False,31.4,36.9,76.0,1010.0,1.2,False,2023,17,Qatar Grand Prix
+ALB,Williams,13.0,1.0,MEDIUM,13.0,True,1,4.0,True,,90.652,False,False,31.5,36.9,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+ALB,Williams,14.0,1.0,MEDIUM,14.0,True,1,3.0,True,,89.635,False,False,31.5,37.0,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+ALB,Williams,15.0,1.0,MEDIUM,15.0,True,1,2.0,True,,89.407,False,False,31.5,36.8,76.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+ALB,Williams,16.0,1.0,MEDIUM,16.0,True,1,2.0,True,,89.001,False,False,31.4,36.7,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+ALB,Williams,17.0,1.0,MEDIUM,17.0,True,1,2.0,True,,88.944,False,False,31.4,36.9,77.0,1010.0,1.2,False,2023,17,Qatar Grand Prix
+ALB,Williams,18.0,1.0,MEDIUM,18.0,True,1,2.0,False,,93.029,True,False,31.4,36.4,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+ALB,Williams,19.0,2.0,MEDIUM,1.0,True,1,14.0,False,,114.278,False,True,31.3,36.8,76.0,1010.0,0.3,False,2023,17,Qatar Grand Prix
+ALB,Williams,20.0,2.0,MEDIUM,2.0,True,1,15.0,True,,90.166,False,False,31.3,36.8,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+ALB,Williams,21.0,2.0,MEDIUM,3.0,True,1,13.0,True,,89.204,False,False,31.3,36.9,75.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+ALB,Williams,22.0,2.0,MEDIUM,4.0,True,1,10.0,True,,90.046,False,False,31.2,36.5,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+ALB,Williams,23.0,2.0,MEDIUM,5.0,True,1,10.0,True,,89.061,False,False,31.2,36.7,75.0,1009.7,1.1,False,2023,17,Qatar Grand Prix
+ALB,Williams,24.0,2.0,MEDIUM,6.0,True,1,10.0,True,,88.305,False,False,31.2,36.7,75.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+ALB,Williams,25.0,2.0,MEDIUM,7.0,True,1,10.0,True,,88.358,False,False,31.3,36.5,75.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+ALB,Williams,26.0,2.0,MEDIUM,8.0,True,1,7.0,True,,88.502,False,False,31.2,36.5,75.0,1009.9,1.5,False,2023,17,Qatar Grand Prix
+ALB,Williams,27.0,2.0,MEDIUM,9.0,True,1,5.0,True,,88.251,False,False,31.3,37.1,74.0,1009.7,1.0,False,2023,17,Qatar Grand Prix
+ALB,Williams,28.0,2.0,MEDIUM,10.0,True,1,4.0,True,,88.463,False,False,31.3,36.8,73.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+ALB,Williams,29.0,2.0,MEDIUM,11.0,True,1,5.0,True,,89.649,False,False,31.3,37.1,72.0,1009.7,1.2,False,2023,17,Qatar Grand Prix
+ALB,Williams,30.0,2.0,MEDIUM,12.0,True,1,5.0,True,,88.326,False,False,31.3,36.9,71.0,1009.7,1.2,False,2023,17,Qatar Grand Prix
+ALB,Williams,31.0,2.0,MEDIUM,13.0,True,1,6.0,False,,92.175,True,False,31.4,37.2,71.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+ALB,Williams,32.0,3.0,HARD,1.0,True,12,15.0,False,,113.955,False,True,31.4,37.2,72.0,1009.7,0.5,False,2023,17,Qatar Grand Prix
+ALB,Williams,33.0,3.0,HARD,2.0,True,1,15.0,True,,87.93,False,False,31.3,36.6,73.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+ALB,Williams,34.0,3.0,HARD,3.0,True,1,15.0,True,,88.447,False,False,31.4,36.6,73.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+ALB,Williams,35.0,3.0,HARD,4.0,True,1,14.0,True,,87.658,False,False,31.3,36.3,74.0,1009.9,1.7,False,2023,17,Qatar Grand Prix
+ALB,Williams,36.0,3.0,HARD,5.0,True,1,13.0,True,,87.255,False,False,31.3,36.3,74.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+ALB,Williams,37.0,3.0,HARD,6.0,True,1,13.0,True,,87.29,False,False,31.1,36.1,74.0,1009.7,1.5,False,2023,17,Qatar Grand Prix
+ALB,Williams,38.0,3.0,HARD,7.0,True,1,13.0,True,,87.61,False,False,31.2,36.2,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+ALB,Williams,39.0,3.0,HARD,8.0,True,1,12.0,True,,87.409,False,False,31.3,36.2,74.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+ALB,Williams,40.0,3.0,HARD,9.0,True,1,10.0,True,,86.959,False,False,31.2,36.1,74.0,1009.9,1.1,False,2023,17,Qatar Grand Prix
+ALB,Williams,41.0,3.0,HARD,10.0,True,12,10.0,True,,87.245,False,False,31.2,36.1,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+ALB,Williams,42.0,3.0,HARD,11.0,True,1,10.0,True,,87.446,False,False,31.2,36.0,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+ALB,Williams,43.0,3.0,HARD,12.0,True,1,10.0,True,,87.088,False,False,31.2,35.6,75.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+ALB,Williams,44.0,3.0,HARD,13.0,True,1,9.0,False,,92.935,True,False,31.1,35.6,76.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+ALB,Williams,45.0,4.0,HARD,1.0,True,1,13.0,False,,111.58,False,True,31.1,35.8,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+ALB,Williams,46.0,4.0,HARD,2.0,True,1,13.0,True,,86.778,False,False,31.0,35.5,76.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+ALB,Williams,47.0,4.0,HARD,3.0,True,1,13.0,True,,86.695,False,False,31.0,36.5,75.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+ALB,Williams,48.0,4.0,HARD,4.0,True,1,13.0,True,,87.455,False,False,31.1,36.4,75.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+ALB,Williams,49.0,4.0,HARD,5.0,True,1,13.0,True,,86.841,False,False,31.0,35.9,74.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+ALB,Williams,50.0,4.0,HARD,6.0,True,1,13.0,True,,87.613,False,False,31.0,36.3,74.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+ALB,Williams,51.0,4.0,HARD,7.0,True,1,13.0,True,,87.22,False,False,31.0,36.4,73.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+ALB,Williams,52.0,4.0,HARD,8.0,True,1,13.0,True,,87.55,False,False,31.0,36.3,74.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+ALB,Williams,53.0,4.0,HARD,9.0,True,1,13.0,True,,87.465,False,False,31.0,36.3,74.0,1009.9,1.1,False,2023,17,Qatar Grand Prix
+ALB,Williams,54.0,4.0,HARD,10.0,True,1,13.0,True,,87.238,False,False,31.0,35.7,75.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+ALB,Williams,55.0,4.0,HARD,11.0,True,1,13.0,True,,87.292,False,False,30.9,35.4,74.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+ALB,Williams,56.0,4.0,HARD,12.0,True,1,13.0,True,,86.773,False,False,30.9,35.6,76.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+ALB,Williams,57.0,4.0,HARD,13.0,True,1,13.0,True,,86.666,False,False,30.9,35.6,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,1.0,1.0,SOFT,1.0,True,124,14.0,False,,128.724,False,False,31.5,37.2,73.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,2.0,1.0,SOFT,2.0,True,4,14.0,False,,144.703,False,False,31.5,37.4,73.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,3.0,1.0,SOFT,3.0,True,4,15.0,False,,143.995,True,False,31.5,37.3,74.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,4.0,2.0,MEDIUM,1.0,True,41,16.0,False,,142.907,False,True,31.5,37.3,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,5.0,2.0,MEDIUM,2.0,True,1,16.0,True,,93.919,False,False,31.5,37.3,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,6.0,2.0,MEDIUM,3.0,True,1,16.0,True,,92.57,False,False,31.5,36.8,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,7.0,2.0,MEDIUM,4.0,True,1,16.0,True,,92.376,False,False,31.5,37.2,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,8.0,2.0,MEDIUM,5.0,True,1,17.0,True,,92.176,False,False,31.4,37.2,74.0,1010.0,0.6,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,9.0,2.0,MEDIUM,6.0,True,1,17.0,True,,91.501,False,False,31.5,36.8,75.0,1010.0,0.8,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,10.0,2.0,MEDIUM,7.0,True,1,16.0,True,,91.518,False,False,31.4,36.7,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,11.0,2.0,MEDIUM,8.0,True,1,15.0,True,,90.958,False,False,31.5,36.9,76.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,12.0,2.0,MEDIUM,9.0,True,1,13.0,True,,92.019,False,False,31.4,36.9,76.0,1010.0,1.2,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,13.0,2.0,MEDIUM,10.0,True,1,11.0,True,,91.611,False,False,31.5,36.9,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,14.0,2.0,MEDIUM,11.0,True,1,8.0,True,,91.421,False,False,31.5,37.0,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,15.0,2.0,MEDIUM,12.0,True,1,8.0,True,,91.004,False,False,31.5,36.8,76.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,16.0,2.0,MEDIUM,13.0,True,1,9.0,True,,91.83,False,False,31.4,36.7,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,17.0,2.0,MEDIUM,14.0,True,1,11.0,True,,91.647,False,False,31.4,36.9,77.0,1010.0,1.2,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,18.0,2.0,MEDIUM,15.0,True,1,11.0,True,,91.536,False,False,31.4,36.4,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,19.0,2.0,MEDIUM,16.0,True,1,11.0,True,,92.147,False,False,31.3,36.8,76.0,1010.0,0.3,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,20.0,2.0,MEDIUM,17.0,True,1,11.0,True,,90.262,False,False,31.3,36.8,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,21.0,2.0,MEDIUM,18.0,True,1,14.0,False,,94.049,True,False,31.3,36.9,75.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,22.0,3.0,HARD,1.0,True,1,17.0,False,,113.158,False,True,31.2,36.5,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,23.0,3.0,HARD,2.0,True,1,16.0,True,,89.429,False,False,31.2,36.7,75.0,1009.7,1.1,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,24.0,3.0,HARD,3.0,True,1,16.0,True,,88.983,False,False,31.2,36.7,75.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,25.0,3.0,HARD,4.0,True,1,16.0,True,,88.727,False,False,31.3,36.5,75.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,26.0,3.0,HARD,5.0,True,1,16.0,True,,88.362,False,False,31.2,36.5,75.0,1009.9,1.5,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,27.0,3.0,HARD,6.0,True,1,15.0,True,,88.998,False,False,31.3,36.8,74.0,1009.7,1.0,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,28.0,3.0,HARD,7.0,True,1,14.0,True,,88.703,False,False,31.3,36.8,73.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,29.0,3.0,HARD,8.0,True,1,14.0,True,,88.834,False,False,31.3,36.9,72.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,30.0,3.0,HARD,9.0,True,1,14.0,True,,88.795,False,False,31.3,36.9,71.0,1009.7,1.2,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,31.0,3.0,HARD,10.0,True,1,14.0,True,,88.699,False,False,31.4,37.2,71.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,32.0,3.0,HARD,11.0,True,12,13.0,True,,88.675,False,False,31.4,37.2,72.0,1009.7,0.5,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,33.0,3.0,HARD,12.0,True,21,13.0,True,,88.427,False,False,31.3,36.6,73.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,34.0,3.0,HARD,13.0,True,1,13.0,True,,88.321,False,False,31.4,36.6,73.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,35.0,3.0,HARD,14.0,True,1,13.0,True,,87.828,False,False,31.3,36.3,74.0,1009.9,1.7,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,36.0,3.0,HARD,15.0,True,1,12.0,True,,88.017,False,False,31.3,36.3,74.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,37.0,3.0,HARD,16.0,True,1,12.0,True,,87.846,False,False,31.1,36.1,74.0,1009.7,1.5,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,38.0,3.0,HARD,17.0,True,1,12.0,True,,87.963,False,False,31.2,36.2,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,39.0,3.0,HARD,18.0,True,1,13.0,False,,91.105,True,False,31.3,36.2,74.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,40.0,4.0,HARD,1.0,True,12,15.0,False,,113.201,False,True,31.2,36.1,74.0,1009.9,1.1,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,41.0,4.0,HARD,2.0,True,1,14.0,True,,87.15,False,False,31.2,36.1,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,42.0,4.0,HARD,3.0,True,1,14.0,True,,89.159,False,False,31.2,36.0,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,43.0,4.0,HARD,4.0,True,1,14.0,True,,87.131,False,False,31.1,35.6,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,44.0,4.0,HARD,5.0,True,1,14.0,True,,87.628,False,False,31.1,35.6,76.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,45.0,4.0,HARD,6.0,True,1,14.0,True,,87.558,False,False,31.1,35.5,76.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,46.0,4.0,HARD,7.0,True,1,14.0,True,,87.067,False,False,31.0,35.5,76.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,47.0,4.0,HARD,8.0,True,1,14.0,True,,87.422,False,False,31.0,36.5,75.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,48.0,4.0,HARD,9.0,True,1,14.0,True,,87.211,False,False,31.1,36.4,75.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,49.0,4.0,HARD,10.0,True,1,14.0,True,,87.402,False,False,31.0,35.9,74.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,50.0,4.0,HARD,11.0,True,1,14.0,True,,87.286,False,False,31.0,36.3,74.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,51.0,4.0,HARD,12.0,True,1,14.0,True,,87.373,False,False,31.0,36.4,73.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,52.0,4.0,HARD,13.0,True,1,14.0,True,,87.766,False,False,31.0,36.3,74.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,53.0,4.0,HARD,14.0,True,1,14.0,True,,87.539,False,False,31.0,36.3,74.0,1009.9,1.1,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,54.0,4.0,HARD,15.0,True,1,14.0,True,,88.053,False,False,31.0,35.7,75.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,55.0,4.0,HARD,16.0,True,1,14.0,True,,87.815,False,False,30.9,35.4,74.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+MAG,Haas F1 Team,56.0,4.0,HARD,17.0,True,1,14.0,True,,89.91,False,False,30.9,35.6,76.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,1.0,1.0,MEDIUM,1.0,True,124,8.0,False,,120.627,False,False,31.5,37.2,73.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,2.0,1.0,MEDIUM,2.0,True,4,8.0,False,,143.214,False,False,31.5,37.4,73.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,3.0,1.0,MEDIUM,3.0,True,4,8.0,False,,146.588,False,False,31.5,37.3,74.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,4.0,1.0,MEDIUM,4.0,True,41,8.0,False,,146.536,False,False,31.5,37.3,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,5.0,1.0,MEDIUM,5.0,True,1,8.0,True,,93.077,False,False,31.5,37.3,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,6.0,1.0,MEDIUM,6.0,True,1,9.0,True,,92.306,False,False,31.5,36.8,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,7.0,1.0,MEDIUM,7.0,True,1,9.0,True,,91.223,False,False,31.5,37.2,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,8.0,1.0,MEDIUM,8.0,True,1,9.0,True,,90.681,False,False,31.4,37.2,74.0,1010.0,0.6,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,9.0,1.0,MEDIUM,9.0,True,1,14.0,False,,95.106,True,False,31.5,36.8,75.0,1010.0,0.8,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,10.0,2.0,MEDIUM,1.0,True,1,18.0,False,,112.205,False,True,31.4,36.7,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,11.0,2.0,MEDIUM,2.0,True,1,18.0,True,,90.652,False,False,31.4,37.3,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,12.0,2.0,MEDIUM,3.0,True,1,18.0,True,,89.532,False,False,31.4,36.9,76.0,1010.0,1.2,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,13.0,2.0,MEDIUM,4.0,True,1,18.0,True,,90.062,False,False,31.4,37.3,76.0,1009.7,1.7,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,14.0,2.0,MEDIUM,5.0,True,1,16.0,True,,89.784,False,False,31.5,37.0,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,15.0,2.0,MEDIUM,6.0,True,1,16.0,True,,90.16,False,False,31.4,36.7,77.0,1010.0,1.3,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,16.0,2.0,MEDIUM,7.0,True,1,16.0,True,,89.584,False,False,31.4,36.7,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,17.0,2.0,MEDIUM,8.0,True,1,16.0,True,,89.756,False,False,31.4,36.4,76.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,18.0,2.0,MEDIUM,9.0,True,1,15.0,True,,90.187,False,False,31.4,36.4,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,19.0,2.0,MEDIUM,10.0,True,1,13.0,True,,90.05,False,False,31.3,36.8,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,20.0,2.0,MEDIUM,11.0,True,1,13.0,True,,90.139,False,False,31.3,36.8,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,21.0,2.0,MEDIUM,12.0,True,1,12.0,True,,90.678,False,False,31.3,36.9,75.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,22.0,2.0,MEDIUM,13.0,True,1,12.0,False,,93.639,True,False,31.2,36.5,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,23.0,3.0,HARD,1.0,True,1,17.0,False,,111.684,False,True,31.2,36.7,75.0,1009.7,1.1,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,24.0,3.0,HARD,2.0,True,1,17.0,True,,88.738,False,False,31.2,36.7,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,25.0,3.0,HARD,3.0,True,1,17.0,True,,88.438,False,False,31.3,36.5,75.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,26.0,3.0,HARD,4.0,True,1,17.0,True,,88.403,False,False,31.2,36.5,75.0,1009.9,1.5,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,27.0,3.0,HARD,5.0,True,1,16.0,True,,88.485,False,False,31.3,36.8,74.0,1009.7,1.0,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,28.0,3.0,HARD,6.0,True,1,15.0,True,,88.454,False,False,31.3,36.8,73.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,29.0,3.0,HARD,7.0,True,1,15.0,True,,88.669,False,False,31.3,36.9,72.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,30.0,3.0,HARD,8.0,True,1,15.0,True,,88.941,False,False,31.3,36.9,71.0,1009.7,1.2,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,31.0,3.0,HARD,9.0,True,1,15.0,True,,89.017,False,False,31.4,37.2,71.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,32.0,3.0,HARD,10.0,True,12,14.0,True,,89.558,False,False,31.4,37.2,72.0,1009.7,0.5,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,33.0,3.0,HARD,11.0,True,1,14.0,True,,88.753,False,False,31.3,36.6,73.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,34.0,3.0,HARD,12.0,True,1,14.0,True,,88.749,False,False,31.4,36.6,73.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,35.0,3.0,HARD,13.0,True,1,15.0,True,,89.817,False,False,31.3,36.3,74.0,1009.9,1.7,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,36.0,3.0,HARD,14.0,True,1,14.0,True,,88.626,False,False,31.3,36.3,74.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,37.0,3.0,HARD,15.0,True,1,14.0,True,,88.467,False,False,31.1,36.1,74.0,1009.7,1.5,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,38.0,3.0,HARD,16.0,True,1,14.0,True,,88.585,False,False,31.2,36.2,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,39.0,3.0,HARD,17.0,True,1,15.0,True,,89.279,False,False,31.3,36.2,74.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,40.0,3.0,HARD,18.0,True,12,12.0,False,,92.204,True,False,31.2,36.1,74.0,1009.9,1.1,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,41.0,4.0,HARD,1.0,True,1,15.0,False,,110.609,False,True,31.2,36.1,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,42.0,4.0,HARD,2.0,True,1,15.0,True,,87.807,False,False,31.2,35.6,75.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,43.0,4.0,HARD,3.0,True,1,15.0,True,,87.432,False,False,31.1,35.6,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,44.0,4.0,HARD,4.0,True,1,15.0,True,,87.349,False,False,31.1,35.6,76.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,45.0,4.0,HARD,5.0,True,1,15.0,True,,87.767,False,False,31.1,35.5,76.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,46.0,4.0,HARD,6.0,True,1,15.0,True,,87.452,False,False,31.0,35.5,76.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,47.0,4.0,HARD,7.0,True,1,15.0,True,,87.476,False,False,31.0,36.5,75.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,48.0,4.0,HARD,8.0,True,1,15.0,True,,87.791,False,False,31.1,36.4,75.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,49.0,4.0,HARD,9.0,True,1,15.0,True,,87.748,False,False,31.0,35.9,74.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,50.0,4.0,HARD,10.0,True,1,15.0,True,,87.363,False,False,31.0,36.3,74.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,51.0,4.0,HARD,11.0,True,1,15.0,True,,87.305,False,False,31.0,36.4,73.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,52.0,4.0,HARD,12.0,True,1,15.0,True,,87.184,False,False,31.0,36.3,74.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,53.0,4.0,HARD,13.0,True,1,15.0,True,,87.204,False,False,31.0,36.3,75.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,54.0,4.0,HARD,14.0,True,1,15.0,True,,89.03,False,False,31.0,35.7,75.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,55.0,4.0,HARD,15.0,True,1,15.0,True,,87.174,False,False,30.9,35.5,76.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+TSU,AlphaTauri,56.0,4.0,HARD,16.0,True,1,15.0,True,,90.782,False,False,30.9,35.6,76.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,1.0,1.0,MEDIUM,8.0,False,124,10.0,False,,122.98,False,False,31.5,37.2,73.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,2.0,1.0,MEDIUM,9.0,False,4,10.0,False,,144.208,False,False,31.5,37.4,73.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,3.0,1.0,MEDIUM,10.0,False,4,9.0,False,,144.087,False,False,31.5,37.3,74.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,4.0,1.0,MEDIUM,11.0,False,41,9.0,False,,146.222,False,False,31.5,37.3,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,5.0,1.0,MEDIUM,12.0,False,1,9.0,True,,92.794,False,False,31.5,37.3,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,6.0,1.0,MEDIUM,13.0,False,1,8.0,True,,91.008,False,False,31.5,36.8,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,7.0,1.0,MEDIUM,14.0,False,1,8.0,True,,91.238,False,False,31.5,37.2,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,8.0,1.0,MEDIUM,15.0,False,1,8.0,True,,90.702,False,False,31.4,37.2,74.0,1010.0,0.6,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,9.0,1.0,MEDIUM,16.0,False,1,8.0,True,,91.084,False,False,31.5,36.8,75.0,1010.0,0.8,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,10.0,1.0,MEDIUM,17.0,False,1,8.0,True,,90.961,False,False,31.4,36.7,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,11.0,1.0,MEDIUM,18.0,False,1,6.0,True,,90.707,False,False,31.5,36.9,76.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,12.0,1.0,MEDIUM,19.0,False,1,5.0,True,,90.287,False,False,31.4,36.9,76.0,1010.0,1.2,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,13.0,1.0,MEDIUM,20.0,False,1,6.0,False,,96.246,True,False,31.5,36.9,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,14.0,2.0,HARD,1.0,True,1,18.0,False,,124.996,False,True,31.5,37.0,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,15.0,2.0,HARD,2.0,True,1,18.0,True,,89.7,False,False,31.4,36.7,77.0,1010.0,1.3,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,16.0,2.0,HARD,3.0,True,1,18.0,True,,88.559,False,False,31.4,36.7,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,17.0,2.0,HARD,4.0,True,1,18.0,True,,88.723,False,False,31.4,36.4,76.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,18.0,2.0,HARD,5.0,True,1,18.0,True,,88.224,False,False,31.4,36.4,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,19.0,2.0,HARD,6.0,True,1,18.0,True,,88.831,False,False,31.3,36.8,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,20.0,2.0,HARD,7.0,True,1,18.0,True,,89.806,False,False,31.3,36.8,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,21.0,2.0,HARD,8.0,True,1,18.0,True,,89.194,False,False,31.3,36.9,75.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,22.0,2.0,HARD,9.0,True,1,14.0,True,,89.005,False,False,31.2,36.5,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,23.0,2.0,HARD,10.0,True,1,13.0,True,,89.036,False,False,31.2,36.7,75.0,1009.7,1.1,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,24.0,2.0,HARD,11.0,True,1,13.0,True,,88.898,False,False,31.2,36.7,75.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,25.0,2.0,HARD,12.0,True,1,13.0,True,,88.853,False,False,31.3,36.5,75.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,26.0,2.0,HARD,13.0,True,1,10.0,True,,88.951,False,False,31.2,36.5,75.0,1009.9,1.5,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,27.0,2.0,HARD,14.0,True,1,11.0,False,,94.051,True,False,31.3,36.8,74.0,1009.7,1.0,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,28.0,3.0,MEDIUM,7.0,False,1,17.0,False,,110.937,False,True,31.3,36.8,73.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,29.0,3.0,MEDIUM,8.0,False,1,17.0,True,,87.871,False,False,31.3,36.9,72.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,30.0,3.0,MEDIUM,9.0,False,1,17.0,True,,88.126,False,False,31.4,37.2,71.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,31.0,3.0,MEDIUM,10.0,False,1,17.0,True,,88.151,False,False,31.4,37.2,71.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,32.0,3.0,MEDIUM,11.0,False,12,17.0,True,,88.206,False,False,31.4,37.2,72.0,1009.7,0.5,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,33.0,3.0,MEDIUM,12.0,False,1,17.0,True,,88.652,False,False,31.3,36.6,73.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,34.0,3.0,MEDIUM,13.0,False,1,17.0,True,,88.848,False,False,31.4,36.6,73.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,35.0,3.0,MEDIUM,14.0,False,1,17.0,True,,89.186,False,False,31.3,36.3,74.0,1009.9,1.7,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,36.0,3.0,MEDIUM,15.0,False,1,17.0,True,,88.843,False,False,31.3,36.3,74.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,37.0,3.0,MEDIUM,16.0,False,1,17.0,True,,88.839,False,False,31.1,36.1,74.0,1009.7,1.5,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,38.0,3.0,MEDIUM,17.0,False,1,17.0,True,,88.956,False,False,31.2,36.2,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,39.0,3.0,MEDIUM,18.0,False,1,18.0,False,,92.637,True,False,31.3,36.2,74.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,40.0,4.0,HARD,1.0,True,12,18.0,False,,115.759,False,True,31.2,36.1,74.0,1009.9,1.1,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,41.0,4.0,HARD,2.0,True,1,17.0,True,,88.229,False,False,31.2,36.1,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,42.0,4.0,HARD,3.0,True,1,17.0,True,,87.745,False,False,31.2,35.6,75.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,43.0,4.0,HARD,4.0,True,1,17.0,True,,87.161,False,False,31.1,35.6,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,44.0,4.0,HARD,5.0,True,1,17.0,True,,87.389,False,False,31.1,35.8,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,45.0,4.0,HARD,6.0,True,1,16.0,True,,86.489,False,False,31.1,35.5,76.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,46.0,4.0,HARD,7.0,True,1,16.0,True,,87.533,False,False,31.1,36.1,75.0,1009.7,0.5,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,47.0,4.0,HARD,8.0,True,1,16.0,True,,89.346,False,False,31.0,36.5,75.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,48.0,4.0,HARD,9.0,True,1,16.0,True,,87.281,False,False,31.1,36.4,75.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,49.0,4.0,HARD,10.0,True,1,16.0,True,,87.202,False,False,31.0,35.9,74.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,50.0,4.0,HARD,11.0,True,1,16.0,True,,86.942,False,False,31.0,36.3,74.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,51.0,4.0,HARD,12.0,True,1,16.0,True,,86.785,False,False,31.0,36.4,73.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,52.0,4.0,HARD,13.0,True,1,16.0,True,,90.605,False,False,31.0,36.3,74.0,1009.9,0.0,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,53.0,4.0,HARD,14.0,True,1,16.0,True,,86.587,False,False,31.0,36.3,75.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,54.0,4.0,HARD,15.0,True,1,16.0,True,,87.093,False,False,31.0,35.7,75.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,55.0,4.0,HARD,16.0,True,1,16.0,True,,87.06,False,False,30.9,35.5,76.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+HUL,Haas F1 Team,56.0,4.0,HARD,17.0,True,1,16.0,True,,86.444,False,False,30.9,35.6,76.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,1.0,1.0,SOFT,1.0,True,124,15.0,False,,130.307,False,False,31.5,37.2,73.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,2.0,1.0,SOFT,2.0,True,4,15.0,False,,144.568,False,False,31.5,37.4,73.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,3.0,1.0,SOFT,3.0,True,4,17.0,False,,143.644,True,False,31.5,37.3,74.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,4.0,2.0,HARD,1.0,True,41,18.0,False,,142.693,False,True,31.5,37.3,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,5.0,2.0,HARD,2.0,True,1,18.0,True,,94.626,False,False,31.5,37.3,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,6.0,2.0,HARD,3.0,True,1,18.0,True,,93.104,False,False,31.5,36.8,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,7.0,2.0,HARD,4.0,True,1,18.0,True,,92.18,False,False,31.5,37.2,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,8.0,2.0,HARD,5.0,True,1,18.0,True,,91.412,False,False,31.4,37.2,74.0,1010.0,0.6,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,9.0,2.0,HARD,6.0,True,1,18.0,True,,91.125,False,False,31.5,36.8,75.0,1010.0,0.8,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,10.0,2.0,HARD,7.0,True,1,17.0,True,,91.231,False,False,31.4,36.7,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,11.0,2.0,HARD,8.0,True,1,16.0,True,,91.106,False,False,31.5,36.9,76.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,12.0,2.0,HARD,9.0,True,1,14.0,True,,91.836,False,False,31.4,36.9,76.0,1010.0,1.2,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,13.0,2.0,HARD,10.0,True,1,12.0,True,,92.277,False,False,31.5,36.9,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,14.0,2.0,HARD,11.0,True,1,10.0,True,,91.33,False,False,31.5,37.0,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,15.0,2.0,HARD,12.0,True,1,10.0,True,,91.655,False,False,31.5,36.8,76.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,16.0,2.0,HARD,13.0,True,1,12.0,True,,91.868,False,False,31.4,36.7,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,17.0,2.0,HARD,14.0,True,1,13.0,True,,91.459,False,False,31.4,36.9,77.0,1010.0,1.2,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,18.0,2.0,HARD,15.0,True,1,13.0,True,,91.389,False,False,31.4,36.4,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,19.0,2.0,HARD,16.0,True,1,12.0,True,,91.279,False,False,31.3,36.8,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,20.0,2.0,HARD,17.0,True,1,12.0,True,,90.607,False,False,31.3,36.8,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,21.0,2.0,HARD,18.0,True,1,15.0,False,,94.906,True,False,31.3,36.9,75.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,22.0,3.0,HARD,1.0,True,1,18.0,False,,113.838,False,True,31.2,36.5,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,23.0,3.0,HARD,2.0,True,1,18.0,True,,90.379,False,False,31.2,36.7,75.0,1009.7,1.1,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,24.0,3.0,HARD,3.0,True,1,18.0,True,,89.662,False,False,31.2,36.7,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,25.0,3.0,HARD,4.0,True,1,18.0,True,,89.109,False,False,31.3,36.5,75.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,26.0,3.0,HARD,5.0,True,1,18.0,True,,89.311,False,False,31.3,37.1,74.0,1009.7,1.0,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,27.0,3.0,HARD,6.0,True,1,17.0,True,,89.195,False,False,31.3,36.8,74.0,1009.7,1.0,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,28.0,3.0,HARD,7.0,True,1,16.0,True,,88.888,False,False,31.3,36.8,73.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,29.0,3.0,HARD,8.0,True,1,16.0,True,,88.742,False,False,31.3,36.9,72.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,30.0,3.0,HARD,9.0,True,1,16.0,True,,88.706,False,False,31.3,36.9,71.0,1009.7,1.2,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,31.0,3.0,HARD,10.0,True,1,16.0,True,,88.298,False,False,31.4,37.2,71.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,32.0,3.0,HARD,11.0,True,12,16.0,True,,89.033,False,False,31.4,37.2,72.0,1009.7,0.5,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,33.0,3.0,HARD,12.0,True,1,16.0,True,,88.635,False,False,31.3,36.6,73.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,34.0,3.0,HARD,13.0,True,1,16.0,True,,88.874,False,False,31.4,36.6,73.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,35.0,3.0,HARD,14.0,True,1,16.0,True,,88.912,False,False,31.3,36.3,74.0,1009.9,1.7,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,36.0,3.0,HARD,15.0,True,1,16.0,True,,89.629,False,False,31.3,36.3,74.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,37.0,3.0,HARD,16.0,True,1,16.0,True,,88.73,False,False,31.1,36.1,74.0,1009.7,1.5,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,38.0,3.0,HARD,17.0,True,1,16.0,True,,88.623,False,False,31.2,36.2,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,39.0,3.0,HARD,18.0,True,1,16.0,False,,92.688,True,False,31.3,36.2,74.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,40.0,4.0,MEDIUM,1.0,True,12,16.0,False,,112.217,False,True,31.2,36.1,74.0,1009.9,1.1,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,41.0,4.0,MEDIUM,2.0,True,1,16.0,True,,90.587,False,False,31.2,36.1,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,42.0,4.0,MEDIUM,3.0,True,1,16.0,True,,89.784,False,False,31.2,35.6,75.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,43.0,4.0,MEDIUM,4.0,True,1,16.0,True,,88.042,False,False,31.1,35.6,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,44.0,4.0,MEDIUM,5.0,True,1,16.0,True,,87.792,False,False,31.1,35.8,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,45.0,4.0,MEDIUM,6.0,True,1,17.0,True,,89.794,False,False,31.1,35.5,76.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,46.0,4.0,MEDIUM,7.0,True,1,17.0,True,,89.279,False,False,31.1,36.1,75.0,1009.7,0.5,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,47.0,4.0,MEDIUM,8.0,True,1,17.0,True,,88.11,False,False,31.0,36.5,75.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,48.0,4.0,MEDIUM,9.0,True,1,17.0,True,,88.408,False,False,31.1,36.4,75.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,49.0,4.0,MEDIUM,10.0,True,1,17.0,True,,91.6,False,False,31.0,35.9,74.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,50.0,4.0,MEDIUM,11.0,True,1,17.0,True,,88.056,False,False,31.0,36.3,74.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,51.0,4.0,MEDIUM,12.0,True,1,17.0,True,,88.23,False,False,31.0,36.4,73.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,52.0,4.0,MEDIUM,13.0,True,1,17.0,True,,87.636,False,False,31.0,36.3,74.0,1009.9,1.1,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,53.0,4.0,MEDIUM,14.0,True,1,17.0,True,,87.865,False,False,31.0,36.3,75.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,54.0,4.0,MEDIUM,15.0,True,1,17.0,True,,87.113,False,False,31.0,35.7,75.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,55.0,4.0,MEDIUM,16.0,True,1,17.0,True,,87.466,False,False,30.9,35.5,76.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+LAW,AlphaTauri,56.0,4.0,MEDIUM,17.0,True,1,17.0,True,,88.443,False,False,30.9,35.6,76.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+SAR,Williams,1.0,1.0,MEDIUM,1.0,True,124,12.0,False,,125.189,False,False,31.5,37.2,73.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+SAR,Williams,2.0,1.0,MEDIUM,2.0,True,4,12.0,False,,144.779,False,False,31.5,37.4,73.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+SAR,Williams,3.0,1.0,MEDIUM,3.0,True,4,11.0,False,,143.162,False,False,31.5,37.3,74.0,1009.9,0.4,False,2023,17,Qatar Grand Prix
+SAR,Williams,4.0,1.0,MEDIUM,4.0,True,41,11.0,False,,145.067,False,False,31.5,37.3,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+SAR,Williams,5.0,1.0,MEDIUM,5.0,True,1,11.0,True,,93.163,False,False,31.5,37.3,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+SAR,Williams,6.0,1.0,MEDIUM,6.0,True,1,11.0,True,,92.728,False,False,31.5,36.8,75.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+SAR,Williams,7.0,1.0,MEDIUM,7.0,True,1,11.0,True,,91.137,False,False,31.5,37.2,75.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+SAR,Williams,8.0,1.0,MEDIUM,8.0,True,1,11.0,True,,90.873,False,False,31.4,37.2,74.0,1010.0,0.6,False,2023,17,Qatar Grand Prix
+SAR,Williams,9.0,1.0,MEDIUM,9.0,True,1,11.0,True,,91.699,False,False,31.5,36.8,75.0,1010.0,0.8,False,2023,17,Qatar Grand Prix
+SAR,Williams,10.0,1.0,MEDIUM,10.0,True,1,11.0,True,,91.164,False,False,31.4,36.7,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+SAR,Williams,11.0,1.0,MEDIUM,11.0,True,1,10.0,True,,91.102,False,False,31.5,36.9,76.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+SAR,Williams,12.0,1.0,MEDIUM,12.0,True,1,8.0,True,,90.698,False,False,31.4,36.9,76.0,1010.0,1.2,False,2023,17,Qatar Grand Prix
+SAR,Williams,13.0,1.0,MEDIUM,13.0,True,1,9.0,False,,94.911,True,False,31.5,36.9,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+SAR,Williams,14.0,2.0,MEDIUM,1.0,True,1,17.0,False,,113.698,False,True,31.5,37.0,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+SAR,Williams,15.0,2.0,MEDIUM,2.0,True,1,17.0,True,,88.999,False,False,31.4,36.7,77.0,1010.0,1.3,False,2023,17,Qatar Grand Prix
+SAR,Williams,16.0,2.0,MEDIUM,3.0,True,1,17.0,True,,89.421,False,False,31.4,36.7,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+SAR,Williams,17.0,2.0,MEDIUM,4.0,True,1,17.0,True,,89.055,False,False,31.4,36.4,76.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+SAR,Williams,18.0,2.0,MEDIUM,5.0,True,1,17.0,True,,89.695,False,False,31.4,36.4,76.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+SAR,Williams,19.0,2.0,MEDIUM,6.0,True,1,16.0,True,,89.66,False,False,31.3,36.8,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+SAR,Williams,20.0,2.0,MEDIUM,7.0,True,1,16.0,True,,89.47,False,False,31.3,36.8,76.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+SAR,Williams,21.0,2.0,MEDIUM,8.0,True,1,16.0,True,,90.041,False,False,31.3,36.9,75.0,1009.7,0.8,False,2023,17,Qatar Grand Prix
+SAR,Williams,22.0,2.0,MEDIUM,9.0,True,1,11.0,True,,89.805,False,False,31.2,36.5,75.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+SAR,Williams,23.0,2.0,MEDIUM,10.0,True,1,11.0,True,,89.298,False,False,31.2,36.7,75.0,1009.7,1.1,False,2023,17,Qatar Grand Prix
+SAR,Williams,24.0,2.0,MEDIUM,11.0,True,1,11.0,True,,89.37,False,False,31.2,36.7,75.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+SAR,Williams,25.0,2.0,MEDIUM,12.0,True,1,11.0,True,,89.532,False,False,31.3,36.5,75.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+SAR,Williams,26.0,2.0,MEDIUM,13.0,True,1,11.0,False,,94.588,True,False,31.2,36.5,75.0,1009.9,1.5,False,2023,17,Qatar Grand Prix
+SAR,Williams,27.0,3.0,HARD,1.0,True,1,18.0,False,,113.468,False,True,31.3,36.8,74.0,1009.7,1.0,False,2023,17,Qatar Grand Prix
+SAR,Williams,28.0,3.0,HARD,2.0,True,1,18.0,True,,89.319,False,False,31.3,37.1,72.0,1009.7,1.2,False,2023,17,Qatar Grand Prix
+SAR,Williams,29.0,3.0,HARD,3.0,True,1,18.0,True,,88.291,False,False,31.3,36.9,72.0,1009.9,1.0,False,2023,17,Qatar Grand Prix
+SAR,Williams,30.0,3.0,HARD,4.0,True,1,18.0,True,,88.095,False,False,31.4,37.2,71.0,1009.9,1.3,False,2023,17,Qatar Grand Prix
+SAR,Williams,31.0,3.0,HARD,5.0,True,1,18.0,True,,87.983,False,False,31.4,37.2,71.0,1009.9,0.5,False,2023,17,Qatar Grand Prix
+SAR,Williams,32.0,3.0,HARD,6.0,True,12,18.0,True,,88.23,False,False,31.4,37.2,72.0,1009.7,0.5,False,2023,17,Qatar Grand Prix
+SAR,Williams,33.0,3.0,HARD,7.0,True,1,18.0,True,,88.804,False,False,31.3,36.6,73.0,1009.9,1.2,False,2023,17,Qatar Grand Prix
+SAR,Williams,34.0,3.0,HARD,8.0,True,1,18.0,True,,88.982,False,False,31.4,36.6,73.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+SAR,Williams,35.0,3.0,HARD,9.0,True,1,18.0,True,,88.571,False,False,31.3,36.3,74.0,1009.9,1.7,False,2023,17,Qatar Grand Prix
+SAR,Williams,36.0,3.0,HARD,10.0,True,1,18.0,True,,89.054,False,False,31.3,36.3,74.0,1009.7,0.6,False,2023,17,Qatar Grand Prix
+SAR,Williams,37.0,3.0,HARD,11.0,True,1,18.0,True,,88.881,False,False,31.1,36.1,74.0,1009.7,1.5,False,2023,17,Qatar Grand Prix
+SAR,Williams,38.0,3.0,HARD,12.0,True,1,18.0,True,,88.976,False,False,31.2,36.2,74.0,1009.9,0.6,False,2023,17,Qatar Grand Prix
+SAR,Williams,39.0,3.0,HARD,13.0,True,1,17.0,True,,89.587,False,False,31.3,36.2,74.0,1009.9,0.8,False,2023,17,Qatar Grand Prix
+SAR,Williams,40.0,3.0,HARD,14.0,True,12,17.0,False,,111.661,True,False,31.2,36.1,74.0,1009.9,1.1,False,2023,17,Qatar Grand Prix
+HAM,Mercedes,1.0,1.0,SOFT,1.0,True,124,,False,,,False,False,31.5,37.2,73.0,1009.9,0.8,False,2023,17,Qatar Grand Prix

@@ -1,0 +1,1324 @@
+{
+  "best_model": "Random Forest",
+  "model_files": {
+    "Baseline (historical average)": "baseline.joblib",
+    "Ridge regression": "ridge_regression.joblib",
+    "K-nearest neighbours": "k_nearest_neighbours.joblib",
+    "Random Forest": "random_forest.joblib",
+    "XGBoost": "xgboost.joblib",
+    "LightGBM": "lightgbm.joblib",
+    "CatBoost": "catboost.joblib",
+    "NGBoost": "ngboost.joblib"
+  },
+  "best_params": {
+    "Baseline (historical average)": {},
+    "Ridge regression": {
+      "model__alpha": 100
+    },
+    "K-nearest neighbours": {
+      "model__n_neighbors": 50
+    },
+    "Random Forest": {
+      "max_depth": 12,
+      "min_samples_leaf": 20
+    },
+    "XGBoost": {
+      "max_depth": 4,
+      "n_estimators": 600
+    },
+    "LightGBM": {
+      "num_leaves": 15
+    },
+    "CatBoost": {
+      "depth": 4
+    },
+    "NGBoost": {
+      "model__Base__max_depth": 3
+    }
+  },
+  "ngboost_coverage_80": 0.7481951129211403,
+  "pit_loss_default": 23.437999999999988,
+  "stint_limits": {
+    "SOFT": 30,
+    "MEDIUM": 37,
+    "HARD": 45
+  },
+  "train_laps": 92474,
+  "test_laps": 21608,
+  "races": [
+    {
+      "round": 1,
+      "name": "Australian Grand Prix",
+      "year": 2025,
+      "total_laps": 57,
+      "race_median": 85.317,
+      "weather": {
+        "TrackTemp": 19.299999999999997,
+        "AirTemp": 16.557142857142857,
+        "Humidity": 69.4,
+        "Pressure": 1010.5085714285715,
+        "WindSpeed": 3.9857142857142858
+      },
+      "pit_loss": 21.43,
+      "ferrari": {
+        "HAM": {
+          "stints": [
+            [
+              "INTERMEDIATE",
+              2
+            ],
+            [
+              "INTERMEDIATE",
+              1
+            ],
+            [
+              "INTERMEDIATE",
+              1
+            ],
+            [
+              "INTERMEDIATE",
+              29
+            ],
+            [
+              "HARD",
+              14
+            ],
+            [
+              "INTERMEDIATE",
+              10
+            ]
+          ],
+          "laps_completed": 57,
+          "dry": false
+        },
+        "LEC": {
+          "stints": [
+            [
+              "INTERMEDIATE",
+              2
+            ],
+            [
+              "INTERMEDIATE",
+              1
+            ],
+            [
+              "INTERMEDIATE",
+              1
+            ],
+            [
+              "INTERMEDIATE",
+              30
+            ],
+            [
+              "HARD",
+              13
+            ],
+            [
+              "INTERMEDIATE",
+              10
+            ]
+          ],
+          "laps_completed": 57,
+          "dry": false
+        }
+      }
+    },
+    {
+      "round": 2,
+      "name": "Chinese Grand Prix",
+      "year": 2025,
+      "total_laps": 56,
+      "race_median": 97.708,
+      "weather": {
+        "TrackTemp": 33.57125628140704,
+        "AirTemp": 27.02572864321608,
+        "Humidity": 19.41507537688442,
+        "Pressure": 1010.1657286432162,
+        "WindSpeed": 2.1532663316582914
+      },
+      "pit_loss": 25.08,
+      "ferrari": {
+        "HAM": {
+          "stints": [
+            [
+              "MEDIUM",
+              13
+            ],
+            [
+              "HARD",
+              24
+            ],
+            [
+              "HARD",
+              19
+            ]
+          ],
+          "laps_completed": 56,
+          "dry": true
+        },
+        "LEC": {
+          "stints": [
+            [
+              "MEDIUM",
+              15
+            ],
+            [
+              "HARD",
+              41
+            ]
+          ],
+          "laps_completed": 56,
+          "dry": true
+        }
+      }
+    },
+    {
+      "round": 3,
+      "name": "Japanese Grand Prix",
+      "year": 2025,
+      "total_laps": 53,
+      "race_median": 93.196,
+      "weather": {
+        "TrackTemp": 19.82337011033099,
+        "AirTemp": 14.440320962888666,
+        "Humidity": 77.23470411233701,
+        "Pressure": 1009.0760280842528,
+        "WindSpeed": 1.2441323971915748
+      },
+      "pit_loss": 23.82,
+      "ferrari": {
+        "HAM": {
+          "stints": [
+            [
+              "HARD",
+              30
+            ],
+            [
+              "MEDIUM",
+              23
+            ]
+          ],
+          "laps_completed": 53,
+          "dry": true
+        },
+        "LEC": {
+          "stints": [
+            [
+              "MEDIUM",
+              21
+            ],
+            [
+              "HARD",
+              32
+            ]
+          ],
+          "laps_completed": 53,
+          "dry": true
+        }
+      }
+    },
+    {
+      "round": 4,
+      "name": "Bahrain Grand Prix",
+      "year": 2025,
+      "total_laps": 57,
+      "race_median": 98.42850000000001,
+      "weather": {
+        "TrackTemp": 31.050823045267492,
+        "AirTemp": 26.830452674897117,
+        "Humidity": 45.78703703703704,
+        "Pressure": 1008.2376543209876,
+        "WindSpeed": 1.9287037037037038
+      },
+      "pit_loss": 24.71,
+      "ferrari": {
+        "HAM": {
+          "stints": [
+            [
+              "MEDIUM",
+              17
+            ],
+            [
+              "MEDIUM",
+              15
+            ],
+            [
+              "HARD",
+              25
+            ]
+          ],
+          "laps_completed": 57,
+          "dry": true
+        },
+        "LEC": {
+          "stints": [
+            [
+              "MEDIUM",
+              17
+            ],
+            [
+              "MEDIUM",
+              15
+            ],
+            [
+              "HARD",
+              25
+            ]
+          ],
+          "laps_completed": 57,
+          "dry": true
+        }
+      }
+    },
+    {
+      "round": 5,
+      "name": "Saudi Arabian Grand Prix",
+      "year": 2025,
+      "total_laps": 50,
+      "race_median": 94.396,
+      "weather": {
+        "TrackTemp": 37.25982694684796,
+        "AirTemp": 30.204573547589618,
+        "Humidity": 56.0964153275649,
+        "Pressure": 1007.0370828182942,
+        "WindSpeed": 0.9517923362175525
+      },
+      "pit_loss": 22.6,
+      "ferrari": {
+        "HAM": {
+          "stints": [
+            [
+              "MEDIUM",
+              23
+            ],
+            [
+              "HARD",
+              27
+            ]
+          ],
+          "laps_completed": 50,
+          "dry": true
+        },
+        "LEC": {
+          "stints": [
+            [
+              "MEDIUM",
+              29
+            ],
+            [
+              "HARD",
+              21
+            ]
+          ],
+          "laps_completed": 50,
+          "dry": true
+        }
+      }
+    },
+    {
+      "round": 6,
+      "name": "Miami Grand Prix",
+      "year": 2025,
+      "total_laps": 57,
+      "race_median": 91.419,
+      "weather": {
+        "TrackTemp": 36.01117318435754,
+        "AirTemp": 26.228305400372438,
+        "Humidity": 62.679702048417134,
+        "Pressure": 1012.0770949720669,
+        "WindSpeed": 0.895903165735568
+      },
+      "pit_loss": 21.25,
+      "ferrari": {
+        "HAM": {
+          "stints": [
+            [
+              "HARD",
+              9
+            ],
+            [
+              "MEDIUM",
+              25
+            ]
+          ],
+          "laps_completed": 57,
+          "dry": true
+        },
+        "LEC": {
+          "stints": [
+            [
+              "MEDIUM",
+              8
+            ],
+            [
+              "HARD",
+              25
+            ]
+          ],
+          "laps_completed": 57,
+          "dry": true
+        }
+      }
+    },
+    {
+      "round": 7,
+      "name": "Emilia Romagna Grand Prix",
+      "year": 2025,
+      "total_laps": 63,
+      "race_median": 81.58850000000001,
+      "weather": {
+        "TrackTemp": 41.422698744769875,
+        "AirTemp": 24.008682008368204,
+        "Humidity": 38.49163179916318,
+        "Pressure": 1009.6873430962343,
+        "WindSpeed": 3.076255230125523
+      },
+      "pit_loss": 31.35,
+      "ferrari": {
+        "HAM": {
+          "stints": [
+            [
+              "HARD",
+              29
+            ],
+            [
+              "MEDIUM",
+              17
+            ],
+            [
+              "HARD",
+              17
+            ]
+          ],
+          "laps_completed": 63,
+          "dry": true
+        },
+        "LEC": {
+          "stints": [
+            [
+              "MEDIUM",
+              10
+            ],
+            [
+              "HARD",
+              19
+            ],
+            [
+              "HARD",
+              34
+            ]
+          ],
+          "laps_completed": 63,
+          "dry": true
+        }
+      }
+    },
+    {
+      "round": 8,
+      "name": "Monaco Grand Prix",
+      "year": 2025,
+      "total_laps": 78,
+      "race_median": 77.2655,
+      "weather": {
+        "TrackTemp": 43.119096671949286,
+        "AirTemp": 22.495087163232967,
+        "Humidity": 52.22820919175911,
+        "Pressure": 1016.6442155309034,
+        "WindSpeed": 0.9040412044374009
+      },
+      "pit_loss": 23.16,
+      "ferrari": {
+        "HAM": {
+          "stints": [
+            [
+              "HARD",
+              18
+            ],
+            [
+              "HARD",
+              38
+            ],
+            [
+              "MEDIUM",
+              22
+            ]
+          ],
+          "laps_completed": 78,
+          "dry": true
+        },
+        "LEC": {
+          "stints": [
+            [
+              "MEDIUM",
+              22
+            ],
+            [
+              "HARD",
+              27
+            ],
+            [
+              "MEDIUM",
+              29
+            ]
+          ],
+          "laps_completed": 78,
+          "dry": true
+        }
+      }
+    },
+    {
+      "round": 9,
+      "name": "Spanish Grand Prix",
+      "year": 2025,
+      "total_laps": 66,
+      "race_median": 81.036,
+      "weather": {
+        "TrackTemp": 48.122345803842265,
+        "AirTemp": 28.884934277047524,
+        "Humidity": 57.393326592517695,
+        "Pressure": 1002.526289180991,
+        "WindSpeed": 1.8728008088978767
+      },
+      "pit_loss": 23.04,
+      "ferrari": {
+        "HAM": {
+          "stints": [
+            [
+              "SOFT",
+              16
+            ],
+            [
+              "MEDIUM",
+              30
+            ],
+            [
+              "SOFT",
+              9
+            ],
+            [
+              "SOFT",
+              11
+            ]
+          ],
+          "laps_completed": 66,
+          "dry": true
+        },
+        "LEC": {
+          "stints": [
+            [
+              "SOFT",
+              17
+            ],
+            [
+              "MEDIUM",
+              23
+            ],
+            [
+              "MEDIUM",
+              15
+            ],
+            [
+              "SOFT",
+              11
+            ]
+          ],
+          "laps_completed": 66,
+          "dry": true
+        }
+      }
+    },
+    {
+      "round": 10,
+      "name": "Canadian Grand Prix",
+      "year": 2025,
+      "total_laps": 70,
+      "race_median": 76.77000000000001,
+      "weather": {
+        "TrackTemp": 49.830016722408025,
+        "AirTemp": 24.457107023411368,
+        "Humidity": 27.777591973244146,
+        "Pressure": 1018.9307692307692,
+        "WindSpeed": 1.0930602006688965
+      },
+      "pit_loss": 20.17,
+      "ferrari": {
+        "HAM": {
+          "stints": [
+            [
+              "MEDIUM",
+              15
+            ],
+            [
+              "HARD",
+              30
+            ],
+            [
+              "HARD",
+              22
+            ],
+            [
+              "HARD",
+              1
+            ],
+            [
+              "HARD",
+              1
+            ],
+            [
+              "HARD",
+              1
+            ]
+          ],
+          "laps_completed": 70,
+          "dry": true
+        },
+        "LEC": {
+          "stints": [
+            [
+              "HARD",
+              28
+            ],
+            [
+              "HARD",
+              25
+            ],
+            [
+              "MEDIUM",
+              14
+            ],
+            [
+              "MEDIUM",
+              1
+            ],
+            [
+              "MEDIUM",
+              1
+            ],
+            [
+              "MEDIUM",
+              1
+            ]
+          ],
+          "laps_completed": 70,
+          "dry": true
+        }
+      }
+    },
+    {
+      "round": 11,
+      "name": "Austrian Grand Prix",
+      "year": 2025,
+      "total_laps": 70,
+      "race_median": 70.72,
+      "weather": {
+        "TrackTemp": 48.79415262636274,
+        "AirTemp": 30.755599603567894,
+        "Humidity": 31.137760158572846,
+        "Pressure": 942.9776015857285,
+        "WindSpeed": 1.995639246778989
+      },
+      "pit_loss": 21.91,
+      "ferrari": {
+        "HAM": {
+          "stints": [
+            [
+              "MEDIUM",
+              26
+            ],
+            [
+              "HARD",
+              24
+            ],
+            [
+              "MEDIUM",
+              20
+            ]
+          ],
+          "laps_completed": 70,
+          "dry": true
+        },
+        "LEC": {
+          "stints": [
+            [
+              "MEDIUM",
+              25
+            ],
+            [
+              "HARD",
+              24
+            ],
+            [
+              "MEDIUM",
+              21
+            ]
+          ],
+          "laps_completed": 70,
+          "dry": true
+        }
+      }
+    },
+    {
+      "round": 12,
+      "name": "British Grand Prix",
+      "year": 2025,
+      "total_laps": 52,
+      "race_median": 91.63900000000001,
+      "weather": {
+        "TrackTemp": 24.00681818181818,
+        "AirTemp": 19.211363636363636,
+        "Humidity": 66.23484848484848,
+        "Pressure": 988.9363636363636,
+        "WindSpeed": 1.5969696969696972
+      },
+      "pit_loss": 27.59,
+      "ferrari": {
+        "HAM": {
+          "stints": [
+            [
+              "INTERMEDIATE",
+              11
+            ],
+            [
+              "INTERMEDIATE",
+              30
+            ],
+            [
+              "SOFT",
+              11
+            ]
+          ],
+          "laps_completed": 52,
+          "dry": false
+        },
+        "LEC": {
+          "stints": [
+            [
+              "MEDIUM",
+              10
+            ],
+            [
+              "INTERMEDIATE",
+              32
+            ],
+            [
+              "SOFT",
+              10
+            ]
+          ],
+          "laps_completed": 52,
+          "dry": false
+        }
+      }
+    },
+    {
+      "round": 13,
+      "name": "Belgian Grand Prix",
+      "year": 2025,
+      "total_laps": 44,
+      "race_median": 107.53999999999999,
+      "weather": {
+        "TrackTemp": 24.552985074626868,
+        "AirTemp": 17.529477611940298,
+        "Humidity": 79.91044776119404,
+        "Pressure": 965.2067164179105,
+        "WindSpeed": 1.4934701492537314
+      },
+      "pit_loss": 19.31,
+      "ferrari": {
+        "HAM": {
+          "stints": [
+            [
+              "INTERMEDIATE",
+              11
+            ],
+            [
+              "MEDIUM",
+              33
+            ]
+          ],
+          "laps_completed": 44,
+          "dry": false
+        },
+        "LEC": {
+          "stints": [
+            [
+              "INTERMEDIATE",
+              12
+            ],
+            [
+              "MEDIUM",
+              32
+            ]
+          ],
+          "laps_completed": 44,
+          "dry": false
+        }
+      }
+    },
+    {
+      "round": 14,
+      "name": "Hungarian Grand Prix",
+      "year": 2025,
+      "total_laps": 70,
+      "race_median": 82.274,
+      "weather": {
+        "TrackTemp": 31.420713731574867,
+        "AirTemp": 22.05011636927851,
+        "Humidity": 56.966640806826994,
+        "Pressure": 987.1051978277735,
+        "WindSpeed": 1.9698991466252909
+      },
+      "pit_loss": 21.92,
+      "ferrari": {
+        "HAM": {
+          "stints": [
+            [
+              "HARD",
+              42
+            ],
+            [
+              "MEDIUM",
+              27
+            ]
+          ],
+          "laps_completed": 69,
+          "dry": true
+        },
+        "LEC": {
+          "stints": [
+            [
+              "MEDIUM",
+              19
+            ],
+            [
+              "HARD",
+              21
+            ],
+            [
+              "HARD",
+              30
+            ]
+          ],
+          "laps_completed": 70,
+          "dry": true
+        }
+      }
+    },
+    {
+      "round": 15,
+      "name": "Dutch Grand Prix",
+      "year": 2025,
+      "total_laps": 72,
+      "race_median": 76.08,
+      "weather": {
+        "TrackTemp": 27.72555235350624,
+        "AirTemp": 20.019500480307396,
+        "Humidity": 71.68780019212296,
+        "Pressure": 1006.1203650336214,
+        "WindSpeed": 2.3565802113352543
+      },
+      "pit_loss": 23.99,
+      "ferrari": {
+        "HAM": {
+          "stints": [
+            [
+              "MEDIUM",
+              23
+            ]
+          ],
+          "laps_completed": 23,
+          "dry": true
+        },
+        "LEC": {
+          "stints": [
+            [
+              "MEDIUM",
+              22
+            ],
+            [
+              "HARD",
+              30
+            ]
+          ],
+          "laps_completed": 52,
+          "dry": true
+        }
+      }
+    },
+    {
+      "round": 16,
+      "name": "Italian Grand Prix",
+      "year": 2025,
+      "total_laps": 53,
+      "race_median": 83.569,
+      "weather": {
+        "TrackTemp": 42.680634573304154,
+        "AirTemp": 27.03446389496718,
+        "Humidity": 41.76039387308534,
+        "Pressure": 996.5919037199125,
+        "WindSpeed": 2.4917943107221006
+      },
+      "pit_loss": 25.74,
+      "ferrari": {
+        "HAM": {
+          "stints": [
+            [
+              "MEDIUM",
+              38
+            ],
+            [
+              "HARD",
+              15
+            ]
+          ],
+          "laps_completed": 53,
+          "dry": true
+        },
+        "LEC": {
+          "stints": [
+            [
+              "MEDIUM",
+              33
+            ],
+            [
+              "HARD",
+              20
+            ]
+          ],
+          "laps_completed": 53,
+          "dry": true
+        }
+      }
+    },
+    {
+      "round": 17,
+      "name": "Azerbaijan Grand Prix",
+      "year": 2025,
+      "total_laps": 51,
+      "race_median": 106.095,
+      "weather": {
+        "TrackTemp": 25.076733254994124,
+        "AirTemp": 20.478143360752057,
+        "Humidity": 59.98237367802585,
+        "Pressure": 1021.6009400705054,
+        "WindSpeed": 1.4772032902467684
+      },
+      "pit_loss": 23.52,
+      "ferrari": {
+        "HAM": {
+          "stints": [
+            [
+              "HARD",
+              36
+            ],
+            [
+              "MEDIUM",
+              15
+            ]
+          ],
+          "laps_completed": 51,
+          "dry": true
+        },
+        "LEC": {
+          "stints": [
+            [
+              "MEDIUM",
+              19
+            ],
+            [
+              "HARD",
+              32
+            ]
+          ],
+          "laps_completed": 51,
+          "dry": true
+        }
+      }
+    },
+    {
+      "round": 18,
+      "name": "Singapore Grand Prix",
+      "year": 2025,
+      "total_laps": 62,
+      "race_median": 97.949,
+      "weather": {
+        "TrackTemp": 33.81937984496124,
+        "AirTemp": 29.242118863049093,
+        "Humidity": 72.97588285960379,
+        "Pressure": 1011.0293712316969,
+        "WindSpeed": 1.1780361757105942
+      },
+      "pit_loss": 31.16,
+      "ferrari": {
+        "HAM": {
+          "stints": [
+            [
+              "MEDIUM",
+              24
+            ],
+            [
+              "HARD",
+              22
+            ],
+            [
+              "SOFT",
+              16
+            ]
+          ],
+          "laps_completed": 62,
+          "dry": true
+        },
+        "LEC": {
+          "stints": [
+            [
+              "MEDIUM",
+              21
+            ],
+            [
+              "HARD",
+              41
+            ]
+          ],
+          "laps_completed": 62,
+          "dry": true
+        }
+      }
+    },
+    {
+      "round": 19,
+      "name": "United States Grand Prix",
+      "year": 2025,
+      "total_laps": 56,
+      "race_median": 100.092,
+      "weather": {
+        "TrackTemp": 45.72910602910602,
+        "AirTemp": 28.81798336798337,
+        "Humidity": 20.876299376299375,
+        "Pressure": 1000.7679833679834,
+        "WindSpeed": 1.7508316008316007
+      },
+      "pit_loss": 21.07,
+      "ferrari": {
+        "HAM": {
+          "stints": [
+            [
+              "MEDIUM",
+              31
+            ],
+            [
+              "SOFT",
+              25
+            ]
+          ],
+          "laps_completed": 56,
+          "dry": true
+        },
+        "LEC": {
+          "stints": [
+            [
+              "SOFT",
+              22
+            ],
+            [
+              "MEDIUM",
+              34
+            ]
+          ],
+          "laps_completed": 56,
+          "dry": true
+        }
+      }
+    },
+    {
+      "round": 20,
+      "name": "Mexico City Grand Prix",
+      "year": 2025,
+      "total_laps": 71,
+      "race_median": 82.69149999999999,
+      "weather": {
+        "TrackTemp": 49.846093749999994,
+        "AirTemp": 26.72795138888889,
+        "Humidity": 22.55295138888889,
+        "Pressure": 780.6434895833332,
+        "WindSpeed": 1.9406249999999998
+      },
+      "pit_loss": 23.74,
+      "ferrari": {
+        "HAM": {
+          "stints": [
+            [
+              "SOFT",
+              23
+            ],
+            [
+              "MEDIUM",
+              24
+            ],
+            [
+              "SOFT",
+              24
+            ]
+          ],
+          "laps_completed": 71,
+          "dry": true
+        },
+        "LEC": {
+          "stints": [
+            [
+              "SOFT",
+              31
+            ],
+            [
+              "MEDIUM",
+              40
+            ]
+          ],
+          "laps_completed": 71,
+          "dry": true
+        }
+      }
+    },
+    {
+      "round": 21,
+      "name": "S\u00e3o Paulo Grand Prix",
+      "year": 2025,
+      "total_laps": 71,
+      "race_median": 74.764,
+      "weather": {
+        "TrackTemp": 30.828598665395614,
+        "AirTemp": 17.390467111534793,
+        "Humidity": 69.74165872259294,
+        "Pressure": 929.5771210676835,
+        "WindSpeed": 1.5842707340324118
+      },
+      "pit_loss": 21.97,
+      "ferrari": {
+        "HAM": {
+          "stints": [
+            [
+              "SOFT",
+              2
+            ],
+            [
+              "HARD",
+              12
+            ],
+            [
+              "MEDIUM",
+              18
+            ],
+            [
+              "MEDIUM",
+              5
+            ]
+          ],
+          "laps_completed": 37,
+          "dry": true
+        },
+        "LEC": {
+          "stints": [
+            [
+              "MEDIUM",
+              6
+            ]
+          ],
+          "laps_completed": 6,
+          "dry": true
+        }
+      }
+    },
+    {
+      "round": 22,
+      "name": "Las Vegas Grand Prix",
+      "year": 2025,
+      "total_laps": 50,
+      "race_median": 96.0765,
+      "weather": {
+        "TrackTemp": 17.30184210526316,
+        "AirTemp": 16.537105263157894,
+        "Humidity": 38.410526315789475,
+        "Pressure": 941.8155263157893,
+        "WindSpeed": 1.9205263157894736
+      },
+      "pit_loss": 24.81,
+      "ferrari": {
+        "HAM": {
+          "stints": [
+            [
+              "HARD",
+              29
+            ],
+            [
+              "MEDIUM",
+              21
+            ]
+          ],
+          "laps_completed": 50,
+          "dry": true
+        },
+        "LEC": {
+          "stints": [
+            [
+              "MEDIUM",
+              24
+            ],
+            [
+              "HARD",
+              26
+            ]
+          ],
+          "laps_completed": 50,
+          "dry": true
+        }
+      }
+    },
+    {
+      "round": 23,
+      "name": "Qatar Grand Prix",
+      "year": 2025,
+      "total_laps": 57,
+      "race_median": 86.164,
+      "weather": {
+        "TrackTemp": 27.609544468546638,
+        "AirTemp": 22.21236442516269,
+        "Humidity": 70.91865509761388,
+        "Pressure": 1016.2254880694145,
+        "WindSpeed": 0.9237527114967462
+      },
+      "pit_loss": 28.04,
+      "ferrari": {
+        "HAM": {
+          "stints": [
+            [
+              "SOFT",
+              7
+            ],
+            [
+              "MEDIUM",
+              25
+            ],
+            [
+              "MEDIUM",
+              25
+            ]
+          ],
+          "laps_completed": 57,
+          "dry": true
+        },
+        "LEC": {
+          "stints": [
+            [
+              "MEDIUM",
+              7
+            ],
+            [
+              "MEDIUM",
+              25
+            ],
+            [
+              "HARD",
+              25
+            ]
+          ],
+          "laps_completed": 57,
+          "dry": true
+        }
+      }
+    },
+    {
+      "round": 24,
+      "name": "Abu Dhabi Grand Prix",
+      "year": 2025,
+      "total_laps": 58,
+      "race_median": 89.65299999999999,
+      "weather": {
+        "TrackTemp": 30.224861367837338,
+        "AirTemp": 26.347042513863215,
+        "Humidity": 63.35674676524954,
+        "Pressure": 1016.866358595194,
+        "WindSpeed": 1.6207024029574861
+      },
+      "pit_loss": 23.48,
+      "ferrari": {
+        "HAM": {
+          "stints": [
+            [
+              "SOFT",
+              8
+            ],
+            [
+              "HARD",
+              23
+            ],
+            [
+              "MEDIUM",
+              27
+            ]
+          ],
+          "laps_completed": 58,
+          "dry": true
+        },
+        "LEC": {
+          "stints": [
+            [
+              "MEDIUM",
+              16
+            ],
+            [
+              "HARD",
+              23
+            ],
+            [
+              "MEDIUM",
+              19
+            ]
+          ],
+          "laps_completed": 58,
+          "dry": true
+        }
+      }
+    }
+  ],
+  "live": {
+    "best_model": "Random Forest",
+    "model_files": {
+      "Ridge regression": "live_ridge_regression.joblib",
+      "K-nearest neighbours": "live_k_nearest_neighbours.joblib",
+      "Random Forest": "live_random_forest.joblib",
+      "XGBoost": "live_xgboost.joblib",
+      "LightGBM": "live_lightgbm.joblib",
+      "CatBoost": "live_catboost.joblib",
+      "NGBoost": "live_ngboost.joblib"
+    },
+    "best_params": {
+      "Ridge regression": {
+        "model__alpha": 0.1
+      },
+      "K-nearest neighbours": {
+        "model__n_neighbors": 50
+      },
+      "Random Forest": {
+        "max_depth": 12,
+        "min_samples_leaf": 20
+      },
+      "XGBoost": {
+        "max_depth": 4,
+        "n_estimators": 600
+      },
+      "LightGBM": {
+        "num_leaves": 15
+      },
+      "CatBoost": {
+        "depth": 4
+      },
+      "NGBoost": {
+        "model__Base__max_depth": 3
+      }
+    },
+    "test_laps": 21151,
+    "train_laps": 90526,
+    "baseline_mae": 0.96171432563049,
+    "naive_mae": 0.41139634059855323,
+    "best_mae": 0.3578172631057514
+  }
+}

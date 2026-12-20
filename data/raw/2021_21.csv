@@ -1,0 +1,846 @@
+Driver,Team,LapNumber,Stint,Compound,TyreLife,FreshTyre,TrackStatus,Position,IsAccurate,Deleted,LapTimeSec,PitInLap,PitOutLap,AirTemp,TrackTemp,Humidity,Pressure,WindSpeed,Rainfall,Year,Round,EventName
+GAS,AlphaTauri,1.0,1.0,MEDIUM,8.0,False,1,8.0,False,,101.926,False,False,28.6,32.0,77.3,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,2.0,1.0,MEDIUM,9.0,False,1,8.0,True,,96.492,False,False,28.6,32.0,76.6,1013.7,0.4,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,3.0,1.0,MEDIUM,10.0,False,1,8.0,True,,95.872,False,False,28.7,32.0,76.7,1013.8,0.5,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,4.0,1.0,MEDIUM,11.0,False,1,8.0,True,,95.49,False,False,28.7,32.0,76.4,1013.6,0.3,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,5.0,1.0,MEDIUM,12.0,False,1,8.0,True,,95.431,False,False,28.8,32.0,75.9,1013.7,0.1,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,6.0,1.0,MEDIUM,13.0,False,1,8.0,True,,95.276,False,False,29.0,32.2,75.2,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,7.0,1.0,MEDIUM,14.0,False,1,8.0,True,,95.806,False,False,29.2,32.2,74.5,1013.6,0.4,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,8.0,1.0,MEDIUM,15.0,False,1,9.0,True,,96.809,False,False,29.2,32.1,74.3,1013.7,0.2,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,9.0,1.0,MEDIUM,16.0,False,12,9.0,True,,95.257,False,False,29.2,32.1,74.5,1013.8,0.4,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,10.0,1.0,MEDIUM,17.0,False,24,9.0,False,,124.284,False,False,29.2,31.9,74.5,1013.8,0.1,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,11.0,1.0,MEDIUM,18.0,False,4,7.0,False,,163.696,False,False,29.2,31.9,74.8,1013.9,0.3,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,12.0,1.0,MEDIUM,19.0,False,4,7.0,False,,166.749,False,False,29.1,31.9,74.7,1013.8,0.4,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,13.0,1.0,MEDIUM,20.0,False,45,7.0,False,,179.573,True,False,28.9,31.6,74.8,1013.8,0.3,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,14.0,2.0,HARD,1.0,True,1,7.0,False,,,False,True,28.6,31.2,78.0,1013.9,0.4,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,15.0,2.0,HARD,2.0,True,125,6.0,False,,207.223,True,False,28.7,31.2,77.6,1013.9,0.5,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,16.0,3.0,HARD,3.0,False,1,6.0,False,,,False,True,28.5,31.1,78.2,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,17.0,3.0,HARD,4.0,False,1,6.0,True,,145.672,False,False,28.6,31.1,77.8,1014.0,0.5,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,18.0,3.0,HARD,5.0,False,1,6.0,True,,95.689,False,False,28.7,30.8,78.3,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,19.0,3.0,HARD,6.0,False,1,6.0,True,,94.498,False,False,28.7,31.4,77.7,1013.8,0.3,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,20.0,3.0,HARD,7.0,False,1,6.0,True,,94.262,False,False,28.8,31.5,77.4,1013.9,0.1,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,21.0,3.0,HARD,8.0,False,1,6.0,True,,94.087,False,False,29.0,31.8,76.4,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,22.0,3.0,HARD,9.0,False,1,6.0,True,,94.132,False,False,29.1,32.0,76.4,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,23.0,3.0,HARD,10.0,False,126,6.0,False,,108.505,False,False,29.1,31.1,76.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,24.0,3.0,HARD,11.0,False,671,6.0,False,,110.008,False,False,29.2,31.7,76.2,1014.0,0.1,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,25.0,3.0,HARD,12.0,False,1,6.0,True,,94.188,False,False,29.2,31.7,75.8,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,26.0,3.0,HARD,13.0,False,1,6.0,True,,93.957,False,False,29.1,31.2,76.2,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,27.0,3.0,HARD,14.0,False,16,6.0,False,,103.051,False,False,29.1,31.1,76.5,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,28.0,3.0,HARD,15.0,False,671,6.0,False,,98.034,False,False,29.1,31.1,76.6,1013.9,0.1,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,29.0,3.0,HARD,16.0,False,16,6.0,False,,114.524,False,False,29.1,31.0,76.4,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,30.0,3.0,HARD,17.0,False,6,6.0,False,,127.164,False,False,29.1,31.1,76.5,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,31.0,3.0,HARD,18.0,False,6,6.0,False,,127.307,False,False,29.1,31.3,76.3,1014.0,0.1,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,32.0,3.0,HARD,19.0,False,671,6.0,False,,125.168,False,False,29.0,31.0,76.6,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,33.0,3.0,HARD,20.0,False,1,6.0,True,,94.34,False,False,28.9,31.0,77.0,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,34.0,3.0,HARD,21.0,False,1,6.0,True,,93.488,False,False,28.9,30.7,77.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,35.0,3.0,HARD,22.0,False,16,6.0,False,,101.734,False,False,28.9,31.0,77.2,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,36.0,3.0,HARD,23.0,False,671,6.0,False,,96.762,False,False,29.0,31.1,77.2,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,37.0,3.0,HARD,24.0,False,1,6.0,True,,92.881,False,False,28.9,31.1,76.9,1014.1,0.2,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,38.0,3.0,HARD,25.0,False,1,6.0,True,,93.204,False,False,28.9,30.8,77.0,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,39.0,3.0,HARD,26.0,False,1,6.0,True,,92.765,False,False,29.0,31.3,76.4,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,40.0,3.0,HARD,27.0,False,1,6.0,True,,92.82,False,False,29.0,31.3,75.8,1014.1,0.2,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,41.0,3.0,HARD,28.0,False,1,6.0,True,,92.822,False,False,29.0,31.1,75.2,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,42.0,3.0,HARD,29.0,False,1,6.0,True,,92.549,False,False,29.0,30.9,75.0,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,43.0,3.0,HARD,30.0,False,1,6.0,True,,92.858,False,False,29.0,30.9,74.9,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,44.0,3.0,HARD,31.0,False,1,6.0,True,,92.467,False,False,29.0,31.0,74.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,45.0,3.0,HARD,32.0,False,1,6.0,True,,92.383,False,False,29.0,31.1,74.1,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,46.0,3.0,HARD,33.0,False,1,6.0,True,,92.297,False,False,28.9,30.8,74.1,1014.1,0.4,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,47.0,3.0,HARD,34.0,False,1,6.0,True,,92.423,False,False,28.9,30.8,73.9,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,48.0,3.0,HARD,35.0,False,1,6.0,True,,92.511,False,False,28.9,30.6,74.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,49.0,3.0,HARD,36.0,False,1,6.0,True,,92.982,False,False,28.9,30.8,74.0,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+GAS,AlphaTauri,50.0,3.0,HARD,37.0,False,1,6.0,True,,93.008,False,False,28.9,30.9,73.8,1014.0,0.1,False,2021,21,Saudi Arabian Grand Prix
+PER,Red Bull Racing,1.0,1.0,MEDIUM,8.0,False,1,5.0,False,,99.056,False,False,28.6,32.0,77.3,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+PER,Red Bull Racing,2.0,1.0,MEDIUM,9.0,False,1,5.0,True,,95.303,False,False,28.6,32.0,76.6,1013.7,0.4,False,2021,21,Saudi Arabian Grand Prix
+PER,Red Bull Racing,3.0,1.0,MEDIUM,10.0,False,1,5.0,True,,94.461,False,False,28.7,32.0,76.7,1013.8,0.5,False,2021,21,Saudi Arabian Grand Prix
+PER,Red Bull Racing,4.0,1.0,MEDIUM,11.0,False,1,5.0,True,,94.474,False,False,28.7,32.0,76.4,1013.6,0.3,False,2021,21,Saudi Arabian Grand Prix
+PER,Red Bull Racing,5.0,1.0,MEDIUM,12.0,False,1,5.0,True,,94.356,False,False,28.8,32.0,75.9,1013.7,0.1,False,2021,21,Saudi Arabian Grand Prix
+PER,Red Bull Racing,6.0,1.0,MEDIUM,13.0,False,1,5.0,True,,94.171,False,False,29.0,32.2,75.2,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+PER,Red Bull Racing,7.0,1.0,MEDIUM,14.0,False,1,5.0,True,,95.151,False,False,29.2,32.2,74.5,1013.6,0.4,False,2021,21,Saudi Arabian Grand Prix
+PER,Red Bull Racing,8.0,1.0,MEDIUM,15.0,False,1,5.0,True,,94.421,False,False,29.2,32.1,74.3,1013.7,0.2,False,2021,21,Saudi Arabian Grand Prix
+PER,Red Bull Racing,9.0,1.0,MEDIUM,16.0,False,1,5.0,True,,94.138,False,False,29.2,32.1,74.5,1013.8,0.4,False,2021,21,Saudi Arabian Grand Prix
+PER,Red Bull Racing,10.0,1.0,MEDIUM,17.0,False,124,5.0,False,,125.84,True,False,29.2,31.9,74.5,1013.8,0.1,False,2021,21,Saudi Arabian Grand Prix
+PER,Red Bull Racing,11.0,2.0,HARD,1.0,True,4,8.0,False,,176.055,False,True,29.2,31.9,74.8,1013.9,0.3,False,2021,21,Saudi Arabian Grand Prix
+PER,Red Bull Racing,12.0,2.0,HARD,2.0,True,4,8.0,False,,166.473,False,False,29.1,31.9,74.7,1013.8,0.4,False,2021,21,Saudi Arabian Grand Prix
+PER,Red Bull Racing,13.0,2.0,HARD,3.0,True,45,8.0,False,,180.851,True,False,28.9,31.6,74.8,1013.8,0.3,False,2021,21,Saudi Arabian Grand Prix
+PER,Red Bull Racing,14.0,3.0,MEDIUM,1.0,True,1,8.0,False,,,False,True,28.6,31.2,78.0,1013.9,0.4,False,2021,21,Saudi Arabian Grand Prix
+PER,Red Bull Racing,15.0,3.0,MEDIUM,2.0,True,12,,False,,,False,False,28.7,31.2,77.6,1013.9,0.5,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,1.0,1.0,MEDIUM,1.0,True,1,11.0,False,,103.891,False,False,28.6,32.0,77.3,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,2.0,1.0,MEDIUM,2.0,True,1,10.0,True,,96.375,False,False,28.6,32.0,76.6,1013.7,0.4,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,3.0,1.0,MEDIUM,3.0,True,1,10.0,True,,96.275,False,False,28.7,32.0,76.7,1013.8,0.5,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,4.0,1.0,MEDIUM,4.0,True,1,10.0,True,,95.464,False,False,28.8,31.9,76.6,1013.7,0.4,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,5.0,1.0,MEDIUM,5.0,True,1,10.0,True,,95.748,False,False,28.8,32.0,75.9,1013.7,0.1,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,6.0,1.0,MEDIUM,6.0,True,1,10.0,True,,95.849,False,False,29.0,32.2,75.2,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,7.0,1.0,MEDIUM,7.0,True,1,11.0,True,,96.974,False,False,29.2,32.2,74.5,1013.6,0.4,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,8.0,1.0,MEDIUM,8.0,True,1,12.0,True,,97.134,False,False,29.2,32.1,74.3,1013.7,0.2,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,9.0,1.0,MEDIUM,9.0,True,124,12.0,False,,95.601,False,False,29.2,32.1,74.8,1013.8,0.6,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,10.0,1.0,MEDIUM,10.0,True,4,13.0,False,,130.761,True,False,29.2,31.9,74.5,1013.8,0.1,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,11.0,2.0,HARD,1.0,True,4,15.0,False,,166.293,False,True,29.2,31.9,74.8,1013.9,0.3,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,12.0,2.0,HARD,2.0,True,4,15.0,False,,163.853,False,False,29.1,31.9,74.7,1013.8,0.4,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,13.0,2.0,HARD,3.0,True,45,15.0,False,,188.223,True,False,28.9,31.6,74.8,1013.8,0.3,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,14.0,3.0,HARD,4.0,False,1,15.0,False,,,False,True,28.6,31.2,78.0,1013.9,0.4,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,15.0,3.0,HARD,5.0,False,125,13.0,False,,205.227,True,False,28.7,31.2,77.6,1013.9,0.5,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,16.0,4.0,HARD,6.0,False,1,13.0,False,,,False,True,28.5,31.1,78.2,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,17.0,4.0,HARD,7.0,False,1,14.0,True,,129.426,False,False,28.6,31.1,77.8,1014.0,0.5,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,18.0,4.0,HARD,8.0,False,1,14.0,True,,97.425,False,False,28.7,30.8,78.3,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,19.0,4.0,HARD,9.0,False,1,14.0,True,,95.602,False,False,28.7,31.4,77.7,1013.8,0.3,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,20.0,4.0,HARD,10.0,False,1,14.0,True,,95.325,False,False,28.8,31.5,77.4,1013.9,0.1,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,21.0,4.0,HARD,11.0,False,1,14.0,True,,95.306,False,False,29.0,31.8,76.4,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,22.0,4.0,HARD,12.0,False,1,14.0,True,,94.145,False,False,29.1,32.0,76.4,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,23.0,4.0,HARD,13.0,False,126,13.0,False,,117.64,False,False,29.1,31.1,76.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,24.0,4.0,HARD,14.0,False,671,13.0,False,,107.176,False,False,29.2,31.7,76.2,1014.0,0.1,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,25.0,4.0,HARD,15.0,False,1,15.0,True,,107.635,False,False,29.2,31.7,75.8,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,26.0,4.0,HARD,16.0,False,1,14.0,True,,95.879,False,False,29.1,31.1,76.6,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,27.0,4.0,HARD,17.0,False,167,14.0,False,,112.289,False,False,29.1,31.1,76.5,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,28.0,4.0,HARD,18.0,False,1,14.0,True,,94.184,False,False,29.1,31.1,76.6,1013.9,0.1,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,29.0,4.0,HARD,19.0,False,16,14.0,False,,126.437,False,False,29.1,31.0,76.7,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,30.0,4.0,HARD,20.0,False,6,14.0,False,,126.321,False,False,29.1,31.3,76.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,31.0,4.0,HARD,21.0,False,6,14.0,False,,127.02,False,False,29.0,30.9,76.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,32.0,4.0,HARD,22.0,False,671,14.0,False,,109.941,False,False,28.9,31.0,76.7,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,33.0,4.0,HARD,23.0,False,1,14.0,True,,93.813,False,False,28.9,30.7,77.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,34.0,4.0,HARD,24.0,False,1,13.0,True,,93.954,False,False,28.9,30.7,77.7,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,35.0,4.0,HARD,25.0,False,167,13.0,False,,109.736,False,False,28.9,31.0,77.2,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,36.0,4.0,HARD,26.0,False,1,13.0,True,,93.673,False,False,29.0,31.1,76.7,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,37.0,4.0,HARD,27.0,False,1,13.0,True,,93.77,False,False,28.9,30.8,77.0,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,38.0,4.0,HARD,28.0,False,1,13.0,True,,93.652,False,False,28.9,30.8,76.7,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,39.0,4.0,HARD,29.0,False,1,13.0,True,,94.054,False,False,29.0,31.3,76.0,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,40.0,4.0,HARD,30.0,False,1,13.0,True,,93.693,False,False,29.0,31.3,75.8,1014.1,0.2,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,41.0,4.0,HARD,31.0,False,1,13.0,True,,94.246,False,False,28.9,30.9,75.2,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,42.0,4.0,HARD,32.0,False,1,13.0,True,,94.117,False,False,29.0,30.9,75.0,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,43.0,4.0,HARD,33.0,False,1,13.0,True,,94.417,False,False,29.0,31.0,74.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,44.0,4.0,HARD,34.0,False,1,13.0,False,,97.519,True,False,29.0,31.0,74.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,45.0,5.0,SOFT,1.0,True,1,13.0,False,,112.878,False,True,29.0,30.7,74.0,1014.1,0.2,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,46.0,5.0,SOFT,2.0,True,1,13.0,True,,91.633,False,False,28.9,30.8,73.9,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,47.0,5.0,SOFT,3.0,True,1,13.0,True,,93.4,False,False,28.9,30.6,74.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,48.0,5.0,SOFT,4.0,True,1,13.0,True,,95.982,False,False,28.9,30.8,74.0,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+ALO,Alpine,49.0,5.0,SOFT,5.0,True,1,14.0,True,,93.542,False,False,28.9,30.9,73.8,1014.0,0.1,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,1.0,1.0,MEDIUM,6.0,False,1,4.0,False,,98.491,False,False,28.6,32.0,77.3,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,2.0,1.0,MEDIUM,7.0,False,1,4.0,True,,95.006,False,False,28.6,32.0,76.6,1013.7,0.4,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,3.0,1.0,MEDIUM,8.0,False,1,4.0,True,,94.497,False,False,28.7,32.0,76.7,1013.8,0.5,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,4.0,1.0,MEDIUM,9.0,False,1,4.0,True,,94.414,False,False,28.7,32.0,76.4,1013.6,0.3,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,5.0,1.0,MEDIUM,10.0,False,1,4.0,True,,94.15,False,False,28.8,32.0,75.9,1013.7,0.1,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,6.0,1.0,MEDIUM,11.0,False,1,4.0,True,,94.186,False,False,29.0,32.2,75.2,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,7.0,1.0,MEDIUM,12.0,False,1,4.0,True,,94.155,False,False,29.2,32.2,74.5,1013.6,0.4,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,8.0,1.0,MEDIUM,13.0,False,1,4.0,True,,93.976,False,False,29.2,32.1,74.3,1013.7,0.2,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,9.0,1.0,MEDIUM,14.0,False,1,4.0,True,,93.963,False,False,29.2,32.1,74.5,1013.8,0.4,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,10.0,1.0,MEDIUM,15.0,False,124,4.0,False,,125.296,True,False,29.2,31.9,74.5,1013.8,0.1,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,11.0,2.0,HARD,1.0,True,4,6.0,False,,174.515,False,True,29.2,31.9,74.8,1013.9,0.3,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,12.0,2.0,HARD,2.0,True,4,6.0,False,,168.391,False,False,29.1,31.9,74.7,1013.8,0.4,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,13.0,2.0,HARD,3.0,True,45,6.0,False,,179.19,True,False,28.9,31.6,74.8,1013.8,0.3,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,14.0,3.0,HARD,4.0,False,1,6.0,False,,,False,True,28.6,31.2,78.0,1013.9,0.4,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,15.0,3.0,HARD,5.0,False,125,7.0,False,,213.042,True,False,28.7,31.1,77.9,1013.9,0.5,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,16.0,4.0,HARD,6.0,False,1,7.0,False,,,False,True,28.5,31.1,78.2,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,17.0,4.0,HARD,7.0,False,1,10.0,True,,145.319,False,False,28.6,31.1,77.8,1014.0,0.5,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,18.0,4.0,HARD,8.0,False,1,10.0,True,,96.483,False,False,28.7,30.8,78.3,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,19.0,4.0,HARD,9.0,False,1,10.0,True,,95.072,False,False,28.7,31.4,77.7,1013.8,0.3,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,20.0,4.0,HARD,10.0,False,1,10.0,True,,94.841,False,False,28.8,31.5,77.4,1013.9,0.1,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,21.0,4.0,HARD,11.0,False,1,10.0,True,,94.571,False,False,29.0,31.8,76.4,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,22.0,4.0,HARD,12.0,False,1,10.0,True,,94.605,False,False,29.1,32.0,76.4,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,23.0,4.0,HARD,13.0,False,126,8.0,False,,113.316,False,False,29.1,31.1,76.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,24.0,4.0,HARD,14.0,False,671,9.0,False,,113.089,False,False,29.2,31.7,76.2,1014.0,0.1,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,25.0,4.0,HARD,15.0,False,1,9.0,True,,93.642,False,False,29.2,31.7,75.8,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,26.0,4.0,HARD,16.0,False,1,9.0,True,,93.086,False,False,29.1,31.1,76.6,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,27.0,4.0,HARD,17.0,False,167,9.0,False,,107.933,False,False,29.1,31.1,76.5,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,28.0,4.0,HARD,18.0,False,71,9.0,False,,94.874,False,False,29.1,31.1,76.6,1013.9,0.1,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,29.0,4.0,HARD,19.0,False,16,9.0,False,,119.441,False,False,29.1,31.0,76.4,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,30.0,4.0,HARD,20.0,False,6,9.0,False,,127.797,False,False,29.1,31.1,76.5,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,31.0,4.0,HARD,21.0,False,6,9.0,False,,127.664,False,False,29.0,30.9,76.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,32.0,4.0,HARD,22.0,False,671,9.0,False,,118.029,False,False,28.9,31.0,76.7,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,33.0,4.0,HARD,23.0,False,1,9.0,True,,92.704,False,False,28.9,30.7,77.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,34.0,4.0,HARD,24.0,False,1,9.0,True,,92.257,False,False,28.9,30.7,77.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,35.0,4.0,HARD,25.0,False,167,9.0,False,,106.036,False,False,28.9,31.0,77.2,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,36.0,4.0,HARD,26.0,False,71,9.0,False,,93.209,False,False,29.0,31.1,76.7,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,37.0,4.0,HARD,27.0,False,1,9.0,True,,92.066,False,False,28.9,31.1,76.9,1014.1,0.2,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,38.0,4.0,HARD,28.0,False,1,9.0,True,,92.745,False,False,28.9,30.8,76.7,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,39.0,4.0,HARD,29.0,False,1,8.0,True,,92.028,False,False,29.0,31.3,76.4,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,40.0,4.0,HARD,30.0,False,1,8.0,True,,92.145,False,False,29.0,31.3,75.8,1014.1,0.2,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,41.0,4.0,HARD,31.0,False,1,8.0,True,,91.883,False,False,29.0,31.1,75.2,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,42.0,4.0,HARD,32.0,False,1,8.0,True,,92.094,False,False,29.0,30.9,75.0,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,43.0,4.0,HARD,33.0,False,1,8.0,True,,92.395,False,False,29.0,30.9,74.9,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,44.0,4.0,HARD,34.0,False,1,8.0,True,,91.71,False,False,29.0,31.0,74.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,45.0,4.0,HARD,35.0,False,1,8.0,True,,91.745,False,False,29.0,31.1,74.1,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,46.0,4.0,HARD,36.0,False,1,8.0,True,,91.601,False,False,28.9,30.8,74.1,1014.1,0.4,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,47.0,4.0,HARD,37.0,False,1,8.0,True,,92.251,False,False,28.9,30.8,73.9,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,48.0,4.0,HARD,38.0,False,1,8.0,True,,92.716,False,False,28.9,30.6,74.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,49.0,4.0,HARD,39.0,False,1,7.0,True,,91.992,False,False,28.9,30.8,74.0,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+LEC,Ferrari,50.0,4.0,HARD,40.0,False,1,7.0,True,,93.431,False,False,28.9,30.9,73.8,1014.0,0.1,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,1.0,1.0,MEDIUM,1.0,True,1,16.0,False,,106.177,False,False,28.6,32.0,77.3,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,2.0,1.0,MEDIUM,2.0,True,1,16.0,True,,99.25,False,False,28.6,32.0,76.6,1013.7,0.4,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,3.0,1.0,MEDIUM,3.0,True,1,17.0,True,,99.266,False,False,28.7,32.0,76.7,1013.8,0.5,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,4.0,1.0,MEDIUM,4.0,True,1,16.0,True,,95.852,False,False,28.8,31.9,76.6,1013.7,0.4,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,5.0,1.0,MEDIUM,5.0,True,1,16.0,True,,96.551,False,False,28.8,32.0,75.9,1013.7,0.1,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,6.0,1.0,MEDIUM,6.0,True,1,16.0,True,,95.825,False,False,29.0,32.2,75.2,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,7.0,1.0,MEDIUM,7.0,True,1,16.0,True,,95.818,False,False,29.2,32.2,74.5,1013.6,0.4,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,8.0,1.0,MEDIUM,8.0,True,1,16.0,True,,95.907,False,False,29.2,32.1,74.3,1013.7,0.2,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,9.0,1.0,MEDIUM,9.0,True,124,16.0,False,,102.354,True,False,29.2,32.1,74.8,1013.8,0.6,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,10.0,2.0,HARD,2.0,False,4,19.0,False,,147.675,False,True,29.2,31.9,74.5,1013.8,0.1,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,11.0,2.0,HARD,3.0,False,4,18.0,False,,142.383,False,False,29.2,32.3,74.4,1013.8,0.2,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,12.0,2.0,HARD,4.0,False,4,18.0,False,,164.326,False,False,29.1,31.9,74.7,1013.8,0.4,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,13.0,2.0,HARD,5.0,False,45,18.0,False,,204.891,True,False,28.9,31.6,74.8,1013.8,0.3,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,14.0,3.0,HARD,6.0,False,1,18.0,False,,,False,True,28.6,31.2,78.0,1013.9,0.4,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,15.0,3.0,HARD,7.0,False,125,14.0,False,,199.187,True,False,28.7,31.2,77.6,1013.9,0.5,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,16.0,4.0,MEDIUM,1.0,False,1,14.0,False,,,False,True,28.5,31.1,78.2,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,17.0,4.0,MEDIUM,2.0,False,1,12.0,True,,125.491,False,False,28.6,31.1,77.8,1014.0,0.5,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,18.0,4.0,MEDIUM,3.0,False,1,12.0,True,,97.049,False,False,28.7,30.8,78.3,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,19.0,4.0,MEDIUM,4.0,False,1,12.0,True,,95.575,False,False,28.7,31.4,77.7,1013.8,0.3,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,20.0,4.0,MEDIUM,5.0,False,1,12.0,True,,95.12,False,False,28.8,31.5,77.4,1013.9,0.1,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,21.0,4.0,MEDIUM,6.0,False,1,12.0,True,,94.766,False,False,29.0,31.8,76.4,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,22.0,4.0,MEDIUM,7.0,False,1,12.0,True,,94.699,False,False,29.1,32.0,76.4,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,23.0,4.0,MEDIUM,8.0,False,126,10.0,False,,115.617,False,False,29.1,31.1,76.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,24.0,4.0,MEDIUM,9.0,False,671,10.0,False,,109.205,False,False,29.2,31.7,76.2,1014.0,0.1,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,25.0,4.0,MEDIUM,10.0,False,1,10.0,True,,94.708,False,False,29.2,31.7,75.8,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,26.0,4.0,MEDIUM,11.0,False,1,10.0,True,,94.727,False,False,29.1,31.1,76.6,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,27.0,4.0,MEDIUM,12.0,False,167,10.0,False,,110.281,False,False,29.1,31.1,76.5,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,28.0,4.0,MEDIUM,13.0,False,1,10.0,True,,95.382,False,False,29.1,31.1,76.6,1013.9,0.1,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,29.0,4.0,MEDIUM,14.0,False,16,10.0,False,,123.542,False,False,29.1,31.0,76.7,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,30.0,4.0,MEDIUM,15.0,False,6,10.0,False,,124.984,False,False,29.1,31.3,76.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,31.0,4.0,MEDIUM,16.0,False,6,10.0,False,,126.64,False,False,29.0,30.9,76.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,32.0,4.0,MEDIUM,17.0,False,671,10.0,False,,118.181,False,False,28.9,31.0,76.7,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,33.0,4.0,MEDIUM,18.0,False,1,10.0,True,,94.041,False,False,28.9,30.7,77.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,34.0,4.0,MEDIUM,19.0,False,1,10.0,True,,93.569,False,False,28.9,30.7,77.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,35.0,4.0,MEDIUM,20.0,False,167,10.0,False,,110.932,False,False,28.9,31.0,77.2,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,36.0,4.0,MEDIUM,21.0,False,1,10.0,True,,93.966,False,False,29.0,31.1,76.7,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,37.0,4.0,MEDIUM,22.0,False,1,11.0,True,,95.178,False,False,28.9,31.1,76.9,1014.1,0.2,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,38.0,4.0,MEDIUM,23.0,False,1,11.0,True,,93.365,False,False,28.9,30.8,76.7,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,39.0,4.0,MEDIUM,24.0,False,1,11.0,True,,93.65,False,False,29.0,31.3,76.4,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,40.0,4.0,MEDIUM,25.0,False,1,11.0,True,,93.381,False,False,29.0,31.3,75.8,1014.1,0.2,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,41.0,4.0,MEDIUM,26.0,False,1,11.0,True,,93.329,False,False,28.9,30.9,75.2,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,42.0,4.0,MEDIUM,27.0,False,1,11.0,True,,93.223,False,False,29.0,30.9,75.0,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,43.0,4.0,MEDIUM,28.0,False,1,11.0,True,,93.075,False,False,29.0,31.0,74.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,44.0,4.0,MEDIUM,29.0,False,1,11.0,True,,93.704,False,False,29.0,31.0,74.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,45.0,4.0,MEDIUM,30.0,False,1,11.0,True,,92.804,False,False,29.0,30.7,74.0,1014.1,0.2,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,46.0,4.0,MEDIUM,31.0,False,1,11.0,True,,93.359,False,False,28.9,30.8,74.1,1014.1,0.4,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,47.0,4.0,MEDIUM,32.0,False,1,11.0,True,,93.483,False,False,28.9,30.8,73.7,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,48.0,4.0,MEDIUM,33.0,False,1,11.0,True,,93.018,False,False,28.9,30.6,74.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,49.0,4.0,MEDIUM,34.0,False,1,11.0,True,,92.844,False,False,28.9,30.8,74.0,1014.1,0.2,False,2021,21,Saudi Arabian Grand Prix
+STR,Aston Martin,50.0,4.0,MEDIUM,35.0,False,1,11.0,True,,93.565,False,False,28.9,30.9,73.6,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,1.0,1.0,MEDIUM,8.0,False,1,12.0,False,,104.425,False,False,28.6,32.0,77.3,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,2.0,1.0,MEDIUM,9.0,False,1,12.0,True,,97.397,False,False,28.6,32.0,76.6,1013.7,0.4,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,3.0,1.0,MEDIUM,10.0,False,1,12.0,True,,96.504,False,False,28.7,32.0,76.7,1013.8,0.5,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,4.0,1.0,MEDIUM,11.0,False,1,13.0,True,,97.094,False,False,28.8,31.9,76.6,1013.7,0.4,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,5.0,1.0,MEDIUM,12.0,False,1,13.0,True,,95.827,False,False,28.8,32.0,75.9,1013.7,0.1,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,6.0,1.0,MEDIUM,13.0,False,1,13.0,True,,95.405,False,False,29.0,32.2,75.2,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,7.0,1.0,MEDIUM,14.0,False,1,13.0,True,,95.847,False,False,29.2,32.2,74.5,1013.6,0.4,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,8.0,1.0,MEDIUM,15.0,False,1,13.0,True,,95.72,False,False,29.2,32.1,74.3,1013.7,0.2,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,9.0,1.0,MEDIUM,16.0,False,124,13.0,False,,95.805,False,False,29.2,32.1,74.8,1013.8,0.6,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,10.0,1.0,MEDIUM,17.0,False,4,12.0,False,,128.549,False,False,29.2,31.9,74.5,1013.8,0.1,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,11.0,1.0,MEDIUM,18.0,False,4,11.0,False,,159.7,False,False,29.2,31.9,74.8,1013.9,0.3,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,12.0,1.0,MEDIUM,19.0,False,4,11.0,False,,165.032,False,False,29.1,31.9,74.7,1013.8,0.4,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,13.0,1.0,MEDIUM,20.0,False,45,11.0,False,,182.949,True,False,28.9,31.6,74.8,1013.8,0.3,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,14.0,2.0,HARD,1.0,True,1,11.0,False,,,False,True,28.6,31.2,78.0,1013.9,0.4,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,15.0,2.0,HARD,2.0,True,125,12.0,False,,216.141,True,False,28.7,31.2,77.6,1013.9,0.5,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,16.0,3.0,MEDIUM,3.0,False,1,12.0,False,,,False,True,28.5,31.1,78.2,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,17.0,3.0,MEDIUM,4.0,False,1,9.0,True,,129.43,False,False,28.6,31.1,77.8,1014.0,0.5,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,18.0,3.0,MEDIUM,5.0,False,1,9.0,True,,96.474,False,False,28.7,30.8,78.3,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,19.0,3.0,MEDIUM,6.0,False,1,9.0,True,,95.041,False,False,28.7,31.4,77.7,1013.8,0.3,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,20.0,3.0,MEDIUM,7.0,False,1,9.0,True,,94.744,False,False,28.8,31.5,77.4,1013.9,0.1,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,21.0,3.0,MEDIUM,8.0,False,1,9.0,True,,94.592,False,False,29.0,31.8,76.4,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,22.0,3.0,MEDIUM,9.0,False,1,9.0,True,,93.928,False,False,29.1,32.0,76.4,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,23.0,3.0,MEDIUM,10.0,False,1267,16.0,False,,166.858,True,False,29.1,31.1,76.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,24.0,4.0,HARD,3.0,False,71,16.0,False,,121.649,False,True,29.2,31.7,76.0,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,25.0,4.0,HARD,4.0,False,1,16.0,True,,94.173,False,False,29.1,31.2,76.2,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,26.0,4.0,HARD,5.0,False,16,16.0,False,,100.268,False,False,29.1,31.1,76.5,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,27.0,4.0,HARD,6.0,False,671,16.0,False,,104.139,False,False,29.1,31.2,76.4,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,28.0,4.0,HARD,7.0,False,16,16.0,False,,107.75,False,False,29.1,31.0,76.4,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,29.0,4.0,HARD,8.0,False,6,16.0,False,,126.496,False,False,29.1,31.1,76.5,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,30.0,4.0,HARD,9.0,False,6,16.0,False,,127.974,False,False,29.1,31.3,76.3,1014.0,0.1,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,31.0,4.0,HARD,10.0,False,6,16.0,False,,125.914,False,False,29.0,31.0,76.6,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,32.0,4.0,HARD,11.0,False,671,16.0,False,,97.981,False,False,28.9,31.0,77.0,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,33.0,4.0,HARD,12.0,False,1,16.0,True,,93.208,False,False,28.9,30.7,77.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,34.0,4.0,HARD,13.0,False,1,16.0,True,,93.095,False,False,28.9,30.7,77.7,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,35.0,4.0,HARD,14.0,False,167,16.0,False,,104.602,False,False,29.0,31.1,77.2,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,36.0,4.0,HARD,15.0,False,1,16.0,True,,92.542,False,False,28.9,31.1,76.9,1014.1,0.2,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,37.0,4.0,HARD,16.0,False,1,16.0,True,,92.869,False,False,28.9,30.8,77.0,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,38.0,4.0,HARD,17.0,False,1,16.0,True,,92.814,False,False,29.0,31.3,76.4,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,39.0,4.0,HARD,18.0,False,1,16.0,True,,92.964,False,False,29.0,31.3,76.0,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,40.0,4.0,HARD,19.0,False,1,16.0,True,,92.955,False,False,29.0,31.1,75.2,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,41.0,4.0,HARD,20.0,False,1,15.0,True,,92.843,False,False,28.9,30.9,75.2,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,42.0,4.0,HARD,21.0,False,1,15.0,True,,92.633,False,False,29.0,30.9,74.9,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,43.0,4.0,HARD,22.0,False,1,15.0,True,,92.93,False,False,29.0,31.0,74.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,44.0,4.0,HARD,23.0,False,1,15.0,True,,92.506,False,False,29.0,31.1,74.1,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,45.0,4.0,HARD,24.0,False,1,14.0,True,,93.021,False,False,29.0,30.7,74.0,1014.1,0.2,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,46.0,4.0,HARD,25.0,False,1,14.0,True,,92.676,False,False,28.9,30.8,73.9,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,47.0,4.0,HARD,26.0,False,1,14.0,True,,92.593,False,False,28.9,30.6,74.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,48.0,4.0,HARD,27.0,False,1,14.0,True,,93.621,False,False,28.9,30.8,74.0,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+TSU,AlphaTauri,49.0,4.0,HARD,28.0,False,1,13.0,True,,92.93,False,False,28.9,30.9,73.8,1014.0,0.1,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,1.0,1.0,HARD,1.0,True,1,9.0,False,,102.224,False,False,28.6,32.0,77.3,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,2.0,1.0,HARD,2.0,True,1,9.0,True,,97.187,False,False,28.6,32.0,76.6,1013.7,0.4,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,3.0,1.0,HARD,3.0,True,1,9.0,True,,95.879,False,False,28.7,32.0,76.7,1013.8,0.5,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,4.0,1.0,HARD,4.0,True,1,9.0,True,,95.324,False,False,28.8,31.9,76.6,1013.7,0.4,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,5.0,1.0,HARD,5.0,True,1,9.0,True,,95.382,False,False,28.8,32.0,75.9,1013.7,0.1,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,6.0,1.0,HARD,6.0,True,1,9.0,True,,94.918,False,False,29.0,32.2,75.2,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,7.0,1.0,HARD,7.0,True,1,9.0,True,,95.553,False,False,29.2,32.2,74.5,1013.6,0.4,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,8.0,1.0,HARD,8.0,True,1,8.0,True,,95.081,False,False,29.2,32.1,74.3,1013.7,0.2,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,9.0,1.0,HARD,9.0,True,12,8.0,True,,94.915,False,False,29.2,32.1,74.5,1013.8,0.4,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,10.0,1.0,HARD,10.0,True,24,8.0,False,,124.764,False,False,29.2,31.9,74.5,1013.8,0.1,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,11.0,1.0,HARD,11.0,True,4,5.0,False,,159.35,False,False,29.2,31.9,74.8,1013.9,0.3,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,12.0,1.0,HARD,12.0,True,4,5.0,False,,168.915,False,False,29.1,31.9,74.7,1013.8,0.4,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,13.0,1.0,HARD,13.0,True,45,5.0,False,,179.302,True,False,28.9,31.6,74.8,1013.8,0.3,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,14.0,2.0,MEDIUM,1.0,True,1,5.0,False,,,False,True,28.6,31.2,78.0,1013.9,0.4,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,15.0,2.0,MEDIUM,2.0,True,125,4.0,False,,210.743,True,False,28.7,31.1,77.9,1013.9,0.5,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,16.0,3.0,MEDIUM,3.0,False,1,4.0,False,,,False,True,28.5,31.1,78.2,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,17.0,3.0,MEDIUM,4.0,False,1,4.0,True,,150.837,False,False,28.6,31.1,77.8,1014.0,0.5,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,18.0,3.0,MEDIUM,5.0,False,1,4.0,True,,94.564,False,False,28.7,30.8,78.3,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,19.0,3.0,MEDIUM,6.0,False,1,4.0,True,,93.987,False,False,28.7,31.4,77.7,1013.8,0.3,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,20.0,3.0,MEDIUM,7.0,False,1,4.0,True,,93.589,False,False,28.8,31.5,77.4,1013.9,0.1,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,21.0,3.0,MEDIUM,8.0,False,1,4.0,True,,93.964,False,False,29.0,31.8,76.4,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,22.0,3.0,MEDIUM,9.0,False,1,4.0,True,,93.505,False,False,29.1,32.0,76.6,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,23.0,3.0,MEDIUM,10.0,False,126,4.0,False,,105.604,False,False,29.1,31.1,76.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,24.0,3.0,MEDIUM,11.0,False,671,4.0,False,,113.522,False,False,29.2,31.7,76.2,1014.0,0.1,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,25.0,3.0,MEDIUM,12.0,False,1,4.0,True,,93.484,False,False,29.2,31.7,75.8,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,26.0,3.0,MEDIUM,13.0,False,1,4.0,True,,93.496,False,False,29.1,31.2,76.2,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,27.0,3.0,MEDIUM,14.0,False,16,4.0,False,,100.828,False,False,29.1,31.1,76.5,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,28.0,3.0,MEDIUM,15.0,False,671,4.0,False,,97.306,False,False,29.1,31.2,76.4,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,29.0,3.0,MEDIUM,16.0,False,16,4.0,False,,112.454,False,False,29.1,31.0,76.4,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,30.0,3.0,MEDIUM,17.0,False,6,4.0,False,,127.251,False,False,29.1,31.1,76.5,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,31.0,3.0,MEDIUM,18.0,False,6,4.0,False,,126.995,False,False,29.1,31.3,76.3,1014.0,0.1,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,32.0,3.0,MEDIUM,19.0,False,67,4.0,False,,126.925,False,False,29.0,31.0,76.6,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,33.0,3.0,MEDIUM,20.0,False,71,4.0,False,,93.471,False,False,28.9,31.0,77.0,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,34.0,3.0,MEDIUM,21.0,False,1,4.0,True,,93.443,False,False,28.9,30.7,77.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,35.0,3.0,MEDIUM,22.0,False,16,4.0,False,,99.221,False,False,28.9,30.7,77.7,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,36.0,3.0,MEDIUM,23.0,False,671,4.0,False,,97.947,False,False,29.0,31.1,77.2,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,37.0,3.0,MEDIUM,24.0,False,1,4.0,True,,93.337,False,False,28.9,31.1,76.9,1014.1,0.2,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,38.0,3.0,MEDIUM,25.0,False,1,5.0,True,,94.017,False,False,28.9,30.8,77.0,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,39.0,3.0,MEDIUM,26.0,False,1,4.0,True,,94.68,False,False,29.0,31.3,76.4,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,40.0,3.0,MEDIUM,27.0,False,1,5.0,True,,94.573,False,False,29.0,31.3,76.0,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,41.0,3.0,MEDIUM,28.0,False,1,5.0,True,,93.247,False,False,29.0,31.1,75.2,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,42.0,3.0,MEDIUM,29.0,False,1,5.0,True,,93.124,False,False,29.0,30.9,75.0,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,43.0,3.0,MEDIUM,30.0,False,1,5.0,True,,92.716,False,False,29.0,30.9,74.9,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,44.0,3.0,MEDIUM,31.0,False,1,5.0,True,,92.978,False,False,29.0,31.0,74.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,45.0,3.0,MEDIUM,32.0,False,1,5.0,True,,92.957,False,False,29.0,31.1,74.1,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,46.0,3.0,MEDIUM,33.0,False,1,5.0,True,,92.788,False,False,28.9,30.8,74.1,1014.1,0.4,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,47.0,3.0,MEDIUM,34.0,False,1,5.0,True,,92.777,False,False,28.9,30.8,73.9,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,48.0,3.0,MEDIUM,35.0,False,1,5.0,True,,92.892,False,False,28.9,30.6,74.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,49.0,3.0,MEDIUM,36.0,False,1,5.0,True,,93.1,False,False,28.9,30.8,74.0,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+RIC,McLaren,50.0,3.0,MEDIUM,37.0,False,1,5.0,True,,94.15,False,False,28.9,30.9,73.8,1014.0,0.1,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,1.0,1.0,MEDIUM,8.0,False,1,7.0,False,,101.17,False,False,28.6,32.0,77.3,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,2.0,1.0,MEDIUM,9.0,False,1,7.0,True,,96.208,False,False,28.6,32.0,76.6,1013.7,0.4,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,3.0,1.0,MEDIUM,10.0,False,1,7.0,True,,95.655,False,False,28.7,32.0,76.7,1013.8,0.5,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,4.0,1.0,MEDIUM,11.0,False,1,7.0,True,,95.587,False,False,28.7,32.0,76.4,1013.6,0.3,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,5.0,1.0,MEDIUM,12.0,False,1,7.0,True,,95.327,False,False,28.8,32.0,75.9,1013.7,0.1,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,6.0,1.0,MEDIUM,13.0,False,1,7.0,True,,95.374,False,False,29.0,32.2,75.2,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,7.0,1.0,MEDIUM,14.0,False,1,7.0,True,,95.468,False,False,29.2,32.2,74.5,1013.6,0.4,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,8.0,1.0,MEDIUM,15.0,False,1,7.0,True,,95.277,False,False,29.2,32.1,74.3,1013.7,0.2,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,9.0,1.0,MEDIUM,16.0,False,12,7.0,True,,95.242,False,False,29.2,32.1,74.5,1013.8,0.4,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,10.0,1.0,MEDIUM,17.0,False,24,6.0,False,,125.014,False,False,29.2,31.9,74.5,1013.8,0.1,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,11.0,1.0,MEDIUM,18.0,False,4,4.0,False,,158.831,False,False,29.2,31.9,74.8,1013.9,0.3,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,12.0,1.0,MEDIUM,19.0,False,4,4.0,False,,168.154,False,False,29.1,31.9,74.7,1013.8,0.4,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,13.0,1.0,MEDIUM,20.0,False,45,4.0,False,,176.663,True,False,28.9,31.6,74.8,1013.8,0.3,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,14.0,2.0,HARD,1.0,True,1,4.0,False,,,False,True,28.6,31.2,78.0,1013.9,0.4,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,15.0,2.0,HARD,2.0,True,125,2.0,False,,206.892,True,False,28.7,31.1,77.9,1013.9,0.5,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,16.0,3.0,HARD,3.0,False,1,1.0,False,,,False,True,28.5,31.1,78.2,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,17.0,3.0,HARD,4.0,False,1,2.0,False,,,False,False,28.6,31.2,77.9,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,18.0,3.0,HARD,5.0,False,1,3.0,True,,95.131,False,False,28.7,30.8,78.3,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,19.0,3.0,HARD,6.0,False,1,3.0,True,,93.886,False,False,28.7,31.4,77.7,1013.8,0.3,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,20.0,3.0,HARD,7.0,False,1,3.0,True,,93.702,False,False,28.8,31.5,77.4,1013.9,0.1,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,21.0,3.0,HARD,8.0,False,1,3.0,True,,93.58,False,False,29.0,31.8,76.4,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,22.0,3.0,HARD,9.0,False,1,3.0,True,,93.649,False,False,29.1,32.0,76.6,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,23.0,3.0,HARD,10.0,False,126,3.0,False,,106.41,False,False,29.1,31.1,76.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,24.0,3.0,HARD,11.0,False,671,3.0,False,,113.191,False,False,29.2,31.7,76.2,1014.0,0.1,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,25.0,3.0,HARD,12.0,False,1,3.0,True,,93.097,False,False,29.2,31.7,75.8,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,26.0,3.0,HARD,13.0,False,1,3.0,True,,93.117,False,False,29.1,31.2,76.2,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,27.0,3.0,HARD,14.0,False,16,3.0,False,,98.862,False,False,29.1,31.1,76.5,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,28.0,3.0,HARD,15.0,False,671,3.0,False,,99.141,False,False,29.1,31.2,76.4,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,29.0,3.0,HARD,16.0,False,16,3.0,False,,111.215,False,False,29.1,31.0,76.4,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,30.0,3.0,HARD,17.0,False,6,3.0,False,,127.399,False,False,29.1,31.1,76.5,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,31.0,3.0,HARD,18.0,False,6,3.0,False,,127.097,False,False,29.1,31.3,76.3,1014.0,0.1,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,32.0,3.0,HARD,19.0,False,67,3.0,False,,126.209,False,False,29.0,31.0,76.6,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,33.0,3.0,HARD,20.0,False,71,3.0,False,,94.864,False,False,28.9,31.0,77.0,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,34.0,3.0,HARD,21.0,False,1,3.0,True,,93.659,False,False,28.9,30.7,77.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,35.0,3.0,HARD,22.0,False,16,3.0,False,,100.211,False,False,28.9,30.7,77.7,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,36.0,3.0,HARD,23.0,False,671,3.0,False,,98.191,False,False,29.0,31.1,77.2,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,37.0,3.0,HARD,24.0,False,1,3.0,True,,92.6,False,False,28.9,31.1,76.9,1014.1,0.2,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,38.0,3.0,HARD,25.0,False,1,3.0,True,,92.667,False,False,28.9,30.8,77.0,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,39.0,3.0,HARD,26.0,False,1,3.0,True,,92.526,False,False,29.0,31.3,76.4,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,40.0,3.0,HARD,27.0,False,1,3.0,True,,92.838,False,False,29.0,31.3,76.0,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,41.0,3.0,HARD,28.0,False,1,3.0,True,,92.598,False,False,29.0,31.1,75.2,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,42.0,3.0,HARD,29.0,False,1,3.0,True,,92.555,False,False,28.9,30.9,75.2,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,43.0,3.0,HARD,30.0,False,1,3.0,True,,92.547,False,False,29.0,30.9,74.9,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,44.0,3.0,HARD,31.0,False,1,3.0,True,,92.562,False,False,29.0,31.0,74.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,45.0,3.0,HARD,32.0,False,1,3.0,True,,92.243,False,False,29.0,31.1,74.1,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,46.0,3.0,HARD,33.0,False,1,3.0,True,,92.412,False,False,28.9,30.8,74.1,1014.1,0.4,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,47.0,3.0,HARD,34.0,False,1,3.0,True,,91.797,False,False,28.9,30.8,73.9,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,48.0,3.0,HARD,35.0,False,1,3.0,True,,92.534,False,False,28.9,30.6,74.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,49.0,3.0,HARD,36.0,False,1,3.0,True,,92.487,False,False,28.9,30.8,74.0,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+OCO,Alpine,50.0,3.0,HARD,37.0,False,1,4.0,True,,93.223,False,False,28.9,30.9,73.8,1014.0,0.1,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,1.0,1.0,MEDIUM,5.0,False,1,3.0,False,,96.916,False,False,28.6,32.0,77.3,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,2.0,1.0,MEDIUM,6.0,False,1,3.0,True,,94.338,False,False,28.6,32.0,76.6,1013.7,0.4,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,3.0,1.0,MEDIUM,7.0,False,1,3.0,True,,94.383,False,False,28.7,32.0,76.7,1013.8,0.5,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,4.0,1.0,MEDIUM,8.0,False,1,3.0,True,,93.654,False,False,28.7,32.0,76.4,1013.6,0.3,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,5.0,1.0,MEDIUM,9.0,False,1,3.0,True,,93.723,False,False,28.8,32.0,75.9,1013.7,0.1,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,6.0,1.0,MEDIUM,10.0,False,1,3.0,True,,93.678,False,False,29.0,32.2,75.5,1013.7,0.6,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,7.0,1.0,MEDIUM,11.0,False,1,3.0,True,,93.6,False,False,29.2,32.2,74.5,1013.6,0.4,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,8.0,1.0,MEDIUM,12.0,False,1,3.0,True,,93.603,False,False,29.2,32.1,74.3,1013.7,0.2,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,9.0,1.0,MEDIUM,13.0,False,1,3.0,True,,93.573,False,False,29.2,32.1,74.5,1013.8,0.4,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,10.0,1.0,MEDIUM,14.0,False,124,2.0,False,,124.23,False,False,29.2,31.9,74.5,1013.8,0.1,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,11.0,1.0,MEDIUM,15.0,False,4,1.0,False,,172.037,False,False,29.2,31.9,74.8,1013.9,0.3,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,12.0,1.0,MEDIUM,16.0,False,4,1.0,False,,167.282,False,False,29.1,31.9,74.7,1013.8,0.4,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,13.0,1.0,MEDIUM,17.0,False,45,1.0,False,,174.881,True,False,28.9,31.7,74.9,1013.8,0.3,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,14.0,2.0,HARD,1.0,True,1,1.0,False,,,False,True,28.6,31.2,78.0,1013.9,0.4,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,15.0,2.0,HARD,2.0,True,125,1.0,False,,,True,False,28.7,31.1,77.9,1013.9,0.5,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,16.0,3.0,MEDIUM,1.0,True,1,3.0,False,,,False,True,28.5,31.1,78.2,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,17.0,3.0,MEDIUM,2.0,True,1,1.0,True,,152.203,False,False,28.6,31.1,77.8,1014.0,0.5,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,18.0,3.0,MEDIUM,3.0,True,1,1.0,True,,93.425,False,False,28.7,30.8,78.3,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,19.0,3.0,MEDIUM,4.0,True,1,1.0,True,,92.712,False,False,28.7,31.4,77.7,1013.8,0.3,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,20.0,3.0,MEDIUM,5.0,True,1,1.0,True,,92.764,False,False,28.8,31.5,77.4,1013.9,0.1,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,21.0,3.0,MEDIUM,6.0,True,1,1.0,True,,92.488,False,False,29.0,31.8,76.4,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,22.0,3.0,MEDIUM,7.0,True,1,1.0,True,,92.204,False,False,29.1,32.0,76.6,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,23.0,3.0,MEDIUM,8.0,True,126,1.0,False,,98.474,False,False,29.1,31.1,76.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,24.0,3.0,MEDIUM,9.0,True,671,1.0,False,,118.848,False,False,29.2,31.7,76.5,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,25.0,3.0,MEDIUM,10.0,True,1,1.0,True,,91.785,False,False,29.2,31.7,76.0,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,26.0,3.0,MEDIUM,11.0,True,1,1.0,True,,92.179,False,False,29.1,31.2,76.2,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,27.0,3.0,MEDIUM,12.0,True,1,1.0,True,,91.883,False,False,29.1,31.1,76.5,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,28.0,3.0,MEDIUM,13.0,True,167,1.0,False,,104.699,False,False,29.1,31.2,76.4,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,29.0,3.0,MEDIUM,14.0,True,16,1.0,False,,101.727,False,False,29.1,31.0,76.4,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,30.0,3.0,MEDIUM,15.0,True,6,1.0,False,,127.686,False,False,29.1,31.1,76.5,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,31.0,3.0,MEDIUM,16.0,True,6,1.0,False,,128.261,False,False,29.1,31.3,76.3,1014.0,0.1,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,32.0,3.0,MEDIUM,17.0,True,6,1.0,False,,124.976,False,False,29.0,31.0,76.6,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,33.0,3.0,MEDIUM,18.0,True,671,1.0,False,,98.172,False,False,28.9,31.0,77.0,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,34.0,3.0,MEDIUM,19.0,True,1,1.0,True,,91.491,False,False,28.9,30.7,77.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,35.0,3.0,MEDIUM,20.0,True,1,1.0,True,,91.488,False,False,28.9,30.7,77.7,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,36.0,3.0,MEDIUM,21.0,True,167,1.0,False,,103.722,False,False,29.0,31.1,77.2,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,37.0,3.0,MEDIUM,22.0,True,1,1.0,True,,95.677,False,False,29.0,31.1,76.7,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,38.0,3.0,MEDIUM,23.0,True,1,1.0,True,,91.683,False,False,28.9,30.8,77.0,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,39.0,3.0,MEDIUM,24.0,True,1,1.0,True,,91.556,False,False,28.9,30.8,76.7,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,40.0,3.0,MEDIUM,25.0,True,1,1.0,True,,91.567,False,False,29.0,31.3,76.0,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,41.0,3.0,MEDIUM,26.0,True,1,1.0,True,,91.584,False,False,29.0,31.3,75.8,1014.1,0.2,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,42.0,3.0,MEDIUM,27.0,True,1,1.0,True,,93.091,False,False,28.9,30.9,75.2,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,43.0,3.0,MEDIUM,28.0,True,1,2.0,True,,93.003,False,False,29.0,30.9,74.9,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,44.0,3.0,MEDIUM,29.0,True,1,2.0,True,,92.706,False,False,29.0,31.0,74.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,45.0,3.0,MEDIUM,30.0,True,1,2.0,True,,92.743,False,False,29.0,31.1,74.1,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,46.0,3.0,MEDIUM,31.0,True,1,2.0,True,,92.313,False,False,29.0,30.7,74.0,1014.1,0.2,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,47.0,3.0,MEDIUM,32.0,True,1,2.0,True,,92.766,False,False,28.9,30.8,73.9,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,48.0,3.0,MEDIUM,33.0,True,1,2.0,True,,92.829,False,False,28.9,30.8,73.7,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,49.0,3.0,MEDIUM,34.0,True,1,2.0,True,,94.158,False,False,28.9,30.8,74.0,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+VER,Red Bull Racing,50.0,3.0,MEDIUM,35.0,True,1,2.0,True,,94.032,False,False,28.9,30.8,74.0,1014.1,0.2,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,1.0,1.0,SOFT,5.0,False,1,6.0,False,,100.157,False,False,28.6,32.0,77.3,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,2.0,1.0,SOFT,6.0,False,1,6.0,True,,95.867,False,False,28.6,32.0,76.6,1013.7,0.4,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,3.0,1.0,SOFT,7.0,False,1,6.0,True,,95.6,False,False,28.7,32.0,76.7,1013.8,0.5,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,4.0,1.0,SOFT,8.0,False,1,6.0,True,,95.385,False,False,28.7,32.0,76.4,1013.6,0.3,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,5.0,1.0,SOFT,9.0,False,1,6.0,True,,95.346,False,False,28.8,32.0,75.9,1013.7,0.1,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,6.0,1.0,SOFT,10.0,False,1,6.0,True,,95.333,False,False,29.0,32.2,75.2,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,7.0,1.0,SOFT,11.0,False,1,6.0,True,,95.547,False,False,29.2,32.2,74.5,1013.6,0.4,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,8.0,1.0,SOFT,12.0,False,1,6.0,True,,95.314,False,False,29.2,32.1,74.3,1013.7,0.2,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,9.0,1.0,SOFT,13.0,False,12,6.0,True,,95.794,False,False,29.2,32.1,74.5,1013.8,0.4,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,10.0,1.0,SOFT,14.0,False,24,7.0,False,,126.861,True,False,29.2,31.9,74.5,1013.8,0.1,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,11.0,2.0,HARD,1.0,True,4,14.0,False,,177.625,False,True,29.2,31.9,74.8,1013.9,0.3,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,12.0,2.0,HARD,2.0,True,4,14.0,False,,164.073,False,False,29.1,31.9,74.7,1013.8,0.4,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,13.0,2.0,HARD,3.0,True,45,14.0,False,,186.378,True,False,28.9,31.6,74.8,1013.8,0.3,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,14.0,3.0,HARD,4.0,False,1,14.0,False,,,False,True,28.6,31.2,78.0,1013.9,0.4,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,15.0,3.0,HARD,5.0,False,125,16.0,False,,214.915,True,False,28.7,31.2,77.6,1013.9,0.5,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,16.0,4.0,HARD,6.0,False,1,16.0,False,,,False,True,28.5,31.1,78.2,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,17.0,4.0,HARD,7.0,False,1,15.0,True,,121.196,False,False,28.6,31.1,77.8,1014.0,0.5,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,18.0,4.0,HARD,8.0,False,1,15.0,True,,97.185,False,False,28.7,30.8,78.3,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,19.0,4.0,HARD,9.0,False,1,15.0,True,,96.056,False,False,28.7,31.4,77.7,1013.8,0.3,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,20.0,4.0,HARD,10.0,False,1,15.0,True,,95.193,False,False,28.8,31.8,77.5,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,21.0,4.0,HARD,11.0,False,1,15.0,True,,95.504,False,False,29.0,31.8,76.4,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,22.0,4.0,HARD,12.0,False,1,15.0,True,,94.775,False,False,29.1,32.0,76.4,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,23.0,4.0,HARD,13.0,False,126,14.0,False,,117.055,False,False,29.1,31.1,76.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,24.0,4.0,HARD,14.0,False,671,14.0,False,,107.08,False,False,29.2,31.7,76.2,1014.0,0.1,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,25.0,4.0,HARD,15.0,False,1,13.0,True,,96.035,False,False,29.2,31.7,75.8,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,26.0,4.0,HARD,16.0,False,1,11.0,True,,96.317,False,False,29.1,31.1,76.6,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,27.0,4.0,HARD,17.0,False,167,11.0,False,,110.818,False,False,29.1,31.1,76.5,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,28.0,4.0,HARD,18.0,False,1,11.0,True,,92.998,False,False,29.1,31.1,76.6,1013.9,0.1,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,29.0,4.0,HARD,19.0,False,16,11.0,False,,122.122,False,False,29.1,31.0,76.7,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,30.0,4.0,HARD,20.0,False,6,11.0,False,,127.591,False,False,29.1,31.3,76.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,31.0,4.0,HARD,21.0,False,6,11.0,False,,127.594,False,False,29.0,30.9,76.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,32.0,4.0,HARD,22.0,False,671,11.0,False,,114.679,False,False,28.9,31.0,76.7,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,33.0,4.0,HARD,23.0,False,1,11.0,True,,92.933,False,False,28.9,30.7,77.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,34.0,4.0,HARD,24.0,False,1,11.0,True,,92.828,False,False,28.9,30.7,77.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,35.0,4.0,HARD,25.0,False,167,11.0,False,,110.999,False,False,28.9,31.0,77.2,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,36.0,4.0,HARD,26.0,False,1,11.0,True,,93.675,False,False,29.0,31.1,76.7,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,37.0,4.0,HARD,27.0,False,1,10.0,True,,93.149,False,False,28.9,31.1,76.9,1014.1,0.2,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,38.0,4.0,HARD,28.0,False,1,10.0,True,,92.502,False,False,28.9,30.8,76.7,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,39.0,4.0,HARD,29.0,False,1,10.0,True,,92.305,False,False,29.0,31.3,76.4,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,40.0,4.0,HARD,30.0,False,1,10.0,True,,92.135,False,False,29.0,31.3,75.8,1014.1,0.2,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,41.0,4.0,HARD,31.0,False,1,10.0,True,,92.443,False,False,29.0,31.1,75.2,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,42.0,4.0,HARD,32.0,False,1,10.0,True,,92.602,False,False,29.0,30.9,75.0,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,43.0,4.0,HARD,33.0,False,1,10.0,True,,92.002,False,False,29.0,31.0,74.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,44.0,4.0,HARD,34.0,False,1,10.0,True,,92.345,False,False,29.0,31.0,74.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,45.0,4.0,HARD,35.0,False,1,10.0,True,,92.198,False,False,29.0,30.7,74.0,1014.1,0.2,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,46.0,4.0,HARD,36.0,False,1,10.0,True,,92.035,False,False,28.9,30.8,74.1,1014.1,0.4,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,47.0,4.0,HARD,37.0,False,1,10.0,True,,92.028,False,False,28.9,30.8,73.7,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,48.0,4.0,HARD,38.0,False,1,10.0,True,,92.263,False,False,28.9,30.6,74.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,49.0,4.0,HARD,39.0,False,1,10.0,True,,91.914,False,False,28.9,30.8,74.0,1014.1,0.2,False,2021,21,Saudi Arabian Grand Prix
+NOR,McLaren,50.0,4.0,HARD,40.0,False,1,10.0,True,,91.974,False,False,28.9,30.9,73.8,1014.0,0.1,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,1.0,1.0,MEDIUM,10.0,False,1,1.0,False,,95.234,False,False,28.6,32.0,77.3,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,2.0,1.0,MEDIUM,11.0,False,1,1.0,True,,94.02,False,False,28.6,32.0,76.6,1013.7,0.4,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,3.0,1.0,MEDIUM,12.0,False,1,1.0,True,,93.782,False,False,28.7,32.0,76.7,1013.8,0.5,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,4.0,1.0,MEDIUM,13.0,False,1,1.0,True,,93.792,False,False,28.7,32.0,76.4,1013.6,0.3,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,5.0,1.0,MEDIUM,14.0,False,1,1.0,True,,93.397,False,False,28.8,32.0,75.9,1013.7,0.1,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,6.0,1.0,MEDIUM,15.0,False,1,1.0,True,,93.26,False,False,29.0,32.2,75.5,1013.7,0.6,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,7.0,1.0,MEDIUM,16.0,False,1,1.0,True,,93.72,False,False,29.2,32.2,74.5,1013.6,0.4,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,8.0,1.0,MEDIUM,17.0,False,1,1.0,True,,93.214,False,False,29.2,32.1,74.3,1013.7,0.2,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,9.0,1.0,MEDIUM,18.0,False,1,1.0,True,,93.15,False,False,29.2,32.1,74.5,1013.8,0.4,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,10.0,1.0,MEDIUM,19.0,False,124,1.0,False,,122.043,True,False,29.2,31.9,74.5,1013.8,0.1,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,11.0,2.0,HARD,1.0,True,4,2.0,False,,180.569,False,True,29.2,31.9,74.8,1013.9,0.3,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,12.0,2.0,HARD,2.0,True,4,2.0,False,,168.065,False,False,29.1,31.9,74.7,1013.8,0.4,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,13.0,2.0,HARD,3.0,True,45,2.0,False,,175.505,True,False,28.9,31.7,74.9,1013.8,0.3,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,14.0,3.0,HARD,4.0,False,1,2.0,False,,,False,True,28.6,31.2,78.0,1013.9,0.4,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,15.0,3.0,HARD,5.0,False,125,3.0,False,,,True,False,28.7,31.1,77.9,1013.9,0.5,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,16.0,4.0,HARD,6.0,False,1,2.0,False,,,False,True,28.5,31.1,78.2,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,17.0,4.0,HARD,7.0,False,1,3.0,True,,157.547,False,False,28.6,31.1,77.8,1014.0,0.5,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,18.0,4.0,HARD,8.0,False,1,2.0,True,,93.056,False,False,28.7,30.8,78.3,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,19.0,4.0,HARD,9.0,False,1,2.0,True,,92.974,False,False,28.7,31.4,77.7,1013.8,0.3,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,20.0,4.0,HARD,10.0,False,1,2.0,True,,92.532,False,False,28.8,31.5,77.4,1013.9,0.1,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,21.0,4.0,HARD,11.0,False,1,2.0,True,,92.13,False,False,29.0,31.8,76.4,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,22.0,4.0,HARD,12.0,False,1,2.0,True,,92.674,False,False,29.1,32.0,76.6,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,23.0,4.0,HARD,13.0,False,126,2.0,False,,100.67,False,False,29.1,31.1,76.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,24.0,4.0,HARD,14.0,False,671,2.0,False,,116.641,False,False,29.2,31.7,76.2,1014.0,0.1,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,25.0,4.0,HARD,15.0,False,1,2.0,True,,91.502,False,False,29.2,31.7,76.0,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,26.0,4.0,HARD,16.0,False,1,2.0,True,,91.809,False,False,29.1,31.2,76.2,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,27.0,4.0,HARD,17.0,False,16,2.0,False,,92.669,False,False,29.1,31.1,76.5,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,28.0,4.0,HARD,18.0,False,671,2.0,False,,104.229,False,False,29.1,31.2,76.4,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,29.0,4.0,HARD,19.0,False,16,2.0,False,,103.184,False,False,29.1,31.0,76.4,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,30.0,4.0,HARD,20.0,False,6,2.0,False,,127.028,False,False,29.1,31.1,76.5,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,31.0,4.0,HARD,21.0,False,6,2.0,False,,127.402,False,False,29.1,31.3,76.3,1014.0,0.1,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,32.0,4.0,HARD,22.0,False,6,2.0,False,,126.321,False,False,29.0,31.0,76.6,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,33.0,4.0,HARD,23.0,False,671,2.0,False,,97.237,False,False,28.9,31.0,77.0,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,34.0,4.0,HARD,24.0,False,1,2.0,True,,91.411,False,False,28.9,30.7,77.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,35.0,4.0,HARD,25.0,False,1,2.0,True,,91.199,False,False,28.9,30.7,77.7,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,36.0,4.0,HARD,26.0,False,167,2.0,False,,103.095,False,False,29.0,31.1,77.2,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,37.0,4.0,HARD,27.0,False,1,2.0,True,,97.056,False,False,29.0,31.1,76.7,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,38.0,4.0,HARD,28.0,False,1,2.0,True,,92.069,False,False,28.9,30.8,77.0,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,39.0,4.0,HARD,29.0,False,1,2.0,True,,91.549,False,False,28.9,30.8,76.7,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,40.0,4.0,HARD,30.0,False,1,2.0,True,,91.536,False,False,29.0,31.3,76.0,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,41.0,4.0,HARD,31.0,False,1,2.0,True,,91.089,False,False,29.0,31.3,75.8,1014.1,0.2,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,42.0,4.0,HARD,32.0,False,1,2.0,True,,91.964,False,False,28.9,30.9,75.2,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,43.0,4.0,HARD,33.0,False,1,1.0,True,,91.896,False,False,29.0,30.9,74.9,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,44.0,4.0,HARD,34.0,False,1,1.0,True,,91.338,False,False,29.0,31.0,74.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,45.0,4.0,HARD,35.0,False,1,1.0,True,,90.854,False,False,29.0,31.1,74.1,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,46.0,4.0,HARD,36.0,False,1,1.0,True,,91.61,False,False,29.0,30.7,74.0,1014.1,0.2,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,47.0,4.0,HARD,37.0,False,1,1.0,True,,90.734,False,False,28.9,30.8,73.9,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,48.0,4.0,HARD,38.0,False,1,1.0,True,,91.588,False,False,28.9,30.8,73.7,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,49.0,4.0,HARD,39.0,False,1,1.0,True,,93.707,False,False,28.9,30.8,74.0,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+HAM,Mercedes,50.0,4.0,HARD,40.0,False,1,1.0,True,,95.604,False,False,28.9,30.8,74.0,1014.1,0.2,False,2021,21,Saudi Arabian Grand Prix
+MSC,Haas F1 Team,1.0,1.0,MEDIUM,1.0,True,1,18.0,False,,107.17,False,False,28.6,32.0,77.3,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+MSC,Haas F1 Team,2.0,1.0,MEDIUM,2.0,True,1,18.0,True,,100.173,False,False,28.6,32.0,76.6,1013.7,0.4,False,2021,21,Saudi Arabian Grand Prix
+MSC,Haas F1 Team,3.0,1.0,MEDIUM,3.0,True,1,18.0,True,,97.879,False,False,28.7,32.0,76.7,1013.8,0.5,False,2021,21,Saudi Arabian Grand Prix
+MSC,Haas F1 Team,4.0,1.0,MEDIUM,4.0,True,1,18.0,True,,97.254,False,False,28.8,31.9,76.6,1013.7,0.4,False,2021,21,Saudi Arabian Grand Prix
+MSC,Haas F1 Team,5.0,1.0,MEDIUM,5.0,True,1,18.0,True,,96.539,False,False,28.8,32.0,75.9,1013.7,0.1,False,2021,21,Saudi Arabian Grand Prix
+MSC,Haas F1 Team,6.0,1.0,MEDIUM,6.0,True,1,18.0,True,,96.364,False,False,29.0,32.2,75.2,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+MSC,Haas F1 Team,7.0,1.0,MEDIUM,7.0,True,1,18.0,True,,96.922,False,False,29.2,32.6,74.7,1013.7,0.5,False,2021,21,Saudi Arabian Grand Prix
+MSC,Haas F1 Team,8.0,1.0,MEDIUM,8.0,True,1,18.0,True,,96.043,False,False,29.2,32.1,74.3,1013.7,0.2,False,2021,21,Saudi Arabian Grand Prix
+MSC,Haas F1 Team,9.0,1.0,MEDIUM,9.0,True,124,,False,,,False,False,29.2,32.1,74.8,1013.8,0.6,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,1.0,1.0,HARD,2.0,False,1,15.0,False,,105.422,False,False,28.6,32.0,77.3,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,2.0,1.0,HARD,3.0,False,1,15.0,True,,99.283,False,False,28.6,32.0,76.6,1013.7,0.4,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,3.0,1.0,HARD,4.0,False,1,15.0,True,,96.568,False,False,28.7,32.0,76.7,1013.8,0.5,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,4.0,1.0,HARD,5.0,False,1,15.0,True,,96.236,False,False,28.8,31.9,76.6,1013.7,0.4,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,5.0,1.0,HARD,6.0,False,1,15.0,True,,96.005,False,False,28.8,32.0,75.9,1013.7,0.1,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,6.0,1.0,HARD,7.0,False,1,15.0,True,,96.067,False,False,29.0,32.2,75.2,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,7.0,1.0,HARD,8.0,False,1,15.0,True,,95.685,False,False,29.2,32.2,74.5,1013.6,0.4,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,8.0,1.0,HARD,9.0,False,1,15.0,True,,95.665,False,False,29.2,32.1,74.3,1013.7,0.2,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,9.0,1.0,HARD,10.0,False,124,15.0,False,,97.402,False,False,29.2,32.1,74.8,1013.8,0.6,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,10.0,1.0,HARD,11.0,False,4,15.0,False,,127.238,False,False,29.2,31.9,74.5,1013.8,0.1,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,11.0,1.0,HARD,12.0,False,4,13.0,False,,161.126,False,False,29.2,31.9,74.8,1013.9,0.3,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,12.0,1.0,HARD,13.0,False,4,13.0,False,,164.852,False,False,29.1,31.9,74.7,1013.8,0.4,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,13.0,1.0,HARD,14.0,False,45,13.0,False,,184.929,True,False,28.9,31.6,74.8,1013.8,0.3,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,14.0,2.0,MEDIUM,1.0,False,1,13.0,False,,,False,True,28.6,31.2,78.0,1013.9,0.4,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,15.0,2.0,MEDIUM,2.0,False,125,10.0,False,,200.719,True,False,28.7,31.2,77.6,1013.9,0.5,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,16.0,3.0,MEDIUM,1.0,False,1,10.0,False,,,False,True,28.5,31.1,78.2,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,17.0,3.0,MEDIUM,2.0,False,1,8.0,True,,136.045,False,False,28.6,31.1,77.8,1014.0,0.5,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,18.0,3.0,MEDIUM,3.0,False,1,8.0,True,,95.872,False,False,28.7,30.8,78.3,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,19.0,3.0,MEDIUM,4.0,False,1,8.0,True,,95.046,False,False,28.7,31.4,77.7,1013.8,0.3,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,20.0,3.0,MEDIUM,5.0,False,1,8.0,True,,94.457,False,False,28.8,31.5,77.4,1013.9,0.1,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,21.0,3.0,MEDIUM,6.0,False,1,8.0,True,,94.592,False,False,29.0,31.8,76.4,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,22.0,3.0,MEDIUM,7.0,False,1,8.0,True,,94.389,False,False,29.1,32.0,76.4,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,23.0,3.0,MEDIUM,8.0,False,126,11.0,False,,122.002,False,False,29.1,31.1,76.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,24.0,3.0,MEDIUM,9.0,False,671,11.0,False,,107.953,False,False,29.2,31.7,76.2,1014.0,0.1,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,25.0,3.0,MEDIUM,10.0,False,1,11.0,True,,95.286,False,False,29.2,31.7,75.8,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,26.0,3.0,MEDIUM,11.0,False,1,13.0,True,,103.635,False,False,29.1,31.1,76.6,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,27.0,3.0,MEDIUM,12.0,False,167,13.0,False,,114.364,False,False,29.1,31.1,76.5,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,28.0,3.0,MEDIUM,13.0,False,1,13.0,True,,95.397,False,False,29.1,31.1,76.6,1013.9,0.1,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,29.0,3.0,MEDIUM,14.0,False,16,13.0,False,,125.773,False,False,29.1,31.0,76.7,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,30.0,3.0,MEDIUM,15.0,False,6,13.0,False,,126.515,False,False,29.1,31.3,76.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,31.0,3.0,MEDIUM,16.0,False,6,13.0,False,,127.101,False,False,29.0,30.9,76.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,32.0,3.0,MEDIUM,17.0,False,671,13.0,False,,111.3,False,False,28.9,31.0,76.7,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,33.0,3.0,MEDIUM,18.0,False,1,13.0,True,,94.903,False,False,28.9,30.7,77.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,34.0,3.0,MEDIUM,19.0,False,1,14.0,True,,95.678,False,False,28.9,30.7,77.7,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,35.0,3.0,MEDIUM,20.0,False,167,14.0,False,,109.652,False,False,28.9,31.0,77.2,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,36.0,3.0,MEDIUM,21.0,False,1,14.0,True,,94.37,False,False,29.0,31.1,76.7,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,37.0,3.0,MEDIUM,22.0,False,1,14.0,True,,94.426,False,False,28.9,30.8,77.0,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,38.0,3.0,MEDIUM,23.0,False,1,14.0,True,,94.189,False,False,28.9,30.8,76.7,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,39.0,3.0,MEDIUM,24.0,False,1,14.0,True,,94.205,False,False,29.0,31.3,76.0,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,40.0,3.0,MEDIUM,25.0,False,1,14.0,True,,94.445,False,False,29.0,31.3,75.8,1014.1,0.2,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,41.0,3.0,MEDIUM,26.0,False,1,14.0,True,,94.03,False,False,28.9,30.9,75.2,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,42.0,3.0,MEDIUM,27.0,False,1,14.0,True,,94.18,False,False,29.0,30.9,75.0,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,43.0,3.0,MEDIUM,28.0,False,1,14.0,True,,94.954,False,False,29.0,31.0,74.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+VET,Aston Martin,44.0,3.0,MEDIUM,29.0,False,1,14.0,False,,101.485,True,False,29.0,31.1,74.1,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,1.0,1.0,HARD,1.0,True,1,13.0,False,,104.856,False,False,28.6,32.0,77.3,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,2.0,1.0,HARD,2.0,True,1,13.0,True,,97.854,False,False,28.6,32.0,76.6,1013.7,0.4,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,3.0,1.0,HARD,3.0,True,1,13.0,True,,96.003,False,False,28.7,32.0,76.7,1013.8,0.5,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,4.0,1.0,HARD,4.0,True,1,12.0,True,,95.619,False,False,28.8,31.9,76.6,1013.7,0.4,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,5.0,1.0,HARD,5.0,True,1,12.0,True,,95.145,False,False,28.8,32.0,75.9,1013.7,0.1,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,6.0,1.0,HARD,6.0,True,1,12.0,True,,95.029,False,False,29.0,32.2,75.2,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,7.0,1.0,HARD,7.0,True,1,12.0,True,,96.543,False,False,29.2,32.2,74.5,1013.6,0.4,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,8.0,1.0,HARD,8.0,True,1,11.0,True,,95.355,False,False,29.2,32.1,74.3,1013.7,0.2,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,9.0,1.0,HARD,9.0,True,12,11.0,True,,94.932,False,False,29.2,32.1,74.8,1013.8,0.6,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,10.0,1.0,HARD,10.0,True,24,10.0,False,,126.526,False,False,29.2,31.9,74.5,1013.8,0.1,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,11.0,1.0,HARD,11.0,True,4,9.0,False,,160.983,False,False,29.2,31.9,74.8,1013.9,0.3,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,12.0,1.0,HARD,12.0,True,4,9.0,False,,166.182,False,False,29.1,31.9,74.7,1013.8,0.4,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,13.0,1.0,HARD,13.0,True,45,9.0,False,,180.919,True,False,28.9,31.6,74.8,1013.8,0.3,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,14.0,2.0,MEDIUM,4.0,False,1,9.0,False,,,False,True,28.6,31.2,78.0,1013.9,0.4,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,15.0,2.0,MEDIUM,5.0,False,125,9.0,False,,208.704,True,False,28.7,31.2,77.6,1013.9,0.5,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,16.0,3.0,MEDIUM,6.0,False,1,9.0,False,,,False,True,28.5,31.1,78.2,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,17.0,3.0,MEDIUM,7.0,False,1,11.0,True,,142.9,False,False,28.6,31.1,77.8,1014.0,0.5,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,18.0,3.0,MEDIUM,8.0,False,1,11.0,True,,96.253,False,False,28.7,30.8,78.3,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,19.0,3.0,MEDIUM,9.0,False,1,11.0,True,,95.356,False,False,28.7,31.4,77.7,1013.8,0.3,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,20.0,3.0,MEDIUM,10.0,False,1,11.0,True,,94.916,False,False,28.8,31.5,77.4,1013.9,0.1,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,21.0,3.0,MEDIUM,11.0,False,1,11.0,True,,94.493,False,False,29.0,31.8,76.4,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,22.0,3.0,MEDIUM,12.0,False,1,11.0,True,,93.969,False,False,29.1,32.0,76.4,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,23.0,3.0,MEDIUM,13.0,False,126,9.0,False,,114.738,False,False,29.1,31.1,76.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,24.0,3.0,MEDIUM,14.0,False,671,8.0,False,,111.082,False,False,29.2,31.7,76.2,1014.0,0.1,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,25.0,3.0,MEDIUM,15.0,False,1,8.0,True,,93.311,False,False,29.2,31.7,75.8,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,26.0,3.0,MEDIUM,16.0,False,1,8.0,True,,93.014,False,False,29.1,31.2,76.2,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,27.0,3.0,MEDIUM,17.0,False,167,8.0,False,,108.286,False,False,29.1,31.1,76.5,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,28.0,3.0,MEDIUM,18.0,False,71,8.0,False,,93.043,False,False,29.1,31.1,76.6,1013.9,0.1,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,29.0,3.0,MEDIUM,19.0,False,16,8.0,False,,118.045,False,False,29.1,31.0,76.4,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,30.0,3.0,MEDIUM,20.0,False,6,8.0,False,,128.736,False,False,29.1,31.1,76.5,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,31.0,3.0,MEDIUM,21.0,False,6,8.0,False,,128.169,False,False,29.0,30.9,76.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,32.0,3.0,MEDIUM,22.0,False,671,8.0,False,,118.478,False,False,28.9,31.0,76.7,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,33.0,3.0,MEDIUM,23.0,False,1,8.0,True,,92.814,False,False,28.9,30.7,77.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,34.0,3.0,MEDIUM,24.0,False,1,8.0,True,,92.292,False,False,28.9,30.7,77.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,35.0,3.0,MEDIUM,25.0,False,167,8.0,False,,106.186,False,False,28.9,31.0,77.2,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,36.0,3.0,MEDIUM,26.0,False,71,8.0,False,,93.549,False,False,29.0,31.1,77.2,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,37.0,3.0,MEDIUM,27.0,False,1,8.0,True,,91.851,False,False,28.9,31.1,76.9,1014.1,0.2,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,38.0,3.0,MEDIUM,28.0,False,1,7.0,True,,92.194,False,False,28.9,30.8,76.7,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,39.0,3.0,MEDIUM,29.0,False,1,7.0,True,,92.209,False,False,29.0,31.3,76.4,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,40.0,3.0,MEDIUM,30.0,False,1,7.0,True,,92.348,False,False,29.0,31.3,75.8,1014.1,0.2,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,41.0,3.0,MEDIUM,31.0,False,1,7.0,True,,92.086,False,False,29.0,31.1,75.2,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,42.0,3.0,MEDIUM,32.0,False,1,7.0,True,,92.287,False,False,29.0,30.9,75.0,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,43.0,3.0,MEDIUM,33.0,False,1,7.0,True,,92.125,False,False,29.0,30.9,74.9,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,44.0,3.0,MEDIUM,34.0,False,1,7.0,True,,92.012,False,False,29.0,31.0,74.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,45.0,3.0,MEDIUM,35.0,False,1,7.0,True,,92.041,False,False,29.0,31.1,74.1,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,46.0,3.0,MEDIUM,36.0,False,1,7.0,True,,91.935,False,False,28.9,30.8,74.1,1014.1,0.4,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,47.0,3.0,MEDIUM,37.0,False,1,7.0,True,,92.313,False,False,28.9,30.8,73.9,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,48.0,3.0,MEDIUM,38.0,False,1,7.0,True,,92.411,False,False,28.9,30.6,74.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,49.0,3.0,MEDIUM,39.0,False,1,8.0,True,,92.896,False,False,28.9,30.8,74.0,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+SAI,Ferrari,50.0,3.0,MEDIUM,40.0,False,1,8.0,True,,95.424,False,False,28.9,30.9,73.8,1014.0,0.1,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,1.0,1.0,MEDIUM,1.0,True,1,19.0,False,,107.622,False,False,28.6,32.0,77.3,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,2.0,1.0,MEDIUM,2.0,True,1,19.0,True,,100.248,False,False,28.6,32.0,76.6,1013.7,0.4,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,3.0,1.0,MEDIUM,3.0,True,1,19.0,True,,97.64,False,False,28.7,32.0,76.7,1013.8,0.5,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,4.0,1.0,MEDIUM,4.0,True,1,19.0,True,,97.821,False,False,28.8,31.9,76.6,1013.7,0.4,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,5.0,1.0,MEDIUM,5.0,True,1,19.0,True,,97.461,False,False,28.8,32.0,75.9,1013.7,0.1,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,6.0,1.0,MEDIUM,6.0,True,1,19.0,True,,96.869,False,False,29.0,32.2,75.2,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,7.0,1.0,MEDIUM,7.0,True,1,19.0,True,,96.466,False,False,29.2,32.6,74.7,1013.7,0.5,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,8.0,1.0,MEDIUM,8.0,True,1,19.0,True,,96.115,False,False,29.2,32.1,74.3,1013.7,0.2,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,9.0,1.0,MEDIUM,9.0,True,124,18.0,False,,103.3,False,False,29.2,32.1,74.8,1013.8,0.6,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,10.0,1.0,MEDIUM,10.0,True,4,16.0,False,,126.447,True,False,29.2,31.9,74.5,1013.8,0.1,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,11.0,2.0,HARD,1.0,True,4,19.0,False,,158.468,False,True,29.2,32.3,74.4,1013.8,0.2,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,12.0,2.0,HARD,2.0,True,4,19.0,False,,164.949,False,False,29.1,31.9,74.7,1013.8,0.4,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,13.0,2.0,HARD,3.0,True,45,19.0,False,,205.747,True,False,28.9,31.6,74.8,1013.8,0.3,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,14.0,3.0,MEDIUM,1.0,True,1,19.0,False,,,False,True,28.6,31.2,78.0,1013.9,0.4,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,15.0,3.0,MEDIUM,2.0,True,125,15.0,False,,196.49,True,False,28.7,31.2,77.6,1013.9,0.5,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,16.0,4.0,HARD,4.0,False,1,15.0,False,,,False,True,28.5,31.1,78.2,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,17.0,4.0,HARD,5.0,False,1,16.0,True,,125.773,False,False,28.6,31.1,77.8,1014.0,0.5,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,18.0,4.0,HARD,6.0,False,1,16.0,True,,97.314,False,False,28.7,30.8,78.3,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,19.0,4.0,HARD,7.0,False,1,16.0,True,,97.025,False,False,28.7,31.4,77.7,1013.8,0.3,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,20.0,4.0,HARD,8.0,False,1,16.0,True,,95.474,False,False,28.8,31.8,77.5,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,21.0,4.0,HARD,9.0,False,1,16.0,True,,95.424,False,False,29.0,31.8,76.4,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,22.0,4.0,HARD,10.0,False,1,16.0,True,,94.923,False,False,29.1,32.0,76.4,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,23.0,4.0,HARD,11.0,False,126,15.0,False,,116.207,False,False,29.1,31.1,76.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,24.0,4.0,HARD,12.0,False,671,15.0,False,,106.615,False,False,29.2,31.7,76.2,1014.0,0.1,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,25.0,4.0,HARD,13.0,False,1,14.0,True,,96.996,False,False,29.2,31.7,75.8,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,26.0,4.0,HARD,14.0,False,1,12.0,True,,96.619,False,False,29.1,31.1,76.6,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,27.0,4.0,HARD,15.0,False,167,12.0,False,,111.958,False,False,29.1,31.1,76.5,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,28.0,4.0,HARD,16.0,False,1,12.0,True,,94.667,False,False,29.1,31.1,76.6,1013.9,0.1,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,29.0,4.0,HARD,17.0,False,16,12.0,False,,123.337,False,False,29.1,31.0,76.7,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,30.0,4.0,HARD,18.0,False,6,12.0,False,,126.275,False,False,29.1,31.3,76.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,31.0,4.0,HARD,19.0,False,6,12.0,False,,127.087,False,False,29.0,30.9,76.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,32.0,4.0,HARD,20.0,False,671,12.0,False,,114.422,False,False,28.9,31.0,76.7,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,33.0,4.0,HARD,21.0,False,1,12.0,True,,94.183,False,False,28.9,30.7,77.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,34.0,4.0,HARD,22.0,False,1,12.0,True,,93.597,False,False,28.9,30.7,77.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,35.0,4.0,HARD,23.0,False,167,12.0,False,,110.752,False,False,28.9,31.0,77.2,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,36.0,4.0,HARD,24.0,False,1,12.0,True,,93.916,False,False,29.0,31.1,76.7,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,37.0,4.0,HARD,25.0,False,1,12.0,True,,93.631,False,False,28.9,31.1,76.9,1014.1,0.2,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,38.0,4.0,HARD,26.0,False,1,12.0,True,,94.03,False,False,28.9,30.8,76.7,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,39.0,4.0,HARD,27.0,False,1,12.0,True,,93.618,False,False,29.0,31.3,76.0,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,40.0,4.0,HARD,28.0,False,1,12.0,True,,93.824,False,False,29.0,31.3,75.8,1014.1,0.2,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,41.0,4.0,HARD,29.0,False,1,12.0,True,,93.422,False,False,28.9,30.9,75.2,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,42.0,4.0,HARD,30.0,False,1,12.0,True,,93.291,False,False,29.0,30.9,75.0,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,43.0,4.0,HARD,31.0,False,1,12.0,True,,93.399,False,False,29.0,31.0,74.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,44.0,4.0,HARD,32.0,False,1,12.0,True,,93.396,False,False,29.0,31.0,74.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,45.0,4.0,HARD,33.0,False,1,12.0,True,,93.282,False,False,29.0,30.7,74.0,1014.1,0.2,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,46.0,4.0,HARD,34.0,False,1,12.0,True,,93.341,False,False,28.9,30.8,74.1,1014.1,0.4,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,47.0,4.0,HARD,35.0,False,1,12.0,True,,93.373,False,False,28.9,30.8,73.7,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,48.0,4.0,HARD,36.0,False,1,12.0,True,,93.042,False,False,28.9,30.8,74.0,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,49.0,4.0,HARD,37.0,False,1,12.0,True,,92.751,False,False,28.9,30.8,74.0,1014.1,0.2,False,2021,21,Saudi Arabian Grand Prix
+LAT,Williams,50.0,4.0,HARD,38.0,False,1,12.0,True,,93.083,False,False,28.9,30.9,73.6,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+RUS,Williams,1.0,1.0,MEDIUM,1.0,True,1,17.0,False,,106.8,False,False,28.6,32.0,77.3,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+RUS,Williams,2.0,1.0,MEDIUM,2.0,True,1,17.0,True,,99.616,False,False,28.6,32.0,76.6,1013.7,0.4,False,2021,21,Saudi Arabian Grand Prix
+RUS,Williams,3.0,1.0,MEDIUM,3.0,True,1,16.0,True,,97.844,False,False,28.7,32.0,76.7,1013.8,0.5,False,2021,21,Saudi Arabian Grand Prix
+RUS,Williams,4.0,1.0,MEDIUM,4.0,True,1,17.0,True,,97.524,False,False,28.8,31.9,76.6,1013.7,0.4,False,2021,21,Saudi Arabian Grand Prix
+RUS,Williams,5.0,1.0,MEDIUM,5.0,True,1,17.0,True,,96.668,False,False,28.8,32.0,75.9,1013.7,0.1,False,2021,21,Saudi Arabian Grand Prix
+RUS,Williams,6.0,1.0,MEDIUM,6.0,True,1,17.0,True,,96.152,False,False,29.0,32.2,75.2,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+RUS,Williams,7.0,1.0,MEDIUM,7.0,True,1,17.0,True,,96.13,False,False,29.2,32.2,74.5,1013.6,0.4,False,2021,21,Saudi Arabian Grand Prix
+RUS,Williams,8.0,1.0,MEDIUM,8.0,True,1,17.0,True,,96.16,False,False,29.2,32.1,74.3,1013.7,0.2,False,2021,21,Saudi Arabian Grand Prix
+RUS,Williams,9.0,1.0,MEDIUM,9.0,True,124,17.0,False,,102.388,True,False,29.2,32.1,74.8,1013.8,0.6,False,2021,21,Saudi Arabian Grand Prix
+RUS,Williams,10.0,2.0,HARD,1.0,True,4,18.0,False,,140.006,False,True,29.2,31.9,74.5,1013.8,0.1,False,2021,21,Saudi Arabian Grand Prix
+RUS,Williams,11.0,2.0,HARD,2.0,True,4,17.0,False,,146.698,False,False,29.2,32.3,74.4,1013.8,0.2,False,2021,21,Saudi Arabian Grand Prix
+RUS,Williams,12.0,2.0,HARD,3.0,True,4,17.0,False,,163.823,False,False,29.1,31.9,74.7,1013.8,0.4,False,2021,21,Saudi Arabian Grand Prix
+RUS,Williams,13.0,2.0,HARD,4.0,True,45,17.0,False,,194.01,True,False,28.9,31.6,74.8,1013.8,0.3,False,2021,21,Saudi Arabian Grand Prix
+RUS,Williams,14.0,3.0,HARD,5.0,False,1,17.0,False,,,False,True,28.6,31.2,78.0,1013.9,0.4,False,2021,21,Saudi Arabian Grand Prix
+RUS,Williams,15.0,3.0,HARD,6.0,False,12,,False,,,False,False,28.7,31.2,77.6,1013.9,0.5,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,1.0,1.0,MEDIUM,1.0,True,1,14.0,False,,104.906,False,False,28.6,32.0,77.3,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,2.0,1.0,MEDIUM,2.0,True,1,14.0,True,,98.815,False,False,28.6,32.0,76.6,1013.7,0.4,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,3.0,1.0,MEDIUM,3.0,True,1,14.0,True,,96.194,False,False,28.7,32.0,76.7,1013.8,0.5,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,4.0,1.0,MEDIUM,4.0,True,1,14.0,True,,96.074,False,False,28.8,31.9,76.6,1013.7,0.4,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,5.0,1.0,MEDIUM,5.0,True,1,14.0,True,,96.009,False,False,28.8,32.0,75.9,1013.7,0.1,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,6.0,1.0,MEDIUM,6.0,True,1,14.0,True,,96.009,False,False,29.0,32.2,75.2,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,7.0,1.0,MEDIUM,7.0,True,1,14.0,True,,95.535,False,False,29.2,32.2,74.5,1013.6,0.4,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,8.0,1.0,MEDIUM,8.0,True,1,14.0,True,,96.066,False,False,29.2,32.1,74.3,1013.7,0.2,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,9.0,1.0,MEDIUM,9.0,True,124,14.0,False,,95.288,False,False,29.2,32.1,74.8,1013.8,0.6,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,10.0,1.0,MEDIUM,10.0,True,4,14.0,False,,129.976,False,False,29.2,31.9,74.5,1013.8,0.1,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,11.0,1.0,MEDIUM,11.0,True,4,12.0,False,,159.099,False,False,29.2,31.9,74.8,1013.9,0.3,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,12.0,1.0,MEDIUM,12.0,True,4,12.0,False,,166.631,False,False,29.1,31.9,74.7,1013.8,0.4,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,13.0,1.0,MEDIUM,13.0,True,45,12.0,False,,183.504,True,False,28.9,31.6,74.8,1013.8,0.3,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,14.0,2.0,HARD,1.0,True,1,12.0,False,,,False,True,28.6,31.2,78.0,1013.9,0.4,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,15.0,2.0,HARD,2.0,True,125,11.0,False,,208.633,True,False,28.7,31.2,77.6,1013.9,0.5,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,16.0,3.0,HARD,3.0,False,1,11.0,False,,,False,True,28.5,31.1,78.2,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,17.0,3.0,HARD,4.0,False,1,13.0,True,,133.924,False,False,28.6,31.1,77.8,1014.0,0.5,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,18.0,3.0,HARD,5.0,False,1,13.0,True,,97.081,False,False,28.7,30.8,78.3,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,19.0,3.0,HARD,6.0,False,1,13.0,True,,95.674,False,False,28.7,31.4,77.7,1013.8,0.3,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,20.0,3.0,HARD,7.0,False,1,13.0,True,,95.361,False,False,28.8,31.5,77.4,1013.9,0.1,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,21.0,3.0,HARD,8.0,False,1,13.0,True,,94.936,False,False,29.0,31.8,76.4,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,22.0,3.0,HARD,9.0,False,1,13.0,True,,94.281,False,False,29.1,32.0,76.4,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,23.0,3.0,HARD,10.0,False,126,12.0,False,,117.41,False,False,29.1,31.1,76.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,24.0,3.0,HARD,11.0,False,671,12.0,False,,107.877,False,False,29.2,31.7,76.2,1014.0,0.1,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,25.0,3.0,HARD,12.0,False,1,12.0,True,,95.026,False,False,29.2,31.7,75.8,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,26.0,3.0,HARD,13.0,False,1,15.0,False,,111.33,True,False,29.1,31.1,76.6,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,27.0,4.0,MEDIUM,6.0,False,167,15.0,False,,139.182,False,True,29.1,31.1,76.5,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,28.0,4.0,MEDIUM,7.0,False,16,15.0,False,,105.064,False,False,29.1,31.0,76.4,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,29.0,4.0,MEDIUM,8.0,False,6,15.0,False,,126.89,False,False,29.1,31.0,76.7,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,30.0,4.0,MEDIUM,9.0,False,6,15.0,False,,127.224,False,False,29.1,31.3,76.3,1014.0,0.1,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,31.0,4.0,MEDIUM,10.0,False,6,15.0,False,,125.72,False,False,29.0,31.0,76.6,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,32.0,4.0,MEDIUM,11.0,False,671,15.0,False,,104.66,False,False,28.9,31.0,77.0,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,33.0,4.0,MEDIUM,12.0,False,1,15.0,True,,93.988,False,False,28.9,30.7,77.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,34.0,4.0,MEDIUM,13.0,False,1,15.0,True,,93.559,False,False,28.9,30.7,77.7,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,35.0,4.0,MEDIUM,14.0,False,167,15.0,False,,106.273,False,False,29.0,31.1,77.2,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,36.0,4.0,MEDIUM,15.0,False,1,15.0,True,,93.082,False,False,29.0,31.1,76.7,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,37.0,4.0,MEDIUM,16.0,False,1,15.0,True,,94.075,False,False,28.9,30.8,77.0,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,38.0,4.0,MEDIUM,17.0,False,1,15.0,True,,93.511,False,False,29.0,31.3,76.4,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,39.0,4.0,MEDIUM,18.0,False,1,15.0,True,,94.042,False,False,29.0,31.3,76.0,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,40.0,4.0,MEDIUM,19.0,False,1,15.0,True,,94.309,False,False,29.0,31.1,75.2,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,41.0,4.0,MEDIUM,20.0,False,1,16.0,True,,95.527,False,False,28.9,30.9,75.2,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,42.0,4.0,MEDIUM,21.0,False,1,16.0,True,,93.597,False,False,29.0,30.9,74.9,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,43.0,4.0,MEDIUM,22.0,False,1,16.0,True,,94.183,False,False,29.0,31.0,74.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,44.0,4.0,MEDIUM,23.0,False,1,16.0,True,,92.892,False,False,29.0,31.1,74.1,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,45.0,4.0,MEDIUM,24.0,False,1,15.0,True,,92.778,False,False,28.9,30.8,74.1,1014.1,0.4,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,46.0,4.0,MEDIUM,25.0,False,1,15.0,True,,97.705,False,False,28.9,30.8,73.9,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,47.0,4.0,MEDIUM,26.0,False,1,15.0,True,,94.67,False,False,28.9,30.6,74.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,48.0,4.0,MEDIUM,27.0,False,1,15.0,True,,95.53,False,False,28.9,30.8,74.0,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+RAI,Alfa Romeo Racing,49.0,4.0,MEDIUM,28.0,False,1,15.0,True,,94.075,False,False,28.9,30.9,73.8,1014.0,0.1,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,1.0,1.0,MEDIUM,8.0,False,1,2.0,False,,96.272,False,False,28.6,32.0,77.3,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,2.0,1.0,MEDIUM,9.0,False,1,2.0,True,,94.048,False,False,28.6,32.0,76.6,1013.7,0.4,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,3.0,1.0,MEDIUM,10.0,False,1,2.0,True,,94.138,False,False,28.7,32.0,76.7,1013.8,0.5,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,4.0,1.0,MEDIUM,11.0,False,1,2.0,True,,93.585,False,False,28.7,32.0,76.4,1013.6,0.3,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,5.0,1.0,MEDIUM,12.0,False,1,2.0,True,,93.676,False,False,28.8,32.0,75.9,1013.7,0.1,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,6.0,1.0,MEDIUM,13.0,False,1,2.0,True,,93.465,False,False,29.0,32.2,75.5,1013.7,0.6,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,7.0,1.0,MEDIUM,14.0,False,1,2.0,True,,93.639,False,False,29.2,32.2,74.5,1013.6,0.4,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,8.0,1.0,MEDIUM,15.0,False,1,2.0,True,,93.655,False,False,29.2,32.1,74.3,1013.7,0.2,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,9.0,1.0,MEDIUM,16.0,False,1,2.0,True,,93.701,False,False,29.2,32.1,74.5,1013.8,0.4,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,10.0,1.0,MEDIUM,17.0,False,124,3.0,False,,127.44,True,False,29.2,31.9,74.5,1013.8,0.1,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,11.0,2.0,HARD,1.0,True,4,3.0,False,,173.975,False,True,29.2,31.9,74.8,1013.9,0.3,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,12.0,2.0,HARD,2.0,True,4,3.0,False,,167.772,False,False,29.1,31.9,74.7,1013.8,0.4,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,13.0,2.0,HARD,3.0,True,45,3.0,False,,176.937,True,False,28.9,31.6,74.8,1013.8,0.3,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,14.0,3.0,HARD,4.0,False,1,3.0,False,,,False,True,28.6,31.2,78.0,1013.9,0.4,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,15.0,3.0,HARD,5.0,False,125,5.0,False,,,True,False,28.7,31.1,77.9,1013.9,0.5,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,16.0,4.0,MEDIUM,1.0,False,1,5.0,False,,,False,True,28.5,31.1,78.2,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,17.0,4.0,MEDIUM,2.0,False,1,5.0,True,,148.734,False,False,28.6,31.1,77.8,1014.0,0.5,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,18.0,4.0,MEDIUM,3.0,False,1,5.0,True,,94.794,False,False,28.7,30.8,78.3,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,19.0,4.0,MEDIUM,4.0,False,1,5.0,True,,94.141,False,False,28.7,31.4,77.7,1013.8,0.3,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,20.0,4.0,MEDIUM,5.0,False,1,5.0,True,,93.489,False,False,28.8,31.5,77.4,1013.9,0.1,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,21.0,4.0,MEDIUM,6.0,False,1,5.0,True,,93.908,False,False,29.0,31.8,76.4,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,22.0,4.0,MEDIUM,7.0,False,1,5.0,True,,93.288,False,False,29.1,32.0,76.6,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,23.0,4.0,MEDIUM,8.0,False,126,5.0,False,,107.025,False,False,29.1,31.1,76.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,24.0,4.0,MEDIUM,9.0,False,671,5.0,False,,112.013,False,False,29.2,31.7,76.2,1014.0,0.1,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,25.0,4.0,MEDIUM,10.0,False,1,5.0,True,,93.299,False,False,29.2,31.7,75.8,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,26.0,4.0,MEDIUM,11.0,False,1,5.0,True,,94.453,False,False,29.1,31.2,76.2,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,27.0,4.0,MEDIUM,12.0,False,16,5.0,False,,102.212,False,False,29.1,31.1,76.5,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,28.0,4.0,MEDIUM,13.0,False,671,5.0,False,,97.37,False,False,29.1,31.1,76.6,1013.9,0.1,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,29.0,4.0,MEDIUM,14.0,False,16,5.0,False,,113.111,False,False,29.1,31.0,76.4,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,30.0,4.0,MEDIUM,15.0,False,6,5.0,False,,126.597,False,False,29.1,31.1,76.5,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,31.0,4.0,MEDIUM,16.0,False,6,5.0,False,,126.933,False,False,29.1,31.3,76.3,1014.0,0.1,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,32.0,4.0,MEDIUM,17.0,False,67,5.0,False,,126.307,False,False,29.0,31.0,76.6,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,33.0,4.0,MEDIUM,18.0,False,71,5.0,False,,93.124,False,False,28.9,31.0,77.0,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,34.0,4.0,MEDIUM,19.0,False,1,5.0,True,,92.602,False,False,28.9,30.7,77.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,35.0,4.0,MEDIUM,20.0,False,16,5.0,False,,99.304,False,False,28.9,30.7,77.7,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,36.0,4.0,MEDIUM,21.0,False,671,5.0,False,,97.318,False,False,29.0,31.1,77.2,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,37.0,4.0,MEDIUM,22.0,False,1,5.0,True,,93.439,False,False,28.9,31.1,76.9,1014.1,0.2,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,38.0,4.0,MEDIUM,23.0,False,1,4.0,True,,93.522,False,False,28.9,30.8,77.0,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,39.0,4.0,MEDIUM,24.0,False,1,5.0,True,,94.887,False,False,29.0,31.3,76.4,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,40.0,4.0,MEDIUM,25.0,False,1,4.0,True,,92.726,False,False,29.0,31.3,76.0,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,41.0,4.0,MEDIUM,26.0,False,1,4.0,True,,92.108,False,False,29.0,31.1,75.2,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,42.0,4.0,MEDIUM,27.0,False,1,4.0,True,,91.825,False,False,28.9,30.9,75.2,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,43.0,4.0,MEDIUM,28.0,False,1,4.0,True,,91.677,False,False,29.0,30.9,74.9,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,44.0,4.0,MEDIUM,29.0,False,1,4.0,True,,91.593,False,False,29.0,31.0,74.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,45.0,4.0,MEDIUM,30.0,False,1,4.0,True,,91.734,False,False,29.0,31.1,74.1,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,46.0,4.0,MEDIUM,31.0,False,1,4.0,True,,91.797,False,False,28.9,30.8,74.1,1014.1,0.4,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,47.0,4.0,MEDIUM,32.0,False,1,4.0,True,,91.408,False,False,28.9,30.8,73.9,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,48.0,4.0,MEDIUM,33.0,False,1,4.0,True,,92.505,False,False,28.9,30.6,74.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,49.0,4.0,MEDIUM,34.0,False,1,4.0,True,,92.47,False,False,28.9,30.8,74.0,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+BOT,Mercedes,50.0,4.0,MEDIUM,35.0,False,1,3.0,True,,92.647,False,False,28.9,30.9,73.8,1014.0,0.1,False,2021,21,Saudi Arabian Grand Prix
+MAZ,Haas F1 Team,1.0,1.0,MEDIUM,1.0,True,1,20.0,False,,108.604,False,False,28.6,32.0,77.3,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+MAZ,Haas F1 Team,2.0,1.0,MEDIUM,2.0,True,1,20.0,True,,100.056,False,False,28.6,32.0,76.6,1013.7,0.4,False,2021,21,Saudi Arabian Grand Prix
+MAZ,Haas F1 Team,3.0,1.0,MEDIUM,3.0,True,1,20.0,True,,98.699,False,False,28.7,32.0,76.7,1013.8,0.5,False,2021,21,Saudi Arabian Grand Prix
+MAZ,Haas F1 Team,4.0,1.0,MEDIUM,4.0,True,1,20.0,True,,97.631,False,False,28.8,31.9,76.6,1013.7,0.4,False,2021,21,Saudi Arabian Grand Prix
+MAZ,Haas F1 Team,5.0,1.0,MEDIUM,5.0,True,1,20.0,True,,97.228,False,False,28.8,32.0,75.9,1013.7,0.1,False,2021,21,Saudi Arabian Grand Prix
+MAZ,Haas F1 Team,6.0,1.0,MEDIUM,6.0,True,1,20.0,True,,97.671,False,False,29.0,32.2,75.2,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+MAZ,Haas F1 Team,7.0,1.0,MEDIUM,7.0,True,1,20.0,True,,97.043,False,False,29.2,32.6,74.7,1013.7,0.5,False,2021,21,Saudi Arabian Grand Prix
+MAZ,Haas F1 Team,8.0,1.0,MEDIUM,8.0,True,1,20.0,True,,97.558,False,False,29.2,32.1,74.3,1013.7,0.2,False,2021,21,Saudi Arabian Grand Prix
+MAZ,Haas F1 Team,9.0,1.0,MEDIUM,9.0,True,124,19.0,False,,109.829,False,False,29.2,32.1,74.8,1013.8,0.6,False,2021,21,Saudi Arabian Grand Prix
+MAZ,Haas F1 Team,10.0,1.0,MEDIUM,10.0,True,4,17.0,False,,122.903,False,False,29.2,32.4,74.8,1013.8,0.6,False,2021,21,Saudi Arabian Grand Prix
+MAZ,Haas F1 Team,11.0,1.0,MEDIUM,11.0,True,4,16.0,False,,146.74,False,False,29.2,32.3,74.4,1013.8,0.2,False,2021,21,Saudi Arabian Grand Prix
+MAZ,Haas F1 Team,12.0,1.0,MEDIUM,12.0,True,4,16.0,False,,163.497,False,False,29.1,31.9,74.7,1013.8,0.4,False,2021,21,Saudi Arabian Grand Prix
+MAZ,Haas F1 Team,13.0,1.0,MEDIUM,13.0,True,45,16.0,False,,190.385,True,False,28.9,31.6,74.8,1013.8,0.3,False,2021,21,Saudi Arabian Grand Prix
+MAZ,Haas F1 Team,14.0,2.0,HARD,1.0,True,1,16.0,False,,,False,True,28.6,31.2,78.0,1013.9,0.4,False,2021,21,Saudi Arabian Grand Prix
+MAZ,Haas F1 Team,15.0,2.0,HARD,2.0,True,12,,False,,,False,False,28.7,31.2,77.6,1013.9,0.5,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,1.0,1.0,MEDIUM,7.0,False,1,10.0,False,,103.867,False,False,28.6,32.0,77.3,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,2.0,1.0,MEDIUM,8.0,False,1,11.0,True,,97.348,False,False,28.6,32.0,76.6,1013.7,0.4,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,3.0,1.0,MEDIUM,9.0,False,1,11.0,True,,95.939,False,False,28.7,32.0,76.7,1013.8,0.5,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,4.0,1.0,MEDIUM,10.0,False,1,11.0,True,,95.637,False,False,28.8,31.9,76.6,1013.7,0.4,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,5.0,1.0,MEDIUM,11.0,False,1,11.0,True,,95.444,False,False,28.8,32.0,75.9,1013.7,0.1,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,6.0,1.0,MEDIUM,12.0,False,1,11.0,True,,95.811,False,False,29.0,32.2,75.2,1013.6,0.2,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,7.0,1.0,MEDIUM,13.0,False,1,10.0,True,,96.069,False,False,29.2,32.2,74.5,1013.6,0.4,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,8.0,1.0,MEDIUM,14.0,False,1,10.0,True,,95.474,False,False,29.2,32.1,74.3,1013.7,0.2,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,9.0,1.0,MEDIUM,15.0,False,12,10.0,True,,95.673,False,False,29.2,32.1,74.8,1013.8,0.6,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,10.0,1.0,MEDIUM,16.0,False,24,11.0,False,,127.135,False,False,29.2,31.9,74.5,1013.8,0.1,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,11.0,1.0,MEDIUM,17.0,False,4,10.0,False,,161.962,False,False,29.2,31.9,74.8,1013.9,0.3,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,12.0,1.0,MEDIUM,18.0,False,4,10.0,False,,165.622,False,False,29.1,31.9,74.7,1013.8,0.4,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,13.0,1.0,MEDIUM,19.0,False,45,10.0,False,,182.13,True,False,28.9,31.6,74.8,1013.8,0.3,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,14.0,2.0,HARD,1.0,True,1,10.0,False,,,False,True,28.6,31.2,78.0,1013.9,0.4,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,15.0,2.0,HARD,2.0,True,125,8.0,False,,205.815,True,False,28.7,31.2,77.6,1013.9,0.5,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,16.0,3.0,HARD,3.0,False,1,8.0,False,,,False,True,28.5,31.1,78.2,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,17.0,3.0,HARD,4.0,False,1,7.0,True,,142.68,False,False,28.6,31.1,77.8,1014.0,0.5,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,18.0,3.0,HARD,5.0,False,1,7.0,True,,95.474,False,False,28.7,30.8,78.3,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,19.0,3.0,HARD,6.0,False,1,7.0,True,,94.91,False,False,28.7,31.4,77.7,1013.8,0.3,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,20.0,3.0,HARD,7.0,False,1,7.0,True,,94.262,False,False,28.8,31.5,77.4,1013.9,0.1,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,21.0,3.0,HARD,8.0,False,1,7.0,True,,94.316,False,False,29.0,31.8,76.4,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,22.0,3.0,HARD,9.0,False,1,7.0,True,,94.316,False,False,29.1,32.0,76.4,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,23.0,3.0,HARD,10.0,False,126,7.0,False,,109.974,False,False,29.1,31.1,76.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,24.0,3.0,HARD,11.0,False,671,7.0,False,,109.615,False,False,29.2,31.7,76.2,1014.0,0.1,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,25.0,3.0,HARD,12.0,False,1,7.0,True,,93.648,False,False,29.2,31.7,75.8,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,26.0,3.0,HARD,13.0,False,1,7.0,True,,94.26,False,False,29.1,31.2,76.2,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,27.0,3.0,HARD,14.0,False,16,7.0,False,,105.85,False,False,29.1,31.1,76.5,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,28.0,3.0,HARD,15.0,False,671,7.0,False,,97.857,False,False,29.1,31.1,76.6,1013.9,0.1,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,29.0,3.0,HARD,16.0,False,16,7.0,False,,116.632,False,False,29.1,31.0,76.4,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,30.0,3.0,HARD,17.0,False,6,7.0,False,,126.539,False,False,29.1,31.1,76.5,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,31.0,3.0,HARD,18.0,False,6,7.0,False,,127.199,False,False,29.1,31.3,76.3,1014.0,0.1,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,32.0,3.0,HARD,19.0,False,671,7.0,False,,125.121,False,False,29.0,31.0,76.6,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,33.0,3.0,HARD,20.0,False,1,7.0,True,,93.769,False,False,28.9,30.7,77.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,34.0,3.0,HARD,21.0,False,1,7.0,True,,93.357,False,False,28.9,30.7,77.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,35.0,3.0,HARD,22.0,False,167,7.0,False,,104.409,False,False,28.9,31.0,77.2,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,36.0,3.0,HARD,23.0,False,71,7.0,False,,95.92,False,False,29.0,31.1,77.2,1014.0,0.3,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,37.0,3.0,HARD,24.0,False,1,7.0,True,,92.865,False,False,28.9,31.1,76.9,1014.1,0.2,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,38.0,3.0,HARD,25.0,False,1,8.0,True,,94.255,False,False,28.9,30.8,76.7,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,39.0,3.0,HARD,26.0,False,1,9.0,True,,94.318,False,False,29.0,31.3,76.4,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,40.0,3.0,HARD,27.0,False,1,9.0,True,,93.375,False,False,29.0,31.3,75.8,1014.1,0.2,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,41.0,3.0,HARD,28.0,False,1,9.0,True,,93.137,False,False,29.0,31.1,75.2,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,42.0,3.0,HARD,29.0,False,1,9.0,True,,93.133,False,False,29.0,30.9,75.0,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,43.0,3.0,HARD,30.0,False,1,9.0,True,,93.231,False,False,29.0,30.9,74.9,1014.1,0.1,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,44.0,3.0,HARD,31.0,False,1,9.0,True,,93.312,False,False,29.0,31.0,74.4,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,45.0,3.0,HARD,32.0,False,1,9.0,True,,93.348,False,False,29.0,31.1,74.1,1014.0,0.4,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,46.0,3.0,HARD,33.0,False,1,9.0,True,,93.269,False,False,28.9,30.8,74.1,1014.1,0.4,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,47.0,3.0,HARD,34.0,False,1,9.0,True,,93.347,False,False,28.9,30.8,73.7,1014.0,0.2,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,48.0,3.0,HARD,35.0,False,1,9.0,True,,92.885,False,False,28.9,30.6,74.1,1014.1,0.3,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,49.0,3.0,HARD,36.0,False,1,9.0,True,,93.167,False,False,28.9,30.8,74.0,1014.1,0.2,False,2021,21,Saudi Arabian Grand Prix
+GIO,Alfa Romeo Racing,50.0,3.0,HARD,37.0,False,1,9.0,True,,93.604,False,False,28.9,30.9,73.8,1014.0,0.1,False,2021,21,Saudi Arabian Grand Prix

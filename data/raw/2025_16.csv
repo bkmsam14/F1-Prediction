@@ -1,0 +1,975 @@
+Driver,Team,LapNumber,Stint,Compound,TyreLife,FreshTyre,TrackStatus,Position,IsAccurate,Deleted,LapTimeSec,PitInLap,PitOutLap,AirTemp,TrackTemp,Humidity,Pressure,WindSpeed,Rainfall,Year,Round,EventName
+VER,Red Bull Racing,1.0,1.0,MEDIUM,1.0,True,1,1.0,False,,87.159,False,False,26.6,43.7,42.0,996.9,0.6,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,2.0,1.0,MEDIUM,2.0,True,1,2.0,True,,84.859,False,False,26.6,44.2,43.0,996.8,1.8,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,3.0,1.0,MEDIUM,3.0,True,1,2.0,True,,83.512,False,False,26.6,44.5,42.0,996.8,1.4,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,4.0,1.0,MEDIUM,4.0,True,1,1.0,True,,83.262,False,False,26.6,44.5,43.0,996.9,1.4,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,5.0,1.0,MEDIUM,5.0,True,1,1.0,True,,83.588,False,False,26.6,44.1,41.0,996.8,1.8,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,6.0,1.0,MEDIUM,6.0,True,1,1.0,True,,83.576,False,False,26.6,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,7.0,1.0,MEDIUM,7.0,True,1,1.0,True,,83.31,False,False,26.6,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,8.0,1.0,MEDIUM,8.0,True,1,1.0,True,,83.139,False,False,26.7,44.4,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,9.0,1.0,MEDIUM,9.0,True,1,1.0,True,,83.101,False,False,26.8,44.4,42.0,996.9,3.0,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,10.0,1.0,MEDIUM,10.0,True,1,1.0,True,,83.088,False,False,26.9,44.3,42.0,996.8,2.4,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,11.0,1.0,MEDIUM,11.0,True,1,1.0,True,,83.066,False,False,27.0,44.3,43.0,996.8,1.6,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,12.0,1.0,MEDIUM,12.0,True,1,1.0,True,,83.014,False,False,27.0,43.9,43.0,996.8,2.5,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,13.0,1.0,MEDIUM,13.0,True,1,1.0,True,,83.254,False,False,27.2,44.7,41.0,996.8,3.1,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,14.0,1.0,MEDIUM,14.0,True,1,1.0,True,,83.118,False,False,27.1,44.6,41.0,996.7,4.0,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,15.0,1.0,MEDIUM,15.0,True,1,1.0,True,,83.077,False,False,27.1,44.0,42.0,996.9,2.6,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,16.0,1.0,MEDIUM,16.0,True,1,1.0,True,,83.001,False,False,27.0,44.2,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,17.0,1.0,MEDIUM,17.0,True,1,1.0,True,,82.89,False,False,27.0,44.0,41.0,996.7,3.1,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,18.0,1.0,MEDIUM,18.0,True,1,1.0,True,,82.727,False,False,27.0,44.1,42.0,996.7,3.6,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,19.0,1.0,MEDIUM,19.0,True,1,1.0,True,,82.838,False,False,27.0,44.1,43.0,996.7,3.8,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,20.0,1.0,MEDIUM,20.0,True,1,1.0,True,,82.857,False,False,27.2,43.9,42.0,996.7,3.0,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,21.0,1.0,MEDIUM,21.0,True,1,1.0,True,,82.919,False,False,27.2,43.4,41.0,996.6,3.7,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,22.0,1.0,MEDIUM,22.0,True,1,1.0,True,,82.733,False,False,27.2,43.4,41.0,996.6,2.1,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,23.0,1.0,MEDIUM,23.0,True,1,1.0,True,,82.782,False,False,27.2,43.3,44.0,996.6,2.3,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,24.0,1.0,MEDIUM,24.0,True,1,1.0,True,,82.817,False,False,27.1,42.5,41.0,996.7,2.6,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,25.0,1.0,MEDIUM,25.0,True,1,1.0,True,,82.97,False,False,27.1,42.2,42.0,996.6,2.3,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,26.0,1.0,MEDIUM,26.0,True,1,1.0,True,,82.937,False,False,27.0,42.8,43.0,996.6,3.1,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,27.0,1.0,MEDIUM,27.0,True,1,1.0,True,,83.015,False,False,27.0,42.9,43.0,996.6,2.8,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,28.0,1.0,MEDIUM,28.0,True,1,1.0,True,,83.031,False,False,26.9,43.2,40.0,996.6,2.6,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,29.0,1.0,MEDIUM,29.0,True,1,1.0,True,,82.811,False,False,26.9,43.2,40.0,996.6,2.0,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,30.0,1.0,MEDIUM,30.0,True,1,1.0,True,,82.928,False,False,27.1,43.0,41.0,996.6,2.2,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,31.0,1.0,MEDIUM,31.0,True,1,1.0,True,,82.941,False,False,27.4,42.7,40.0,996.5,2.5,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,32.0,1.0,MEDIUM,32.0,True,1,1.0,True,,82.89,False,False,27.4,42.7,41.0,996.6,1.9,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,33.0,1.0,MEDIUM,33.0,True,1,1.0,True,,82.943,False,False,27.3,42.7,41.0,996.7,3.0,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,34.0,1.0,MEDIUM,34.0,True,1,1.0,True,,82.795,False,False,27.2,42.0,40.0,996.6,2.4,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,35.0,1.0,MEDIUM,35.0,True,1,1.0,True,,82.651,False,False,27.2,41.7,40.0,996.6,2.3,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,36.0,1.0,MEDIUM,36.0,True,1,1.0,True,,82.699,False,False,27.0,41.2,41.0,996.5,2.2,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,37.0,1.0,MEDIUM,37.0,True,1,1.0,False,,87.432,True,False,27.0,41.2,42.0,996.6,2.9,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,38.0,2.0,HARD,1.0,True,1,3.0,False,,102.349,False,True,26.9,41.2,42.0,996.5,2.5,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,39.0,2.0,HARD,2.0,True,1,3.0,True,,81.402,False,False,27.0,41.4,43.0,996.5,2.2,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,40.0,2.0,HARD,3.0,True,12,3.0,True,,81.625,False,False,27.1,41.4,42.0,996.4,2.1,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,41.0,2.0,HARD,4.0,True,21,3.0,True,,81.358,False,False,27.2,41.3,42.0,996.4,3.1,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,42.0,2.0,HARD,5.0,True,1,3.0,True,,81.445,False,False,27.1,41.0,41.0,996.5,2.6,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,43.0,2.0,HARD,6.0,True,1,3.0,True,,81.32,False,False,27.1,40.4,41.0,996.4,3.5,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,44.0,2.0,HARD,7.0,True,1,3.0,True,,81.289,False,False,27.1,40.4,40.0,996.4,3.7,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,45.0,2.0,HARD,8.0,True,1,3.0,True,,81.353,False,False,27.0,40.5,41.0,996.4,2.3,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,46.0,2.0,HARD,9.0,True,1,2.0,True,,81.325,False,False,27.0,40.6,40.0,996.4,2.2,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,47.0,2.0,HARD,10.0,True,1,1.0,True,,81.336,False,False,27.1,41.1,42.0,996.4,2.4,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,48.0,2.0,HARD,11.0,True,1,1.0,True,,81.316,False,False,27.2,41.1,41.0,996.3,2.2,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,49.0,2.0,HARD,12.0,True,1,1.0,True,,81.328,False,False,27.1,40.8,43.0,996.3,1.2,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,50.0,2.0,HARD,13.0,True,1,1.0,True,,81.297,False,False,27.1,40.9,44.0,996.4,2.1,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,51.0,2.0,HARD,14.0,True,1,1.0,True,,81.749,False,False,27.2,40.8,43.0,996.3,2.9,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,52.0,2.0,HARD,15.0,True,1,1.0,True,,81.003,False,False,27.3,40.7,43.0,996.2,1.9,False,2025,16,Italian Grand Prix
+VER,Red Bull Racing,53.0,2.0,HARD,16.0,True,1,1.0,True,,81.1,False,False,27.4,40.3,42.0,996.2,1.5,False,2025,16,Italian Grand Prix
+NOR,McLaren,1.0,1.0,MEDIUM,1.0,True,1,2.0,False,,87.43,False,False,26.6,43.7,42.0,996.9,0.6,False,2025,16,Italian Grand Prix
+NOR,McLaren,2.0,1.0,MEDIUM,2.0,True,1,1.0,True,,83.889,False,False,26.6,44.2,43.0,996.8,1.8,False,2025,16,Italian Grand Prix
+NOR,McLaren,3.0,1.0,MEDIUM,3.0,True,1,1.0,True,,83.674,False,False,26.6,44.5,42.0,996.8,1.4,False,2025,16,Italian Grand Prix
+NOR,McLaren,4.0,1.0,MEDIUM,4.0,True,1,2.0,True,,84.819,False,False,26.6,44.5,43.0,996.9,1.4,False,2025,16,Italian Grand Prix
+NOR,McLaren,5.0,1.0,MEDIUM,5.0,True,1,2.0,True,,84.238,False,False,26.6,44.1,41.0,996.8,1.8,False,2025,16,Italian Grand Prix
+NOR,McLaren,6.0,1.0,MEDIUM,6.0,True,1,2.0,True,,83.887,False,False,26.6,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+NOR,McLaren,7.0,1.0,MEDIUM,7.0,True,1,2.0,True,,83.538,False,False,26.6,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+NOR,McLaren,8.0,1.0,MEDIUM,8.0,True,1,2.0,True,,83.518,False,False,26.7,44.4,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+NOR,McLaren,9.0,1.0,MEDIUM,9.0,True,1,2.0,True,,83.477,False,False,26.8,44.4,42.0,996.9,3.0,False,2025,16,Italian Grand Prix
+NOR,McLaren,10.0,1.0,MEDIUM,10.0,True,1,2.0,True,,83.416,False,False,26.9,44.3,42.0,996.8,2.4,False,2025,16,Italian Grand Prix
+NOR,McLaren,11.0,1.0,MEDIUM,11.0,True,1,2.0,True,,83.36,False,False,27.0,44.3,43.0,996.8,1.6,False,2025,16,Italian Grand Prix
+NOR,McLaren,12.0,1.0,MEDIUM,12.0,True,1,2.0,True,,83.294,False,False,27.0,43.9,43.0,996.8,2.5,False,2025,16,Italian Grand Prix
+NOR,McLaren,13.0,1.0,MEDIUM,13.0,True,1,2.0,True,,83.293,False,False,27.2,44.7,41.0,996.8,3.1,False,2025,16,Italian Grand Prix
+NOR,McLaren,14.0,1.0,MEDIUM,14.0,True,1,2.0,True,,83.509,False,False,27.1,44.6,41.0,996.7,4.0,False,2025,16,Italian Grand Prix
+NOR,McLaren,15.0,1.0,MEDIUM,15.0,True,1,2.0,True,,83.059,False,False,27.1,44.0,42.0,996.9,2.6,False,2025,16,Italian Grand Prix
+NOR,McLaren,16.0,1.0,MEDIUM,16.0,True,1,2.0,True,,83.089,False,False,27.0,44.2,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+NOR,McLaren,17.0,1.0,MEDIUM,17.0,True,1,2.0,True,,83.232,False,False,27.0,44.0,41.0,996.7,3.1,False,2025,16,Italian Grand Prix
+NOR,McLaren,18.0,1.0,MEDIUM,18.0,True,1,2.0,True,,83.189,False,False,27.0,44.1,42.0,996.7,3.6,False,2025,16,Italian Grand Prix
+NOR,McLaren,19.0,1.0,MEDIUM,19.0,True,1,2.0,True,,83.289,False,False,27.0,44.1,43.0,996.7,3.8,False,2025,16,Italian Grand Prix
+NOR,McLaren,20.0,1.0,MEDIUM,20.0,True,1,2.0,True,,83.049,False,False,27.3,43.4,42.0,996.7,3.9,False,2025,16,Italian Grand Prix
+NOR,McLaren,21.0,1.0,MEDIUM,21.0,True,1,2.0,True,,82.998,False,False,27.2,43.4,41.0,996.6,3.7,False,2025,16,Italian Grand Prix
+NOR,McLaren,22.0,1.0,MEDIUM,22.0,True,1,2.0,True,,82.965,False,False,27.2,43.4,41.0,996.6,2.1,False,2025,16,Italian Grand Prix
+NOR,McLaren,23.0,1.0,MEDIUM,23.0,True,1,2.0,True,,82.892,False,False,27.2,43.3,44.0,996.6,2.3,False,2025,16,Italian Grand Prix
+NOR,McLaren,24.0,1.0,MEDIUM,24.0,True,1,2.0,True,,82.967,False,False,27.1,42.5,41.0,996.7,2.6,False,2025,16,Italian Grand Prix
+NOR,McLaren,25.0,1.0,MEDIUM,25.0,True,1,2.0,True,,83.082,False,False,27.1,42.2,42.0,996.6,2.3,False,2025,16,Italian Grand Prix
+NOR,McLaren,26.0,1.0,MEDIUM,26.0,True,1,2.0,True,,82.841,False,False,27.0,42.8,43.0,996.6,3.1,False,2025,16,Italian Grand Prix
+NOR,McLaren,27.0,1.0,MEDIUM,27.0,True,1,2.0,True,,82.835,False,False,27.0,42.9,43.0,996.6,2.8,False,2025,16,Italian Grand Prix
+NOR,McLaren,28.0,1.0,MEDIUM,28.0,True,1,2.0,True,,83.072,False,False,26.9,43.2,40.0,996.6,2.6,False,2025,16,Italian Grand Prix
+NOR,McLaren,29.0,1.0,MEDIUM,29.0,True,1,2.0,True,,82.757,False,False,26.9,43.2,40.0,996.6,2.0,False,2025,16,Italian Grand Prix
+NOR,McLaren,30.0,1.0,MEDIUM,30.0,True,1,2.0,True,,82.639,False,False,27.1,43.0,41.0,996.6,2.2,False,2025,16,Italian Grand Prix
+NOR,McLaren,31.0,1.0,MEDIUM,31.0,True,1,2.0,True,,83.189,False,False,27.4,42.7,40.0,996.5,2.5,False,2025,16,Italian Grand Prix
+NOR,McLaren,32.0,1.0,MEDIUM,32.0,True,1,2.0,True,,82.776,False,False,27.4,42.7,41.0,996.6,1.9,False,2025,16,Italian Grand Prix
+NOR,McLaren,33.0,1.0,MEDIUM,33.0,True,1,2.0,True,,82.655,False,False,27.2,42.6,41.0,996.6,1.8,False,2025,16,Italian Grand Prix
+NOR,McLaren,34.0,1.0,MEDIUM,34.0,True,1,2.0,True,,82.554,False,False,27.2,42.0,40.0,996.6,2.4,False,2025,16,Italian Grand Prix
+NOR,McLaren,35.0,1.0,MEDIUM,35.0,True,1,2.0,True,,82.647,False,False,27.2,41.7,40.0,996.6,2.3,False,2025,16,Italian Grand Prix
+NOR,McLaren,36.0,1.0,MEDIUM,36.0,True,1,2.0,True,,82.638,False,False,27.0,41.2,41.0,996.5,2.2,False,2025,16,Italian Grand Prix
+NOR,McLaren,37.0,1.0,MEDIUM,37.0,True,1,2.0,True,,82.48,False,False,27.0,41.2,42.0,996.6,2.9,False,2025,16,Italian Grand Prix
+NOR,McLaren,38.0,1.0,MEDIUM,38.0,True,1,1.0,True,,82.809,False,False,26.9,41.2,42.0,996.5,2.5,False,2025,16,Italian Grand Prix
+NOR,McLaren,39.0,1.0,MEDIUM,39.0,True,1,1.0,True,,82.691,False,False,27.0,41.4,43.0,996.5,2.2,False,2025,16,Italian Grand Prix
+NOR,McLaren,40.0,1.0,MEDIUM,40.0,True,1,1.0,True,,82.621,False,False,27.1,41.4,42.0,996.4,2.1,False,2025,16,Italian Grand Prix
+NOR,McLaren,41.0,1.0,MEDIUM,41.0,True,12,1.0,True,,83.449,False,False,27.2,41.3,42.0,996.4,3.1,False,2025,16,Italian Grand Prix
+NOR,McLaren,42.0,1.0,MEDIUM,42.0,True,1,1.0,True,,82.59,False,False,27.1,41.0,41.0,996.5,2.6,False,2025,16,Italian Grand Prix
+NOR,McLaren,43.0,1.0,MEDIUM,43.0,True,1,1.0,True,,82.904,False,False,27.0,40.8,43.0,996.4,2.7,False,2025,16,Italian Grand Prix
+NOR,McLaren,44.0,1.0,MEDIUM,44.0,True,1,1.0,True,,82.388,False,False,27.1,40.4,40.0,996.4,3.7,False,2025,16,Italian Grand Prix
+NOR,McLaren,45.0,1.0,MEDIUM,45.0,True,1,1.0,True,,82.781,False,False,27.0,40.5,41.0,996.4,2.3,False,2025,16,Italian Grand Prix
+NOR,McLaren,46.0,1.0,MEDIUM,46.0,True,1,1.0,False,,87.287,True,False,27.0,40.6,41.0,996.3,2.5,False,2025,16,Italian Grand Prix
+NOR,McLaren,47.0,2.0,SOFT,3.0,False,1,3.0,False,,104.986,False,True,27.1,41.1,42.0,996.4,2.4,False,2025,16,Italian Grand Prix
+NOR,McLaren,48.0,2.0,SOFT,4.0,False,1,3.0,True,,81.038,False,False,27.1,40.8,42.0,996.4,1.3,False,2025,16,Italian Grand Prix
+NOR,McLaren,49.0,2.0,SOFT,5.0,False,1,2.0,True,,81.154,False,False,27.1,40.8,43.0,996.3,1.2,False,2025,16,Italian Grand Prix
+NOR,McLaren,50.0,2.0,SOFT,6.0,False,1,2.0,True,,81.123,False,False,27.1,40.9,44.0,996.4,2.1,False,2025,16,Italian Grand Prix
+NOR,McLaren,51.0,2.0,SOFT,7.0,False,1,2.0,True,,81.315,False,False,27.2,40.7,42.0,996.3,2.7,False,2025,16,Italian Grand Prix
+NOR,McLaren,52.0,2.0,SOFT,8.0,False,1,2.0,True,,81.259,False,False,27.3,40.7,43.0,996.2,1.9,False,2025,16,Italian Grand Prix
+NOR,McLaren,53.0,2.0,SOFT,9.0,False,1,2.0,True,,80.901,False,False,27.4,40.3,42.0,996.2,1.5,False,2025,16,Italian Grand Prix
+PIA,McLaren,1.0,1.0,MEDIUM,1.0,True,1,3.0,False,,87.992,False,False,26.6,43.7,42.0,996.9,0.6,False,2025,16,Italian Grand Prix
+PIA,McLaren,2.0,1.0,MEDIUM,2.0,True,1,4.0,True,,85.759,False,False,26.6,44.2,43.0,996.8,1.8,False,2025,16,Italian Grand Prix
+PIA,McLaren,3.0,1.0,MEDIUM,3.0,True,1,4.0,True,,85.117,False,False,26.6,44.5,42.0,996.8,1.4,False,2025,16,Italian Grand Prix
+PIA,McLaren,4.0,1.0,MEDIUM,4.0,True,1,4.0,True,,84.567,False,False,26.6,44.5,43.0,996.9,1.4,False,2025,16,Italian Grand Prix
+PIA,McLaren,5.0,1.0,MEDIUM,5.0,True,1,4.0,True,,84.358,False,False,26.6,44.1,41.0,996.8,1.8,False,2025,16,Italian Grand Prix
+PIA,McLaren,6.0,1.0,MEDIUM,6.0,True,1,3.0,True,,83.679,False,False,26.6,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+PIA,McLaren,7.0,1.0,MEDIUM,7.0,True,1,3.0,True,,83.738,False,False,26.7,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+PIA,McLaren,8.0,1.0,MEDIUM,8.0,True,1,3.0,True,,83.949,False,False,26.7,44.4,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+PIA,McLaren,9.0,1.0,MEDIUM,9.0,True,1,3.0,True,,83.685,False,False,26.8,44.4,42.0,996.9,3.0,False,2025,16,Italian Grand Prix
+PIA,McLaren,10.0,1.0,MEDIUM,10.0,True,1,3.0,True,,83.461,False,False,26.9,44.3,42.0,996.8,2.4,False,2025,16,Italian Grand Prix
+PIA,McLaren,11.0,1.0,MEDIUM,11.0,True,1,3.0,True,,83.897,False,False,27.0,44.3,43.0,996.8,1.6,False,2025,16,Italian Grand Prix
+PIA,McLaren,12.0,1.0,MEDIUM,12.0,True,1,3.0,True,,83.486,False,False,27.1,44.2,41.0,996.8,2.1,False,2025,16,Italian Grand Prix
+PIA,McLaren,13.0,1.0,MEDIUM,13.0,True,1,3.0,True,,83.598,False,False,27.2,44.7,41.0,996.8,3.1,False,2025,16,Italian Grand Prix
+PIA,McLaren,14.0,1.0,MEDIUM,14.0,True,1,3.0,True,,83.662,False,False,27.1,44.6,41.0,996.7,4.0,False,2025,16,Italian Grand Prix
+PIA,McLaren,15.0,1.0,MEDIUM,15.0,True,1,3.0,True,,83.385,False,False,27.1,44.0,42.0,996.9,2.6,False,2025,16,Italian Grand Prix
+PIA,McLaren,16.0,1.0,MEDIUM,16.0,True,1,3.0,True,,83.137,False,False,27.0,44.2,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+PIA,McLaren,17.0,1.0,MEDIUM,17.0,True,1,3.0,True,,83.336,False,False,27.0,44.0,41.0,996.7,3.1,False,2025,16,Italian Grand Prix
+PIA,McLaren,18.0,1.0,MEDIUM,18.0,True,1,3.0,True,,83.259,False,False,27.0,44.1,42.0,996.7,3.6,False,2025,16,Italian Grand Prix
+PIA,McLaren,19.0,1.0,MEDIUM,19.0,True,1,3.0,True,,83.359,False,False,27.0,44.1,43.0,996.7,3.8,False,2025,16,Italian Grand Prix
+PIA,McLaren,20.0,1.0,MEDIUM,20.0,True,1,3.0,True,,83.225,False,False,27.3,43.4,42.0,996.7,3.9,False,2025,16,Italian Grand Prix
+PIA,McLaren,21.0,1.0,MEDIUM,21.0,True,1,3.0,True,,82.956,False,False,27.2,43.4,41.0,996.6,3.7,False,2025,16,Italian Grand Prix
+PIA,McLaren,22.0,1.0,MEDIUM,22.0,True,1,3.0,True,,82.883,False,False,27.2,43.4,41.0,996.6,2.1,False,2025,16,Italian Grand Prix
+PIA,McLaren,23.0,1.0,MEDIUM,23.0,True,1,3.0,True,,82.957,False,False,27.2,43.3,44.0,996.6,2.3,False,2025,16,Italian Grand Prix
+PIA,McLaren,24.0,1.0,MEDIUM,24.0,True,1,3.0,True,,82.744,False,False,27.1,42.5,41.0,996.7,2.6,False,2025,16,Italian Grand Prix
+PIA,McLaren,25.0,1.0,MEDIUM,25.0,True,1,3.0,True,,83.27,False,False,27.0,42.3,43.0,996.7,2.1,False,2025,16,Italian Grand Prix
+PIA,McLaren,26.0,1.0,MEDIUM,26.0,True,1,3.0,True,,83.047,False,False,27.0,42.8,43.0,996.6,3.1,False,2025,16,Italian Grand Prix
+PIA,McLaren,27.0,1.0,MEDIUM,27.0,True,1,3.0,True,,82.796,False,False,27.0,42.9,43.0,996.6,2.8,False,2025,16,Italian Grand Prix
+PIA,McLaren,28.0,1.0,MEDIUM,28.0,True,1,3.0,True,,82.845,False,False,26.9,43.2,40.0,996.6,2.6,False,2025,16,Italian Grand Prix
+PIA,McLaren,29.0,1.0,MEDIUM,29.0,True,1,3.0,True,,82.7,False,False,26.9,43.2,40.0,996.6,2.0,False,2025,16,Italian Grand Prix
+PIA,McLaren,30.0,1.0,MEDIUM,30.0,True,1,3.0,True,,82.92,False,False,27.1,43.0,41.0,996.6,2.2,False,2025,16,Italian Grand Prix
+PIA,McLaren,31.0,1.0,MEDIUM,31.0,True,1,3.0,True,,82.816,False,False,27.4,42.7,40.0,996.5,2.5,False,2025,16,Italian Grand Prix
+PIA,McLaren,32.0,1.0,MEDIUM,32.0,True,1,3.0,True,,82.576,False,False,27.4,42.7,41.0,996.6,1.9,False,2025,16,Italian Grand Prix
+PIA,McLaren,33.0,1.0,MEDIUM,33.0,True,1,3.0,True,,83.271,False,False,27.2,42.6,41.0,996.6,1.8,False,2025,16,Italian Grand Prix
+PIA,McLaren,34.0,1.0,MEDIUM,34.0,True,1,3.0,True,,82.669,False,False,27.2,42.0,40.0,996.6,2.4,False,2025,16,Italian Grand Prix
+PIA,McLaren,35.0,1.0,MEDIUM,35.0,True,1,3.0,True,,82.588,False,False,27.2,41.7,40.0,996.6,2.3,False,2025,16,Italian Grand Prix
+PIA,McLaren,36.0,1.0,MEDIUM,36.0,True,1,3.0,True,,82.232,False,False,27.0,41.2,41.0,996.5,2.2,False,2025,16,Italian Grand Prix
+PIA,McLaren,37.0,1.0,MEDIUM,37.0,True,1,3.0,True,,82.425,False,False,27.0,41.2,42.0,996.6,2.9,False,2025,16,Italian Grand Prix
+PIA,McLaren,38.0,1.0,MEDIUM,38.0,True,1,2.0,True,,82.558,False,False,26.9,41.2,42.0,996.5,2.5,False,2025,16,Italian Grand Prix
+PIA,McLaren,39.0,1.0,MEDIUM,39.0,True,1,2.0,True,,82.402,False,False,27.0,41.4,43.0,996.5,2.2,False,2025,16,Italian Grand Prix
+PIA,McLaren,40.0,1.0,MEDIUM,40.0,True,1,2.0,True,,82.296,False,False,27.1,41.4,42.0,996.4,2.1,False,2025,16,Italian Grand Prix
+PIA,McLaren,41.0,1.0,MEDIUM,41.0,True,12,2.0,True,,82.619,False,False,27.2,41.3,42.0,996.4,3.1,False,2025,16,Italian Grand Prix
+PIA,McLaren,42.0,1.0,MEDIUM,42.0,True,1,2.0,True,,82.419,False,False,27.1,41.0,41.0,996.5,2.6,False,2025,16,Italian Grand Prix
+PIA,McLaren,43.0,1.0,MEDIUM,43.0,True,1,2.0,True,,82.369,False,False,27.0,40.8,43.0,996.4,2.7,False,2025,16,Italian Grand Prix
+PIA,McLaren,44.0,1.0,MEDIUM,44.0,True,1,2.0,True,,82.404,False,False,27.1,40.4,40.0,996.4,3.7,False,2025,16,Italian Grand Prix
+PIA,McLaren,45.0,1.0,MEDIUM,45.0,True,1,2.0,False,,86.609,True,False,27.0,40.5,41.0,996.4,2.3,False,2025,16,Italian Grand Prix
+PIA,McLaren,46.0,2.0,SOFT,4.0,False,1,3.0,False,,101.402,False,True,27.0,40.6,40.0,996.4,2.2,False,2025,16,Italian Grand Prix
+PIA,McLaren,47.0,2.0,SOFT,5.0,False,1,2.0,True,,81.245,False,False,27.1,41.1,42.0,996.4,2.4,False,2025,16,Italian Grand Prix
+PIA,McLaren,48.0,2.0,SOFT,6.0,False,1,2.0,True,,81.783,False,False,27.1,40.8,42.0,996.4,1.3,False,2025,16,Italian Grand Prix
+PIA,McLaren,49.0,2.0,SOFT,7.0,False,1,3.0,True,,83.484,False,False,27.1,40.8,43.0,996.3,1.2,False,2025,16,Italian Grand Prix
+PIA,McLaren,50.0,2.0,SOFT,8.0,False,1,3.0,True,,81.508,False,False,27.1,40.9,44.0,996.4,2.1,False,2025,16,Italian Grand Prix
+PIA,McLaren,51.0,2.0,SOFT,9.0,False,1,3.0,True,,81.477,False,False,27.2,40.7,42.0,996.3,2.7,False,2025,16,Italian Grand Prix
+PIA,McLaren,52.0,2.0,SOFT,10.0,False,1,3.0,True,,81.386,False,False,27.3,40.7,43.0,996.2,1.9,False,2025,16,Italian Grand Prix
+PIA,McLaren,53.0,2.0,SOFT,11.0,False,1,3.0,True,,81.371,False,False,27.4,40.3,42.0,996.2,1.5,False,2025,16,Italian Grand Prix
+LEC,Ferrari,1.0,1.0,MEDIUM,1.0,True,1,4.0,False,,88.28,False,False,26.6,43.7,42.0,996.9,0.6,False,2025,16,Italian Grand Prix
+LEC,Ferrari,2.0,1.0,MEDIUM,2.0,True,1,3.0,True,,85.178,False,False,26.6,44.2,43.0,996.8,1.8,False,2025,16,Italian Grand Prix
+LEC,Ferrari,3.0,1.0,MEDIUM,3.0,True,1,3.0,True,,84.965,False,False,26.6,44.5,42.0,996.8,1.4,False,2025,16,Italian Grand Prix
+LEC,Ferrari,4.0,1.0,MEDIUM,4.0,True,1,3.0,True,,84.525,False,False,26.6,44.5,43.0,996.9,1.4,False,2025,16,Italian Grand Prix
+LEC,Ferrari,5.0,1.0,MEDIUM,5.0,True,1,3.0,True,,84.441,False,False,26.6,44.1,41.0,996.8,1.8,False,2025,16,Italian Grand Prix
+LEC,Ferrari,6.0,1.0,MEDIUM,6.0,True,1,4.0,True,,84.858,False,False,26.6,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+LEC,Ferrari,7.0,1.0,MEDIUM,7.0,True,1,4.0,True,,83.974,False,False,26.7,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+LEC,Ferrari,8.0,1.0,MEDIUM,8.0,True,1,4.0,True,,84.041,False,False,26.7,44.4,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+LEC,Ferrari,9.0,1.0,MEDIUM,9.0,True,1,4.0,True,,84.052,False,False,26.8,44.4,42.0,996.9,3.0,False,2025,16,Italian Grand Prix
+LEC,Ferrari,10.0,1.0,MEDIUM,10.0,True,1,4.0,True,,84.14,False,False,26.9,44.3,42.0,996.8,2.4,False,2025,16,Italian Grand Prix
+LEC,Ferrari,11.0,1.0,MEDIUM,11.0,True,1,4.0,True,,84.036,False,False,27.0,44.3,43.0,996.8,1.6,False,2025,16,Italian Grand Prix
+LEC,Ferrari,12.0,1.0,MEDIUM,12.0,True,1,4.0,True,,83.893,False,False,27.1,44.2,41.0,996.8,2.1,False,2025,16,Italian Grand Prix
+LEC,Ferrari,13.0,1.0,MEDIUM,13.0,True,1,4.0,True,,83.683,False,False,27.2,44.7,41.0,996.8,3.1,False,2025,16,Italian Grand Prix
+LEC,Ferrari,14.0,1.0,MEDIUM,14.0,True,1,4.0,True,,83.637,False,False,27.1,44.6,41.0,996.7,4.0,False,2025,16,Italian Grand Prix
+LEC,Ferrari,15.0,1.0,MEDIUM,15.0,True,1,4.0,True,,83.635,False,False,27.1,44.0,42.0,996.9,2.6,False,2025,16,Italian Grand Prix
+LEC,Ferrari,16.0,1.0,MEDIUM,16.0,True,1,4.0,True,,83.595,False,False,27.0,44.2,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+LEC,Ferrari,17.0,1.0,MEDIUM,17.0,True,1,4.0,True,,83.67,False,False,27.0,43.8,43.0,996.8,3.0,False,2025,16,Italian Grand Prix
+LEC,Ferrari,18.0,1.0,MEDIUM,18.0,True,1,4.0,True,,83.449,False,False,27.0,44.1,42.0,996.7,3.6,False,2025,16,Italian Grand Prix
+LEC,Ferrari,19.0,1.0,MEDIUM,19.0,True,1,4.0,True,,83.491,False,False,27.0,44.1,43.0,996.7,3.8,False,2025,16,Italian Grand Prix
+LEC,Ferrari,20.0,1.0,MEDIUM,20.0,True,1,4.0,True,,83.49,False,False,27.3,43.4,42.0,996.7,3.9,False,2025,16,Italian Grand Prix
+LEC,Ferrari,21.0,1.0,MEDIUM,21.0,True,1,4.0,True,,83.494,False,False,27.2,43.4,41.0,996.6,3.7,False,2025,16,Italian Grand Prix
+LEC,Ferrari,22.0,1.0,MEDIUM,22.0,True,1,4.0,True,,83.313,False,False,27.2,43.4,41.0,996.6,2.1,False,2025,16,Italian Grand Prix
+LEC,Ferrari,23.0,1.0,MEDIUM,23.0,True,1,4.0,True,,83.152,False,False,27.2,43.3,44.0,996.6,2.3,False,2025,16,Italian Grand Prix
+LEC,Ferrari,24.0,1.0,MEDIUM,24.0,True,1,4.0,True,,83.263,False,False,27.1,42.5,41.0,996.7,2.6,False,2025,16,Italian Grand Prix
+LEC,Ferrari,25.0,1.0,MEDIUM,25.0,True,1,4.0,True,,83.111,False,False,27.0,42.3,43.0,996.7,2.1,False,2025,16,Italian Grand Prix
+LEC,Ferrari,26.0,1.0,MEDIUM,26.0,True,1,4.0,True,,83.374,False,False,27.0,42.8,43.0,996.6,3.1,False,2025,16,Italian Grand Prix
+LEC,Ferrari,27.0,1.0,MEDIUM,27.0,True,1,4.0,True,,82.98,False,False,27.0,42.9,43.0,996.6,2.8,False,2025,16,Italian Grand Prix
+LEC,Ferrari,28.0,1.0,MEDIUM,28.0,True,1,4.0,True,,83.093,False,False,26.9,43.2,40.0,996.6,2.6,False,2025,16,Italian Grand Prix
+LEC,Ferrari,29.0,1.0,MEDIUM,29.0,True,1,4.0,True,,82.736,False,False,26.9,43.2,40.0,996.6,2.0,False,2025,16,Italian Grand Prix
+LEC,Ferrari,30.0,1.0,MEDIUM,30.0,True,1,4.0,True,,82.972,False,False,27.3,43.0,40.0,996.5,2.9,False,2025,16,Italian Grand Prix
+LEC,Ferrari,31.0,1.0,MEDIUM,31.0,True,1,4.0,True,,82.857,False,False,27.4,42.7,40.0,996.5,2.5,False,2025,16,Italian Grand Prix
+LEC,Ferrari,32.0,1.0,MEDIUM,32.0,True,1,4.0,True,,82.975,False,False,27.4,42.7,41.0,996.6,1.9,False,2025,16,Italian Grand Prix
+LEC,Ferrari,33.0,1.0,MEDIUM,33.0,True,1,4.0,False,,87.019,True,False,27.2,42.6,41.0,996.6,1.8,False,2025,16,Italian Grand Prix
+LEC,Ferrari,34.0,2.0,HARD,1.0,True,1,6.0,False,,102.973,False,True,27.2,42.0,40.0,996.6,2.4,False,2025,16,Italian Grand Prix
+LEC,Ferrari,35.0,2.0,HARD,2.0,True,1,6.0,True,,82.17,False,False,27.2,41.2,40.0,996.5,1.6,False,2025,16,Italian Grand Prix
+LEC,Ferrari,36.0,2.0,HARD,3.0,True,1,6.0,True,,82.361,False,False,27.0,41.2,41.0,996.5,2.2,False,2025,16,Italian Grand Prix
+LEC,Ferrari,37.0,2.0,HARD,4.0,True,1,6.0,True,,82.374,False,False,26.9,41.2,42.0,996.5,2.5,False,2025,16,Italian Grand Prix
+LEC,Ferrari,38.0,2.0,HARD,5.0,True,1,6.0,True,,82.125,False,False,26.9,41.2,42.0,996.4,3.0,False,2025,16,Italian Grand Prix
+LEC,Ferrari,39.0,2.0,HARD,6.0,True,1,5.0,True,,82.431,False,False,27.0,41.4,43.0,996.5,2.2,False,2025,16,Italian Grand Prix
+LEC,Ferrari,40.0,2.0,HARD,7.0,True,12,5.0,True,,82.298,False,False,27.1,41.3,42.0,996.4,3.9,False,2025,16,Italian Grand Prix
+LEC,Ferrari,41.0,2.0,HARD,8.0,True,1,4.0,True,,82.272,False,False,27.2,41.3,42.0,996.4,3.1,False,2025,16,Italian Grand Prix
+LEC,Ferrari,42.0,2.0,HARD,9.0,True,1,4.0,True,,82.035,False,False,27.1,41.0,41.0,996.5,2.6,False,2025,16,Italian Grand Prix
+LEC,Ferrari,43.0,2.0,HARD,10.0,True,1,4.0,True,,81.818,False,False,27.1,40.4,41.0,996.4,3.5,False,2025,16,Italian Grand Prix
+LEC,Ferrari,44.0,2.0,HARD,11.0,True,1,4.0,True,,81.738,False,False,27.1,40.4,40.0,996.4,3.7,False,2025,16,Italian Grand Prix
+LEC,Ferrari,45.0,2.0,HARD,12.0,True,1,4.0,True,,81.673,False,False,27.0,40.6,41.0,996.3,2.5,False,2025,16,Italian Grand Prix
+LEC,Ferrari,46.0,2.0,HARD,13.0,True,1,4.0,True,,81.975,False,False,27.0,40.6,40.0,996.4,2.2,False,2025,16,Italian Grand Prix
+LEC,Ferrari,47.0,2.0,HARD,14.0,True,1,4.0,True,,81.846,False,False,27.1,41.1,42.0,996.4,2.4,False,2025,16,Italian Grand Prix
+LEC,Ferrari,48.0,2.0,HARD,15.0,True,1,4.0,True,,81.586,False,False,27.1,40.8,42.0,996.4,1.3,False,2025,16,Italian Grand Prix
+LEC,Ferrari,49.0,2.0,HARD,16.0,True,1,4.0,True,,82.219,False,False,27.1,40.8,43.0,996.3,1.2,False,2025,16,Italian Grand Prix
+LEC,Ferrari,50.0,2.0,HARD,17.0,True,1,4.0,True,,81.575,False,False,27.1,40.9,44.0,996.4,2.1,False,2025,16,Italian Grand Prix
+LEC,Ferrari,51.0,2.0,HARD,18.0,True,1,4.0,True,,81.901,False,False,27.2,40.7,42.0,996.3,2.7,False,2025,16,Italian Grand Prix
+LEC,Ferrari,52.0,2.0,HARD,19.0,True,1,4.0,True,,81.913,False,False,27.3,40.7,43.0,996.2,1.9,False,2025,16,Italian Grand Prix
+LEC,Ferrari,53.0,2.0,HARD,20.0,True,1,4.0,True,,81.294,False,False,27.4,40.3,42.0,996.2,1.5,False,2025,16,Italian Grand Prix
+RUS,Mercedes,1.0,1.0,MEDIUM,1.0,True,1,5.0,False,,88.907,False,False,26.6,43.7,42.0,996.9,0.6,False,2025,16,Italian Grand Prix
+RUS,Mercedes,2.0,1.0,MEDIUM,2.0,True,1,5.0,True,,85.309,False,False,26.7,44.4,42.0,996.8,1.3,False,2025,16,Italian Grand Prix
+RUS,Mercedes,3.0,1.0,MEDIUM,3.0,True,1,5.0,True,,85.346,False,False,26.6,44.5,42.0,996.8,1.4,False,2025,16,Italian Grand Prix
+RUS,Mercedes,4.0,1.0,MEDIUM,4.0,True,1,5.0,True,,84.513,False,False,26.6,44.5,43.0,996.9,1.4,False,2025,16,Italian Grand Prix
+RUS,Mercedes,5.0,1.0,MEDIUM,5.0,True,1,5.0,True,,84.344,False,False,26.6,44.1,41.0,996.8,1.8,False,2025,16,Italian Grand Prix
+RUS,Mercedes,6.0,1.0,MEDIUM,6.0,True,1,5.0,True,,84.457,False,False,26.6,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+RUS,Mercedes,7.0,1.0,MEDIUM,7.0,True,1,5.0,True,,83.94,False,False,26.7,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+RUS,Mercedes,8.0,1.0,MEDIUM,8.0,True,1,5.0,True,,83.88,False,False,26.7,44.4,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+RUS,Mercedes,9.0,1.0,MEDIUM,9.0,True,1,5.0,True,,84.068,False,False,26.8,44.4,42.0,996.9,3.0,False,2025,16,Italian Grand Prix
+RUS,Mercedes,10.0,1.0,MEDIUM,10.0,True,1,5.0,True,,84.347,False,False,26.9,44.3,42.0,996.8,2.4,False,2025,16,Italian Grand Prix
+RUS,Mercedes,11.0,1.0,MEDIUM,11.0,True,1,5.0,True,,84.124,False,False,27.0,44.3,43.0,996.8,1.6,False,2025,16,Italian Grand Prix
+RUS,Mercedes,12.0,1.0,MEDIUM,12.0,True,1,5.0,True,,83.83,False,False,27.1,44.2,41.0,996.8,2.1,False,2025,16,Italian Grand Prix
+RUS,Mercedes,13.0,1.0,MEDIUM,13.0,True,1,5.0,True,,83.569,False,False,27.2,44.7,41.0,996.8,3.1,False,2025,16,Italian Grand Prix
+RUS,Mercedes,14.0,1.0,MEDIUM,14.0,True,1,5.0,True,,83.932,False,False,27.1,44.6,41.0,996.7,4.0,False,2025,16,Italian Grand Prix
+RUS,Mercedes,15.0,1.0,MEDIUM,15.0,True,1,5.0,True,,83.837,False,False,27.1,44.0,42.0,996.9,2.6,False,2025,16,Italian Grand Prix
+RUS,Mercedes,16.0,1.0,MEDIUM,16.0,True,1,5.0,True,,83.876,False,False,27.0,44.2,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+RUS,Mercedes,17.0,1.0,MEDIUM,17.0,True,1,5.0,True,,83.786,False,False,27.0,43.8,43.0,996.8,3.0,False,2025,16,Italian Grand Prix
+RUS,Mercedes,18.0,1.0,MEDIUM,18.0,True,1,5.0,True,,83.656,False,False,27.0,44.1,42.0,996.7,3.6,False,2025,16,Italian Grand Prix
+RUS,Mercedes,19.0,1.0,MEDIUM,19.0,True,1,5.0,True,,83.756,False,False,27.0,44.1,43.0,996.7,3.8,False,2025,16,Italian Grand Prix
+RUS,Mercedes,20.0,1.0,MEDIUM,20.0,True,1,5.0,True,,83.588,False,False,27.3,43.4,42.0,996.7,3.9,False,2025,16,Italian Grand Prix
+RUS,Mercedes,21.0,1.0,MEDIUM,21.0,True,1,5.0,True,,83.432,False,False,27.2,43.4,41.0,996.6,3.7,False,2025,16,Italian Grand Prix
+RUS,Mercedes,22.0,1.0,MEDIUM,22.0,True,1,5.0,True,,83.479,False,False,27.2,43.3,41.0,996.6,3.2,False,2025,16,Italian Grand Prix
+RUS,Mercedes,23.0,1.0,MEDIUM,23.0,True,1,5.0,True,,83.641,False,False,27.2,43.3,44.0,996.6,2.3,False,2025,16,Italian Grand Prix
+RUS,Mercedes,24.0,1.0,MEDIUM,24.0,True,1,5.0,True,,83.638,False,False,27.1,42.5,41.0,996.7,2.6,False,2025,16,Italian Grand Prix
+RUS,Mercedes,25.0,1.0,MEDIUM,25.0,True,1,5.0,True,,83.765,False,False,27.0,42.3,43.0,996.7,2.1,False,2025,16,Italian Grand Prix
+RUS,Mercedes,26.0,1.0,MEDIUM,26.0,True,1,5.0,True,,83.98,False,False,27.0,42.8,43.0,996.6,3.1,False,2025,16,Italian Grand Prix
+RUS,Mercedes,27.0,1.0,MEDIUM,27.0,True,1,6.0,False,,87.978,True,False,27.0,43.2,43.0,996.6,1.9,False,2025,16,Italian Grand Prix
+RUS,Mercedes,28.0,2.0,HARD,1.0,True,1,12.0,False,,104.163,False,True,26.9,43.2,40.0,996.6,2.6,False,2025,16,Italian Grand Prix
+RUS,Mercedes,29.0,2.0,HARD,2.0,True,1,11.0,True,,82.421,False,False,27.1,43.0,41.0,996.6,2.2,False,2025,16,Italian Grand Prix
+RUS,Mercedes,30.0,2.0,HARD,3.0,True,1,11.0,True,,82.601,False,False,27.3,43.0,40.0,996.5,2.9,False,2025,16,Italian Grand Prix
+RUS,Mercedes,31.0,2.0,HARD,4.0,True,1,10.0,True,,82.659,False,False,27.4,42.7,40.0,996.5,2.5,False,2025,16,Italian Grand Prix
+RUS,Mercedes,32.0,2.0,HARD,5.0,True,1,9.0,True,,82.701,False,False,27.3,42.7,41.0,996.7,3.0,False,2025,16,Italian Grand Prix
+RUS,Mercedes,33.0,2.0,HARD,6.0,True,1,9.0,True,,82.473,False,False,27.2,42.6,41.0,996.6,1.8,False,2025,16,Italian Grand Prix
+RUS,Mercedes,34.0,2.0,HARD,7.0,True,1,9.0,True,,82.49,False,False,27.2,41.7,40.0,996.6,2.3,False,2025,16,Italian Grand Prix
+RUS,Mercedes,35.0,2.0,HARD,8.0,True,1,8.0,True,,82.847,False,False,27.2,41.2,40.0,996.5,1.6,False,2025,16,Italian Grand Prix
+RUS,Mercedes,36.0,2.0,HARD,9.0,True,1,7.0,True,,82.248,False,False,27.0,41.2,41.0,996.5,2.2,False,2025,16,Italian Grand Prix
+RUS,Mercedes,37.0,2.0,HARD,10.0,True,1,7.0,True,,82.562,False,False,26.9,41.2,42.0,996.5,2.5,False,2025,16,Italian Grand Prix
+RUS,Mercedes,38.0,2.0,HARD,11.0,True,1,7.0,True,,82.43,False,False,26.9,41.2,42.0,996.4,3.0,False,2025,16,Italian Grand Prix
+RUS,Mercedes,39.0,2.0,HARD,12.0,True,1,6.0,True,,82.341,False,False,27.0,41.4,43.0,996.5,2.2,False,2025,16,Italian Grand Prix
+RUS,Mercedes,40.0,2.0,HARD,13.0,True,12,6.0,True,,82.112,False,False,27.1,41.3,42.0,996.4,3.9,False,2025,16,Italian Grand Prix
+RUS,Mercedes,41.0,2.0,HARD,14.0,True,1,6.0,True,,82.008,False,False,27.2,41.3,42.0,996.4,3.1,False,2025,16,Italian Grand Prix
+RUS,Mercedes,42.0,2.0,HARD,15.0,True,1,5.0,True,,81.912,False,False,27.0,40.8,43.0,996.4,2.7,False,2025,16,Italian Grand Prix
+RUS,Mercedes,43.0,2.0,HARD,16.0,True,1,5.0,True,,81.984,False,False,27.1,40.4,41.0,996.4,3.5,False,2025,16,Italian Grand Prix
+RUS,Mercedes,44.0,2.0,HARD,17.0,True,1,5.0,True,,82.048,False,False,27.1,40.4,40.0,996.4,3.7,False,2025,16,Italian Grand Prix
+RUS,Mercedes,45.0,2.0,HARD,18.0,True,1,5.0,True,,81.8,False,False,27.0,40.6,41.0,996.3,2.5,False,2025,16,Italian Grand Prix
+RUS,Mercedes,46.0,2.0,HARD,19.0,True,1,5.0,True,,81.922,False,False,27.0,40.6,40.0,996.4,2.2,False,2025,16,Italian Grand Prix
+RUS,Mercedes,47.0,2.0,HARD,20.0,True,1,5.0,True,,81.813,False,False,27.1,41.1,42.0,996.4,2.4,False,2025,16,Italian Grand Prix
+RUS,Mercedes,48.0,2.0,HARD,21.0,True,1,5.0,True,,82.496,False,False,27.1,40.8,42.0,996.4,1.3,False,2025,16,Italian Grand Prix
+RUS,Mercedes,49.0,2.0,HARD,22.0,True,1,5.0,True,,81.965,False,False,27.1,40.8,43.0,996.3,1.2,False,2025,16,Italian Grand Prix
+RUS,Mercedes,50.0,2.0,HARD,23.0,True,1,5.0,True,,81.961,False,False,27.2,40.8,43.0,996.3,2.9,False,2025,16,Italian Grand Prix
+RUS,Mercedes,51.0,2.0,HARD,24.0,True,1,5.0,True,,82.311,False,False,27.2,40.7,42.0,996.3,2.7,False,2025,16,Italian Grand Prix
+RUS,Mercedes,52.0,2.0,HARD,25.0,True,1,5.0,True,,82.072,False,False,27.3,40.7,43.0,996.2,1.9,False,2025,16,Italian Grand Prix
+RUS,Mercedes,53.0,2.0,HARD,26.0,True,1,5.0,True,,81.888,False,False,27.4,40.2,42.0,996.2,1.9,False,2025,16,Italian Grand Prix
+HAM,Ferrari,1.0,1.0,MEDIUM,1.0,True,1,8.0,False,,90.49,False,False,26.6,43.7,42.0,996.9,0.6,False,2025,16,Italian Grand Prix
+HAM,Ferrari,2.0,1.0,MEDIUM,2.0,True,1,8.0,True,,85.502,False,False,26.7,44.4,42.0,996.8,1.3,False,2025,16,Italian Grand Prix
+HAM,Ferrari,3.0,1.0,MEDIUM,3.0,True,1,8.0,True,,85.486,False,False,26.6,44.5,42.0,996.8,1.4,False,2025,16,Italian Grand Prix
+HAM,Ferrari,4.0,1.0,MEDIUM,4.0,True,1,8.0,True,,84.744,False,False,26.6,44.5,43.0,996.9,1.4,False,2025,16,Italian Grand Prix
+HAM,Ferrari,5.0,1.0,MEDIUM,5.0,True,1,7.0,True,,83.942,False,False,26.6,44.1,41.0,996.8,1.8,False,2025,16,Italian Grand Prix
+HAM,Ferrari,6.0,1.0,MEDIUM,6.0,True,1,7.0,True,,84.175,False,False,26.6,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+HAM,Ferrari,7.0,1.0,MEDIUM,7.0,True,1,6.0,True,,84.057,False,False,26.7,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+HAM,Ferrari,8.0,1.0,MEDIUM,8.0,True,1,6.0,True,,84.646,False,False,26.7,44.4,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+HAM,Ferrari,9.0,1.0,MEDIUM,9.0,True,1,6.0,True,,83.894,False,False,26.8,44.4,42.0,996.9,3.0,False,2025,16,Italian Grand Prix
+HAM,Ferrari,10.0,1.0,MEDIUM,10.0,True,1,6.0,True,,83.824,False,False,26.9,44.3,42.0,996.8,2.4,False,2025,16,Italian Grand Prix
+HAM,Ferrari,11.0,1.0,MEDIUM,11.0,True,1,6.0,True,,83.876,False,False,27.0,44.3,43.0,996.8,1.6,False,2025,16,Italian Grand Prix
+HAM,Ferrari,12.0,1.0,MEDIUM,12.0,True,1,6.0,True,,84.336,False,False,27.1,44.2,41.0,996.8,2.1,False,2025,16,Italian Grand Prix
+HAM,Ferrari,13.0,1.0,MEDIUM,13.0,True,1,6.0,True,,84.591,False,False,27.2,44.7,41.0,996.8,3.1,False,2025,16,Italian Grand Prix
+HAM,Ferrari,14.0,1.0,MEDIUM,14.0,True,1,6.0,True,,83.879,False,False,27.1,44.6,41.0,996.7,4.0,False,2025,16,Italian Grand Prix
+HAM,Ferrari,15.0,1.0,MEDIUM,15.0,True,1,6.0,True,,83.54,False,False,27.1,44.0,42.0,996.9,2.6,False,2025,16,Italian Grand Prix
+HAM,Ferrari,16.0,1.0,MEDIUM,16.0,True,1,6.0,True,,83.743,False,False,27.0,44.2,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+HAM,Ferrari,17.0,1.0,MEDIUM,17.0,True,1,6.0,True,,83.689,False,False,27.0,43.8,43.0,996.8,3.0,False,2025,16,Italian Grand Prix
+HAM,Ferrari,18.0,1.0,MEDIUM,18.0,True,1,6.0,True,,83.702,False,False,27.0,44.1,42.0,996.7,3.6,False,2025,16,Italian Grand Prix
+HAM,Ferrari,19.0,1.0,MEDIUM,19.0,True,1,6.0,True,,83.513,False,False,27.0,44.1,43.0,996.7,3.8,False,2025,16,Italian Grand Prix
+HAM,Ferrari,20.0,1.0,MEDIUM,20.0,True,1,6.0,True,,83.408,False,False,27.3,43.4,42.0,996.7,3.9,False,2025,16,Italian Grand Prix
+HAM,Ferrari,21.0,1.0,MEDIUM,21.0,True,1,6.0,True,,83.472,False,False,27.2,43.4,41.0,996.6,3.7,False,2025,16,Italian Grand Prix
+HAM,Ferrari,22.0,1.0,MEDIUM,22.0,True,1,6.0,True,,83.446,False,False,27.2,43.3,41.0,996.6,3.2,False,2025,16,Italian Grand Prix
+HAM,Ferrari,23.0,1.0,MEDIUM,23.0,True,1,6.0,True,,83.406,False,False,27.2,43.3,44.0,996.6,2.3,False,2025,16,Italian Grand Prix
+HAM,Ferrari,24.0,1.0,MEDIUM,24.0,True,1,6.0,True,,83.675,False,False,27.1,42.5,41.0,996.7,2.6,False,2025,16,Italian Grand Prix
+HAM,Ferrari,25.0,1.0,MEDIUM,25.0,True,1,6.0,True,,83.518,False,False,27.0,42.3,43.0,996.7,2.1,False,2025,16,Italian Grand Prix
+HAM,Ferrari,26.0,1.0,MEDIUM,26.0,True,1,6.0,True,,83.961,False,False,27.0,42.8,43.0,996.6,3.1,False,2025,16,Italian Grand Prix
+HAM,Ferrari,27.0,1.0,MEDIUM,27.0,True,1,5.0,True,,83.412,False,False,27.0,43.2,43.0,996.6,1.9,False,2025,16,Italian Grand Prix
+HAM,Ferrari,28.0,1.0,MEDIUM,28.0,True,1,5.0,True,,83.398,False,False,26.9,43.2,40.0,996.6,2.6,False,2025,16,Italian Grand Prix
+HAM,Ferrari,29.0,1.0,MEDIUM,29.0,True,1,5.0,True,,83.044,False,False,26.9,43.2,40.0,996.6,2.0,False,2025,16,Italian Grand Prix
+HAM,Ferrari,30.0,1.0,MEDIUM,30.0,True,1,5.0,True,,83.463,False,False,27.3,43.0,40.0,996.5,2.9,False,2025,16,Italian Grand Prix
+HAM,Ferrari,31.0,1.0,MEDIUM,31.0,True,1,5.0,True,,83.636,False,False,27.4,42.7,40.0,996.5,2.5,False,2025,16,Italian Grand Prix
+HAM,Ferrari,32.0,1.0,MEDIUM,32.0,True,1,5.0,True,,83.208,False,False,27.4,42.7,41.0,996.6,1.9,False,2025,16,Italian Grand Prix
+HAM,Ferrari,33.0,1.0,MEDIUM,33.0,True,1,5.0,True,,83.01,False,False,27.2,42.6,41.0,996.6,1.8,False,2025,16,Italian Grand Prix
+HAM,Ferrari,34.0,1.0,MEDIUM,34.0,True,1,4.0,True,,83.291,False,False,27.2,42.0,40.0,996.6,2.4,False,2025,16,Italian Grand Prix
+HAM,Ferrari,35.0,1.0,MEDIUM,35.0,True,1,4.0,True,,82.992,False,False,27.2,41.2,40.0,996.5,1.6,False,2025,16,Italian Grand Prix
+HAM,Ferrari,36.0,1.0,MEDIUM,36.0,True,1,4.0,True,,82.99,False,False,27.0,41.2,41.0,996.5,2.2,False,2025,16,Italian Grand Prix
+HAM,Ferrari,37.0,1.0,MEDIUM,37.0,True,1,4.0,True,,82.878,False,False,27.0,41.2,42.0,996.6,2.9,False,2025,16,Italian Grand Prix
+HAM,Ferrari,38.0,1.0,MEDIUM,38.0,True,1,4.0,False,,87.181,True,False,26.9,41.2,42.0,996.4,3.0,False,2025,16,Italian Grand Prix
+HAM,Ferrari,39.0,2.0,HARD,1.0,True,1,9.0,False,,102.775,False,True,27.0,41.4,43.0,996.5,2.2,False,2025,16,Italian Grand Prix
+HAM,Ferrari,40.0,2.0,HARD,2.0,True,12,9.0,True,,82.194,False,False,27.1,41.3,42.0,996.4,3.9,False,2025,16,Italian Grand Prix
+HAM,Ferrari,41.0,2.0,HARD,3.0,True,1,8.0,True,,82.308,False,False,27.2,41.3,42.0,996.4,3.1,False,2025,16,Italian Grand Prix
+HAM,Ferrari,42.0,2.0,HARD,4.0,True,1,6.0,True,,81.898,False,False,27.0,40.8,43.0,996.4,2.7,False,2025,16,Italian Grand Prix
+HAM,Ferrari,43.0,2.0,HARD,5.0,True,1,6.0,True,,81.917,False,False,27.1,40.4,41.0,996.4,3.5,False,2025,16,Italian Grand Prix
+HAM,Ferrari,44.0,2.0,HARD,6.0,True,1,6.0,True,,82.037,False,False,27.1,40.4,40.0,996.4,3.7,False,2025,16,Italian Grand Prix
+HAM,Ferrari,45.0,2.0,HARD,7.0,True,1,6.0,True,,81.83,False,False,27.0,40.6,41.0,996.3,2.5,False,2025,16,Italian Grand Prix
+HAM,Ferrari,46.0,2.0,HARD,8.0,True,1,6.0,True,,81.775,False,False,27.0,40.6,40.0,996.4,2.2,False,2025,16,Italian Grand Prix
+HAM,Ferrari,47.0,2.0,HARD,9.0,True,1,6.0,True,,81.657,False,False,27.2,41.1,41.0,996.3,2.2,False,2025,16,Italian Grand Prix
+HAM,Ferrari,48.0,2.0,HARD,10.0,True,1,6.0,True,,81.612,False,False,27.1,40.8,42.0,996.4,1.3,False,2025,16,Italian Grand Prix
+HAM,Ferrari,49.0,2.0,HARD,11.0,True,1,6.0,True,,81.701,False,False,27.1,40.8,43.0,996.3,1.2,False,2025,16,Italian Grand Prix
+HAM,Ferrari,50.0,2.0,HARD,12.0,True,1,6.0,True,,81.546,False,False,27.2,40.8,43.0,996.3,2.9,False,2025,16,Italian Grand Prix
+HAM,Ferrari,51.0,2.0,HARD,13.0,True,1,6.0,True,,81.906,False,False,27.2,40.7,42.0,996.3,2.7,False,2025,16,Italian Grand Prix
+HAM,Ferrari,52.0,2.0,HARD,14.0,True,1,6.0,True,,81.743,False,False,27.3,40.7,43.0,996.2,1.9,False,2025,16,Italian Grand Prix
+HAM,Ferrari,53.0,2.0,HARD,15.0,True,1,6.0,True,,81.857,False,False,27.4,40.2,42.0,996.2,1.9,False,2025,16,Italian Grand Prix
+ALB,Williams,1.0,1.0,HARD,1.0,True,1,13.0,False,,92.851,False,False,26.6,43.7,42.0,996.9,0.6,False,2025,16,Italian Grand Prix
+ALB,Williams,2.0,1.0,HARD,2.0,True,1,13.0,True,,85.762,False,False,26.7,44.4,42.0,996.8,1.3,False,2025,16,Italian Grand Prix
+ALB,Williams,3.0,1.0,HARD,3.0,True,1,13.0,True,,85.238,False,False,26.6,44.5,42.0,996.8,1.4,False,2025,16,Italian Grand Prix
+ALB,Williams,4.0,1.0,HARD,4.0,True,1,13.0,True,,85.427,False,False,26.6,44.5,43.0,996.9,1.4,False,2025,16,Italian Grand Prix
+ALB,Williams,5.0,1.0,HARD,5.0,True,1,13.0,True,,84.598,False,False,26.6,44.1,41.0,996.8,1.8,False,2025,16,Italian Grand Prix
+ALB,Williams,6.0,1.0,HARD,6.0,True,1,13.0,True,,84.743,False,False,26.6,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+ALB,Williams,7.0,1.0,HARD,7.0,True,1,13.0,True,,84.736,False,False,26.7,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+ALB,Williams,8.0,1.0,HARD,8.0,True,1,13.0,True,,84.553,False,False,26.7,44.4,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+ALB,Williams,9.0,1.0,HARD,9.0,True,1,13.0,True,,84.647,False,False,26.8,44.4,42.0,996.9,3.0,False,2025,16,Italian Grand Prix
+ALB,Williams,10.0,1.0,HARD,10.0,True,1,13.0,True,,84.453,False,False,26.9,44.3,42.0,996.8,2.4,False,2025,16,Italian Grand Prix
+ALB,Williams,11.0,1.0,HARD,11.0,True,1,13.0,True,,84.514,False,False,27.0,44.3,43.0,996.8,1.6,False,2025,16,Italian Grand Prix
+ALB,Williams,12.0,1.0,HARD,12.0,True,1,13.0,True,,84.559,False,False,27.1,44.2,41.0,996.8,2.1,False,2025,16,Italian Grand Prix
+ALB,Williams,13.0,1.0,HARD,13.0,True,1,13.0,True,,84.413,False,False,27.2,44.7,41.0,996.8,3.1,False,2025,16,Italian Grand Prix
+ALB,Williams,14.0,1.0,HARD,14.0,True,1,13.0,True,,84.212,False,False,27.1,43.9,41.0,996.9,2.9,False,2025,16,Italian Grand Prix
+ALB,Williams,15.0,1.0,HARD,15.0,True,1,13.0,True,,84.431,False,False,27.1,44.0,42.0,996.9,2.6,False,2025,16,Italian Grand Prix
+ALB,Williams,16.0,1.0,HARD,16.0,True,1,13.0,True,,84.499,False,False,27.0,44.2,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+ALB,Williams,17.0,1.0,HARD,17.0,True,1,13.0,True,,84.422,False,False,27.0,43.8,43.0,996.8,3.0,False,2025,16,Italian Grand Prix
+ALB,Williams,18.0,1.0,HARD,18.0,True,1,12.0,True,,84.738,False,False,27.0,44.1,42.0,996.7,3.6,False,2025,16,Italian Grand Prix
+ALB,Williams,19.0,1.0,HARD,19.0,True,1,11.0,True,,84.251,False,False,27.2,43.9,42.0,996.7,3.0,False,2025,16,Italian Grand Prix
+ALB,Williams,20.0,1.0,HARD,20.0,True,1,11.0,True,,84.239,False,False,27.3,43.4,42.0,996.7,3.9,False,2025,16,Italian Grand Prix
+ALB,Williams,21.0,1.0,HARD,21.0,True,1,9.0,True,,83.815,False,False,27.2,43.4,41.0,996.6,3.7,False,2025,16,Italian Grand Prix
+ALB,Williams,22.0,1.0,HARD,22.0,True,1,9.0,True,,83.738,False,False,27.2,43.3,41.0,996.6,3.2,False,2025,16,Italian Grand Prix
+ALB,Williams,23.0,1.0,HARD,23.0,True,1,9.0,True,,83.781,False,False,27.2,43.3,44.0,996.6,2.3,False,2025,16,Italian Grand Prix
+ALB,Williams,24.0,1.0,HARD,24.0,True,1,9.0,True,,83.867,False,False,27.1,42.2,42.0,996.6,2.3,False,2025,16,Italian Grand Prix
+ALB,Williams,25.0,1.0,HARD,25.0,True,1,8.0,True,,83.726,False,False,27.0,42.3,43.0,996.7,2.1,False,2025,16,Italian Grand Prix
+ALB,Williams,26.0,1.0,HARD,26.0,True,1,8.0,True,,83.246,False,False,27.0,42.8,43.0,996.6,3.1,False,2025,16,Italian Grand Prix
+ALB,Williams,27.0,1.0,HARD,27.0,True,1,8.0,True,,83.723,False,False,27.0,43.2,43.0,996.6,1.9,False,2025,16,Italian Grand Prix
+ALB,Williams,28.0,1.0,HARD,28.0,True,1,6.0,True,,83.349,False,False,26.9,43.2,40.0,996.6,2.6,False,2025,16,Italian Grand Prix
+ALB,Williams,29.0,1.0,HARD,29.0,True,1,6.0,True,,83.229,False,False,27.1,43.0,41.0,996.6,2.2,False,2025,16,Italian Grand Prix
+ALB,Williams,30.0,1.0,HARD,30.0,True,1,6.0,True,,83.129,False,False,27.3,43.0,40.0,996.5,2.9,False,2025,16,Italian Grand Prix
+ALB,Williams,31.0,1.0,HARD,31.0,True,1,6.0,True,,83.005,False,False,27.4,42.7,40.0,996.5,2.5,False,2025,16,Italian Grand Prix
+ALB,Williams,32.0,1.0,HARD,32.0,True,1,6.0,True,,83.149,False,False,27.3,42.7,41.0,996.7,3.0,False,2025,16,Italian Grand Prix
+ALB,Williams,33.0,1.0,HARD,33.0,True,1,6.0,True,,82.995,False,False,27.2,42.6,41.0,996.6,1.8,False,2025,16,Italian Grand Prix
+ALB,Williams,34.0,1.0,HARD,34.0,True,1,5.0,True,,82.906,False,False,27.2,42.0,40.0,996.6,2.4,False,2025,16,Italian Grand Prix
+ALB,Williams,35.0,1.0,HARD,35.0,True,1,5.0,True,,82.497,False,False,27.2,41.2,40.0,996.5,1.6,False,2025,16,Italian Grand Prix
+ALB,Williams,36.0,1.0,HARD,36.0,True,1,5.0,True,,82.609,False,False,27.0,41.2,41.0,996.5,2.2,False,2025,16,Italian Grand Prix
+ALB,Williams,37.0,1.0,HARD,37.0,True,1,5.0,True,,82.729,False,False,26.9,41.2,42.0,996.5,2.5,False,2025,16,Italian Grand Prix
+ALB,Williams,38.0,1.0,HARD,38.0,True,1,5.0,True,,82.658,False,False,26.9,41.2,42.0,996.4,3.0,False,2025,16,Italian Grand Prix
+ALB,Williams,39.0,1.0,HARD,39.0,True,1,4.0,True,,82.673,False,False,27.0,41.4,43.0,996.5,2.2,False,2025,16,Italian Grand Prix
+ALB,Williams,40.0,1.0,HARD,40.0,True,12,4.0,True,,82.574,False,False,27.1,41.3,42.0,996.4,3.9,False,2025,16,Italian Grand Prix
+ALB,Williams,41.0,1.0,HARD,41.0,True,1,5.0,False,,86.328,True,False,27.2,41.3,42.0,996.4,3.1,False,2025,16,Italian Grand Prix
+ALB,Williams,42.0,2.0,MEDIUM,1.0,True,1,10.0,False,,102.767,False,True,27.0,40.8,43.0,996.4,2.7,False,2025,16,Italian Grand Prix
+ALB,Williams,43.0,2.0,MEDIUM,2.0,True,1,10.0,True,,81.899,False,False,27.1,40.4,41.0,996.4,3.5,False,2025,16,Italian Grand Prix
+ALB,Williams,44.0,2.0,MEDIUM,3.0,True,1,9.0,True,,82.126,False,False,27.0,40.5,41.0,996.4,2.3,False,2025,16,Italian Grand Prix
+ALB,Williams,45.0,2.0,MEDIUM,4.0,True,1,9.0,True,,82.034,False,False,27.0,40.6,41.0,996.3,2.5,False,2025,16,Italian Grand Prix
+ALB,Williams,46.0,2.0,MEDIUM,5.0,True,1,9.0,True,,81.745,False,False,27.0,40.6,40.0,996.4,2.2,False,2025,16,Italian Grand Prix
+ALB,Williams,47.0,2.0,MEDIUM,6.0,True,1,9.0,True,,81.63,False,False,27.2,41.1,41.0,996.3,2.2,False,2025,16,Italian Grand Prix
+ALB,Williams,48.0,2.0,MEDIUM,7.0,True,1,9.0,True,,81.96,False,False,27.1,40.8,42.0,996.4,1.3,False,2025,16,Italian Grand Prix
+ALB,Williams,49.0,2.0,MEDIUM,8.0,True,1,8.0,True,,82.693,False,False,27.1,40.8,43.0,996.3,1.2,False,2025,16,Italian Grand Prix
+ALB,Williams,50.0,2.0,MEDIUM,9.0,True,1,8.0,True,,81.727,False,False,27.2,40.8,43.0,996.3,2.9,False,2025,16,Italian Grand Prix
+ALB,Williams,51.0,2.0,MEDIUM,10.0,True,1,7.0,True,,82.053,False,False,27.2,40.7,42.0,996.3,2.7,False,2025,16,Italian Grand Prix
+ALB,Williams,52.0,2.0,MEDIUM,11.0,True,1,7.0,True,,81.848,False,False,27.4,40.3,42.0,996.2,1.5,False,2025,16,Italian Grand Prix
+ALB,Williams,53.0,2.0,MEDIUM,12.0,True,1,7.0,True,,81.368,False,False,27.4,40.2,42.0,996.2,1.9,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,1.0,1.0,MEDIUM,1.0,True,1,7.0,False,,90.149,False,False,26.6,43.7,42.0,996.9,0.6,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,2.0,1.0,MEDIUM,2.0,True,1,6.0,True,,84.823,False,False,26.7,44.4,42.0,996.8,1.3,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,3.0,1.0,MEDIUM,3.0,True,1,6.0,True,,85.354,False,False,26.6,44.5,42.0,996.8,1.4,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,4.0,1.0,MEDIUM,4.0,True,1,6.0,True,,84.744,False,False,26.6,44.5,43.0,996.9,1.4,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,5.0,1.0,MEDIUM,5.0,True,1,6.0,True,,84.329,False,False,26.6,44.1,41.0,996.8,1.8,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,6.0,1.0,MEDIUM,6.0,True,1,6.0,True,,84.602,False,False,26.6,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,7.0,1.0,MEDIUM,7.0,True,1,7.0,True,,85.041,False,False,26.7,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,8.0,1.0,MEDIUM,8.0,True,1,7.0,True,,84.729,False,False,26.7,44.4,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,9.0,1.0,MEDIUM,9.0,True,1,7.0,True,,84.431,False,False,26.8,44.4,42.0,996.9,3.0,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,10.0,1.0,MEDIUM,10.0,True,1,7.0,True,,84.517,False,False,26.9,44.3,42.0,996.8,2.4,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,11.0,1.0,MEDIUM,11.0,True,1,7.0,True,,84.549,False,False,27.0,44.3,43.0,996.8,1.6,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,12.0,1.0,MEDIUM,12.0,True,1,7.0,True,,84.529,False,False,27.1,44.2,41.0,996.8,2.1,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,13.0,1.0,MEDIUM,13.0,True,1,7.0,True,,84.638,False,False,27.2,44.7,41.0,996.8,3.1,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,14.0,1.0,MEDIUM,14.0,True,1,7.0,True,,84.327,False,False,27.1,44.6,41.0,996.7,4.0,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,15.0,1.0,MEDIUM,15.0,True,1,7.0,True,,84.385,False,False,27.1,44.0,42.0,996.9,2.6,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,16.0,1.0,MEDIUM,16.0,True,1,7.0,True,,84.127,False,False,27.0,44.2,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,17.0,1.0,MEDIUM,17.0,True,1,7.0,True,,84.202,False,False,27.0,43.8,43.0,996.8,3.0,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,18.0,1.0,MEDIUM,18.0,True,1,7.0,True,,84.241,False,False,27.0,44.1,42.0,996.7,3.6,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,19.0,1.0,MEDIUM,19.0,True,1,7.0,True,,84.232,False,False,27.0,44.1,43.0,996.7,3.8,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,20.0,1.0,MEDIUM,20.0,True,1,9.0,False,,88.759,True,False,27.3,43.4,42.0,996.7,3.9,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,21.0,2.0,HARD,1.0,True,1,17.0,False,,106.707,False,True,27.2,43.4,41.0,996.6,3.7,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,22.0,2.0,HARD,2.0,True,1,16.0,True,,83.917,False,False,27.2,43.3,41.0,996.6,3.2,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,23.0,2.0,HARD,3.0,True,1,16.0,True,,83.815,False,False,27.1,42.5,41.0,996.7,2.6,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,24.0,2.0,HARD,4.0,True,1,15.0,True,,83.884,False,False,27.1,42.2,42.0,996.6,2.3,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,25.0,2.0,HARD,5.0,True,1,15.0,True,,84.07,False,False,27.0,42.3,43.0,996.7,2.1,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,26.0,2.0,HARD,6.0,True,1,15.0,True,,83.973,False,False,27.0,42.9,43.0,996.6,2.8,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,27.0,2.0,HARD,7.0,True,1,15.0,True,,83.192,False,False,27.0,43.2,43.0,996.6,1.9,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,28.0,2.0,HARD,8.0,True,1,15.0,True,,82.981,False,False,26.9,43.2,40.0,996.6,2.0,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,29.0,2.0,HARD,9.0,True,1,15.0,True,,83.717,False,False,27.1,43.0,41.0,996.6,2.2,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,30.0,2.0,HARD,10.0,True,1,15.0,True,,83.343,False,False,27.3,43.0,40.0,996.5,2.9,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,31.0,2.0,HARD,11.0,True,1,14.0,True,,83.008,False,False,27.4,42.7,41.0,996.6,1.9,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,32.0,2.0,HARD,12.0,True,1,14.0,True,,83.04,False,False,27.3,42.7,41.0,996.7,3.0,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,33.0,2.0,HARD,13.0,True,1,13.0,True,,83.243,False,False,27.2,42.6,41.0,996.6,1.8,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,34.0,2.0,HARD,14.0,True,1,12.0,True,,82.819,False,False,27.2,41.7,40.0,996.6,2.3,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,35.0,2.0,HARD,15.0,True,1,12.0,True,,82.878,False,False,27.2,41.2,40.0,996.5,1.6,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,36.0,2.0,HARD,16.0,True,1,12.0,True,,82.49,False,False,27.0,41.2,42.0,996.6,2.9,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,37.0,2.0,HARD,17.0,True,1,12.0,True,,82.815,False,False,26.9,41.2,42.0,996.5,2.5,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,38.0,2.0,HARD,18.0,True,1,12.0,True,,82.537,False,False,26.9,41.2,42.0,996.4,3.0,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,39.0,2.0,HARD,19.0,True,1,12.0,True,,82.938,False,False,27.1,41.4,42.0,996.4,2.1,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,40.0,2.0,HARD,20.0,True,12,12.0,True,,83.675,False,False,27.1,41.3,42.0,996.4,3.9,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,41.0,2.0,HARD,21.0,True,1,11.0,True,,82.738,False,False,27.1,41.0,41.0,996.5,2.6,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,42.0,2.0,HARD,22.0,True,1,11.0,True,,83.172,False,False,27.0,40.8,43.0,996.4,2.7,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,43.0,2.0,HARD,23.0,True,1,11.0,True,,82.825,False,False,27.1,40.4,41.0,996.4,3.5,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,44.0,2.0,HARD,24.0,True,1,11.0,True,,82.836,False,False,27.0,40.5,41.0,996.4,2.3,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,45.0,2.0,HARD,25.0,True,1,11.0,True,,82.61,False,False,27.0,40.6,41.0,996.3,2.5,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,46.0,2.0,HARD,26.0,True,1,11.0,True,,82.418,False,False,27.0,40.6,40.0,996.4,2.2,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,47.0,2.0,HARD,27.0,True,1,11.0,True,,82.467,False,False,27.2,41.1,41.0,996.3,2.2,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,48.0,2.0,HARD,28.0,True,1,11.0,True,,82.35,False,False,27.1,40.8,42.0,996.4,1.3,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,49.0,2.0,HARD,29.0,True,1,11.0,True,,82.414,False,False,27.1,40.9,44.0,996.4,2.1,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,50.0,2.0,HARD,30.0,True,1,10.0,True,,82.151,False,False,27.2,40.8,43.0,996.3,2.9,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,51.0,2.0,HARD,31.0,True,1,10.0,True,,82.139,False,False,27.2,40.7,42.0,996.3,2.7,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,52.0,2.0,HARD,32.0,True,1,9.0,True,,82.619,False,False,27.4,40.3,42.0,996.2,1.5,False,2025,16,Italian Grand Prix
+BOR,Kick Sauber,53.0,2.0,HARD,33.0,True,1,9.0,True,,82.32,False,False,27.4,40.2,42.0,996.2,1.9,False,2025,16,Italian Grand Prix
+ANT,Mercedes,1.0,1.0,MEDIUM,1.0,True,1,10.0,False,,91.686,False,False,26.6,43.7,42.0,996.9,0.6,False,2025,16,Italian Grand Prix
+ANT,Mercedes,2.0,1.0,MEDIUM,2.0,True,1,10.0,True,,85.453,False,False,26.7,44.4,42.0,996.8,1.3,False,2025,16,Italian Grand Prix
+ANT,Mercedes,3.0,1.0,MEDIUM,3.0,True,1,10.0,True,,85.461,False,False,26.6,44.5,42.0,996.8,1.4,False,2025,16,Italian Grand Prix
+ANT,Mercedes,4.0,1.0,MEDIUM,4.0,True,1,10.0,True,,84.841,False,False,26.6,44.5,43.0,996.9,1.4,False,2025,16,Italian Grand Prix
+ANT,Mercedes,5.0,1.0,MEDIUM,5.0,True,1,10.0,True,,84.65,False,False,26.6,44.1,41.0,996.8,1.8,False,2025,16,Italian Grand Prix
+ANT,Mercedes,6.0,1.0,MEDIUM,6.0,True,1,10.0,True,,85.08,False,False,26.6,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+ANT,Mercedes,7.0,1.0,MEDIUM,7.0,True,1,10.0,True,,84.501,False,False,26.7,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+ANT,Mercedes,8.0,1.0,MEDIUM,8.0,True,1,10.0,True,,84.398,False,False,26.7,44.4,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+ANT,Mercedes,9.0,1.0,MEDIUM,9.0,True,1,10.0,True,,84.566,False,False,26.8,44.4,42.0,996.9,3.0,False,2025,16,Italian Grand Prix
+ANT,Mercedes,10.0,1.0,MEDIUM,10.0,True,1,10.0,True,,84.571,False,False,26.9,44.3,42.0,996.8,2.4,False,2025,16,Italian Grand Prix
+ANT,Mercedes,11.0,1.0,MEDIUM,11.0,True,1,10.0,True,,84.51,False,False,27.0,44.3,43.0,996.8,1.6,False,2025,16,Italian Grand Prix
+ANT,Mercedes,12.0,1.0,MEDIUM,12.0,True,1,10.0,True,,84.447,False,False,27.1,44.2,41.0,996.8,2.1,False,2025,16,Italian Grand Prix
+ANT,Mercedes,13.0,1.0,MEDIUM,13.0,True,1,10.0,True,,84.535,False,False,27.2,44.7,41.0,996.8,3.1,False,2025,16,Italian Grand Prix
+ANT,Mercedes,14.0,1.0,MEDIUM,14.0,True,1,10.0,True,,84.382,False,False,27.1,43.9,41.0,996.9,2.9,False,2025,16,Italian Grand Prix
+ANT,Mercedes,15.0,1.0,MEDIUM,15.0,True,1,10.0,True,,84.456,False,False,27.1,44.0,42.0,996.9,2.6,False,2025,16,Italian Grand Prix
+ANT,Mercedes,16.0,1.0,MEDIUM,16.0,True,1,10.0,True,,84.516,False,False,27.0,44.2,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+ANT,Mercedes,17.0,1.0,MEDIUM,17.0,True,1,10.0,True,,84.227,False,False,27.0,43.8,43.0,996.8,3.0,False,2025,16,Italian Grand Prix
+ANT,Mercedes,18.0,1.0,MEDIUM,18.0,True,1,9.0,True,,83.979,False,False,27.0,44.1,42.0,996.7,3.6,False,2025,16,Italian Grand Prix
+ANT,Mercedes,19.0,1.0,MEDIUM,19.0,True,1,9.0,True,,83.94,False,False,27.2,43.9,42.0,996.7,3.0,False,2025,16,Italian Grand Prix
+ANT,Mercedes,20.0,1.0,MEDIUM,20.0,True,1,7.0,True,,83.746,False,False,27.3,43.4,42.0,996.7,3.9,False,2025,16,Italian Grand Prix
+ANT,Mercedes,21.0,1.0,MEDIUM,21.0,True,1,7.0,True,,83.688,False,False,27.2,43.4,41.0,996.6,3.7,False,2025,16,Italian Grand Prix
+ANT,Mercedes,22.0,1.0,MEDIUM,22.0,True,1,7.0,True,,83.295,False,False,27.2,43.3,41.0,996.6,3.2,False,2025,16,Italian Grand Prix
+ANT,Mercedes,23.0,1.0,MEDIUM,23.0,True,1,7.0,True,,83.671,False,False,27.2,43.3,44.0,996.6,2.3,False,2025,16,Italian Grand Prix
+ANT,Mercedes,24.0,1.0,MEDIUM,24.0,True,1,7.0,True,,83.515,False,False,27.1,42.2,42.0,996.6,2.3,False,2025,16,Italian Grand Prix
+ANT,Mercedes,25.0,1.0,MEDIUM,25.0,True,1,7.0,True,,83.449,False,False,27.0,42.3,43.0,996.7,2.1,False,2025,16,Italian Grand Prix
+ANT,Mercedes,26.0,1.0,MEDIUM,26.0,True,1,7.0,True,,84.699,False,False,27.0,42.8,43.0,996.6,3.1,False,2025,16,Italian Grand Prix
+ANT,Mercedes,27.0,1.0,MEDIUM,27.0,True,1,7.0,True,,83.7,False,False,27.0,43.2,43.0,996.6,1.9,False,2025,16,Italian Grand Prix
+ANT,Mercedes,28.0,1.0,MEDIUM,28.0,True,1,7.0,False,,87.75,True,False,26.9,43.2,40.0,996.6,2.6,False,2025,16,Italian Grand Prix
+ANT,Mercedes,29.0,2.0,HARD,1.0,True,1,14.0,False,,103.945,False,True,27.1,43.0,41.0,996.6,2.2,False,2025,16,Italian Grand Prix
+ANT,Mercedes,30.0,2.0,HARD,2.0,True,1,14.0,True,,82.775,False,False,27.3,43.0,40.0,996.5,2.9,False,2025,16,Italian Grand Prix
+ANT,Mercedes,31.0,2.0,HARD,3.0,True,1,13.0,True,,82.663,False,False,27.4,42.7,41.0,996.6,1.9,False,2025,16,Italian Grand Prix
+ANT,Mercedes,32.0,2.0,HARD,4.0,True,1,13.0,True,,82.852,False,False,27.3,42.7,41.0,996.7,3.0,False,2025,16,Italian Grand Prix
+ANT,Mercedes,33.0,2.0,HARD,5.0,True,1,11.0,True,,82.705,False,False,27.2,42.6,41.0,996.6,1.8,False,2025,16,Italian Grand Prix
+ANT,Mercedes,34.0,2.0,HARD,6.0,True,1,11.0,True,,82.649,False,False,27.2,41.7,40.0,996.6,2.3,False,2025,16,Italian Grand Prix
+ANT,Mercedes,35.0,2.0,HARD,7.0,True,1,11.0,True,,82.653,False,False,27.2,41.2,40.0,996.5,1.6,False,2025,16,Italian Grand Prix
+ANT,Mercedes,36.0,2.0,HARD,8.0,True,1,11.0,True,,82.953,False,False,27.0,41.2,42.0,996.6,2.9,False,2025,16,Italian Grand Prix
+ANT,Mercedes,37.0,2.0,HARD,9.0,True,1,11.0,True,,82.982,False,False,26.9,41.2,42.0,996.5,2.5,False,2025,16,Italian Grand Prix
+ANT,Mercedes,38.0,2.0,HARD,10.0,True,1,11.0,True,,83.01,False,False,26.9,41.2,42.0,996.4,3.0,False,2025,16,Italian Grand Prix
+ANT,Mercedes,39.0,2.0,HARD,11.0,True,1,10.0,True,,84.154,False,False,27.1,41.4,42.0,996.4,2.1,False,2025,16,Italian Grand Prix
+ANT,Mercedes,40.0,2.0,HARD,12.0,True,12,10.0,True,,83.107,False,False,27.1,41.3,42.0,996.4,3.9,False,2025,16,Italian Grand Prix
+ANT,Mercedes,41.0,2.0,HARD,13.0,True,1,10.0,True,,82.503,False,False,27.2,41.3,42.0,996.4,3.1,False,2025,16,Italian Grand Prix
+ANT,Mercedes,42.0,2.0,HARD,14.0,True,1,9.0,True,,82.255,False,False,27.0,40.8,43.0,996.4,2.7,False,2025,16,Italian Grand Prix
+ANT,Mercedes,43.0,2.0,HARD,15.0,True,1,9.0,True,,82.322,False,False,27.1,40.4,41.0,996.4,3.5,False,2025,16,Italian Grand Prix
+ANT,Mercedes,44.0,2.0,HARD,16.0,True,1,10.0,True,,83.848,False,False,27.0,40.5,41.0,996.4,2.3,False,2025,16,Italian Grand Prix
+ANT,Mercedes,45.0,2.0,HARD,17.0,True,1,10.0,True,,82.651,False,False,27.0,40.6,41.0,996.3,2.5,False,2025,16,Italian Grand Prix
+ANT,Mercedes,46.0,2.0,HARD,18.0,True,1,10.0,True,,82.366,False,False,27.0,40.6,40.0,996.4,2.2,False,2025,16,Italian Grand Prix
+ANT,Mercedes,47.0,2.0,HARD,19.0,True,1,10.0,True,,82.327,False,False,27.2,41.1,41.0,996.3,2.2,False,2025,16,Italian Grand Prix
+ANT,Mercedes,48.0,2.0,HARD,20.0,True,1,10.0,True,,82.201,False,False,27.1,40.8,42.0,996.4,1.3,False,2025,16,Italian Grand Prix
+ANT,Mercedes,49.0,2.0,HARD,21.0,True,1,9.0,True,,82.174,False,False,27.1,40.8,43.0,996.3,1.2,False,2025,16,Italian Grand Prix
+ANT,Mercedes,50.0,2.0,HARD,22.0,True,1,9.0,True,,81.997,False,False,27.2,40.8,43.0,996.3,2.9,False,2025,16,Italian Grand Prix
+ANT,Mercedes,51.0,2.0,HARD,23.0,True,1,8.0,True,,82.207,False,False,27.2,40.7,42.0,996.3,2.7,False,2025,16,Italian Grand Prix
+ANT,Mercedes,52.0,2.0,HARD,24.0,True,1,8.0,True,,82.108,False,False,27.4,40.3,42.0,996.2,1.5,False,2025,16,Italian Grand Prix
+ANT,Mercedes,53.0,2.0,HARD,25.0,True,1,8.0,True,,81.968,False,False,27.4,40.2,42.0,996.2,1.9,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,1.0,1.0,HARD,2.0,False,1,18.0,False,,94.878,False,True,26.6,43.7,42.0,996.9,0.6,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,2.0,1.0,HARD,3.0,False,1,18.0,True,,86.732,False,False,26.7,44.4,42.0,996.8,1.3,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,3.0,1.0,HARD,4.0,False,1,18.0,True,,85.467,False,False,26.6,44.5,42.0,996.8,1.4,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,4.0,1.0,HARD,5.0,False,1,18.0,True,,85.218,False,False,26.6,44.5,43.0,996.9,1.4,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,5.0,1.0,HARD,6.0,False,1,18.0,True,,84.887,False,False,26.6,44.1,41.0,996.8,1.8,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,6.0,1.0,HARD,7.0,False,1,18.0,True,,84.924,False,False,26.6,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,7.0,1.0,HARD,8.0,False,1,18.0,True,,84.606,False,False,26.7,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,8.0,1.0,HARD,9.0,False,1,18.0,True,,85.728,False,False,26.7,44.4,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,9.0,1.0,HARD,10.0,False,1,17.0,True,,84.167,False,False,26.8,44.3,44.0,996.9,2.8,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,10.0,1.0,HARD,11.0,False,1,17.0,True,,84.864,False,False,26.9,44.3,42.0,996.8,2.4,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,11.0,1.0,HARD,12.0,False,1,17.0,True,,84.649,False,False,27.0,44.3,43.0,996.8,1.6,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,12.0,1.0,HARD,13.0,False,1,17.0,True,,84.595,False,False,27.1,44.2,41.0,996.8,2.1,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,13.0,1.0,HARD,14.0,False,1,16.0,True,,84.081,False,False,27.2,44.7,41.0,996.8,3.1,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,14.0,1.0,HARD,15.0,False,1,16.0,True,,84.182,False,False,27.1,43.9,41.0,996.9,2.9,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,15.0,1.0,HARD,16.0,False,1,16.0,True,,84.036,False,False,27.1,44.0,42.0,996.9,2.6,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,16.0,1.0,HARD,17.0,False,1,16.0,True,,84.287,False,False,27.0,44.2,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,17.0,1.0,HARD,18.0,False,1,16.0,True,,84.447,False,False,27.0,43.8,43.0,996.8,3.0,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,18.0,1.0,HARD,19.0,False,1,15.0,True,,84.032,False,False,27.0,44.1,42.0,996.7,3.6,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,19.0,1.0,HARD,20.0,False,1,15.0,True,,84.242,False,False,27.2,43.9,42.0,996.7,3.0,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,20.0,1.0,HARD,21.0,False,1,14.0,True,,84.14,False,False,27.3,43.4,42.0,996.7,3.9,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,21.0,1.0,HARD,22.0,False,1,12.0,True,,84.122,False,False,27.2,43.4,41.0,996.6,3.7,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,22.0,1.0,HARD,23.0,False,1,12.0,True,,83.844,False,False,27.2,43.3,41.0,996.6,3.2,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,23.0,1.0,HARD,24.0,False,1,12.0,True,,83.973,False,False,27.2,43.3,44.0,996.6,2.3,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,24.0,1.0,HARD,25.0,False,1,12.0,True,,83.801,False,False,27.1,42.2,42.0,996.6,2.3,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,25.0,1.0,HARD,26.0,False,1,12.0,True,,83.882,False,False,27.0,42.3,43.0,996.7,2.1,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,26.0,1.0,HARD,27.0,False,1,12.0,True,,84.026,False,False,27.0,42.8,43.0,996.6,3.1,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,27.0,1.0,HARD,28.0,False,1,12.0,True,,83.885,False,False,27.0,43.2,43.0,996.6,1.9,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,28.0,1.0,HARD,29.0,False,1,11.0,True,,83.686,False,False,26.9,43.2,40.0,996.6,2.6,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,29.0,1.0,HARD,30.0,False,1,10.0,True,,83.389,False,False,27.1,43.0,41.0,996.6,2.2,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,30.0,1.0,HARD,31.0,False,1,9.0,True,,83.701,False,False,27.3,43.0,40.0,996.5,2.9,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,31.0,1.0,HARD,32.0,False,1,9.0,True,,83.431,False,False,27.4,42.7,40.0,996.5,2.5,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,32.0,1.0,HARD,33.0,False,1,10.0,False,,88.342,True,False,27.3,42.7,41.0,996.7,3.0,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,33.0,2.0,MEDIUM,1.0,True,1,16.0,False,,102.992,False,True,27.2,42.6,41.0,996.6,1.8,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,34.0,2.0,MEDIUM,2.0,True,1,15.0,True,,82.657,False,False,27.2,41.7,40.0,996.6,2.3,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,35.0,2.0,MEDIUM,3.0,True,1,15.0,True,,82.581,False,False,27.2,41.2,40.0,996.5,1.6,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,36.0,2.0,MEDIUM,4.0,True,1,15.0,True,,82.702,False,False,27.0,41.2,42.0,996.6,2.9,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,37.0,2.0,MEDIUM,5.0,True,1,15.0,True,,82.998,False,False,26.9,41.2,42.0,996.5,2.5,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,38.0,2.0,MEDIUM,6.0,True,1,15.0,True,,83.082,False,False,26.9,41.2,42.0,996.4,3.0,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,39.0,2.0,MEDIUM,7.0,True,1,15.0,True,,82.745,False,False,27.1,41.4,42.0,996.4,2.1,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,40.0,2.0,MEDIUM,8.0,True,12,13.0,True,,83.752,False,False,27.1,41.3,42.0,996.4,3.9,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,41.0,2.0,MEDIUM,9.0,True,1,13.0,True,,82.525,False,False,27.1,41.0,41.0,996.5,2.6,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,42.0,2.0,MEDIUM,10.0,True,1,13.0,True,,82.595,False,False,27.0,40.8,43.0,996.4,2.7,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,43.0,2.0,MEDIUM,11.0,True,1,13.0,True,,82.448,False,False,27.1,40.4,41.0,996.4,3.5,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,44.0,2.0,MEDIUM,12.0,True,1,13.0,True,,82.427,False,False,27.0,40.5,41.0,996.4,2.3,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,45.0,2.0,MEDIUM,13.0,True,1,13.0,True,,82.33,False,False,27.0,40.6,41.0,996.3,2.5,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,46.0,2.0,MEDIUM,14.0,True,1,13.0,True,,82.133,False,False,27.1,41.1,42.0,996.4,2.4,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,47.0,2.0,MEDIUM,15.0,True,1,13.0,True,,82.209,False,False,27.2,41.1,41.0,996.3,2.2,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,48.0,2.0,MEDIUM,16.0,True,1,13.0,True,,82.239,False,False,27.1,40.8,42.0,996.4,1.3,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,49.0,2.0,MEDIUM,17.0,True,1,12.0,True,,82.269,False,False,27.1,40.9,44.0,996.4,2.1,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,50.0,2.0,MEDIUM,18.0,True,1,11.0,True,,82.311,False,False,27.2,40.8,43.0,996.3,2.9,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,51.0,2.0,MEDIUM,19.0,True,1,11.0,True,,82.226,False,False,27.2,40.7,42.0,996.3,2.7,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,52.0,2.0,MEDIUM,20.0,True,1,10.0,True,,82.215,False,False,27.4,40.3,42.0,996.2,1.5,False,2025,16,Italian Grand Prix
+HAD,Racing Bulls,53.0,2.0,MEDIUM,21.0,True,1,10.0,True,,82.536,False,False,27.4,40.2,42.0,996.2,1.9,False,2025,16,Italian Grand Prix
+SAI,Williams,1.0,1.0,MEDIUM,1.0,True,1,12.0,False,,92.424,False,False,26.6,43.7,42.0,996.9,0.6,False,2025,16,Italian Grand Prix
+SAI,Williams,2.0,1.0,MEDIUM,2.0,True,1,12.0,True,,85.628,False,False,26.7,44.4,42.0,996.8,1.3,False,2025,16,Italian Grand Prix
+SAI,Williams,3.0,1.0,MEDIUM,3.0,True,1,12.0,True,,85.414,False,False,26.6,44.5,42.0,996.8,1.4,False,2025,16,Italian Grand Prix
+SAI,Williams,4.0,1.0,MEDIUM,4.0,True,1,12.0,True,,85.204,False,False,26.6,44.5,43.0,996.9,1.4,False,2025,16,Italian Grand Prix
+SAI,Williams,5.0,1.0,MEDIUM,5.0,True,1,12.0,True,,84.727,False,False,26.6,44.1,41.0,996.8,1.8,False,2025,16,Italian Grand Prix
+SAI,Williams,6.0,1.0,MEDIUM,6.0,True,1,12.0,True,,84.704,False,False,26.6,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+SAI,Williams,7.0,1.0,MEDIUM,7.0,True,1,12.0,True,,84.676,False,False,26.7,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+SAI,Williams,8.0,1.0,MEDIUM,8.0,True,1,12.0,True,,84.704,False,False,26.7,44.4,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+SAI,Williams,9.0,1.0,MEDIUM,9.0,True,1,12.0,True,,84.389,False,False,26.8,44.4,42.0,996.9,3.0,False,2025,16,Italian Grand Prix
+SAI,Williams,10.0,1.0,MEDIUM,10.0,True,1,12.0,True,,84.483,False,False,26.9,44.3,42.0,996.8,2.4,False,2025,16,Italian Grand Prix
+SAI,Williams,11.0,1.0,MEDIUM,11.0,True,1,12.0,True,,84.592,False,False,27.0,44.3,43.0,996.8,1.6,False,2025,16,Italian Grand Prix
+SAI,Williams,12.0,1.0,MEDIUM,12.0,True,1,12.0,True,,84.557,False,False,27.1,44.2,41.0,996.8,2.1,False,2025,16,Italian Grand Prix
+SAI,Williams,13.0,1.0,MEDIUM,13.0,True,1,12.0,True,,84.449,False,False,27.2,44.7,41.0,996.8,3.1,False,2025,16,Italian Grand Prix
+SAI,Williams,14.0,1.0,MEDIUM,14.0,True,1,12.0,True,,84.327,False,False,27.1,43.9,41.0,996.9,2.9,False,2025,16,Italian Grand Prix
+SAI,Williams,15.0,1.0,MEDIUM,15.0,True,1,12.0,True,,84.395,False,False,27.1,44.0,42.0,996.9,2.6,False,2025,16,Italian Grand Prix
+SAI,Williams,16.0,1.0,MEDIUM,16.0,True,1,12.0,True,,84.478,False,False,27.0,44.2,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+SAI,Williams,17.0,1.0,MEDIUM,17.0,True,1,12.0,True,,84.342,False,False,27.0,43.8,43.0,996.8,3.0,False,2025,16,Italian Grand Prix
+SAI,Williams,18.0,1.0,MEDIUM,18.0,True,1,11.0,True,,84.788,False,False,27.0,44.1,42.0,996.7,3.6,False,2025,16,Italian Grand Prix
+SAI,Williams,19.0,1.0,MEDIUM,19.0,True,1,10.0,True,,84.162,False,False,27.2,43.9,42.0,996.7,3.0,False,2025,16,Italian Grand Prix
+SAI,Williams,20.0,1.0,MEDIUM,20.0,True,1,8.0,True,,84.213,False,False,27.3,43.4,42.0,996.7,3.9,False,2025,16,Italian Grand Prix
+SAI,Williams,21.0,1.0,MEDIUM,21.0,True,1,8.0,True,,83.814,False,False,27.2,43.4,41.0,996.6,3.7,False,2025,16,Italian Grand Prix
+SAI,Williams,22.0,1.0,MEDIUM,22.0,True,1,8.0,True,,83.702,False,False,27.2,43.3,41.0,996.6,3.2,False,2025,16,Italian Grand Prix
+SAI,Williams,23.0,1.0,MEDIUM,23.0,True,1,8.0,True,,83.827,False,False,27.2,43.3,44.0,996.6,2.3,False,2025,16,Italian Grand Prix
+SAI,Williams,24.0,1.0,MEDIUM,24.0,True,1,8.0,True,,83.837,False,False,27.1,42.2,42.0,996.6,2.3,False,2025,16,Italian Grand Prix
+SAI,Williams,25.0,1.0,MEDIUM,25.0,True,1,9.0,True,,85.082,False,False,27.0,42.3,43.0,996.7,2.1,False,2025,16,Italian Grand Prix
+SAI,Williams,26.0,1.0,MEDIUM,26.0,True,1,9.0,True,,83.886,False,False,27.0,42.8,43.0,996.6,3.1,False,2025,16,Italian Grand Prix
+SAI,Williams,27.0,1.0,MEDIUM,27.0,True,1,9.0,True,,83.968,False,False,27.0,43.2,43.0,996.6,1.9,False,2025,16,Italian Grand Prix
+SAI,Williams,28.0,1.0,MEDIUM,28.0,True,1,8.0,True,,83.552,False,False,26.9,43.2,40.0,996.6,2.6,False,2025,16,Italian Grand Prix
+SAI,Williams,29.0,1.0,MEDIUM,29.0,True,1,7.0,True,,83.857,False,False,27.1,43.0,41.0,996.6,2.2,False,2025,16,Italian Grand Prix
+SAI,Williams,30.0,1.0,MEDIUM,30.0,True,1,10.0,False,,87.825,True,False,27.3,43.0,40.0,996.5,2.9,False,2025,16,Italian Grand Prix
+SAI,Williams,31.0,2.0,HARD,1.0,True,1,16.0,False,,103.832,False,True,27.4,42.7,40.0,996.5,2.5,False,2025,16,Italian Grand Prix
+SAI,Williams,32.0,2.0,HARD,2.0,True,1,16.0,True,,82.625,False,False,27.3,42.7,41.0,996.7,3.0,False,2025,16,Italian Grand Prix
+SAI,Williams,33.0,2.0,HARD,3.0,True,1,15.0,True,,82.515,False,False,27.2,42.0,40.0,996.6,2.4,False,2025,16,Italian Grand Prix
+SAI,Williams,34.0,2.0,HARD,4.0,True,1,14.0,True,,82.465,False,False,27.2,41.7,40.0,996.6,2.3,False,2025,16,Italian Grand Prix
+SAI,Williams,35.0,2.0,HARD,5.0,True,1,14.0,True,,82.68,False,False,27.2,41.2,40.0,996.5,1.6,False,2025,16,Italian Grand Prix
+SAI,Williams,36.0,2.0,HARD,6.0,True,1,14.0,True,,82.635,False,False,27.0,41.2,42.0,996.6,2.9,False,2025,16,Italian Grand Prix
+SAI,Williams,37.0,2.0,HARD,7.0,True,1,14.0,True,,82.821,False,False,26.9,41.2,42.0,996.5,2.5,False,2025,16,Italian Grand Prix
+SAI,Williams,38.0,2.0,HARD,8.0,True,1,14.0,True,,82.564,False,False,26.9,41.2,42.0,996.4,3.0,False,2025,16,Italian Grand Prix
+SAI,Williams,39.0,2.0,HARD,9.0,True,1,14.0,True,,82.991,False,False,27.1,41.4,42.0,996.4,2.1,False,2025,16,Italian Grand Prix
+SAI,Williams,40.0,2.0,HARD,10.0,True,12,14.0,True,,89.703,False,False,27.1,41.3,42.0,996.4,3.9,False,2025,16,Italian Grand Prix
+SAI,Williams,41.0,2.0,HARD,11.0,True,1,14.0,True,,82.738,False,False,27.1,41.0,41.0,996.5,2.6,False,2025,16,Italian Grand Prix
+SAI,Williams,42.0,2.0,HARD,12.0,True,1,14.0,True,,82.482,False,False,27.0,40.8,43.0,996.4,2.7,False,2025,16,Italian Grand Prix
+SAI,Williams,43.0,2.0,HARD,13.0,True,1,14.0,True,,82.524,False,False,27.1,40.4,41.0,996.4,3.5,False,2025,16,Italian Grand Prix
+SAI,Williams,44.0,2.0,HARD,14.0,True,1,14.0,True,,82.523,False,False,27.0,40.5,41.0,996.4,2.3,False,2025,16,Italian Grand Prix
+SAI,Williams,45.0,2.0,HARD,15.0,True,1,14.0,True,,82.323,False,False,27.0,40.6,41.0,996.3,2.5,False,2025,16,Italian Grand Prix
+SAI,Williams,46.0,2.0,HARD,16.0,True,1,14.0,True,,82.101,False,False,27.1,41.1,42.0,996.4,2.4,False,2025,16,Italian Grand Prix
+SAI,Williams,47.0,2.0,HARD,17.0,True,1,14.0,True,,81.74,False,False,27.2,41.1,41.0,996.3,2.2,False,2025,16,Italian Grand Prix
+SAI,Williams,48.0,2.0,HARD,18.0,True,1,14.0,True,,82.364,False,False,27.1,40.8,42.0,996.4,1.3,False,2025,16,Italian Grand Prix
+SAI,Williams,49.0,2.0,HARD,19.0,True,1,13.0,True,,82.155,False,False,27.1,40.9,44.0,996.4,2.1,False,2025,16,Italian Grand Prix
+SAI,Williams,50.0,2.0,HARD,20.0,True,1,12.0,True,,82.379,False,False,27.2,40.8,43.0,996.3,2.9,False,2025,16,Italian Grand Prix
+SAI,Williams,51.0,2.0,HARD,21.0,True,1,12.0,True,,82.198,False,False,27.2,40.7,42.0,996.3,2.7,False,2025,16,Italian Grand Prix
+SAI,Williams,52.0,2.0,HARD,22.0,True,1,11.0,True,,82.048,False,False,27.4,40.3,42.0,996.2,1.5,False,2025,16,Italian Grand Prix
+SAI,Williams,53.0,2.0,HARD,23.0,True,1,11.0,True,,82.382,False,False,27.4,40.2,42.0,996.2,1.9,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,1.0,1.0,MEDIUM,1.0,True,1,11.0,False,,91.914,False,False,26.6,43.7,42.0,996.9,0.6,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,2.0,1.0,MEDIUM,2.0,True,1,11.0,True,,85.671,False,False,26.7,44.4,42.0,996.8,1.3,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,3.0,1.0,MEDIUM,3.0,True,1,11.0,True,,85.42,False,False,26.6,44.5,42.0,996.8,1.4,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,4.0,1.0,MEDIUM,4.0,True,1,11.0,True,,84.885,False,False,26.6,44.5,43.0,996.9,1.4,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,5.0,1.0,MEDIUM,5.0,True,1,11.0,True,,84.829,False,False,26.6,44.1,41.0,996.8,1.8,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,6.0,1.0,MEDIUM,6.0,True,1,11.0,True,,84.745,False,False,26.6,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,7.0,1.0,MEDIUM,7.0,True,1,11.0,True,,84.625,False,False,26.7,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,8.0,1.0,MEDIUM,8.0,True,1,11.0,True,,84.494,False,False,26.7,44.4,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,9.0,1.0,MEDIUM,9.0,True,1,11.0,True,,84.52,False,False,26.8,44.4,42.0,996.9,3.0,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,10.0,1.0,MEDIUM,10.0,True,1,11.0,True,,84.534,False,False,26.9,44.3,42.0,996.8,2.4,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,11.0,1.0,MEDIUM,11.0,True,1,11.0,True,,84.662,False,False,27.0,44.3,43.0,996.8,1.6,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,12.0,1.0,MEDIUM,12.0,True,1,11.0,True,,84.559,False,False,27.1,44.2,41.0,996.8,2.1,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,13.0,1.0,MEDIUM,13.0,True,1,11.0,True,,84.423,False,False,27.2,44.7,41.0,996.8,3.1,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,14.0,1.0,MEDIUM,14.0,True,1,11.0,True,,84.296,False,False,27.1,43.9,41.0,996.9,2.9,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,15.0,1.0,MEDIUM,15.0,True,1,11.0,True,,84.514,False,False,27.1,44.0,42.0,996.9,2.6,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,16.0,1.0,MEDIUM,16.0,True,1,11.0,True,,84.385,False,False,27.0,44.2,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,17.0,1.0,MEDIUM,17.0,True,1,11.0,True,,84.301,False,False,27.0,43.8,43.0,996.8,3.0,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,18.0,1.0,MEDIUM,18.0,True,1,16.0,False,,89.433,True,False,27.0,44.1,42.0,996.7,3.6,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,19.0,2.0,HARD,1.0,True,1,19.0,False,,104.769,False,True,27.2,43.9,42.0,996.7,3.0,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,20.0,2.0,HARD,2.0,True,1,18.0,True,,83.028,False,False,27.3,43.4,42.0,996.7,3.9,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,21.0,2.0,HARD,3.0,True,1,18.0,True,,84.118,False,False,27.2,43.4,41.0,996.6,2.1,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,22.0,2.0,HARD,4.0,True,1,18.0,True,,84.474,False,False,27.2,43.3,41.0,996.6,3.2,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,23.0,2.0,HARD,5.0,True,1,18.0,True,,84.261,False,False,27.1,42.5,41.0,996.7,2.6,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,24.0,2.0,HARD,6.0,True,1,17.0,True,,84.118,False,False,27.1,42.2,42.0,996.6,2.3,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,25.0,2.0,HARD,7.0,True,1,16.0,True,,83.952,False,False,27.0,42.3,43.0,996.7,2.1,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,26.0,2.0,HARD,8.0,True,1,16.0,True,,83.879,False,False,27.0,42.9,43.0,996.6,2.8,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,27.0,2.0,HARD,9.0,True,1,16.0,True,,83.514,False,False,27.0,43.2,43.0,996.6,1.9,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,28.0,2.0,HARD,10.0,True,1,16.0,True,,83.334,False,False,26.9,43.2,40.0,996.6,2.0,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,29.0,2.0,HARD,11.0,True,1,16.0,True,,83.368,False,False,27.1,43.0,41.0,996.6,2.2,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,30.0,2.0,HARD,12.0,True,1,16.0,True,,83.22,False,False,27.3,43.0,40.0,996.5,2.9,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,31.0,2.0,HARD,13.0,True,1,15.0,True,,83.182,False,False,27.4,42.7,41.0,996.6,1.9,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,32.0,2.0,HARD,14.0,True,1,15.0,True,,83.182,False,False,27.3,42.7,41.0,996.7,3.0,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,33.0,2.0,HARD,15.0,True,1,14.0,True,,83.055,False,False,27.2,42.6,41.0,996.6,1.8,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,34.0,2.0,HARD,16.0,True,1,13.0,True,,82.911,False,False,27.2,41.7,40.0,996.6,2.3,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,35.0,2.0,HARD,17.0,True,1,13.0,True,,82.936,False,False,27.2,41.2,40.0,996.5,1.6,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,36.0,2.0,HARD,18.0,True,1,13.0,True,,82.645,False,False,27.0,41.2,42.0,996.6,2.9,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,37.0,2.0,HARD,19.0,True,1,13.0,True,,82.581,False,False,26.9,41.2,42.0,996.5,2.5,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,38.0,2.0,HARD,20.0,True,1,13.0,True,,82.803,False,False,26.9,41.2,42.0,996.4,3.0,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,39.0,2.0,HARD,21.0,True,1,13.0,True,,83.186,False,False,27.1,41.4,42.0,996.4,2.1,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,40.0,2.0,HARD,22.0,True,12,15.0,True,,93.514,False,False,27.1,41.3,42.0,996.4,3.9,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,41.0,2.0,HARD,23.0,True,1,15.0,True,,82.926,False,False,27.1,41.0,41.0,996.5,2.6,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,42.0,2.0,HARD,24.0,True,1,15.0,True,,82.82,False,False,27.0,40.8,43.0,996.4,2.7,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,43.0,2.0,HARD,25.0,True,1,15.0,True,,82.518,False,False,27.1,40.4,41.0,996.4,3.5,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,44.0,2.0,HARD,26.0,True,1,15.0,True,,82.709,False,False,27.0,40.5,41.0,996.4,2.3,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,45.0,2.0,HARD,27.0,True,1,15.0,True,,82.616,False,False,27.0,40.6,41.0,996.3,2.5,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,46.0,2.0,HARD,28.0,True,1,15.0,True,,82.319,False,False,27.1,41.1,42.0,996.4,2.4,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,47.0,2.0,HARD,29.0,True,1,15.0,True,,82.403,False,False,27.2,41.1,41.0,996.3,2.2,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,48.0,2.0,HARD,30.0,True,1,15.0,True,,82.378,False,False,27.1,40.8,42.0,996.4,1.3,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,49.0,2.0,HARD,31.0,True,1,15.0,True,,82.511,False,False,27.1,40.9,44.0,996.4,2.1,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,50.0,2.0,HARD,32.0,True,1,13.0,True,,82.066,False,False,27.2,40.8,43.0,996.3,2.9,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,51.0,2.0,HARD,33.0,True,1,13.0,True,,82.128,False,False,27.2,40.7,42.0,996.3,2.7,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,52.0,2.0,HARD,34.0,True,1,12.0,True,,82.159,False,False,27.4,40.3,42.0,996.2,1.5,False,2025,16,Italian Grand Prix
+BEA,Haas F1 Team,53.0,2.0,HARD,35.0,True,1,12.0,True,,81.82,False,False,27.4,40.2,42.0,996.2,1.9,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,1.0,1.0,MEDIUM,1.0,True,1,9.0,False,,91.278,False,False,26.6,43.7,42.0,996.9,0.6,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,2.0,1.0,MEDIUM,2.0,True,1,9.0,True,,85.349,False,False,26.7,44.4,42.0,996.8,1.3,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,3.0,1.0,MEDIUM,3.0,True,1,9.0,True,,85.526,False,False,26.6,44.5,42.0,996.8,1.4,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,4.0,1.0,MEDIUM,4.0,True,1,9.0,True,,84.871,False,False,26.6,44.5,43.0,996.9,1.4,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,5.0,1.0,MEDIUM,5.0,True,1,9.0,True,,84.594,False,False,26.6,44.1,41.0,996.8,1.8,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,6.0,1.0,MEDIUM,6.0,True,1,9.0,True,,84.897,False,False,26.6,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,7.0,1.0,MEDIUM,7.0,True,1,9.0,True,,84.656,False,False,26.7,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,8.0,1.0,MEDIUM,8.0,True,1,9.0,True,,84.453,False,False,26.7,44.4,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,9.0,1.0,MEDIUM,9.0,True,1,9.0,True,,84.53,False,False,26.8,44.4,42.0,996.9,3.0,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,10.0,1.0,MEDIUM,10.0,True,1,9.0,True,,84.449,False,False,26.9,44.3,42.0,996.8,2.4,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,11.0,1.0,MEDIUM,11.0,True,1,9.0,True,,84.414,False,False,27.0,44.3,43.0,996.8,1.6,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,12.0,1.0,MEDIUM,12.0,True,1,9.0,True,,84.483,False,False,27.1,44.2,41.0,996.8,2.1,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,13.0,1.0,MEDIUM,13.0,True,1,9.0,True,,84.506,False,False,27.2,44.7,41.0,996.8,3.1,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,14.0,1.0,MEDIUM,14.0,True,1,9.0,True,,84.493,False,False,27.1,44.6,41.0,996.7,4.0,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,15.0,1.0,MEDIUM,15.0,True,1,9.0,True,,84.395,False,False,27.1,44.0,42.0,996.9,2.6,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,16.0,1.0,MEDIUM,16.0,True,1,9.0,True,,84.526,False,False,27.0,44.2,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,17.0,1.0,MEDIUM,17.0,True,1,9.0,True,,84.35,False,False,27.0,43.8,43.0,996.8,3.0,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,18.0,1.0,MEDIUM,18.0,True,1,10.0,True,,85.287,False,False,27.0,44.1,42.0,996.7,3.6,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,19.0,1.0,MEDIUM,19.0,True,1,14.0,False,,88.943,True,False,27.2,43.9,42.0,996.7,3.0,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,20.0,2.0,HARD,1.0,True,1,19.0,False,,105.127,False,True,27.3,43.4,42.0,996.7,3.9,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,21.0,2.0,HARD,2.0,True,1,19.0,True,,83.884,False,False,27.2,43.4,41.0,996.6,2.1,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,22.0,2.0,HARD,3.0,True,1,19.0,True,,84.099,False,False,27.2,43.3,41.0,996.6,3.2,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,23.0,2.0,HARD,4.0,True,1,19.0,True,,84.256,False,False,27.1,42.5,41.0,996.7,2.6,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,24.0,2.0,HARD,5.0,True,1,18.0,True,,84.238,False,False,27.1,42.2,42.0,996.6,2.3,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,25.0,2.0,HARD,6.0,True,1,18.0,True,,84.722,False,False,27.0,42.3,43.0,996.7,2.1,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,26.0,2.0,HARD,7.0,True,1,18.0,True,,84.384,False,False,27.0,42.9,43.0,996.6,2.8,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,27.0,2.0,HARD,8.0,True,1,17.0,True,,86.182,False,False,27.0,43.2,43.0,996.6,1.9,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,28.0,2.0,HARD,9.0,True,1,17.0,True,,84.258,False,False,26.9,43.2,40.0,996.6,2.0,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,29.0,2.0,HARD,10.0,True,1,17.0,True,,83.884,False,False,27.1,43.0,41.0,996.6,2.2,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,30.0,2.0,HARD,11.0,True,1,17.0,True,,83.732,False,False,27.3,43.0,40.0,996.5,2.9,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,31.0,2.0,HARD,12.0,True,1,17.0,True,,83.732,False,False,27.4,42.7,41.0,996.6,1.9,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,32.0,2.0,HARD,13.0,True,1,17.0,True,,83.682,False,False,27.3,42.7,41.0,996.7,3.0,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,33.0,2.0,HARD,14.0,True,1,17.0,True,,83.505,False,False,27.2,42.0,40.0,996.6,2.4,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,34.0,2.0,HARD,15.0,True,1,16.0,True,,83.647,False,False,27.2,41.7,40.0,996.6,2.3,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,35.0,2.0,HARD,16.0,True,1,16.0,True,,83.501,False,False,27.2,41.2,40.0,996.5,1.6,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,36.0,2.0,HARD,17.0,True,1,16.0,True,,83.619,False,False,27.0,41.2,42.0,996.6,2.9,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,37.0,2.0,HARD,18.0,True,1,16.0,True,,83.34,False,False,26.9,41.2,42.0,996.5,2.5,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,38.0,2.0,HARD,19.0,True,1,16.0,True,,83.793,False,False,27.0,41.4,43.0,996.5,2.2,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,39.0,2.0,HARD,20.0,True,1,16.0,True,,83.403,False,False,27.1,41.4,42.0,996.4,2.1,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,40.0,2.0,HARD,21.0,True,12,16.0,True,,84.648,False,False,27.1,41.3,42.0,996.4,3.9,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,41.0,2.0,HARD,22.0,True,1,16.0,True,,83.26,False,False,27.1,41.0,41.0,996.5,2.6,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,42.0,2.0,HARD,23.0,True,1,16.0,True,,83.277,False,False,27.0,40.8,43.0,996.4,2.7,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,43.0,2.0,HARD,24.0,True,1,16.0,True,,83.048,False,False,27.1,40.4,40.0,996.4,3.7,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,44.0,2.0,HARD,25.0,True,1,16.0,True,,83.091,False,False,27.0,40.5,41.0,996.4,2.3,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,45.0,2.0,HARD,26.0,True,1,16.0,True,,83.037,False,False,27.0,40.6,41.0,996.3,2.5,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,46.0,2.0,HARD,27.0,True,1,16.0,True,,83.236,False,False,27.1,41.1,42.0,996.4,2.4,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,47.0,2.0,HARD,28.0,True,1,16.0,True,,83.031,False,False,27.2,41.1,41.0,996.3,2.2,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,48.0,2.0,HARD,29.0,True,1,16.0,True,,82.8,False,False,27.1,40.8,42.0,996.4,1.3,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,49.0,2.0,HARD,30.0,True,1,16.0,True,,82.946,False,False,27.1,40.9,44.0,996.4,2.1,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,50.0,2.0,HARD,31.0,True,1,14.0,True,,82.83,False,False,27.2,40.8,43.0,996.3,2.9,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,51.0,2.0,HARD,32.0,True,1,14.0,True,,82.997,False,False,27.3,40.7,43.0,996.2,1.9,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,52.0,2.0,HARD,33.0,True,1,13.0,True,,82.712,False,False,27.4,40.3,42.0,996.2,1.5,False,2025,16,Italian Grand Prix
+TSU,Red Bull Racing,53.0,2.0,HARD,34.0,True,1,13.0,True,,83.125,False,False,27.4,40.2,42.0,996.2,1.9,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,1.0,1.0,SOFT,1.0,True,1,15.0,False,,93.554,False,False,26.6,43.7,42.0,996.9,0.6,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,2.0,1.0,SOFT,2.0,True,1,15.0,True,,86.251,False,False,26.7,44.4,42.0,996.8,1.3,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,3.0,1.0,SOFT,3.0,True,1,15.0,True,,84.942,False,False,26.6,44.5,42.0,996.8,1.4,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,4.0,1.0,SOFT,4.0,True,1,15.0,True,,85.404,False,False,26.6,44.5,43.0,996.9,1.4,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,5.0,1.0,SOFT,5.0,True,1,15.0,True,,84.828,False,False,26.6,44.1,41.0,996.8,1.8,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,6.0,1.0,SOFT,6.0,True,1,15.0,True,,84.656,False,False,26.6,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,7.0,1.0,SOFT,7.0,True,1,15.0,True,,84.85,False,False,26.7,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,8.0,1.0,SOFT,8.0,True,1,15.0,True,,84.725,False,False,26.7,44.4,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,9.0,1.0,SOFT,9.0,True,1,18.0,False,,88.824,True,False,26.8,44.3,44.0,996.9,2.8,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,10.0,2.0,HARD,1.0,True,1,19.0,False,,105.148,False,True,26.9,44.3,42.0,996.8,2.4,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,11.0,2.0,HARD,2.0,True,1,19.0,True,,83.879,False,False,27.0,43.9,43.0,996.8,2.5,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,12.0,2.0,HARD,3.0,True,1,19.0,True,,84.214,False,False,27.1,44.2,41.0,996.8,2.1,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,13.0,2.0,HARD,4.0,True,1,19.0,True,,83.95,False,False,27.1,44.6,41.0,996.7,4.0,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,14.0,2.0,HARD,5.0,True,1,19.0,True,,83.849,False,False,27.1,43.9,41.0,996.9,2.9,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,15.0,2.0,HARD,6.0,True,1,19.0,True,,83.949,False,False,27.1,44.0,42.0,996.9,2.6,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,16.0,2.0,HARD,7.0,True,1,19.0,True,,83.753,False,False,27.0,44.0,41.0,996.7,3.1,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,17.0,2.0,HARD,8.0,True,1,19.0,True,,83.821,False,False,27.0,43.8,43.0,996.8,3.0,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,18.0,2.0,HARD,9.0,True,1,19.0,True,,84.044,False,False,27.0,44.1,43.0,996.7,3.8,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,19.0,2.0,HARD,10.0,True,1,18.0,True,,83.877,False,False,27.2,43.9,42.0,996.7,3.0,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,20.0,2.0,HARD,11.0,True,1,17.0,True,,83.764,False,False,27.3,43.4,42.0,996.7,3.9,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,21.0,2.0,HARD,12.0,True,1,16.0,True,,84.735,False,False,27.2,43.4,41.0,996.6,2.1,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,22.0,2.0,HARD,13.0,True,1,17.0,True,,85.2,False,False,27.2,43.3,41.0,996.6,3.2,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,23.0,2.0,HARD,14.0,True,1,17.0,True,,84.165,False,False,27.1,42.5,41.0,996.7,2.6,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,24.0,2.0,HARD,15.0,True,1,16.0,True,,84.185,False,False,27.1,42.2,42.0,996.6,2.3,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,25.0,2.0,HARD,16.0,True,1,17.0,True,,85.332,False,False,27.0,42.3,43.0,996.7,2.1,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,26.0,2.0,HARD,17.0,True,1,17.0,True,,84.202,False,False,27.0,42.9,43.0,996.6,2.8,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,27.0,2.0,HARD,18.0,True,1,18.0,True,,87.448,False,False,27.0,43.2,43.0,996.6,1.9,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,28.0,2.0,HARD,19.0,True,1,18.0,True,,84.5,False,False,26.9,43.2,40.0,996.6,2.0,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,29.0,2.0,HARD,20.0,True,1,18.0,True,,83.939,False,False,27.1,43.0,41.0,996.6,2.2,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,30.0,2.0,HARD,21.0,True,1,18.0,True,,83.69,False,False,27.3,43.0,40.0,996.5,2.9,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,31.0,2.0,HARD,22.0,True,1,18.0,True,,83.652,False,False,27.4,42.7,41.0,996.6,1.9,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,32.0,2.0,HARD,23.0,True,1,18.0,True,,83.657,False,False,27.3,42.7,41.0,996.7,3.0,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,33.0,2.0,HARD,24.0,True,1,18.0,True,,83.656,False,False,27.2,42.0,40.0,996.6,2.4,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,34.0,2.0,HARD,25.0,True,1,17.0,True,,83.574,False,False,27.2,41.7,40.0,996.6,2.3,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,35.0,2.0,HARD,26.0,True,1,17.0,True,,83.415,False,False,27.2,41.2,40.0,996.5,1.6,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,36.0,2.0,HARD,27.0,True,1,17.0,True,,83.615,False,False,27.0,41.2,42.0,996.6,2.9,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,37.0,2.0,HARD,28.0,True,1,17.0,True,,83.347,False,False,26.9,41.2,42.0,996.5,2.5,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,38.0,2.0,HARD,29.0,True,1,17.0,True,,83.802,False,False,27.0,41.4,43.0,996.5,2.2,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,39.0,2.0,HARD,30.0,True,1,17.0,True,,83.386,False,False,27.1,41.4,42.0,996.4,2.1,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,40.0,2.0,HARD,31.0,True,12,17.0,True,,84.504,False,False,27.1,41.3,42.0,996.4,3.9,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,41.0,2.0,HARD,32.0,True,1,17.0,True,,83.487,False,False,27.1,41.0,41.0,996.5,2.6,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,42.0,2.0,HARD,33.0,True,1,17.0,True,,83.334,False,False,27.0,40.8,43.0,996.4,2.7,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,43.0,2.0,HARD,34.0,True,1,17.0,True,,82.985,False,False,27.1,40.4,40.0,996.4,3.7,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,44.0,2.0,HARD,35.0,True,1,17.0,True,,83.09,False,False,27.0,40.5,41.0,996.4,2.3,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,45.0,2.0,HARD,36.0,True,1,17.0,True,,83.08,False,False,27.0,40.6,41.0,996.3,2.5,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,46.0,2.0,HARD,37.0,True,1,17.0,True,,83.189,False,False,27.1,41.1,42.0,996.4,2.4,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,47.0,2.0,HARD,38.0,True,1,17.0,True,,83.003,False,False,27.2,41.1,41.0,996.3,2.2,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,48.0,2.0,HARD,39.0,True,1,17.0,True,,82.798,False,False,27.1,40.8,42.0,996.4,1.3,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,49.0,2.0,HARD,40.0,True,1,17.0,True,,82.777,False,False,27.1,40.9,44.0,996.4,2.1,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,50.0,2.0,HARD,41.0,True,1,15.0,True,,83.051,False,False,27.2,40.8,43.0,996.3,2.9,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,51.0,2.0,HARD,42.0,True,1,15.0,True,,83.059,False,False,27.3,40.7,43.0,996.2,1.9,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,52.0,2.0,HARD,43.0,True,1,14.0,True,,82.914,False,False,27.4,40.3,42.0,996.2,1.5,False,2025,16,Italian Grand Prix
+LAW,Racing Bulls,53.0,2.0,HARD,44.0,True,1,14.0,True,,83.623,False,False,27.4,40.2,42.0,996.2,1.9,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,1.0,1.0,HARD,1.0,True,1,14.0,False,,93.184,False,False,26.6,43.7,42.0,996.9,0.6,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,2.0,1.0,HARD,2.0,True,1,14.0,True,,85.897,False,False,26.7,44.4,42.0,996.8,1.3,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,3.0,1.0,HARD,3.0,True,1,14.0,True,,85.155,False,False,26.6,44.5,42.0,996.8,1.4,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,4.0,1.0,HARD,4.0,True,1,14.0,True,,85.435,False,False,26.6,44.5,43.0,996.9,1.4,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,5.0,1.0,HARD,5.0,True,1,14.0,True,,84.685,False,False,26.6,44.1,41.0,996.8,1.8,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,6.0,1.0,HARD,6.0,True,1,14.0,True,,84.65,False,False,26.6,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,7.0,1.0,HARD,7.0,True,1,14.0,True,,84.85,False,False,26.7,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,8.0,1.0,HARD,8.0,True,1,14.0,True,,84.608,False,False,26.7,44.4,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,9.0,1.0,HARD,9.0,True,1,14.0,True,,84.657,False,False,26.8,44.4,42.0,996.9,3.0,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,10.0,1.0,HARD,10.0,True,1,14.0,True,,84.466,False,False,26.9,44.3,42.0,996.8,2.4,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,11.0,1.0,HARD,11.0,True,1,14.0,True,,84.489,False,False,27.0,44.3,43.0,996.8,1.6,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,12.0,1.0,HARD,12.0,True,1,14.0,True,,84.509,False,False,27.1,44.2,41.0,996.8,2.1,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,13.0,1.0,HARD,13.0,True,1,14.0,True,,84.474,False,False,27.2,44.7,41.0,996.8,3.1,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,14.0,1.0,HARD,14.0,True,1,14.0,True,,84.203,False,False,27.1,43.9,41.0,996.9,2.9,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,15.0,1.0,HARD,15.0,True,1,14.0,True,,84.494,False,False,27.1,44.0,42.0,996.9,2.6,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,16.0,1.0,HARD,16.0,True,1,14.0,True,,84.481,False,False,27.0,44.2,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,17.0,1.0,HARD,17.0,True,1,14.0,True,,84.394,False,False,27.0,43.8,43.0,996.8,3.0,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,18.0,1.0,HARD,18.0,True,1,13.0,True,,84.639,False,False,27.0,44.1,42.0,996.7,3.6,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,19.0,1.0,HARD,19.0,True,1,12.0,True,,84.425,False,False,27.2,43.9,42.0,996.7,3.0,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,20.0,1.0,HARD,20.0,True,1,12.0,True,,84.21,False,False,27.3,43.4,42.0,996.7,3.9,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,21.0,1.0,HARD,21.0,True,1,10.0,True,,84.006,False,False,27.2,43.4,41.0,996.6,3.7,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,22.0,1.0,HARD,22.0,True,1,10.0,True,,83.713,False,False,27.2,43.3,41.0,996.6,3.2,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,23.0,1.0,HARD,23.0,True,1,10.0,True,,83.79,False,False,27.2,43.3,44.0,996.6,2.3,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,24.0,1.0,HARD,24.0,True,1,10.0,True,,83.998,False,False,27.1,42.2,42.0,996.6,2.3,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,25.0,1.0,HARD,25.0,True,1,10.0,True,,84.249,False,False,27.0,42.3,43.0,996.7,2.1,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,26.0,1.0,HARD,26.0,True,1,10.0,True,,83.974,False,False,27.0,42.8,43.0,996.6,3.1,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,27.0,1.0,HARD,27.0,True,1,10.0,True,,83.945,False,False,27.0,43.2,43.0,996.6,1.9,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,28.0,1.0,HARD,28.0,True,1,9.0,True,,83.74,False,False,26.9,43.2,40.0,996.6,2.6,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,29.0,1.0,HARD,29.0,True,1,8.0,True,,83.649,False,False,27.1,43.0,41.0,996.6,2.2,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,30.0,1.0,HARD,30.0,True,1,7.0,True,,83.632,False,False,27.3,43.0,40.0,996.5,2.9,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,31.0,1.0,HARD,31.0,True,1,7.0,True,,83.849,False,False,27.4,42.7,40.0,996.5,2.5,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,32.0,1.0,HARD,32.0,True,1,7.0,True,,83.916,False,False,27.3,42.7,41.0,996.7,3.0,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,33.0,1.0,HARD,33.0,True,1,7.0,True,,83.711,False,False,27.2,42.6,41.0,996.6,1.8,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,34.0,1.0,HARD,34.0,True,1,7.0,True,,83.592,False,False,27.2,41.7,40.0,996.6,2.3,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,35.0,1.0,HARD,35.0,True,1,7.0,True,,83.408,False,False,27.2,41.2,40.0,996.5,1.6,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,36.0,1.0,HARD,36.0,True,1,8.0,True,,83.703,False,False,27.0,41.2,41.0,996.5,2.2,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,37.0,1.0,HARD,37.0,True,1,8.0,True,,83.457,False,False,26.9,41.2,42.0,996.5,2.5,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,38.0,1.0,HARD,38.0,True,1,8.0,True,,83.384,False,False,26.9,41.2,42.0,996.4,3.0,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,39.0,1.0,HARD,39.0,True,1,7.0,True,,83.377,False,False,27.1,41.4,42.0,996.4,2.1,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,40.0,1.0,HARD,40.0,True,12,7.0,True,,83.346,False,False,27.1,41.3,42.0,996.4,3.9,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,41.0,1.0,HARD,41.0,True,1,7.0,True,,83.491,False,False,27.2,41.3,42.0,996.4,3.1,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,42.0,1.0,HARD,42.0,True,1,7.0,True,,83.541,False,False,27.0,40.8,43.0,996.4,2.7,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,43.0,1.0,HARD,43.0,True,1,7.0,True,,83.187,False,False,27.1,40.4,41.0,996.4,3.5,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,44.0,1.0,HARD,44.0,True,1,7.0,True,,83.124,False,False,27.1,40.4,40.0,996.4,3.7,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,45.0,1.0,HARD,45.0,True,1,7.0,True,,83.136,False,False,27.0,40.6,41.0,996.3,2.5,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,46.0,1.0,HARD,46.0,True,1,7.0,True,,82.997,False,False,27.0,40.6,40.0,996.4,2.2,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,47.0,1.0,HARD,47.0,True,1,7.0,True,,83.121,False,False,27.2,41.1,41.0,996.3,2.2,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,48.0,1.0,HARD,48.0,True,1,7.0,True,,82.892,False,False,27.1,40.8,42.0,996.4,1.3,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,49.0,1.0,HARD,49.0,True,1,7.0,True,,83.064,False,False,27.1,40.8,43.0,996.3,1.2,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,50.0,1.0,HARD,50.0,True,1,7.0,True,,83.151,False,False,27.2,40.8,43.0,996.3,2.9,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,51.0,1.0,HARD,51.0,True,1,9.0,False,,87.687,True,False,27.2,40.7,42.0,996.3,2.7,False,2025,16,Italian Grand Prix
+OCO,Haas F1 Team,52.0,2.0,SOFT,1.0,True,1,15.0,False,,110.725,False,True,27.4,40.3,42.0,996.2,1.5,False,2025,16,Italian Grand Prix
+GAS,Alpine,1.0,1.0,HARD,1.0,True,1,19.0,False,,95.676,False,True,26.6,43.7,42.0,996.9,0.6,False,2025,16,Italian Grand Prix
+GAS,Alpine,2.0,1.0,HARD,2.0,True,1,19.0,True,,86.563,False,False,26.7,44.4,42.0,996.8,1.3,False,2025,16,Italian Grand Prix
+GAS,Alpine,3.0,1.0,HARD,3.0,True,1,19.0,True,,85.506,False,False,26.6,44.5,42.0,996.8,1.4,False,2025,16,Italian Grand Prix
+GAS,Alpine,4.0,1.0,HARD,4.0,True,1,19.0,True,,85.32,False,False,26.6,44.5,43.0,996.9,1.4,False,2025,16,Italian Grand Prix
+GAS,Alpine,5.0,1.0,HARD,5.0,True,1,19.0,True,,85.991,False,False,26.6,44.1,41.0,996.8,1.8,False,2025,16,Italian Grand Prix
+GAS,Alpine,6.0,1.0,HARD,6.0,True,1,19.0,True,,84.987,False,False,26.6,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+GAS,Alpine,7.0,1.0,HARD,7.0,True,1,19.0,True,,84.772,False,False,26.7,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+GAS,Alpine,8.0,1.0,HARD,8.0,True,1,19.0,True,,85.158,False,False,26.7,44.4,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+GAS,Alpine,9.0,1.0,HARD,9.0,True,1,19.0,True,,84.868,False,False,26.8,44.3,44.0,996.9,2.8,False,2025,16,Italian Grand Prix
+GAS,Alpine,10.0,1.0,HARD,10.0,True,1,18.0,True,,84.56,False,False,26.9,44.3,42.0,996.8,2.4,False,2025,16,Italian Grand Prix
+GAS,Alpine,11.0,1.0,HARD,11.0,True,1,18.0,True,,84.667,False,False,27.0,44.3,43.0,996.8,1.6,False,2025,16,Italian Grand Prix
+GAS,Alpine,12.0,1.0,HARD,12.0,True,1,18.0,True,,84.863,False,False,27.1,44.2,41.0,996.8,2.1,False,2025,16,Italian Grand Prix
+GAS,Alpine,13.0,1.0,HARD,13.0,True,1,18.0,True,,84.784,False,False,27.2,44.7,41.0,996.8,3.1,False,2025,16,Italian Grand Prix
+GAS,Alpine,14.0,1.0,HARD,14.0,True,1,18.0,True,,85.114,False,False,27.1,43.9,41.0,996.9,2.9,False,2025,16,Italian Grand Prix
+GAS,Alpine,15.0,1.0,HARD,15.0,True,1,18.0,True,,85.448,False,False,27.1,44.0,42.0,996.9,2.6,False,2025,16,Italian Grand Prix
+GAS,Alpine,16.0,1.0,HARD,16.0,True,1,18.0,True,,84.524,False,False,27.0,44.2,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+GAS,Alpine,17.0,1.0,HARD,17.0,True,1,18.0,True,,84.373,False,False,27.0,43.8,43.0,996.8,3.0,False,2025,16,Italian Grand Prix
+GAS,Alpine,18.0,1.0,HARD,18.0,True,1,18.0,True,,84.841,False,False,27.0,44.1,42.0,996.7,3.6,False,2025,16,Italian Grand Prix
+GAS,Alpine,19.0,1.0,HARD,19.0,True,1,17.0,True,,84.294,False,False,27.2,43.9,42.0,996.7,3.0,False,2025,16,Italian Grand Prix
+GAS,Alpine,20.0,1.0,HARD,20.0,True,1,16.0,True,,84.249,False,False,27.3,43.4,42.0,996.7,3.9,False,2025,16,Italian Grand Prix
+GAS,Alpine,21.0,1.0,HARD,21.0,True,1,14.0,True,,84.125,False,False,27.2,43.4,41.0,996.6,2.1,False,2025,16,Italian Grand Prix
+GAS,Alpine,22.0,1.0,HARD,22.0,True,1,14.0,True,,84.103,False,False,27.2,43.3,41.0,996.6,3.2,False,2025,16,Italian Grand Prix
+GAS,Alpine,23.0,1.0,HARD,23.0,True,1,14.0,True,,84.419,False,False,27.2,43.3,44.0,996.6,2.3,False,2025,16,Italian Grand Prix
+GAS,Alpine,24.0,1.0,HARD,24.0,True,1,14.0,True,,84.292,False,False,27.1,42.2,42.0,996.6,2.3,False,2025,16,Italian Grand Prix
+GAS,Alpine,25.0,1.0,HARD,25.0,True,1,14.0,True,,84.106,False,False,27.0,42.3,43.0,996.7,2.1,False,2025,16,Italian Grand Prix
+GAS,Alpine,26.0,1.0,HARD,26.0,True,1,14.0,True,,84.113,False,False,27.0,42.9,43.0,996.6,2.8,False,2025,16,Italian Grand Prix
+GAS,Alpine,27.0,1.0,HARD,27.0,True,1,14.0,True,,83.997,False,False,27.0,43.2,43.0,996.6,1.9,False,2025,16,Italian Grand Prix
+GAS,Alpine,28.0,1.0,HARD,28.0,True,1,14.0,True,,84.133,False,False,26.9,43.2,40.0,996.6,2.6,False,2025,16,Italian Grand Prix
+GAS,Alpine,29.0,1.0,HARD,29.0,True,1,13.0,True,,83.927,False,False,27.1,43.0,41.0,996.6,2.2,False,2025,16,Italian Grand Prix
+GAS,Alpine,30.0,1.0,HARD,30.0,True,1,12.0,True,,83.751,False,False,27.3,43.0,40.0,996.5,2.9,False,2025,16,Italian Grand Prix
+GAS,Alpine,31.0,1.0,HARD,31.0,True,1,11.0,True,,83.893,False,False,27.4,42.7,41.0,996.6,1.9,False,2025,16,Italian Grand Prix
+GAS,Alpine,32.0,1.0,HARD,32.0,True,1,11.0,True,,83.761,False,False,27.3,42.7,41.0,996.7,3.0,False,2025,16,Italian Grand Prix
+GAS,Alpine,33.0,1.0,HARD,33.0,True,1,10.0,True,,84.437,False,False,27.2,42.6,41.0,996.6,1.8,False,2025,16,Italian Grand Prix
+GAS,Alpine,34.0,1.0,HARD,34.0,True,1,10.0,True,,83.672,False,False,27.2,41.7,40.0,996.6,2.3,False,2025,16,Italian Grand Prix
+GAS,Alpine,35.0,1.0,HARD,35.0,True,1,10.0,True,,83.32,False,False,27.2,41.2,40.0,996.5,1.6,False,2025,16,Italian Grand Prix
+GAS,Alpine,36.0,1.0,HARD,36.0,True,1,10.0,True,,83.193,False,False,27.0,41.2,42.0,996.6,2.9,False,2025,16,Italian Grand Prix
+GAS,Alpine,37.0,1.0,HARD,37.0,True,1,10.0,True,,83.394,False,False,26.9,41.2,42.0,996.5,2.5,False,2025,16,Italian Grand Prix
+GAS,Alpine,38.0,1.0,HARD,38.0,True,1,10.0,True,,83.166,False,False,26.9,41.2,42.0,996.4,3.0,False,2025,16,Italian Grand Prix
+GAS,Alpine,39.0,1.0,HARD,39.0,True,1,11.0,True,,85.273,False,False,27.1,41.4,42.0,996.4,2.1,False,2025,16,Italian Grand Prix
+GAS,Alpine,40.0,1.0,HARD,40.0,True,12,11.0,True,,83.782,False,False,27.1,41.3,42.0,996.4,3.9,False,2025,16,Italian Grand Prix
+GAS,Alpine,41.0,1.0,HARD,41.0,True,1,12.0,True,,83.877,False,False,27.1,41.0,41.0,996.5,2.6,False,2025,16,Italian Grand Prix
+GAS,Alpine,42.0,1.0,HARD,42.0,True,1,12.0,True,,83.447,False,False,27.0,40.8,43.0,996.4,2.7,False,2025,16,Italian Grand Prix
+GAS,Alpine,43.0,1.0,HARD,43.0,True,1,12.0,True,,83.363,False,False,27.1,40.4,41.0,996.4,3.5,False,2025,16,Italian Grand Prix
+GAS,Alpine,44.0,1.0,HARD,44.0,True,1,12.0,True,,83.185,False,False,27.0,40.5,41.0,996.4,2.3,False,2025,16,Italian Grand Prix
+GAS,Alpine,45.0,1.0,HARD,45.0,True,1,12.0,True,,82.9,False,False,27.0,40.6,41.0,996.3,2.5,False,2025,16,Italian Grand Prix
+GAS,Alpine,46.0,1.0,HARD,46.0,True,1,12.0,True,,82.797,False,False,27.0,40.6,40.0,996.4,2.2,False,2025,16,Italian Grand Prix
+GAS,Alpine,47.0,1.0,HARD,47.0,True,1,12.0,True,,82.951,False,False,27.2,41.1,41.0,996.3,2.2,False,2025,16,Italian Grand Prix
+GAS,Alpine,48.0,1.0,HARD,48.0,True,1,12.0,True,,82.81,False,False,27.1,40.8,42.0,996.4,1.3,False,2025,16,Italian Grand Prix
+GAS,Alpine,49.0,1.0,HARD,49.0,True,1,14.0,False,,87.335,True,False,27.1,40.9,44.0,996.4,2.1,False,2025,16,Italian Grand Prix
+GAS,Alpine,50.0,2.0,SOFT,1.0,True,1,17.0,False,,103.573,False,True,27.2,40.8,43.0,996.3,2.9,False,2025,16,Italian Grand Prix
+GAS,Alpine,51.0,2.0,SOFT,2.0,True,1,16.0,True,,82.324,False,False,27.3,40.7,43.0,996.2,1.9,False,2025,16,Italian Grand Prix
+GAS,Alpine,52.0,2.0,SOFT,3.0,True,1,16.0,True,,82.185,False,False,27.4,40.3,42.0,996.2,1.5,False,2025,16,Italian Grand Prix
+COL,Alpine,1.0,1.0,MEDIUM,1.0,True,1,17.0,False,,94.322,False,False,26.6,43.7,42.0,996.9,0.6,False,2025,16,Italian Grand Prix
+COL,Alpine,2.0,1.0,MEDIUM,2.0,True,1,17.0,True,,86.775,False,False,26.7,44.4,42.0,996.8,1.3,False,2025,16,Italian Grand Prix
+COL,Alpine,3.0,1.0,MEDIUM,3.0,True,1,17.0,True,,85.346,False,False,26.6,44.5,42.0,996.8,1.4,False,2025,16,Italian Grand Prix
+COL,Alpine,4.0,1.0,MEDIUM,4.0,True,1,17.0,True,,85.04,False,False,26.6,44.5,43.0,996.9,1.4,False,2025,16,Italian Grand Prix
+COL,Alpine,5.0,1.0,MEDIUM,5.0,True,1,17.0,True,,84.945,False,False,26.6,44.1,41.0,996.8,1.8,False,2025,16,Italian Grand Prix
+COL,Alpine,6.0,1.0,MEDIUM,6.0,True,1,17.0,True,,84.944,False,False,26.6,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+COL,Alpine,7.0,1.0,MEDIUM,7.0,True,1,17.0,True,,84.886,False,False,26.7,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+COL,Alpine,8.0,1.0,MEDIUM,8.0,True,1,17.0,True,,85.104,False,False,26.7,44.4,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+COL,Alpine,9.0,1.0,MEDIUM,9.0,True,1,16.0,True,,84.816,False,False,26.8,44.3,44.0,996.9,2.8,False,2025,16,Italian Grand Prix
+COL,Alpine,10.0,1.0,MEDIUM,10.0,True,1,16.0,True,,84.728,False,False,26.9,44.3,42.0,996.8,2.4,False,2025,16,Italian Grand Prix
+COL,Alpine,11.0,1.0,MEDIUM,11.0,True,1,16.0,True,,84.768,False,False,27.0,44.3,43.0,996.8,1.6,False,2025,16,Italian Grand Prix
+COL,Alpine,12.0,1.0,MEDIUM,12.0,True,1,16.0,True,,84.706,False,False,27.1,44.2,41.0,996.8,2.1,False,2025,16,Italian Grand Prix
+COL,Alpine,13.0,1.0,MEDIUM,13.0,True,1,17.0,True,,85.813,False,False,27.2,44.7,41.0,996.8,3.1,False,2025,16,Italian Grand Prix
+COL,Alpine,14.0,1.0,MEDIUM,14.0,True,1,17.0,True,,84.952,False,False,27.1,43.9,41.0,996.9,2.9,False,2025,16,Italian Grand Prix
+COL,Alpine,15.0,1.0,MEDIUM,15.0,True,1,17.0,True,,84.773,False,False,27.1,44.0,42.0,996.9,2.6,False,2025,16,Italian Grand Prix
+COL,Alpine,16.0,1.0,MEDIUM,16.0,True,1,17.0,True,,85.019,False,False,27.0,44.2,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+COL,Alpine,17.0,1.0,MEDIUM,17.0,True,1,17.0,True,,84.434,False,False,27.0,43.8,43.0,996.8,3.0,False,2025,16,Italian Grand Prix
+COL,Alpine,18.0,1.0,MEDIUM,18.0,True,1,17.0,True,,84.414,False,False,27.0,44.1,42.0,996.7,3.6,False,2025,16,Italian Grand Prix
+COL,Alpine,19.0,1.0,MEDIUM,19.0,True,1,16.0,True,,84.427,False,False,27.2,43.9,42.0,996.7,3.0,False,2025,16,Italian Grand Prix
+COL,Alpine,20.0,1.0,MEDIUM,20.0,True,1,15.0,True,,84.292,False,False,27.3,43.4,42.0,996.7,3.9,False,2025,16,Italian Grand Prix
+COL,Alpine,21.0,1.0,MEDIUM,21.0,True,1,13.0,True,,84.399,False,False,27.2,43.4,41.0,996.6,3.7,False,2025,16,Italian Grand Prix
+COL,Alpine,22.0,1.0,MEDIUM,22.0,True,1,13.0,True,,84.111,False,False,27.2,43.3,41.0,996.6,3.2,False,2025,16,Italian Grand Prix
+COL,Alpine,23.0,1.0,MEDIUM,23.0,True,1,13.0,True,,84.458,False,False,27.2,43.3,44.0,996.6,2.3,False,2025,16,Italian Grand Prix
+COL,Alpine,24.0,1.0,MEDIUM,24.0,True,1,13.0,True,,84.334,False,False,27.1,42.2,42.0,996.6,2.3,False,2025,16,Italian Grand Prix
+COL,Alpine,25.0,1.0,MEDIUM,25.0,True,1,13.0,True,,84.168,False,False,27.0,42.3,43.0,996.7,2.1,False,2025,16,Italian Grand Prix
+COL,Alpine,26.0,1.0,MEDIUM,26.0,True,1,13.0,True,,84.215,False,False,27.0,42.9,43.0,996.6,2.8,False,2025,16,Italian Grand Prix
+COL,Alpine,27.0,1.0,MEDIUM,27.0,True,1,13.0,True,,83.949,False,False,27.0,43.2,43.0,996.6,1.9,False,2025,16,Italian Grand Prix
+COL,Alpine,28.0,1.0,MEDIUM,28.0,True,1,13.0,True,,84.844,False,False,26.9,43.2,40.0,996.6,2.6,False,2025,16,Italian Grand Prix
+COL,Alpine,29.0,1.0,MEDIUM,29.0,True,1,12.0,True,,83.793,False,False,27.1,43.0,41.0,996.6,2.2,False,2025,16,Italian Grand Prix
+COL,Alpine,30.0,1.0,MEDIUM,30.0,True,1,13.0,True,,85.753,False,False,27.3,43.0,40.0,996.5,2.9,False,2025,16,Italian Grand Prix
+COL,Alpine,31.0,1.0,MEDIUM,31.0,True,1,12.0,True,,84.216,False,False,27.4,42.7,41.0,996.6,1.9,False,2025,16,Italian Grand Prix
+COL,Alpine,32.0,1.0,MEDIUM,32.0,True,1,12.0,True,,84.319,False,False,27.3,42.7,41.0,996.7,3.0,False,2025,16,Italian Grand Prix
+COL,Alpine,33.0,1.0,MEDIUM,33.0,True,1,12.0,False,,88.479,True,False,27.2,42.6,41.0,996.6,1.8,False,2025,16,Italian Grand Prix
+COL,Alpine,34.0,2.0,HARD,1.0,True,1,18.0,False,,104.819,False,True,27.2,41.7,40.0,996.6,2.3,False,2025,16,Italian Grand Prix
+COL,Alpine,35.0,2.0,HARD,2.0,True,1,18.0,True,,83.089,False,False,27.0,41.2,41.0,996.5,2.2,False,2025,16,Italian Grand Prix
+COL,Alpine,36.0,2.0,HARD,3.0,True,1,18.0,True,,82.919,False,False,27.0,41.2,42.0,996.6,2.9,False,2025,16,Italian Grand Prix
+COL,Alpine,37.0,2.0,HARD,4.0,True,1,18.0,True,,83.058,False,False,26.9,41.2,42.0,996.5,2.5,False,2025,16,Italian Grand Prix
+COL,Alpine,38.0,2.0,HARD,5.0,True,1,18.0,True,,82.894,False,False,27.0,41.4,43.0,996.5,2.2,False,2025,16,Italian Grand Prix
+COL,Alpine,39.0,2.0,HARD,6.0,True,1,18.0,True,,85.047,False,False,27.1,41.4,42.0,996.4,2.1,False,2025,16,Italian Grand Prix
+COL,Alpine,40.0,2.0,HARD,7.0,True,12,18.0,True,,83.171,False,False,27.2,41.3,42.0,996.4,3.1,False,2025,16,Italian Grand Prix
+COL,Alpine,41.0,2.0,HARD,8.0,True,1,18.0,True,,83.2,False,False,27.1,41.0,41.0,996.5,2.6,False,2025,16,Italian Grand Prix
+COL,Alpine,42.0,2.0,HARD,9.0,True,1,18.0,True,,83.07,False,False,27.0,40.8,43.0,996.4,2.7,False,2025,16,Italian Grand Prix
+COL,Alpine,43.0,2.0,HARD,10.0,True,1,18.0,True,,82.622,False,False,27.1,40.4,40.0,996.4,3.7,False,2025,16,Italian Grand Prix
+COL,Alpine,44.0,2.0,HARD,11.0,True,1,18.0,True,,82.64,False,False,27.0,40.5,41.0,996.4,2.3,False,2025,16,Italian Grand Prix
+COL,Alpine,45.0,2.0,HARD,12.0,True,1,18.0,True,,82.573,False,False,27.0,40.6,41.0,996.3,2.5,False,2025,16,Italian Grand Prix
+COL,Alpine,46.0,2.0,HARD,13.0,True,1,18.0,True,,82.818,False,False,27.1,41.1,42.0,996.4,2.4,False,2025,16,Italian Grand Prix
+COL,Alpine,47.0,2.0,HARD,14.0,True,1,18.0,True,,82.833,False,False,27.2,41.1,41.0,996.3,2.2,False,2025,16,Italian Grand Prix
+COL,Alpine,48.0,2.0,HARD,15.0,True,1,18.0,True,,82.239,False,False,27.1,40.8,43.0,996.3,1.2,False,2025,16,Italian Grand Prix
+COL,Alpine,49.0,2.0,HARD,16.0,True,1,18.0,True,,83.22,False,False,27.1,40.9,44.0,996.4,2.1,False,2025,16,Italian Grand Prix
+COL,Alpine,50.0,2.0,HARD,17.0,True,1,16.0,True,,85.035,False,False,27.2,40.8,43.0,996.3,2.9,False,2025,16,Italian Grand Prix
+COL,Alpine,51.0,2.0,HARD,18.0,True,1,17.0,True,,84.26,False,False,27.3,40.7,43.0,996.2,1.9,False,2025,16,Italian Grand Prix
+COL,Alpine,52.0,2.0,HARD,19.0,True,1,17.0,True,,82.724,False,False,27.4,40.3,42.0,996.2,1.5,False,2025,16,Italian Grand Prix
+STR,Aston Martin,1.0,1.0,HARD,2.0,False,1,16.0,False,,93.936,False,False,26.6,43.7,42.0,996.9,0.6,False,2025,16,Italian Grand Prix
+STR,Aston Martin,2.0,1.0,HARD,3.0,False,1,16.0,True,,86.506,False,False,26.7,44.4,42.0,996.8,1.3,False,2025,16,Italian Grand Prix
+STR,Aston Martin,3.0,1.0,HARD,4.0,False,1,16.0,True,,85.064,False,False,26.6,44.5,42.0,996.8,1.4,False,2025,16,Italian Grand Prix
+STR,Aston Martin,4.0,1.0,HARD,5.0,False,1,16.0,True,,85.209,False,False,26.6,44.5,43.0,996.9,1.4,False,2025,16,Italian Grand Prix
+STR,Aston Martin,5.0,1.0,HARD,6.0,False,1,16.0,True,,84.915,False,False,26.6,44.1,41.0,996.8,1.8,False,2025,16,Italian Grand Prix
+STR,Aston Martin,6.0,1.0,HARD,7.0,False,1,16.0,True,,84.813,False,False,26.6,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+STR,Aston Martin,7.0,1.0,HARD,8.0,False,1,16.0,True,,84.678,False,False,26.7,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+STR,Aston Martin,8.0,1.0,HARD,9.0,False,1,16.0,True,,84.835,False,False,26.7,44.4,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+STR,Aston Martin,9.0,1.0,HARD,10.0,False,1,15.0,True,,84.541,False,False,26.8,44.3,44.0,996.9,2.8,False,2025,16,Italian Grand Prix
+STR,Aston Martin,10.0,1.0,HARD,11.0,False,1,15.0,True,,84.209,False,False,26.9,44.3,42.0,996.8,2.4,False,2025,16,Italian Grand Prix
+STR,Aston Martin,11.0,1.0,HARD,12.0,False,1,15.0,True,,84.362,False,False,27.0,44.3,43.0,996.8,1.6,False,2025,16,Italian Grand Prix
+STR,Aston Martin,12.0,1.0,HARD,13.0,False,1,15.0,True,,84.528,False,False,27.1,44.2,41.0,996.8,2.1,False,2025,16,Italian Grand Prix
+STR,Aston Martin,13.0,1.0,HARD,14.0,False,1,15.0,True,,84.253,False,False,27.2,44.7,41.0,996.8,3.1,False,2025,16,Italian Grand Prix
+STR,Aston Martin,14.0,1.0,HARD,15.0,False,1,15.0,True,,84.301,False,False,27.1,43.9,41.0,996.9,2.9,False,2025,16,Italian Grand Prix
+STR,Aston Martin,15.0,1.0,HARD,16.0,False,1,15.0,True,,84.405,False,False,27.1,44.0,42.0,996.9,2.6,False,2025,16,Italian Grand Prix
+STR,Aston Martin,16.0,1.0,HARD,17.0,False,1,15.0,True,,84.429,False,False,27.0,44.2,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+STR,Aston Martin,17.0,1.0,HARD,18.0,False,1,15.0,True,,84.365,False,False,27.0,43.8,43.0,996.8,3.0,False,2025,16,Italian Grand Prix
+STR,Aston Martin,18.0,1.0,HARD,19.0,False,1,14.0,True,,84.522,False,False,27.0,44.1,42.0,996.7,3.6,False,2025,16,Italian Grand Prix
+STR,Aston Martin,19.0,1.0,HARD,20.0,False,1,13.0,True,,84.615,False,False,27.2,43.9,42.0,996.7,3.0,False,2025,16,Italian Grand Prix
+STR,Aston Martin,20.0,1.0,HARD,21.0,False,1,13.0,True,,84.197,False,False,27.3,43.4,42.0,996.7,3.9,False,2025,16,Italian Grand Prix
+STR,Aston Martin,21.0,1.0,HARD,22.0,False,1,11.0,True,,84.116,False,False,27.2,43.4,41.0,996.6,3.7,False,2025,16,Italian Grand Prix
+STR,Aston Martin,22.0,1.0,HARD,23.0,False,1,11.0,True,,83.927,False,False,27.2,43.3,41.0,996.6,3.2,False,2025,16,Italian Grand Prix
+STR,Aston Martin,23.0,1.0,HARD,24.0,False,1,11.0,True,,83.991,False,False,27.2,43.3,44.0,996.6,2.3,False,2025,16,Italian Grand Prix
+STR,Aston Martin,24.0,1.0,HARD,25.0,False,1,11.0,True,,83.878,False,False,27.1,42.2,42.0,996.6,2.3,False,2025,16,Italian Grand Prix
+STR,Aston Martin,25.0,1.0,HARD,26.0,False,1,11.0,True,,83.871,False,False,27.0,42.3,43.0,996.7,2.1,False,2025,16,Italian Grand Prix
+STR,Aston Martin,26.0,1.0,HARD,27.0,False,1,11.0,True,,84.187,False,False,27.0,42.8,43.0,996.6,3.1,False,2025,16,Italian Grand Prix
+STR,Aston Martin,27.0,1.0,HARD,28.0,False,1,11.0,True,,83.768,False,False,27.0,43.2,43.0,996.6,1.9,False,2025,16,Italian Grand Prix
+STR,Aston Martin,28.0,1.0,HARD,29.0,False,1,10.0,True,,83.861,False,False,26.9,43.2,40.0,996.6,2.6,False,2025,16,Italian Grand Prix
+STR,Aston Martin,29.0,1.0,HARD,30.0,False,1,9.0,True,,83.673,False,False,27.1,43.0,41.0,996.6,2.2,False,2025,16,Italian Grand Prix
+STR,Aston Martin,30.0,1.0,HARD,31.0,False,1,8.0,True,,83.585,False,False,27.3,43.0,40.0,996.5,2.9,False,2025,16,Italian Grand Prix
+STR,Aston Martin,31.0,1.0,HARD,32.0,False,1,8.0,True,,83.571,False,False,27.4,42.7,40.0,996.5,2.5,False,2025,16,Italian Grand Prix
+STR,Aston Martin,32.0,1.0,HARD,33.0,False,1,8.0,True,,84.081,False,False,27.3,42.7,41.0,996.7,3.0,False,2025,16,Italian Grand Prix
+STR,Aston Martin,33.0,1.0,HARD,34.0,False,1,8.0,True,,83.719,False,False,27.2,42.6,41.0,996.6,1.8,False,2025,16,Italian Grand Prix
+STR,Aston Martin,34.0,1.0,HARD,35.0,False,1,8.0,True,,83.459,False,False,27.2,41.7,40.0,996.6,2.3,False,2025,16,Italian Grand Prix
+STR,Aston Martin,35.0,1.0,HARD,36.0,False,1,9.0,True,,84.333,False,False,27.2,41.2,40.0,996.5,1.6,False,2025,16,Italian Grand Prix
+STR,Aston Martin,36.0,1.0,HARD,37.0,False,1,9.0,True,,83.589,False,False,27.0,41.2,41.0,996.5,2.2,False,2025,16,Italian Grand Prix
+STR,Aston Martin,37.0,1.0,HARD,38.0,False,1,9.0,True,,83.569,False,False,26.9,41.2,42.0,996.5,2.5,False,2025,16,Italian Grand Prix
+STR,Aston Martin,38.0,1.0,HARD,39.0,False,1,9.0,True,,83.224,False,False,26.9,41.2,42.0,996.4,3.0,False,2025,16,Italian Grand Prix
+STR,Aston Martin,39.0,1.0,HARD,40.0,False,1,8.0,True,,83.348,False,False,27.1,41.4,42.0,996.4,2.1,False,2025,16,Italian Grand Prix
+STR,Aston Martin,40.0,1.0,HARD,41.0,False,12,8.0,True,,83.183,False,False,27.1,41.3,42.0,996.4,3.9,False,2025,16,Italian Grand Prix
+STR,Aston Martin,41.0,1.0,HARD,42.0,False,1,9.0,True,,83.926,False,False,27.2,41.3,42.0,996.4,3.1,False,2025,16,Italian Grand Prix
+STR,Aston Martin,42.0,1.0,HARD,43.0,False,1,8.0,True,,83.424,False,False,27.0,40.8,43.0,996.4,2.7,False,2025,16,Italian Grand Prix
+STR,Aston Martin,43.0,1.0,HARD,44.0,False,1,8.0,True,,83.417,False,False,27.1,40.4,41.0,996.4,3.5,False,2025,16,Italian Grand Prix
+STR,Aston Martin,44.0,1.0,HARD,45.0,False,1,8.0,True,,83.314,False,False,27.1,40.4,40.0,996.4,3.7,False,2025,16,Italian Grand Prix
+STR,Aston Martin,45.0,1.0,HARD,46.0,False,1,8.0,True,,83.11,False,False,27.0,40.6,41.0,996.3,2.5,False,2025,16,Italian Grand Prix
+STR,Aston Martin,46.0,1.0,HARD,47.0,False,1,8.0,True,,83.166,False,False,27.0,40.6,40.0,996.4,2.2,False,2025,16,Italian Grand Prix
+STR,Aston Martin,47.0,1.0,HARD,48.0,False,1,8.0,True,,83.003,False,False,27.2,41.1,41.0,996.3,2.2,False,2025,16,Italian Grand Prix
+STR,Aston Martin,48.0,1.0,HARD,49.0,False,1,8.0,True,,83.123,False,False,27.1,40.8,42.0,996.4,1.3,False,2025,16,Italian Grand Prix
+STR,Aston Martin,49.0,1.0,HARD,50.0,False,1,10.0,False,,88.053,True,False,27.1,40.8,43.0,996.3,1.2,False,2025,16,Italian Grand Prix
+STR,Aston Martin,50.0,2.0,SOFT,1.0,True,1,18.0,False,,117.028,False,True,27.2,40.8,43.0,996.3,2.9,False,2025,16,Italian Grand Prix
+STR,Aston Martin,51.0,2.0,SOFT,2.0,True,1,18.0,True,,82.164,False,False,27.3,40.7,43.0,996.2,1.9,False,2025,16,Italian Grand Prix
+STR,Aston Martin,52.0,2.0,SOFT,3.0,True,1,18.0,True,,82.282,False,False,27.4,40.3,42.0,996.2,1.5,False,2025,16,Italian Grand Prix
+ALO,Aston Martin,1.0,1.0,MEDIUM,2.0,False,1,6.0,False,,89.645,False,False,26.6,43.7,42.0,996.9,0.6,False,2025,16,Italian Grand Prix
+ALO,Aston Martin,2.0,1.0,MEDIUM,3.0,False,1,7.0,True,,85.926,False,False,26.7,44.4,42.0,996.8,1.3,False,2025,16,Italian Grand Prix
+ALO,Aston Martin,3.0,1.0,MEDIUM,4.0,False,1,7.0,True,,85.403,False,False,26.6,44.5,42.0,996.8,1.4,False,2025,16,Italian Grand Prix
+ALO,Aston Martin,4.0,1.0,MEDIUM,5.0,False,1,7.0,True,,84.861,False,False,26.6,44.5,43.0,996.9,1.4,False,2025,16,Italian Grand Prix
+ALO,Aston Martin,5.0,1.0,MEDIUM,6.0,False,1,8.0,True,,85.129,False,False,26.6,44.1,41.0,996.8,1.8,False,2025,16,Italian Grand Prix
+ALO,Aston Martin,6.0,1.0,MEDIUM,7.0,False,1,8.0,True,,84.196,False,False,26.6,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+ALO,Aston Martin,7.0,1.0,MEDIUM,8.0,False,1,8.0,True,,84.623,False,False,26.7,44.2,43.0,996.6,1.8,False,2025,16,Italian Grand Prix
+ALO,Aston Martin,8.0,1.0,MEDIUM,9.0,False,1,8.0,True,,84.724,False,False,26.7,44.4,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+ALO,Aston Martin,9.0,1.0,MEDIUM,10.0,False,1,8.0,True,,84.485,False,False,26.8,44.4,42.0,996.9,3.0,False,2025,16,Italian Grand Prix
+ALO,Aston Martin,10.0,1.0,MEDIUM,11.0,False,1,8.0,True,,84.506,False,False,26.9,44.3,42.0,996.8,2.4,False,2025,16,Italian Grand Prix
+ALO,Aston Martin,11.0,1.0,MEDIUM,12.0,False,1,8.0,True,,84.46,False,False,27.0,44.3,43.0,996.8,1.6,False,2025,16,Italian Grand Prix
+ALO,Aston Martin,12.0,1.0,MEDIUM,13.0,False,1,8.0,True,,84.624,False,False,27.1,44.2,41.0,996.8,2.1,False,2025,16,Italian Grand Prix
+ALO,Aston Martin,13.0,1.0,MEDIUM,14.0,False,1,8.0,True,,84.577,False,False,27.2,44.7,41.0,996.8,3.1,False,2025,16,Italian Grand Prix
+ALO,Aston Martin,14.0,1.0,MEDIUM,15.0,False,1,8.0,True,,84.396,False,False,27.1,44.6,41.0,996.7,4.0,False,2025,16,Italian Grand Prix
+ALO,Aston Martin,15.0,1.0,MEDIUM,16.0,False,1,8.0,True,,84.276,False,False,27.1,44.0,42.0,996.9,2.6,False,2025,16,Italian Grand Prix
+ALO,Aston Martin,16.0,1.0,MEDIUM,17.0,False,1,8.0,True,,84.206,False,False,27.0,44.2,41.0,996.7,3.6,False,2025,16,Italian Grand Prix
+ALO,Aston Martin,17.0,1.0,MEDIUM,18.0,False,1,8.0,True,,84.224,False,False,27.0,43.8,43.0,996.8,3.0,False,2025,16,Italian Grand Prix
+ALO,Aston Martin,18.0,1.0,MEDIUM,19.0,False,1,8.0,True,,84.146,False,False,27.0,44.1,42.0,996.7,3.6,False,2025,16,Italian Grand Prix
+ALO,Aston Martin,19.0,1.0,MEDIUM,20.0,False,1,8.0,True,,84.185,False,False,27.0,44.1,43.0,996.7,3.8,False,2025,16,Italian Grand Prix
+ALO,Aston Martin,20.0,1.0,MEDIUM,21.0,False,1,10.0,False,,88.466,True,False,27.3,43.4,42.0,996.7,3.9,False,2025,16,Italian Grand Prix
+ALO,Aston Martin,21.0,2.0,HARD,2.0,False,1,15.0,False,,105.19,False,True,27.2,43.4,41.0,996.6,3.7,False,2025,16,Italian Grand Prix
+ALO,Aston Martin,22.0,2.0,HARD,3.0,False,1,15.0,True,,84.078,False,False,27.2,43.3,41.0,996.6,3.2,False,2025,16,Italian Grand Prix
+ALO,Aston Martin,23.0,2.0,HARD,4.0,False,1,15.0,True,,83.757,False,False,27.1,42.5,41.0,996.7,2.6,False,2025,16,Italian Grand Prix
+ALO,Aston Martin,24.0,2.0,HARD,5.0,False,1,19.0,False,,107.419,True,False,27.1,42.2,42.0,996.6,2.3,False,2025,16,Italian Grand Prix

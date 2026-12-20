@@ -1,0 +1,1248 @@
+Driver,Team,LapNumber,Stint,Compound,TyreLife,FreshTyre,TrackStatus,Position,IsAccurate,Deleted,LapTimeSec,PitInLap,PitOutLap,AirTemp,TrackTemp,Humidity,Pressure,WindSpeed,Rainfall,Year,Round,EventName
+GAS,AlphaTauri,1.0,1.0,SOFT,1.0,True,1,13.0,False,,96.03,False,False,21.4,31.7,57.8,994.3,0.2,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,2.0,1.0,SOFT,2.0,True,1,13.0,True,,87.333,False,False,21.5,31.6,58.6,994.5,0.3,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,3.0,1.0,SOFT,3.0,True,1,13.0,True,,86.014,False,False,21.7,31.6,58.0,994.8,0.2,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,4.0,1.0,SOFT,4.0,True,1,13.0,True,,85.503,False,False,21.8,31.7,58.0,995.0,0.2,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,5.0,1.0,SOFT,5.0,True,1,13.0,True,,85.25,False,False,21.8,31.6,58.5,994.8,0.5,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,6.0,1.0,SOFT,6.0,True,1,13.0,True,,85.194,False,False,21.8,31.0,58.4,994.6,0.2,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,7.0,1.0,SOFT,7.0,True,12,13.0,True,,85.027,False,False,21.7,31.4,58.1,994.4,0.5,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,8.0,1.0,SOFT,8.0,True,24,13.0,False,,94.747,False,False,21.7,30.8,58.1,994.5,0.5,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,9.0,1.0,SOFT,9.0,True,4,13.0,False,,117.318,False,False,21.7,31.0,58.1,994.4,0.6,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,10.0,1.0,SOFT,10.0,True,41,13.0,False,,129.701,False,False,21.7,31.3,57.5,994.0,0.5,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,11.0,1.0,SOFT,11.0,True,1,13.0,True,,87.61,False,False,21.8,31.4,57.7,993.9,0.3,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,12.0,1.0,SOFT,12.0,True,1,13.0,True,,86.572,False,False,21.9,31.8,57.7,993.8,0.5,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,13.0,1.0,SOFT,13.0,True,1,13.0,True,,85.73,False,False,21.9,32.2,57.1,993.6,0.4,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,14.0,1.0,SOFT,14.0,True,1,13.0,True,,85.35,False,False,22.0,32.5,57.7,993.7,0.4,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,15.0,1.0,SOFT,15.0,True,1,13.0,True,,85.588,False,False,22.3,32.7,56.4,993.9,0.5,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,16.0,1.0,SOFT,16.0,True,1,13.0,True,,85.45,False,False,22.3,32.7,55.9,993.8,0.4,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,17.0,1.0,SOFT,17.0,True,1,13.0,True,,85.133,False,False,22.3,32.4,56.6,993.7,0.3,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,18.0,1.0,SOFT,18.0,True,1,15.0,False,,88.954,True,False,22.3,32.4,55.9,993.6,0.7,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,19.0,2.0,MEDIUM,1.0,True,1,19.0,False,,107.357,False,True,22.3,31.9,57.0,993.5,0.7,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,20.0,2.0,MEDIUM,2.0,True,1,19.0,True,,83.081,False,False,22.4,32.2,57.1,993.7,0.5,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,21.0,2.0,MEDIUM,3.0,True,1,19.0,True,,83.046,False,False,22.4,32.1,58.1,993.7,0.7,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,22.0,2.0,MEDIUM,4.0,True,1,17.0,True,,85.942,False,False,22.3,31.8,57.6,993.6,0.5,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,23.0,2.0,MEDIUM,5.0,True,1,18.0,True,,84.718,False,False,22.2,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,24.0,2.0,MEDIUM,6.0,True,1,17.0,True,,83.853,False,False,22.2,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,25.0,2.0,MEDIUM,7.0,True,1,17.0,True,,84.043,False,False,22.0,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,26.0,2.0,MEDIUM,8.0,True,1,17.0,True,,84.139,False,False,22.3,32.8,56.8,993.6,0.3,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,27.0,2.0,MEDIUM,9.0,True,1,17.0,True,,84.12,False,False,22.4,32.6,56.3,993.5,0.2,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,28.0,2.0,MEDIUM,10.0,True,1,16.0,True,,84.259,False,False,22.6,33.2,57.1,993.6,0.3,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,29.0,2.0,MEDIUM,11.0,True,1,15.0,True,,84.941,False,False,22.7,33.8,57.1,993.6,0.3,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,30.0,2.0,MEDIUM,12.0,True,1,15.0,True,,86.682,False,False,22.7,34.0,56.9,993.7,0.4,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,31.0,2.0,MEDIUM,13.0,True,1,14.0,True,,83.567,False,False,22.9,34.6,55.8,993.6,0.2,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,32.0,2.0,MEDIUM,14.0,True,1,14.0,True,,83.816,False,False,22.9,34.7,54.2,993.5,0.6,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,33.0,2.0,MEDIUM,15.0,True,1,14.0,True,,84.03,False,False,22.6,33.2,57.6,993.4,0.4,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,34.0,2.0,MEDIUM,16.0,True,1,14.0,True,,83.955,False,False,22.8,33.3,56.7,993.4,0.5,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,35.0,2.0,MEDIUM,17.0,True,1,14.0,True,,84.079,False,False,22.7,33.6,57.0,993.4,0.8,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,36.0,2.0,MEDIUM,18.0,True,1,14.0,True,,84.341,False,False,22.6,33.5,58.1,993.3,0.5,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,37.0,2.0,MEDIUM,19.0,True,1,14.0,True,,84.498,False,False,22.6,32.7,58.0,993.2,0.4,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,38.0,2.0,MEDIUM,20.0,True,1,12.0,True,,84.336,False,False,22.6,33.2,57.8,993.2,0.5,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,39.0,2.0,MEDIUM,21.0,True,1,12.0,True,,83.711,False,False,22.5,33.2,57.9,993.2,0.7,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,40.0,2.0,MEDIUM,22.0,True,1,11.0,True,,83.755,False,False,22.5,33.0,58.1,992.9,0.6,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,41.0,2.0,MEDIUM,23.0,True,1,11.0,True,,83.876,False,False,22.5,33.0,58.2,993.0,0.8,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,42.0,2.0,MEDIUM,24.0,True,1,11.0,True,,83.952,False,False,22.4,32.5,58.4,993.0,0.7,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,43.0,2.0,MEDIUM,25.0,True,1,11.0,True,,83.723,False,False,22.4,32.5,59.2,993.0,0.5,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,44.0,2.0,MEDIUM,26.0,True,1,11.0,True,,83.903,False,False,22.4,32.8,58.9,993.0,0.7,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,45.0,2.0,MEDIUM,27.0,True,1,11.0,True,,84.14,False,False,22.4,32.5,59.5,992.9,0.8,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,46.0,2.0,MEDIUM,28.0,True,1,11.0,True,,84.151,False,False,22.3,32.6,58.9,992.9,0.8,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,47.0,2.0,MEDIUM,29.0,True,1,12.0,False,,89.486,True,False,22.3,32.5,59.2,992.8,0.5,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,48.0,3.0,SOFT,1.0,True,1,16.0,False,,104.31,False,True,22.3,32.6,59.0,992.9,0.6,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,49.0,3.0,SOFT,2.0,True,1,16.0,True,,81.496,False,False,22.4,32.9,58.8,992.8,0.9,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,50.0,3.0,SOFT,3.0,True,1,15.0,True,,83.056,False,False,22.2,32.9,60.2,992.7,0.8,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,51.0,3.0,SOFT,4.0,True,1,15.0,True,,81.387,False,False,22.2,33.0,61.1,992.6,0.8,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,52.0,3.0,SOFT,5.0,True,1,15.0,True,,82.019,False,False,22.4,33.2,59.9,992.4,0.7,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,53.0,3.0,SOFT,6.0,True,1,14.0,True,,81.729,False,False,22.4,33.5,59.9,992.3,0.7,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,54.0,3.0,SOFT,7.0,True,1,14.0,True,,83.036,False,False,22.5,34.0,59.8,992.3,0.8,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,55.0,3.0,SOFT,8.0,True,1,14.0,True,,82.945,False,False,22.7,35.4,59.3,992.2,0.8,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,56.0,3.0,SOFT,9.0,True,1,14.0,True,,82.895,False,False,22.7,35.4,58.5,992.2,0.8,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,57.0,3.0,SOFT,10.0,True,1,14.0,True,,83.422,False,False,22.7,36.2,58.4,992.0,0.5,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,58.0,3.0,SOFT,11.0,True,1,14.0,True,,84.878,False,False,23.0,36.1,58.1,992.1,0.4,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,59.0,3.0,SOFT,12.0,True,1,13.0,True,,85.339,False,False,23.0,36.1,58.0,992.0,0.7,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,60.0,3.0,SOFT,13.0,True,1,12.0,True,,86.694,False,False,23.2,35.8,57.3,991.8,0.5,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,61.0,3.0,SOFT,14.0,True,1,11.0,True,,82.804,False,False,23.1,35.8,56.3,991.8,0.5,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,62.0,3.0,SOFT,15.0,True,1,10.0,True,,81.892,False,False,23.2,36.1,57.3,991.6,0.5,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,63.0,3.0,SOFT,16.0,True,1,10.0,True,,81.404,False,False,23.2,36.1,56.8,991.6,0.6,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,64.0,3.0,SOFT,17.0,True,1,10.0,True,,81.375,False,False,23.2,35.9,56.7,991.6,0.3,False,2021,4,Spanish Grand Prix
+GAS,AlphaTauri,65.0,3.0,SOFT,18.0,True,1,10.0,True,,83.746,False,False,23.3,35.6,56.6,991.6,0.4,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,1.0,1.0,SOFT,4.0,False,1,6.0,False,,91.943,False,False,21.4,31.7,57.8,994.3,0.2,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,2.0,1.0,SOFT,5.0,False,1,6.0,True,,85.241,False,False,21.5,31.6,58.6,994.5,0.3,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,3.0,1.0,SOFT,6.0,False,1,6.0,True,,84.792,False,False,21.7,31.6,58.0,994.8,0.2,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,4.0,1.0,SOFT,7.0,False,1,6.0,True,,84.723,False,False,21.8,31.7,58.0,995.0,0.2,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,5.0,1.0,SOFT,8.0,False,1,6.0,True,,84.067,False,False,21.8,31.6,58.5,994.8,0.5,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,6.0,1.0,SOFT,9.0,False,1,6.0,True,,84.544,False,False,21.8,31.6,57.9,994.8,0.3,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,7.0,1.0,SOFT,10.0,False,1,6.0,True,,84.305,False,False,21.7,31.4,58.1,994.4,0.5,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,8.0,1.0,SOFT,11.0,False,124,6.0,False,,93.466,False,False,21.7,30.8,58.1,994.5,0.5,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,9.0,1.0,SOFT,12.0,False,4,6.0,False,,119.695,False,False,21.7,31.0,58.1,994.4,0.6,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,10.0,1.0,SOFT,13.0,False,41,6.0,False,,136.144,False,False,21.7,31.3,57.5,994.0,0.5,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,11.0,1.0,SOFT,14.0,False,1,6.0,True,,85.649,False,False,21.8,31.4,57.7,993.9,0.3,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,12.0,1.0,SOFT,15.0,False,1,6.0,True,,84.816,False,False,21.9,31.8,57.7,993.8,0.5,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,13.0,1.0,SOFT,16.0,False,1,6.0,True,,84.437,False,False,21.9,32.2,57.1,993.6,0.4,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,14.0,1.0,SOFT,17.0,False,1,6.0,True,,85.046,False,False,22.0,32.5,57.7,993.7,0.4,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,15.0,1.0,SOFT,18.0,False,1,6.0,True,,84.989,False,False,22.3,32.7,56.4,993.9,0.5,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,16.0,1.0,SOFT,19.0,False,1,6.0,True,,84.563,False,False,22.3,32.7,55.9,993.8,0.4,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,17.0,1.0,SOFT,20.0,False,1,6.0,True,,84.53,False,False,22.3,32.4,56.6,993.7,0.3,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,18.0,1.0,SOFT,21.0,False,1,6.0,True,,84.394,False,False,22.3,32.4,55.9,993.6,0.7,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,19.0,1.0,SOFT,22.0,False,1,6.0,True,,84.514,False,False,22.3,32.2,57.5,993.7,0.5,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,20.0,1.0,SOFT,23.0,False,1,6.0,True,,84.512,False,False,22.4,32.2,57.1,993.7,0.5,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,21.0,1.0,SOFT,24.0,False,1,6.0,True,,84.723,False,False,22.4,32.2,57.4,993.7,0.6,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,22.0,1.0,SOFT,25.0,False,1,6.0,True,,84.764,False,False,22.3,31.8,57.6,993.6,0.5,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,23.0,1.0,SOFT,26.0,False,1,6.0,True,,84.545,False,False,22.3,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,24.0,1.0,SOFT,27.0,False,1,5.0,True,,84.527,False,False,22.2,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,25.0,1.0,SOFT,28.0,False,1,4.0,True,,85.924,False,False,22.0,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,26.0,1.0,SOFT,29.0,False,1,4.0,True,,83.608,False,False,22.1,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,27.0,1.0,SOFT,30.0,False,1,5.0,False,,86.984,True,False,22.4,32.6,56.3,993.5,0.2,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,28.0,2.0,MEDIUM,1.0,True,1,7.0,False,,103.231,False,True,22.5,32.9,58.4,993.7,0.1,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,29.0,2.0,MEDIUM,2.0,True,1,7.0,True,,81.962,False,False,22.7,33.8,57.1,993.6,0.3,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,30.0,2.0,MEDIUM,3.0,True,1,6.0,True,,82.141,False,False,22.7,34.0,56.9,993.7,0.4,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,31.0,2.0,MEDIUM,4.0,True,1,6.0,True,,82.906,False,False,22.9,34.6,55.8,993.6,0.2,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,32.0,2.0,MEDIUM,5.0,True,1,6.0,True,,83.181,False,False,22.9,34.7,54.2,993.5,0.6,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,33.0,2.0,MEDIUM,6.0,True,1,6.0,True,,83.043,False,False,22.6,34.4,56.5,993.5,0.4,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,34.0,2.0,MEDIUM,7.0,True,1,6.0,True,,83.051,False,False,22.8,33.3,56.7,993.4,0.5,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,35.0,2.0,MEDIUM,8.0,True,1,6.0,True,,82.951,False,False,22.8,33.6,56.7,993.3,0.3,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,36.0,2.0,MEDIUM,9.0,True,1,6.0,True,,83.361,False,False,22.6,33.5,58.1,993.3,0.5,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,37.0,2.0,MEDIUM,10.0,True,1,6.0,True,,82.768,False,False,22.6,32.7,58.0,993.2,0.4,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,38.0,2.0,MEDIUM,11.0,True,1,6.0,True,,82.955,False,False,22.6,32.9,58.1,993.2,0.3,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,39.0,2.0,MEDIUM,12.0,True,1,6.0,True,,82.92,False,False,22.5,33.2,57.9,993.2,0.7,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,40.0,2.0,MEDIUM,13.0,True,1,6.0,True,,83.371,False,False,22.5,33.0,57.5,993.2,0.7,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,41.0,2.0,MEDIUM,14.0,True,1,6.0,True,,84.725,False,False,22.5,33.0,58.1,992.9,0.6,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,42.0,2.0,MEDIUM,15.0,True,1,6.0,True,,82.967,False,False,22.4,32.5,58.4,993.0,0.7,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,43.0,2.0,MEDIUM,16.0,True,1,6.0,True,,83.103,False,False,22.4,32.5,58.6,992.9,0.6,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,44.0,2.0,MEDIUM,17.0,True,1,6.0,True,,82.77,False,False,22.4,32.8,58.9,993.0,0.7,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,45.0,2.0,MEDIUM,18.0,True,1,6.0,True,,83.211,False,False,22.4,32.6,58.8,992.9,0.6,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,46.0,2.0,MEDIUM,19.0,True,1,5.0,True,,82.272,False,False,22.4,32.5,59.5,992.9,0.8,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,47.0,2.0,MEDIUM,20.0,True,1,5.0,True,,82.055,False,False,22.3,32.5,59.2,992.8,0.5,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,48.0,2.0,MEDIUM,21.0,True,1,5.0,True,,81.883,False,False,22.3,32.5,59.4,992.8,0.7,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,49.0,2.0,MEDIUM,22.0,True,1,5.0,True,,82.204,False,False,22.3,32.6,59.0,992.9,0.6,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,50.0,2.0,MEDIUM,23.0,True,1,5.0,True,,82.024,False,False,22.4,32.9,58.8,992.8,0.9,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,51.0,2.0,MEDIUM,24.0,True,1,5.0,True,,82.579,False,False,22.2,32.9,60.2,992.7,0.8,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,52.0,2.0,MEDIUM,25.0,True,1,5.0,True,,82.567,False,False,22.3,33.2,60.1,992.6,0.7,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,53.0,2.0,MEDIUM,26.0,True,1,5.0,True,,83.031,False,False,22.4,33.2,59.9,992.4,0.7,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,54.0,2.0,MEDIUM,27.0,True,1,5.0,True,,82.69,False,False,22.4,33.5,59.9,992.3,0.7,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,55.0,2.0,MEDIUM,28.0,True,1,5.0,True,,82.682,False,False,22.6,35.2,58.7,992.2,0.6,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,56.0,2.0,MEDIUM,29.0,True,1,5.0,True,,83.11,False,False,22.7,35.4,59.3,992.2,0.8,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,57.0,2.0,MEDIUM,30.0,True,1,5.0,False,,87.212,True,False,22.7,35.4,58.5,992.2,0.8,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,58.0,3.0,SOFT,4.0,False,1,5.0,False,,100.501,False,True,22.7,36.2,58.4,992.0,0.5,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,59.0,3.0,SOFT,5.0,False,1,5.0,True,,82.891,False,False,23.0,36.1,58.0,992.0,0.7,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,60.0,3.0,SOFT,6.0,False,1,5.0,True,,79.483,False,False,23.2,35.8,57.2,992.0,0.8,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,61.0,3.0,SOFT,7.0,False,1,5.0,True,,81.668,False,False,23.2,35.8,57.3,991.8,0.5,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,62.0,3.0,SOFT,8.0,False,1,5.0,True,,81.4,False,False,23.1,35.8,57.0,991.7,0.6,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,63.0,3.0,SOFT,9.0,False,1,5.0,True,,80.955,False,False,23.2,36.1,57.3,991.6,0.5,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,64.0,3.0,SOFT,10.0,False,1,5.0,True,,81.703,False,False,23.2,36.1,56.8,991.6,0.6,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,65.0,3.0,SOFT,11.0,False,1,5.0,True,,81.408,False,False,23.2,35.9,56.2,991.6,0.5,False,2021,4,Spanish Grand Prix
+PER,Red Bull Racing,66.0,3.0,SOFT,12.0,False,1,5.0,True,,80.971,False,False,23.3,35.6,56.6,991.6,0.4,False,2021,4,Spanish Grand Prix
+ALO,Alpine,1.0,1.0,SOFT,4.0,False,1,10.0,False,,94.655,False,False,21.4,31.7,57.8,994.3,0.2,False,2021,4,Spanish Grand Prix
+ALO,Alpine,2.0,1.0,SOFT,5.0,False,1,10.0,True,,86.882,False,False,21.5,31.6,58.6,994.5,0.3,False,2021,4,Spanish Grand Prix
+ALO,Alpine,3.0,1.0,SOFT,6.0,False,1,10.0,True,,85.698,False,False,21.7,31.6,58.0,994.8,0.2,False,2021,4,Spanish Grand Prix
+ALO,Alpine,4.0,1.0,SOFT,7.0,False,1,10.0,True,,85.097,False,False,21.8,31.7,58.0,995.0,0.2,False,2021,4,Spanish Grand Prix
+ALO,Alpine,5.0,1.0,SOFT,8.0,False,1,10.0,True,,85.177,False,False,21.8,31.6,58.5,994.8,0.5,False,2021,4,Spanish Grand Prix
+ALO,Alpine,6.0,1.0,SOFT,9.0,False,1,10.0,True,,85.115,False,False,21.8,31.0,58.4,994.6,0.2,False,2021,4,Spanish Grand Prix
+ALO,Alpine,7.0,1.0,SOFT,10.0,False,12,10.0,True,,84.966,False,False,21.7,31.4,58.1,994.4,0.5,False,2021,4,Spanish Grand Prix
+ALO,Alpine,8.0,1.0,SOFT,11.0,False,24,10.0,False,,94.31,False,False,21.7,30.8,58.1,994.5,0.5,False,2021,4,Spanish Grand Prix
+ALO,Alpine,9.0,1.0,SOFT,12.0,False,4,10.0,False,,117.266,False,False,21.7,31.0,58.1,994.4,0.6,False,2021,4,Spanish Grand Prix
+ALO,Alpine,10.0,1.0,SOFT,13.0,False,41,10.0,False,,131.431,False,False,21.7,31.3,57.5,994.0,0.5,False,2021,4,Spanish Grand Prix
+ALO,Alpine,11.0,1.0,SOFT,14.0,False,1,11.0,True,,88.119,False,False,21.8,31.4,57.7,993.9,0.3,False,2021,4,Spanish Grand Prix
+ALO,Alpine,12.0,1.0,SOFT,15.0,False,1,11.0,True,,86.158,False,False,21.9,31.8,57.7,993.8,0.5,False,2021,4,Spanish Grand Prix
+ALO,Alpine,13.0,1.0,SOFT,16.0,False,1,11.0,True,,85.34,False,False,21.9,32.2,57.1,993.6,0.4,False,2021,4,Spanish Grand Prix
+ALO,Alpine,14.0,1.0,SOFT,17.0,False,1,11.0,True,,85.556,False,False,22.0,32.5,57.7,993.7,0.4,False,2021,4,Spanish Grand Prix
+ALO,Alpine,15.0,1.0,SOFT,18.0,False,1,11.0,True,,85.459,False,False,22.3,32.7,56.4,993.9,0.5,False,2021,4,Spanish Grand Prix
+ALO,Alpine,16.0,1.0,SOFT,19.0,False,1,11.0,True,,85.438,False,False,22.3,32.7,55.9,993.8,0.4,False,2021,4,Spanish Grand Prix
+ALO,Alpine,17.0,1.0,SOFT,20.0,False,1,11.0,True,,85.157,False,False,22.3,32.4,56.6,993.7,0.3,False,2021,4,Spanish Grand Prix
+ALO,Alpine,18.0,1.0,SOFT,21.0,False,1,11.0,True,,85.634,False,False,22.3,32.4,55.9,993.6,0.7,False,2021,4,Spanish Grand Prix
+ALO,Alpine,19.0,1.0,SOFT,22.0,False,1,11.0,True,,85.195,False,False,22.3,31.9,57.0,993.5,0.7,False,2021,4,Spanish Grand Prix
+ALO,Alpine,20.0,1.0,SOFT,23.0,False,1,11.0,True,,85.331,False,False,22.4,32.2,57.1,993.7,0.5,False,2021,4,Spanish Grand Prix
+ALO,Alpine,21.0,1.0,SOFT,24.0,False,1,11.0,False,,88.466,True,False,22.4,32.2,57.4,993.7,0.6,False,2021,4,Spanish Grand Prix
+ALO,Alpine,22.0,2.0,MEDIUM,1.0,True,1,16.0,False,,102.352,False,True,22.3,31.8,57.6,993.6,0.5,False,2021,4,Spanish Grand Prix
+ALO,Alpine,23.0,2.0,MEDIUM,2.0,True,1,15.0,True,,83.886,False,False,22.2,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+ALO,Alpine,24.0,2.0,MEDIUM,3.0,True,1,15.0,True,,83.858,False,False,22.2,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+ALO,Alpine,25.0,2.0,MEDIUM,4.0,True,1,15.0,True,,84.705,False,False,22.0,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+ALO,Alpine,26.0,2.0,MEDIUM,5.0,True,1,15.0,True,,84.733,False,False,22.3,32.8,56.8,993.6,0.3,False,2021,4,Spanish Grand Prix
+ALO,Alpine,27.0,2.0,MEDIUM,6.0,True,1,15.0,True,,84.418,False,False,22.4,32.6,56.3,993.5,0.2,False,2021,4,Spanish Grand Prix
+ALO,Alpine,28.0,2.0,MEDIUM,7.0,True,1,14.0,True,,84.591,False,False,22.6,33.2,57.1,993.6,0.3,False,2021,4,Spanish Grand Prix
+ALO,Alpine,29.0,2.0,MEDIUM,8.0,True,1,13.0,True,,85.604,False,False,22.7,33.8,57.1,993.6,0.3,False,2021,4,Spanish Grand Prix
+ALO,Alpine,30.0,2.0,MEDIUM,9.0,True,1,12.0,True,,84.274,False,False,22.7,34.0,56.9,993.7,0.4,False,2021,4,Spanish Grand Prix
+ALO,Alpine,31.0,2.0,MEDIUM,10.0,True,1,12.0,True,,84.089,False,False,22.9,34.6,55.8,993.6,0.2,False,2021,4,Spanish Grand Prix
+ALO,Alpine,32.0,2.0,MEDIUM,11.0,True,1,12.0,True,,84.484,False,False,22.9,34.7,54.2,993.5,0.6,False,2021,4,Spanish Grand Prix
+ALO,Alpine,33.0,2.0,MEDIUM,12.0,True,1,12.0,True,,84.187,False,False,22.6,33.2,57.6,993.4,0.4,False,2021,4,Spanish Grand Prix
+ALO,Alpine,34.0,2.0,MEDIUM,13.0,True,1,12.0,True,,84.102,False,False,22.8,33.3,56.7,993.4,0.5,False,2021,4,Spanish Grand Prix
+ALO,Alpine,35.0,2.0,MEDIUM,14.0,True,1,12.0,True,,84.106,False,False,22.8,33.6,56.7,993.3,0.3,False,2021,4,Spanish Grand Prix
+ALO,Alpine,36.0,2.0,MEDIUM,15.0,True,1,12.0,True,,84.329,False,False,22.6,33.5,58.1,993.3,0.5,False,2021,4,Spanish Grand Prix
+ALO,Alpine,37.0,2.0,MEDIUM,16.0,True,1,11.0,True,,84.377,False,False,22.6,32.7,58.0,993.2,0.4,False,2021,4,Spanish Grand Prix
+ALO,Alpine,38.0,2.0,MEDIUM,17.0,True,1,11.0,True,,84.032,False,False,22.6,33.2,57.8,993.2,0.5,False,2021,4,Spanish Grand Prix
+ALO,Alpine,39.0,2.0,MEDIUM,18.0,True,1,10.0,True,,84.046,False,False,22.5,33.2,57.9,993.2,0.7,False,2021,4,Spanish Grand Prix
+ALO,Alpine,40.0,2.0,MEDIUM,19.0,True,1,10.0,True,,83.944,False,False,22.5,33.0,57.5,993.2,0.7,False,2021,4,Spanish Grand Prix
+ALO,Alpine,41.0,2.0,MEDIUM,20.0,True,1,10.0,True,,84.011,False,False,22.5,33.0,58.2,993.0,0.8,False,2021,4,Spanish Grand Prix
+ALO,Alpine,42.0,2.0,MEDIUM,21.0,True,1,10.0,True,,84.12,False,False,22.4,32.5,58.4,993.0,0.7,False,2021,4,Spanish Grand Prix
+ALO,Alpine,43.0,2.0,MEDIUM,22.0,True,1,10.0,True,,83.968,False,False,22.4,32.5,59.2,993.0,0.5,False,2021,4,Spanish Grand Prix
+ALO,Alpine,44.0,2.0,MEDIUM,23.0,True,1,10.0,True,,83.923,False,False,22.4,32.8,58.9,993.0,0.7,False,2021,4,Spanish Grand Prix
+ALO,Alpine,45.0,2.0,MEDIUM,24.0,True,1,10.0,True,,84.04,False,False,22.4,32.6,58.8,992.9,0.6,False,2021,4,Spanish Grand Prix
+ALO,Alpine,46.0,2.0,MEDIUM,25.0,True,1,10.0,True,,84.205,False,False,22.3,32.6,58.9,992.9,0.8,False,2021,4,Spanish Grand Prix
+ALO,Alpine,47.0,2.0,MEDIUM,26.0,True,1,10.0,True,,84.423,False,False,22.3,32.5,59.2,992.8,0.5,False,2021,4,Spanish Grand Prix
+ALO,Alpine,48.0,2.0,MEDIUM,27.0,True,1,10.0,True,,85.825,False,False,22.3,32.6,59.0,992.9,0.6,False,2021,4,Spanish Grand Prix
+ALO,Alpine,49.0,2.0,MEDIUM,28.0,True,1,10.0,True,,84.35,False,False,22.5,32.7,58.8,992.8,0.8,False,2021,4,Spanish Grand Prix
+ALO,Alpine,50.0,2.0,MEDIUM,29.0,True,1,10.0,True,,84.342,False,False,22.2,32.9,60.2,992.7,0.8,False,2021,4,Spanish Grand Prix
+ALO,Alpine,51.0,2.0,MEDIUM,30.0,True,1,10.0,True,,84.861,False,False,22.2,33.0,61.1,992.6,0.8,False,2021,4,Spanish Grand Prix
+ALO,Alpine,52.0,2.0,MEDIUM,31.0,True,1,9.0,True,,84.596,False,False,22.3,33.2,60.1,992.6,0.7,False,2021,4,Spanish Grand Prix
+ALO,Alpine,53.0,2.0,MEDIUM,32.0,True,1,9.0,True,,85.347,False,False,22.4,33.5,59.9,992.3,0.7,False,2021,4,Spanish Grand Prix
+ALO,Alpine,54.0,2.0,MEDIUM,33.0,True,1,9.0,True,,84.629,False,False,22.5,34.0,59.8,992.3,0.8,False,2021,4,Spanish Grand Prix
+ALO,Alpine,55.0,2.0,MEDIUM,34.0,True,1,9.0,True,,85.543,False,False,22.7,35.4,59.3,992.2,0.8,False,2021,4,Spanish Grand Prix
+ALO,Alpine,56.0,2.0,MEDIUM,35.0,True,1,10.0,True,,85.384,False,False,22.7,35.4,58.5,992.2,0.8,False,2021,4,Spanish Grand Prix
+ALO,Alpine,57.0,2.0,MEDIUM,36.0,True,1,10.0,True,,85.15,False,False,22.7,36.0,58.5,992.1,0.5,False,2021,4,Spanish Grand Prix
+ALO,Alpine,58.0,2.0,MEDIUM,37.0,True,1,10.0,True,,85.336,False,False,23.0,36.1,58.1,992.1,0.4,False,2021,4,Spanish Grand Prix
+ALO,Alpine,59.0,2.0,MEDIUM,38.0,True,1,10.0,True,,85.706,False,False,23.0,36.1,58.0,992.0,0.7,False,2021,4,Spanish Grand Prix
+ALO,Alpine,60.0,2.0,MEDIUM,39.0,True,1,10.0,True,,87.797,False,False,23.2,35.8,57.3,991.8,0.5,False,2021,4,Spanish Grand Prix
+ALO,Alpine,61.0,2.0,MEDIUM,40.0,True,1,15.0,False,,91.873,True,False,23.1,35.8,56.3,991.8,0.5,False,2021,4,Spanish Grand Prix
+ALO,Alpine,62.0,3.0,SOFT,4.0,False,1,17.0,False,,106.209,False,True,23.2,36.1,57.3,991.6,0.5,False,2021,4,Spanish Grand Prix
+ALO,Alpine,63.0,3.0,SOFT,5.0,False,1,17.0,True,,81.182,False,False,23.2,36.1,56.8,991.6,0.6,False,2021,4,Spanish Grand Prix
+ALO,Alpine,64.0,3.0,SOFT,6.0,False,1,17.0,True,,83.452,False,False,23.2,35.9,56.2,991.6,0.5,False,2021,4,Spanish Grand Prix
+ALO,Alpine,65.0,3.0,SOFT,7.0,False,1,17.0,True,,81.355,False,False,23.3,35.6,56.6,991.6,0.4,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,1.0,1.0,SOFT,4.0,False,1,3.0,False,,89.442,False,False,21.4,31.7,57.8,994.3,0.2,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,2.0,1.0,SOFT,5.0,False,1,3.0,True,,84.948,False,False,21.5,31.6,58.6,994.5,0.3,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,3.0,1.0,SOFT,6.0,False,1,3.0,True,,84.403,False,False,21.7,31.6,58.0,994.8,0.2,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,4.0,1.0,SOFT,7.0,False,1,3.0,True,,84.198,False,False,21.8,31.7,58.0,995.0,0.2,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,5.0,1.0,SOFT,8.0,False,1,3.0,True,,84.269,False,False,21.8,31.6,58.5,994.8,0.5,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,6.0,1.0,SOFT,9.0,False,1,3.0,True,,84.195,False,False,21.8,31.6,57.9,994.8,0.3,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,7.0,1.0,SOFT,10.0,False,1,3.0,True,,84.062,False,False,21.7,31.4,58.1,994.4,0.5,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,8.0,1.0,SOFT,11.0,False,124,3.0,False,,91.332,False,False,21.7,30.8,58.1,994.5,0.5,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,9.0,1.0,SOFT,12.0,False,4,3.0,False,,122.691,False,False,21.7,31.0,58.1,994.4,0.6,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,10.0,1.0,SOFT,13.0,False,41,3.0,False,,137.414,False,False,21.7,31.3,57.5,994.0,0.5,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,11.0,1.0,SOFT,14.0,False,1,3.0,True,,84.637,False,False,21.8,31.4,57.7,993.9,0.3,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,12.0,1.0,SOFT,15.0,False,1,3.0,True,,84.059,False,False,21.9,31.6,57.3,993.8,0.2,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,13.0,1.0,SOFT,16.0,False,1,3.0,True,,83.839,False,False,21.9,32.2,57.1,993.6,0.4,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,14.0,1.0,SOFT,17.0,False,1,3.0,True,,83.846,False,False,22.0,32.5,57.7,993.7,0.4,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,15.0,1.0,SOFT,18.0,False,1,3.0,True,,83.786,False,False,22.3,32.7,56.4,993.9,0.5,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,16.0,1.0,SOFT,19.0,False,1,3.0,True,,83.89,False,False,22.3,32.7,55.9,993.8,0.4,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,17.0,1.0,SOFT,20.0,False,1,3.0,True,,83.742,False,False,22.3,32.4,56.0,993.7,0.3,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,18.0,1.0,SOFT,21.0,False,1,3.0,True,,83.758,False,False,22.3,32.4,55.9,993.6,0.7,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,19.0,1.0,SOFT,22.0,False,1,3.0,True,,83.821,False,False,22.3,32.2,57.5,993.7,0.5,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,20.0,1.0,SOFT,23.0,False,1,3.0,True,,83.963,False,False,22.4,32.2,57.1,993.7,0.5,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,21.0,1.0,SOFT,24.0,False,1,3.0,True,,83.834,False,False,22.4,32.2,57.4,993.7,0.6,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,22.0,1.0,SOFT,25.0,False,1,3.0,True,,84.105,False,False,22.4,32.1,58.1,993.7,0.7,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,23.0,1.0,SOFT,26.0,False,1,3.0,True,,84.275,False,False,22.3,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,24.0,1.0,SOFT,27.0,False,1,3.0,True,,84.17,False,False,22.2,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,25.0,1.0,SOFT,28.0,False,1,2.0,True,,84.227,False,False,22.0,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,26.0,1.0,SOFT,29.0,False,1,2.0,True,,84.595,False,False,22.1,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,27.0,1.0,SOFT,30.0,False,1,2.0,True,,84.519,False,False,22.3,32.8,56.8,993.6,0.3,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,28.0,1.0,SOFT,31.0,False,1,3.0,False,,88.933,True,False,22.5,32.9,58.4,993.7,0.1,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,29.0,2.0,MEDIUM,1.0,True,1,4.0,False,,101.185,False,True,22.6,33.2,57.1,993.6,0.3,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,30.0,2.0,MEDIUM,2.0,True,1,4.0,True,,82.775,False,False,22.7,34.0,56.9,993.7,0.4,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,31.0,2.0,MEDIUM,3.0,True,1,4.0,True,,82.799,False,False,22.7,34.4,56.6,993.6,0.4,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,32.0,2.0,MEDIUM,4.0,True,1,4.0,True,,82.945,False,False,22.9,34.7,54.2,993.5,0.6,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,33.0,2.0,MEDIUM,5.0,True,1,4.0,True,,82.71,False,False,22.6,34.4,56.5,993.5,0.4,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,34.0,2.0,MEDIUM,6.0,True,1,4.0,True,,82.625,False,False,22.8,33.3,56.7,993.4,0.5,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,35.0,2.0,MEDIUM,7.0,True,1,4.0,True,,82.582,False,False,22.8,33.6,56.7,993.3,0.3,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,36.0,2.0,MEDIUM,8.0,True,1,4.0,True,,82.586,False,False,22.7,33.6,57.0,993.4,0.8,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,37.0,2.0,MEDIUM,9.0,True,1,4.0,True,,82.604,False,False,22.6,32.7,58.0,993.2,0.4,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,38.0,2.0,MEDIUM,10.0,True,1,4.0,True,,82.824,False,False,22.6,32.9,58.1,993.2,0.3,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,39.0,2.0,MEDIUM,11.0,True,1,4.0,True,,82.66,False,False,22.6,33.2,57.8,993.2,0.5,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,40.0,2.0,MEDIUM,12.0,True,1,4.0,True,,82.56,False,False,22.5,33.0,57.5,993.2,0.7,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,41.0,2.0,MEDIUM,13.0,True,1,4.0,True,,82.826,False,False,22.5,33.0,58.1,992.9,0.6,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,42.0,2.0,MEDIUM,14.0,True,1,4.0,True,,82.698,False,False,22.4,32.5,58.4,993.0,0.7,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,43.0,2.0,MEDIUM,15.0,True,1,4.0,True,,82.735,False,False,22.4,32.5,58.6,992.9,0.6,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,44.0,2.0,MEDIUM,16.0,True,1,4.0,True,,82.759,False,False,22.4,32.5,59.2,993.0,0.5,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,45.0,2.0,MEDIUM,17.0,True,1,4.0,True,,82.805,False,False,22.4,32.6,58.8,992.9,0.6,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,46.0,2.0,MEDIUM,18.0,True,1,4.0,True,,82.737,False,False,22.4,32.5,59.5,992.9,0.8,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,47.0,2.0,MEDIUM,19.0,True,1,4.0,True,,83.04,False,False,22.3,32.6,58.9,992.9,0.8,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,48.0,2.0,MEDIUM,20.0,True,1,4.0,True,,83.016,False,False,22.3,32.5,59.4,992.8,0.7,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,49.0,2.0,MEDIUM,21.0,True,1,4.0,True,,82.411,False,False,22.3,32.6,59.0,992.9,0.6,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,50.0,2.0,MEDIUM,22.0,True,1,4.0,True,,82.531,False,False,22.4,32.9,58.8,992.8,0.9,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,51.0,2.0,MEDIUM,23.0,True,1,4.0,True,,82.461,False,False,22.2,32.9,60.2,992.7,0.8,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,52.0,2.0,MEDIUM,24.0,True,1,4.0,True,,82.462,False,False,22.2,33.0,61.1,992.6,0.8,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,53.0,2.0,MEDIUM,25.0,True,1,4.0,True,,82.286,False,False,22.4,33.2,59.9,992.4,0.7,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,54.0,2.0,MEDIUM,26.0,True,1,3.0,True,,82.717,False,False,22.4,33.5,59.9,992.3,0.7,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,55.0,2.0,MEDIUM,27.0,True,1,3.0,True,,82.944,False,False,22.5,34.0,59.8,992.3,0.8,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,56.0,2.0,MEDIUM,28.0,True,1,3.0,True,,82.956,False,False,22.7,35.4,59.3,992.2,0.8,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,57.0,2.0,MEDIUM,29.0,True,1,4.0,True,,84.245,False,False,22.7,35.4,58.5,992.2,0.8,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,58.0,2.0,MEDIUM,30.0,True,1,4.0,False,,86.959,True,False,22.7,36.2,58.4,992.0,0.5,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,59.0,3.0,SOFT,4.0,False,1,4.0,False,,100.867,False,True,23.0,36.1,58.1,992.1,0.4,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,60.0,3.0,SOFT,5.0,False,1,4.0,True,,81.064,False,False,23.2,35.8,57.2,992.0,0.8,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,61.0,3.0,SOFT,6.0,False,1,4.0,True,,81.056,False,False,23.2,35.8,57.3,991.8,0.5,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,62.0,3.0,SOFT,7.0,False,1,4.0,True,,80.931,False,False,23.1,35.8,56.3,991.8,0.5,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,63.0,3.0,SOFT,8.0,False,1,4.0,True,,81.326,False,False,23.2,36.1,57.3,991.6,0.5,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,64.0,3.0,SOFT,9.0,False,1,4.0,True,,80.459,False,False,23.2,36.1,56.8,991.6,0.6,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,65.0,3.0,SOFT,10.0,False,1,4.0,True,,82.501,False,False,23.2,35.9,56.2,991.6,0.5,False,2021,4,Spanish Grand Prix
+LEC,Ferrari,66.0,3.0,SOFT,11.0,False,1,4.0,True,,83.696,False,False,23.3,35.6,56.6,991.6,0.4,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,1.0,1.0,SOFT,1.0,True,1,11.0,False,,95.051,False,False,21.4,31.7,57.8,994.3,0.2,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,2.0,1.0,SOFT,2.0,True,1,11.0,True,,87.001,False,False,21.5,31.6,58.6,994.5,0.3,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,3.0,1.0,SOFT,3.0,True,1,11.0,True,,86.054,False,False,21.7,31.6,58.0,994.8,0.2,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,4.0,1.0,SOFT,4.0,True,1,11.0,True,,85.293,False,False,21.8,31.7,58.0,995.0,0.2,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,5.0,1.0,SOFT,5.0,True,1,11.0,True,,85.044,False,False,21.8,31.6,58.5,994.8,0.5,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,6.0,1.0,SOFT,6.0,True,1,11.0,True,,85.139,False,False,21.8,31.0,58.4,994.6,0.2,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,7.0,1.0,SOFT,7.0,True,12,11.0,True,,85.112,False,False,21.7,31.4,58.1,994.4,0.5,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,8.0,1.0,SOFT,8.0,True,24,11.0,False,,95.339,False,False,21.7,30.8,58.1,994.5,0.5,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,9.0,1.0,SOFT,9.0,True,4,11.0,False,,116.562,False,False,21.7,31.0,58.1,994.4,0.6,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,10.0,1.0,SOFT,10.0,True,41,11.0,False,,130.488,False,False,21.7,31.3,57.5,994.0,0.5,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,11.0,1.0,SOFT,11.0,True,1,10.0,True,,86.81,False,False,21.8,31.4,57.7,993.9,0.3,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,12.0,1.0,SOFT,12.0,True,1,10.0,True,,86.059,False,False,21.9,31.8,57.7,993.8,0.5,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,13.0,1.0,SOFT,13.0,True,1,10.0,True,,85.574,False,False,21.9,32.2,57.1,993.6,0.4,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,14.0,1.0,SOFT,14.0,True,1,10.0,True,,85.265,False,False,22.0,32.5,57.7,993.7,0.4,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,15.0,1.0,SOFT,15.0,True,1,10.0,True,,85.326,False,False,22.3,32.7,56.4,993.9,0.5,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,16.0,1.0,SOFT,16.0,True,1,10.0,True,,85.512,False,False,22.3,32.7,55.9,993.8,0.4,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,17.0,1.0,SOFT,17.0,True,1,10.0,True,,85.264,False,False,22.3,32.4,56.6,993.7,0.3,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,18.0,1.0,SOFT,18.0,True,1,10.0,True,,85.282,False,False,22.3,32.4,55.9,993.6,0.7,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,19.0,1.0,SOFT,19.0,True,1,10.0,True,,85.041,False,False,22.3,31.9,57.0,993.5,0.7,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,20.0,1.0,SOFT,20.0,True,1,10.0,True,,85.219,False,False,22.4,32.2,57.1,993.7,0.5,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,21.0,1.0,SOFT,21.0,True,1,10.0,True,,85.119,False,False,22.4,32.2,57.4,993.7,0.6,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,22.0,1.0,SOFT,22.0,True,1,10.0,False,,88.864,True,False,22.3,31.8,57.6,993.6,0.5,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,23.0,2.0,MEDIUM,1.0,True,1,14.0,False,,101.265,False,True,22.3,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,24.0,2.0,MEDIUM,2.0,True,1,14.0,True,,83.832,False,False,22.2,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,25.0,2.0,MEDIUM,3.0,True,1,14.0,True,,84.484,False,False,22.0,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,26.0,2.0,MEDIUM,4.0,True,1,14.0,True,,84.23,False,False,22.3,32.8,56.8,993.6,0.3,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,27.0,2.0,MEDIUM,5.0,True,1,14.0,True,,84.506,False,False,22.4,32.6,56.3,993.5,0.2,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,28.0,2.0,MEDIUM,6.0,True,1,13.0,True,,85.375,False,False,22.6,33.2,57.1,993.6,0.3,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,29.0,2.0,MEDIUM,7.0,True,1,11.0,True,,83.798,False,False,22.7,33.8,57.1,993.6,0.3,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,30.0,2.0,MEDIUM,8.0,True,1,11.0,True,,84.453,False,False,22.7,34.0,56.9,993.7,0.4,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,31.0,2.0,MEDIUM,9.0,True,1,11.0,True,,84.195,False,False,22.9,34.6,55.8,993.6,0.2,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,32.0,2.0,MEDIUM,10.0,True,1,11.0,True,,84.228,False,False,22.9,34.7,54.2,993.5,0.6,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,33.0,2.0,MEDIUM,11.0,True,1,11.0,True,,83.989,False,False,22.6,33.2,57.6,993.4,0.4,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,34.0,2.0,MEDIUM,12.0,True,1,11.0,True,,84.234,False,False,22.8,33.3,56.7,993.4,0.5,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,35.0,2.0,MEDIUM,13.0,True,1,11.0,True,,84.277,False,False,22.8,33.6,56.7,993.3,0.3,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,36.0,2.0,MEDIUM,14.0,True,1,11.0,True,,84.606,False,False,22.6,33.5,58.1,993.3,0.5,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,37.0,2.0,MEDIUM,15.0,True,1,10.0,True,,85.034,False,False,22.6,32.7,58.0,993.2,0.4,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,38.0,2.0,MEDIUM,16.0,True,1,10.0,True,,83.642,False,False,22.6,33.2,57.8,993.2,0.5,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,39.0,2.0,MEDIUM,17.0,True,1,11.0,False,,87.013,True,False,22.5,33.2,57.9,993.2,0.7,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,40.0,3.0,SOFT,4.0,False,1,14.0,False,,101.986,False,True,22.5,33.0,57.5,993.2,0.7,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,41.0,3.0,SOFT,5.0,False,1,14.0,True,,83.068,False,False,22.5,33.0,58.2,993.0,0.8,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,42.0,3.0,SOFT,6.0,False,1,14.0,True,,83.515,False,False,22.4,32.5,58.6,992.9,0.6,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,43.0,3.0,SOFT,7.0,False,1,14.0,True,,83.239,False,False,22.4,32.5,59.2,993.0,0.5,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,44.0,3.0,SOFT,8.0,False,1,14.0,True,,82.944,False,False,22.4,32.8,58.9,993.0,0.7,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,45.0,3.0,SOFT,9.0,False,1,14.0,True,,84.777,False,False,22.4,32.5,59.5,992.9,0.8,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,46.0,3.0,SOFT,10.0,False,1,14.0,True,,83.589,False,False,22.3,32.6,58.9,992.9,0.8,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,47.0,3.0,SOFT,11.0,False,1,13.0,True,,82.607,False,False,22.3,32.5,59.4,992.8,0.7,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,48.0,3.0,SOFT,12.0,False,1,12.0,True,,82.915,False,False,22.3,32.6,59.0,992.9,0.6,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,49.0,3.0,SOFT,13.0,False,1,12.0,True,,84.741,False,False,22.5,32.7,58.8,992.8,0.8,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,50.0,3.0,SOFT,14.0,False,1,12.0,True,,82.91,False,False,22.2,32.9,60.2,992.7,0.8,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,51.0,3.0,SOFT,15.0,False,1,12.0,True,,83.064,False,False,22.2,33.0,61.1,992.6,0.8,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,52.0,3.0,SOFT,16.0,False,1,12.0,True,,84.109,False,False,22.3,33.2,60.1,992.6,0.7,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,53.0,3.0,SOFT,17.0,False,1,12.0,True,,83.008,False,False,22.4,33.5,59.9,992.3,0.7,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,54.0,3.0,SOFT,18.0,False,1,12.0,True,,83.265,False,False,22.5,34.0,59.8,992.3,0.8,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,55.0,3.0,SOFT,19.0,False,1,12.0,True,,83.688,False,False,22.7,35.4,59.3,992.2,0.8,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,56.0,3.0,SOFT,20.0,False,1,12.0,True,,84.542,False,False,22.7,35.4,58.5,992.2,0.8,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,57.0,3.0,SOFT,21.0,False,1,12.0,True,,85.146,False,False,22.7,36.0,58.5,992.1,0.5,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,58.0,3.0,SOFT,22.0,False,1,12.0,True,,85.166,False,False,23.0,36.1,58.1,992.1,0.4,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,59.0,3.0,SOFT,23.0,False,1,11.0,True,,85.066,False,False,23.0,36.1,58.0,992.0,0.7,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,60.0,3.0,SOFT,24.0,False,1,11.0,True,,87.774,False,False,23.2,35.8,57.3,991.8,0.5,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,61.0,3.0,SOFT,25.0,False,1,10.0,True,,82.67,False,False,23.1,35.8,56.3,991.8,0.5,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,62.0,3.0,SOFT,26.0,False,1,11.0,True,,84.615,False,False,23.2,36.1,57.3,991.6,0.5,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,63.0,3.0,SOFT,27.0,False,1,11.0,True,,82.864,False,False,23.2,36.1,56.8,991.6,0.6,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,64.0,3.0,SOFT,28.0,False,1,11.0,True,,83.177,False,False,23.2,35.9,56.7,991.6,0.3,False,2021,4,Spanish Grand Prix
+STR,Aston Martin,65.0,3.0,SOFT,29.0,False,1,11.0,True,,83.643,False,False,23.3,35.6,56.6,991.6,0.4,False,2021,4,Spanish Grand Prix
+TSU,AlphaTauri,1.0,1.0,SOFT,1.0,True,1,18.0,False,,98.543,False,False,21.4,31.7,57.8,994.3,0.2,False,2021,4,Spanish Grand Prix
+TSU,AlphaTauri,2.0,1.0,SOFT,2.0,True,1,17.0,True,,87.714,False,False,21.5,31.6,58.6,994.5,0.3,False,2021,4,Spanish Grand Prix
+TSU,AlphaTauri,3.0,1.0,SOFT,3.0,True,1,17.0,True,,86.76,False,False,21.7,31.6,58.0,994.8,0.2,False,2021,4,Spanish Grand Prix
+TSU,AlphaTauri,4.0,1.0,SOFT,4.0,True,1,17.0,True,,86.189,False,False,21.8,31.7,58.0,995.0,0.2,False,2021,4,Spanish Grand Prix
+TSU,AlphaTauri,5.0,1.0,SOFT,5.0,True,1,16.0,True,,84.825,False,False,21.8,31.6,58.5,994.8,0.5,False,2021,4,Spanish Grand Prix
+TSU,AlphaTauri,6.0,1.0,SOFT,6.0,True,1,16.0,True,,85.148,False,False,21.8,31.0,58.4,994.6,0.2,False,2021,4,Spanish Grand Prix
+TSU,AlphaTauri,7.0,1.0,SOFT,7.0,True,124,,False,,,False,False,21.7,31.4,58.1,994.4,0.5,False,2021,4,Spanish Grand Prix
+RIC,McLaren,1.0,1.0,SOFT,4.0,False,1,5.0,False,,91.083,False,False,21.4,31.7,57.8,994.3,0.2,False,2021,4,Spanish Grand Prix
+RIC,McLaren,2.0,1.0,SOFT,5.0,False,1,5.0,True,,85.429,False,False,21.5,31.6,58.6,994.5,0.3,False,2021,4,Spanish Grand Prix
+RIC,McLaren,3.0,1.0,SOFT,6.0,False,1,5.0,True,,84.68,False,False,21.7,31.6,58.0,994.8,0.2,False,2021,4,Spanish Grand Prix
+RIC,McLaren,4.0,1.0,SOFT,7.0,False,1,5.0,True,,84.436,False,False,21.8,31.7,58.0,995.0,0.2,False,2021,4,Spanish Grand Prix
+RIC,McLaren,5.0,1.0,SOFT,8.0,False,1,5.0,True,,84.411,False,False,21.8,31.6,58.5,994.8,0.5,False,2021,4,Spanish Grand Prix
+RIC,McLaren,6.0,1.0,SOFT,9.0,False,1,5.0,True,,84.468,False,False,21.8,31.6,57.9,994.8,0.3,False,2021,4,Spanish Grand Prix
+RIC,McLaren,7.0,1.0,SOFT,10.0,False,1,5.0,True,,84.212,False,False,21.7,31.4,58.1,994.4,0.5,False,2021,4,Spanish Grand Prix
+RIC,McLaren,8.0,1.0,SOFT,11.0,False,124,5.0,False,,92.522,False,False,21.7,30.8,58.1,994.5,0.5,False,2021,4,Spanish Grand Prix
+RIC,McLaren,9.0,1.0,SOFT,12.0,False,4,5.0,False,,120.615,False,False,21.7,31.0,58.1,994.4,0.6,False,2021,4,Spanish Grand Prix
+RIC,McLaren,10.0,1.0,SOFT,13.0,False,41,5.0,False,,136.222,False,False,21.7,31.3,57.5,994.0,0.5,False,2021,4,Spanish Grand Prix
+RIC,McLaren,11.0,1.0,SOFT,14.0,False,1,5.0,True,,85.621,False,False,21.8,31.4,57.7,993.9,0.3,False,2021,4,Spanish Grand Prix
+RIC,McLaren,12.0,1.0,SOFT,15.0,False,1,5.0,True,,84.598,False,False,21.9,31.8,57.7,993.8,0.5,False,2021,4,Spanish Grand Prix
+RIC,McLaren,13.0,1.0,SOFT,16.0,False,1,5.0,True,,84.619,False,False,21.9,32.2,57.1,993.6,0.4,False,2021,4,Spanish Grand Prix
+RIC,McLaren,14.0,1.0,SOFT,17.0,False,1,5.0,True,,84.666,False,False,22.0,32.5,57.7,993.7,0.4,False,2021,4,Spanish Grand Prix
+RIC,McLaren,15.0,1.0,SOFT,18.0,False,1,5.0,True,,84.923,False,False,22.3,32.7,56.4,993.9,0.5,False,2021,4,Spanish Grand Prix
+RIC,McLaren,16.0,1.0,SOFT,19.0,False,1,5.0,True,,84.705,False,False,22.3,32.7,55.9,993.8,0.4,False,2021,4,Spanish Grand Prix
+RIC,McLaren,17.0,1.0,SOFT,20.0,False,1,5.0,True,,84.491,False,False,22.3,32.4,56.6,993.7,0.3,False,2021,4,Spanish Grand Prix
+RIC,McLaren,18.0,1.0,SOFT,21.0,False,1,5.0,True,,84.588,False,False,22.3,32.4,55.9,993.6,0.7,False,2021,4,Spanish Grand Prix
+RIC,McLaren,19.0,1.0,SOFT,22.0,False,1,5.0,True,,84.479,False,False,22.3,32.2,57.5,993.7,0.5,False,2021,4,Spanish Grand Prix
+RIC,McLaren,20.0,1.0,SOFT,23.0,False,1,5.0,True,,84.436,False,False,22.4,32.2,57.1,993.7,0.5,False,2021,4,Spanish Grand Prix
+RIC,McLaren,21.0,1.0,SOFT,24.0,False,1,5.0,True,,84.643,False,False,22.4,32.2,57.4,993.7,0.6,False,2021,4,Spanish Grand Prix
+RIC,McLaren,22.0,1.0,SOFT,25.0,False,1,5.0,True,,84.769,False,False,22.3,31.8,57.6,993.6,0.5,False,2021,4,Spanish Grand Prix
+RIC,McLaren,23.0,1.0,SOFT,26.0,False,1,5.0,True,,84.514,False,False,22.3,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+RIC,McLaren,24.0,1.0,SOFT,27.0,False,1,4.0,True,,84.547,False,False,22.2,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+RIC,McLaren,25.0,1.0,SOFT,28.0,False,1,5.0,False,,87.87,True,False,22.0,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+RIC,McLaren,26.0,2.0,MEDIUM,1.0,True,1,8.0,False,,102.377,False,True,22.1,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+RIC,McLaren,27.0,2.0,MEDIUM,2.0,True,1,7.0,True,,83.073,False,False,22.4,32.6,56.3,993.5,0.2,False,2021,4,Spanish Grand Prix
+RIC,McLaren,28.0,2.0,MEDIUM,3.0,True,1,6.0,True,,83.316,False,False,22.5,32.9,58.4,993.7,0.1,False,2021,4,Spanish Grand Prix
+RIC,McLaren,29.0,2.0,MEDIUM,4.0,True,1,5.0,True,,84.012,False,False,22.7,33.8,57.1,993.6,0.3,False,2021,4,Spanish Grand Prix
+RIC,McLaren,30.0,2.0,MEDIUM,5.0,True,1,5.0,True,,83.545,False,False,22.7,34.0,56.9,993.7,0.4,False,2021,4,Spanish Grand Prix
+RIC,McLaren,31.0,2.0,MEDIUM,6.0,True,1,5.0,True,,83.047,False,False,22.9,34.6,55.8,993.6,0.2,False,2021,4,Spanish Grand Prix
+RIC,McLaren,32.0,2.0,MEDIUM,7.0,True,1,5.0,True,,83.14,False,False,22.9,34.7,54.2,993.5,0.6,False,2021,4,Spanish Grand Prix
+RIC,McLaren,33.0,2.0,MEDIUM,8.0,True,1,5.0,True,,83.049,False,False,22.6,34.4,56.5,993.5,0.4,False,2021,4,Spanish Grand Prix
+RIC,McLaren,34.0,2.0,MEDIUM,9.0,True,1,5.0,True,,83.045,False,False,22.8,33.3,56.7,993.4,0.5,False,2021,4,Spanish Grand Prix
+RIC,McLaren,35.0,2.0,MEDIUM,10.0,True,1,5.0,True,,82.969,False,False,22.8,33.6,56.7,993.3,0.3,False,2021,4,Spanish Grand Prix
+RIC,McLaren,36.0,2.0,MEDIUM,11.0,True,1,5.0,True,,83.142,False,False,22.7,33.6,57.0,993.4,0.8,False,2021,4,Spanish Grand Prix
+RIC,McLaren,37.0,2.0,MEDIUM,12.0,True,1,5.0,True,,82.953,False,False,22.6,32.7,58.0,993.2,0.4,False,2021,4,Spanish Grand Prix
+RIC,McLaren,38.0,2.0,MEDIUM,13.0,True,1,5.0,True,,83.026,False,False,22.6,32.9,58.1,993.2,0.3,False,2021,4,Spanish Grand Prix
+RIC,McLaren,39.0,2.0,MEDIUM,14.0,True,1,5.0,True,,83.006,False,False,22.5,33.2,57.9,993.2,0.7,False,2021,4,Spanish Grand Prix
+RIC,McLaren,40.0,2.0,MEDIUM,15.0,True,1,5.0,True,,83.352,False,False,22.5,33.0,57.5,993.2,0.7,False,2021,4,Spanish Grand Prix
+RIC,McLaren,41.0,2.0,MEDIUM,16.0,True,1,5.0,True,,83.719,False,False,22.5,33.0,58.1,992.9,0.6,False,2021,4,Spanish Grand Prix
+RIC,McLaren,42.0,2.0,MEDIUM,17.0,True,1,5.0,True,,83.364,False,False,22.4,32.5,58.4,993.0,0.7,False,2021,4,Spanish Grand Prix
+RIC,McLaren,43.0,2.0,MEDIUM,18.0,True,1,5.0,True,,83.433,False,False,22.4,32.5,58.6,992.9,0.6,False,2021,4,Spanish Grand Prix
+RIC,McLaren,44.0,2.0,MEDIUM,19.0,True,1,5.0,True,,82.966,False,False,22.4,32.8,58.9,993.0,0.7,False,2021,4,Spanish Grand Prix
+RIC,McLaren,45.0,2.0,MEDIUM,20.0,True,1,5.0,True,,83.303,False,False,22.4,32.6,58.8,992.9,0.6,False,2021,4,Spanish Grand Prix
+RIC,McLaren,46.0,2.0,MEDIUM,21.0,True,1,6.0,False,,88.536,True,False,22.4,32.5,59.5,992.9,0.8,False,2021,4,Spanish Grand Prix
+RIC,McLaren,47.0,3.0,SOFT,2.0,False,1,8.0,False,,101.018,False,True,22.3,32.5,59.2,992.8,0.5,False,2021,4,Spanish Grand Prix
+RIC,McLaren,48.0,3.0,SOFT,3.0,False,1,8.0,True,,82.58,False,False,22.3,32.6,59.0,992.9,0.6,False,2021,4,Spanish Grand Prix
+RIC,McLaren,49.0,3.0,SOFT,4.0,False,1,7.0,True,,83.428,False,False,22.5,32.7,58.8,992.8,0.8,False,2021,4,Spanish Grand Prix
+RIC,McLaren,50.0,3.0,SOFT,5.0,False,1,7.0,True,,82.437,False,False,22.4,32.9,58.8,992.8,0.9,False,2021,4,Spanish Grand Prix
+RIC,McLaren,51.0,3.0,SOFT,6.0,False,1,7.0,True,,84.413,False,False,22.2,33.0,61.1,992.6,0.8,False,2021,4,Spanish Grand Prix
+RIC,McLaren,52.0,3.0,SOFT,7.0,False,1,6.0,True,,82.604,False,False,22.3,33.2,60.1,992.6,0.7,False,2021,4,Spanish Grand Prix
+RIC,McLaren,53.0,3.0,SOFT,8.0,False,1,6.0,True,,82.746,False,False,22.4,33.2,59.9,992.4,0.7,False,2021,4,Spanish Grand Prix
+RIC,McLaren,54.0,3.0,SOFT,9.0,False,1,6.0,True,,82.267,False,False,22.5,34.0,59.8,992.3,0.8,False,2021,4,Spanish Grand Prix
+RIC,McLaren,55.0,3.0,SOFT,10.0,False,1,6.0,True,,81.993,False,False,22.6,35.2,58.7,992.2,0.6,False,2021,4,Spanish Grand Prix
+RIC,McLaren,56.0,3.0,SOFT,11.0,False,1,6.0,True,,82.036,False,False,22.7,35.4,58.5,992.2,0.8,False,2021,4,Spanish Grand Prix
+RIC,McLaren,57.0,3.0,SOFT,12.0,False,1,6.0,True,,81.86,False,False,22.7,36.0,58.5,992.1,0.5,False,2021,4,Spanish Grand Prix
+RIC,McLaren,58.0,3.0,SOFT,13.0,False,1,6.0,True,,82.256,False,False,22.7,36.2,58.4,992.0,0.5,False,2021,4,Spanish Grand Prix
+RIC,McLaren,59.0,3.0,SOFT,14.0,False,1,6.0,True,,82.531,False,False,23.0,36.1,58.0,992.0,0.7,False,2021,4,Spanish Grand Prix
+RIC,McLaren,60.0,3.0,SOFT,15.0,False,1,6.0,True,,81.853,False,False,23.2,35.8,57.2,992.0,0.8,False,2021,4,Spanish Grand Prix
+RIC,McLaren,61.0,3.0,SOFT,16.0,False,1,6.0,True,,82.091,False,False,23.2,35.8,57.3,991.8,0.5,False,2021,4,Spanish Grand Prix
+RIC,McLaren,62.0,3.0,SOFT,17.0,False,1,6.0,True,,82.123,False,False,23.1,35.8,57.0,991.7,0.6,False,2021,4,Spanish Grand Prix
+RIC,McLaren,63.0,3.0,SOFT,18.0,False,1,6.0,True,,82.067,False,False,23.2,36.1,57.3,991.6,0.5,False,2021,4,Spanish Grand Prix
+RIC,McLaren,64.0,3.0,SOFT,19.0,False,1,6.0,True,,82.489,False,False,23.2,35.9,56.7,991.6,0.3,False,2021,4,Spanish Grand Prix
+RIC,McLaren,65.0,3.0,SOFT,20.0,False,1,6.0,True,,82.298,False,False,23.2,35.9,56.2,991.6,0.5,False,2021,4,Spanish Grand Prix
+RIC,McLaren,66.0,3.0,SOFT,21.0,False,1,6.0,True,,82.438,False,False,23.3,35.6,56.6,991.6,0.4,False,2021,4,Spanish Grand Prix
+OCO,Alpine,1.0,1.0,SOFT,4.0,False,1,7.0,False,,92.775,False,False,21.4,31.7,57.8,994.3,0.2,False,2021,4,Spanish Grand Prix
+OCO,Alpine,2.0,1.0,SOFT,5.0,False,1,7.0,True,,85.631,False,False,21.5,31.6,58.6,994.5,0.3,False,2021,4,Spanish Grand Prix
+OCO,Alpine,3.0,1.0,SOFT,6.0,False,1,7.0,True,,85.236,False,False,21.7,31.6,58.0,994.8,0.2,False,2021,4,Spanish Grand Prix
+OCO,Alpine,4.0,1.0,SOFT,7.0,False,1,7.0,True,,84.858,False,False,21.8,31.7,58.0,995.0,0.2,False,2021,4,Spanish Grand Prix
+OCO,Alpine,5.0,1.0,SOFT,8.0,False,1,7.0,True,,84.449,False,False,21.8,31.6,58.5,994.8,0.5,False,2021,4,Spanish Grand Prix
+OCO,Alpine,6.0,1.0,SOFT,9.0,False,1,7.0,True,,84.906,False,False,21.8,31.6,57.9,994.8,0.3,False,2021,4,Spanish Grand Prix
+OCO,Alpine,7.0,1.0,SOFT,10.0,False,1,7.0,True,,84.617,False,False,21.7,31.4,58.1,994.4,0.5,False,2021,4,Spanish Grand Prix
+OCO,Alpine,8.0,1.0,SOFT,11.0,False,124,7.0,False,,93.985,False,False,21.7,30.8,58.1,994.5,0.5,False,2021,4,Spanish Grand Prix
+OCO,Alpine,9.0,1.0,SOFT,12.0,False,4,7.0,False,,117.57,False,False,21.7,31.0,58.1,994.4,0.6,False,2021,4,Spanish Grand Prix
+OCO,Alpine,10.0,1.0,SOFT,13.0,False,41,7.0,False,,135.246,False,False,21.7,31.3,57.5,994.0,0.5,False,2021,4,Spanish Grand Prix
+OCO,Alpine,11.0,1.0,SOFT,14.0,False,1,7.0,True,,86.308,False,False,21.8,31.4,57.7,993.9,0.3,False,2021,4,Spanish Grand Prix
+OCO,Alpine,12.0,1.0,SOFT,15.0,False,1,7.0,True,,85.262,False,False,21.9,31.8,57.7,993.8,0.5,False,2021,4,Spanish Grand Prix
+OCO,Alpine,13.0,1.0,SOFT,16.0,False,1,7.0,True,,85.014,False,False,21.9,32.2,57.1,993.6,0.4,False,2021,4,Spanish Grand Prix
+OCO,Alpine,14.0,1.0,SOFT,17.0,False,1,7.0,True,,84.952,False,False,22.0,32.5,57.7,993.7,0.4,False,2021,4,Spanish Grand Prix
+OCO,Alpine,15.0,1.0,SOFT,18.0,False,1,7.0,True,,84.906,False,False,22.3,32.7,56.4,993.9,0.5,False,2021,4,Spanish Grand Prix
+OCO,Alpine,16.0,1.0,SOFT,19.0,False,1,7.0,True,,84.954,False,False,22.3,32.7,55.9,993.8,0.4,False,2021,4,Spanish Grand Prix
+OCO,Alpine,17.0,1.0,SOFT,20.0,False,1,7.0,True,,84.623,False,False,22.3,32.4,56.6,993.7,0.3,False,2021,4,Spanish Grand Prix
+OCO,Alpine,18.0,1.0,SOFT,21.0,False,1,7.0,True,,84.886,False,False,22.3,32.4,55.9,993.6,0.7,False,2021,4,Spanish Grand Prix
+OCO,Alpine,19.0,1.0,SOFT,22.0,False,1,7.0,True,,84.729,False,False,22.3,32.2,57.5,993.7,0.5,False,2021,4,Spanish Grand Prix
+OCO,Alpine,20.0,1.0,SOFT,23.0,False,1,7.0,True,,85.167,False,False,22.4,32.2,57.1,993.7,0.5,False,2021,4,Spanish Grand Prix
+OCO,Alpine,21.0,1.0,SOFT,24.0,False,1,7.0,True,,85.228,False,False,22.4,32.2,57.4,993.7,0.6,False,2021,4,Spanish Grand Prix
+OCO,Alpine,22.0,1.0,SOFT,25.0,False,1,7.0,True,,85.145,False,False,22.3,31.8,57.6,993.6,0.5,False,2021,4,Spanish Grand Prix
+OCO,Alpine,23.0,1.0,SOFT,26.0,False,1,7.0,False,,88.11,True,False,22.3,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+OCO,Alpine,24.0,2.0,MEDIUM,1.0,True,1,12.0,False,,103.206,False,True,22.2,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+OCO,Alpine,25.0,2.0,MEDIUM,2.0,True,1,12.0,True,,84.122,False,False,22.0,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+OCO,Alpine,26.0,2.0,MEDIUM,3.0,True,1,12.0,True,,84.926,False,False,22.3,32.8,56.8,993.6,0.3,False,2021,4,Spanish Grand Prix
+OCO,Alpine,27.0,2.0,MEDIUM,4.0,True,1,10.0,True,,83.98,False,False,22.4,32.6,56.3,993.5,0.2,False,2021,4,Spanish Grand Prix
+OCO,Alpine,28.0,2.0,MEDIUM,5.0,True,1,10.0,True,,84.085,False,False,22.6,33.2,57.1,993.6,0.3,False,2021,4,Spanish Grand Prix
+OCO,Alpine,29.0,2.0,MEDIUM,6.0,True,1,9.0,True,,83.955,False,False,22.7,33.8,57.1,993.6,0.3,False,2021,4,Spanish Grand Prix
+OCO,Alpine,30.0,2.0,MEDIUM,7.0,True,1,9.0,True,,84.226,False,False,22.7,34.0,56.9,993.7,0.4,False,2021,4,Spanish Grand Prix
+OCO,Alpine,31.0,2.0,MEDIUM,8.0,True,1,9.0,True,,83.873,False,False,22.9,34.6,55.8,993.6,0.2,False,2021,4,Spanish Grand Prix
+OCO,Alpine,32.0,2.0,MEDIUM,9.0,True,1,9.0,True,,84.213,False,False,22.9,34.7,54.2,993.5,0.6,False,2021,4,Spanish Grand Prix
+OCO,Alpine,33.0,2.0,MEDIUM,10.0,True,1,9.0,True,,84.326,False,False,22.6,33.2,57.6,993.4,0.4,False,2021,4,Spanish Grand Prix
+OCO,Alpine,34.0,2.0,MEDIUM,11.0,True,1,9.0,True,,84.204,False,False,22.8,33.3,56.7,993.4,0.5,False,2021,4,Spanish Grand Prix
+OCO,Alpine,35.0,2.0,MEDIUM,12.0,True,1,8.0,True,,84.272,False,False,22.8,33.6,56.7,993.3,0.3,False,2021,4,Spanish Grand Prix
+OCO,Alpine,36.0,2.0,MEDIUM,13.0,True,1,8.0,True,,84.119,False,False,22.6,33.5,58.1,993.3,0.5,False,2021,4,Spanish Grand Prix
+OCO,Alpine,37.0,2.0,MEDIUM,14.0,True,1,8.0,True,,83.999,False,False,22.6,32.7,58.0,993.2,0.4,False,2021,4,Spanish Grand Prix
+OCO,Alpine,38.0,2.0,MEDIUM,15.0,True,1,8.0,True,,83.823,False,False,22.6,33.2,57.8,993.2,0.5,False,2021,4,Spanish Grand Prix
+OCO,Alpine,39.0,2.0,MEDIUM,16.0,True,1,8.0,True,,83.745,False,False,22.5,33.2,57.9,993.2,0.7,False,2021,4,Spanish Grand Prix
+OCO,Alpine,40.0,2.0,MEDIUM,17.0,True,1,8.0,True,,83.452,False,False,22.5,33.0,57.5,993.2,0.7,False,2021,4,Spanish Grand Prix
+OCO,Alpine,41.0,2.0,MEDIUM,18.0,True,1,8.0,True,,83.484,False,False,22.5,33.0,58.2,993.0,0.8,False,2021,4,Spanish Grand Prix
+OCO,Alpine,42.0,2.0,MEDIUM,19.0,True,1,8.0,True,,83.466,False,False,22.4,32.5,58.4,993.0,0.7,False,2021,4,Spanish Grand Prix
+OCO,Alpine,43.0,2.0,MEDIUM,20.0,True,1,8.0,True,,83.64,False,False,22.4,32.5,59.2,993.0,0.5,False,2021,4,Spanish Grand Prix
+OCO,Alpine,44.0,2.0,MEDIUM,21.0,True,1,8.0,True,,83.472,False,False,22.4,32.8,58.9,993.0,0.7,False,2021,4,Spanish Grand Prix
+OCO,Alpine,45.0,2.0,MEDIUM,22.0,True,1,8.0,True,,83.353,False,False,22.4,32.6,58.8,992.9,0.6,False,2021,4,Spanish Grand Prix
+OCO,Alpine,46.0,2.0,MEDIUM,23.0,True,1,8.0,True,,83.311,False,False,22.3,32.6,58.9,992.9,0.8,False,2021,4,Spanish Grand Prix
+OCO,Alpine,47.0,2.0,MEDIUM,24.0,True,1,6.0,True,,83.799,False,False,22.3,32.5,59.2,992.8,0.5,False,2021,4,Spanish Grand Prix
+OCO,Alpine,48.0,2.0,MEDIUM,25.0,True,1,6.0,True,,83.611,False,False,22.3,32.5,59.4,992.8,0.7,False,2021,4,Spanish Grand Prix
+OCO,Alpine,49.0,2.0,MEDIUM,26.0,True,1,6.0,True,,83.583,False,False,22.5,32.7,58.8,992.8,0.8,False,2021,4,Spanish Grand Prix
+OCO,Alpine,50.0,2.0,MEDIUM,27.0,True,1,6.0,True,,83.793,False,False,22.4,32.9,58.8,992.8,0.9,False,2021,4,Spanish Grand Prix
+OCO,Alpine,51.0,2.0,MEDIUM,28.0,True,1,6.0,True,,84.691,False,False,22.2,33.0,61.1,992.6,0.8,False,2021,4,Spanish Grand Prix
+OCO,Alpine,52.0,2.0,MEDIUM,29.0,True,1,7.0,True,,85.589,False,False,22.3,33.2,60.1,992.6,0.7,False,2021,4,Spanish Grand Prix
+OCO,Alpine,53.0,2.0,MEDIUM,30.0,True,1,8.0,True,,85.088,False,False,22.4,33.2,59.9,992.4,0.7,False,2021,4,Spanish Grand Prix
+OCO,Alpine,54.0,2.0,MEDIUM,31.0,True,1,8.0,True,,84.758,False,False,22.5,34.0,59.8,992.3,0.8,False,2021,4,Spanish Grand Prix
+OCO,Alpine,55.0,2.0,MEDIUM,32.0,True,1,8.0,True,,86.767,False,False,22.6,35.2,58.7,992.2,0.6,False,2021,4,Spanish Grand Prix
+OCO,Alpine,56.0,2.0,MEDIUM,33.0,True,1,8.0,True,,86.157,False,False,22.7,35.4,58.5,992.2,0.8,False,2021,4,Spanish Grand Prix
+OCO,Alpine,57.0,2.0,MEDIUM,34.0,True,1,8.0,True,,84.52,False,False,22.7,36.0,58.5,992.1,0.5,False,2021,4,Spanish Grand Prix
+OCO,Alpine,58.0,2.0,MEDIUM,35.0,True,1,8.0,True,,84.479,False,False,23.0,36.1,58.1,992.1,0.4,False,2021,4,Spanish Grand Prix
+OCO,Alpine,59.0,2.0,MEDIUM,36.0,True,1,8.0,True,,85.084,False,False,23.0,36.1,58.0,992.0,0.7,False,2021,4,Spanish Grand Prix
+OCO,Alpine,60.0,2.0,MEDIUM,37.0,True,1,8.0,True,,84.941,False,False,23.2,35.8,57.2,992.0,0.8,False,2021,4,Spanish Grand Prix
+OCO,Alpine,61.0,2.0,MEDIUM,38.0,True,1,9.0,True,,86.208,False,False,23.1,35.8,56.3,991.8,0.5,False,2021,4,Spanish Grand Prix
+OCO,Alpine,62.0,2.0,MEDIUM,39.0,True,1,9.0,True,,86.775,False,False,23.1,35.8,57.0,991.7,0.6,False,2021,4,Spanish Grand Prix
+OCO,Alpine,63.0,2.0,MEDIUM,40.0,True,1,9.0,True,,85.23,False,False,23.2,36.1,56.8,991.6,0.6,False,2021,4,Spanish Grand Prix
+OCO,Alpine,64.0,2.0,MEDIUM,41.0,True,1,9.0,True,,86.766,False,False,23.2,35.9,56.7,991.6,0.3,False,2021,4,Spanish Grand Prix
+OCO,Alpine,65.0,2.0,MEDIUM,42.0,True,1,9.0,True,,86.593,False,False,23.3,35.6,56.6,991.6,0.4,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,1.0,1.0,SOFT,4.0,False,1,1.0,False,,86.19,False,False,21.4,31.7,57.8,994.3,0.2,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,2.0,1.0,SOFT,5.0,False,1,1.0,True,,83.561,False,False,21.5,31.6,58.6,994.5,0.3,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,3.0,1.0,SOFT,6.0,False,1,1.0,True,,83.25,False,False,21.7,31.6,58.0,994.8,0.2,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,4.0,1.0,SOFT,7.0,False,1,1.0,True,,83.209,False,False,21.7,31.8,57.9,994.8,0.4,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,5.0,1.0,SOFT,8.0,False,1,1.0,True,,83.206,False,False,21.8,31.6,58.5,994.8,0.5,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,6.0,1.0,SOFT,9.0,False,1,1.0,True,,83.227,False,False,21.8,31.6,57.9,994.8,0.3,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,7.0,1.0,SOFT,10.0,False,1,1.0,True,,83.09,False,False,21.7,31.4,58.1,994.4,0.5,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,8.0,1.0,SOFT,11.0,False,124,1.0,False,,85.483,False,False,21.7,30.8,58.1,994.5,0.5,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,9.0,1.0,SOFT,12.0,False,4,1.0,False,,134.88,False,False,21.6,30.7,58.2,994.4,0.7,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,10.0,1.0,SOFT,13.0,False,41,1.0,False,,139.896,False,False,21.7,31.3,57.5,994.0,0.5,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,11.0,1.0,SOFT,14.0,False,1,1.0,True,,83.251,False,False,21.8,31.4,57.7,993.9,0.3,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,12.0,1.0,SOFT,15.0,False,1,1.0,True,,83.297,False,False,21.9,31.6,57.3,993.8,0.2,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,13.0,1.0,SOFT,16.0,False,1,1.0,True,,83.009,False,False,21.9,32.2,57.1,993.6,0.4,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,14.0,1.0,SOFT,17.0,False,1,1.0,True,,83.155,False,False,22.0,32.5,57.7,993.7,0.4,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,15.0,1.0,SOFT,18.0,False,1,1.0,True,,83.152,False,False,22.3,32.7,56.4,993.9,0.5,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,16.0,1.0,SOFT,19.0,False,1,1.0,True,,83.515,False,False,22.3,32.7,55.9,993.8,0.4,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,17.0,1.0,SOFT,20.0,False,1,1.0,True,,83.263,False,False,22.3,32.4,56.0,993.7,0.3,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,18.0,1.0,SOFT,21.0,False,1,1.0,True,,83.289,False,False,22.3,32.4,55.9,993.6,0.7,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,19.0,1.0,SOFT,22.0,False,1,1.0,True,,83.317,False,False,22.3,32.2,57.5,993.7,0.5,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,20.0,1.0,SOFT,23.0,False,1,1.0,True,,83.362,False,False,22.4,32.2,57.1,993.7,0.5,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,21.0,1.0,SOFT,24.0,False,1,1.0,True,,83.46,False,False,22.4,32.2,57.4,993.7,0.6,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,22.0,1.0,SOFT,25.0,False,1,1.0,True,,83.513,False,False,22.4,32.1,58.1,993.7,0.7,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,23.0,1.0,SOFT,26.0,False,1,1.0,True,,83.729,False,False,22.3,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,24.0,1.0,SOFT,27.0,False,1,2.0,False,,88.038,True,False,22.2,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,25.0,2.0,MEDIUM,1.0,True,1,3.0,False,,101.545,False,True,22.0,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,26.0,2.0,MEDIUM,2.0,True,1,3.0,True,,81.411,False,False,22.1,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,27.0,2.0,MEDIUM,3.0,True,1,3.0,True,,82.171,False,False,22.4,32.6,56.3,993.5,0.2,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,28.0,2.0,MEDIUM,4.0,True,1,2.0,True,,82.258,False,False,22.5,32.9,58.4,993.7,0.1,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,29.0,2.0,MEDIUM,5.0,True,1,1.0,True,,82.446,False,False,22.6,33.2,57.1,993.6,0.3,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,30.0,2.0,MEDIUM,6.0,True,1,1.0,True,,82.621,False,False,22.7,34.0,56.9,993.7,0.4,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,31.0,2.0,MEDIUM,7.0,True,1,1.0,True,,82.714,False,False,22.7,34.4,56.6,993.6,0.4,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,32.0,2.0,MEDIUM,8.0,True,1,1.0,True,,82.456,False,False,22.9,34.6,55.8,993.6,0.2,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,33.0,2.0,MEDIUM,9.0,True,1,1.0,True,,82.131,False,False,22.6,34.4,56.5,993.5,0.4,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,34.0,2.0,MEDIUM,10.0,True,1,1.0,True,,81.533,False,False,22.6,33.2,57.6,993.4,0.4,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,35.0,2.0,MEDIUM,11.0,True,1,1.0,True,,81.571,False,False,22.8,33.6,56.7,993.3,0.3,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,36.0,2.0,MEDIUM,12.0,True,1,1.0,True,,81.487,False,False,22.7,33.6,57.0,993.4,0.8,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,37.0,2.0,MEDIUM,13.0,True,1,1.0,True,,81.872,False,False,22.6,33.5,58.1,993.3,0.5,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,38.0,2.0,MEDIUM,14.0,True,1,1.0,True,,81.727,False,False,22.6,32.9,58.1,993.2,0.3,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,39.0,2.0,MEDIUM,15.0,True,1,1.0,True,,82.084,False,False,22.6,33.2,57.8,993.2,0.5,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,40.0,2.0,MEDIUM,16.0,True,1,1.0,True,,81.99,False,False,22.5,33.2,57.9,993.2,0.7,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,41.0,2.0,MEDIUM,17.0,True,1,1.0,True,,81.717,False,False,22.5,33.0,58.1,992.9,0.6,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,42.0,2.0,MEDIUM,18.0,True,1,1.0,True,,82.118,False,False,22.5,33.0,58.2,993.0,0.8,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,43.0,2.0,MEDIUM,19.0,True,1,1.0,True,,81.632,False,False,22.4,32.5,58.4,993.0,0.7,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,44.0,2.0,MEDIUM,20.0,True,1,1.0,True,,81.886,False,False,22.4,32.5,59.2,993.0,0.5,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,45.0,2.0,MEDIUM,21.0,True,1,1.0,True,,81.987,False,False,22.4,32.8,58.9,993.0,0.7,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,46.0,2.0,MEDIUM,22.0,True,1,1.0,True,,82.473,False,False,22.4,32.5,59.5,992.9,0.8,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,47.0,2.0,MEDIUM,23.0,True,1,1.0,True,,82.589,False,False,22.3,32.6,58.9,992.9,0.8,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,48.0,2.0,MEDIUM,24.0,True,1,1.0,True,,83.039,False,False,22.3,32.5,59.2,992.8,0.5,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,49.0,2.0,MEDIUM,25.0,True,1,1.0,True,,82.924,False,False,22.3,32.6,59.0,992.9,0.6,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,50.0,2.0,MEDIUM,26.0,True,1,1.0,True,,82.34,False,False,22.5,32.7,58.8,992.8,0.8,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,51.0,2.0,MEDIUM,27.0,True,1,1.0,True,,82.513,False,False,22.4,32.9,58.8,992.8,0.9,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,52.0,2.0,MEDIUM,28.0,True,1,1.0,True,,82.358,False,False,22.2,33.0,61.1,992.6,0.8,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,53.0,2.0,MEDIUM,29.0,True,1,1.0,True,,82.168,False,False,22.3,33.2,60.1,992.6,0.7,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,54.0,2.0,MEDIUM,30.0,True,1,1.0,True,,82.529,False,False,22.4,33.5,59.9,992.3,0.7,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,55.0,2.0,MEDIUM,31.0,True,1,1.0,True,,82.664,False,False,22.5,34.0,59.8,992.3,0.8,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,56.0,2.0,MEDIUM,32.0,True,1,1.0,True,,82.923,False,False,22.6,35.2,58.7,992.2,0.6,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,57.0,2.0,MEDIUM,33.0,True,1,1.0,True,,82.554,False,False,22.7,35.4,58.5,992.2,0.8,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,58.0,2.0,MEDIUM,34.0,True,1,1.0,True,,82.411,False,False,22.7,36.0,58.5,992.1,0.5,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,59.0,2.0,MEDIUM,35.0,True,1,1.0,True,,82.546,False,False,22.7,36.2,58.4,992.0,0.5,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,60.0,2.0,MEDIUM,36.0,True,1,2.0,False,,88.448,True,False,23.0,36.1,58.0,992.0,0.7,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,61.0,3.0,SOFT,1.0,True,1,2.0,False,,101.338,False,True,23.2,35.8,57.2,992.0,0.8,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,62.0,3.0,SOFT,2.0,True,1,2.0,True,,78.149,False,False,23.1,35.8,56.3,991.8,0.5,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,63.0,3.0,SOFT,3.0,True,1,2.0,True,,80.216,False,False,23.1,35.8,57.0,991.7,0.6,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,64.0,3.0,SOFT,4.0,True,1,2.0,True,,79.619,False,False,23.2,36.1,56.8,991.6,0.6,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,65.0,3.0,SOFT,5.0,True,1,2.0,True,,80.146,False,False,23.2,35.9,56.7,991.6,0.3,False,2021,4,Spanish Grand Prix
+VER,Red Bull Racing,66.0,3.0,SOFT,6.0,True,1,2.0,True,,80.875,False,False,23.2,35.9,56.2,991.6,0.5,False,2021,4,Spanish Grand Prix
+NOR,McLaren,1.0,1.0,SOFT,4.0,False,1,9.0,False,,93.959,False,False,21.4,31.7,57.8,994.3,0.2,False,2021,4,Spanish Grand Prix
+NOR,McLaren,2.0,1.0,SOFT,5.0,False,1,9.0,True,,86.5,False,False,21.5,31.6,58.6,994.5,0.3,False,2021,4,Spanish Grand Prix
+NOR,McLaren,3.0,1.0,SOFT,6.0,False,1,9.0,True,,85.746,False,False,21.7,31.6,58.0,994.8,0.2,False,2021,4,Spanish Grand Prix
+NOR,McLaren,4.0,1.0,SOFT,7.0,False,1,9.0,True,,84.945,False,False,21.8,31.7,58.0,995.0,0.2,False,2021,4,Spanish Grand Prix
+NOR,McLaren,5.0,1.0,SOFT,8.0,False,1,9.0,True,,84.95,False,False,21.8,31.6,58.5,994.8,0.5,False,2021,4,Spanish Grand Prix
+NOR,McLaren,6.0,1.0,SOFT,9.0,False,1,9.0,True,,85.13,False,False,21.8,31.0,58.4,994.6,0.2,False,2021,4,Spanish Grand Prix
+NOR,McLaren,7.0,1.0,SOFT,10.0,False,12,9.0,True,,84.853,False,False,21.7,31.4,58.1,994.4,0.5,False,2021,4,Spanish Grand Prix
+NOR,McLaren,8.0,1.0,SOFT,11.0,False,24,9.0,False,,94.755,False,False,21.7,30.8,58.1,994.5,0.5,False,2021,4,Spanish Grand Prix
+NOR,McLaren,9.0,1.0,SOFT,12.0,False,4,9.0,False,,117.441,False,False,21.7,31.0,58.1,994.4,0.6,False,2021,4,Spanish Grand Prix
+NOR,McLaren,10.0,1.0,SOFT,13.0,False,41,9.0,False,,131.688,False,False,21.7,31.3,57.5,994.0,0.5,False,2021,4,Spanish Grand Prix
+NOR,McLaren,11.0,1.0,SOFT,14.0,False,1,9.0,True,,87.143,False,False,21.8,31.4,57.7,993.9,0.3,False,2021,4,Spanish Grand Prix
+NOR,McLaren,12.0,1.0,SOFT,15.0,False,1,9.0,True,,85.919,False,False,21.9,31.8,57.7,993.8,0.5,False,2021,4,Spanish Grand Prix
+NOR,McLaren,13.0,1.0,SOFT,16.0,False,1,9.0,True,,85.244,False,False,21.9,32.2,57.1,993.6,0.4,False,2021,4,Spanish Grand Prix
+NOR,McLaren,14.0,1.0,SOFT,17.0,False,1,9.0,True,,85.485,False,False,22.0,32.5,57.7,993.7,0.4,False,2021,4,Spanish Grand Prix
+NOR,McLaren,15.0,1.0,SOFT,18.0,False,1,9.0,True,,85.077,False,False,22.3,32.7,56.4,993.9,0.5,False,2021,4,Spanish Grand Prix
+NOR,McLaren,16.0,1.0,SOFT,19.0,False,1,9.0,True,,85.052,False,False,22.3,32.7,55.9,993.8,0.4,False,2021,4,Spanish Grand Prix
+NOR,McLaren,17.0,1.0,SOFT,20.0,False,1,9.0,True,,85.599,False,False,22.3,32.4,56.6,993.7,0.3,False,2021,4,Spanish Grand Prix
+NOR,McLaren,18.0,1.0,SOFT,21.0,False,1,9.0,True,,85.179,False,False,22.3,32.4,55.9,993.6,0.7,False,2021,4,Spanish Grand Prix
+NOR,McLaren,19.0,1.0,SOFT,22.0,False,1,9.0,True,,84.615,False,False,22.3,31.9,57.0,993.5,0.7,False,2021,4,Spanish Grand Prix
+NOR,McLaren,20.0,1.0,SOFT,23.0,False,1,9.0,True,,84.485,False,False,22.4,32.2,57.1,993.7,0.5,False,2021,4,Spanish Grand Prix
+NOR,McLaren,21.0,1.0,SOFT,24.0,False,1,9.0,True,,84.792,False,False,22.4,32.2,57.4,993.7,0.6,False,2021,4,Spanish Grand Prix
+NOR,McLaren,22.0,1.0,SOFT,25.0,False,1,8.0,True,,84.783,False,False,22.3,31.8,57.6,993.6,0.5,False,2021,4,Spanish Grand Prix
+NOR,McLaren,23.0,1.0,SOFT,26.0,False,1,8.0,False,,87.125,True,False,22.3,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+NOR,McLaren,24.0,2.0,MEDIUM,1.0,True,1,13.0,False,,103.909,False,True,22.2,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+NOR,McLaren,25.0,2.0,MEDIUM,2.0,True,1,13.0,True,,84.378,False,False,22.0,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+NOR,McLaren,26.0,2.0,MEDIUM,3.0,True,1,13.0,True,,84.395,False,False,22.3,32.8,56.8,993.6,0.3,False,2021,4,Spanish Grand Prix
+NOR,McLaren,27.0,2.0,MEDIUM,4.0,True,1,13.0,True,,84.43,False,False,22.4,32.6,56.3,993.5,0.2,False,2021,4,Spanish Grand Prix
+NOR,McLaren,28.0,2.0,MEDIUM,5.0,True,1,11.0,True,,84.127,False,False,22.6,33.2,57.1,993.6,0.3,False,2021,4,Spanish Grand Prix
+NOR,McLaren,29.0,2.0,MEDIUM,6.0,True,1,10.0,True,,84.308,False,False,22.7,33.8,57.1,993.6,0.3,False,2021,4,Spanish Grand Prix
+NOR,McLaren,30.0,2.0,MEDIUM,7.0,True,1,10.0,True,,84.379,False,False,22.7,34.0,56.9,993.7,0.4,False,2021,4,Spanish Grand Prix
+NOR,McLaren,31.0,2.0,MEDIUM,8.0,True,1,10.0,True,,84.438,False,False,22.9,34.6,55.8,993.6,0.2,False,2021,4,Spanish Grand Prix
+NOR,McLaren,32.0,2.0,MEDIUM,9.0,True,1,10.0,True,,84.053,False,False,22.9,34.7,54.2,993.5,0.6,False,2021,4,Spanish Grand Prix
+NOR,McLaren,33.0,2.0,MEDIUM,10.0,True,1,10.0,True,,84.08,False,False,22.6,33.2,57.6,993.4,0.4,False,2021,4,Spanish Grand Prix
+NOR,McLaren,34.0,2.0,MEDIUM,11.0,True,1,10.0,True,,84.12,False,False,22.8,33.3,56.7,993.4,0.5,False,2021,4,Spanish Grand Prix
+NOR,McLaren,35.0,2.0,MEDIUM,12.0,True,1,10.0,True,,84.276,False,False,22.8,33.6,56.7,993.3,0.3,False,2021,4,Spanish Grand Prix
+NOR,McLaren,36.0,2.0,MEDIUM,13.0,True,1,10.0,True,,84.933,False,False,22.6,33.5,58.1,993.3,0.5,False,2021,4,Spanish Grand Prix
+NOR,McLaren,37.0,2.0,MEDIUM,14.0,True,1,9.0,True,,83.575,False,False,22.6,32.7,58.0,993.2,0.4,False,2021,4,Spanish Grand Prix
+NOR,McLaren,38.0,2.0,MEDIUM,15.0,True,1,9.0,True,,83.266,False,False,22.6,33.2,57.8,993.2,0.5,False,2021,4,Spanish Grand Prix
+NOR,McLaren,39.0,2.0,MEDIUM,16.0,True,1,9.0,True,,83.224,False,False,22.5,33.2,57.9,993.2,0.7,False,2021,4,Spanish Grand Prix
+NOR,McLaren,40.0,2.0,MEDIUM,17.0,True,1,9.0,True,,83.176,False,False,22.5,33.0,57.5,993.2,0.7,False,2021,4,Spanish Grand Prix
+NOR,McLaren,41.0,2.0,MEDIUM,18.0,True,1,9.0,True,,83.26,False,False,22.5,33.0,58.2,993.0,0.8,False,2021,4,Spanish Grand Prix
+NOR,McLaren,42.0,2.0,MEDIUM,19.0,True,1,9.0,True,,83.157,False,False,22.4,32.5,58.4,993.0,0.7,False,2021,4,Spanish Grand Prix
+NOR,McLaren,43.0,2.0,MEDIUM,20.0,True,1,9.0,True,,83.172,False,False,22.4,32.5,59.2,993.0,0.5,False,2021,4,Spanish Grand Prix
+NOR,McLaren,44.0,2.0,MEDIUM,21.0,True,1,9.0,True,,83.27,False,False,22.4,32.8,58.9,993.0,0.7,False,2021,4,Spanish Grand Prix
+NOR,McLaren,45.0,2.0,MEDIUM,22.0,True,1,9.0,True,,83.381,False,False,22.4,32.6,58.8,992.9,0.6,False,2021,4,Spanish Grand Prix
+NOR,McLaren,46.0,2.0,MEDIUM,23.0,True,1,9.0,True,,83.416,False,False,22.3,32.6,58.9,992.9,0.8,False,2021,4,Spanish Grand Prix
+NOR,McLaren,47.0,2.0,MEDIUM,24.0,True,1,7.0,True,,83.589,False,False,22.3,32.5,59.2,992.8,0.5,False,2021,4,Spanish Grand Prix
+NOR,McLaren,48.0,2.0,MEDIUM,25.0,True,1,7.0,True,,83.448,False,False,22.3,32.5,59.4,992.8,0.7,False,2021,4,Spanish Grand Prix
+NOR,McLaren,49.0,2.0,MEDIUM,26.0,True,1,8.0,True,,85.779,False,False,22.5,32.7,58.8,992.8,0.8,False,2021,4,Spanish Grand Prix
+NOR,McLaren,50.0,2.0,MEDIUM,27.0,True,1,9.0,True,,84.764,False,False,22.4,32.9,58.8,992.8,0.9,False,2021,4,Spanish Grand Prix
+NOR,McLaren,51.0,2.0,MEDIUM,28.0,True,1,9.0,False,,86.88,True,False,22.2,33.0,61.1,992.6,0.8,False,2021,4,Spanish Grand Prix
+NOR,McLaren,52.0,3.0,SOFT,4.0,False,1,11.0,False,,101.83,False,True,22.3,33.2,60.1,992.6,0.7,False,2021,4,Spanish Grand Prix
+NOR,McLaren,53.0,3.0,SOFT,5.0,False,1,11.0,True,,82.349,False,False,22.4,33.5,59.9,992.3,0.7,False,2021,4,Spanish Grand Prix
+NOR,McLaren,54.0,3.0,SOFT,6.0,False,1,11.0,True,,83.303,False,False,22.5,34.0,59.8,992.3,0.8,False,2021,4,Spanish Grand Prix
+NOR,McLaren,55.0,3.0,SOFT,7.0,False,1,10.0,True,,83.941,False,False,22.7,35.4,59.3,992.2,0.8,False,2021,4,Spanish Grand Prix
+NOR,McLaren,56.0,3.0,SOFT,8.0,False,1,9.0,True,,81.279,False,False,22.7,35.4,58.5,992.2,0.8,False,2021,4,Spanish Grand Prix
+NOR,McLaren,57.0,3.0,SOFT,9.0,False,1,9.0,True,,82.082,False,False,22.7,36.0,58.5,992.1,0.5,False,2021,4,Spanish Grand Prix
+NOR,McLaren,58.0,3.0,SOFT,10.0,False,1,9.0,True,,81.701,False,False,23.0,36.1,58.1,992.1,0.4,False,2021,4,Spanish Grand Prix
+NOR,McLaren,59.0,3.0,SOFT,11.0,False,1,9.0,True,,81.788,False,False,23.0,36.1,58.0,992.0,0.7,False,2021,4,Spanish Grand Prix
+NOR,McLaren,60.0,3.0,SOFT,12.0,False,1,9.0,True,,83.14,False,False,23.2,35.8,57.2,992.0,0.8,False,2021,4,Spanish Grand Prix
+NOR,McLaren,61.0,3.0,SOFT,13.0,False,1,8.0,True,,82.263,False,False,23.1,35.8,56.3,991.8,0.5,False,2021,4,Spanish Grand Prix
+NOR,McLaren,62.0,3.0,SOFT,14.0,False,1,8.0,True,,83.656,False,False,23.1,35.8,57.0,991.7,0.6,False,2021,4,Spanish Grand Prix
+NOR,McLaren,63.0,3.0,SOFT,15.0,False,1,8.0,True,,85.197,False,False,23.2,36.1,56.8,991.6,0.6,False,2021,4,Spanish Grand Prix
+NOR,McLaren,64.0,3.0,SOFT,16.0,False,1,8.0,True,,82.989,False,False,23.2,35.9,56.7,991.6,0.3,False,2021,4,Spanish Grand Prix
+NOR,McLaren,65.0,3.0,SOFT,17.0,False,1,8.0,True,,83.099,False,False,23.2,35.9,56.2,991.6,0.5,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,1.0,1.0,SOFT,5.0,False,1,2.0,False,,87.702,False,False,21.4,31.7,57.8,994.3,0.2,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,2.0,1.0,SOFT,6.0,False,1,2.0,True,,83.798,False,False,21.5,31.6,58.6,994.5,0.3,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,3.0,1.0,SOFT,7.0,False,1,2.0,True,,83.425,False,False,21.7,31.6,58.0,994.8,0.2,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,4.0,1.0,SOFT,8.0,False,1,2.0,True,,82.938,False,False,21.8,31.7,58.0,995.0,0.2,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,5.0,1.0,SOFT,9.0,False,1,2.0,True,,83.118,False,False,21.8,31.6,58.5,994.8,0.5,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,6.0,1.0,SOFT,10.0,False,1,2.0,True,,83.062,False,False,21.8,31.6,57.9,994.8,0.3,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,7.0,1.0,SOFT,11.0,False,1,2.0,True,,83.261,False,False,21.7,31.4,58.1,994.4,0.5,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,8.0,1.0,SOFT,12.0,False,124,2.0,False,,89.253,False,False,21.7,30.8,58.1,994.5,0.5,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,9.0,1.0,SOFT,13.0,False,4,2.0,False,,131.611,False,False,21.7,31.0,58.1,994.4,0.6,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,10.0,1.0,SOFT,14.0,False,41,2.0,False,,138.416,False,False,21.7,31.3,57.5,994.0,0.5,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,11.0,1.0,SOFT,15.0,False,1,2.0,True,,83.608,False,False,21.8,31.4,57.7,993.9,0.3,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,12.0,1.0,SOFT,16.0,False,1,2.0,True,,83.415,False,False,21.9,31.6,57.3,993.8,0.2,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,13.0,1.0,SOFT,17.0,False,1,2.0,True,,83.038,False,False,21.9,32.2,57.1,993.6,0.4,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,14.0,1.0,SOFT,18.0,False,1,2.0,True,,83.18,False,False,22.0,32.5,57.7,993.7,0.4,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,15.0,1.0,SOFT,19.0,False,1,2.0,True,,83.309,False,False,22.3,32.7,56.4,993.9,0.5,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,16.0,1.0,SOFT,20.0,False,1,2.0,True,,83.25,False,False,22.3,32.7,55.9,993.8,0.4,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,17.0,1.0,SOFT,21.0,False,1,2.0,True,,83.467,False,False,22.3,32.4,56.0,993.7,0.3,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,18.0,1.0,SOFT,22.0,False,1,2.0,True,,83.318,False,False,22.3,32.4,55.9,993.6,0.7,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,19.0,1.0,SOFT,23.0,False,1,2.0,True,,83.407,False,False,22.3,32.2,57.5,993.7,0.5,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,20.0,1.0,SOFT,24.0,False,1,2.0,True,,83.559,False,False,22.4,32.2,57.1,993.7,0.5,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,21.0,1.0,SOFT,25.0,False,1,2.0,True,,83.167,False,False,22.4,32.2,57.4,993.7,0.6,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,22.0,1.0,SOFT,26.0,False,1,2.0,True,,83.323,False,False,22.4,32.1,58.1,993.7,0.7,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,23.0,1.0,SOFT,27.0,False,1,2.0,True,,83.576,False,False,22.3,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,24.0,1.0,SOFT,28.0,False,1,1.0,True,,84.51,False,False,22.2,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,25.0,1.0,SOFT,29.0,False,1,1.0,True,,83.284,False,False,22.0,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,26.0,1.0,SOFT,30.0,False,1,1.0,True,,83.664,False,False,22.1,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,27.0,1.0,SOFT,31.0,False,1,1.0,True,,83.107,False,False,22.3,32.8,56.8,993.6,0.3,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,28.0,1.0,SOFT,32.0,False,1,1.0,False,,87.03,True,False,22.5,32.9,58.4,993.7,0.1,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,29.0,2.0,MEDIUM,1.0,True,1,2.0,False,,100.943,False,True,22.6,33.2,57.1,993.6,0.3,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,30.0,2.0,MEDIUM,2.0,True,1,2.0,True,,81.276,False,False,22.7,34.0,56.9,993.7,0.4,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,31.0,2.0,MEDIUM,3.0,True,1,2.0,True,,81.204,False,False,22.7,34.4,56.6,993.6,0.4,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,32.0,2.0,MEDIUM,4.0,True,1,2.0,True,,81.403,False,False,22.9,34.7,54.2,993.5,0.6,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,33.0,2.0,MEDIUM,5.0,True,1,2.0,True,,81.509,False,False,22.6,34.4,56.5,993.5,0.4,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,34.0,2.0,MEDIUM,6.0,True,1,2.0,True,,81.512,False,False,22.6,33.2,57.6,993.4,0.4,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,35.0,2.0,MEDIUM,7.0,True,1,2.0,True,,81.468,False,False,22.8,33.6,56.7,993.3,0.3,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,36.0,2.0,MEDIUM,8.0,True,1,2.0,True,,81.726,False,False,22.7,33.6,57.0,993.4,0.8,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,37.0,2.0,MEDIUM,9.0,True,1,2.0,True,,81.605,False,False,22.6,33.5,58.1,993.3,0.5,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,38.0,2.0,MEDIUM,10.0,True,1,2.0,True,,82.036,False,False,22.6,32.9,58.1,993.2,0.3,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,39.0,2.0,MEDIUM,11.0,True,1,2.0,True,,82.039,False,False,22.6,33.2,57.8,993.2,0.5,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,40.0,2.0,MEDIUM,12.0,True,1,2.0,True,,81.778,False,False,22.5,33.2,57.9,993.2,0.7,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,41.0,2.0,MEDIUM,13.0,True,1,2.0,True,,81.697,False,False,22.5,33.0,58.1,992.9,0.6,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,42.0,2.0,MEDIUM,14.0,True,1,2.0,False,,85.686,True,False,22.5,33.0,58.2,993.0,0.8,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,43.0,3.0,MEDIUM,7.0,False,1,3.0,False,,99.613,False,True,22.4,32.5,58.6,992.9,0.6,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,44.0,3.0,MEDIUM,8.0,False,1,3.0,True,,80.775,False,False,22.4,32.5,59.2,993.0,0.5,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,45.0,3.0,MEDIUM,9.0,False,1,3.0,True,,80.728,False,False,22.4,32.6,58.8,992.9,0.6,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,46.0,3.0,MEDIUM,10.0,False,1,3.0,True,,80.73,False,False,22.4,32.5,59.5,992.9,0.8,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,47.0,3.0,MEDIUM,11.0,False,1,3.0,True,,81.348,False,False,22.3,32.6,58.9,992.9,0.8,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,48.0,3.0,MEDIUM,12.0,False,1,3.0,True,,81.27,False,False,22.3,32.5,59.4,992.8,0.7,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,49.0,3.0,MEDIUM,13.0,False,1,3.0,True,,81.155,False,False,22.3,32.6,59.0,992.9,0.6,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,50.0,3.0,MEDIUM,14.0,False,1,3.0,True,,80.994,False,False,22.5,32.7,58.8,992.8,0.8,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,51.0,3.0,MEDIUM,15.0,False,1,3.0,True,,81.225,False,False,22.2,32.9,60.2,992.7,0.8,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,52.0,3.0,MEDIUM,16.0,False,1,2.0,True,,82.67,False,False,22.2,33.0,61.1,992.6,0.8,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,53.0,3.0,MEDIUM,17.0,False,1,2.0,True,,81.304,False,False,22.3,33.2,60.1,992.6,0.7,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,54.0,3.0,MEDIUM,18.0,False,1,2.0,True,,80.665,False,False,22.4,33.5,59.9,992.3,0.7,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,55.0,3.0,MEDIUM,19.0,False,1,2.0,True,,80.787,False,False,22.5,34.0,59.8,992.3,0.8,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,56.0,3.0,MEDIUM,20.0,False,1,2.0,True,,80.99,False,False,22.6,35.2,58.7,992.2,0.6,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,57.0,3.0,MEDIUM,21.0,False,1,2.0,True,,80.906,False,False,22.7,35.4,58.5,992.2,0.8,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,58.0,3.0,MEDIUM,22.0,False,1,2.0,True,,80.931,False,False,22.7,36.0,58.5,992.1,0.5,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,59.0,3.0,MEDIUM,23.0,False,1,2.0,True,,81.521,False,False,22.7,36.2,58.4,992.0,0.5,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,60.0,3.0,MEDIUM,24.0,False,1,1.0,True,,82.205,False,False,23.0,36.1,58.0,992.0,0.7,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,61.0,3.0,MEDIUM,25.0,False,1,1.0,True,,81.107,False,False,23.2,35.8,57.2,992.0,0.8,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,62.0,3.0,MEDIUM,26.0,False,1,1.0,True,,81.636,False,False,23.1,35.8,56.3,991.8,0.5,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,63.0,3.0,MEDIUM,27.0,False,1,1.0,True,,81.705,False,False,23.1,35.8,57.0,991.7,0.6,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,64.0,3.0,MEDIUM,28.0,False,1,1.0,True,,81.708,False,False,23.2,36.1,57.3,991.6,0.5,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,65.0,3.0,MEDIUM,29.0,False,1,1.0,True,,81.985,False,False,23.2,35.9,56.7,991.6,0.3,False,2021,4,Spanish Grand Prix
+HAM,Mercedes,66.0,3.0,MEDIUM,30.0,False,1,1.0,True,,82.044,False,False,23.2,35.9,56.2,991.6,0.5,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,1.0,1.0,SOFT,1.0,True,1,16.0,False,,97.64,False,False,21.4,31.7,57.8,994.3,0.2,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,2.0,1.0,SOFT,2.0,True,1,16.0,True,,88.135,False,False,21.5,31.6,58.6,994.5,0.3,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,3.0,1.0,SOFT,3.0,True,1,16.0,True,,86.736,False,False,21.7,31.6,58.0,994.8,0.2,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,4.0,1.0,SOFT,4.0,True,1,16.0,True,,86.209,False,False,21.8,31.7,58.0,995.0,0.2,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,5.0,1.0,SOFT,5.0,True,1,17.0,True,,87.216,False,False,21.8,31.6,58.5,994.8,0.5,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,6.0,1.0,SOFT,6.0,True,1,17.0,True,,86.032,False,False,21.8,31.0,58.4,994.6,0.2,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,7.0,1.0,SOFT,7.0,True,12,16.0,True,,86.324,False,False,21.7,31.4,58.1,994.4,0.5,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,8.0,1.0,SOFT,8.0,True,24,17.0,False,,100.855,False,False,21.6,30.7,58.2,994.4,0.7,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,9.0,1.0,SOFT,9.0,True,4,16.0,False,,112.822,False,False,21.7,31.0,58.1,994.4,0.6,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,10.0,1.0,SOFT,10.0,True,41,15.0,False,,121.225,False,False,21.7,31.3,57.5,994.0,0.5,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,11.0,1.0,SOFT,11.0,True,1,15.0,True,,87.945,False,False,21.8,31.4,57.7,993.9,0.3,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,12.0,1.0,SOFT,12.0,True,1,16.0,True,,88.065,False,False,21.9,31.8,57.7,993.8,0.5,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,13.0,1.0,SOFT,13.0,True,1,16.0,True,,86.496,False,False,21.9,32.2,57.1,993.6,0.4,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,14.0,1.0,SOFT,14.0,True,1,16.0,True,,86.657,False,False,22.0,32.7,57.0,993.9,0.6,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,15.0,1.0,SOFT,15.0,True,1,17.0,True,,87.827,False,False,22.3,32.7,56.4,993.9,0.5,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,16.0,1.0,SOFT,16.0,True,1,17.0,True,,86.352,False,False,22.3,32.7,55.9,993.8,0.4,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,17.0,1.0,SOFT,17.0,True,1,17.0,True,,85.773,False,False,22.3,32.4,56.6,993.7,0.3,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,18.0,1.0,SOFT,18.0,True,1,18.0,True,,87.943,False,False,22.3,32.4,55.9,993.6,0.7,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,19.0,1.0,SOFT,19.0,True,1,17.0,True,,86.159,False,False,22.3,31.9,57.0,993.5,0.7,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,20.0,1.0,SOFT,20.0,True,1,17.0,True,,85.978,False,False,22.4,32.2,57.1,993.7,0.5,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,21.0,1.0,SOFT,21.0,True,1,17.0,True,,86.076,False,False,22.4,32.1,58.1,993.7,0.7,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,22.0,1.0,SOFT,22.0,True,1,15.0,True,,86.3,False,False,22.3,31.8,57.6,993.6,0.5,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,23.0,1.0,SOFT,23.0,True,1,16.0,False,,89.741,True,False,22.2,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,24.0,2.0,MEDIUM,1.0,True,1,18.0,False,,106.559,False,True,22.2,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,25.0,2.0,MEDIUM,2.0,True,1,18.0,True,,84.244,False,False,22.1,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,26.0,2.0,MEDIUM,3.0,True,1,18.0,True,,84.435,False,False,22.3,32.8,56.8,993.6,0.3,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,27.0,2.0,MEDIUM,4.0,True,1,18.0,True,,84.419,False,False,22.5,32.9,58.4,993.7,0.1,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,28.0,2.0,MEDIUM,5.0,True,1,18.0,True,,84.372,False,False,22.6,33.2,57.1,993.6,0.3,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,29.0,2.0,MEDIUM,6.0,True,1,18.0,True,,83.989,False,False,22.7,33.8,57.1,993.6,0.3,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,30.0,2.0,MEDIUM,7.0,True,1,18.0,True,,83.959,False,False,22.7,34.4,56.6,993.6,0.4,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,31.0,2.0,MEDIUM,8.0,True,1,18.0,True,,84.029,False,False,22.9,34.6,55.8,993.6,0.2,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,32.0,2.0,MEDIUM,9.0,True,1,18.0,True,,84.569,False,False,22.6,34.4,56.5,993.5,0.4,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,33.0,2.0,MEDIUM,10.0,True,1,18.0,True,,83.962,False,False,22.6,33.2,57.6,993.4,0.4,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,34.0,2.0,MEDIUM,11.0,True,1,18.0,True,,84.267,False,False,22.8,33.3,56.7,993.4,0.5,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,35.0,2.0,MEDIUM,12.0,True,1,18.0,True,,84.238,False,False,22.7,33.6,57.0,993.4,0.8,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,36.0,2.0,MEDIUM,13.0,True,1,18.0,True,,84.381,False,False,22.6,33.5,58.1,993.3,0.5,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,37.0,2.0,MEDIUM,14.0,True,1,18.0,True,,87.523,False,False,22.6,32.9,58.1,993.2,0.3,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,38.0,2.0,MEDIUM,15.0,True,1,18.0,True,,85.48,False,False,22.6,33.2,57.8,993.2,0.5,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,39.0,2.0,MEDIUM,16.0,True,1,18.0,True,,86.294,False,False,22.5,33.0,57.5,993.2,0.7,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,40.0,2.0,MEDIUM,17.0,True,1,17.0,True,,84.978,False,False,22.5,33.0,58.1,992.9,0.6,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,41.0,2.0,MEDIUM,18.0,True,1,17.0,True,,84.258,False,False,22.5,33.0,58.2,993.0,0.8,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,42.0,2.0,MEDIUM,19.0,True,1,17.0,True,,84.398,False,False,22.4,32.5,58.6,992.9,0.6,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,43.0,2.0,MEDIUM,20.0,True,1,17.0,True,,86.013,False,False,22.4,32.5,59.2,993.0,0.5,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,44.0,2.0,MEDIUM,21.0,True,1,17.0,True,,84.384,False,False,22.4,32.6,58.8,992.9,0.6,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,45.0,2.0,MEDIUM,22.0,True,1,17.0,True,,84.092,False,False,22.4,32.5,59.5,992.9,0.8,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,46.0,2.0,MEDIUM,23.0,True,1,17.0,True,,84.223,False,False,22.3,32.6,58.9,992.9,0.8,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,47.0,2.0,MEDIUM,24.0,True,1,17.0,True,,86.973,False,False,22.3,32.5,59.4,992.8,0.7,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,48.0,2.0,MEDIUM,25.0,True,1,17.0,True,,84.728,False,False,22.3,32.6,59.0,992.9,0.6,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,49.0,2.0,MEDIUM,26.0,True,1,17.0,True,,84.56,False,False,22.4,32.9,58.8,992.8,0.9,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,50.0,2.0,MEDIUM,27.0,True,1,18.0,False,,88.28,True,False,22.2,32.9,60.2,992.7,0.8,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,51.0,3.0,MEDIUM,1.0,True,1,18.0,False,,103.198,False,True,22.3,33.2,60.1,992.6,0.7,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,52.0,3.0,MEDIUM,2.0,True,1,18.0,True,,82.97,False,False,22.4,33.2,59.9,992.4,0.7,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,53.0,3.0,MEDIUM,3.0,True,1,18.0,True,,82.752,False,False,22.5,34.0,59.8,992.3,0.8,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,54.0,3.0,MEDIUM,4.0,True,1,18.0,True,,82.637,False,False,22.6,35.2,58.7,992.2,0.6,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,55.0,3.0,MEDIUM,5.0,True,1,18.0,True,,82.649,False,False,22.7,35.4,59.3,992.2,0.8,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,56.0,3.0,MEDIUM,6.0,True,1,18.0,True,,82.646,False,False,22.7,36.0,58.5,992.1,0.5,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,57.0,3.0,MEDIUM,7.0,True,1,18.0,True,,83.567,False,False,22.7,36.2,58.4,992.0,0.5,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,58.0,3.0,MEDIUM,8.0,True,1,18.0,True,,86.684,False,False,23.0,36.1,58.0,992.0,0.7,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,59.0,3.0,MEDIUM,9.0,True,1,18.0,True,,86.422,False,False,23.2,35.8,57.2,992.0,0.8,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,60.0,3.0,MEDIUM,10.0,True,1,18.0,True,,83.102,False,False,23.2,35.8,57.3,991.8,0.5,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,61.0,3.0,MEDIUM,11.0,True,1,18.0,True,,83.825,False,False,23.1,35.8,57.0,991.7,0.6,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,62.0,3.0,MEDIUM,12.0,True,1,18.0,True,,83.547,False,False,23.2,36.1,57.3,991.6,0.5,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,63.0,3.0,MEDIUM,13.0,True,1,18.0,True,,85.695,False,False,23.2,35.9,56.7,991.6,0.3,False,2021,4,Spanish Grand Prix
+MSC,Haas F1 Team,64.0,3.0,MEDIUM,14.0,True,1,18.0,True,,83.585,False,False,23.2,35.9,56.2,991.6,0.5,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,1.0,1.0,SOFT,1.0,True,1,12.0,False,,95.498,False,False,21.4,31.7,57.8,994.3,0.2,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,2.0,1.0,SOFT,2.0,True,1,12.0,True,,87.277,False,False,21.5,31.6,58.6,994.5,0.3,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,3.0,1.0,SOFT,3.0,True,1,12.0,True,,86.125,False,False,21.7,31.6,58.0,994.8,0.2,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,4.0,1.0,SOFT,4.0,True,1,12.0,True,,85.312,False,False,21.8,31.7,58.0,995.0,0.2,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,5.0,1.0,SOFT,5.0,True,1,12.0,True,,85.201,False,False,21.8,31.6,58.5,994.8,0.5,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,6.0,1.0,SOFT,6.0,True,1,12.0,True,,85.152,False,False,21.8,31.0,58.4,994.6,0.2,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,7.0,1.0,SOFT,7.0,True,12,12.0,True,,85.047,False,False,21.7,31.4,58.1,994.4,0.5,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,8.0,1.0,SOFT,8.0,True,24,12.0,False,,94.995,False,False,21.7,30.8,58.1,994.5,0.5,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,9.0,1.0,SOFT,9.0,True,4,12.0,False,,116.652,False,False,21.7,31.0,58.1,994.4,0.6,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,10.0,1.0,SOFT,10.0,True,41,12.0,False,,130.428,False,False,21.7,31.3,57.5,994.0,0.5,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,11.0,1.0,SOFT,11.0,True,1,12.0,True,,87.601,False,False,21.8,31.4,57.7,993.9,0.3,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,12.0,1.0,SOFT,12.0,True,1,12.0,True,,86.475,False,False,21.9,31.8,57.7,993.8,0.5,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,13.0,1.0,SOFT,13.0,True,1,12.0,True,,85.487,False,False,21.9,32.2,57.1,993.6,0.4,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,14.0,1.0,SOFT,14.0,True,1,12.0,True,,85.315,False,False,22.0,32.5,57.7,993.7,0.4,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,15.0,1.0,SOFT,15.0,True,1,12.0,True,,85.604,False,False,22.3,32.7,56.4,993.9,0.5,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,16.0,1.0,SOFT,16.0,True,1,12.0,True,,85.476,False,False,22.3,32.7,55.9,993.8,0.4,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,17.0,1.0,SOFT,17.0,True,1,12.0,True,,84.956,False,False,22.3,32.4,56.6,993.7,0.3,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,18.0,1.0,SOFT,18.0,True,1,12.0,True,,85.695,False,False,22.3,32.4,55.9,993.6,0.7,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,19.0,1.0,SOFT,19.0,True,1,12.0,True,,85.349,False,False,22.3,31.9,57.0,993.5,0.7,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,20.0,1.0,SOFT,20.0,True,1,12.0,True,,85.545,False,False,22.4,32.2,57.1,993.7,0.5,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,21.0,1.0,SOFT,21.0,True,1,13.0,False,,88.53,True,False,22.4,32.2,57.4,993.7,0.6,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,22.0,2.0,MEDIUM,1.0,True,1,18.0,False,,104.529,False,True,22.3,31.8,57.6,993.6,0.5,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,23.0,2.0,MEDIUM,2.0,True,1,17.0,True,,83.247,False,False,22.2,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,24.0,2.0,MEDIUM,3.0,True,1,16.0,True,,83.523,False,False,22.2,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,25.0,2.0,MEDIUM,4.0,True,1,16.0,True,,83.788,False,False,22.0,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,26.0,2.0,MEDIUM,5.0,True,1,16.0,True,,84.265,False,False,22.3,32.8,56.8,993.6,0.3,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,27.0,2.0,MEDIUM,6.0,True,1,16.0,True,,84.316,False,False,22.4,32.6,56.3,993.5,0.2,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,28.0,2.0,MEDIUM,7.0,True,1,15.0,True,,84.465,False,False,22.6,33.2,57.1,993.6,0.3,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,29.0,2.0,MEDIUM,8.0,True,1,14.0,True,,85.473,False,False,22.7,33.8,57.1,993.6,0.3,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,30.0,2.0,MEDIUM,9.0,True,1,13.0,True,,85.212,False,False,22.7,34.0,56.9,993.7,0.4,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,31.0,2.0,MEDIUM,10.0,True,1,13.0,True,,84.277,False,False,22.9,34.6,55.8,993.6,0.2,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,32.0,2.0,MEDIUM,11.0,True,1,13.0,True,,84.054,False,False,22.9,34.7,54.2,993.5,0.6,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,33.0,2.0,MEDIUM,12.0,True,1,13.0,True,,84.321,False,False,22.6,33.2,57.6,993.4,0.4,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,34.0,2.0,MEDIUM,13.0,True,1,13.0,True,,83.92,False,False,22.8,33.3,56.7,993.4,0.5,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,35.0,2.0,MEDIUM,14.0,True,1,13.0,True,,83.914,False,False,22.8,33.6,56.7,993.3,0.3,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,36.0,2.0,MEDIUM,15.0,True,1,13.0,True,,84.335,False,False,22.6,33.5,58.1,993.3,0.5,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,37.0,2.0,MEDIUM,16.0,True,1,12.0,True,,84.369,False,False,22.6,32.7,58.0,993.2,0.4,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,38.0,2.0,MEDIUM,17.0,True,1,13.0,False,,87.558,True,False,22.6,33.2,57.8,993.2,0.5,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,39.0,3.0,SOFT,4.0,False,1,16.0,False,,102.16,False,True,22.5,33.2,57.9,993.2,0.7,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,40.0,3.0,SOFT,5.0,False,1,16.0,True,,83.264,False,False,22.5,33.0,58.1,992.9,0.6,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,41.0,3.0,SOFT,6.0,False,1,16.0,True,,83.096,False,False,22.5,33.0,58.2,993.0,0.8,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,42.0,3.0,SOFT,7.0,False,1,16.0,True,,85.554,False,False,22.4,32.5,58.6,992.9,0.6,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,43.0,3.0,SOFT,8.0,False,1,16.0,True,,83.037,False,False,22.4,32.5,59.2,993.0,0.5,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,44.0,3.0,SOFT,9.0,False,1,16.0,True,,82.949,False,False,22.4,32.8,58.9,993.0,0.7,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,45.0,3.0,SOFT,10.0,False,1,16.0,True,,83.438,False,False,22.4,32.5,59.5,992.9,0.8,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,46.0,3.0,SOFT,11.0,False,1,16.0,True,,83.426,False,False,22.3,32.6,58.9,992.9,0.8,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,47.0,3.0,SOFT,12.0,False,1,16.0,True,,84.652,False,False,22.3,32.5,59.4,992.8,0.7,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,48.0,3.0,SOFT,13.0,False,1,15.0,True,,84.514,False,False,22.3,32.6,59.0,992.9,0.6,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,49.0,3.0,SOFT,14.0,False,1,14.0,True,,84.237,False,False,22.5,32.7,58.8,992.8,0.8,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,50.0,3.0,SOFT,15.0,False,1,14.0,True,,83.381,False,False,22.2,32.9,60.2,992.7,0.8,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,51.0,3.0,SOFT,16.0,False,1,14.0,True,,83.515,False,False,22.2,33.0,61.1,992.6,0.8,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,52.0,3.0,SOFT,17.0,False,1,14.0,True,,83.148,False,False,22.4,33.2,59.9,992.4,0.7,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,53.0,3.0,SOFT,18.0,False,1,15.0,True,,84.633,False,False,22.4,33.5,59.9,992.3,0.7,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,54.0,3.0,SOFT,19.0,False,1,15.0,True,,83.062,False,False,22.5,34.0,59.8,992.3,0.8,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,55.0,3.0,SOFT,20.0,False,1,15.0,True,,83.101,False,False,22.7,35.4,59.3,992.2,0.8,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,56.0,3.0,SOFT,21.0,False,1,15.0,True,,82.82,False,False,22.7,35.4,58.5,992.2,0.8,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,57.0,3.0,SOFT,22.0,False,1,15.0,True,,83.374,False,False,22.7,36.2,58.4,992.0,0.5,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,58.0,3.0,SOFT,23.0,False,1,15.0,True,,84.72,False,False,23.0,36.1,58.1,992.1,0.4,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,59.0,3.0,SOFT,24.0,False,1,15.0,True,,85.309,False,False,23.0,36.1,58.0,992.0,0.7,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,60.0,3.0,SOFT,25.0,False,1,14.0,True,,85.907,False,False,23.2,35.8,57.3,991.8,0.5,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,61.0,3.0,SOFT,26.0,False,1,13.0,True,,86.156,False,False,23.1,35.8,56.3,991.8,0.5,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,62.0,3.0,SOFT,27.0,False,1,13.0,True,,83.465,False,False,23.2,36.1,57.3,991.6,0.5,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,63.0,3.0,SOFT,28.0,False,1,13.0,True,,83.813,False,False,23.2,36.1,56.8,991.6,0.6,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,64.0,3.0,SOFT,29.0,False,1,13.0,True,,83.51,False,False,23.2,35.9,56.7,991.6,0.3,False,2021,4,Spanish Grand Prix
+VET,Aston Martin,65.0,3.0,SOFT,30.0,False,1,13.0,True,,83.519,False,False,23.3,35.6,56.6,991.6,0.4,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,1.0,1.0,SOFT,4.0,False,1,8.0,False,,93.5,False,False,21.4,31.7,57.8,994.3,0.2,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,2.0,1.0,SOFT,5.0,False,1,8.0,True,,85.97,False,False,21.5,31.6,58.6,994.5,0.3,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,3.0,1.0,SOFT,6.0,False,1,8.0,True,,85.249,False,False,21.7,31.6,58.0,994.8,0.2,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,4.0,1.0,SOFT,7.0,False,1,8.0,True,,84.828,False,False,21.8,31.7,58.0,995.0,0.2,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,5.0,1.0,SOFT,8.0,False,1,8.0,True,,84.759,False,False,21.8,31.6,58.5,994.8,0.5,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,6.0,1.0,SOFT,9.0,False,1,8.0,True,,84.896,False,False,21.8,31.0,58.4,994.6,0.2,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,7.0,1.0,SOFT,10.0,False,1,8.0,True,,84.46,False,False,21.7,31.4,58.1,994.4,0.5,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,8.0,1.0,SOFT,11.0,False,124,8.0,False,,94.859,False,False,21.7,30.8,58.1,994.5,0.5,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,9.0,1.0,SOFT,12.0,False,4,8.0,False,,117.331,False,False,21.7,31.0,58.1,994.4,0.6,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,10.0,1.0,SOFT,13.0,False,41,8.0,False,,133.662,False,False,21.7,31.3,57.5,994.0,0.5,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,11.0,1.0,SOFT,14.0,False,1,8.0,True,,86.753,False,False,21.8,31.4,57.7,993.9,0.3,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,12.0,1.0,SOFT,15.0,False,1,8.0,True,,85.296,False,False,21.9,31.8,57.7,993.8,0.5,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,13.0,1.0,SOFT,16.0,False,1,8.0,True,,85.179,False,False,21.9,32.2,57.1,993.6,0.4,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,14.0,1.0,SOFT,17.0,False,1,8.0,True,,84.727,False,False,22.0,32.5,57.7,993.7,0.4,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,15.0,1.0,SOFT,18.0,False,1,8.0,True,,85.321,False,False,22.3,32.7,56.4,993.9,0.5,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,16.0,1.0,SOFT,19.0,False,1,8.0,True,,84.988,False,False,22.3,32.7,55.9,993.8,0.4,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,17.0,1.0,SOFT,20.0,False,1,8.0,True,,84.888,False,False,22.3,32.4,56.6,993.7,0.3,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,18.0,1.0,SOFT,21.0,False,1,8.0,True,,84.872,False,False,22.3,32.4,55.9,993.6,0.7,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,19.0,1.0,SOFT,22.0,False,1,8.0,True,,84.768,False,False,22.3,32.2,57.5,993.7,0.5,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,20.0,1.0,SOFT,23.0,False,1,8.0,True,,85.154,False,False,22.4,32.2,57.1,993.7,0.5,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,21.0,1.0,SOFT,24.0,False,1,8.0,True,,84.977,False,False,22.4,32.2,57.4,993.7,0.6,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,22.0,1.0,SOFT,25.0,False,1,9.0,False,,88.62,True,False,22.3,31.8,57.6,993.6,0.5,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,23.0,2.0,MEDIUM,1.0,True,1,13.0,False,,100.926,False,True,22.3,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,24.0,2.0,MEDIUM,2.0,True,1,11.0,True,,83.991,False,False,22.2,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,25.0,2.0,MEDIUM,3.0,True,1,11.0,True,,84.501,False,False,22.0,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,26.0,2.0,MEDIUM,4.0,True,1,10.0,True,,83.835,False,False,22.3,32.8,56.8,993.6,0.3,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,27.0,2.0,MEDIUM,5.0,True,1,9.0,True,,83.494,False,False,22.4,32.6,56.3,993.5,0.2,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,28.0,2.0,MEDIUM,6.0,True,1,8.0,True,,83.792,False,False,22.5,32.9,58.4,993.7,0.1,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,29.0,2.0,MEDIUM,7.0,True,1,8.0,True,,83.134,False,False,22.7,33.8,57.1,993.6,0.3,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,30.0,2.0,MEDIUM,8.0,True,1,8.0,True,,83.889,False,False,22.7,34.0,56.9,993.7,0.4,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,31.0,2.0,MEDIUM,9.0,True,1,7.0,True,,82.476,False,False,22.9,34.6,55.8,993.6,0.2,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,32.0,2.0,MEDIUM,10.0,True,1,7.0,True,,83.004,False,False,22.9,34.7,54.2,993.5,0.6,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,33.0,2.0,MEDIUM,11.0,True,1,7.0,True,,82.956,False,False,22.6,34.4,56.5,993.5,0.4,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,34.0,2.0,MEDIUM,12.0,True,1,7.0,True,,82.901,False,False,22.8,33.3,56.7,993.4,0.5,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,35.0,2.0,MEDIUM,13.0,True,1,7.0,True,,82.806,False,False,22.8,33.6,56.7,993.3,0.3,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,36.0,2.0,MEDIUM,14.0,True,1,7.0,True,,82.977,False,False,22.6,33.5,58.1,993.3,0.5,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,37.0,2.0,MEDIUM,15.0,True,1,7.0,True,,82.832,False,False,22.6,32.7,58.0,993.2,0.4,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,38.0,2.0,MEDIUM,16.0,True,1,7.0,True,,82.651,False,False,22.6,32.9,58.1,993.2,0.3,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,39.0,2.0,MEDIUM,17.0,True,1,7.0,True,,82.988,False,False,22.5,33.2,57.9,993.2,0.7,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,40.0,2.0,MEDIUM,18.0,True,1,7.0,True,,82.967,False,False,22.5,33.0,57.5,993.2,0.7,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,41.0,2.0,MEDIUM,19.0,True,1,7.0,True,,83.948,False,False,22.5,33.0,58.1,992.9,0.6,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,42.0,2.0,MEDIUM,20.0,True,1,7.0,True,,83.499,False,False,22.4,32.5,58.4,993.0,0.7,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,43.0,2.0,MEDIUM,21.0,True,1,7.0,True,,83.521,False,False,22.4,32.5,58.6,992.9,0.6,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,44.0,2.0,MEDIUM,22.0,True,1,7.0,True,,82.914,False,False,22.4,32.8,58.9,993.0,0.7,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,45.0,2.0,MEDIUM,23.0,True,1,7.0,True,,83.173,False,False,22.4,32.6,58.8,992.9,0.6,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,46.0,2.0,MEDIUM,24.0,True,1,7.0,False,,87.033,True,False,22.4,32.5,59.5,992.9,0.8,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,47.0,3.0,SOFT,4.0,False,1,9.0,False,,101.059,False,True,22.3,32.5,59.2,992.8,0.5,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,48.0,3.0,SOFT,5.0,False,1,9.0,True,,82.095,False,False,22.3,32.6,59.0,992.9,0.6,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,49.0,3.0,SOFT,6.0,False,1,9.0,True,,84.034,False,False,22.5,32.7,58.8,992.8,0.8,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,50.0,3.0,SOFT,7.0,False,1,8.0,True,,81.852,False,False,22.4,32.9,58.8,992.8,0.9,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,51.0,3.0,SOFT,8.0,False,1,8.0,True,,84.136,False,False,22.2,33.0,61.1,992.6,0.8,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,52.0,3.0,SOFT,9.0,False,1,8.0,True,,84.631,False,False,22.3,33.2,60.1,992.6,0.7,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,53.0,3.0,SOFT,10.0,False,1,7.0,True,,81.568,False,False,22.4,33.2,59.9,992.4,0.7,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,54.0,3.0,SOFT,11.0,False,1,7.0,True,,81.918,False,False,22.5,34.0,59.8,992.3,0.8,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,55.0,3.0,SOFT,12.0,False,1,7.0,True,,81.815,False,False,22.6,35.2,58.7,992.2,0.6,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,56.0,3.0,SOFT,13.0,False,1,7.0,True,,81.934,False,False,22.7,35.4,58.5,992.2,0.8,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,57.0,3.0,SOFT,14.0,False,1,7.0,True,,82.052,False,False,22.7,36.0,58.5,992.1,0.5,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,58.0,3.0,SOFT,15.0,False,1,7.0,True,,82.249,False,False,22.7,36.2,58.4,992.0,0.5,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,59.0,3.0,SOFT,16.0,False,1,7.0,True,,82.221,False,False,23.0,36.1,58.0,992.0,0.7,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,60.0,3.0,SOFT,17.0,False,1,7.0,True,,82.014,False,False,23.2,35.8,57.2,992.0,0.8,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,61.0,3.0,SOFT,18.0,False,1,7.0,True,,82.12,False,False,23.2,35.8,57.3,991.8,0.5,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,62.0,3.0,SOFT,19.0,False,1,7.0,True,,82.29,False,False,23.1,35.8,57.0,991.7,0.6,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,63.0,3.0,SOFT,20.0,False,1,7.0,True,,82.037,False,False,23.2,36.1,57.3,991.6,0.5,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,64.0,3.0,SOFT,21.0,False,1,7.0,True,,82.454,False,False,23.2,35.9,56.7,991.6,0.3,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,65.0,3.0,SOFT,22.0,False,1,7.0,True,,82.259,False,False,23.2,35.9,56.2,991.6,0.5,False,2021,4,Spanish Grand Prix
+SAI,Ferrari,66.0,3.0,SOFT,23.0,False,1,7.0,True,,82.347,False,False,23.3,35.6,56.6,991.6,0.4,False,2021,4,Spanish Grand Prix
+LAT,Williams,1.0,1.0,SOFT,1.0,True,1,19.0,False,,99.177,False,False,21.4,31.7,57.8,994.3,0.2,False,2021,4,Spanish Grand Prix
+LAT,Williams,2.0,1.0,SOFT,2.0,True,1,19.0,True,,88.361,False,False,21.5,31.6,58.6,994.5,0.3,False,2021,4,Spanish Grand Prix
+LAT,Williams,3.0,1.0,SOFT,3.0,True,1,19.0,True,,87.194,False,False,21.7,31.6,58.0,994.8,0.2,False,2021,4,Spanish Grand Prix
+LAT,Williams,4.0,1.0,SOFT,4.0,True,1,19.0,True,,86.338,False,False,21.8,31.7,58.0,995.0,0.2,False,2021,4,Spanish Grand Prix
+LAT,Williams,5.0,1.0,SOFT,5.0,True,1,19.0,True,,86.276,False,False,21.8,31.6,58.5,994.8,0.5,False,2021,4,Spanish Grand Prix
+LAT,Williams,6.0,1.0,SOFT,6.0,True,1,19.0,True,,86.574,False,False,21.8,31.0,58.4,994.6,0.2,False,2021,4,Spanish Grand Prix
+LAT,Williams,7.0,1.0,SOFT,7.0,True,12,18.0,True,,86.037,False,False,21.7,31.4,58.1,994.4,0.5,False,2021,4,Spanish Grand Prix
+LAT,Williams,8.0,1.0,SOFT,8.0,True,24,18.0,False,,100.465,False,False,21.6,30.7,58.2,994.4,0.7,False,2021,4,Spanish Grand Prix
+LAT,Williams,9.0,1.0,SOFT,9.0,True,4,18.0,False,,114.725,True,False,21.7,31.0,58.1,994.4,0.6,False,2021,4,Spanish Grand Prix
+LAT,Williams,10.0,2.0,MEDIUM,1.0,True,41,18.0,False,,119.384,False,True,21.7,31.3,57.5,994.0,0.5,False,2021,4,Spanish Grand Prix
+LAT,Williams,11.0,2.0,MEDIUM,2.0,True,1,17.0,True,,87.806,False,False,21.8,31.4,57.7,993.9,0.3,False,2021,4,Spanish Grand Prix
+LAT,Williams,12.0,2.0,MEDIUM,3.0,True,1,17.0,True,,87.48,False,False,21.9,31.8,57.7,993.8,0.5,False,2021,4,Spanish Grand Prix
+LAT,Williams,13.0,2.0,MEDIUM,4.0,True,1,17.0,True,,86.425,False,False,21.9,32.2,57.1,993.6,0.4,False,2021,4,Spanish Grand Prix
+LAT,Williams,14.0,2.0,MEDIUM,5.0,True,1,17.0,True,,86.592,False,False,22.0,32.7,57.0,993.9,0.6,False,2021,4,Spanish Grand Prix
+LAT,Williams,15.0,2.0,MEDIUM,6.0,True,1,16.0,True,,85.714,False,False,22.3,32.7,56.4,993.9,0.5,False,2021,4,Spanish Grand Prix
+LAT,Williams,16.0,2.0,MEDIUM,7.0,True,1,16.0,True,,85.442,False,False,22.3,32.7,55.9,993.8,0.4,False,2021,4,Spanish Grand Prix
+LAT,Williams,17.0,2.0,MEDIUM,8.0,True,1,16.0,True,,85.419,False,False,22.3,32.4,56.6,993.7,0.3,False,2021,4,Spanish Grand Prix
+LAT,Williams,18.0,2.0,MEDIUM,9.0,True,1,16.0,True,,85.56,False,False,22.3,32.4,55.9,993.6,0.7,False,2021,4,Spanish Grand Prix
+LAT,Williams,19.0,2.0,MEDIUM,10.0,True,1,15.0,True,,85.349,False,False,22.3,31.9,57.0,993.5,0.7,False,2021,4,Spanish Grand Prix
+LAT,Williams,20.0,2.0,MEDIUM,11.0,True,1,15.0,True,,85.497,False,False,22.4,32.2,57.1,993.7,0.5,False,2021,4,Spanish Grand Prix
+LAT,Williams,21.0,2.0,MEDIUM,12.0,True,1,15.0,True,,85.557,False,False,22.4,32.1,58.1,993.7,0.7,False,2021,4,Spanish Grand Prix
+LAT,Williams,22.0,2.0,MEDIUM,13.0,True,1,13.0,True,,85.596,False,False,22.3,31.8,57.6,993.6,0.5,False,2021,4,Spanish Grand Prix
+LAT,Williams,23.0,2.0,MEDIUM,14.0,True,1,11.0,True,,85.292,False,False,22.3,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+LAT,Williams,24.0,2.0,MEDIUM,15.0,True,1,9.0,True,,85.385,False,False,22.2,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+LAT,Williams,25.0,2.0,MEDIUM,16.0,True,1,9.0,True,,85.192,False,False,22.0,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+LAT,Williams,26.0,2.0,MEDIUM,17.0,True,1,9.0,True,,85.048,False,False,22.3,32.8,56.8,993.6,0.3,False,2021,4,Spanish Grand Prix
+LAT,Williams,27.0,2.0,MEDIUM,18.0,True,1,12.0,False,,89.626,True,False,22.4,32.6,56.3,993.5,0.2,False,2021,4,Spanish Grand Prix
+LAT,Williams,28.0,3.0,MEDIUM,1.0,True,1,17.0,False,,102.425,False,True,22.6,33.2,57.1,993.6,0.3,False,2021,4,Spanish Grand Prix
+LAT,Williams,29.0,3.0,MEDIUM,2.0,True,1,17.0,True,,84.29,False,False,22.7,33.8,57.1,993.6,0.3,False,2021,4,Spanish Grand Prix
+LAT,Williams,30.0,3.0,MEDIUM,3.0,True,1,17.0,True,,84.058,False,False,22.7,34.4,56.6,993.6,0.4,False,2021,4,Spanish Grand Prix
+LAT,Williams,31.0,3.0,MEDIUM,4.0,True,1,17.0,True,,83.973,False,False,22.9,34.6,55.8,993.6,0.2,False,2021,4,Spanish Grand Prix
+LAT,Williams,32.0,3.0,MEDIUM,5.0,True,1,17.0,True,,84.008,False,False,22.9,34.7,54.2,993.5,0.6,False,2021,4,Spanish Grand Prix
+LAT,Williams,33.0,3.0,MEDIUM,6.0,True,1,17.0,True,,83.514,False,False,22.6,33.2,57.6,993.4,0.4,False,2021,4,Spanish Grand Prix
+LAT,Williams,34.0,3.0,MEDIUM,7.0,True,1,17.0,True,,83.828,False,False,22.8,33.3,56.7,993.4,0.5,False,2021,4,Spanish Grand Prix
+LAT,Williams,35.0,3.0,MEDIUM,8.0,True,1,17.0,True,,84.411,False,False,22.7,33.6,57.0,993.4,0.8,False,2021,4,Spanish Grand Prix
+LAT,Williams,36.0,3.0,MEDIUM,9.0,True,1,17.0,True,,84.247,False,False,22.6,33.5,58.1,993.3,0.5,False,2021,4,Spanish Grand Prix
+LAT,Williams,37.0,3.0,MEDIUM,10.0,True,1,16.0,True,,83.855,False,False,22.6,32.7,58.0,993.2,0.4,False,2021,4,Spanish Grand Prix
+LAT,Williams,38.0,3.0,MEDIUM,11.0,True,1,15.0,True,,84.337,False,False,22.6,33.2,57.8,993.2,0.5,False,2021,4,Spanish Grand Prix
+LAT,Williams,39.0,3.0,MEDIUM,12.0,True,1,14.0,True,,84.104,False,False,22.5,33.2,57.9,993.2,0.7,False,2021,4,Spanish Grand Prix
+LAT,Williams,40.0,3.0,MEDIUM,13.0,True,1,13.0,True,,83.93,False,False,22.5,33.0,58.1,992.9,0.6,False,2021,4,Spanish Grand Prix
+LAT,Williams,41.0,3.0,MEDIUM,14.0,True,1,13.0,True,,83.9,False,False,22.5,33.0,58.2,993.0,0.8,False,2021,4,Spanish Grand Prix
+LAT,Williams,42.0,3.0,MEDIUM,15.0,True,1,13.0,True,,85.623,False,False,22.4,32.5,58.4,993.0,0.7,False,2021,4,Spanish Grand Prix
+LAT,Williams,43.0,3.0,MEDIUM,16.0,True,1,13.0,True,,84.266,False,False,22.4,32.5,59.2,993.0,0.5,False,2021,4,Spanish Grand Prix
+LAT,Williams,44.0,3.0,MEDIUM,17.0,True,1,13.0,True,,83.906,False,False,22.4,32.8,58.9,993.0,0.7,False,2021,4,Spanish Grand Prix
+LAT,Williams,45.0,3.0,MEDIUM,18.0,True,1,13.0,True,,84.061,False,False,22.4,32.5,59.5,992.9,0.8,False,2021,4,Spanish Grand Prix
+LAT,Williams,46.0,3.0,MEDIUM,19.0,True,1,13.0,True,,85.922,False,False,22.3,32.6,58.9,992.9,0.8,False,2021,4,Spanish Grand Prix
+LAT,Williams,47.0,3.0,MEDIUM,20.0,True,1,14.0,True,,87.143,False,False,22.3,32.5,59.4,992.8,0.7,False,2021,4,Spanish Grand Prix
+LAT,Williams,48.0,3.0,MEDIUM,21.0,True,1,13.0,True,,84.916,False,False,22.3,32.6,59.0,992.9,0.6,False,2021,4,Spanish Grand Prix
+LAT,Williams,49.0,3.0,MEDIUM,22.0,True,1,15.0,True,,86.946,False,False,22.5,32.7,58.8,992.8,0.8,False,2021,4,Spanish Grand Prix
+LAT,Williams,50.0,3.0,MEDIUM,23.0,True,1,16.0,False,,88.65,True,False,22.2,32.9,60.2,992.7,0.8,False,2021,4,Spanish Grand Prix
+LAT,Williams,51.0,4.0,SOFT,4.0,False,1,17.0,False,,103.082,False,True,22.2,33.0,61.1,992.6,0.8,False,2021,4,Spanish Grand Prix
+LAT,Williams,52.0,4.0,SOFT,5.0,False,1,17.0,True,,83.127,False,False,22.4,33.2,59.9,992.4,0.7,False,2021,4,Spanish Grand Prix
+LAT,Williams,53.0,4.0,SOFT,6.0,False,1,17.0,True,,82.977,False,False,22.4,33.5,59.9,992.3,0.7,False,2021,4,Spanish Grand Prix
+LAT,Williams,54.0,4.0,SOFT,7.0,False,1,17.0,True,,83.28,False,False,22.6,35.2,58.7,992.2,0.6,False,2021,4,Spanish Grand Prix
+LAT,Williams,55.0,4.0,SOFT,8.0,False,1,17.0,True,,83.515,False,False,22.7,35.4,59.3,992.2,0.8,False,2021,4,Spanish Grand Prix
+LAT,Williams,56.0,4.0,SOFT,9.0,False,1,17.0,True,,83.144,False,False,22.7,36.0,58.5,992.1,0.5,False,2021,4,Spanish Grand Prix
+LAT,Williams,57.0,4.0,SOFT,10.0,False,1,17.0,True,,82.905,False,False,22.7,36.2,58.4,992.0,0.5,False,2021,4,Spanish Grand Prix
+LAT,Williams,58.0,4.0,SOFT,11.0,False,1,17.0,True,,83.194,False,False,23.0,36.1,58.1,992.1,0.4,False,2021,4,Spanish Grand Prix
+LAT,Williams,59.0,4.0,SOFT,12.0,False,1,17.0,True,,84.998,False,False,23.2,35.8,57.2,992.0,0.8,False,2021,4,Spanish Grand Prix
+LAT,Williams,60.0,4.0,SOFT,13.0,False,1,17.0,True,,83.041,False,False,23.2,35.8,57.3,991.8,0.5,False,2021,4,Spanish Grand Prix
+LAT,Williams,61.0,4.0,SOFT,14.0,False,1,17.0,True,,82.988,False,False,23.1,35.8,57.0,991.7,0.6,False,2021,4,Spanish Grand Prix
+LAT,Williams,62.0,4.0,SOFT,15.0,False,1,16.0,True,,83.038,False,False,23.2,36.1,57.3,991.6,0.5,False,2021,4,Spanish Grand Prix
+LAT,Williams,63.0,4.0,SOFT,16.0,False,1,16.0,True,,82.96,False,False,23.2,36.1,56.8,991.6,0.6,False,2021,4,Spanish Grand Prix
+LAT,Williams,64.0,4.0,SOFT,17.0,False,1,16.0,True,,82.942,False,False,23.2,35.9,56.2,991.6,0.5,False,2021,4,Spanish Grand Prix
+LAT,Williams,65.0,4.0,SOFT,18.0,False,1,16.0,True,,88.857,False,False,23.3,35.6,56.6,991.6,0.4,False,2021,4,Spanish Grand Prix
+RUS,Williams,1.0,1.0,SOFT,1.0,True,1,17.0,False,,98.084,False,False,21.4,31.7,57.8,994.3,0.2,False,2021,4,Spanish Grand Prix
+RUS,Williams,2.0,1.0,SOFT,2.0,True,1,18.0,True,,88.774,False,False,21.5,31.6,58.6,994.5,0.3,False,2021,4,Spanish Grand Prix
+RUS,Williams,3.0,1.0,SOFT,3.0,True,1,18.0,True,,87.083,False,False,21.7,31.6,58.0,994.8,0.2,False,2021,4,Spanish Grand Prix
+RUS,Williams,4.0,1.0,SOFT,4.0,True,1,18.0,True,,86.223,False,False,21.8,31.7,58.0,995.0,0.2,False,2021,4,Spanish Grand Prix
+RUS,Williams,5.0,1.0,SOFT,5.0,True,1,18.0,True,,86.348,False,False,21.8,31.6,58.5,994.8,0.5,False,2021,4,Spanish Grand Prix
+RUS,Williams,6.0,1.0,SOFT,6.0,True,1,18.0,True,,86.158,False,False,21.8,31.0,58.4,994.6,0.2,False,2021,4,Spanish Grand Prix
+RUS,Williams,7.0,1.0,SOFT,7.0,True,12,17.0,True,,86.109,False,False,21.7,31.4,58.1,994.4,0.5,False,2021,4,Spanish Grand Prix
+RUS,Williams,8.0,1.0,SOFT,8.0,True,24,16.0,False,,98.318,False,False,21.6,30.7,58.2,994.4,0.7,False,2021,4,Spanish Grand Prix
+RUS,Williams,9.0,1.0,SOFT,9.0,True,4,15.0,False,,114.735,True,False,21.7,31.0,58.1,994.4,0.6,False,2021,4,Spanish Grand Prix
+RUS,Williams,10.0,2.0,MEDIUM,1.0,True,41,17.0,False,,122.194,False,True,21.7,31.3,57.5,994.0,0.5,False,2021,4,Spanish Grand Prix
+RUS,Williams,11.0,2.0,MEDIUM,2.0,True,1,16.0,True,,87.634,False,False,21.8,31.4,57.7,993.9,0.3,False,2021,4,Spanish Grand Prix
+RUS,Williams,12.0,2.0,MEDIUM,3.0,True,1,15.0,True,,86.442,False,False,21.9,31.8,57.7,993.8,0.5,False,2021,4,Spanish Grand Prix
+RUS,Williams,13.0,2.0,MEDIUM,4.0,True,1,15.0,True,,86.057,False,False,21.9,32.2,57.1,993.6,0.4,False,2021,4,Spanish Grand Prix
+RUS,Williams,14.0,2.0,MEDIUM,5.0,True,1,15.0,True,,85.749,False,False,22.0,32.7,57.0,993.9,0.6,False,2021,4,Spanish Grand Prix
+RUS,Williams,15.0,2.0,MEDIUM,6.0,True,1,15.0,True,,85.522,False,False,22.3,32.7,56.4,993.9,0.5,False,2021,4,Spanish Grand Prix
+RUS,Williams,16.0,2.0,MEDIUM,7.0,True,1,15.0,True,,85.845,False,False,22.3,32.7,55.9,993.8,0.4,False,2021,4,Spanish Grand Prix
+RUS,Williams,17.0,2.0,MEDIUM,8.0,True,1,15.0,True,,85.212,False,False,22.3,32.4,56.6,993.7,0.3,False,2021,4,Spanish Grand Prix
+RUS,Williams,18.0,2.0,MEDIUM,9.0,True,1,14.0,True,,85.455,False,False,22.3,32.4,55.9,993.6,0.7,False,2021,4,Spanish Grand Prix
+RUS,Williams,19.0,2.0,MEDIUM,10.0,True,1,14.0,True,,85.448,False,False,22.3,31.9,57.0,993.5,0.7,False,2021,4,Spanish Grand Prix
+RUS,Williams,20.0,2.0,MEDIUM,11.0,True,1,14.0,True,,85.712,False,False,22.4,32.2,57.1,993.7,0.5,False,2021,4,Spanish Grand Prix
+RUS,Williams,21.0,2.0,MEDIUM,12.0,True,1,14.0,True,,85.679,False,False,22.4,32.2,57.4,993.7,0.6,False,2021,4,Spanish Grand Prix
+RUS,Williams,22.0,2.0,MEDIUM,13.0,True,1,12.0,True,,85.048,False,False,22.3,31.8,57.6,993.6,0.5,False,2021,4,Spanish Grand Prix
+RUS,Williams,23.0,2.0,MEDIUM,14.0,True,1,10.0,True,,85.104,False,False,22.3,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+RUS,Williams,24.0,2.0,MEDIUM,15.0,True,1,8.0,True,,85.086,False,False,22.2,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+RUS,Williams,25.0,2.0,MEDIUM,16.0,True,1,8.0,True,,84.691,False,False,22.0,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+RUS,Williams,26.0,2.0,MEDIUM,17.0,True,1,7.0,True,,84.705,False,False,22.3,32.8,56.8,993.6,0.3,False,2021,4,Spanish Grand Prix
+RUS,Williams,27.0,2.0,MEDIUM,18.0,True,1,8.0,True,,85.994,False,False,22.4,32.6,56.3,993.5,0.2,False,2021,4,Spanish Grand Prix
+RUS,Williams,28.0,2.0,MEDIUM,19.0,True,1,9.0,False,,87.78,True,False,22.5,32.9,58.4,993.7,0.1,False,2021,4,Spanish Grand Prix
+RUS,Williams,29.0,3.0,MEDIUM,1.0,True,1,16.0,False,,101.012,False,True,22.7,33.8,57.1,993.6,0.3,False,2021,4,Spanish Grand Prix
+RUS,Williams,30.0,3.0,MEDIUM,2.0,True,1,16.0,True,,83.208,False,False,22.7,34.4,56.6,993.6,0.4,False,2021,4,Spanish Grand Prix
+RUS,Williams,31.0,3.0,MEDIUM,3.0,True,1,16.0,True,,83.651,False,False,22.9,34.6,55.8,993.6,0.2,False,2021,4,Spanish Grand Prix
+RUS,Williams,32.0,3.0,MEDIUM,4.0,True,1,15.0,True,,83.631,False,False,22.9,34.7,54.2,993.5,0.6,False,2021,4,Spanish Grand Prix
+RUS,Williams,33.0,3.0,MEDIUM,5.0,True,1,15.0,True,,83.614,False,False,22.6,33.2,57.6,993.4,0.4,False,2021,4,Spanish Grand Prix
+RUS,Williams,34.0,3.0,MEDIUM,6.0,True,1,15.0,True,,83.986,False,False,22.8,33.3,56.7,993.4,0.5,False,2021,4,Spanish Grand Prix
+RUS,Williams,35.0,3.0,MEDIUM,7.0,True,1,15.0,True,,84.412,False,False,22.7,33.6,57.0,993.4,0.8,False,2021,4,Spanish Grand Prix
+RUS,Williams,36.0,3.0,MEDIUM,8.0,True,1,15.0,True,,84.067,False,False,22.6,33.5,58.1,993.3,0.5,False,2021,4,Spanish Grand Prix
+RUS,Williams,37.0,3.0,MEDIUM,9.0,True,1,15.0,True,,84.495,False,False,22.6,32.7,58.0,993.2,0.4,False,2021,4,Spanish Grand Prix
+RUS,Williams,38.0,3.0,MEDIUM,10.0,True,1,14.0,True,,84.515,False,False,22.6,33.2,57.8,993.2,0.5,False,2021,4,Spanish Grand Prix
+RUS,Williams,39.0,3.0,MEDIUM,11.0,True,1,13.0,True,,84.016,False,False,22.5,33.2,57.9,993.2,0.7,False,2021,4,Spanish Grand Prix
+RUS,Williams,40.0,3.0,MEDIUM,12.0,True,1,12.0,True,,83.915,False,False,22.5,33.0,58.1,992.9,0.6,False,2021,4,Spanish Grand Prix
+RUS,Williams,41.0,3.0,MEDIUM,13.0,True,1,12.0,True,,83.882,False,False,22.5,33.0,58.2,993.0,0.8,False,2021,4,Spanish Grand Prix
+RUS,Williams,42.0,3.0,MEDIUM,14.0,True,1,12.0,True,,83.649,False,False,22.4,32.5,58.4,993.0,0.7,False,2021,4,Spanish Grand Prix
+RUS,Williams,43.0,3.0,MEDIUM,15.0,True,1,12.0,True,,83.78,False,False,22.4,32.5,59.2,993.0,0.5,False,2021,4,Spanish Grand Prix
+RUS,Williams,44.0,3.0,MEDIUM,16.0,True,1,12.0,True,,83.89,False,False,22.4,32.8,58.9,993.0,0.7,False,2021,4,Spanish Grand Prix
+RUS,Williams,45.0,3.0,MEDIUM,17.0,True,1,12.0,True,,85.394,False,False,22.4,32.5,59.5,992.9,0.8,False,2021,4,Spanish Grand Prix
+RUS,Williams,46.0,3.0,MEDIUM,18.0,True,1,12.0,True,,84.241,False,False,22.3,32.6,58.9,992.9,0.8,False,2021,4,Spanish Grand Prix
+RUS,Williams,47.0,3.0,MEDIUM,19.0,True,1,11.0,True,,83.949,False,False,22.3,32.5,59.2,992.8,0.5,False,2021,4,Spanish Grand Prix
+RUS,Williams,48.0,3.0,MEDIUM,20.0,True,1,11.0,True,,84.159,False,False,22.3,32.6,59.0,992.9,0.6,False,2021,4,Spanish Grand Prix
+RUS,Williams,49.0,3.0,MEDIUM,21.0,True,1,11.0,True,,83.707,False,False,22.5,32.7,58.8,992.8,0.8,False,2021,4,Spanish Grand Prix
+RUS,Williams,50.0,3.0,MEDIUM,22.0,True,1,11.0,True,,83.995,False,False,22.2,32.9,60.2,992.7,0.8,False,2021,4,Spanish Grand Prix
+RUS,Williams,51.0,3.0,MEDIUM,23.0,True,1,11.0,True,,84.183,False,False,22.2,33.0,61.1,992.6,0.8,False,2021,4,Spanish Grand Prix
+RUS,Williams,52.0,3.0,MEDIUM,24.0,True,1,10.0,True,,85.238,False,False,22.3,33.2,60.1,992.6,0.7,False,2021,4,Spanish Grand Prix
+RUS,Williams,53.0,3.0,MEDIUM,25.0,True,1,10.0,True,,84.483,False,False,22.4,33.5,59.9,992.3,0.7,False,2021,4,Spanish Grand Prix
+RUS,Williams,54.0,3.0,MEDIUM,26.0,True,1,10.0,True,,84.48,False,False,22.5,34.0,59.8,992.3,0.8,False,2021,4,Spanish Grand Prix
+RUS,Williams,55.0,3.0,MEDIUM,27.0,True,1,11.0,True,,85.577,False,False,22.7,35.4,59.3,992.2,0.8,False,2021,4,Spanish Grand Prix
+RUS,Williams,56.0,3.0,MEDIUM,28.0,True,1,11.0,True,,84.782,False,False,22.7,35.4,58.5,992.2,0.8,False,2021,4,Spanish Grand Prix
+RUS,Williams,57.0,3.0,MEDIUM,29.0,True,1,11.0,True,,85.045,False,False,22.7,36.0,58.5,992.1,0.5,False,2021,4,Spanish Grand Prix
+RUS,Williams,58.0,3.0,MEDIUM,30.0,True,1,11.0,True,,85.435,False,False,23.0,36.1,58.1,992.1,0.4,False,2021,4,Spanish Grand Prix
+RUS,Williams,59.0,3.0,MEDIUM,31.0,True,1,14.0,True,,88.62,False,False,23.0,36.1,58.0,992.0,0.7,False,2021,4,Spanish Grand Prix
+RUS,Williams,60.0,3.0,MEDIUM,32.0,True,1,15.0,True,,87.411,False,False,23.2,35.8,57.3,991.8,0.5,False,2021,4,Spanish Grand Prix
+RUS,Williams,61.0,3.0,MEDIUM,33.0,True,1,14.0,True,,86.176,False,False,23.1,35.8,56.3,991.8,0.5,False,2021,4,Spanish Grand Prix
+RUS,Williams,62.0,3.0,MEDIUM,34.0,True,1,14.0,True,,84.867,False,False,23.2,36.1,57.3,991.6,0.5,False,2021,4,Spanish Grand Prix
+RUS,Williams,63.0,3.0,MEDIUM,35.0,True,1,14.0,True,,85.234,False,False,23.2,36.1,56.8,991.6,0.6,False,2021,4,Spanish Grand Prix
+RUS,Williams,64.0,3.0,MEDIUM,36.0,True,1,14.0,True,,86.77,False,False,23.2,35.9,56.7,991.6,0.3,False,2021,4,Spanish Grand Prix
+RUS,Williams,65.0,3.0,MEDIUM,37.0,True,1,14.0,True,,85.794,False,False,23.3,35.6,56.6,991.6,0.4,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,1.0,1.0,MEDIUM,1.0,True,1,14.0,False,,96.748,False,False,21.4,31.7,57.8,994.3,0.2,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,2.0,1.0,MEDIUM,2.0,True,1,14.0,True,,87.611,False,False,21.5,31.6,58.6,994.5,0.3,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,3.0,1.0,MEDIUM,3.0,True,1,14.0,True,,86.177,False,False,21.7,31.6,58.0,994.8,0.2,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,4.0,1.0,MEDIUM,4.0,True,1,14.0,True,,85.585,False,False,21.8,31.7,58.0,995.0,0.2,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,5.0,1.0,MEDIUM,5.0,True,1,14.0,True,,85.363,False,False,21.8,31.6,58.5,994.8,0.5,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,6.0,1.0,MEDIUM,6.0,True,1,14.0,True,,85.421,False,False,21.8,31.0,58.4,994.6,0.2,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,7.0,1.0,MEDIUM,7.0,True,12,14.0,True,,85.434,False,False,21.7,31.4,58.1,994.4,0.5,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,8.0,1.0,MEDIUM,8.0,True,24,14.0,False,,95.413,False,False,21.7,30.8,58.1,994.5,0.5,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,9.0,1.0,MEDIUM,9.0,True,4,14.0,False,,116.45,False,False,21.7,31.0,58.1,994.4,0.6,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,10.0,1.0,MEDIUM,10.0,True,41,14.0,False,,128.604,False,False,21.7,31.3,57.5,994.0,0.5,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,11.0,1.0,MEDIUM,11.0,True,1,14.0,True,,87.58,False,False,21.8,31.4,57.7,993.9,0.3,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,12.0,1.0,MEDIUM,12.0,True,1,14.0,True,,86.762,False,False,21.9,31.8,57.7,993.8,0.5,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,13.0,1.0,MEDIUM,13.0,True,1,14.0,True,,85.986,False,False,21.9,32.2,57.1,993.6,0.4,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,14.0,1.0,MEDIUM,14.0,True,1,14.0,True,,85.503,False,False,22.0,32.5,57.7,993.7,0.4,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,15.0,1.0,MEDIUM,15.0,True,1,14.0,True,,85.589,False,False,22.3,32.7,56.4,993.9,0.5,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,16.0,1.0,MEDIUM,16.0,True,1,14.0,True,,85.541,False,False,22.3,32.7,55.9,993.8,0.4,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,17.0,1.0,MEDIUM,17.0,True,1,14.0,True,,85.463,False,False,22.3,32.4,56.6,993.7,0.3,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,18.0,1.0,MEDIUM,18.0,True,1,13.0,True,,85.485,False,False,22.3,32.4,55.9,993.6,0.7,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,19.0,1.0,MEDIUM,19.0,True,1,13.0,True,,85.171,False,False,22.3,31.9,57.0,993.5,0.7,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,20.0,1.0,MEDIUM,20.0,True,1,13.0,True,,85.447,False,False,22.4,32.2,57.1,993.7,0.5,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,21.0,1.0,MEDIUM,21.0,True,1,12.0,True,,85.123,False,False,22.4,32.2,57.4,993.7,0.6,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,22.0,1.0,MEDIUM,22.0,True,1,11.0,True,,84.94,False,False,22.3,31.8,57.6,993.6,0.5,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,23.0,1.0,MEDIUM,23.0,True,1,9.0,True,,84.769,False,False,22.3,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,24.0,1.0,MEDIUM,24.0,True,1,7.0,True,,84.991,False,False,22.2,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,25.0,1.0,MEDIUM,25.0,True,1,7.0,True,,84.725,False,False,22.0,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,26.0,1.0,MEDIUM,26.0,True,1,6.0,True,,84.788,False,False,22.3,32.8,56.8,993.6,0.3,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,27.0,1.0,MEDIUM,27.0,True,1,6.0,True,,84.791,False,False,22.4,32.6,56.3,993.5,0.2,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,28.0,1.0,MEDIUM,28.0,True,1,5.0,True,,84.391,False,False,22.5,32.9,58.4,993.7,0.1,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,29.0,1.0,MEDIUM,29.0,True,1,6.0,True,,86.309,False,False,22.7,33.8,57.1,993.6,0.3,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,30.0,1.0,MEDIUM,30.0,True,1,7.0,True,,86.038,False,False,22.7,34.0,56.9,993.7,0.4,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,31.0,1.0,MEDIUM,31.0,True,1,8.0,True,,85.928,False,False,22.9,34.6,55.8,993.6,0.2,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,32.0,1.0,MEDIUM,32.0,True,1,8.0,True,,85.187,False,False,22.9,34.7,54.2,993.5,0.6,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,33.0,1.0,MEDIUM,33.0,True,1,8.0,True,,84.913,False,False,22.6,34.4,56.5,993.5,0.4,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,34.0,1.0,MEDIUM,34.0,True,1,8.0,True,,84.949,False,False,22.8,33.3,56.7,993.4,0.5,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,35.0,1.0,MEDIUM,35.0,True,1,9.0,True,,86.779,False,False,22.8,33.6,56.7,993.3,0.3,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,36.0,1.0,MEDIUM,36.0,True,1,9.0,True,,85.867,False,False,22.6,33.5,58.1,993.3,0.5,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,37.0,1.0,MEDIUM,37.0,True,1,13.0,False,,90.354,True,False,22.6,32.7,58.0,993.2,0.4,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,38.0,2.0,SOFT,1.0,True,1,17.0,False,,104.27,False,True,22.6,33.2,57.8,993.2,0.5,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,39.0,2.0,SOFT,2.0,True,1,15.0,True,,83.915,False,False,22.5,33.2,57.9,993.2,0.7,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,40.0,2.0,SOFT,3.0,True,1,15.0,True,,83.444,False,False,22.5,33.0,58.1,992.9,0.6,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,41.0,2.0,SOFT,4.0,True,1,15.0,True,,83.17,False,False,22.5,33.0,58.2,993.0,0.8,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,42.0,2.0,SOFT,5.0,True,1,15.0,True,,85.493,False,False,22.4,32.5,58.6,992.9,0.6,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,43.0,2.0,SOFT,6.0,True,1,15.0,True,,82.964,False,False,22.4,32.5,59.2,993.0,0.5,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,44.0,2.0,SOFT,7.0,True,1,15.0,True,,83.002,False,False,22.4,32.8,58.9,993.0,0.7,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,45.0,2.0,SOFT,8.0,True,1,15.0,True,,83.194,False,False,22.4,32.5,59.5,992.9,0.8,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,46.0,2.0,SOFT,9.0,True,1,15.0,True,,83.53,False,False,22.3,32.6,58.9,992.9,0.8,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,47.0,2.0,SOFT,10.0,True,1,15.0,True,,84.8,False,False,22.3,32.5,59.4,992.8,0.7,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,48.0,2.0,SOFT,11.0,True,1,14.0,True,,84.879,False,False,22.3,32.6,59.0,992.9,0.6,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,49.0,2.0,SOFT,12.0,True,1,13.0,True,,83.56,False,False,22.5,32.7,58.8,992.8,0.8,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,50.0,2.0,SOFT,13.0,True,1,13.0,True,,83.284,False,False,22.2,32.9,60.2,992.7,0.8,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,51.0,2.0,SOFT,14.0,True,1,13.0,True,,83.57,False,False,22.2,33.0,61.1,992.6,0.8,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,52.0,2.0,SOFT,15.0,True,1,13.0,True,,82.935,False,False,22.4,33.2,59.9,992.4,0.7,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,53.0,2.0,SOFT,16.0,True,1,13.0,True,,83.112,False,False,22.4,33.5,59.9,992.3,0.7,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,54.0,2.0,SOFT,17.0,True,1,13.0,True,,82.868,False,False,22.5,34.0,59.8,992.3,0.8,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,55.0,2.0,SOFT,18.0,True,1,13.0,True,,83.146,False,False,22.7,35.4,59.3,992.2,0.8,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,56.0,2.0,SOFT,19.0,True,1,13.0,True,,82.947,False,False,22.7,35.4,58.5,992.2,0.8,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,57.0,2.0,SOFT,20.0,True,1,13.0,True,,83.395,False,False,22.7,36.2,58.4,992.0,0.5,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,58.0,2.0,SOFT,21.0,True,1,13.0,True,,84.922,False,False,23.0,36.1,58.1,992.1,0.4,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,59.0,2.0,SOFT,22.0,True,1,12.0,True,,85.413,False,False,23.0,36.1,58.0,992.0,0.7,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,60.0,2.0,SOFT,23.0,True,1,13.0,True,,87.936,False,False,23.2,35.8,57.3,991.8,0.5,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,61.0,2.0,SOFT,24.0,True,1,12.0,True,,83.668,False,False,23.1,35.8,56.3,991.8,0.5,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,62.0,2.0,SOFT,25.0,True,1,12.0,True,,83.465,False,False,23.2,36.1,57.3,991.6,0.5,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,63.0,2.0,SOFT,26.0,True,1,12.0,True,,83.102,False,False,23.2,36.1,56.8,991.6,0.6,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,64.0,2.0,SOFT,27.0,True,1,12.0,True,,83.057,False,False,23.2,35.9,56.7,991.6,0.3,False,2021,4,Spanish Grand Prix
+RAI,Alfa Romeo Racing,65.0,2.0,SOFT,28.0,True,1,12.0,True,,83.61,False,False,23.3,35.6,56.6,991.6,0.4,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,1.0,1.0,SOFT,4.0,False,1,4.0,False,,90.174,False,False,21.4,31.7,57.8,994.3,0.2,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,2.0,1.0,SOFT,5.0,False,1,4.0,True,,85.251,False,False,21.5,31.6,58.6,994.5,0.3,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,3.0,1.0,SOFT,6.0,False,1,4.0,True,,84.121,False,False,21.7,31.6,58.0,994.8,0.2,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,4.0,1.0,SOFT,7.0,False,1,4.0,True,,84.192,False,False,21.8,31.7,58.0,995.0,0.2,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,5.0,1.0,SOFT,8.0,False,1,4.0,True,,84.784,False,False,21.8,31.6,58.5,994.8,0.5,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,6.0,1.0,SOFT,9.0,False,1,4.0,True,,83.802,False,False,21.8,31.6,57.9,994.8,0.3,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,7.0,1.0,SOFT,10.0,False,1,4.0,True,,83.896,False,False,21.7,31.4,58.1,994.4,0.5,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,8.0,1.0,SOFT,11.0,False,124,4.0,False,,92.075,False,False,21.7,30.8,58.1,994.5,0.5,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,9.0,1.0,SOFT,12.0,False,4,4.0,False,,122.218,False,False,21.7,31.0,58.1,994.4,0.6,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,10.0,1.0,SOFT,13.0,False,41,4.0,False,,136.909,False,False,21.7,31.3,57.5,994.0,0.5,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,11.0,1.0,SOFT,14.0,False,1,4.0,True,,85.078,False,False,21.8,31.4,57.7,993.9,0.3,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,12.0,1.0,SOFT,15.0,False,1,4.0,True,,84.108,False,False,21.9,31.6,57.3,993.8,0.2,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,13.0,1.0,SOFT,16.0,False,1,4.0,True,,83.988,False,False,21.9,32.2,57.1,993.6,0.4,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,14.0,1.0,SOFT,17.0,False,1,4.0,True,,83.881,False,False,22.0,32.5,57.7,993.7,0.4,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,15.0,1.0,SOFT,18.0,False,1,4.0,True,,84.035,False,False,22.3,32.7,56.4,993.9,0.5,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,16.0,1.0,SOFT,19.0,False,1,4.0,True,,83.898,False,False,22.3,32.7,55.9,993.8,0.4,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,17.0,1.0,SOFT,20.0,False,1,4.0,True,,83.731,False,False,22.3,32.4,56.0,993.7,0.3,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,18.0,1.0,SOFT,21.0,False,1,4.0,True,,83.736,False,False,22.3,32.4,55.9,993.6,0.7,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,19.0,1.0,SOFT,22.0,False,1,4.0,True,,83.699,False,False,22.3,32.2,57.5,993.7,0.5,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,20.0,1.0,SOFT,23.0,False,1,4.0,True,,83.84,False,False,22.4,32.2,57.1,993.7,0.5,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,21.0,1.0,SOFT,24.0,False,1,4.0,True,,83.837,False,False,22.4,32.2,57.4,993.7,0.6,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,22.0,1.0,SOFT,25.0,False,1,4.0,True,,84.151,False,False,22.4,32.1,58.1,993.7,0.7,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,23.0,1.0,SOFT,26.0,False,1,4.0,False,,87.743,True,False,22.3,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,24.0,2.0,MEDIUM,1.0,True,1,6.0,False,,100.129,False,True,22.2,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,25.0,2.0,MEDIUM,2.0,True,1,6.0,True,,81.993,False,False,22.0,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,26.0,2.0,MEDIUM,3.0,True,1,5.0,True,,82.445,False,False,22.1,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,27.0,2.0,MEDIUM,4.0,True,1,4.0,True,,82.408,False,False,22.4,32.6,56.3,993.5,0.2,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,28.0,2.0,MEDIUM,5.0,True,1,4.0,True,,82.168,False,False,22.5,32.9,58.4,993.7,0.1,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,29.0,2.0,MEDIUM,6.0,True,1,3.0,True,,82.572,False,False,22.6,33.2,57.1,993.6,0.3,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,30.0,2.0,MEDIUM,7.0,True,1,3.0,True,,82.456,False,False,22.7,34.0,56.9,993.7,0.4,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,31.0,2.0,MEDIUM,8.0,True,1,3.0,True,,82.391,False,False,22.7,34.4,56.6,993.6,0.4,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,32.0,2.0,MEDIUM,9.0,True,1,3.0,True,,82.263,False,False,22.9,34.7,54.2,993.5,0.6,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,33.0,2.0,MEDIUM,10.0,True,1,3.0,True,,82.228,False,False,22.6,34.4,56.5,993.5,0.4,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,34.0,2.0,MEDIUM,11.0,True,1,3.0,True,,82.377,False,False,22.6,33.2,57.6,993.4,0.4,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,35.0,2.0,MEDIUM,12.0,True,1,3.0,True,,81.407,False,False,22.8,33.6,56.7,993.3,0.3,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,36.0,2.0,MEDIUM,13.0,True,1,3.0,True,,81.789,False,False,22.7,33.6,57.0,993.4,0.8,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,37.0,2.0,MEDIUM,14.0,True,1,3.0,True,,81.527,False,False,22.6,33.5,58.1,993.3,0.5,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,38.0,2.0,MEDIUM,15.0,True,1,3.0,True,,81.946,False,False,22.6,32.9,58.1,993.2,0.3,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,39.0,2.0,MEDIUM,16.0,True,1,3.0,True,,82.346,False,False,22.6,33.2,57.8,993.2,0.5,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,40.0,2.0,MEDIUM,17.0,True,1,3.0,True,,81.635,False,False,22.5,33.0,57.5,993.2,0.7,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,41.0,2.0,MEDIUM,18.0,True,1,3.0,True,,82.838,False,False,22.5,33.0,58.1,992.9,0.6,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,42.0,2.0,MEDIUM,19.0,True,1,3.0,True,,82.694,False,False,22.5,33.0,58.2,993.0,0.8,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,43.0,2.0,MEDIUM,20.0,True,1,2.0,True,,82.683,False,False,22.4,32.5,58.6,992.9,0.6,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,44.0,2.0,MEDIUM,21.0,True,1,2.0,True,,82.038,False,False,22.4,32.5,59.2,993.0,0.5,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,45.0,2.0,MEDIUM,22.0,True,1,2.0,True,,82.338,False,False,22.4,32.8,58.9,993.0,0.7,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,46.0,2.0,MEDIUM,23.0,True,1,2.0,True,,82.55,False,False,22.4,32.5,59.5,992.9,0.8,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,47.0,2.0,MEDIUM,24.0,True,1,2.0,True,,82.254,False,False,22.3,32.6,58.9,992.9,0.8,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,48.0,2.0,MEDIUM,25.0,True,1,2.0,True,,82.045,False,False,22.3,32.5,59.4,992.8,0.7,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,49.0,2.0,MEDIUM,26.0,True,1,2.0,True,,82.245,False,False,22.3,32.6,59.0,992.9,0.6,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,50.0,2.0,MEDIUM,27.0,True,1,2.0,True,,82.9,False,False,22.5,32.7,58.8,992.8,0.8,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,51.0,2.0,MEDIUM,28.0,True,1,2.0,True,,82.728,False,False,22.2,32.9,60.2,992.7,0.8,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,52.0,2.0,MEDIUM,29.0,True,1,3.0,True,,85.165,False,False,22.2,33.0,61.1,992.6,0.8,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,53.0,2.0,MEDIUM,30.0,True,1,3.0,False,,87.702,True,False,22.3,33.2,60.1,992.6,0.7,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,54.0,3.0,SOFT,4.0,False,1,4.0,False,,100.105,False,True,22.4,33.5,59.9,992.3,0.7,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,55.0,3.0,SOFT,5.0,False,1,4.0,True,,80.091,False,False,22.6,35.2,58.7,992.2,0.6,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,56.0,3.0,SOFT,6.0,False,1,4.0,True,,82.012,False,False,22.7,35.4,59.3,992.2,0.8,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,57.0,3.0,SOFT,7.0,False,1,3.0,True,,80.242,False,False,22.7,35.4,58.5,992.2,0.8,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,58.0,3.0,SOFT,8.0,False,1,3.0,True,,81.333,False,False,22.7,36.2,58.4,992.0,0.5,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,59.0,3.0,SOFT,9.0,False,1,3.0,True,,82.241,False,False,23.0,36.1,58.1,992.1,0.4,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,60.0,3.0,SOFT,10.0,False,1,3.0,True,,83.9,False,False,23.0,36.1,58.0,992.0,0.7,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,61.0,3.0,SOFT,11.0,False,1,3.0,True,,83.695,False,False,23.2,35.8,57.3,991.8,0.5,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,62.0,3.0,SOFT,12.0,False,1,3.0,True,,81.331,False,False,23.1,35.8,56.3,991.8,0.5,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,63.0,3.0,SOFT,13.0,False,1,3.0,True,,80.619,False,False,23.1,35.8,57.0,991.7,0.6,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,64.0,3.0,SOFT,14.0,False,1,3.0,True,,80.632,False,False,23.2,36.1,56.8,991.6,0.6,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,65.0,3.0,SOFT,15.0,False,1,3.0,True,,79.43,False,False,23.2,35.9,56.7,991.6,0.3,False,2021,4,Spanish Grand Prix
+BOT,Mercedes,66.0,3.0,SOFT,16.0,False,1,3.0,True,,81.252,False,False,23.2,35.9,56.2,991.6,0.5,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,1.0,1.0,SOFT,1.0,True,1,20.0,False,,99.826,False,False,21.4,31.7,57.8,994.3,0.2,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,2.0,1.0,SOFT,2.0,True,1,20.0,True,,88.311,False,False,21.5,31.6,58.6,994.5,0.3,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,3.0,1.0,SOFT,3.0,True,1,20.0,True,,87.309,False,False,21.7,31.6,58.0,994.8,0.2,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,4.0,1.0,SOFT,4.0,True,1,20.0,True,,86.368,False,False,21.8,31.7,58.0,995.0,0.2,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,5.0,1.0,SOFT,5.0,True,1,20.0,True,,86.945,False,False,21.8,31.6,58.5,994.8,0.5,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,6.0,1.0,SOFT,6.0,True,1,20.0,True,,86.904,False,False,21.8,31.0,58.4,994.6,0.2,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,7.0,1.0,SOFT,7.0,True,12,19.0,True,,86.46,False,False,21.7,31.4,58.1,994.4,0.5,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,8.0,1.0,SOFT,8.0,True,24,19.0,False,,101.651,False,False,21.6,30.7,58.2,994.4,0.7,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,9.0,1.0,SOFT,9.0,True,4,17.0,False,,111.289,False,False,21.7,31.0,58.1,994.4,0.6,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,10.0,1.0,SOFT,10.0,True,41,16.0,False,,118.697,False,False,21.7,31.3,57.5,994.0,0.5,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,11.0,1.0,SOFT,11.0,True,1,18.0,True,,89.483,False,False,21.8,31.4,57.7,993.9,0.3,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,12.0,1.0,SOFT,12.0,True,1,18.0,True,,87.754,False,False,21.9,31.8,57.7,993.8,0.5,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,13.0,1.0,SOFT,13.0,True,1,18.0,True,,87.042,False,False,21.9,32.2,57.1,993.6,0.4,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,14.0,1.0,SOFT,14.0,True,1,18.0,True,,87.211,False,False,22.0,32.7,57.0,993.9,0.6,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,15.0,1.0,SOFT,15.0,True,1,18.0,True,,86.891,False,False,22.3,32.7,56.4,993.9,0.5,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,16.0,1.0,SOFT,16.0,True,1,19.0,True,,87.647,False,False,22.3,32.7,55.9,993.8,0.4,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,17.0,1.0,SOFT,17.0,True,1,19.0,True,,86.744,False,False,22.3,32.4,56.6,993.7,0.3,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,18.0,1.0,SOFT,18.0,True,1,19.0,True,,86.881,False,False,22.3,32.4,55.9,993.6,0.7,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,19.0,1.0,SOFT,19.0,True,1,18.0,True,,86.627,False,False,22.3,31.9,57.0,993.5,0.7,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,20.0,1.0,SOFT,20.0,True,1,18.0,True,,86.548,False,False,22.4,32.2,57.1,993.7,0.5,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,21.0,1.0,SOFT,21.0,True,1,18.0,True,,86.782,False,False,22.4,32.1,58.1,993.7,0.7,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,22.0,1.0,SOFT,22.0,True,1,19.0,False,,91.969,True,False,22.3,31.8,57.6,993.6,0.5,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,23.0,2.0,MEDIUM,1.0,True,1,19.0,False,,106.885,False,True,22.2,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,24.0,2.0,MEDIUM,2.0,True,1,19.0,True,,84.384,False,False,22.2,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,25.0,2.0,MEDIUM,3.0,True,1,19.0,True,,86.761,False,False,22.1,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,26.0,2.0,MEDIUM,4.0,True,1,19.0,True,,84.806,False,False,22.3,32.8,56.8,993.6,0.3,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,27.0,2.0,MEDIUM,5.0,True,1,19.0,True,,84.844,False,False,22.5,32.9,58.4,993.7,0.1,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,28.0,2.0,MEDIUM,6.0,True,1,19.0,True,,84.862,False,False,22.6,33.2,57.1,993.6,0.3,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,29.0,2.0,MEDIUM,7.0,True,1,19.0,True,,84.754,False,False,22.7,34.0,56.9,993.7,0.4,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,30.0,2.0,MEDIUM,8.0,True,1,19.0,True,,84.83,False,False,22.7,34.4,56.6,993.6,0.4,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,31.0,2.0,MEDIUM,9.0,True,1,19.0,True,,85.107,False,False,22.9,34.6,55.8,993.6,0.2,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,32.0,2.0,MEDIUM,10.0,True,1,19.0,True,,87.806,False,False,22.6,34.4,56.5,993.5,0.4,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,33.0,2.0,MEDIUM,11.0,True,1,19.0,True,,85.466,False,False,22.6,33.2,57.6,993.4,0.4,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,34.0,2.0,MEDIUM,12.0,True,1,19.0,True,,87.73,False,False,22.8,33.6,56.7,993.3,0.3,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,35.0,2.0,MEDIUM,13.0,True,1,19.0,True,,85.299,False,False,22.7,33.6,57.0,993.4,0.8,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,36.0,2.0,MEDIUM,14.0,True,1,19.0,True,,85.147,False,False,22.6,32.7,58.0,993.2,0.4,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,37.0,2.0,MEDIUM,15.0,True,1,19.0,True,,85.221,False,False,22.6,32.9,58.1,993.2,0.3,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,38.0,2.0,MEDIUM,16.0,True,1,19.0,True,,86.812,False,False,22.6,33.2,57.8,993.2,0.5,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,39.0,2.0,MEDIUM,17.0,True,1,19.0,True,,85.457,False,False,22.5,33.0,57.5,993.2,0.7,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,40.0,2.0,MEDIUM,18.0,True,1,19.0,True,,85.809,False,False,22.5,33.0,58.1,992.9,0.6,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,41.0,2.0,MEDIUM,19.0,True,1,19.0,True,,85.309,False,False,22.4,32.5,58.4,993.0,0.7,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,42.0,2.0,MEDIUM,20.0,True,1,19.0,False,,89.125,True,False,22.4,32.5,58.6,992.9,0.6,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,43.0,3.0,MEDIUM,1.0,True,1,19.0,False,,106.069,False,True,22.4,32.8,58.9,993.0,0.7,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,44.0,3.0,MEDIUM,2.0,True,1,19.0,True,,84.842,False,False,22.4,32.6,58.8,992.9,0.6,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,45.0,3.0,MEDIUM,3.0,True,1,19.0,True,,84.04,False,False,22.3,32.6,58.9,992.9,0.8,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,46.0,3.0,MEDIUM,4.0,True,1,19.0,True,,84.392,False,False,22.3,32.5,59.2,992.8,0.5,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,47.0,3.0,MEDIUM,5.0,True,1,19.0,True,,84.539,False,False,22.3,32.6,59.0,992.9,0.6,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,48.0,3.0,MEDIUM,6.0,True,1,19.0,True,,84.381,False,False,22.5,32.7,58.8,992.8,0.8,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,49.0,3.0,MEDIUM,7.0,True,1,19.0,True,,86.441,False,False,22.4,32.9,58.8,992.8,0.9,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,50.0,3.0,MEDIUM,8.0,True,1,19.0,True,,84.465,False,False,22.2,33.0,61.1,992.6,0.8,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,51.0,3.0,MEDIUM,9.0,True,1,19.0,True,,84.053,False,False,22.3,33.2,60.1,992.6,0.7,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,52.0,3.0,MEDIUM,10.0,True,1,19.0,True,,84.204,False,False,22.4,33.5,59.9,992.3,0.7,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,53.0,3.0,MEDIUM,11.0,True,1,19.0,True,,86.228,False,False,22.5,34.0,59.8,992.3,0.8,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,54.0,3.0,MEDIUM,12.0,True,1,19.0,True,,84.824,False,False,22.7,35.4,59.3,992.2,0.8,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,55.0,3.0,MEDIUM,13.0,True,1,19.0,True,,84.42,False,False,22.7,35.4,58.5,992.2,0.8,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,56.0,3.0,MEDIUM,14.0,True,1,19.0,True,,86.574,False,False,22.7,36.0,58.5,992.1,0.5,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,57.0,3.0,MEDIUM,15.0,True,1,19.0,True,,84.949,False,False,23.0,36.1,58.1,992.1,0.4,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,58.0,3.0,MEDIUM,16.0,True,1,19.0,True,,84.698,False,False,23.0,36.1,58.0,992.0,0.7,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,59.0,3.0,MEDIUM,17.0,True,1,19.0,True,,86.61,False,False,23.2,35.8,57.3,991.8,0.5,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,60.0,3.0,MEDIUM,18.0,True,1,19.0,True,,87.116,False,False,23.1,35.8,56.3,991.8,0.5,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,61.0,3.0,MEDIUM,19.0,True,1,19.0,True,,90.047,False,False,23.2,36.1,57.3,991.6,0.5,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,62.0,3.0,MEDIUM,20.0,True,1,19.0,True,,87.399,False,False,23.2,36.1,56.8,991.6,0.6,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,63.0,3.0,MEDIUM,21.0,True,1,19.0,True,,84.739,False,False,23.2,35.9,56.7,991.6,0.3,False,2021,4,Spanish Grand Prix
+MAZ,Haas F1 Team,64.0,3.0,MEDIUM,22.0,True,1,19.0,True,,84.471,False,False,23.3,35.6,56.6,991.6,0.4,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,1.0,1.0,SOFT,1.0,True,1,15.0,False,,97.299,False,False,21.4,31.7,57.8,994.3,0.2,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,2.0,1.0,SOFT,2.0,True,1,15.0,True,,87.724,False,False,21.5,31.6,58.6,994.5,0.3,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,3.0,1.0,SOFT,3.0,True,1,15.0,True,,86.328,False,False,21.7,31.6,58.0,994.8,0.2,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,4.0,1.0,SOFT,4.0,True,1,15.0,True,,85.723,False,False,21.8,31.7,58.0,995.0,0.2,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,5.0,1.0,SOFT,5.0,True,1,15.0,True,,85.571,False,False,21.8,31.6,58.5,994.8,0.5,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,6.0,1.0,SOFT,6.0,True,1,15.0,True,,85.437,False,False,21.8,31.0,58.4,994.6,0.2,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,7.0,1.0,SOFT,7.0,True,12,15.0,True,,85.294,False,False,21.7,31.4,58.1,994.4,0.5,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,8.0,1.0,SOFT,8.0,True,24,15.0,False,,98.019,True,False,21.7,30.8,58.1,994.5,0.5,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,9.0,2.0,MEDIUM,4.0,False,4,19.0,False,,160.997,False,True,21.7,31.0,58.1,994.4,0.6,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,10.0,2.0,MEDIUM,5.0,False,41,19.0,False,,94.073,False,False,21.8,31.3,57.7,994.1,0.6,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,11.0,2.0,MEDIUM,6.0,False,1,19.0,True,,84.691,False,False,21.8,31.4,57.7,993.9,0.3,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,12.0,2.0,MEDIUM,7.0,False,1,19.0,True,,84.854,False,False,21.9,31.8,57.7,993.8,0.5,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,13.0,2.0,MEDIUM,8.0,False,1,19.0,True,,84.908,False,False,21.9,32.2,57.1,993.6,0.4,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,14.0,2.0,MEDIUM,9.0,False,1,19.0,True,,85.239,False,False,22.0,32.7,57.0,993.9,0.6,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,15.0,2.0,MEDIUM,10.0,False,1,19.0,True,,86.395,False,False,22.3,32.7,56.4,993.9,0.5,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,16.0,2.0,MEDIUM,11.0,False,1,18.0,True,,84.931,False,False,22.3,32.7,55.9,993.8,0.4,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,17.0,2.0,MEDIUM,12.0,False,1,18.0,True,,85.405,False,False,22.3,32.4,56.6,993.7,0.3,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,18.0,2.0,MEDIUM,13.0,False,1,17.0,True,,84.888,False,False,22.3,32.4,55.9,993.6,0.7,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,19.0,2.0,MEDIUM,14.0,False,1,16.0,True,,85.042,False,False,22.3,31.9,57.0,993.5,0.7,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,20.0,2.0,MEDIUM,15.0,False,1,16.0,True,,85.269,False,False,22.4,32.2,57.1,993.7,0.5,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,21.0,2.0,MEDIUM,16.0,False,1,16.0,True,,85.288,False,False,22.4,32.1,58.1,993.7,0.7,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,22.0,2.0,MEDIUM,17.0,False,1,14.0,True,,85.261,False,False,22.3,31.8,57.6,993.6,0.5,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,23.0,2.0,MEDIUM,18.0,False,1,12.0,True,,84.996,False,False,22.3,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,24.0,2.0,MEDIUM,19.0,False,1,10.0,True,,85.431,False,False,22.2,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,25.0,2.0,MEDIUM,20.0,False,1,10.0,True,,85.013,False,False,22.0,31.9,57.4,993.5,0.6,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,26.0,2.0,MEDIUM,21.0,False,1,11.0,True,,86.182,False,False,22.3,32.8,56.8,993.6,0.3,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,27.0,2.0,MEDIUM,22.0,False,1,11.0,True,,86.851,False,False,22.4,32.6,56.3,993.5,0.2,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,28.0,2.0,MEDIUM,23.0,False,1,12.0,True,,86.595,False,False,22.6,33.2,57.1,993.6,0.3,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,29.0,2.0,MEDIUM,24.0,False,1,12.0,True,,86.4,False,False,22.7,33.8,57.1,993.6,0.3,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,30.0,2.0,MEDIUM,25.0,False,1,14.0,True,,88.134,False,False,22.7,34.0,56.9,993.7,0.4,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,31.0,2.0,MEDIUM,26.0,False,1,15.0,True,,86.402,False,False,22.9,34.6,55.8,993.6,0.2,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,32.0,2.0,MEDIUM,27.0,False,1,16.0,True,,86.408,False,False,22.9,34.7,54.2,993.5,0.6,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,33.0,2.0,MEDIUM,28.0,False,1,16.0,True,,85.302,False,False,22.6,33.2,57.6,993.4,0.4,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,34.0,2.0,MEDIUM,29.0,False,1,16.0,True,,85.029,False,False,22.8,33.3,56.7,993.4,0.5,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,35.0,2.0,MEDIUM,30.0,False,1,16.0,True,,85.234,False,False,22.7,33.6,57.0,993.4,0.8,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,36.0,2.0,MEDIUM,31.0,False,1,16.0,True,,85.111,False,False,22.6,33.5,58.1,993.3,0.5,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,37.0,2.0,MEDIUM,32.0,False,1,17.0,True,,86.82,False,False,22.6,32.7,58.0,993.2,0.4,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,38.0,2.0,MEDIUM,33.0,False,1,16.0,True,,85.72,False,False,22.6,33.2,57.8,993.2,0.5,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,39.0,2.0,MEDIUM,34.0,False,1,17.0,False,,92.536,True,False,22.5,33.2,57.9,993.2,0.7,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,40.0,3.0,SOFT,4.0,False,1,18.0,False,,104.771,False,True,22.5,33.0,58.1,992.9,0.6,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,41.0,3.0,SOFT,5.0,False,1,18.0,True,,83.22,False,False,22.4,32.5,58.4,993.0,0.7,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,42.0,3.0,SOFT,6.0,False,1,18.0,True,,82.802,False,False,22.4,32.5,58.6,992.9,0.6,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,43.0,3.0,SOFT,7.0,False,1,18.0,True,,83.004,False,False,22.4,32.5,59.2,993.0,0.5,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,44.0,3.0,SOFT,8.0,False,1,18.0,True,,83.056,False,False,22.4,32.6,58.8,992.9,0.6,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,45.0,3.0,SOFT,9.0,False,1,18.0,True,,83.193,False,False,22.4,32.5,59.5,992.9,0.8,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,46.0,3.0,SOFT,10.0,False,1,18.0,True,,83.266,False,False,22.3,32.5,59.2,992.8,0.5,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,47.0,3.0,SOFT,11.0,False,1,18.0,True,,83.532,False,False,22.3,32.5,59.4,992.8,0.7,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,48.0,3.0,SOFT,12.0,False,1,18.0,True,,83.521,False,False,22.3,32.6,59.0,992.9,0.6,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,49.0,3.0,SOFT,13.0,False,1,18.0,True,,83.429,False,False,22.4,32.9,58.8,992.8,0.9,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,50.0,3.0,SOFT,14.0,False,1,17.0,True,,84.806,False,False,22.2,32.9,60.2,992.7,0.8,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,51.0,3.0,SOFT,15.0,False,1,16.0,True,,83.381,False,False,22.3,33.2,60.1,992.6,0.7,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,52.0,3.0,SOFT,16.0,False,1,16.0,True,,83.303,False,False,22.4,33.2,59.9,992.4,0.7,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,53.0,3.0,SOFT,17.0,False,1,16.0,True,,83.237,False,False,22.4,33.5,59.9,992.3,0.7,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,54.0,3.0,SOFT,18.0,False,1,16.0,True,,83.119,False,False,22.6,35.2,58.7,992.2,0.6,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,55.0,3.0,SOFT,19.0,False,1,16.0,True,,83.05,False,False,22.7,35.4,59.3,992.2,0.8,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,56.0,3.0,SOFT,20.0,False,1,16.0,True,,83.06,False,False,22.7,35.4,58.5,992.2,0.8,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,57.0,3.0,SOFT,21.0,False,1,16.0,True,,83.098,False,False,22.7,36.2,58.4,992.0,0.5,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,58.0,3.0,SOFT,22.0,False,1,16.0,True,,83.229,False,False,23.0,36.1,58.1,992.1,0.4,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,59.0,3.0,SOFT,23.0,False,1,16.0,True,,83.511,False,False,23.2,35.8,57.2,992.0,0.8,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,60.0,3.0,SOFT,24.0,False,1,16.0,True,,83.623,False,False,23.2,35.8,57.3,991.8,0.5,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,61.0,3.0,SOFT,25.0,False,1,16.0,True,,83.555,False,False,23.1,35.8,56.3,991.8,0.5,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,62.0,3.0,SOFT,26.0,False,1,15.0,True,,85.31,False,False,23.2,36.1,57.3,991.6,0.5,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,63.0,3.0,SOFT,27.0,False,1,15.0,True,,83.949,False,False,23.2,36.1,56.8,991.6,0.6,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,64.0,3.0,SOFT,28.0,False,1,15.0,True,,83.445,False,False,23.2,35.9,56.2,991.6,0.5,False,2021,4,Spanish Grand Prix
+GIO,Alfa Romeo Racing,65.0,3.0,SOFT,29.0,False,1,15.0,True,,83.896,False,False,23.3,35.6,56.6,991.6,0.4,False,2021,4,Spanish Grand Prix

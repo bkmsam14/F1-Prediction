@@ -1,0 +1,972 @@
+Driver,Team,LapNumber,Stint,Compound,TyreLife,FreshTyre,TrackStatus,Position,IsAccurate,Deleted,LapTimeSec,PitInLap,PitOutLap,AirTemp,TrackTemp,Humidity,Pressure,WindSpeed,Rainfall,Year,Round,EventName
+VER,Red Bull Racing,1.0,1.0,MEDIUM,1.0,True,1,2.0,False,,97.167,False,False,21.4,29.6,54.0,1001.2,3.7,False,2023,10,British Grand Prix
+VER,Red Bull Racing,2.0,1.0,MEDIUM,2.0,True,1,2.0,True,,93.433,False,False,21.4,29.5,55.0,1001.4,3.2,False,2023,10,British Grand Prix
+VER,Red Bull Racing,3.0,1.0,MEDIUM,3.0,True,1,2.0,True,,92.73,False,False,21.5,29.4,54.0,1001.2,3.4,False,2023,10,British Grand Prix
+VER,Red Bull Racing,4.0,1.0,MEDIUM,4.0,True,1,2.0,True,,92.78,False,False,21.4,29.4,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+VER,Red Bull Racing,5.0,1.0,MEDIUM,5.0,True,1,1.0,True,,92.582,False,False,21.4,29.3,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+VER,Red Bull Racing,6.0,1.0,MEDIUM,6.0,True,1,1.0,True,,93.027,False,False,21.5,29.4,55.0,1001.4,3.2,False,2023,10,British Grand Prix
+VER,Red Bull Racing,7.0,1.0,MEDIUM,7.0,True,1,1.0,True,,93.1,False,False,21.4,29.3,54.0,1001.2,4.0,False,2023,10,British Grand Prix
+VER,Red Bull Racing,8.0,1.0,MEDIUM,8.0,True,1,1.0,True,,92.884,False,False,21.4,29.2,55.0,1001.2,4.0,False,2023,10,British Grand Prix
+VER,Red Bull Racing,9.0,1.0,MEDIUM,9.0,True,1,1.0,True,,92.822,False,False,21.4,29.1,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+VER,Red Bull Racing,10.0,1.0,MEDIUM,10.0,True,1,1.0,True,,92.594,False,False,21.3,29.1,55.0,1001.2,3.5,False,2023,10,British Grand Prix
+VER,Red Bull Racing,11.0,1.0,MEDIUM,11.0,True,1,1.0,True,,92.597,False,False,21.4,29.2,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+VER,Red Bull Racing,12.0,1.0,MEDIUM,12.0,True,1,1.0,True,,92.687,False,False,21.3,29.1,55.0,1001.2,4.5,False,2023,10,British Grand Prix
+VER,Red Bull Racing,13.0,1.0,MEDIUM,13.0,True,1,1.0,True,,92.678,False,False,21.4,28.9,56.0,1001.2,4.3,False,2023,10,British Grand Prix
+VER,Red Bull Racing,14.0,1.0,MEDIUM,14.0,True,1,1.0,True,,93.046,False,False,21.4,28.7,58.0,1001.5,3.7,False,2023,10,British Grand Prix
+VER,Red Bull Racing,15.0,1.0,MEDIUM,15.0,True,1,1.0,True,,92.99,False,False,21.1,27.8,60.0,1001.5,4.5,False,2023,10,British Grand Prix
+VER,Red Bull Racing,16.0,1.0,MEDIUM,16.0,True,1,1.0,True,,92.808,False,False,20.7,27.7,63.0,1001.5,1.8,False,2023,10,British Grand Prix
+VER,Red Bull Racing,17.0,1.0,MEDIUM,17.0,True,1,1.0,True,,92.603,False,False,20.5,27.8,63.0,1001.5,1.8,False,2023,10,British Grand Prix
+VER,Red Bull Racing,18.0,1.0,MEDIUM,18.0,True,1,1.0,True,,92.507,False,False,20.1,28.3,64.0,1001.2,2.0,False,2023,10,British Grand Prix
+VER,Red Bull Racing,19.0,1.0,MEDIUM,19.0,True,1,1.0,True,,92.338,False,False,20.1,28.3,64.0,1001.5,2.4,False,2023,10,British Grand Prix
+VER,Red Bull Racing,20.0,1.0,MEDIUM,20.0,True,1,1.0,True,,92.295,False,False,20.2,29.1,64.0,1001.4,3.2,False,2023,10,British Grand Prix
+VER,Red Bull Racing,21.0,1.0,MEDIUM,21.0,True,1,1.0,True,,92.494,False,False,20.3,29.3,64.0,1001.2,2.7,False,2023,10,British Grand Prix
+VER,Red Bull Racing,22.0,1.0,MEDIUM,22.0,True,1,1.0,True,,92.184,False,False,20.2,29.6,64.0,1001.4,2.2,False,2023,10,British Grand Prix
+VER,Red Bull Racing,23.0,1.0,MEDIUM,23.0,True,1,1.0,True,,92.272,False,False,20.2,29.6,64.0,1001.4,2.5,False,2023,10,British Grand Prix
+VER,Red Bull Racing,24.0,1.0,MEDIUM,24.0,True,1,1.0,True,,92.35,False,False,20.2,29.6,63.0,1001.4,0.8,False,2023,10,British Grand Prix
+VER,Red Bull Racing,25.0,1.0,MEDIUM,25.0,True,1,1.0,True,,92.295,False,False,20.4,30.9,62.0,1001.4,1.7,False,2023,10,British Grand Prix
+VER,Red Bull Racing,26.0,1.0,MEDIUM,26.0,True,1,1.0,True,,92.276,False,False,20.5,31.4,62.0,1001.4,1.1,False,2023,10,British Grand Prix
+VER,Red Bull Racing,27.0,1.0,MEDIUM,27.0,True,1,1.0,True,,92.138,False,False,20.6,32.4,61.0,1001.4,2.4,False,2023,10,British Grand Prix
+VER,Red Bull Racing,28.0,1.0,MEDIUM,28.0,True,1,1.0,True,,92.215,False,False,20.8,32.4,62.0,1001.4,1.2,False,2023,10,British Grand Prix
+VER,Red Bull Racing,29.0,1.0,MEDIUM,29.0,True,1,1.0,True,,92.251,False,False,20.9,33.3,61.0,1001.4,2.5,False,2023,10,British Grand Prix
+VER,Red Bull Racing,30.0,1.0,MEDIUM,30.0,True,1,1.0,True,,92.363,False,False,21.0,33.3,61.0,1001.4,1.6,False,2023,10,British Grand Prix
+VER,Red Bull Racing,31.0,1.0,MEDIUM,31.0,True,1,1.0,True,,92.388,False,False,21.1,32.4,62.0,1001.2,3.0,False,2023,10,British Grand Prix
+VER,Red Bull Racing,32.0,1.0,MEDIUM,32.0,True,1,1.0,True,,92.21,False,False,21.0,31.4,62.0,1001.4,2.2,False,2023,10,British Grand Prix
+VER,Red Bull Racing,33.0,1.0,MEDIUM,33.0,True,1264,1.0,False,,118.611,True,False,21.0,30.6,63.0,1001.2,1.3,False,2023,10,British Grand Prix
+VER,Red Bull Racing,34.0,2.0,SOFT,4.0,False,4,1.0,False,,178.471,False,True,21.0,30.5,63.0,1001.2,1.7,False,2023,10,British Grand Prix
+VER,Red Bull Racing,35.0,2.0,SOFT,5.0,False,4,1.0,False,,147.771,False,False,20.9,30.1,63.0,1001.2,1.1,False,2023,10,British Grand Prix
+VER,Red Bull Racing,36.0,2.0,SOFT,6.0,False,4,1.0,False,,146.545,False,False,21.0,30.1,63.0,1001.2,1.3,False,2023,10,British Grand Prix
+VER,Red Bull Racing,37.0,2.0,SOFT,7.0,False,4,1.0,False,,143.835,False,False,20.9,29.7,63.0,1001.2,0.8,False,2023,10,British Grand Prix
+VER,Red Bull Racing,38.0,2.0,SOFT,8.0,False,41,1.0,False,,141.674,False,False,20.9,29.4,63.0,1001.2,1.8,False,2023,10,British Grand Prix
+VER,Red Bull Racing,39.0,2.0,SOFT,9.0,False,1,1.0,True,,90.348,False,False,21.0,29.3,64.0,1001.2,1.2,False,2023,10,British Grand Prix
+VER,Red Bull Racing,40.0,2.0,SOFT,10.0,False,1,1.0,True,,90.547,False,False,21.0,29.5,63.0,1001.0,1.1,False,2023,10,British Grand Prix
+VER,Red Bull Racing,41.0,2.0,SOFT,11.0,False,1,1.0,True,,90.688,False,False,21.1,29.7,62.0,1001.0,2.4,False,2023,10,British Grand Prix
+VER,Red Bull Racing,42.0,2.0,SOFT,12.0,False,1,1.0,True,,90.275,False,False,21.2,29.9,61.0,1001.0,1.0,False,2023,10,British Grand Prix
+VER,Red Bull Racing,43.0,2.0,SOFT,13.0,False,1,1.0,True,,90.535,False,False,21.4,30.7,61.0,1001.0,1.7,False,2023,10,British Grand Prix
+VER,Red Bull Racing,44.0,2.0,SOFT,14.0,False,1,1.0,True,,90.648,False,False,21.4,31.1,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+VER,Red Bull Racing,45.0,2.0,SOFT,15.0,False,1,1.0,True,,91.342,False,False,21.4,30.4,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+VER,Red Bull Racing,46.0,2.0,SOFT,16.0,False,1,1.0,True,,91.114,False,False,21.4,30.3,57.0,1001.0,3.0,False,2023,10,British Grand Prix
+VER,Red Bull Racing,47.0,2.0,SOFT,17.0,False,1,1.0,True,,91.148,False,False,21.4,30.0,59.0,1001.0,2.4,False,2023,10,British Grand Prix
+VER,Red Bull Racing,48.0,2.0,SOFT,18.0,False,1,1.0,True,,91.4,False,False,21.5,30.0,58.0,1001.0,2.4,False,2023,10,British Grand Prix
+VER,Red Bull Racing,49.0,2.0,SOFT,19.0,False,1,1.0,True,,91.218,False,False,21.5,29.6,54.0,1001.0,3.4,False,2023,10,British Grand Prix
+VER,Red Bull Racing,50.0,2.0,SOFT,20.0,False,1,1.0,True,,91.292,False,False,21.6,29.6,54.0,1000.9,4.3,False,2023,10,British Grand Prix
+VER,Red Bull Racing,51.0,2.0,SOFT,21.0,False,1,1.0,True,,91.397,False,False,21.7,30.2,54.0,1001.0,3.7,False,2023,10,British Grand Prix
+VER,Red Bull Racing,52.0,2.0,SOFT,22.0,False,1,1.0,True,,90.975,False,False,21.8,30.2,53.0,1001.0,3.5,False,2023,10,British Grand Prix
+GAS,Alpine,1.0,1.0,MEDIUM,1.0,True,1,9.0,False,,101.014,False,False,21.4,29.6,54.0,1001.2,3.7,False,2023,10,British Grand Prix
+GAS,Alpine,2.0,1.0,MEDIUM,2.0,True,1,9.0,True,,94.706,False,False,21.4,29.5,55.0,1001.4,3.2,False,2023,10,British Grand Prix
+GAS,Alpine,3.0,1.0,MEDIUM,3.0,True,1,9.0,True,,93.605,False,False,21.5,29.4,54.0,1001.2,3.4,False,2023,10,British Grand Prix
+GAS,Alpine,4.0,1.0,MEDIUM,4.0,True,1,9.0,True,,93.349,False,False,21.4,29.4,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+GAS,Alpine,5.0,1.0,MEDIUM,5.0,True,1,9.0,True,,93.863,False,False,21.4,29.3,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+GAS,Alpine,6.0,1.0,MEDIUM,6.0,True,1,9.0,True,,94.143,False,False,21.5,29.4,55.0,1001.4,3.2,False,2023,10,British Grand Prix
+GAS,Alpine,7.0,1.0,MEDIUM,7.0,True,1,9.0,True,,94.399,False,False,21.4,29.3,54.0,1001.2,4.0,False,2023,10,British Grand Prix
+GAS,Alpine,8.0,1.0,MEDIUM,8.0,True,1,9.0,True,,93.905,False,False,21.5,29.1,55.0,1001.4,3.5,False,2023,10,British Grand Prix
+GAS,Alpine,9.0,1.0,MEDIUM,9.0,True,1,9.0,True,,93.592,False,False,21.4,29.1,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+GAS,Alpine,10.0,1.0,MEDIUM,10.0,True,1,9.0,True,,93.855,False,False,21.3,29.2,55.0,1001.2,3.7,False,2023,10,British Grand Prix
+GAS,Alpine,11.0,1.0,MEDIUM,11.0,True,1,9.0,True,,93.836,False,False,21.4,29.2,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+GAS,Alpine,12.0,1.0,MEDIUM,12.0,True,1,9.0,True,,93.705,False,False,21.3,29.1,55.0,1001.2,4.5,False,2023,10,British Grand Prix
+GAS,Alpine,13.0,1.0,MEDIUM,13.0,True,1,9.0,True,,93.683,False,False,21.4,28.9,56.0,1001.2,4.3,False,2023,10,British Grand Prix
+GAS,Alpine,14.0,1.0,MEDIUM,14.0,True,1,9.0,True,,93.843,False,False,21.4,28.7,58.0,1001.5,3.7,False,2023,10,British Grand Prix
+GAS,Alpine,15.0,1.0,MEDIUM,15.0,True,1,9.0,True,,93.769,False,False,21.1,27.8,60.0,1001.5,4.5,False,2023,10,British Grand Prix
+GAS,Alpine,16.0,1.0,MEDIUM,16.0,True,1,9.0,True,,93.535,False,False,20.7,27.7,63.0,1001.5,1.8,False,2023,10,British Grand Prix
+GAS,Alpine,17.0,1.0,MEDIUM,17.0,True,1,9.0,True,,93.138,False,False,20.1,27.9,63.0,1001.4,2.2,False,2023,10,British Grand Prix
+GAS,Alpine,18.0,1.0,MEDIUM,18.0,True,1,9.0,True,,93.291,False,False,20.1,28.3,64.0,1001.2,2.0,False,2023,10,British Grand Prix
+GAS,Alpine,19.0,1.0,MEDIUM,19.0,True,1,8.0,True,,93.199,False,False,20.1,28.9,64.0,1001.4,3.4,False,2023,10,British Grand Prix
+GAS,Alpine,20.0,1.0,MEDIUM,20.0,True,1,8.0,True,,93.248,False,False,20.2,29.1,64.0,1001.4,3.2,False,2023,10,British Grand Prix
+GAS,Alpine,21.0,1.0,MEDIUM,21.0,True,1,8.0,True,,93.098,False,False,20.2,29.4,64.0,1001.4,2.0,False,2023,10,British Grand Prix
+GAS,Alpine,22.0,1.0,MEDIUM,22.0,True,1,8.0,True,,93.168,False,False,20.2,29.6,64.0,1001.4,2.2,False,2023,10,British Grand Prix
+GAS,Alpine,23.0,1.0,MEDIUM,23.0,True,1,8.0,True,,92.846,False,False,20.2,29.6,64.0,1001.4,2.5,False,2023,10,British Grand Prix
+GAS,Alpine,24.0,1.0,MEDIUM,24.0,True,1,8.0,True,,93.164,False,False,20.2,29.6,63.0,1001.4,0.8,False,2023,10,British Grand Prix
+GAS,Alpine,25.0,1.0,MEDIUM,25.0,True,1,8.0,True,,93.098,False,False,20.4,30.9,62.0,1001.4,1.7,False,2023,10,British Grand Prix
+GAS,Alpine,26.0,1.0,MEDIUM,26.0,True,1,8.0,True,,93.243,False,False,20.5,31.7,63.0,1001.4,2.0,False,2023,10,British Grand Prix
+GAS,Alpine,27.0,1.0,MEDIUM,27.0,True,1,7.0,True,,92.988,False,False,20.6,32.4,61.0,1001.4,2.4,False,2023,10,British Grand Prix
+GAS,Alpine,28.0,1.0,MEDIUM,28.0,True,1,7.0,True,,93.255,False,False,20.8,32.8,62.0,1001.4,2.2,False,2023,10,British Grand Prix
+GAS,Alpine,29.0,1.0,MEDIUM,29.0,True,1,6.0,True,,93.283,False,False,20.9,33.3,61.0,1001.4,2.5,False,2023,10,British Grand Prix
+GAS,Alpine,30.0,1.0,MEDIUM,30.0,True,1,5.0,True,,93.299,False,False,21.0,32.7,61.0,1001.4,1.8,False,2023,10,British Grand Prix
+GAS,Alpine,31.0,1.0,MEDIUM,31.0,True,1,6.0,False,,93.391,True,False,21.1,32.4,62.0,1001.2,3.0,False,2023,10,British Grand Prix
+GAS,Alpine,32.0,2.0,SOFT,4.0,False,126,11.0,False,,126.804,False,True,21.0,31.4,62.0,1001.2,2.5,False,2023,10,British Grand Prix
+GAS,Alpine,33.0,2.0,SOFT,5.0,False,64,11.0,False,,128.973,False,False,21.0,30.6,63.0,1001.2,1.2,False,2023,10,British Grand Prix
+GAS,Alpine,34.0,2.0,SOFT,6.0,False,4,11.0,False,,125.716,False,False,20.9,30.5,63.0,1001.2,1.3,False,2023,10,British Grand Prix
+GAS,Alpine,35.0,2.0,SOFT,7.0,False,4,11.0,False,,137.502,False,False,20.9,30.1,63.0,1001.2,1.1,False,2023,10,British Grand Prix
+GAS,Alpine,36.0,2.0,SOFT,8.0,False,4,11.0,False,,144.007,False,False,20.8,29.8,63.0,1001.2,1.5,False,2023,10,British Grand Prix
+GAS,Alpine,37.0,2.0,SOFT,9.0,False,4,11.0,False,,145.817,False,False,20.9,29.7,63.0,1001.2,0.8,False,2023,10,British Grand Prix
+GAS,Alpine,38.0,2.0,SOFT,10.0,False,41,11.0,False,,133.934,False,False,20.9,29.4,63.0,1001.2,1.8,False,2023,10,British Grand Prix
+GAS,Alpine,39.0,2.0,SOFT,11.0,False,1,12.0,True,,92.98,False,False,21.0,29.3,64.0,1001.2,1.2,False,2023,10,British Grand Prix
+GAS,Alpine,40.0,2.0,SOFT,12.0,False,1,12.0,True,,92.823,False,False,21.0,29.5,63.0,1001.0,1.1,False,2023,10,British Grand Prix
+GAS,Alpine,41.0,2.0,SOFT,13.0,False,1,12.0,True,,91.827,False,False,21.1,29.7,62.0,1001.0,2.4,False,2023,10,British Grand Prix
+GAS,Alpine,42.0,2.0,SOFT,14.0,False,1,12.0,True,,91.539,False,False,21.2,29.9,61.0,1001.0,1.0,False,2023,10,British Grand Prix
+GAS,Alpine,43.0,2.0,SOFT,15.0,False,1,12.0,True,,91.648,False,False,21.4,30.7,61.0,1001.0,1.7,False,2023,10,British Grand Prix
+GAS,Alpine,44.0,2.0,SOFT,16.0,False,1,11.0,True,,92.862,False,False,21.4,31.1,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+GAS,Alpine,45.0,2.0,SOFT,17.0,False,1,15.0,True,,96.665,False,False,21.4,30.4,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+GAS,Alpine,46.0,2.0,SOFT,18.0,False,1,18.0,False,,155.981,True,False,21.4,30.3,57.0,1001.0,3.0,False,2023,10,British Grand Prix
+PER,Red Bull Racing,1.0,1.0,MEDIUM,1.0,True,1,16.0,False,,104.033,False,False,21.4,29.6,54.0,1001.2,3.7,False,2023,10,British Grand Prix
+PER,Red Bull Racing,2.0,1.0,MEDIUM,2.0,True,1,15.0,True,,95.482,False,False,21.4,29.5,55.0,1001.4,3.2,False,2023,10,British Grand Prix
+PER,Red Bull Racing,3.0,1.0,MEDIUM,3.0,True,1,15.0,True,,94.38,False,False,21.5,29.4,54.0,1001.2,3.4,False,2023,10,British Grand Prix
+PER,Red Bull Racing,4.0,1.0,MEDIUM,4.0,True,1,15.0,True,,94.339,False,False,21.4,29.4,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+PER,Red Bull Racing,5.0,1.0,MEDIUM,5.0,True,1,14.0,True,,94.073,False,False,21.4,29.3,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+PER,Red Bull Racing,6.0,1.0,MEDIUM,6.0,True,1,13.0,True,,93.671,False,False,21.5,29.4,55.0,1001.4,3.2,False,2023,10,British Grand Prix
+PER,Red Bull Racing,7.0,1.0,MEDIUM,7.0,True,1,13.0,True,,93.919,False,False,21.4,29.3,54.0,1001.2,4.0,False,2023,10,British Grand Prix
+PER,Red Bull Racing,8.0,1.0,MEDIUM,8.0,True,1,13.0,True,,93.568,False,False,21.5,29.1,55.0,1001.4,3.5,False,2023,10,British Grand Prix
+PER,Red Bull Racing,9.0,1.0,MEDIUM,9.0,True,1,13.0,True,,93.271,False,False,21.4,29.1,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+PER,Red Bull Racing,10.0,1.0,MEDIUM,10.0,True,1,12.0,True,,93.364,False,False,21.3,29.2,55.0,1001.2,3.7,False,2023,10,British Grand Prix
+PER,Red Bull Racing,11.0,1.0,MEDIUM,11.0,True,1,12.0,True,,93.547,False,False,21.4,29.2,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+PER,Red Bull Racing,12.0,1.0,MEDIUM,12.0,True,1,11.0,True,,93.429,False,False,21.3,29.1,55.0,1001.2,4.5,False,2023,10,British Grand Prix
+PER,Red Bull Racing,13.0,1.0,MEDIUM,13.0,True,1,11.0,True,,93.452,False,False,21.4,28.9,56.0,1001.2,4.3,False,2023,10,British Grand Prix
+PER,Red Bull Racing,14.0,1.0,MEDIUM,14.0,True,1,11.0,True,,93.751,False,False,21.4,28.7,58.0,1001.5,3.7,False,2023,10,British Grand Prix
+PER,Red Bull Racing,15.0,1.0,MEDIUM,15.0,True,1,11.0,True,,93.48,False,False,20.9,27.7,61.0,1001.5,2.5,False,2023,10,British Grand Prix
+PER,Red Bull Racing,16.0,1.0,MEDIUM,16.0,True,1,10.0,True,,93.055,False,False,20.7,27.7,63.0,1001.5,1.8,False,2023,10,British Grand Prix
+PER,Red Bull Racing,17.0,1.0,MEDIUM,17.0,True,1,10.0,True,,93.28,False,False,20.1,27.9,63.0,1001.4,2.2,False,2023,10,British Grand Prix
+PER,Red Bull Racing,18.0,1.0,MEDIUM,18.0,True,1,10.0,True,,93.099,False,False,20.1,28.3,64.0,1001.2,2.0,False,2023,10,British Grand Prix
+PER,Red Bull Racing,19.0,1.0,MEDIUM,19.0,True,1,9.0,True,,93.276,False,False,20.1,28.9,64.0,1001.4,3.4,False,2023,10,British Grand Prix
+PER,Red Bull Racing,20.0,1.0,MEDIUM,20.0,True,1,9.0,True,,93.202,False,False,20.2,29.1,64.0,1001.4,3.2,False,2023,10,British Grand Prix
+PER,Red Bull Racing,21.0,1.0,MEDIUM,21.0,True,1,9.0,True,,93.233,False,False,20.2,29.4,64.0,1001.4,2.0,False,2023,10,British Grand Prix
+PER,Red Bull Racing,22.0,1.0,MEDIUM,22.0,True,1,9.0,True,,93.026,False,False,20.2,29.6,64.0,1001.4,2.2,False,2023,10,British Grand Prix
+PER,Red Bull Racing,23.0,1.0,MEDIUM,23.0,True,1,9.0,True,,93.262,False,False,20.2,29.6,64.0,1001.4,2.5,False,2023,10,British Grand Prix
+PER,Red Bull Racing,24.0,1.0,MEDIUM,24.0,True,1,9.0,True,,92.726,False,False,20.2,29.6,63.0,1001.4,0.8,False,2023,10,British Grand Prix
+PER,Red Bull Racing,25.0,1.0,MEDIUM,25.0,True,1,9.0,True,,92.907,False,False,20.4,30.9,62.0,1001.4,1.7,False,2023,10,British Grand Prix
+PER,Red Bull Racing,26.0,1.0,MEDIUM,26.0,True,1,9.0,True,,92.962,False,False,20.5,31.7,63.0,1001.4,2.0,False,2023,10,British Grand Prix
+PER,Red Bull Racing,27.0,1.0,MEDIUM,27.0,True,1,8.0,True,,92.742,False,False,20.6,32.4,61.0,1001.4,2.4,False,2023,10,British Grand Prix
+PER,Red Bull Racing,28.0,1.0,MEDIUM,28.0,True,1,8.0,False,,92.235,True,False,20.8,32.8,62.0,1001.4,2.2,False,2023,10,British Grand Prix
+PER,Red Bull Racing,29.0,2.0,SOFT,1.0,True,1,13.0,False,,110.559,False,True,20.9,33.3,61.0,1001.4,2.5,False,2023,10,British Grand Prix
+PER,Red Bull Racing,30.0,2.0,SOFT,2.0,True,1,12.0,True,,91.408,False,False,21.0,32.7,61.0,1001.4,1.8,False,2023,10,British Grand Prix
+PER,Red Bull Racing,31.0,2.0,SOFT,3.0,True,1,12.0,True,,91.532,False,False,21.0,31.4,62.0,1001.4,2.2,False,2023,10,British Grand Prix
+PER,Red Bull Racing,32.0,2.0,SOFT,4.0,True,126,10.0,False,,104.38,False,False,21.0,31.4,62.0,1001.2,2.5,False,2023,10,British Grand Prix
+PER,Red Bull Racing,33.0,2.0,SOFT,5.0,True,64,8.0,False,,128.084,False,False,21.0,30.6,63.0,1001.2,1.2,False,2023,10,British Grand Prix
+PER,Red Bull Racing,34.0,2.0,SOFT,6.0,True,4,8.0,False,,125.804,False,False,20.9,30.5,63.0,1001.2,1.3,False,2023,10,British Grand Prix
+PER,Red Bull Racing,35.0,2.0,SOFT,7.0,True,4,8.0,False,,142.313,False,False,20.9,30.1,63.0,1001.2,1.1,False,2023,10,British Grand Prix
+PER,Red Bull Racing,36.0,2.0,SOFT,8.0,True,4,8.0,False,,145.094,False,False,21.0,30.1,63.0,1001.2,1.3,False,2023,10,British Grand Prix
+PER,Red Bull Racing,37.0,2.0,SOFT,9.0,True,4,8.0,False,,145.46,False,False,20.9,29.7,63.0,1001.2,0.8,False,2023,10,British Grand Prix
+PER,Red Bull Racing,38.0,2.0,SOFT,10.0,True,41,8.0,False,,136.625,False,False,20.9,29.4,63.0,1001.2,1.8,False,2023,10,British Grand Prix
+PER,Red Bull Racing,39.0,2.0,SOFT,11.0,True,1,8.0,True,,92.503,False,False,21.0,29.3,64.0,1001.2,1.2,False,2023,10,British Grand Prix
+PER,Red Bull Racing,40.0,2.0,SOFT,12.0,True,1,8.0,True,,91.909,False,False,21.0,29.5,63.0,1001.0,1.1,False,2023,10,British Grand Prix
+PER,Red Bull Racing,41.0,2.0,SOFT,13.0,True,1,8.0,True,,91.391,False,False,21.1,29.7,62.0,1001.0,2.4,False,2023,10,British Grand Prix
+PER,Red Bull Racing,42.0,2.0,SOFT,14.0,True,1,8.0,True,,91.716,False,False,21.2,29.9,61.0,1001.0,1.0,False,2023,10,British Grand Prix
+PER,Red Bull Racing,43.0,2.0,SOFT,15.0,True,1,7.0,True,,92.005,False,False,21.4,30.7,61.0,1001.0,1.7,False,2023,10,British Grand Prix
+PER,Red Bull Racing,44.0,2.0,SOFT,16.0,True,1,7.0,True,,91.712,False,False,21.4,31.1,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+PER,Red Bull Racing,45.0,2.0,SOFT,17.0,True,1,7.0,True,,91.571,False,False,21.4,30.4,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+PER,Red Bull Racing,46.0,2.0,SOFT,18.0,True,1,6.0,True,,91.675,False,False,21.4,30.3,57.0,1001.0,3.0,False,2023,10,British Grand Prix
+PER,Red Bull Racing,47.0,2.0,SOFT,19.0,True,1,6.0,True,,91.505,False,False,21.4,30.0,59.0,1001.0,2.4,False,2023,10,British Grand Prix
+PER,Red Bull Racing,48.0,2.0,SOFT,20.0,True,1,6.0,True,,91.209,False,False,21.5,30.0,58.0,1001.0,2.4,False,2023,10,British Grand Prix
+PER,Red Bull Racing,49.0,2.0,SOFT,21.0,True,1,6.0,True,,91.36,False,False,21.5,29.6,54.0,1001.0,3.4,False,2023,10,British Grand Prix
+PER,Red Bull Racing,50.0,2.0,SOFT,22.0,True,1,6.0,True,,91.139,False,False,21.6,29.6,54.0,1000.9,4.3,False,2023,10,British Grand Prix
+PER,Red Bull Racing,51.0,2.0,SOFT,23.0,True,1,6.0,True,,90.914,False,False,21.7,30.2,54.0,1001.0,3.7,False,2023,10,British Grand Prix
+PER,Red Bull Racing,52.0,2.0,SOFT,24.0,True,1,6.0,True,,91.188,False,False,21.8,30.2,53.0,1001.0,3.5,False,2023,10,British Grand Prix
+ALO,Aston Martin,1.0,1.0,MEDIUM,2.0,False,1,7.0,False,,100.026,False,False,21.4,29.6,54.0,1001.2,3.7,False,2023,10,British Grand Prix
+ALO,Aston Martin,2.0,1.0,MEDIUM,3.0,False,1,7.0,True,,94.419,False,False,21.4,29.5,55.0,1001.4,3.2,False,2023,10,British Grand Prix
+ALO,Aston Martin,3.0,1.0,MEDIUM,4.0,False,1,7.0,True,,93.424,False,False,21.5,29.4,54.0,1001.2,3.4,False,2023,10,British Grand Prix
+ALO,Aston Martin,4.0,1.0,MEDIUM,5.0,False,1,7.0,True,,93.156,False,False,21.4,29.4,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+ALO,Aston Martin,5.0,1.0,MEDIUM,6.0,False,1,7.0,True,,94.157,False,False,21.4,29.3,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+ALO,Aston Martin,6.0,1.0,MEDIUM,7.0,False,1,7.0,True,,94.636,False,False,21.5,29.4,55.0,1001.4,3.2,False,2023,10,British Grand Prix
+ALO,Aston Martin,7.0,1.0,MEDIUM,8.0,False,1,8.0,True,,94.645,False,False,21.4,29.3,54.0,1001.2,4.0,False,2023,10,British Grand Prix
+ALO,Aston Martin,8.0,1.0,MEDIUM,9.0,False,1,8.0,True,,94.019,False,False,21.5,29.1,55.0,1001.4,3.5,False,2023,10,British Grand Prix
+ALO,Aston Martin,9.0,1.0,MEDIUM,10.0,False,1,8.0,True,,93.657,False,False,21.4,29.1,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+ALO,Aston Martin,10.0,1.0,MEDIUM,11.0,False,1,8.0,True,,93.711,False,False,21.3,29.2,55.0,1001.2,3.7,False,2023,10,British Grand Prix
+ALO,Aston Martin,11.0,1.0,MEDIUM,12.0,False,1,8.0,True,,93.737,False,False,21.4,29.2,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+ALO,Aston Martin,12.0,1.0,MEDIUM,13.0,False,1,8.0,True,,93.951,False,False,21.3,29.1,55.0,1001.2,4.5,False,2023,10,British Grand Prix
+ALO,Aston Martin,13.0,1.0,MEDIUM,14.0,False,1,8.0,True,,93.565,False,False,21.4,28.9,56.0,1001.2,4.3,False,2023,10,British Grand Prix
+ALO,Aston Martin,14.0,1.0,MEDIUM,15.0,False,1,8.0,True,,93.88,False,False,21.4,28.7,58.0,1001.5,3.7,False,2023,10,British Grand Prix
+ALO,Aston Martin,15.0,1.0,MEDIUM,16.0,False,1,8.0,True,,93.736,False,False,21.1,27.8,60.0,1001.5,4.5,False,2023,10,British Grand Prix
+ALO,Aston Martin,16.0,1.0,MEDIUM,17.0,False,1,8.0,True,,93.437,False,False,20.7,27.7,63.0,1001.5,1.8,False,2023,10,British Grand Prix
+ALO,Aston Martin,17.0,1.0,MEDIUM,18.0,False,1,8.0,True,,93.188,False,False,20.1,27.9,63.0,1001.4,2.2,False,2023,10,British Grand Prix
+ALO,Aston Martin,18.0,1.0,MEDIUM,19.0,False,1,8.0,True,,93.317,False,False,20.1,28.3,64.0,1001.2,2.0,False,2023,10,British Grand Prix
+ALO,Aston Martin,19.0,1.0,MEDIUM,20.0,False,1,7.0,True,,93.185,False,False,20.1,28.9,64.0,1001.4,3.4,False,2023,10,British Grand Prix
+ALO,Aston Martin,20.0,1.0,MEDIUM,21.0,False,1,7.0,True,,93.016,False,False,20.2,29.1,64.0,1001.4,3.2,False,2023,10,British Grand Prix
+ALO,Aston Martin,21.0,1.0,MEDIUM,22.0,False,1,7.0,True,,93.19,False,False,20.2,29.4,64.0,1001.4,2.0,False,2023,10,British Grand Prix
+ALO,Aston Martin,22.0,1.0,MEDIUM,23.0,False,1,7.0,True,,93.092,False,False,20.2,29.6,64.0,1001.4,2.2,False,2023,10,British Grand Prix
+ALO,Aston Martin,23.0,1.0,MEDIUM,24.0,False,1,7.0,True,,93.026,False,False,20.2,29.6,64.0,1001.4,2.5,False,2023,10,British Grand Prix
+ALO,Aston Martin,24.0,1.0,MEDIUM,25.0,False,1,7.0,True,,93.017,False,False,20.2,29.6,63.0,1001.4,0.8,False,2023,10,British Grand Prix
+ALO,Aston Martin,25.0,1.0,MEDIUM,26.0,False,1,7.0,True,,93.078,False,False,20.4,30.9,62.0,1001.4,1.7,False,2023,10,British Grand Prix
+ALO,Aston Martin,26.0,1.0,MEDIUM,27.0,False,1,7.0,True,,93.152,False,False,20.5,31.7,63.0,1001.4,2.0,False,2023,10,British Grand Prix
+ALO,Aston Martin,27.0,1.0,MEDIUM,28.0,False,1,6.0,True,,92.914,False,False,20.6,32.4,61.0,1001.4,2.4,False,2023,10,British Grand Prix
+ALO,Aston Martin,28.0,1.0,MEDIUM,29.0,False,1,6.0,True,,92.744,False,False,20.8,32.8,62.0,1001.4,2.2,False,2023,10,British Grand Prix
+ALO,Aston Martin,29.0,1.0,MEDIUM,30.0,False,1,5.0,True,,92.727,False,False,20.9,33.3,61.0,1001.4,2.5,False,2023,10,British Grand Prix
+ALO,Aston Martin,30.0,1.0,MEDIUM,31.0,False,1,4.0,True,,92.686,False,False,21.0,32.7,61.0,1001.4,1.8,False,2023,10,British Grand Prix
+ALO,Aston Martin,31.0,1.0,MEDIUM,32.0,False,1,4.0,True,,92.916,False,False,21.1,32.4,62.0,1001.2,3.0,False,2023,10,British Grand Prix
+ALO,Aston Martin,32.0,1.0,MEDIUM,33.0,False,126,4.0,False,,98.559,False,False,21.0,31.4,62.0,1001.2,2.5,False,2023,10,British Grand Prix
+ALO,Aston Martin,33.0,1.0,MEDIUM,34.0,False,64,4.0,False,,123.93,True,False,21.0,30.6,63.0,1001.2,1.3,False,2023,10,British Grand Prix
+ALO,Aston Martin,34.0,2.0,SOFT,4.0,False,4,6.0,False,,147.213,False,True,20.9,30.5,63.0,1001.2,1.3,False,2023,10,British Grand Prix
+ALO,Aston Martin,35.0,2.0,SOFT,5.0,False,4,6.0,False,,145.191,False,False,20.9,30.1,63.0,1001.2,1.1,False,2023,10,British Grand Prix
+ALO,Aston Martin,36.0,2.0,SOFT,6.0,False,4,6.0,False,,145.427,False,False,21.0,30.1,63.0,1001.2,1.3,False,2023,10,British Grand Prix
+ALO,Aston Martin,37.0,2.0,SOFT,7.0,False,4,6.0,False,,145.274,False,False,20.9,29.7,63.0,1001.2,0.8,False,2023,10,British Grand Prix
+ALO,Aston Martin,38.0,2.0,SOFT,8.0,False,41,6.0,False,,137.955,False,False,20.9,29.4,63.0,1001.2,1.8,False,2023,10,British Grand Prix
+ALO,Aston Martin,39.0,2.0,SOFT,9.0,False,1,6.0,True,,92.32,False,False,21.0,29.3,64.0,1001.2,1.2,False,2023,10,British Grand Prix
+ALO,Aston Martin,40.0,2.0,SOFT,10.0,False,1,6.0,True,,91.691,False,False,21.0,29.5,63.0,1001.0,1.1,False,2023,10,British Grand Prix
+ALO,Aston Martin,41.0,2.0,SOFT,11.0,False,1,6.0,True,,91.652,False,False,21.1,29.7,62.0,1001.0,2.4,False,2023,10,British Grand Prix
+ALO,Aston Martin,42.0,2.0,SOFT,12.0,False,1,6.0,True,,91.829,False,False,21.2,29.9,61.0,1001.0,1.0,False,2023,10,British Grand Prix
+ALO,Aston Martin,43.0,2.0,SOFT,13.0,False,1,6.0,True,,91.747,False,False,21.4,30.7,61.0,1001.0,1.7,False,2023,10,British Grand Prix
+ALO,Aston Martin,44.0,2.0,SOFT,14.0,False,1,6.0,True,,92.131,False,False,21.4,31.1,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+ALO,Aston Martin,45.0,2.0,SOFT,15.0,False,1,6.0,True,,92.036,False,False,21.4,30.4,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+ALO,Aston Martin,46.0,2.0,SOFT,16.0,False,1,7.0,True,,92.891,False,False,21.4,30.3,57.0,1001.0,3.0,False,2023,10,British Grand Prix
+ALO,Aston Martin,47.0,2.0,SOFT,17.0,False,1,7.0,True,,91.828,False,False,21.4,30.0,59.0,1001.0,2.4,False,2023,10,British Grand Prix
+ALO,Aston Martin,48.0,2.0,SOFT,18.0,False,1,7.0,True,,91.338,False,False,21.5,30.0,58.0,1001.0,2.4,False,2023,10,British Grand Prix
+ALO,Aston Martin,49.0,2.0,SOFT,19.0,False,1,7.0,True,,92.075,False,False,21.5,29.6,54.0,1001.0,3.4,False,2023,10,British Grand Prix
+ALO,Aston Martin,50.0,2.0,SOFT,20.0,False,1,7.0,True,,91.999,False,False,21.6,29.6,54.0,1000.9,4.3,False,2023,10,British Grand Prix
+ALO,Aston Martin,51.0,2.0,SOFT,21.0,False,1,7.0,True,,91.93,False,False,21.7,30.2,54.0,1001.0,3.7,False,2023,10,British Grand Prix
+ALO,Aston Martin,52.0,2.0,SOFT,22.0,False,1,7.0,True,,91.711,False,False,21.8,30.2,53.0,1001.0,3.5,False,2023,10,British Grand Prix
+LEC,Ferrari,1.0,1.0,MEDIUM,1.0,True,1,4.0,False,,98.3,False,False,21.4,29.6,54.0,1001.2,3.7,False,2023,10,British Grand Prix
+LEC,Ferrari,2.0,1.0,MEDIUM,2.0,True,1,4.0,True,,93.994,False,False,21.4,29.5,55.0,1001.4,3.2,False,2023,10,British Grand Prix
+LEC,Ferrari,3.0,1.0,MEDIUM,3.0,True,1,4.0,True,,92.934,False,False,21.5,29.4,54.0,1001.2,3.4,False,2023,10,British Grand Prix
+LEC,Ferrari,4.0,1.0,MEDIUM,4.0,True,1,4.0,True,,92.961,False,False,21.4,29.4,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+LEC,Ferrari,5.0,1.0,MEDIUM,5.0,True,1,4.0,True,,94.409,False,False,21.4,29.3,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+LEC,Ferrari,6.0,1.0,MEDIUM,6.0,True,1,4.0,True,,93.761,False,False,21.5,29.4,55.0,1001.4,3.2,False,2023,10,British Grand Prix
+LEC,Ferrari,7.0,1.0,MEDIUM,7.0,True,1,4.0,True,,93.403,False,False,21.4,29.3,54.0,1001.2,4.0,False,2023,10,British Grand Prix
+LEC,Ferrari,8.0,1.0,MEDIUM,8.0,True,1,4.0,True,,93.244,False,False,21.4,29.2,55.0,1001.2,4.0,False,2023,10,British Grand Prix
+LEC,Ferrari,9.0,1.0,MEDIUM,9.0,True,1,4.0,True,,93.087,False,False,21.4,29.1,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+LEC,Ferrari,10.0,1.0,MEDIUM,10.0,True,1,4.0,True,,93.167,False,False,21.3,29.2,55.0,1001.2,3.7,False,2023,10,British Grand Prix
+LEC,Ferrari,11.0,1.0,MEDIUM,11.0,True,1,4.0,True,,93.048,False,False,21.4,29.2,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+LEC,Ferrari,12.0,1.0,MEDIUM,12.0,True,1,4.0,True,,93.621,False,False,21.3,29.1,55.0,1001.2,4.5,False,2023,10,British Grand Prix
+LEC,Ferrari,13.0,1.0,MEDIUM,13.0,True,1,4.0,True,,93.214,False,False,21.4,28.9,56.0,1001.2,4.3,False,2023,10,British Grand Prix
+LEC,Ferrari,14.0,1.0,MEDIUM,14.0,True,1,4.0,True,,93.523,False,False,21.4,28.7,58.0,1001.5,3.7,False,2023,10,British Grand Prix
+LEC,Ferrari,15.0,1.0,MEDIUM,15.0,True,1,4.0,True,,93.542,False,False,21.1,27.8,60.0,1001.5,4.5,False,2023,10,British Grand Prix
+LEC,Ferrari,16.0,1.0,MEDIUM,16.0,True,1,4.0,True,,93.248,False,False,20.7,27.7,63.0,1001.5,1.8,False,2023,10,British Grand Prix
+LEC,Ferrari,17.0,1.0,MEDIUM,17.0,True,1,4.0,True,,93.151,False,False,20.5,27.8,63.0,1001.5,1.8,False,2023,10,British Grand Prix
+LEC,Ferrari,18.0,1.0,MEDIUM,18.0,True,1,4.0,False,,92.475,True,False,20.1,28.3,64.0,1001.2,2.0,False,2023,10,British Grand Prix
+LEC,Ferrari,19.0,2.0,HARD,1.0,True,1,12.0,False,,112.861,False,True,20.1,28.9,64.0,1001.4,3.4,False,2023,10,British Grand Prix
+LEC,Ferrari,20.0,2.0,HARD,2.0,True,1,12.0,True,,92.87,False,False,20.2,29.1,64.0,1001.4,3.2,False,2023,10,British Grand Prix
+LEC,Ferrari,21.0,2.0,HARD,3.0,True,1,12.0,True,,92.848,False,False,20.2,29.4,64.0,1001.4,2.0,False,2023,10,British Grand Prix
+LEC,Ferrari,22.0,2.0,HARD,4.0,True,1,12.0,True,,93.035,False,False,20.0,29.6,64.0,1001.2,1.7,False,2023,10,British Grand Prix
+LEC,Ferrari,23.0,2.0,HARD,5.0,True,1,12.0,True,,92.554,False,False,20.2,29.6,64.0,1001.4,2.5,False,2023,10,British Grand Prix
+LEC,Ferrari,24.0,2.0,HARD,6.0,True,1,12.0,True,,92.731,False,False,20.4,29.7,63.0,1001.4,1.3,False,2023,10,British Grand Prix
+LEC,Ferrari,25.0,2.0,HARD,7.0,True,1,11.0,True,,92.798,False,False,20.4,30.9,62.0,1001.4,1.7,False,2023,10,British Grand Prix
+LEC,Ferrari,26.0,2.0,HARD,8.0,True,1,11.0,True,,92.794,False,False,20.5,31.7,63.0,1001.4,2.0,False,2023,10,British Grand Prix
+LEC,Ferrari,27.0,2.0,HARD,9.0,True,1,10.0,True,,92.942,False,False,20.6,32.4,61.0,1001.4,2.4,False,2023,10,British Grand Prix
+LEC,Ferrari,28.0,2.0,HARD,10.0,True,1,10.0,True,,92.814,False,False,20.8,32.8,62.0,1001.4,2.2,False,2023,10,British Grand Prix
+LEC,Ferrari,29.0,2.0,HARD,11.0,True,1,8.0,True,,92.658,False,False,20.9,33.3,61.0,1001.4,2.5,False,2023,10,British Grand Prix
+LEC,Ferrari,30.0,2.0,HARD,12.0,True,1,8.0,True,,92.464,False,False,21.0,32.7,61.0,1001.4,1.8,False,2023,10,British Grand Prix
+LEC,Ferrari,31.0,2.0,HARD,13.0,True,1,9.0,True,,93.233,False,False,21.1,32.4,62.0,1001.2,3.0,False,2023,10,British Grand Prix
+LEC,Ferrari,32.0,2.0,HARD,14.0,True,126,7.0,False,,96.215,True,False,21.0,31.4,62.0,1001.2,2.5,False,2023,10,British Grand Prix
+LEC,Ferrari,33.0,3.0,MEDIUM,1.0,True,64,10.0,False,,146.13,False,True,21.0,30.6,63.0,1001.2,1.2,False,2023,10,British Grand Prix
+LEC,Ferrari,34.0,3.0,MEDIUM,2.0,True,4,10.0,False,,126.609,False,False,20.9,30.5,63.0,1001.2,1.3,False,2023,10,British Grand Prix
+LEC,Ferrari,35.0,3.0,MEDIUM,3.0,True,4,10.0,False,,143.719,False,False,20.9,30.1,63.0,1001.2,1.1,False,2023,10,British Grand Prix
+LEC,Ferrari,36.0,3.0,MEDIUM,4.0,True,4,10.0,False,,143.86,False,False,20.8,29.8,63.0,1001.2,1.5,False,2023,10,British Grand Prix
+LEC,Ferrari,37.0,3.0,MEDIUM,5.0,True,4,10.0,False,,145.892,False,False,20.9,29.7,63.0,1001.2,0.8,False,2023,10,British Grand Prix
+LEC,Ferrari,38.0,3.0,MEDIUM,6.0,True,41,10.0,False,,134.823,False,False,20.9,29.4,63.0,1001.2,1.8,False,2023,10,British Grand Prix
+LEC,Ferrari,39.0,3.0,MEDIUM,7.0,True,1,10.0,True,,92.5,False,False,21.0,29.3,64.0,1001.2,1.2,False,2023,10,British Grand Prix
+LEC,Ferrari,40.0,3.0,MEDIUM,8.0,True,1,10.0,True,,92.234,False,False,21.0,29.5,63.0,1001.0,1.1,False,2023,10,British Grand Prix
+LEC,Ferrari,41.0,3.0,MEDIUM,9.0,True,1,10.0,True,,91.286,False,False,21.1,29.7,62.0,1001.0,2.4,False,2023,10,British Grand Prix
+LEC,Ferrari,42.0,3.0,MEDIUM,10.0,True,1,10.0,True,,91.926,False,False,21.2,29.9,61.0,1001.0,1.0,False,2023,10,British Grand Prix
+LEC,Ferrari,43.0,3.0,MEDIUM,11.0,True,1,10.0,True,,92.052,False,False,21.4,30.7,61.0,1001.0,1.7,False,2023,10,British Grand Prix
+LEC,Ferrari,44.0,3.0,MEDIUM,12.0,True,1,9.0,True,,92.815,False,False,21.4,31.1,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+LEC,Ferrari,45.0,3.0,MEDIUM,13.0,True,1,9.0,True,,91.9,False,False,21.4,30.4,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+LEC,Ferrari,46.0,3.0,MEDIUM,14.0,True,1,9.0,True,,91.85,False,False,21.4,30.3,57.0,1001.0,3.0,False,2023,10,British Grand Prix
+LEC,Ferrari,47.0,3.0,MEDIUM,15.0,True,1,9.0,True,,91.36,False,False,21.4,30.0,59.0,1001.0,2.4,False,2023,10,British Grand Prix
+LEC,Ferrari,48.0,3.0,MEDIUM,16.0,True,1,9.0,True,,91.255,False,False,21.5,30.0,58.0,1001.0,2.4,False,2023,10,British Grand Prix
+LEC,Ferrari,49.0,3.0,MEDIUM,17.0,True,1,9.0,True,,91.781,False,False,21.5,29.6,54.0,1001.0,3.4,False,2023,10,British Grand Prix
+LEC,Ferrari,50.0,3.0,MEDIUM,18.0,True,1,9.0,True,,91.716,False,False,21.6,29.6,54.0,1000.9,4.3,False,2023,10,British Grand Prix
+LEC,Ferrari,51.0,3.0,MEDIUM,19.0,True,1,9.0,True,,91.763,False,False,21.7,30.2,54.0,1001.0,3.7,False,2023,10,British Grand Prix
+LEC,Ferrari,52.0,3.0,MEDIUM,20.0,True,1,9.0,True,,92.257,False,False,21.8,30.2,53.0,1001.0,3.5,False,2023,10,British Grand Prix
+STR,Aston Martin,1.0,1.0,MEDIUM,2.0,False,1,11.0,False,,102.049,False,False,21.4,29.6,54.0,1001.2,3.7,False,2023,10,British Grand Prix
+STR,Aston Martin,2.0,1.0,MEDIUM,3.0,False,1,11.0,True,,95.093,False,False,21.4,29.5,55.0,1001.4,3.2,False,2023,10,British Grand Prix
+STR,Aston Martin,3.0,1.0,MEDIUM,4.0,False,1,11.0,True,,94.021,False,False,21.5,29.4,54.0,1001.2,3.4,False,2023,10,British Grand Prix
+STR,Aston Martin,4.0,1.0,MEDIUM,5.0,False,1,11.0,True,,93.799,False,False,21.4,29.4,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+STR,Aston Martin,5.0,1.0,MEDIUM,6.0,False,1,11.0,True,,93.856,False,False,21.4,29.3,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+STR,Aston Martin,6.0,1.0,MEDIUM,7.0,False,1,11.0,True,,94.189,False,False,21.5,29.4,55.0,1001.4,3.2,False,2023,10,British Grand Prix
+STR,Aston Martin,7.0,1.0,MEDIUM,8.0,False,1,11.0,True,,94.115,False,False,21.4,29.3,54.0,1001.2,4.0,False,2023,10,British Grand Prix
+STR,Aston Martin,8.0,1.0,MEDIUM,9.0,False,1,11.0,True,,93.872,False,False,21.5,29.1,55.0,1001.4,3.5,False,2023,10,British Grand Prix
+STR,Aston Martin,9.0,1.0,MEDIUM,10.0,False,1,11.0,True,,93.871,False,False,21.4,29.1,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+STR,Aston Martin,10.0,1.0,MEDIUM,11.0,False,1,11.0,True,,94.007,False,False,21.3,29.2,55.0,1001.2,3.7,False,2023,10,British Grand Prix
+STR,Aston Martin,11.0,1.0,MEDIUM,12.0,False,1,11.0,True,,94.198,False,False,21.4,29.2,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+STR,Aston Martin,12.0,1.0,MEDIUM,13.0,False,1,12.0,True,,94.766,False,False,21.3,29.1,55.0,1001.2,4.5,False,2023,10,British Grand Prix
+STR,Aston Martin,13.0,1.0,MEDIUM,14.0,False,1,12.0,True,,94.308,False,False,21.4,28.9,56.0,1001.2,4.3,False,2023,10,British Grand Prix
+STR,Aston Martin,14.0,1.0,MEDIUM,15.0,False,1,12.0,True,,94.213,False,False,21.4,28.7,58.0,1001.5,3.7,False,2023,10,British Grand Prix
+STR,Aston Martin,15.0,1.0,MEDIUM,16.0,False,1,12.0,True,,93.931,False,False,20.9,27.7,61.0,1001.5,2.5,False,2023,10,British Grand Prix
+STR,Aston Martin,16.0,1.0,MEDIUM,17.0,False,1,12.0,True,,93.798,False,False,20.7,27.7,63.0,1001.5,1.8,False,2023,10,British Grand Prix
+STR,Aston Martin,17.0,1.0,MEDIUM,18.0,False,1,12.0,True,,93.651,False,False,20.1,27.9,63.0,1001.4,2.2,False,2023,10,British Grand Prix
+STR,Aston Martin,18.0,1.0,MEDIUM,19.0,False,1,12.0,True,,93.294,False,False,20.1,28.3,64.0,1001.2,2.0,False,2023,10,British Grand Prix
+STR,Aston Martin,19.0,1.0,MEDIUM,20.0,False,1,11.0,True,,93.338,False,False,20.1,28.9,64.0,1001.4,3.4,False,2023,10,British Grand Prix
+STR,Aston Martin,20.0,1.0,MEDIUM,21.0,False,1,11.0,True,,93.489,False,False,20.2,29.1,64.0,1001.4,3.2,False,2023,10,British Grand Prix
+STR,Aston Martin,21.0,1.0,MEDIUM,22.0,False,1,11.0,True,,93.498,False,False,20.2,29.4,64.0,1001.4,2.0,False,2023,10,British Grand Prix
+STR,Aston Martin,22.0,1.0,MEDIUM,23.0,False,1,11.0,True,,93.431,False,False,20.2,29.6,64.0,1001.4,2.2,False,2023,10,British Grand Prix
+STR,Aston Martin,23.0,1.0,MEDIUM,24.0,False,1,11.0,True,,93.114,False,False,20.2,29.6,64.0,1001.4,2.5,False,2023,10,British Grand Prix
+STR,Aston Martin,24.0,1.0,MEDIUM,25.0,False,1,11.0,True,,93.391,False,False,20.4,29.7,63.0,1001.4,1.3,False,2023,10,British Grand Prix
+STR,Aston Martin,25.0,1.0,MEDIUM,26.0,False,1,12.0,True,,94.28,False,False,20.4,30.9,62.0,1001.4,1.7,False,2023,10,British Grand Prix
+STR,Aston Martin,26.0,1.0,MEDIUM,27.0,False,1,12.0,True,,93.557,False,False,20.5,31.7,63.0,1001.4,2.0,False,2023,10,British Grand Prix
+STR,Aston Martin,27.0,1.0,MEDIUM,28.0,False,1,11.0,True,,93.237,False,False,20.6,32.4,61.0,1001.4,2.4,False,2023,10,British Grand Prix
+STR,Aston Martin,28.0,1.0,MEDIUM,29.0,False,1,11.0,True,,93.26,False,False,20.8,32.8,62.0,1001.4,2.2,False,2023,10,British Grand Prix
+STR,Aston Martin,29.0,1.0,MEDIUM,30.0,False,1,10.0,True,,93.702,False,False,20.9,33.3,61.0,1001.4,2.5,False,2023,10,British Grand Prix
+STR,Aston Martin,30.0,1.0,MEDIUM,31.0,False,1,11.0,True,,94.014,False,False,21.0,32.7,61.0,1001.4,1.8,False,2023,10,British Grand Prix
+STR,Aston Martin,31.0,1.0,MEDIUM,32.0,False,1,11.0,False,,92.933,True,False,21.1,32.4,62.0,1001.2,3.0,False,2023,10,British Grand Prix
+STR,Aston Martin,32.0,2.0,SOFT,4.0,False,126,14.0,False,,131.273,False,True,21.0,31.4,62.0,1001.2,2.5,False,2023,10,British Grand Prix
+STR,Aston Martin,33.0,2.0,SOFT,5.0,False,64,12.0,False,,128.963,False,False,21.0,30.6,63.0,1001.2,1.2,False,2023,10,British Grand Prix
+STR,Aston Martin,34.0,2.0,SOFT,6.0,False,4,12.0,False,,126.623,False,False,20.9,30.5,63.0,1001.2,1.3,False,2023,10,British Grand Prix
+STR,Aston Martin,35.0,2.0,SOFT,7.0,False,4,12.0,False,,123.428,False,False,20.9,30.1,63.0,1001.2,1.1,False,2023,10,British Grand Prix
+STR,Aston Martin,36.0,2.0,SOFT,8.0,False,4,12.0,False,,144.06,False,False,20.8,29.8,63.0,1001.2,1.5,False,2023,10,British Grand Prix
+STR,Aston Martin,37.0,2.0,SOFT,9.0,False,4,12.0,False,,145.969,False,False,20.9,29.7,63.0,1001.2,0.8,False,2023,10,British Grand Prix
+STR,Aston Martin,38.0,2.0,SOFT,10.0,False,41,12.0,False,,133.174,False,False,20.9,29.4,63.0,1001.2,1.8,False,2023,10,British Grand Prix
+STR,Aston Martin,39.0,2.0,SOFT,11.0,False,1,11.0,True,,92.306,False,False,21.0,29.3,64.0,1001.2,1.2,False,2023,10,British Grand Prix
+STR,Aston Martin,40.0,2.0,SOFT,12.0,False,1,11.0,True,,92.32,False,False,21.0,29.5,63.0,1001.0,1.1,False,2023,10,British Grand Prix
+STR,Aston Martin,41.0,2.0,SOFT,13.0,False,1,11.0,True,,91.707,False,False,21.1,29.7,62.0,1001.0,2.4,False,2023,10,British Grand Prix
+STR,Aston Martin,42.0,2.0,SOFT,14.0,False,1,11.0,True,,91.508,False,False,21.2,29.9,61.0,1001.0,1.0,False,2023,10,British Grand Prix
+STR,Aston Martin,43.0,2.0,SOFT,15.0,False,1,11.0,True,,91.803,False,False,21.4,30.7,61.0,1001.0,1.7,False,2023,10,British Grand Prix
+STR,Aston Martin,44.0,2.0,SOFT,16.0,False,1,12.0,True,,94.01,False,False,21.4,31.1,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+STR,Aston Martin,45.0,2.0,SOFT,17.0,False,1,11.0,True,,93.008,False,False,21.4,30.4,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+STR,Aston Martin,46.0,2.0,SOFT,18.0,False,1,11.0,True,,91.998,False,False,21.4,30.3,57.0,1001.0,3.0,False,2023,10,British Grand Prix
+STR,Aston Martin,47.0,2.0,SOFT,19.0,False,1,11.0,True,,91.768,False,False,21.4,30.0,59.0,1001.0,2.4,False,2023,10,British Grand Prix
+STR,Aston Martin,48.0,2.0,SOFT,20.0,False,1,11.0,True,,91.745,False,False,21.5,30.0,58.0,1001.0,2.4,False,2023,10,British Grand Prix
+STR,Aston Martin,49.0,2.0,SOFT,21.0,False,1,11.0,True,,91.86,False,False,21.5,29.6,54.0,1001.0,3.4,False,2023,10,British Grand Prix
+STR,Aston Martin,50.0,2.0,SOFT,22.0,False,1,11.0,True,,91.794,False,False,21.6,29.6,54.0,1000.9,4.3,False,2023,10,British Grand Prix
+STR,Aston Martin,51.0,2.0,SOFT,23.0,False,1,11.0,True,,91.691,False,False,21.7,30.2,54.0,1001.0,3.7,False,2023,10,British Grand Prix
+STR,Aston Martin,52.0,2.0,SOFT,24.0,False,1,11.0,True,,92.138,False,False,21.8,29.8,52.0,1001.0,4.8,False,2023,10,British Grand Prix
+SAR,Williams,1.0,1.0,MEDIUM,1.0,True,1,15.0,False,,103.792,False,False,21.4,29.6,54.0,1001.2,3.7,False,2023,10,British Grand Prix
+SAR,Williams,2.0,1.0,MEDIUM,2.0,True,1,16.0,True,,96.266,False,False,21.4,29.5,55.0,1001.4,3.2,False,2023,10,British Grand Prix
+SAR,Williams,3.0,1.0,MEDIUM,3.0,True,1,16.0,True,,94.577,False,False,21.5,29.4,54.0,1001.2,3.4,False,2023,10,British Grand Prix
+SAR,Williams,4.0,1.0,MEDIUM,4.0,True,1,16.0,True,,94.332,False,False,21.4,29.4,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+SAR,Williams,5.0,1.0,MEDIUM,5.0,True,1,16.0,True,,94.842,False,False,21.4,29.3,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+SAR,Williams,6.0,1.0,MEDIUM,6.0,True,1,15.0,True,,94.356,False,False,21.4,29.5,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+SAR,Williams,7.0,1.0,MEDIUM,7.0,True,1,15.0,True,,94.581,False,False,21.4,29.3,54.0,1001.2,4.0,False,2023,10,British Grand Prix
+SAR,Williams,8.0,1.0,MEDIUM,8.0,True,1,15.0,True,,94.108,False,False,21.5,29.1,55.0,1001.4,3.5,False,2023,10,British Grand Prix
+SAR,Williams,9.0,1.0,MEDIUM,9.0,True,1,15.0,True,,93.94,False,False,21.4,29.1,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+SAR,Williams,10.0,1.0,MEDIUM,10.0,True,1,14.0,True,,94.31,False,False,21.3,29.2,55.0,1001.2,3.7,False,2023,10,British Grand Prix
+SAR,Williams,11.0,1.0,MEDIUM,11.0,True,1,14.0,True,,93.925,False,False,21.4,29.2,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+SAR,Williams,12.0,1.0,MEDIUM,12.0,True,1,14.0,True,,94.239,False,False,21.3,29.1,55.0,1001.2,4.5,False,2023,10,British Grand Prix
+SAR,Williams,13.0,1.0,MEDIUM,13.0,True,1,14.0,True,,94.329,False,False,21.4,28.9,56.0,1001.2,4.3,False,2023,10,British Grand Prix
+SAR,Williams,14.0,1.0,MEDIUM,14.0,True,1,13.0,True,,93.683,False,False,21.4,28.7,58.0,1001.5,3.7,False,2023,10,British Grand Prix
+SAR,Williams,15.0,1.0,MEDIUM,15.0,True,1,13.0,True,,94.123,False,False,20.9,27.7,61.0,1001.5,2.5,False,2023,10,British Grand Prix
+SAR,Williams,16.0,1.0,MEDIUM,16.0,True,1,13.0,True,,93.771,False,False,20.7,27.7,63.0,1001.5,1.8,False,2023,10,British Grand Prix
+SAR,Williams,17.0,1.0,MEDIUM,17.0,True,1,13.0,True,,93.728,False,False,20.1,27.9,63.0,1001.4,2.2,False,2023,10,British Grand Prix
+SAR,Williams,18.0,1.0,MEDIUM,18.0,True,1,13.0,True,,93.465,False,False,20.1,28.3,64.0,1001.2,2.0,False,2023,10,British Grand Prix
+SAR,Williams,19.0,1.0,MEDIUM,19.0,True,1,13.0,True,,93.573,False,False,20.1,28.9,64.0,1001.4,3.4,False,2023,10,British Grand Prix
+SAR,Williams,20.0,1.0,MEDIUM,20.0,True,1,13.0,True,,93.387,False,False,20.2,29.1,64.0,1001.4,3.2,False,2023,10,British Grand Prix
+SAR,Williams,21.0,1.0,MEDIUM,21.0,True,1,13.0,True,,93.458,False,False,20.2,29.4,64.0,1001.4,2.0,False,2023,10,British Grand Prix
+SAR,Williams,22.0,1.0,MEDIUM,22.0,True,1,13.0,True,,93.479,False,False,20.0,29.6,64.0,1001.2,1.7,False,2023,10,British Grand Prix
+SAR,Williams,23.0,1.0,MEDIUM,23.0,True,1,13.0,True,,93.212,False,False,20.2,29.6,64.0,1001.4,2.5,False,2023,10,British Grand Prix
+SAR,Williams,24.0,1.0,MEDIUM,24.0,True,1,13.0,True,,93.502,False,False,20.4,29.7,63.0,1001.4,1.3,False,2023,10,British Grand Prix
+SAR,Williams,25.0,1.0,MEDIUM,25.0,True,1,13.0,True,,93.508,False,False,20.4,30.9,62.0,1001.4,1.7,False,2023,10,British Grand Prix
+SAR,Williams,26.0,1.0,MEDIUM,26.0,True,1,13.0,True,,93.553,False,False,20.5,31.7,63.0,1001.4,2.0,False,2023,10,British Grand Prix
+SAR,Williams,27.0,1.0,MEDIUM,27.0,True,1,13.0,True,,93.731,False,False,20.6,32.4,61.0,1001.4,2.4,False,2023,10,British Grand Prix
+SAR,Williams,28.0,1.0,MEDIUM,28.0,True,1,13.0,True,,93.49,False,False,20.8,32.8,62.0,1001.4,2.2,False,2023,10,British Grand Prix
+SAR,Williams,29.0,1.0,MEDIUM,29.0,True,1,12.0,False,,92.723,True,False,20.9,33.3,61.0,1001.4,2.5,False,2023,10,British Grand Prix
+SAR,Williams,30.0,2.0,SOFT,1.0,True,1,16.0,False,,112.724,False,True,21.0,32.7,61.0,1001.4,1.8,False,2023,10,British Grand Prix
+SAR,Williams,31.0,2.0,SOFT,2.0,True,1,16.0,True,,91.994,False,False,21.0,31.4,62.0,1001.4,2.2,False,2023,10,British Grand Prix
+SAR,Williams,32.0,2.0,SOFT,3.0,True,126,15.0,False,,112.267,False,False,21.0,31.4,62.0,1001.2,2.5,False,2023,10,British Grand Prix
+SAR,Williams,33.0,2.0,SOFT,4.0,True,64,13.0,False,,128.913,False,False,21.0,30.6,63.0,1001.2,1.2,False,2023,10,British Grand Prix
+SAR,Williams,34.0,2.0,SOFT,5.0,True,4,13.0,False,,125.672,False,False,20.9,30.5,63.0,1001.2,1.3,False,2023,10,British Grand Prix
+SAR,Williams,35.0,2.0,SOFT,6.0,True,4,13.0,False,,122.167,False,False,21.0,30.1,62.0,1001.2,1.7,False,2023,10,British Grand Prix
+SAR,Williams,36.0,2.0,SOFT,7.0,True,4,13.0,False,,144.892,False,False,20.8,29.8,63.0,1001.2,1.5,False,2023,10,British Grand Prix
+SAR,Williams,37.0,2.0,SOFT,8.0,True,4,13.0,False,,145.271,False,False,20.9,29.7,63.0,1001.2,0.8,False,2023,10,British Grand Prix
+SAR,Williams,38.0,2.0,SOFT,9.0,True,41,13.0,False,,132.192,False,False,20.9,29.4,63.0,1001.2,1.8,False,2023,10,British Grand Prix
+SAR,Williams,39.0,2.0,SOFT,10.0,True,1,13.0,True,,92.794,False,False,21.0,29.3,64.0,1001.2,1.2,False,2023,10,British Grand Prix
+SAR,Williams,40.0,2.0,SOFT,11.0,True,1,13.0,True,,92.949,False,False,21.0,29.5,63.0,1001.0,1.1,False,2023,10,British Grand Prix
+SAR,Williams,41.0,2.0,SOFT,12.0,True,1,13.0,True,,91.84,False,False,21.1,29.7,62.0,1001.0,2.4,False,2023,10,British Grand Prix
+SAR,Williams,42.0,2.0,SOFT,13.0,True,1,13.0,True,,91.699,False,False,21.2,29.9,61.0,1001.0,1.0,False,2023,10,British Grand Prix
+SAR,Williams,43.0,2.0,SOFT,14.0,True,1,13.0,True,,91.743,False,False,21.4,30.7,61.0,1001.0,1.7,False,2023,10,British Grand Prix
+SAR,Williams,44.0,2.0,SOFT,15.0,True,1,13.0,True,,92.849,False,False,21.4,31.1,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+SAR,Williams,45.0,2.0,SOFT,16.0,True,1,12.0,True,,92.724,False,False,21.4,30.4,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+SAR,Williams,46.0,2.0,SOFT,17.0,True,1,12.0,True,,92.421,False,False,21.4,30.3,57.0,1001.0,3.0,False,2023,10,British Grand Prix
+SAR,Williams,47.0,2.0,SOFT,18.0,True,1,12.0,True,,91.868,False,False,21.4,30.0,59.0,1001.0,2.4,False,2023,10,British Grand Prix
+SAR,Williams,48.0,2.0,SOFT,19.0,True,1,12.0,True,,91.71,False,False,21.5,30.0,58.0,1001.0,2.4,False,2023,10,British Grand Prix
+SAR,Williams,49.0,2.0,SOFT,20.0,True,1,12.0,True,,91.873,False,False,21.5,29.6,54.0,1001.0,3.4,False,2023,10,British Grand Prix
+SAR,Williams,50.0,2.0,SOFT,21.0,True,1,12.0,True,,92.085,False,False,21.6,29.7,54.0,1001.0,4.0,False,2023,10,British Grand Prix
+SAR,Williams,51.0,2.0,SOFT,22.0,True,1,12.0,True,,91.956,False,False,21.7,30.2,54.0,1001.0,3.7,False,2023,10,British Grand Prix
+SAR,Williams,52.0,2.0,SOFT,23.0,True,1,12.0,True,,91.984,False,False,21.8,29.8,52.0,1001.0,4.8,False,2023,10,British Grand Prix
+MAG,Haas F1 Team,1.0,1.0,MEDIUM,1.0,True,1,20.0,False,,105.771,False,False,21.4,29.6,54.0,1001.2,3.7,False,2023,10,British Grand Prix
+MAG,Haas F1 Team,2.0,1.0,MEDIUM,2.0,True,1,20.0,True,,96.337,False,False,21.4,29.5,55.0,1001.4,3.2,False,2023,10,British Grand Prix
+MAG,Haas F1 Team,3.0,1.0,MEDIUM,3.0,True,1,20.0,True,,95.169,False,False,21.5,29.4,54.0,1001.2,3.4,False,2023,10,British Grand Prix
+MAG,Haas F1 Team,4.0,1.0,MEDIUM,4.0,True,1,20.0,True,,94.731,False,False,21.4,29.4,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+MAG,Haas F1 Team,5.0,1.0,MEDIUM,5.0,True,1,20.0,True,,94.598,False,False,21.4,29.3,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+MAG,Haas F1 Team,6.0,1.0,MEDIUM,6.0,True,1,20.0,True,,94.933,False,False,21.4,29.5,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+MAG,Haas F1 Team,7.0,1.0,MEDIUM,7.0,True,1,20.0,True,,94.95,False,False,21.4,29.3,54.0,1001.2,4.0,False,2023,10,British Grand Prix
+MAG,Haas F1 Team,8.0,1.0,MEDIUM,8.0,True,1,19.0,True,,94.427,False,False,21.5,29.1,55.0,1001.4,3.5,False,2023,10,British Grand Prix
+MAG,Haas F1 Team,9.0,1.0,MEDIUM,9.0,True,1,19.0,True,,94.577,False,False,21.4,29.1,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+MAG,Haas F1 Team,10.0,1.0,MEDIUM,10.0,True,1,18.0,True,,94.715,False,False,21.3,29.2,55.0,1001.2,3.7,False,2023,10,British Grand Prix
+MAG,Haas F1 Team,11.0,1.0,MEDIUM,11.0,True,1,18.0,True,,94.31,False,False,21.4,29.2,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+MAG,Haas F1 Team,12.0,1.0,MEDIUM,12.0,True,1,18.0,True,,94.544,False,False,21.3,29.1,55.0,1001.2,4.5,False,2023,10,British Grand Prix
+MAG,Haas F1 Team,13.0,1.0,MEDIUM,13.0,True,1,18.0,True,,94.339,False,False,21.4,28.8,57.0,1001.5,4.5,False,2023,10,British Grand Prix
+MAG,Haas F1 Team,14.0,1.0,MEDIUM,14.0,True,1,18.0,True,,95.024,False,False,21.4,28.7,58.0,1001.5,3.7,False,2023,10,British Grand Prix
+MAG,Haas F1 Team,15.0,1.0,MEDIUM,15.0,True,1,17.0,True,,94.606,False,False,20.9,27.7,61.0,1001.5,2.5,False,2023,10,British Grand Prix
+MAG,Haas F1 Team,16.0,1.0,MEDIUM,16.0,True,1,17.0,True,,94.559,False,False,20.7,27.7,63.0,1001.5,1.8,False,2023,10,British Grand Prix
+MAG,Haas F1 Team,17.0,1.0,MEDIUM,17.0,True,1,17.0,True,,94.216,False,False,20.1,27.9,63.0,1001.4,2.2,False,2023,10,British Grand Prix
+MAG,Haas F1 Team,18.0,1.0,MEDIUM,18.0,True,1,17.0,True,,93.795,False,False,20.1,28.3,64.0,1001.2,2.0,False,2023,10,British Grand Prix
+MAG,Haas F1 Team,19.0,1.0,MEDIUM,19.0,True,1,17.0,True,,94.281,False,False,20.1,28.9,64.0,1001.4,3.4,False,2023,10,British Grand Prix
+MAG,Haas F1 Team,20.0,1.0,MEDIUM,20.0,True,1,17.0,True,,93.935,False,False,20.3,29.3,64.0,1001.2,2.7,False,2023,10,British Grand Prix
+MAG,Haas F1 Team,21.0,1.0,MEDIUM,21.0,True,1,17.0,True,,94.083,False,False,20.2,29.4,64.0,1001.4,2.0,False,2023,10,British Grand Prix
+MAG,Haas F1 Team,22.0,1.0,MEDIUM,22.0,True,1,17.0,True,,93.997,False,False,20.0,29.6,64.0,1001.2,1.7,False,2023,10,British Grand Prix
+MAG,Haas F1 Team,23.0,1.0,MEDIUM,23.0,True,1,17.0,True,,93.98,False,False,20.2,29.6,64.0,1001.4,2.5,False,2023,10,British Grand Prix
+MAG,Haas F1 Team,24.0,1.0,MEDIUM,24.0,True,1,17.0,True,,93.891,False,False,20.4,29.7,63.0,1001.4,1.3,False,2023,10,British Grand Prix
+MAG,Haas F1 Team,25.0,1.0,MEDIUM,25.0,True,1,16.0,True,,94.037,False,False,20.4,30.9,62.0,1001.4,1.7,False,2023,10,British Grand Prix
+MAG,Haas F1 Team,26.0,1.0,MEDIUM,26.0,True,1,16.0,True,,94.119,False,False,20.5,31.7,63.0,1001.4,2.0,False,2023,10,British Grand Prix
+MAG,Haas F1 Team,27.0,1.0,MEDIUM,27.0,True,1,16.0,True,,93.935,False,False,20.8,32.4,62.0,1001.4,1.2,False,2023,10,British Grand Prix
+MAG,Haas F1 Team,28.0,1.0,MEDIUM,28.0,True,1,15.0,True,,93.76,False,False,20.8,32.8,62.0,1001.4,2.2,False,2023,10,British Grand Prix
+MAG,Haas F1 Team,29.0,1.0,MEDIUM,29.0,True,1,15.0,True,,93.356,False,False,21.0,33.3,61.0,1001.4,1.6,False,2023,10,British Grand Prix
+MAG,Haas F1 Team,30.0,1.0,MEDIUM,30.0,True,1,14.0,True,,93.466,False,False,21.0,32.7,61.0,1001.4,1.8,False,2023,10,British Grand Prix
+MAG,Haas F1 Team,31.0,1.0,MEDIUM,31.0,True,1,14.0,True,,93.464,False,False,21.0,31.4,62.0,1001.4,2.2,False,2023,10,British Grand Prix
+MAG,Haas F1 Team,32.0,1.0,MEDIUM,32.0,True,1264,,False,,,False,False,21.0,31.4,62.0,1001.2,2.5,False,2023,10,British Grand Prix
+DEV,AlphaTauri,1.0,1.0,SOFT,1.0,True,1,17.0,False,,104.444,False,False,21.4,29.6,54.0,1001.2,3.7,False,2023,10,British Grand Prix
+DEV,AlphaTauri,2.0,1.0,SOFT,2.0,True,1,17.0,True,,96.208,False,False,21.4,29.5,55.0,1001.4,3.2,False,2023,10,British Grand Prix
+DEV,AlphaTauri,3.0,1.0,SOFT,3.0,True,1,17.0,True,,94.746,False,False,21.5,29.4,54.0,1001.2,3.4,False,2023,10,British Grand Prix
+DEV,AlphaTauri,4.0,1.0,SOFT,4.0,True,1,17.0,True,,94.199,False,False,21.4,29.4,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+DEV,AlphaTauri,5.0,1.0,SOFT,5.0,True,1,17.0,True,,94.761,False,False,21.4,29.3,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+DEV,AlphaTauri,6.0,1.0,SOFT,6.0,True,1,17.0,True,,94.907,False,False,21.4,29.5,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+DEV,AlphaTauri,7.0,1.0,SOFT,7.0,True,1,17.0,True,,95.054,False,False,21.4,29.3,54.0,1001.2,4.0,False,2023,10,British Grand Prix
+DEV,AlphaTauri,8.0,1.0,SOFT,8.0,True,1,16.0,True,,93.896,False,False,21.5,29.1,55.0,1001.4,3.5,False,2023,10,British Grand Prix
+DEV,AlphaTauri,9.0,1.0,SOFT,9.0,True,1,16.0,True,,93.774,False,False,21.4,29.1,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+DEV,AlphaTauri,10.0,1.0,SOFT,10.0,True,1,15.0,True,,93.985,False,False,21.3,29.2,55.0,1001.2,3.7,False,2023,10,British Grand Prix
+DEV,AlphaTauri,11.0,1.0,SOFT,11.0,True,1,15.0,True,,93.758,False,False,21.4,29.2,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+DEV,AlphaTauri,12.0,1.0,SOFT,12.0,True,1,15.0,True,,94.165,False,False,21.3,29.1,55.0,1001.2,4.5,False,2023,10,British Grand Prix
+DEV,AlphaTauri,13.0,1.0,SOFT,13.0,True,1,15.0,True,,94.232,False,False,21.4,28.8,57.0,1001.5,4.5,False,2023,10,British Grand Prix
+DEV,AlphaTauri,14.0,1.0,SOFT,14.0,True,1,15.0,True,,94.879,False,False,21.4,28.7,58.0,1001.5,3.7,False,2023,10,British Grand Prix
+DEV,AlphaTauri,15.0,1.0,SOFT,15.0,True,1,14.0,True,,94.17,False,False,20.9,27.7,61.0,1001.5,2.5,False,2023,10,British Grand Prix
+DEV,AlphaTauri,16.0,1.0,SOFT,16.0,True,1,14.0,True,,94.148,False,False,20.7,27.7,63.0,1001.5,1.8,False,2023,10,British Grand Prix
+DEV,AlphaTauri,17.0,1.0,SOFT,17.0,True,1,14.0,True,,93.637,False,False,20.1,27.9,63.0,1001.4,2.2,False,2023,10,British Grand Prix
+DEV,AlphaTauri,18.0,1.0,SOFT,18.0,True,1,14.0,True,,93.453,False,False,20.1,28.3,64.0,1001.2,2.0,False,2023,10,British Grand Prix
+DEV,AlphaTauri,19.0,1.0,SOFT,19.0,True,1,14.0,True,,93.835,False,False,20.1,28.9,64.0,1001.4,3.4,False,2023,10,British Grand Prix
+DEV,AlphaTauri,20.0,1.0,SOFT,20.0,True,1,14.0,True,,93.48,False,False,20.2,29.1,64.0,1001.4,3.2,False,2023,10,British Grand Prix
+DEV,AlphaTauri,21.0,1.0,SOFT,21.0,True,1,14.0,True,,93.652,False,False,20.2,29.4,64.0,1001.4,2.0,False,2023,10,British Grand Prix
+DEV,AlphaTauri,22.0,1.0,SOFT,22.0,True,1,14.0,True,,93.647,False,False,20.0,29.6,64.0,1001.2,1.7,False,2023,10,British Grand Prix
+DEV,AlphaTauri,23.0,1.0,SOFT,23.0,True,1,14.0,True,,93.622,False,False,20.2,29.6,64.0,1001.4,2.5,False,2023,10,British Grand Prix
+DEV,AlphaTauri,24.0,1.0,SOFT,24.0,True,1,14.0,True,,93.663,False,False,20.4,29.7,63.0,1001.4,1.3,False,2023,10,British Grand Prix
+DEV,AlphaTauri,25.0,1.0,SOFT,25.0,True,1,14.0,True,,93.553,False,False,20.4,30.9,62.0,1001.4,1.7,False,2023,10,British Grand Prix
+DEV,AlphaTauri,26.0,1.0,SOFT,26.0,True,1,14.0,True,,93.754,False,False,20.5,31.7,63.0,1001.4,2.0,False,2023,10,British Grand Prix
+DEV,AlphaTauri,27.0,1.0,SOFT,27.0,True,1,14.0,False,,93.299,True,False,20.6,32.4,61.0,1001.4,2.4,False,2023,10,British Grand Prix
+DEV,AlphaTauri,28.0,2.0,MEDIUM,1.0,True,1,17.0,False,,113.094,False,True,20.8,32.8,62.0,1001.4,2.2,False,2023,10,British Grand Prix
+DEV,AlphaTauri,29.0,2.0,MEDIUM,2.0,True,1,17.0,True,,92.499,False,False,21.0,33.3,61.0,1001.4,1.6,False,2023,10,British Grand Prix
+DEV,AlphaTauri,30.0,2.0,MEDIUM,3.0,True,1,17.0,True,,92.564,False,False,21.0,32.7,61.0,1001.4,1.8,False,2023,10,British Grand Prix
+DEV,AlphaTauri,31.0,2.0,MEDIUM,4.0,True,1,17.0,True,,92.829,False,False,21.0,31.4,62.0,1001.4,2.2,False,2023,10,British Grand Prix
+DEV,AlphaTauri,32.0,2.0,MEDIUM,5.0,True,126,16.0,False,,110.128,True,False,21.0,31.4,62.0,1001.2,2.5,False,2023,10,British Grand Prix
+DEV,AlphaTauri,33.0,3.0,SOFT,1.0,True,64,17.0,False,,144.933,False,True,21.0,30.6,63.0,1001.2,1.2,False,2023,10,British Grand Prix
+DEV,AlphaTauri,34.0,3.0,SOFT,2.0,True,4,16.0,False,,126.545,False,False,20.9,30.3,62.0,1001.2,1.8,False,2023,10,British Grand Prix
+DEV,AlphaTauri,35.0,3.0,SOFT,3.0,True,4,16.0,False,,108.964,False,False,21.0,30.1,62.0,1001.2,1.7,False,2023,10,British Grand Prix
+DEV,AlphaTauri,36.0,3.0,SOFT,4.0,True,4,17.0,False,,145.061,False,False,20.8,29.8,63.0,1001.2,1.5,False,2023,10,British Grand Prix
+DEV,AlphaTauri,37.0,3.0,SOFT,5.0,True,4,16.0,False,,143.969,False,False,20.9,29.7,63.0,1001.2,0.8,False,2023,10,British Grand Prix
+DEV,AlphaTauri,38.0,3.0,SOFT,6.0,True,41,16.0,False,,129.789,False,False,20.9,29.4,63.0,1001.2,1.8,False,2023,10,British Grand Prix
+DEV,AlphaTauri,39.0,3.0,SOFT,7.0,True,1,17.0,True,,93.647,False,False,21.0,29.3,64.0,1001.2,1.2,False,2023,10,British Grand Prix
+DEV,AlphaTauri,40.0,3.0,SOFT,8.0,True,1,17.0,True,,93.18,False,False,21.0,29.5,63.0,1001.0,1.1,False,2023,10,British Grand Prix
+DEV,AlphaTauri,41.0,3.0,SOFT,9.0,True,1,17.0,True,,92.65,False,False,21.1,29.7,62.0,1001.0,2.4,False,2023,10,British Grand Prix
+DEV,AlphaTauri,42.0,3.0,SOFT,10.0,True,1,17.0,True,,92.369,False,False,21.2,29.9,61.0,1001.0,1.0,False,2023,10,British Grand Prix
+DEV,AlphaTauri,43.0,3.0,SOFT,11.0,True,1,17.0,True,,92.516,False,False,21.4,30.7,61.0,1001.0,1.7,False,2023,10,British Grand Prix
+DEV,AlphaTauri,44.0,3.0,SOFT,12.0,True,1,18.0,True,,94.017,False,False,21.4,31.1,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+DEV,AlphaTauri,45.0,3.0,SOFT,13.0,True,1,18.0,True,,92.829,False,False,21.4,30.4,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+DEV,AlphaTauri,46.0,3.0,SOFT,14.0,True,1,17.0,True,,92.716,False,False,21.4,30.3,57.0,1001.0,3.0,False,2023,10,British Grand Prix
+DEV,AlphaTauri,47.0,3.0,SOFT,15.0,True,1,17.0,True,,92.456,False,False,21.4,30.0,59.0,1001.0,2.4,False,2023,10,British Grand Prix
+DEV,AlphaTauri,48.0,3.0,SOFT,16.0,True,1,17.0,True,,92.353,False,False,21.5,29.9,57.0,1001.0,3.2,False,2023,10,British Grand Prix
+DEV,AlphaTauri,49.0,3.0,SOFT,17.0,True,1,17.0,True,,92.54,False,False,21.5,29.6,54.0,1001.0,3.4,False,2023,10,British Grand Prix
+DEV,AlphaTauri,50.0,3.0,SOFT,18.0,True,1,17.0,True,,92.632,False,False,21.6,29.7,54.0,1001.0,4.0,False,2023,10,British Grand Prix
+DEV,AlphaTauri,51.0,3.0,SOFT,19.0,True,1,17.0,True,,92.445,False,False,21.7,30.2,54.0,1001.0,3.7,False,2023,10,British Grand Prix
+DEV,AlphaTauri,52.0,3.0,SOFT,20.0,True,1,17.0,True,,92.42,False,False,21.8,29.8,52.0,1001.0,4.8,False,2023,10,British Grand Prix
+TSU,AlphaTauri,1.0,1.0,SOFT,1.0,True,1,13.0,False,,103.165,False,False,21.4,29.6,54.0,1001.2,3.7,False,2023,10,British Grand Prix
+TSU,AlphaTauri,2.0,1.0,SOFT,2.0,True,1,13.0,True,,95.252,False,False,21.4,29.5,55.0,1001.4,3.2,False,2023,10,British Grand Prix
+TSU,AlphaTauri,3.0,1.0,SOFT,3.0,True,1,13.0,True,,94.229,False,False,21.5,29.4,54.0,1001.2,3.4,False,2023,10,British Grand Prix
+TSU,AlphaTauri,4.0,1.0,SOFT,4.0,True,1,13.0,True,,94.362,False,False,21.4,29.4,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+TSU,AlphaTauri,5.0,1.0,SOFT,5.0,True,1,13.0,True,,94.457,False,False,21.4,29.3,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+TSU,AlphaTauri,6.0,1.0,SOFT,6.0,True,1,14.0,True,,95.373,False,False,21.5,29.4,55.0,1001.4,3.2,False,2023,10,British Grand Prix
+TSU,AlphaTauri,7.0,1.0,SOFT,7.0,True,1,14.0,True,,94.571,False,False,21.4,29.3,54.0,1001.2,4.0,False,2023,10,British Grand Prix
+TSU,AlphaTauri,8.0,1.0,SOFT,8.0,True,1,14.0,True,,94.486,False,False,21.5,29.1,55.0,1001.4,3.5,False,2023,10,British Grand Prix
+TSU,AlphaTauri,9.0,1.0,SOFT,9.0,True,1,14.0,True,,94.235,False,False,21.4,29.1,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+TSU,AlphaTauri,10.0,1.0,SOFT,10.0,True,1,13.0,True,,94.173,False,False,21.3,29.2,55.0,1001.2,3.7,False,2023,10,British Grand Prix
+TSU,AlphaTauri,11.0,1.0,SOFT,11.0,True,1,13.0,True,,94.085,False,False,21.4,29.2,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+TSU,AlphaTauri,12.0,1.0,SOFT,12.0,True,1,13.0,True,,94.237,False,False,21.3,29.1,55.0,1001.2,4.5,False,2023,10,British Grand Prix
+TSU,AlphaTauri,13.0,1.0,SOFT,13.0,True,1,13.0,True,,94.433,False,False,21.4,28.9,56.0,1001.2,4.3,False,2023,10,British Grand Prix
+TSU,AlphaTauri,14.0,1.0,SOFT,14.0,True,1,14.0,False,,94.769,True,False,21.4,28.7,58.0,1001.5,3.7,False,2023,10,British Grand Prix
+TSU,AlphaTauri,15.0,2.0,HARD,1.0,True,1,18.0,False,,114.644,False,True,20.9,27.7,61.0,1001.5,2.5,False,2023,10,British Grand Prix
+TSU,AlphaTauri,16.0,2.0,HARD,2.0,True,1,18.0,True,,93.058,False,False,20.5,27.8,63.0,1001.5,1.8,False,2023,10,British Grand Prix
+TSU,AlphaTauri,17.0,2.0,HARD,3.0,True,1,18.0,True,,92.952,False,False,20.1,27.9,63.0,1001.4,2.2,False,2023,10,British Grand Prix
+TSU,AlphaTauri,18.0,2.0,HARD,4.0,True,1,18.0,True,,93.094,False,False,20.1,28.3,64.0,1001.5,2.4,False,2023,10,British Grand Prix
+TSU,AlphaTauri,19.0,2.0,HARD,5.0,True,1,18.0,True,,93.424,False,False,20.1,28.9,64.0,1001.4,3.4,False,2023,10,British Grand Prix
+TSU,AlphaTauri,20.0,2.0,HARD,6.0,True,1,18.0,True,,93.281,False,False,20.3,29.3,64.0,1001.2,2.7,False,2023,10,British Grand Prix
+TSU,AlphaTauri,21.0,2.0,HARD,7.0,True,1,18.0,True,,93.189,False,False,20.2,29.4,64.0,1001.4,2.0,False,2023,10,British Grand Prix
+TSU,AlphaTauri,22.0,2.0,HARD,8.0,True,1,18.0,True,,93.004,False,False,20.0,29.6,64.0,1001.2,1.7,False,2023,10,British Grand Prix
+TSU,AlphaTauri,23.0,2.0,HARD,9.0,True,1,18.0,True,,93.098,False,False,20.2,29.6,64.0,1001.4,2.5,False,2023,10,British Grand Prix
+TSU,AlphaTauri,24.0,2.0,HARD,10.0,True,1,18.0,True,,93.205,False,False,20.4,29.7,63.0,1001.4,1.3,False,2023,10,British Grand Prix
+TSU,AlphaTauri,25.0,2.0,HARD,11.0,True,1,17.0,True,,93.224,False,False,20.5,31.4,62.0,1001.4,1.1,False,2023,10,British Grand Prix
+TSU,AlphaTauri,26.0,2.0,HARD,12.0,True,1,17.0,True,,93.319,False,False,20.5,31.7,63.0,1001.4,2.0,False,2023,10,British Grand Prix
+TSU,AlphaTauri,27.0,2.0,HARD,13.0,True,1,17.0,True,,93.418,False,False,20.8,32.4,62.0,1001.4,1.2,False,2023,10,British Grand Prix
+TSU,AlphaTauri,28.0,2.0,HARD,14.0,True,1,16.0,True,,93.275,False,False,20.8,32.8,62.0,1001.4,2.2,False,2023,10,British Grand Prix
+TSU,AlphaTauri,29.0,2.0,HARD,15.0,True,1,16.0,True,,93.118,False,False,21.0,33.3,61.0,1001.4,1.6,False,2023,10,British Grand Prix
+TSU,AlphaTauri,30.0,2.0,HARD,16.0,True,1,15.0,True,,93.211,False,False,21.0,32.7,61.0,1001.4,1.8,False,2023,10,British Grand Prix
+TSU,AlphaTauri,31.0,2.0,HARD,17.0,True,1,15.0,True,,93.279,False,False,21.0,31.4,62.0,1001.4,2.2,False,2023,10,British Grand Prix
+TSU,AlphaTauri,32.0,2.0,HARD,18.0,True,126,13.0,False,,107.079,True,False,21.0,31.4,62.0,1001.2,2.5,False,2023,10,British Grand Prix
+TSU,AlphaTauri,33.0,3.0,SOFT,1.0,True,64,16.0,False,,145.863,False,True,21.0,30.6,63.0,1001.2,1.2,False,2023,10,British Grand Prix
+TSU,AlphaTauri,34.0,3.0,SOFT,2.0,True,4,15.0,False,,127.037,False,False,20.9,30.3,62.0,1001.2,1.8,False,2023,10,British Grand Prix
+TSU,AlphaTauri,35.0,3.0,SOFT,3.0,True,4,15.0,False,,114.219,False,False,21.0,30.1,62.0,1001.2,1.7,False,2023,10,British Grand Prix
+TSU,AlphaTauri,36.0,3.0,SOFT,4.0,True,4,16.0,False,,144.84,False,False,20.8,29.8,63.0,1001.2,1.5,False,2023,10,British Grand Prix
+TSU,AlphaTauri,37.0,3.0,SOFT,5.0,True,4,15.0,False,,143.518,False,False,20.9,29.7,63.0,1001.2,0.8,False,2023,10,British Grand Prix
+TSU,AlphaTauri,38.0,3.0,SOFT,6.0,True,41,15.0,False,,130.75,False,False,20.9,29.4,63.0,1001.2,1.8,False,2023,10,British Grand Prix
+TSU,AlphaTauri,39.0,3.0,SOFT,7.0,True,1,15.0,True,,92.882,False,False,21.0,29.3,64.0,1001.2,1.2,False,2023,10,British Grand Prix
+TSU,AlphaTauri,40.0,3.0,SOFT,8.0,True,1,15.0,True,,92.932,False,False,21.0,29.5,63.0,1001.0,1.1,False,2023,10,British Grand Prix
+TSU,AlphaTauri,41.0,3.0,SOFT,9.0,True,1,16.0,True,,93.321,False,False,21.1,29.7,62.0,1001.0,2.4,False,2023,10,British Grand Prix
+TSU,AlphaTauri,42.0,3.0,SOFT,10.0,True,1,16.0,True,,92.306,False,False,21.2,29.9,61.0,1001.0,1.0,False,2023,10,British Grand Prix
+TSU,AlphaTauri,43.0,3.0,SOFT,11.0,True,1,16.0,True,,92.572,False,False,21.4,30.7,61.0,1001.0,1.7,False,2023,10,British Grand Prix
+TSU,AlphaTauri,44.0,3.0,SOFT,12.0,True,1,16.0,True,,92.534,False,False,21.4,31.1,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+TSU,AlphaTauri,45.0,3.0,SOFT,13.0,True,1,16.0,True,,92.494,False,False,21.4,30.4,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+TSU,AlphaTauri,46.0,3.0,SOFT,14.0,True,1,15.0,True,,92.535,False,False,21.4,30.3,57.0,1001.0,3.0,False,2023,10,British Grand Prix
+TSU,AlphaTauri,47.0,3.0,SOFT,15.0,True,1,15.0,True,,92.291,False,False,21.4,30.0,59.0,1001.0,2.4,False,2023,10,British Grand Prix
+TSU,AlphaTauri,48.0,3.0,SOFT,16.0,True,1,15.0,True,,92.084,False,False,21.5,29.9,57.0,1001.0,3.2,False,2023,10,British Grand Prix
+TSU,AlphaTauri,49.0,3.0,SOFT,17.0,True,1,15.0,True,,92.504,False,False,21.5,29.6,54.0,1001.0,3.4,False,2023,10,British Grand Prix
+TSU,AlphaTauri,50.0,3.0,SOFT,18.0,True,1,15.0,True,,92.79,False,False,21.6,29.7,54.0,1001.0,4.0,False,2023,10,British Grand Prix
+TSU,AlphaTauri,51.0,3.0,SOFT,19.0,True,1,16.0,True,,93.212,False,False,21.7,30.2,54.0,1001.0,3.7,False,2023,10,British Grand Prix
+TSU,AlphaTauri,52.0,3.0,SOFT,20.0,True,1,16.0,True,,92.78,False,False,21.8,29.8,52.0,1001.0,4.8,False,2023,10,British Grand Prix
+ALB,Williams,1.0,1.0,MEDIUM,1.0,True,1,10.0,False,,101.364,False,False,21.4,29.6,54.0,1001.2,3.7,False,2023,10,British Grand Prix
+ALB,Williams,2.0,1.0,MEDIUM,2.0,True,1,10.0,True,,95.004,False,False,21.4,29.5,55.0,1001.4,3.2,False,2023,10,British Grand Prix
+ALB,Williams,3.0,1.0,MEDIUM,3.0,True,1,10.0,True,,93.809,False,False,21.5,29.4,54.0,1001.2,3.4,False,2023,10,British Grand Prix
+ALB,Williams,4.0,1.0,MEDIUM,4.0,True,1,10.0,True,,93.866,False,False,21.4,29.4,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+ALB,Williams,5.0,1.0,MEDIUM,5.0,True,1,10.0,True,,93.86,False,False,21.4,29.3,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+ALB,Williams,6.0,1.0,MEDIUM,6.0,True,1,10.0,True,,94.21,False,False,21.5,29.4,55.0,1001.4,3.2,False,2023,10,British Grand Prix
+ALB,Williams,7.0,1.0,MEDIUM,7.0,True,1,10.0,True,,94.099,False,False,21.4,29.3,54.0,1001.2,4.0,False,2023,10,British Grand Prix
+ALB,Williams,8.0,1.0,MEDIUM,8.0,True,1,10.0,True,,93.922,False,False,21.5,29.1,55.0,1001.4,3.5,False,2023,10,British Grand Prix
+ALB,Williams,9.0,1.0,MEDIUM,9.0,True,1,10.0,True,,93.731,False,False,21.4,29.1,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+ALB,Williams,10.0,1.0,MEDIUM,10.0,True,1,10.0,True,,94.045,False,False,21.3,29.2,55.0,1001.2,3.7,False,2023,10,British Grand Prix
+ALB,Williams,11.0,1.0,MEDIUM,11.0,True,1,10.0,True,,93.842,False,False,21.4,29.2,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+ALB,Williams,12.0,1.0,MEDIUM,12.0,True,1,10.0,True,,93.857,False,False,21.3,29.1,55.0,1001.2,4.5,False,2023,10,British Grand Prix
+ALB,Williams,13.0,1.0,MEDIUM,13.0,True,1,10.0,True,,93.751,False,False,21.4,28.9,56.0,1001.2,4.3,False,2023,10,British Grand Prix
+ALB,Williams,14.0,1.0,MEDIUM,14.0,True,1,10.0,True,,93.951,False,False,21.4,28.7,58.0,1001.5,3.7,False,2023,10,British Grand Prix
+ALB,Williams,15.0,1.0,MEDIUM,15.0,True,1,10.0,True,,93.786,False,False,21.1,27.8,60.0,1001.5,4.5,False,2023,10,British Grand Prix
+ALB,Williams,16.0,1.0,MEDIUM,16.0,True,1,11.0,True,,94.343,False,False,20.7,27.7,63.0,1001.5,1.8,False,2023,10,British Grand Prix
+ALB,Williams,17.0,1.0,MEDIUM,17.0,True,1,11.0,True,,93.707,False,False,20.1,27.9,63.0,1001.4,2.2,False,2023,10,British Grand Prix
+ALB,Williams,18.0,1.0,MEDIUM,18.0,True,1,11.0,True,,93.615,False,False,20.1,28.3,64.0,1001.2,2.0,False,2023,10,British Grand Prix
+ALB,Williams,19.0,1.0,MEDIUM,19.0,True,1,10.0,True,,93.654,False,False,20.1,28.9,64.0,1001.4,3.4,False,2023,10,British Grand Prix
+ALB,Williams,20.0,1.0,MEDIUM,20.0,True,1,10.0,True,,93.44,False,False,20.2,29.1,64.0,1001.4,3.2,False,2023,10,British Grand Prix
+ALB,Williams,21.0,1.0,MEDIUM,21.0,True,1,10.0,True,,93.195,False,False,20.2,29.4,64.0,1001.4,2.0,False,2023,10,British Grand Prix
+ALB,Williams,22.0,1.0,MEDIUM,22.0,True,1,10.0,True,,93.021,False,False,20.2,29.6,64.0,1001.4,2.2,False,2023,10,British Grand Prix
+ALB,Williams,23.0,1.0,MEDIUM,23.0,True,1,10.0,True,,93.117,False,False,20.2,29.6,64.0,1001.4,2.5,False,2023,10,British Grand Prix
+ALB,Williams,24.0,1.0,MEDIUM,24.0,True,1,10.0,True,,93.163,False,False,20.4,29.7,63.0,1001.4,1.3,False,2023,10,British Grand Prix
+ALB,Williams,25.0,1.0,MEDIUM,25.0,True,1,10.0,True,,93.374,False,False,20.4,30.9,62.0,1001.4,1.7,False,2023,10,British Grand Prix
+ALB,Williams,26.0,1.0,MEDIUM,26.0,True,1,10.0,True,,93.175,False,False,20.5,31.7,63.0,1001.4,2.0,False,2023,10,British Grand Prix
+ALB,Williams,27.0,1.0,MEDIUM,27.0,True,1,9.0,True,,93.126,False,False,20.6,32.4,61.0,1001.4,2.4,False,2023,10,British Grand Prix
+ALB,Williams,28.0,1.0,MEDIUM,28.0,True,1,9.0,True,,93.084,False,False,20.8,32.8,62.0,1001.4,2.2,False,2023,10,British Grand Prix
+ALB,Williams,29.0,1.0,MEDIUM,29.0,True,1,7.0,True,,92.869,False,False,20.9,33.3,61.0,1001.4,2.5,False,2023,10,British Grand Prix
+ALB,Williams,30.0,1.0,MEDIUM,30.0,True,1,7.0,True,,92.882,False,False,21.0,32.7,61.0,1001.4,1.8,False,2023,10,British Grand Prix
+ALB,Williams,31.0,1.0,MEDIUM,31.0,True,1,7.0,True,,92.816,False,False,21.1,32.4,62.0,1001.2,3.0,False,2023,10,British Grand Prix
+ALB,Williams,32.0,1.0,MEDIUM,32.0,True,126,6.0,False,,96.773,True,False,21.0,31.4,62.0,1001.2,2.5,False,2023,10,British Grand Prix
+ALB,Williams,33.0,2.0,SOFT,5.0,False,64,9.0,False,,146.603,False,True,21.0,30.6,63.0,1001.2,1.2,False,2023,10,British Grand Prix
+ALB,Williams,34.0,2.0,SOFT,6.0,False,4,9.0,False,,126.403,False,False,20.9,30.5,63.0,1001.2,1.3,False,2023,10,British Grand Prix
+ALB,Williams,35.0,2.0,SOFT,7.0,False,4,9.0,False,,142.565,False,False,20.9,30.1,63.0,1001.2,1.1,False,2023,10,British Grand Prix
+ALB,Williams,36.0,2.0,SOFT,8.0,False,4,9.0,False,,145.067,False,False,21.0,30.1,63.0,1001.2,1.3,False,2023,10,British Grand Prix
+ALB,Williams,37.0,2.0,SOFT,9.0,False,4,9.0,False,,145.628,False,False,20.9,29.7,63.0,1001.2,0.8,False,2023,10,British Grand Prix
+ALB,Williams,38.0,2.0,SOFT,10.0,False,41,9.0,False,,135.556,False,False,20.9,29.4,63.0,1001.2,1.8,False,2023,10,British Grand Prix
+ALB,Williams,39.0,2.0,SOFT,11.0,False,1,9.0,True,,92.63,False,False,21.0,29.3,64.0,1001.2,1.2,False,2023,10,British Grand Prix
+ALB,Williams,40.0,2.0,SOFT,12.0,False,1,9.0,True,,92.176,False,False,21.0,29.5,63.0,1001.0,1.1,False,2023,10,British Grand Prix
+ALB,Williams,41.0,2.0,SOFT,13.0,False,1,9.0,True,,91.273,False,False,21.1,29.7,62.0,1001.0,2.4,False,2023,10,British Grand Prix
+ALB,Williams,42.0,2.0,SOFT,14.0,False,1,9.0,True,,91.879,False,False,21.2,29.9,61.0,1001.0,1.0,False,2023,10,British Grand Prix
+ALB,Williams,43.0,2.0,SOFT,15.0,False,1,9.0,True,,91.752,False,False,21.4,30.7,61.0,1001.0,1.7,False,2023,10,British Grand Prix
+ALB,Williams,44.0,2.0,SOFT,16.0,False,1,8.0,True,,92.057,False,False,21.4,31.1,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+ALB,Williams,45.0,2.0,SOFT,17.0,False,1,8.0,True,,92.146,False,False,21.4,30.4,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+ALB,Williams,46.0,2.0,SOFT,18.0,False,1,8.0,True,,92.116,False,False,21.4,30.3,57.0,1001.0,3.0,False,2023,10,British Grand Prix
+ALB,Williams,47.0,2.0,SOFT,19.0,False,1,8.0,True,,91.537,False,False,21.4,30.0,59.0,1001.0,2.4,False,2023,10,British Grand Prix
+ALB,Williams,48.0,2.0,SOFT,20.0,False,1,8.0,True,,91.466,False,False,21.5,30.0,58.0,1001.0,2.4,False,2023,10,British Grand Prix
+ALB,Williams,49.0,2.0,SOFT,21.0,False,1,8.0,True,,91.912,False,False,21.5,29.6,54.0,1001.0,3.4,False,2023,10,British Grand Prix
+ALB,Williams,50.0,2.0,SOFT,22.0,False,1,8.0,True,,91.86,False,False,21.6,29.6,54.0,1000.9,4.3,False,2023,10,British Grand Prix
+ALB,Williams,51.0,2.0,SOFT,23.0,False,1,8.0,True,,91.93,False,False,21.7,30.2,54.0,1001.0,3.7,False,2023,10,British Grand Prix
+ALB,Williams,52.0,2.0,SOFT,24.0,False,1,8.0,True,,91.809,False,False,21.8,30.2,53.0,1001.0,3.5,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,1.0,1.0,MEDIUM,1.0,True,1,19.0,False,,105.239,False,False,21.4,29.6,54.0,1001.2,3.7,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,2.0,1.0,MEDIUM,2.0,True,1,18.0,True,,95.912,False,False,21.4,29.5,55.0,1001.4,3.2,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,3.0,1.0,MEDIUM,3.0,True,1,18.0,True,,94.679,False,False,21.5,29.4,54.0,1001.2,3.4,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,4.0,1.0,MEDIUM,4.0,True,1,18.0,True,,94.408,False,False,21.4,29.4,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,5.0,1.0,MEDIUM,5.0,True,1,18.0,True,,94.736,False,False,21.4,29.3,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,6.0,1.0,MEDIUM,6.0,True,1,18.0,True,,94.807,False,False,21.4,29.5,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,7.0,1.0,MEDIUM,7.0,True,1,18.0,True,,94.995,False,False,21.4,29.3,54.0,1001.2,4.0,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,8.0,1.0,MEDIUM,8.0,True,1,17.0,True,,94.267,False,False,21.5,29.1,55.0,1001.4,3.5,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,9.0,1.0,MEDIUM,9.0,True,1,17.0,True,,94.044,False,False,21.4,29.1,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,10.0,1.0,MEDIUM,10.0,True,1,16.0,True,,94.392,False,False,21.3,29.2,55.0,1001.2,3.7,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,11.0,1.0,MEDIUM,11.0,True,1,16.0,True,,94.221,False,False,21.4,29.2,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,12.0,1.0,MEDIUM,12.0,True,1,16.0,True,,94.235,False,False,21.3,29.1,55.0,1001.2,4.5,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,13.0,1.0,MEDIUM,13.0,True,1,16.0,True,,94.13,False,False,21.4,28.8,57.0,1001.5,4.5,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,14.0,1.0,MEDIUM,14.0,True,1,16.0,True,,94.418,False,False,21.4,28.7,58.0,1001.5,3.7,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,15.0,1.0,MEDIUM,15.0,True,1,15.0,True,,94.677,False,False,20.9,27.7,61.0,1001.5,2.5,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,16.0,1.0,MEDIUM,16.0,True,1,15.0,True,,94.263,False,False,20.7,27.7,63.0,1001.5,1.8,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,17.0,1.0,MEDIUM,17.0,True,1,15.0,True,,94.027,False,False,20.1,27.9,63.0,1001.4,2.2,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,18.0,1.0,MEDIUM,18.0,True,1,15.0,True,,93.861,False,False,20.1,28.3,64.0,1001.2,2.0,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,19.0,1.0,MEDIUM,19.0,True,1,15.0,True,,93.907,False,False,20.1,28.9,64.0,1001.4,3.4,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,20.0,1.0,MEDIUM,20.0,True,1,15.0,True,,93.726,False,False,20.3,29.3,64.0,1001.2,2.7,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,21.0,1.0,MEDIUM,21.0,True,1,15.0,True,,93.56,False,False,20.2,29.4,64.0,1001.4,2.0,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,22.0,1.0,MEDIUM,22.0,True,1,15.0,True,,93.679,False,False,20.0,29.6,64.0,1001.2,1.7,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,23.0,1.0,MEDIUM,23.0,True,1,15.0,True,,93.642,False,False,20.2,29.6,64.0,1001.4,2.5,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,24.0,1.0,MEDIUM,24.0,True,1,15.0,False,,93.17,True,False,20.4,29.7,63.0,1001.4,1.3,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,25.0,2.0,HARD,1.0,True,1,18.0,False,,115.24,False,True,20.4,30.9,62.0,1001.4,1.7,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,26.0,2.0,HARD,2.0,True,1,18.0,True,,92.524,False,False,20.5,31.7,63.0,1001.4,2.0,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,27.0,2.0,HARD,3.0,True,1,18.0,True,,92.912,False,False,20.8,32.4,62.0,1001.4,1.2,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,28.0,2.0,HARD,4.0,True,1,18.0,True,,92.999,False,False,20.8,32.8,62.0,1001.4,2.2,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,29.0,2.0,HARD,5.0,True,1,18.0,True,,92.812,False,False,21.0,33.3,61.0,1001.4,1.6,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,30.0,2.0,HARD,6.0,True,1,18.0,True,,93.006,False,False,21.0,32.7,61.0,1001.4,1.8,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,31.0,2.0,HARD,7.0,True,1,18.0,True,,93.073,False,False,21.0,31.4,62.0,1001.4,2.2,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,32.0,2.0,HARD,8.0,True,126,17.0,False,,115.002,False,False,21.0,30.6,63.0,1001.2,1.3,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,33.0,2.0,HARD,9.0,True,64,15.0,False,,124.102,True,False,21.0,30.6,63.0,1001.2,1.2,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,34.0,3.0,SOFT,1.0,True,4,17.0,False,,142.914,False,True,20.9,30.3,62.0,1001.2,1.8,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,35.0,3.0,SOFT,2.0,True,4,17.0,False,,107.368,False,False,21.0,30.1,62.0,1001.2,1.7,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,36.0,3.0,SOFT,3.0,True,4,15.0,False,,140.527,True,False,20.8,29.8,63.0,1001.2,1.5,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,37.0,4.0,SOFT,4.0,False,4,18.0,False,,148.721,False,True,20.9,29.7,63.0,1001.2,0.8,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,38.0,4.0,SOFT,5.0,False,41,18.0,False,,127.914,False,False,20.9,29.7,63.0,1001.0,0.8,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,39.0,4.0,SOFT,6.0,False,1,18.0,True,,93.188,False,False,21.0,29.3,64.0,1001.2,1.2,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,40.0,4.0,SOFT,7.0,False,1,18.0,True,,93.31,False,False,21.0,29.5,63.0,1001.0,1.1,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,41.0,4.0,SOFT,8.0,False,1,18.0,True,,92.655,False,False,21.1,29.7,62.0,1001.0,2.4,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,42.0,4.0,SOFT,9.0,False,1,18.0,True,,92.243,False,False,21.2,29.9,61.0,1001.0,1.0,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,43.0,4.0,SOFT,10.0,False,1,18.0,True,,92.645,False,False,21.4,30.7,61.0,1001.0,1.7,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,44.0,4.0,SOFT,11.0,False,1,17.0,True,,92.789,False,False,21.4,31.1,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,45.0,4.0,SOFT,12.0,False,1,17.0,True,,92.502,False,False,21.4,30.4,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,46.0,4.0,SOFT,13.0,False,1,16.0,True,,92.329,False,False,21.4,30.3,57.0,1001.0,3.0,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,47.0,4.0,SOFT,14.0,False,1,16.0,True,,91.957,False,False,21.4,30.0,59.0,1001.0,2.4,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,48.0,4.0,SOFT,15.0,False,1,16.0,True,,91.769,False,False,21.5,29.9,57.0,1001.0,3.2,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,49.0,4.0,SOFT,16.0,False,1,16.0,True,,92.599,False,False,21.5,29.6,54.0,1001.0,3.4,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,50.0,4.0,SOFT,17.0,False,1,16.0,True,,92.459,False,False,21.6,29.7,54.0,1001.0,4.0,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,51.0,4.0,SOFT,18.0,False,1,15.0,True,,92.09,False,False,21.7,30.2,54.0,1001.0,3.7,False,2023,10,British Grand Prix
+ZHO,Alfa Romeo,52.0,4.0,SOFT,19.0,False,1,15.0,True,,92.114,False,False,21.8,29.8,52.0,1001.0,4.8,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,1.0,1.0,HARD,1.0,True,1,14.0,False,,103.503,False,False,21.4,29.6,54.0,1001.2,3.7,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,2.0,1.0,HARD,2.0,True,1,14.0,True,,95.277,False,False,21.4,29.5,55.0,1001.4,3.2,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,3.0,1.0,HARD,3.0,True,1,14.0,True,,94.53,False,False,21.5,29.4,54.0,1001.2,3.4,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,4.0,1.0,HARD,4.0,True,1,14.0,True,,94.354,False,False,21.4,29.4,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,5.0,1.0,HARD,5.0,True,1,15.0,True,,95.588,False,False,21.4,29.3,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,6.0,1.0,HARD,6.0,True,1,16.0,True,,95.631,False,False,21.5,29.4,55.0,1001.4,3.2,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,7.0,1.0,HARD,7.0,True,1,16.0,False,,94.412,True,False,21.4,29.3,54.0,1001.2,4.0,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,8.0,2.0,MEDIUM,1.0,True,1,20.0,False,,127.922,False,True,21.5,29.1,55.0,1001.4,3.5,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,9.0,2.0,MEDIUM,2.0,True,1,20.0,True,,93.669,False,False,21.3,29.1,55.0,1001.2,3.5,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,10.0,2.0,MEDIUM,3.0,True,1,19.0,True,,93.525,False,False,21.3,29.2,55.0,1001.2,3.7,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,11.0,2.0,MEDIUM,4.0,True,1,19.0,True,,93.966,False,False,21.3,29.1,55.0,1001.2,3.0,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,12.0,2.0,MEDIUM,5.0,True,1,19.0,True,,94.022,False,False,21.3,29.1,55.0,1001.2,4.5,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,13.0,2.0,MEDIUM,6.0,True,1,19.0,True,,94.3,False,False,21.4,28.8,57.0,1001.5,4.5,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,14.0,2.0,MEDIUM,7.0,True,1,19.0,True,,94.186,False,False,21.1,27.8,60.0,1001.5,4.5,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,15.0,2.0,MEDIUM,8.0,True,1,19.0,True,,93.925,False,False,20.9,27.7,61.0,1001.5,2.5,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,16.0,2.0,MEDIUM,9.0,True,1,19.0,True,,93.64,False,False,20.5,27.8,63.0,1001.5,1.8,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,17.0,2.0,MEDIUM,10.0,True,1,19.0,True,,93.616,False,False,20.1,27.9,63.0,1001.4,2.2,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,18.0,2.0,MEDIUM,11.0,True,1,19.0,True,,93.591,False,False,20.1,28.3,64.0,1001.5,2.4,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,19.0,2.0,MEDIUM,12.0,True,1,19.0,True,,93.763,False,False,20.1,28.9,64.0,1001.4,3.4,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,20.0,2.0,MEDIUM,13.0,True,1,19.0,True,,93.555,False,False,20.3,29.3,64.0,1001.2,2.7,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,21.0,2.0,MEDIUM,14.0,True,1,19.0,True,,93.35,False,False,20.2,29.6,64.0,1001.4,2.2,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,22.0,2.0,MEDIUM,15.0,True,1,19.0,True,,93.143,False,False,20.0,29.6,64.0,1001.2,1.7,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,23.0,2.0,MEDIUM,16.0,True,1,19.0,True,,93.294,False,False,20.2,29.6,63.0,1001.4,0.8,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,24.0,2.0,MEDIUM,17.0,True,1,19.0,True,,93.461,False,False,20.4,29.7,63.0,1001.4,1.3,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,25.0,2.0,MEDIUM,18.0,True,1,19.0,True,,93.351,False,False,20.5,31.4,62.0,1001.4,1.1,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,26.0,2.0,MEDIUM,19.0,True,1,19.0,True,,93.644,False,False,20.5,31.7,63.0,1001.4,2.0,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,27.0,2.0,MEDIUM,20.0,True,1,19.0,True,,93.122,False,False,20.8,32.4,62.0,1001.4,1.2,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,28.0,2.0,MEDIUM,21.0,True,1,19.0,True,,93.28,False,False,20.8,32.8,62.0,1001.4,2.2,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,29.0,2.0,MEDIUM,22.0,True,1,19.0,True,,93.107,False,False,21.0,33.3,61.0,1001.4,1.6,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,30.0,2.0,MEDIUM,23.0,True,1,19.0,True,,93.332,False,False,21.1,32.4,62.0,1001.2,3.0,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,31.0,2.0,MEDIUM,24.0,True,1,19.0,True,,93.133,False,False,21.0,31.4,62.0,1001.4,2.2,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,32.0,2.0,MEDIUM,25.0,True,126,18.0,False,,114.146,True,False,21.0,30.6,63.0,1001.2,1.3,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,33.0,3.0,SOFT,1.0,True,64,18.0,False,,146.674,False,True,21.0,30.5,63.0,1001.2,1.7,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,34.0,3.0,SOFT,2.0,True,4,18.0,False,,125.892,False,False,20.9,30.3,62.0,1001.2,1.8,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,35.0,3.0,SOFT,3.0,True,4,18.0,False,,101.883,False,False,21.0,30.1,62.0,1001.2,1.7,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,36.0,3.0,SOFT,4.0,True,4,18.0,False,,137.786,False,False,20.8,29.8,63.0,1001.2,1.5,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,37.0,3.0,SOFT,5.0,True,4,17.0,False,,143.16,False,False,20.9,29.7,63.0,1001.2,0.8,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,38.0,3.0,SOFT,6.0,True,41,17.0,False,,128.983,False,False,20.9,29.4,63.0,1001.2,1.8,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,39.0,3.0,SOFT,7.0,True,1,16.0,True,,92.527,False,False,21.0,29.3,64.0,1001.2,1.2,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,40.0,3.0,SOFT,8.0,True,1,16.0,True,,92.932,False,False,21.0,29.5,63.0,1001.0,1.1,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,41.0,3.0,SOFT,9.0,True,1,15.0,True,,92.104,False,False,21.1,29.7,62.0,1001.0,2.4,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,42.0,3.0,SOFT,10.0,True,1,15.0,True,,92.097,False,False,21.2,29.9,61.0,1001.0,1.0,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,43.0,3.0,SOFT,11.0,True,1,15.0,True,,92.325,False,False,21.4,30.7,61.0,1001.0,1.7,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,44.0,3.0,SOFT,12.0,True,1,15.0,True,,92.441,False,False,21.4,31.1,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,45.0,3.0,SOFT,13.0,True,1,14.0,True,,92.534,False,False,21.4,30.4,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,46.0,3.0,SOFT,14.0,True,1,14.0,True,,92.584,False,False,21.4,30.3,57.0,1001.0,3.0,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,47.0,3.0,SOFT,15.0,True,1,14.0,True,,92.101,False,False,21.4,30.0,59.0,1001.0,2.4,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,48.0,3.0,SOFT,16.0,True,1,14.0,True,,92.06,False,False,21.5,30.0,58.0,1001.0,2.4,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,49.0,3.0,SOFT,17.0,True,1,14.0,True,,92.08,False,False,21.5,29.6,54.0,1001.0,3.4,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,50.0,3.0,SOFT,18.0,True,1,14.0,True,,92.158,False,False,21.6,29.7,54.0,1001.0,4.0,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,51.0,3.0,SOFT,19.0,True,1,14.0,True,,92.166,False,False,21.7,30.2,54.0,1001.0,3.7,False,2023,10,British Grand Prix
+HUL,Haas F1 Team,52.0,3.0,SOFT,20.0,True,1,14.0,True,,91.776,False,False,21.8,29.8,52.0,1001.0,4.8,False,2023,10,British Grand Prix
+OCO,Alpine,1.0,1.0,SOFT,1.0,True,1,12.0,False,,102.516,False,False,21.4,29.6,54.0,1001.2,3.7,False,2023,10,British Grand Prix
+OCO,Alpine,2.0,1.0,SOFT,2.0,True,1,12.0,True,,95.23,False,False,21.4,29.5,55.0,1001.4,3.2,False,2023,10,British Grand Prix
+OCO,Alpine,3.0,1.0,SOFT,3.0,True,1,12.0,True,,94.113,False,False,21.5,29.4,54.0,1001.2,3.4,False,2023,10,British Grand Prix
+OCO,Alpine,4.0,1.0,SOFT,4.0,True,1,12.0,True,,93.941,False,False,21.4,29.4,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+OCO,Alpine,5.0,1.0,SOFT,5.0,True,1,12.0,True,,93.946,False,False,21.4,29.3,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+OCO,Alpine,6.0,1.0,SOFT,6.0,True,1,12.0,True,,94.381,False,False,21.5,29.4,55.0,1001.4,3.2,False,2023,10,British Grand Prix
+OCO,Alpine,7.0,1.0,SOFT,7.0,True,1,12.0,True,,94.346,False,False,21.4,29.3,54.0,1001.2,4.0,False,2023,10,British Grand Prix
+OCO,Alpine,8.0,1.0,SOFT,8.0,True,1,12.0,True,,94.032,False,False,21.5,29.1,55.0,1001.4,3.5,False,2023,10,British Grand Prix
+OCO,Alpine,9.0,1.0,SOFT,9.0,True,1,12.0,False,,93.846,True,False,21.4,29.1,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+NOR,McLaren,1.0,1.0,MEDIUM,1.0,True,1,1.0,False,,96.551,False,False,21.4,29.6,54.0,1001.2,3.7,False,2023,10,British Grand Prix
+NOR,McLaren,2.0,1.0,MEDIUM,2.0,True,1,1.0,True,,93.046,False,False,21.4,29.5,55.0,1001.4,3.2,False,2023,10,British Grand Prix
+NOR,McLaren,3.0,1.0,MEDIUM,3.0,True,1,1.0,True,,93.18,False,False,21.5,29.4,54.0,1001.2,3.4,False,2023,10,British Grand Prix
+NOR,McLaren,4.0,1.0,MEDIUM,4.0,True,1,1.0,True,,92.772,False,False,21.4,29.4,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+NOR,McLaren,5.0,1.0,MEDIUM,5.0,True,1,2.0,True,,93.914,False,False,21.4,29.3,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+NOR,McLaren,6.0,1.0,MEDIUM,6.0,True,1,2.0,True,,93.112,False,False,21.5,29.4,55.0,1001.4,3.2,False,2023,10,British Grand Prix
+NOR,McLaren,7.0,1.0,MEDIUM,7.0,True,1,2.0,True,,93.19,False,False,21.4,29.3,54.0,1001.2,4.0,False,2023,10,British Grand Prix
+NOR,McLaren,8.0,1.0,MEDIUM,8.0,True,1,2.0,True,,93.101,False,False,21.4,29.2,55.0,1001.2,4.0,False,2023,10,British Grand Prix
+NOR,McLaren,9.0,1.0,MEDIUM,9.0,True,1,2.0,True,,92.612,False,False,21.4,29.1,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+NOR,McLaren,10.0,1.0,MEDIUM,10.0,True,1,2.0,True,,92.977,False,False,21.3,29.1,55.0,1001.2,3.5,False,2023,10,British Grand Prix
+NOR,McLaren,11.0,1.0,MEDIUM,11.0,True,1,2.0,True,,92.978,False,False,21.4,29.2,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+NOR,McLaren,12.0,1.0,MEDIUM,12.0,True,1,2.0,True,,93.116,False,False,21.3,29.1,55.0,1001.2,4.5,False,2023,10,British Grand Prix
+NOR,McLaren,13.0,1.0,MEDIUM,13.0,True,1,2.0,True,,92.986,False,False,21.4,28.9,56.0,1001.2,4.3,False,2023,10,British Grand Prix
+NOR,McLaren,14.0,1.0,MEDIUM,14.0,True,1,2.0,True,,93.67,False,False,21.4,28.7,58.0,1001.5,3.7,False,2023,10,British Grand Prix
+NOR,McLaren,15.0,1.0,MEDIUM,15.0,True,1,2.0,True,,93.221,False,False,21.1,27.8,60.0,1001.5,4.5,False,2023,10,British Grand Prix
+NOR,McLaren,16.0,1.0,MEDIUM,16.0,True,1,2.0,True,,92.903,False,False,20.7,27.7,63.0,1001.5,1.8,False,2023,10,British Grand Prix
+NOR,McLaren,17.0,1.0,MEDIUM,17.0,True,1,2.0,True,,92.985,False,False,20.5,27.8,63.0,1001.5,1.8,False,2023,10,British Grand Prix
+NOR,McLaren,18.0,1.0,MEDIUM,18.0,True,1,2.0,True,,92.731,False,False,20.1,28.3,64.0,1001.2,2.0,False,2023,10,British Grand Prix
+NOR,McLaren,19.0,1.0,MEDIUM,19.0,True,1,2.0,True,,92.5,False,False,20.1,28.3,64.0,1001.5,2.4,False,2023,10,British Grand Prix
+NOR,McLaren,20.0,1.0,MEDIUM,20.0,True,1,2.0,True,,92.77,False,False,20.2,29.1,64.0,1001.4,3.2,False,2023,10,British Grand Prix
+NOR,McLaren,21.0,1.0,MEDIUM,21.0,True,1,2.0,True,,92.604,False,False,20.2,29.4,64.0,1001.4,2.0,False,2023,10,British Grand Prix
+NOR,McLaren,22.0,1.0,MEDIUM,22.0,True,1,2.0,True,,92.637,False,False,20.2,29.6,64.0,1001.4,2.2,False,2023,10,British Grand Prix
+NOR,McLaren,23.0,1.0,MEDIUM,23.0,True,1,2.0,True,,92.619,False,False,20.2,29.6,64.0,1001.4,2.5,False,2023,10,British Grand Prix
+NOR,McLaren,24.0,1.0,MEDIUM,24.0,True,1,2.0,True,,92.721,False,False,20.2,29.6,63.0,1001.4,0.8,False,2023,10,British Grand Prix
+NOR,McLaren,25.0,1.0,MEDIUM,25.0,True,1,2.0,True,,92.949,False,False,20.4,30.9,62.0,1001.4,1.7,False,2023,10,British Grand Prix
+NOR,McLaren,26.0,1.0,MEDIUM,26.0,True,1,2.0,True,,92.758,False,False,20.5,31.4,62.0,1001.4,1.1,False,2023,10,British Grand Prix
+NOR,McLaren,27.0,1.0,MEDIUM,27.0,True,1,2.0,True,,92.734,False,False,20.6,32.4,61.0,1001.4,2.4,False,2023,10,British Grand Prix
+NOR,McLaren,28.0,1.0,MEDIUM,28.0,True,1,2.0,True,,92.714,False,False,20.8,32.4,62.0,1001.4,1.2,False,2023,10,British Grand Prix
+NOR,McLaren,29.0,1.0,MEDIUM,29.0,True,1,2.0,True,,92.806,False,False,20.9,33.3,61.0,1001.4,2.5,False,2023,10,British Grand Prix
+NOR,McLaren,30.0,1.0,MEDIUM,30.0,True,1,2.0,True,,92.609,False,False,21.0,33.3,61.0,1001.4,1.6,False,2023,10,British Grand Prix
+NOR,McLaren,31.0,1.0,MEDIUM,31.0,True,1,2.0,True,,92.808,False,False,21.1,32.4,62.0,1001.2,3.0,False,2023,10,British Grand Prix
+NOR,McLaren,32.0,1.0,MEDIUM,32.0,True,1,2.0,True,,92.571,False,False,21.0,31.4,62.0,1001.2,2.5,False,2023,10,British Grand Prix
+NOR,McLaren,33.0,1.0,MEDIUM,33.0,True,1264,2.0,False,,122.83,True,False,21.0,30.6,63.0,1001.2,1.3,False,2023,10,British Grand Prix
+NOR,McLaren,34.0,2.0,HARD,1.0,True,4,2.0,False,,165.401,False,True,21.0,30.5,63.0,1001.2,1.7,False,2023,10,British Grand Prix
+NOR,McLaren,35.0,2.0,HARD,2.0,True,4,2.0,False,,147.853,False,False,20.9,30.1,63.0,1001.2,1.1,False,2023,10,British Grand Prix
+NOR,McLaren,36.0,2.0,HARD,3.0,True,4,2.0,False,,146.496,False,False,21.0,30.1,63.0,1001.2,1.3,False,2023,10,British Grand Prix
+NOR,McLaren,37.0,2.0,HARD,4.0,True,4,2.0,False,,144.316,False,False,20.9,29.7,63.0,1001.2,0.8,False,2023,10,British Grand Prix
+NOR,McLaren,38.0,2.0,HARD,5.0,True,41,2.0,False,,141.488,False,False,20.9,29.4,63.0,1001.2,1.8,False,2023,10,British Grand Prix
+NOR,McLaren,39.0,2.0,HARD,6.0,True,1,2.0,True,,91.243,False,False,21.0,29.3,64.0,1001.2,1.2,False,2023,10,British Grand Prix
+NOR,McLaren,40.0,2.0,HARD,7.0,True,1,2.0,True,,90.997,False,False,21.0,29.5,63.0,1001.0,1.1,False,2023,10,British Grand Prix
+NOR,McLaren,41.0,2.0,HARD,8.0,True,1,2.0,True,,90.76,False,False,21.1,29.7,62.0,1001.0,2.4,False,2023,10,British Grand Prix
+NOR,McLaren,42.0,2.0,HARD,9.0,True,1,2.0,True,,90.922,False,False,21.2,29.9,61.0,1001.0,1.0,False,2023,10,British Grand Prix
+NOR,McLaren,43.0,2.0,HARD,10.0,True,1,2.0,True,,90.543,False,False,21.4,30.7,61.0,1001.0,1.7,False,2023,10,British Grand Prix
+NOR,McLaren,44.0,2.0,HARD,11.0,True,1,2.0,True,,90.786,False,False,21.4,31.1,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+NOR,McLaren,45.0,2.0,HARD,12.0,True,1,2.0,True,,91.301,False,False,21.4,30.4,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+NOR,McLaren,46.0,2.0,HARD,13.0,True,1,2.0,True,,91.094,False,False,21.4,30.3,57.0,1001.0,3.0,False,2023,10,British Grand Prix
+NOR,McLaren,47.0,2.0,HARD,14.0,True,1,2.0,True,,91.593,False,False,21.4,30.0,59.0,1001.0,2.4,False,2023,10,British Grand Prix
+NOR,McLaren,48.0,2.0,HARD,15.0,True,1,2.0,True,,91.36,False,False,21.5,30.0,58.0,1001.0,2.4,False,2023,10,British Grand Prix
+NOR,McLaren,49.0,2.0,HARD,16.0,True,1,2.0,True,,91.02,False,False,21.5,29.6,54.0,1001.0,3.4,False,2023,10,British Grand Prix
+NOR,McLaren,50.0,2.0,HARD,17.0,True,1,2.0,True,,91.56,False,False,21.6,29.6,54.0,1000.9,4.3,False,2023,10,British Grand Prix
+NOR,McLaren,51.0,2.0,HARD,18.0,True,1,2.0,True,,91.077,False,False,21.7,30.2,54.0,1001.0,3.7,False,2023,10,British Grand Prix
+NOR,McLaren,52.0,2.0,HARD,19.0,True,1,2.0,True,,91.251,False,False,21.8,30.2,53.0,1001.0,3.5,False,2023,10,British Grand Prix
+HAM,Mercedes,1.0,1.0,MEDIUM,1.0,True,1,8.0,False,,100.664,False,False,21.4,29.6,54.0,1001.2,3.7,False,2023,10,British Grand Prix
+HAM,Mercedes,2.0,1.0,MEDIUM,2.0,True,1,8.0,True,,94.361,False,False,21.4,29.5,55.0,1001.4,3.2,False,2023,10,British Grand Prix
+HAM,Mercedes,3.0,1.0,MEDIUM,3.0,True,1,8.0,True,,93.662,False,False,21.5,29.4,54.0,1001.2,3.4,False,2023,10,British Grand Prix
+HAM,Mercedes,4.0,1.0,MEDIUM,4.0,True,1,8.0,True,,93.086,False,False,21.4,29.4,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+HAM,Mercedes,5.0,1.0,MEDIUM,5.0,True,1,8.0,True,,93.718,False,False,21.4,29.3,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+HAM,Mercedes,6.0,1.0,MEDIUM,6.0,True,1,8.0,True,,94.556,False,False,21.5,29.4,55.0,1001.4,3.2,False,2023,10,British Grand Prix
+HAM,Mercedes,7.0,1.0,MEDIUM,7.0,True,1,7.0,True,,93.328,False,False,21.4,29.3,54.0,1001.2,4.0,False,2023,10,British Grand Prix
+HAM,Mercedes,8.0,1.0,MEDIUM,8.0,True,1,7.0,True,,93.483,False,False,21.4,29.2,55.0,1001.2,4.0,False,2023,10,British Grand Prix
+HAM,Mercedes,9.0,1.0,MEDIUM,9.0,True,1,7.0,True,,93.331,False,False,21.4,29.1,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+HAM,Mercedes,10.0,1.0,MEDIUM,10.0,True,1,7.0,True,,93.624,False,False,21.3,29.2,55.0,1001.2,3.7,False,2023,10,British Grand Prix
+HAM,Mercedes,11.0,1.0,MEDIUM,11.0,True,1,7.0,True,,93.519,False,False,21.4,29.2,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+HAM,Mercedes,12.0,1.0,MEDIUM,12.0,True,1,7.0,True,,93.908,False,False,21.3,29.1,55.0,1001.2,4.5,False,2023,10,British Grand Prix
+HAM,Mercedes,13.0,1.0,MEDIUM,13.0,True,1,7.0,True,,93.28,False,False,21.4,28.9,56.0,1001.2,4.3,False,2023,10,British Grand Prix
+HAM,Mercedes,14.0,1.0,MEDIUM,14.0,True,1,7.0,True,,93.324,False,False,21.4,28.7,58.0,1001.5,3.7,False,2023,10,British Grand Prix
+HAM,Mercedes,15.0,1.0,MEDIUM,15.0,True,1,7.0,True,,93.156,False,False,21.1,27.8,60.0,1001.5,4.5,False,2023,10,British Grand Prix
+HAM,Mercedes,16.0,1.0,MEDIUM,16.0,True,1,7.0,True,,92.931,False,False,20.7,27.7,63.0,1001.5,1.8,False,2023,10,British Grand Prix
+HAM,Mercedes,17.0,1.0,MEDIUM,17.0,True,1,7.0,True,,93.12,False,False,20.1,27.9,63.0,1001.4,2.2,False,2023,10,British Grand Prix
+HAM,Mercedes,18.0,1.0,MEDIUM,18.0,True,1,7.0,True,,93.313,False,False,20.1,28.3,64.0,1001.2,2.0,False,2023,10,British Grand Prix
+HAM,Mercedes,19.0,1.0,MEDIUM,19.0,True,1,6.0,True,,93.201,False,False,20.1,28.9,64.0,1001.4,3.4,False,2023,10,British Grand Prix
+HAM,Mercedes,20.0,1.0,MEDIUM,20.0,True,1,6.0,True,,92.956,False,False,20.2,29.1,64.0,1001.4,3.2,False,2023,10,British Grand Prix
+HAM,Mercedes,21.0,1.0,MEDIUM,21.0,True,1,6.0,True,,92.779,False,False,20.2,29.4,64.0,1001.4,2.0,False,2023,10,British Grand Prix
+HAM,Mercedes,22.0,1.0,MEDIUM,22.0,True,1,6.0,True,,92.821,False,False,20.2,29.6,64.0,1001.4,2.2,False,2023,10,British Grand Prix
+HAM,Mercedes,23.0,1.0,MEDIUM,23.0,True,1,6.0,True,,92.974,False,False,20.2,29.6,64.0,1001.4,2.5,False,2023,10,British Grand Prix
+HAM,Mercedes,24.0,1.0,MEDIUM,24.0,True,1,6.0,True,,92.703,False,False,20.2,29.6,63.0,1001.4,0.8,False,2023,10,British Grand Prix
+HAM,Mercedes,25.0,1.0,MEDIUM,25.0,True,1,6.0,True,,93.087,False,False,20.4,30.9,62.0,1001.4,1.7,False,2023,10,British Grand Prix
+HAM,Mercedes,26.0,1.0,MEDIUM,26.0,True,1,6.0,True,,92.769,False,False,20.5,31.4,62.0,1001.4,1.1,False,2023,10,British Grand Prix
+HAM,Mercedes,27.0,1.0,MEDIUM,27.0,True,1,5.0,True,,92.714,False,False,20.6,32.4,61.0,1001.4,2.4,False,2023,10,British Grand Prix
+HAM,Mercedes,28.0,1.0,MEDIUM,28.0,True,1,5.0,True,,92.32,False,False,20.8,32.8,62.0,1001.4,2.2,False,2023,10,British Grand Prix
+HAM,Mercedes,29.0,1.0,MEDIUM,29.0,True,1,4.0,True,,92.155,False,False,20.9,33.3,61.0,1001.4,2.5,False,2023,10,British Grand Prix
+HAM,Mercedes,30.0,1.0,MEDIUM,30.0,True,1,3.0,True,,92.246,False,False,21.0,32.7,61.0,1001.4,1.8,False,2023,10,British Grand Prix
+HAM,Mercedes,31.0,1.0,MEDIUM,31.0,True,1,3.0,True,,92.744,False,False,21.1,32.4,62.0,1001.2,3.0,False,2023,10,British Grand Prix
+HAM,Mercedes,32.0,1.0,MEDIUM,32.0,True,126,3.0,False,,95.161,False,False,21.0,31.4,62.0,1001.2,2.5,False,2023,10,British Grand Prix
+HAM,Mercedes,33.0,1.0,MEDIUM,33.0,True,64,3.0,False,,123.496,True,False,21.0,30.6,63.0,1001.2,1.3,False,2023,10,British Grand Prix
+HAM,Mercedes,34.0,2.0,SOFT,4.0,False,4,3.0,False,,151.747,False,True,21.0,30.5,63.0,1001.2,1.7,False,2023,10,British Grand Prix
+HAM,Mercedes,35.0,2.0,SOFT,5.0,False,4,3.0,False,,147.418,False,False,20.9,30.1,63.0,1001.2,1.1,False,2023,10,British Grand Prix
+HAM,Mercedes,36.0,2.0,SOFT,6.0,False,4,3.0,False,,146.619,False,False,21.0,30.1,63.0,1001.2,1.3,False,2023,10,British Grand Prix
+HAM,Mercedes,37.0,2.0,SOFT,7.0,False,4,3.0,False,,145.19,False,False,20.9,29.7,63.0,1001.2,0.8,False,2023,10,British Grand Prix
+HAM,Mercedes,38.0,2.0,SOFT,8.0,False,41,3.0,False,,140.046,False,False,20.9,29.4,63.0,1001.2,1.8,False,2023,10,British Grand Prix
+HAM,Mercedes,39.0,2.0,SOFT,9.0,False,1,3.0,True,,91.427,False,False,21.0,29.3,64.0,1001.2,1.2,False,2023,10,British Grand Prix
+HAM,Mercedes,40.0,2.0,SOFT,10.0,False,1,3.0,True,,91.279,False,False,21.0,29.5,63.0,1001.0,1.1,False,2023,10,British Grand Prix
+HAM,Mercedes,41.0,2.0,SOFT,11.0,False,1,3.0,True,,90.673,False,False,21.1,29.7,62.0,1001.0,2.4,False,2023,10,British Grand Prix
+HAM,Mercedes,42.0,2.0,SOFT,12.0,False,1,3.0,True,,91.042,False,False,21.2,29.9,61.0,1001.0,1.0,False,2023,10,British Grand Prix
+HAM,Mercedes,43.0,2.0,SOFT,13.0,False,1,3.0,True,,90.545,False,False,21.4,30.7,61.0,1001.0,1.7,False,2023,10,British Grand Prix
+HAM,Mercedes,44.0,2.0,SOFT,14.0,False,1,3.0,True,,91.589,False,False,21.4,31.1,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+HAM,Mercedes,45.0,2.0,SOFT,15.0,False,1,3.0,True,,91.359,False,False,21.4,30.4,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+HAM,Mercedes,46.0,2.0,SOFT,16.0,False,1,3.0,True,,91.559,False,False,21.4,30.3,57.0,1001.0,3.0,False,2023,10,British Grand Prix
+HAM,Mercedes,47.0,2.0,SOFT,17.0,False,1,3.0,True,,91.248,False,False,21.4,30.0,59.0,1001.0,2.4,False,2023,10,British Grand Prix
+HAM,Mercedes,48.0,2.0,SOFT,18.0,False,1,3.0,True,,91.152,False,False,21.5,30.0,58.0,1001.0,2.4,False,2023,10,British Grand Prix
+HAM,Mercedes,49.0,2.0,SOFT,19.0,False,1,3.0,True,,91.286,False,False,21.5,29.6,54.0,1001.0,3.4,False,2023,10,British Grand Prix
+HAM,Mercedes,50.0,2.0,SOFT,20.0,False,1,3.0,True,,91.526,False,False,21.6,29.6,54.0,1000.9,4.3,False,2023,10,British Grand Prix
+HAM,Mercedes,51.0,2.0,SOFT,21.0,False,1,3.0,True,,91.703,False,False,21.7,30.2,54.0,1001.0,3.7,False,2023,10,British Grand Prix
+HAM,Mercedes,52.0,2.0,SOFT,22.0,False,1,3.0,True,,91.823,False,False,21.8,30.2,53.0,1001.0,3.5,False,2023,10,British Grand Prix
+SAI,Ferrari,1.0,1.0,MEDIUM,1.0,True,1,6.0,False,,99.284,False,False,21.4,29.6,54.0,1001.2,3.7,False,2023,10,British Grand Prix
+SAI,Ferrari,2.0,1.0,MEDIUM,2.0,True,1,6.0,True,,94.177,False,False,21.4,29.5,55.0,1001.4,3.2,False,2023,10,British Grand Prix
+SAI,Ferrari,3.0,1.0,MEDIUM,3.0,True,1,6.0,True,,93.456,False,False,21.5,29.4,54.0,1001.2,3.4,False,2023,10,British Grand Prix
+SAI,Ferrari,4.0,1.0,MEDIUM,4.0,True,1,6.0,True,,92.975,False,False,21.4,29.4,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+SAI,Ferrari,5.0,1.0,MEDIUM,5.0,True,1,6.0,True,,93.666,False,False,21.4,29.3,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+SAI,Ferrari,6.0,1.0,MEDIUM,6.0,True,1,6.0,True,,94.215,False,False,21.5,29.4,55.0,1001.4,3.2,False,2023,10,British Grand Prix
+SAI,Ferrari,7.0,1.0,MEDIUM,7.0,True,1,6.0,True,,93.427,False,False,21.4,29.3,54.0,1001.2,4.0,False,2023,10,British Grand Prix
+SAI,Ferrari,8.0,1.0,MEDIUM,8.0,True,1,6.0,True,,93.442,False,False,21.4,29.2,55.0,1001.2,4.0,False,2023,10,British Grand Prix
+SAI,Ferrari,9.0,1.0,MEDIUM,9.0,True,1,6.0,True,,93.417,False,False,21.4,29.1,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+SAI,Ferrari,10.0,1.0,MEDIUM,10.0,True,1,6.0,True,,93.405,False,False,21.3,29.2,55.0,1001.2,3.7,False,2023,10,British Grand Prix
+SAI,Ferrari,11.0,1.0,MEDIUM,11.0,True,1,6.0,True,,93.279,False,False,21.4,29.2,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+SAI,Ferrari,12.0,1.0,MEDIUM,12.0,True,1,6.0,True,,93.323,False,False,21.3,29.1,55.0,1001.2,4.5,False,2023,10,British Grand Prix
+SAI,Ferrari,13.0,1.0,MEDIUM,13.0,True,1,6.0,True,,93.105,False,False,21.4,28.9,56.0,1001.2,4.3,False,2023,10,British Grand Prix
+SAI,Ferrari,14.0,1.0,MEDIUM,14.0,True,1,6.0,True,,93.941,False,False,21.4,28.7,58.0,1001.5,3.7,False,2023,10,British Grand Prix
+SAI,Ferrari,15.0,1.0,MEDIUM,15.0,True,1,6.0,True,,93.623,False,False,21.1,27.8,60.0,1001.5,4.5,False,2023,10,British Grand Prix
+SAI,Ferrari,16.0,1.0,MEDIUM,16.0,True,1,6.0,True,,93.498,False,False,20.7,27.7,63.0,1001.5,1.8,False,2023,10,British Grand Prix
+SAI,Ferrari,17.0,1.0,MEDIUM,17.0,True,1,6.0,True,,93.076,False,False,20.5,27.8,63.0,1001.5,1.8,False,2023,10,British Grand Prix
+SAI,Ferrari,18.0,1.0,MEDIUM,18.0,True,1,6.0,True,,93.302,False,False,20.1,28.3,64.0,1001.2,2.0,False,2023,10,British Grand Prix
+SAI,Ferrari,19.0,1.0,MEDIUM,19.0,True,1,5.0,True,,93.242,False,False,20.1,28.9,64.0,1001.4,3.4,False,2023,10,British Grand Prix
+SAI,Ferrari,20.0,1.0,MEDIUM,20.0,True,1,5.0,True,,93.007,False,False,20.2,29.1,64.0,1001.4,3.2,False,2023,10,British Grand Prix
+SAI,Ferrari,21.0,1.0,MEDIUM,21.0,True,1,5.0,True,,93.261,False,False,20.2,29.4,64.0,1001.4,2.0,False,2023,10,British Grand Prix
+SAI,Ferrari,22.0,1.0,MEDIUM,22.0,True,1,5.0,True,,92.871,False,False,20.2,29.6,64.0,1001.4,2.2,False,2023,10,British Grand Prix
+SAI,Ferrari,23.0,1.0,MEDIUM,23.0,True,1,5.0,True,,92.755,False,False,20.2,29.6,64.0,1001.4,2.5,False,2023,10,British Grand Prix
+SAI,Ferrari,24.0,1.0,MEDIUM,24.0,True,1,5.0,True,,92.77,False,False,20.2,29.6,63.0,1001.4,0.8,False,2023,10,British Grand Prix
+SAI,Ferrari,25.0,1.0,MEDIUM,25.0,True,1,5.0,True,,93.133,False,False,20.4,30.9,62.0,1001.4,1.7,False,2023,10,British Grand Prix
+SAI,Ferrari,26.0,1.0,MEDIUM,26.0,True,1,5.0,False,,93.181,True,False,20.5,31.4,62.0,1001.4,1.1,False,2023,10,British Grand Prix
+SAI,Ferrari,27.0,2.0,HARD,1.0,True,1,12.0,False,,112.728,False,True,20.6,32.4,61.0,1001.4,2.4,False,2023,10,British Grand Prix
+SAI,Ferrari,28.0,2.0,HARD,2.0,True,1,12.0,True,,92.22,False,False,20.8,32.8,62.0,1001.4,2.2,False,2023,10,British Grand Prix
+SAI,Ferrari,29.0,2.0,HARD,3.0,True,1,11.0,True,,91.945,False,False,20.9,33.3,61.0,1001.4,2.5,False,2023,10,British Grand Prix
+SAI,Ferrari,30.0,2.0,HARD,4.0,True,1,10.0,True,,92.129,False,False,21.0,32.7,61.0,1001.4,1.8,False,2023,10,British Grand Prix
+SAI,Ferrari,31.0,2.0,HARD,5.0,True,1,10.0,True,,92.494,False,False,21.1,32.4,62.0,1001.2,3.0,False,2023,10,British Grand Prix
+SAI,Ferrari,32.0,2.0,HARD,6.0,True,126,9.0,False,,102.583,False,False,21.0,31.4,62.0,1001.2,2.5,False,2023,10,British Grand Prix
+SAI,Ferrari,33.0,2.0,HARD,7.0,True,64,7.0,False,,129.65,False,False,21.0,30.6,63.0,1001.2,1.2,False,2023,10,British Grand Prix
+SAI,Ferrari,34.0,2.0,HARD,8.0,True,4,7.0,False,,130.323,False,False,20.9,30.5,63.0,1001.2,1.3,False,2023,10,British Grand Prix
+SAI,Ferrari,35.0,2.0,HARD,9.0,True,4,7.0,False,,143.064,False,False,20.9,30.1,63.0,1001.2,1.1,False,2023,10,British Grand Prix
+SAI,Ferrari,36.0,2.0,HARD,10.0,True,4,7.0,False,,145.182,False,False,21.0,30.1,63.0,1001.2,1.3,False,2023,10,British Grand Prix
+SAI,Ferrari,37.0,2.0,HARD,11.0,True,4,7.0,False,,145.086,False,False,20.9,29.7,63.0,1001.2,0.8,False,2023,10,British Grand Prix
+SAI,Ferrari,38.0,2.0,HARD,12.0,True,41,7.0,False,,137.408,False,False,20.9,29.4,63.0,1001.2,1.8,False,2023,10,British Grand Prix
+SAI,Ferrari,39.0,2.0,HARD,13.0,True,1,7.0,True,,92.459,False,False,21.0,29.3,64.0,1001.2,1.2,False,2023,10,British Grand Prix
+SAI,Ferrari,40.0,2.0,HARD,14.0,True,1,7.0,True,,91.783,False,False,21.0,29.5,63.0,1001.0,1.1,False,2023,10,British Grand Prix
+SAI,Ferrari,41.0,2.0,HARD,15.0,True,1,7.0,True,,91.427,False,False,21.1,29.7,62.0,1001.0,2.4,False,2023,10,British Grand Prix
+SAI,Ferrari,42.0,2.0,HARD,16.0,True,1,7.0,True,,91.643,False,False,21.2,29.9,61.0,1001.0,1.0,False,2023,10,British Grand Prix
+SAI,Ferrari,43.0,2.0,HARD,17.0,True,1,8.0,True,,92.89,False,False,21.4,30.7,61.0,1001.0,1.7,False,2023,10,British Grand Prix
+SAI,Ferrari,44.0,2.0,HARD,18.0,True,1,10.0,True,,94.622,False,False,21.4,31.1,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+SAI,Ferrari,45.0,2.0,HARD,19.0,True,1,10.0,True,,92.606,False,False,21.4,30.4,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+SAI,Ferrari,46.0,2.0,HARD,20.0,True,1,10.0,True,,91.906,False,False,21.4,30.3,57.0,1001.0,3.0,False,2023,10,British Grand Prix
+SAI,Ferrari,47.0,2.0,HARD,21.0,True,1,10.0,True,,91.592,False,False,21.4,30.0,59.0,1001.0,2.4,False,2023,10,British Grand Prix
+SAI,Ferrari,48.0,2.0,HARD,22.0,True,1,10.0,True,,91.438,False,False,21.5,30.0,58.0,1001.0,2.4,False,2023,10,British Grand Prix
+SAI,Ferrari,49.0,2.0,HARD,23.0,True,1,10.0,True,,91.723,False,False,21.5,29.6,54.0,1001.0,3.4,False,2023,10,British Grand Prix
+SAI,Ferrari,50.0,2.0,HARD,24.0,True,1,10.0,True,,91.408,False,False,21.6,29.6,54.0,1000.9,4.3,False,2023,10,British Grand Prix
+SAI,Ferrari,51.0,2.0,HARD,25.0,True,1,10.0,True,,91.366,False,False,21.7,30.2,54.0,1001.0,3.7,False,2023,10,British Grand Prix
+SAI,Ferrari,52.0,2.0,HARD,26.0,True,1,10.0,True,,91.88,False,False,21.8,29.8,52.0,1001.0,4.8,False,2023,10,British Grand Prix
+RUS,Mercedes,1.0,1.0,SOFT,4.0,False,1,5.0,False,,98.651,False,False,21.4,29.6,54.0,1001.2,3.7,False,2023,10,British Grand Prix
+RUS,Mercedes,2.0,1.0,SOFT,5.0,False,1,5.0,True,,94.115,False,False,21.4,29.5,55.0,1001.4,3.2,False,2023,10,British Grand Prix
+RUS,Mercedes,3.0,1.0,SOFT,6.0,False,1,5.0,True,,93.096,False,False,21.5,29.4,54.0,1001.2,3.4,False,2023,10,British Grand Prix
+RUS,Mercedes,4.0,1.0,SOFT,7.0,False,1,5.0,True,,93.084,False,False,21.4,29.4,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+RUS,Mercedes,5.0,1.0,SOFT,8.0,False,1,5.0,True,,94.211,False,False,21.4,29.3,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+RUS,Mercedes,6.0,1.0,SOFT,9.0,False,1,5.0,True,,93.839,False,False,21.5,29.4,55.0,1001.4,3.2,False,2023,10,British Grand Prix
+RUS,Mercedes,7.0,1.0,SOFT,10.0,False,1,5.0,True,,93.432,False,False,21.4,29.3,54.0,1001.2,4.0,False,2023,10,British Grand Prix
+RUS,Mercedes,8.0,1.0,SOFT,11.0,False,1,5.0,True,,93.136,False,False,21.4,29.2,55.0,1001.2,4.0,False,2023,10,British Grand Prix
+RUS,Mercedes,9.0,1.0,SOFT,12.0,False,1,5.0,True,,93.154,False,False,21.4,29.1,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+RUS,Mercedes,10.0,1.0,SOFT,13.0,False,1,5.0,True,,93.424,False,False,21.3,29.2,55.0,1001.2,3.7,False,2023,10,British Grand Prix
+RUS,Mercedes,11.0,1.0,SOFT,14.0,False,1,5.0,True,,93.089,False,False,21.4,29.2,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+RUS,Mercedes,12.0,1.0,SOFT,15.0,False,1,5.0,True,,93.354,False,False,21.3,29.1,55.0,1001.2,4.5,False,2023,10,British Grand Prix
+RUS,Mercedes,13.0,1.0,SOFT,16.0,False,1,5.0,True,,93.159,False,False,21.4,28.9,56.0,1001.2,4.3,False,2023,10,British Grand Prix
+RUS,Mercedes,14.0,1.0,SOFT,17.0,False,1,5.0,True,,93.729,False,False,21.4,28.7,58.0,1001.5,3.7,False,2023,10,British Grand Prix
+RUS,Mercedes,15.0,1.0,SOFT,18.0,False,1,5.0,True,,93.27,False,False,21.1,27.8,60.0,1001.5,4.5,False,2023,10,British Grand Prix
+RUS,Mercedes,16.0,1.0,SOFT,19.0,False,1,5.0,True,,93.309,False,False,20.7,27.7,63.0,1001.5,1.8,False,2023,10,British Grand Prix
+RUS,Mercedes,17.0,1.0,SOFT,20.0,False,1,5.0,True,,93.174,False,False,20.5,27.8,63.0,1001.5,1.8,False,2023,10,British Grand Prix
+RUS,Mercedes,18.0,1.0,SOFT,21.0,False,1,5.0,True,,93.072,False,False,20.1,28.3,64.0,1001.2,2.0,False,2023,10,British Grand Prix
+RUS,Mercedes,19.0,1.0,SOFT,22.0,False,1,4.0,True,,92.807,False,False,20.1,28.9,64.0,1001.4,3.4,False,2023,10,British Grand Prix
+RUS,Mercedes,20.0,1.0,SOFT,23.0,False,1,4.0,True,,92.803,False,False,20.2,29.1,64.0,1001.4,3.2,False,2023,10,British Grand Prix
+RUS,Mercedes,21.0,1.0,SOFT,24.0,False,1,4.0,True,,92.85,False,False,20.2,29.4,64.0,1001.4,2.0,False,2023,10,British Grand Prix
+RUS,Mercedes,22.0,1.0,SOFT,25.0,False,1,4.0,True,,92.568,False,False,20.2,29.6,64.0,1001.4,2.2,False,2023,10,British Grand Prix
+RUS,Mercedes,23.0,1.0,SOFT,26.0,False,1,4.0,True,,92.683,False,False,20.2,29.6,64.0,1001.4,2.5,False,2023,10,British Grand Prix
+RUS,Mercedes,24.0,1.0,SOFT,27.0,False,1,4.0,True,,92.852,False,False,20.2,29.6,63.0,1001.4,0.8,False,2023,10,British Grand Prix
+RUS,Mercedes,25.0,1.0,SOFT,28.0,False,1,4.0,True,,92.863,False,False,20.4,30.9,62.0,1001.4,1.7,False,2023,10,British Grand Prix
+RUS,Mercedes,26.0,1.0,SOFT,29.0,False,1,4.0,True,,92.958,False,False,20.5,31.4,62.0,1001.4,1.1,False,2023,10,British Grand Prix
+RUS,Mercedes,27.0,1.0,SOFT,30.0,False,1,4.0,True,,93.062,False,False,20.6,32.4,61.0,1001.4,2.4,False,2023,10,British Grand Prix
+RUS,Mercedes,28.0,1.0,SOFT,31.0,False,1,4.0,False,,92.504,True,False,20.8,32.4,62.0,1001.4,1.2,False,2023,10,British Grand Prix
+RUS,Mercedes,29.0,2.0,MEDIUM,1.0,True,1,9.0,False,,113.262,False,True,20.9,33.3,61.0,1001.4,2.5,False,2023,10,British Grand Prix
+RUS,Mercedes,30.0,2.0,MEDIUM,2.0,True,1,9.0,True,,91.51,False,False,21.0,32.7,61.0,1001.4,1.8,False,2023,10,British Grand Prix
+RUS,Mercedes,31.0,2.0,MEDIUM,3.0,True,1,8.0,True,,91.8,False,False,21.1,32.4,62.0,1001.2,3.0,False,2023,10,British Grand Prix
+RUS,Mercedes,32.0,2.0,MEDIUM,4.0,True,126,8.0,False,,100.097,False,False,21.0,31.4,62.0,1001.2,2.5,False,2023,10,British Grand Prix
+RUS,Mercedes,33.0,2.0,MEDIUM,5.0,True,64,6.0,False,,128.178,False,False,21.0,30.6,63.0,1001.2,1.2,False,2023,10,British Grand Prix
+RUS,Mercedes,34.0,2.0,MEDIUM,6.0,True,4,5.0,False,,131.011,False,False,20.9,30.5,63.0,1001.2,1.3,False,2023,10,British Grand Prix
+RUS,Mercedes,35.0,2.0,MEDIUM,7.0,True,4,5.0,False,,146.512,False,False,20.9,30.1,63.0,1001.2,1.1,False,2023,10,British Grand Prix
+RUS,Mercedes,36.0,2.0,MEDIUM,8.0,True,4,5.0,False,,146.366,False,False,21.0,30.1,63.0,1001.2,1.3,False,2023,10,British Grand Prix
+RUS,Mercedes,37.0,2.0,MEDIUM,9.0,True,4,5.0,False,,144.727,False,False,20.9,29.7,63.0,1001.2,0.8,False,2023,10,British Grand Prix
+RUS,Mercedes,38.0,2.0,MEDIUM,10.0,True,41,5.0,False,,138.924,False,False,20.9,29.4,63.0,1001.2,1.8,False,2023,10,British Grand Prix
+RUS,Mercedes,39.0,2.0,MEDIUM,11.0,True,1,5.0,True,,91.848,False,False,21.0,29.3,64.0,1001.2,1.2,False,2023,10,British Grand Prix
+RUS,Mercedes,40.0,2.0,MEDIUM,12.0,True,1,5.0,True,,91.606,False,False,21.0,29.5,63.0,1001.0,1.1,False,2023,10,British Grand Prix
+RUS,Mercedes,41.0,2.0,MEDIUM,13.0,True,1,5.0,True,,91.124,False,False,21.1,29.7,62.0,1001.0,2.4,False,2023,10,British Grand Prix
+RUS,Mercedes,42.0,2.0,MEDIUM,14.0,True,1,5.0,True,,91.188,False,False,21.2,29.9,61.0,1001.0,1.0,False,2023,10,British Grand Prix
+RUS,Mercedes,43.0,2.0,MEDIUM,15.0,True,1,5.0,True,,91.231,False,False,21.4,30.7,61.0,1001.0,1.7,False,2023,10,British Grand Prix
+RUS,Mercedes,44.0,2.0,MEDIUM,16.0,True,1,5.0,True,,91.568,False,False,21.4,31.1,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+RUS,Mercedes,45.0,2.0,MEDIUM,17.0,True,1,5.0,True,,91.718,False,False,21.4,30.4,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+RUS,Mercedes,46.0,2.0,MEDIUM,18.0,True,1,5.0,True,,91.984,False,False,21.4,30.3,57.0,1001.0,3.0,False,2023,10,British Grand Prix
+RUS,Mercedes,47.0,2.0,MEDIUM,19.0,True,1,5.0,True,,91.644,False,False,21.4,30.0,59.0,1001.0,2.4,False,2023,10,British Grand Prix
+RUS,Mercedes,48.0,2.0,MEDIUM,20.0,True,1,5.0,True,,91.569,False,False,21.5,30.0,58.0,1001.0,2.4,False,2023,10,British Grand Prix
+RUS,Mercedes,49.0,2.0,MEDIUM,21.0,True,1,5.0,True,,91.612,False,False,21.5,29.6,54.0,1001.0,3.4,False,2023,10,British Grand Prix
+RUS,Mercedes,50.0,2.0,MEDIUM,22.0,True,1,5.0,True,,91.421,False,False,21.6,29.6,54.0,1000.9,4.3,False,2023,10,British Grand Prix
+RUS,Mercedes,51.0,2.0,MEDIUM,23.0,True,1,5.0,True,,91.563,False,False,21.7,30.2,54.0,1001.0,3.7,False,2023,10,British Grand Prix
+RUS,Mercedes,52.0,2.0,MEDIUM,24.0,True,1,5.0,True,,91.433,False,False,21.8,30.2,53.0,1001.0,3.5,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,1.0,1.0,HARD,1.0,True,1,18.0,False,,104.975,False,False,21.4,29.6,54.0,1001.2,3.7,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,2.0,1.0,HARD,2.0,True,1,19.0,True,,96.741,False,False,21.4,29.5,55.0,1001.4,3.2,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,3.0,1.0,HARD,3.0,True,1,19.0,True,,94.865,False,False,21.5,29.4,54.0,1001.2,3.4,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,4.0,1.0,HARD,4.0,True,1,19.0,True,,94.611,False,False,21.4,29.4,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,5.0,1.0,HARD,5.0,True,1,19.0,True,,94.804,False,False,21.4,29.3,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,6.0,1.0,HARD,6.0,True,1,19.0,True,,94.791,False,False,21.4,29.5,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,7.0,1.0,HARD,7.0,True,1,19.0,True,,94.879,False,False,21.4,29.3,54.0,1001.2,4.0,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,8.0,1.0,HARD,8.0,True,1,18.0,True,,94.476,False,False,21.5,29.1,55.0,1001.4,3.5,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,9.0,1.0,HARD,9.0,True,1,18.0,True,,94.386,False,False,21.4,29.1,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,10.0,1.0,HARD,10.0,True,1,17.0,True,,94.306,False,False,21.3,29.2,55.0,1001.2,3.7,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,11.0,1.0,HARD,11.0,True,1,17.0,True,,94.354,False,False,21.4,29.2,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,12.0,1.0,HARD,12.0,True,1,17.0,True,,94.541,False,False,21.3,29.1,55.0,1001.2,4.5,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,13.0,1.0,HARD,13.0,True,1,17.0,True,,94.618,False,False,21.4,28.8,57.0,1001.5,4.5,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,14.0,1.0,HARD,14.0,True,1,17.0,True,,94.604,False,False,21.4,28.7,58.0,1001.5,3.7,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,15.0,1.0,HARD,15.0,True,1,16.0,True,,94.627,False,False,20.9,27.7,61.0,1001.5,2.5,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,16.0,1.0,HARD,16.0,True,1,16.0,True,,94.367,False,False,20.7,27.7,63.0,1001.5,1.8,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,17.0,1.0,HARD,17.0,True,1,16.0,True,,93.867,False,False,20.1,27.9,63.0,1001.4,2.2,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,18.0,1.0,HARD,18.0,True,1,16.0,True,,93.749,False,False,20.1,28.3,64.0,1001.2,2.0,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,19.0,1.0,HARD,19.0,True,1,16.0,True,,93.73,False,False,20.1,28.9,64.0,1001.4,3.4,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,20.0,1.0,HARD,20.0,True,1,16.0,True,,93.671,False,False,20.3,29.3,64.0,1001.2,2.7,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,21.0,1.0,HARD,21.0,True,1,16.0,True,,93.607,False,False,20.2,29.4,64.0,1001.4,2.0,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,22.0,1.0,HARD,22.0,True,1,16.0,True,,93.468,False,False,20.0,29.6,64.0,1001.2,1.7,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,23.0,1.0,HARD,23.0,True,1,16.0,True,,93.787,False,False,20.2,29.6,64.0,1001.4,2.5,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,24.0,1.0,HARD,24.0,True,1,16.0,True,,93.464,False,False,20.4,29.7,63.0,1001.4,1.3,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,25.0,1.0,HARD,25.0,True,1,15.0,True,,93.292,False,False,20.4,30.9,62.0,1001.4,1.7,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,26.0,1.0,HARD,26.0,True,1,15.0,True,,93.47,False,False,20.5,31.7,63.0,1001.4,2.0,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,27.0,1.0,HARD,27.0,True,1,15.0,True,,93.588,False,False,20.6,32.4,61.0,1001.4,2.4,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,28.0,1.0,HARD,28.0,True,1,14.0,True,,93.5,False,False,20.8,32.8,62.0,1001.4,2.2,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,29.0,1.0,HARD,29.0,True,1,14.0,True,,93.351,False,False,21.0,33.3,61.0,1001.4,1.6,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,30.0,1.0,HARD,30.0,True,1,13.0,True,,93.367,False,False,21.0,32.7,61.0,1001.4,1.8,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,31.0,1.0,HARD,31.0,True,1,13.0,True,,93.44,False,False,21.0,31.4,62.0,1001.4,2.2,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,32.0,1.0,HARD,32.0,True,126,12.0,False,,105.965,True,False,21.0,31.4,62.0,1001.2,2.5,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,33.0,2.0,SOFT,1.0,True,64,14.0,False,,146.908,False,True,21.0,30.6,63.0,1001.2,1.2,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,34.0,2.0,SOFT,2.0,True,4,14.0,False,,126.68,False,False,20.9,30.5,63.0,1001.2,1.3,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,35.0,2.0,SOFT,3.0,True,4,14.0,False,,120.029,False,False,21.0,30.1,62.0,1001.2,1.7,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,36.0,2.0,SOFT,4.0,True,4,14.0,False,,145.248,False,False,20.8,29.8,63.0,1001.2,1.5,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,37.0,2.0,SOFT,5.0,True,4,14.0,False,,145.027,False,False,20.9,29.7,63.0,1001.2,0.8,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,38.0,2.0,SOFT,6.0,True,41,14.0,False,,131.371,False,False,20.9,29.4,63.0,1001.2,1.8,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,39.0,2.0,SOFT,7.0,True,1,14.0,True,,92.618,False,False,21.0,29.3,64.0,1001.2,1.2,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,40.0,2.0,SOFT,8.0,True,1,14.0,True,,93.056,False,False,21.0,29.5,63.0,1001.0,1.1,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,41.0,2.0,SOFT,9.0,True,1,14.0,True,,92.229,False,False,21.1,29.7,62.0,1001.0,2.4,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,42.0,2.0,SOFT,10.0,True,1,14.0,True,,91.902,False,False,21.2,29.9,61.0,1001.0,1.0,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,43.0,2.0,SOFT,11.0,True,1,14.0,True,,92.047,False,False,21.4,30.7,61.0,1001.0,1.7,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,44.0,2.0,SOFT,12.0,True,1,14.0,True,,92.563,False,False,21.4,31.1,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,45.0,2.0,SOFT,13.0,True,1,13.0,True,,93.177,False,False,21.4,30.4,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,46.0,2.0,SOFT,14.0,True,1,13.0,True,,92.284,False,False,21.4,30.3,57.0,1001.0,3.0,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,47.0,2.0,SOFT,15.0,True,1,13.0,True,,92.079,False,False,21.4,30.0,59.0,1001.0,2.4,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,48.0,2.0,SOFT,16.0,True,1,13.0,True,,91.974,False,False,21.5,30.0,58.0,1001.0,2.4,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,49.0,2.0,SOFT,17.0,True,1,13.0,True,,92.167,False,False,21.5,29.6,54.0,1001.0,3.4,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,50.0,2.0,SOFT,18.0,True,1,13.0,True,,92.163,False,False,21.6,29.7,54.0,1001.0,4.0,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,51.0,2.0,SOFT,19.0,True,1,13.0,True,,92.133,False,False,21.7,30.2,54.0,1001.0,3.7,False,2023,10,British Grand Prix
+BOT,Alfa Romeo,52.0,2.0,SOFT,20.0,True,1,13.0,True,,91.852,False,False,21.8,29.8,52.0,1001.0,4.8,False,2023,10,British Grand Prix
+PIA,McLaren,1.0,1.0,MEDIUM,1.0,True,1,3.0,False,,97.773,False,False,21.4,29.6,54.0,1001.2,3.7,False,2023,10,British Grand Prix
+PIA,McLaren,2.0,1.0,MEDIUM,2.0,True,1,3.0,True,,93.845,False,False,21.4,29.5,55.0,1001.4,3.2,False,2023,10,British Grand Prix
+PIA,McLaren,3.0,1.0,MEDIUM,3.0,True,1,3.0,True,,92.499,False,False,21.5,29.4,54.0,1001.2,3.4,False,2023,10,British Grand Prix
+PIA,McLaren,4.0,1.0,MEDIUM,4.0,True,1,3.0,True,,92.581,False,False,21.4,29.4,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+PIA,McLaren,5.0,1.0,MEDIUM,5.0,True,1,3.0,True,,93.461,False,False,21.4,29.3,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+PIA,McLaren,6.0,1.0,MEDIUM,6.0,True,1,3.0,True,,93.008,False,False,21.5,29.4,55.0,1001.4,3.2,False,2023,10,British Grand Prix
+PIA,McLaren,7.0,1.0,MEDIUM,7.0,True,1,3.0,True,,93.29,False,False,21.4,29.3,54.0,1001.2,4.0,False,2023,10,British Grand Prix
+PIA,McLaren,8.0,1.0,MEDIUM,8.0,True,1,3.0,True,,93.233,False,False,21.4,29.2,55.0,1001.2,4.0,False,2023,10,British Grand Prix
+PIA,McLaren,9.0,1.0,MEDIUM,9.0,True,1,3.0,True,,92.79,False,False,21.4,29.1,55.0,1001.2,3.4,False,2023,10,British Grand Prix
+PIA,McLaren,10.0,1.0,MEDIUM,10.0,True,1,3.0,True,,93.379,False,False,21.3,29.1,55.0,1001.2,3.5,False,2023,10,British Grand Prix
+PIA,McLaren,11.0,1.0,MEDIUM,11.0,True,1,3.0,True,,92.976,False,False,21.4,29.2,55.0,1001.2,3.2,False,2023,10,British Grand Prix
+PIA,McLaren,12.0,1.0,MEDIUM,12.0,True,1,3.0,True,,93.464,False,False,21.3,29.1,55.0,1001.2,4.5,False,2023,10,British Grand Prix
+PIA,McLaren,13.0,1.0,MEDIUM,13.0,True,1,3.0,True,,93.144,False,False,21.4,28.9,56.0,1001.2,4.3,False,2023,10,British Grand Prix
+PIA,McLaren,14.0,1.0,MEDIUM,14.0,True,1,3.0,True,,93.603,False,False,21.4,28.7,58.0,1001.5,3.7,False,2023,10,British Grand Prix
+PIA,McLaren,15.0,1.0,MEDIUM,15.0,True,1,3.0,True,,93.267,False,False,21.1,27.8,60.0,1001.5,4.5,False,2023,10,British Grand Prix
+PIA,McLaren,16.0,1.0,MEDIUM,16.0,True,1,3.0,True,,93.005,False,False,20.7,27.7,63.0,1001.5,1.8,False,2023,10,British Grand Prix
+PIA,McLaren,17.0,1.0,MEDIUM,17.0,True,1,3.0,True,,92.775,False,False,20.5,27.8,63.0,1001.5,1.8,False,2023,10,British Grand Prix
+PIA,McLaren,18.0,1.0,MEDIUM,18.0,True,1,3.0,True,,93.019,False,False,20.1,28.3,64.0,1001.2,2.0,False,2023,10,British Grand Prix
+PIA,McLaren,19.0,1.0,MEDIUM,19.0,True,1,3.0,True,,92.88,False,False,20.1,28.3,64.0,1001.5,2.4,False,2023,10,British Grand Prix
+PIA,McLaren,20.0,1.0,MEDIUM,20.0,True,1,3.0,True,,92.66,False,False,20.2,29.1,64.0,1001.4,3.2,False,2023,10,British Grand Prix
+PIA,McLaren,21.0,1.0,MEDIUM,21.0,True,1,3.0,True,,92.749,False,False,20.2,29.4,64.0,1001.4,2.0,False,2023,10,British Grand Prix
+PIA,McLaren,22.0,1.0,MEDIUM,22.0,True,1,3.0,True,,92.537,False,False,20.2,29.6,64.0,1001.4,2.2,False,2023,10,British Grand Prix
+PIA,McLaren,23.0,1.0,MEDIUM,23.0,True,1,3.0,True,,92.732,False,False,20.2,29.6,64.0,1001.4,2.5,False,2023,10,British Grand Prix
+PIA,McLaren,24.0,1.0,MEDIUM,24.0,True,1,3.0,True,,92.676,False,False,20.2,29.6,63.0,1001.4,0.8,False,2023,10,British Grand Prix
+PIA,McLaren,25.0,1.0,MEDIUM,25.0,True,1,3.0,True,,92.809,False,False,20.4,30.9,62.0,1001.4,1.7,False,2023,10,British Grand Prix
+PIA,McLaren,26.0,1.0,MEDIUM,26.0,True,1,3.0,True,,93.052,False,False,20.5,31.4,62.0,1001.4,1.1,False,2023,10,British Grand Prix
+PIA,McLaren,27.0,1.0,MEDIUM,27.0,True,1,3.0,True,,92.844,False,False,20.6,32.4,61.0,1001.4,2.4,False,2023,10,British Grand Prix
+PIA,McLaren,28.0,1.0,MEDIUM,28.0,True,1,3.0,True,,93.19,False,False,20.8,32.4,62.0,1001.4,1.2,False,2023,10,British Grand Prix
+PIA,McLaren,29.0,1.0,MEDIUM,29.0,True,1,3.0,False,,92.563,True,False,20.9,33.3,61.0,1001.4,2.5,False,2023,10,British Grand Prix
+PIA,McLaren,30.0,2.0,HARD,1.0,True,1,6.0,False,,112.49,False,True,21.0,33.3,61.0,1001.4,1.6,False,2023,10,British Grand Prix
+PIA,McLaren,31.0,2.0,HARD,2.0,True,1,5.0,True,,91.68,False,False,21.1,32.4,62.0,1001.2,3.0,False,2023,10,British Grand Prix
+PIA,McLaren,32.0,2.0,HARD,3.0,True,126,5.0,False,,99.41,False,False,21.0,31.4,62.0,1001.2,2.5,False,2023,10,British Grand Prix
+PIA,McLaren,33.0,2.0,HARD,4.0,True,64,5.0,False,,127.856,False,False,21.0,30.6,63.0,1001.2,1.2,False,2023,10,British Grand Prix
+PIA,McLaren,34.0,2.0,HARD,5.0,True,4,4.0,False,,134.583,False,False,20.9,30.5,63.0,1001.2,1.3,False,2023,10,British Grand Prix
+PIA,McLaren,35.0,2.0,HARD,6.0,True,4,4.0,False,,148.389,False,False,20.9,30.1,63.0,1001.2,1.1,False,2023,10,British Grand Prix
+PIA,McLaren,36.0,2.0,HARD,7.0,True,4,4.0,False,,145.4,False,False,21.0,30.1,63.0,1001.2,1.3,False,2023,10,British Grand Prix
+PIA,McLaren,37.0,2.0,HARD,8.0,True,4,4.0,False,,145.067,False,False,20.9,29.7,63.0,1001.2,0.8,False,2023,10,British Grand Prix
+PIA,McLaren,38.0,2.0,HARD,9.0,True,41,4.0,False,,139.502,False,False,20.9,29.4,63.0,1001.2,1.8,False,2023,10,British Grand Prix
+PIA,McLaren,39.0,2.0,HARD,10.0,True,1,4.0,True,,91.646,False,False,21.0,29.3,64.0,1001.2,1.2,False,2023,10,British Grand Prix
+PIA,McLaren,40.0,2.0,HARD,11.0,True,1,4.0,True,,91.475,False,False,21.0,29.5,63.0,1001.0,1.1,False,2023,10,British Grand Prix
+PIA,McLaren,41.0,2.0,HARD,12.0,True,1,4.0,True,,90.85,False,False,21.1,29.7,62.0,1001.0,2.4,False,2023,10,British Grand Prix
+PIA,McLaren,42.0,2.0,HARD,13.0,True,1,4.0,True,,91.178,False,False,21.2,29.9,61.0,1001.0,1.0,False,2023,10,British Grand Prix
+PIA,McLaren,43.0,2.0,HARD,14.0,True,1,4.0,True,,91.011,False,False,21.4,30.7,61.0,1001.0,1.7,False,2023,10,British Grand Prix
+PIA,McLaren,44.0,2.0,HARD,15.0,True,1,4.0,True,,91.465,False,False,21.4,31.1,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+PIA,McLaren,45.0,2.0,HARD,16.0,True,1,4.0,True,,91.406,False,False,21.4,30.4,57.0,1001.0,2.0,False,2023,10,British Grand Prix
+PIA,McLaren,46.0,2.0,HARD,17.0,True,1,4.0,True,,91.496,False,False,21.4,30.3,57.0,1001.0,3.0,False,2023,10,British Grand Prix
+PIA,McLaren,47.0,2.0,HARD,18.0,True,1,4.0,True,,91.427,False,False,21.4,30.0,59.0,1001.0,2.4,False,2023,10,British Grand Prix
+PIA,McLaren,48.0,2.0,HARD,19.0,True,1,4.0,True,,91.159,False,False,21.5,30.0,58.0,1001.0,2.4,False,2023,10,British Grand Prix
+PIA,McLaren,49.0,2.0,HARD,20.0,True,1,4.0,True,,91.422,False,False,21.5,29.6,54.0,1001.0,3.4,False,2023,10,British Grand Prix
+PIA,McLaren,50.0,2.0,HARD,21.0,True,1,4.0,True,,91.752,False,False,21.6,29.6,54.0,1000.9,4.3,False,2023,10,British Grand Prix
+PIA,McLaren,51.0,2.0,HARD,22.0,True,1,4.0,True,,91.305,False,False,21.7,30.2,54.0,1001.0,3.7,False,2023,10,British Grand Prix
+PIA,McLaren,52.0,2.0,HARD,23.0,True,1,4.0,True,,90.941,False,False,21.8,30.2,53.0,1001.0,3.5,False,2023,10,British Grand Prix

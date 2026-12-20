@@ -1,0 +1,1036 @@
+Driver,Team,LapNumber,Stint,Compound,TyreLife,FreshTyre,TrackStatus,Position,IsAccurate,Deleted,LapTimeSec,PitInLap,PitOutLap,AirTemp,TrackTemp,Humidity,Pressure,WindSpeed,Rainfall,Year,Round,EventName
+VER,Red Bull Racing,1.0,1.0,MEDIUM,1.0,True,12,11.0,False,,99.51,False,False,27.0,32.1,49.0,1017.2,2.0,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,2.0,1.0,MEDIUM,2.0,True,126,11.0,False,,114.938,False,False,27.0,32.2,49.0,1017.2,1.3,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,3.0,1.0,MEDIUM,3.0,True,671,10.0,False,,98.051,False,False,27.0,31.8,49.0,1017.2,1.4,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,4.0,1.0,MEDIUM,4.0,True,1,10.0,True,,89.504,False,False,26.9,31.9,50.0,1017.2,1.4,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,5.0,1.0,MEDIUM,5.0,True,1,10.0,True,,89.813,False,False,26.9,31.7,50.0,1017.3,0.8,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,6.0,1.0,MEDIUM,6.0,True,1,9.0,True,,89.412,False,False,26.9,31.8,50.0,1017.4,1.7,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,7.0,1.0,MEDIUM,7.0,True,1,9.0,True,,89.885,False,False,26.8,31.8,50.0,1017.3,0.9,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,8.0,1.0,MEDIUM,8.0,True,1,9.0,True,,89.824,False,False,26.9,31.5,51.0,1017.4,1.8,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,9.0,1.0,MEDIUM,9.0,True,1,8.0,True,,89.445,False,False,26.8,31.6,51.0,1017.4,1.4,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,10.0,1.0,MEDIUM,10.0,True,1,8.0,True,,90.449,False,False,26.9,31.7,51.0,1017.4,1.4,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,11.0,1.0,MEDIUM,11.0,True,1,8.0,True,,90.395,False,False,26.9,31.2,51.0,1017.4,2.0,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,12.0,1.0,MEDIUM,12.0,True,1,7.0,True,,90.164,False,False,26.8,31.6,52.0,1017.4,1.7,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,13.0,1.0,MEDIUM,13.0,True,1,6.0,True,,90.178,False,False,26.8,31.6,52.0,1017.4,1.5,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,14.0,1.0,MEDIUM,14.0,True,1,6.0,True,,90.128,False,False,26.8,31.3,51.0,1017.5,1.8,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,15.0,1.0,MEDIUM,15.0,True,1,5.0,True,,89.876,False,False,26.8,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,16.0,1.0,MEDIUM,16.0,True,1,5.0,True,,90.047,False,False,26.7,31.3,52.0,1017.4,2.2,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,17.0,1.0,MEDIUM,17.0,True,1,5.0,True,,89.909,False,False,26.7,31.2,52.0,1017.5,1.8,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,18.0,1.0,MEDIUM,18.0,True,1,5.0,True,,89.826,False,False,26.7,31.3,52.0,1017.4,1.0,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,19.0,1.0,MEDIUM,19.0,True,1,5.0,True,,90.076,False,False,26.7,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,20.0,1.0,MEDIUM,20.0,True,1,5.0,True,,90.004,False,False,26.7,31.3,52.0,1017.5,1.3,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,21.0,1.0,MEDIUM,21.0,True,1,4.0,True,,89.695,False,False,26.6,31.2,53.0,1017.5,1.5,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,22.0,1.0,MEDIUM,22.0,True,1,4.0,True,,89.889,False,False,26.6,31.0,53.0,1017.5,2.2,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,23.0,1.0,MEDIUM,23.0,True,1,4.0,True,,89.939,False,False,26.5,31.0,53.0,1017.5,1.4,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,24.0,1.0,MEDIUM,24.0,True,1,4.0,True,,89.75,False,False,26.5,31.1,53.0,1017.6,1.8,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,25.0,1.0,MEDIUM,25.0,True,1,4.0,True,,89.852,False,False,26.5,30.9,54.0,1017.6,0.8,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,26.0,1.0,MEDIUM,26.0,True,1,4.0,True,,90.268,False,False,26.5,30.9,54.0,1017.5,1.3,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,27.0,1.0,MEDIUM,27.0,True,1,3.0,True,,89.897,False,False,26.5,30.8,54.0,1017.6,1.8,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,28.0,1.0,MEDIUM,28.0,True,1,3.0,True,,90.274,False,False,26.4,30.7,55.0,1017.7,1.2,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,29.0,1.0,MEDIUM,29.0,True,1,3.0,False,,91.857,True,False,26.4,30.8,55.0,1017.6,1.4,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,30.0,2.0,HARD,1.0,True,12,11.0,False,,119.495,False,True,26.4,30.8,56.0,1017.7,2.8,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,31.0,2.0,HARD,2.0,True,1,10.0,True,,88.088,False,False,26.4,30.5,56.0,1017.7,1.8,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,32.0,2.0,HARD,3.0,True,1,10.0,True,,88.528,False,False,26.4,30.5,56.0,1017.6,2.6,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,33.0,2.0,HARD,4.0,True,1,9.0,True,,88.333,False,False,26.3,30.5,57.0,1017.6,3.0,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,34.0,2.0,HARD,5.0,True,1,9.0,True,,88.409,False,False,26.3,30.4,57.0,1017.7,1.2,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,35.0,2.0,HARD,6.0,True,1,9.0,True,,89.111,False,False,26.3,30.3,57.0,1017.6,2.5,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,36.0,2.0,HARD,7.0,True,1,8.0,True,,88.557,False,False,26.3,30.3,57.0,1017.8,1.7,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,37.0,2.0,HARD,8.0,True,1,8.0,True,,88.413,False,False,26.3,30.3,58.0,1017.7,2.0,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,38.0,2.0,HARD,9.0,True,1,8.0,True,,88.36,False,False,26.2,30.4,58.0,1017.7,1.7,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,39.0,2.0,HARD,10.0,True,1,8.0,True,,88.296,False,False,26.2,30.1,58.0,1017.7,1.1,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,40.0,2.0,HARD,11.0,True,1,8.0,True,,88.345,False,False,26.1,30.2,58.0,1017.8,2.3,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,41.0,2.0,HARD,12.0,True,1,8.0,True,,88.439,False,False,26.1,30.1,58.0,1017.8,1.9,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,42.0,2.0,HARD,13.0,True,1,8.0,True,,88.113,False,False,26.1,30.0,58.0,1017.7,1.9,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,43.0,2.0,HARD,14.0,True,1,7.0,True,,88.089,False,False,26.1,30.1,58.0,1017.6,2.1,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,44.0,2.0,HARD,15.0,True,1,7.0,True,,88.501,False,False,26.1,30.1,58.0,1017.8,1.5,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,45.0,2.0,HARD,16.0,True,1,6.0,True,,88.067,False,False,26.1,30.0,58.0,1017.8,2.4,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,46.0,2.0,HARD,17.0,True,1,6.0,True,,88.231,False,False,26.0,29.8,58.0,1017.8,3.0,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,47.0,2.0,HARD,18.0,True,1,6.0,True,,88.304,False,False,26.0,29.7,59.0,1017.8,2.2,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,48.0,2.0,HARD,19.0,True,1,6.0,True,,87.893,False,False,26.0,29.7,59.0,1017.9,2.5,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,49.0,2.0,HARD,20.0,True,1,6.0,True,,87.927,False,False,26.0,29.6,59.0,1017.8,1.7,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,50.0,2.0,HARD,21.0,True,1,6.0,True,,87.961,False,False,26.0,29.6,59.0,1017.9,2.1,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,51.0,2.0,HARD,22.0,True,1,6.0,True,,87.82,False,False,26.0,29.4,59.0,1017.9,2.0,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,52.0,2.0,HARD,23.0,True,1,6.0,True,,88.047,False,False,25.9,29.4,59.0,1017.9,2.8,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,53.0,2.0,HARD,24.0,True,1,6.0,True,,88.064,False,False,25.9,29.4,59.0,1018.0,2.7,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,54.0,2.0,HARD,25.0,True,1,6.0,True,,88.352,False,False,25.9,29.4,60.0,1017.8,2.9,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,55.0,2.0,HARD,26.0,True,1,6.0,True,,87.821,False,False,25.9,29.3,60.0,1017.9,3.2,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,56.0,2.0,HARD,27.0,True,1,6.0,True,,87.765,False,False,25.9,29.4,60.0,1018.0,2.4,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,57.0,2.0,HARD,28.0,True,12,6.0,True,,88.174,False,False,25.9,29.4,60.0,1018.0,2.4,False,2024,24,Abu Dhabi Grand Prix
+VER,Red Bull Racing,58.0,2.0,HARD,29.0,True,1,6.0,True,,88.78,False,False,25.9,29.3,60.0,1018.0,1.9,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,1.0,1.0,MEDIUM,1.0,True,12,3.0,False,,93.984,False,False,27.0,32.1,49.0,1017.2,2.0,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,2.0,1.0,MEDIUM,2.0,True,126,3.0,False,,109.76,False,False,27.0,32.2,49.0,1017.2,1.3,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,3.0,1.0,MEDIUM,3.0,True,671,3.0,False,,102.837,False,False,27.0,31.8,49.0,1017.2,1.4,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,4.0,1.0,MEDIUM,4.0,True,1,3.0,True,,89.406,False,False,26.9,31.8,49.0,1017.3,2.6,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,5.0,1.0,MEDIUM,5.0,True,1,3.0,True,,89.611,False,False,26.9,31.7,50.0,1017.3,0.8,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,6.0,1.0,MEDIUM,6.0,True,1,3.0,True,,90.014,False,False,26.8,31.8,50.0,1017.4,1.2,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,7.0,1.0,MEDIUM,7.0,True,1,3.0,True,,89.744,False,False,26.8,31.8,50.0,1017.3,0.9,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,8.0,1.0,MEDIUM,8.0,True,1,3.0,True,,89.732,False,False,26.9,31.9,51.0,1017.3,1.3,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,9.0,1.0,MEDIUM,9.0,True,1,3.0,True,,89.631,False,False,26.8,31.6,51.0,1017.4,1.4,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,10.0,1.0,MEDIUM,10.0,True,1,3.0,True,,90.127,False,False,26.8,31.7,51.0,1017.4,1.7,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,11.0,1.0,MEDIUM,11.0,True,1,3.0,True,,90.072,False,False,26.9,31.2,51.0,1017.4,2.0,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,12.0,1.0,MEDIUM,12.0,True,1,3.0,True,,90.174,False,False,26.8,31.5,51.0,1017.4,2.1,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,13.0,1.0,MEDIUM,13.0,True,1,3.0,True,,90.173,False,False,26.8,31.6,52.0,1017.4,1.5,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,14.0,1.0,MEDIUM,14.0,True,1,4.0,False,,92.241,True,False,26.8,31.5,52.0,1017.5,2.5,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,15.0,2.0,HARD,1.0,True,1,9.0,False,,109.784,False,True,26.8,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,16.0,2.0,HARD,2.0,True,1,9.0,True,,89.927,False,False,26.7,31.3,52.0,1017.4,2.2,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,17.0,2.0,HARD,3.0,True,1,8.0,True,,89.986,False,False,26.7,31.2,52.0,1017.5,1.8,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,18.0,2.0,HARD,4.0,True,1,8.0,True,,90.123,False,False,26.7,31.3,52.0,1017.4,1.0,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,19.0,2.0,HARD,5.0,True,1,8.0,True,,89.567,False,False,26.7,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,20.0,2.0,HARD,6.0,True,1,8.0,True,,89.562,False,False,26.7,31.3,52.0,1017.5,1.3,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,21.0,2.0,HARD,7.0,True,1,7.0,True,,89.725,False,False,26.6,31.2,53.0,1017.5,1.5,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,22.0,2.0,HARD,8.0,True,1,7.0,True,,90.627,False,False,26.6,31.0,53.0,1017.5,2.2,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,23.0,2.0,HARD,9.0,True,1,6.0,True,,90.137,False,False,26.5,31.0,53.0,1017.5,1.4,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,24.0,2.0,HARD,10.0,True,1,7.0,True,,91.144,False,False,26.5,31.1,53.0,1017.6,1.8,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,25.0,2.0,HARD,11.0,True,1,7.0,True,,89.75,False,False,26.5,30.9,54.0,1017.6,0.8,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,26.0,2.0,HARD,12.0,True,1,7.0,True,,89.688,False,False,26.5,30.9,54.0,1017.5,1.3,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,27.0,2.0,HARD,13.0,True,1,7.0,True,,90.381,False,False,26.5,30.8,54.0,1017.6,1.8,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,28.0,2.0,HARD,14.0,True,1,7.0,True,,89.596,False,False,26.4,30.7,55.0,1017.7,1.2,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,29.0,2.0,HARD,15.0,True,1,7.0,True,,89.409,False,False,26.4,30.8,55.0,1017.6,1.4,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,30.0,2.0,HARD,16.0,True,12,6.0,True,,89.251,False,False,26.4,30.8,56.0,1017.7,2.8,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,31.0,2.0,HARD,17.0,True,21,6.0,True,,89.563,False,False,26.4,30.6,56.0,1017.6,2.1,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,32.0,2.0,HARD,18.0,True,1,6.0,True,,89.647,False,False,26.4,30.5,56.0,1017.6,2.6,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,33.0,2.0,HARD,19.0,True,1,6.0,True,,89.516,False,False,26.3,30.5,57.0,1017.6,3.0,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,34.0,2.0,HARD,20.0,True,1,6.0,True,,89.431,False,False,26.3,30.4,57.0,1017.7,1.2,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,35.0,2.0,HARD,21.0,True,1,5.0,True,,89.5,False,False,26.3,30.3,57.0,1017.6,2.5,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,36.0,2.0,HARD,22.0,True,1,5.0,True,,89.321,False,False,26.3,30.3,57.0,1017.8,1.7,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,37.0,2.0,HARD,23.0,True,1,5.0,True,,89.212,False,False,26.3,30.3,58.0,1017.7,2.0,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,38.0,2.0,HARD,24.0,True,1,5.0,True,,89.506,False,False,26.2,30.4,58.0,1017.7,1.7,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,39.0,2.0,HARD,25.0,True,1,5.0,True,,89.321,False,False,26.2,30.1,58.0,1017.7,1.1,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,40.0,2.0,HARD,26.0,True,1,5.0,True,,89.372,False,False,26.1,30.2,58.0,1017.8,2.3,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,41.0,2.0,HARD,27.0,True,1,5.0,True,,89.504,False,False,26.1,30.1,58.0,1017.8,1.9,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,42.0,2.0,HARD,28.0,True,1,6.0,True,,89.998,False,False,26.1,30.0,58.0,1017.7,1.9,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,43.0,2.0,HARD,29.0,True,1,6.0,True,,89.453,False,False,26.1,30.1,58.0,1017.6,2.1,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,44.0,2.0,HARD,30.0,True,1,6.0,True,,89.379,False,False,26.1,30.1,58.0,1017.8,1.5,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,45.0,2.0,HARD,31.0,True,1,7.0,True,,90.401,False,False,26.1,30.0,58.0,1017.8,2.4,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,46.0,2.0,HARD,32.0,True,1,7.0,True,,89.65,False,False,26.0,29.8,58.0,1017.8,3.0,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,47.0,2.0,HARD,33.0,True,1,7.0,True,,89.523,False,False,26.0,29.7,59.0,1017.8,2.2,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,48.0,2.0,HARD,34.0,True,1,7.0,True,,89.434,False,False,26.0,29.7,59.0,1017.9,2.5,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,49.0,2.0,HARD,35.0,True,1,7.0,True,,89.493,False,False,26.0,29.6,59.0,1017.8,1.7,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,50.0,2.0,HARD,36.0,True,1,7.0,True,,89.606,False,False,26.0,29.6,59.0,1017.9,2.1,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,51.0,2.0,HARD,37.0,True,1,7.0,True,,89.571,False,False,26.0,29.4,59.0,1017.9,2.0,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,52.0,2.0,HARD,38.0,True,1,7.0,True,,89.65,False,False,25.9,29.4,59.0,1017.9,3.0,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,53.0,2.0,HARD,39.0,True,1,7.0,True,,89.676,False,False,25.9,29.4,59.0,1018.0,2.7,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,54.0,2.0,HARD,40.0,True,1,7.0,True,,89.447,False,False,25.9,29.3,60.0,1017.8,2.0,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,55.0,2.0,HARD,41.0,True,1,7.0,True,,90.172,False,False,25.9,29.3,60.0,1017.9,3.2,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,56.0,2.0,HARD,42.0,True,1,7.0,True,,89.541,False,False,25.9,29.4,60.0,1018.0,2.1,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,57.0,2.0,HARD,43.0,True,12,7.0,True,,89.936,False,False,25.9,29.4,60.0,1018.0,2.4,False,2024,24,Abu Dhabi Grand Prix
+GAS,Alpine,58.0,2.0,HARD,44.0,True,1,7.0,True,,90.865,False,False,25.9,29.3,60.0,1018.0,2.6,False,2024,24,Abu Dhabi Grand Prix
+PER,Red Bull Racing,1.0,1.0,MEDIUM,1.0,True,12,,False,,,False,False,27.0,32.1,49.0,1017.2,2.0,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,1.0,1.0,MEDIUM,2.0,False,12,6.0,False,,96.166,False,False,27.0,32.1,49.0,1017.2,2.0,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,2.0,1.0,MEDIUM,3.0,False,126,6.0,False,,110.156,False,False,27.0,32.2,49.0,1017.2,1.3,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,3.0,1.0,MEDIUM,4.0,False,671,6.0,False,,102.24,False,False,27.0,31.8,49.0,1017.2,1.4,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,4.0,1.0,MEDIUM,5.0,False,1,6.0,True,,89.434,False,False,26.9,31.8,49.0,1017.3,2.6,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,5.0,1.0,MEDIUM,6.0,False,1,6.0,True,,90.084,False,False,26.9,31.7,50.0,1017.3,0.8,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,6.0,1.0,MEDIUM,7.0,False,1,6.0,True,,89.829,False,False,26.8,31.8,50.0,1017.4,1.2,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,7.0,1.0,MEDIUM,8.0,False,1,6.0,True,,89.785,False,False,26.8,31.8,50.0,1017.3,0.9,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,8.0,1.0,MEDIUM,9.0,False,1,6.0,True,,90.032,False,False,26.9,31.9,51.0,1017.3,1.3,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,9.0,1.0,MEDIUM,10.0,False,1,6.0,True,,90.085,False,False,26.8,31.6,51.0,1017.4,1.4,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,10.0,1.0,MEDIUM,11.0,False,1,7.0,True,,91.708,False,False,26.8,31.7,51.0,1017.4,1.7,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,11.0,1.0,MEDIUM,12.0,False,1,7.0,True,,91.088,False,False,26.9,31.2,51.0,1017.4,2.0,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,12.0,1.0,MEDIUM,13.0,False,1,8.0,True,,91.821,False,False,26.8,31.6,52.0,1017.4,1.7,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,13.0,1.0,MEDIUM,14.0,False,1,8.0,False,,93.244,True,False,26.8,31.6,52.0,1017.4,1.5,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,14.0,2.0,HARD,2.0,False,1,12.0,False,,111.792,False,True,26.8,31.3,51.0,1017.5,1.8,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,15.0,2.0,HARD,3.0,False,1,12.0,True,,89.756,False,False,26.8,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,16.0,2.0,HARD,4.0,False,1,12.0,True,,89.907,False,False,26.7,31.3,52.0,1017.4,2.2,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,17.0,2.0,HARD,5.0,False,1,12.0,True,,89.892,False,False,26.7,31.2,52.0,1017.5,1.8,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,18.0,2.0,HARD,6.0,False,1,12.0,True,,89.565,False,False,26.7,31.3,52.0,1017.4,1.0,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,19.0,2.0,HARD,7.0,False,1,12.0,True,,89.708,False,False,26.7,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,20.0,2.0,HARD,8.0,False,1,12.0,True,,90.087,False,False,26.7,31.3,52.0,1017.5,1.3,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,21.0,2.0,HARD,9.0,False,1,12.0,True,,90.133,False,False,26.6,31.2,53.0,1017.5,1.5,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,22.0,2.0,HARD,10.0,False,1,11.0,True,,90.178,False,False,26.6,31.0,53.0,1017.5,2.2,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,23.0,2.0,HARD,11.0,False,1,10.0,True,,89.863,False,False,26.5,31.0,53.0,1017.5,1.4,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,24.0,2.0,HARD,12.0,False,1,9.0,True,,89.652,False,False,26.5,31.1,53.0,1017.6,1.8,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,25.0,2.0,HARD,13.0,False,1,9.0,True,,89.802,False,False,26.5,30.9,54.0,1017.6,0.8,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,26.0,2.0,HARD,14.0,False,1,9.0,True,,89.755,False,False,26.5,30.9,54.0,1017.5,1.3,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,27.0,2.0,HARD,15.0,False,1,9.0,True,,89.718,False,False,26.5,30.8,54.0,1017.6,1.8,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,28.0,2.0,HARD,16.0,False,1,9.0,True,,89.672,False,False,26.4,30.7,55.0,1017.7,1.2,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,29.0,2.0,HARD,17.0,False,1,9.0,True,,89.828,False,False,26.4,30.8,55.0,1017.6,1.4,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,30.0,2.0,HARD,18.0,False,12,8.0,True,,89.9,False,False,26.4,30.8,56.0,1017.7,2.8,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,31.0,2.0,HARD,19.0,False,1,8.0,True,,89.874,False,False,26.4,30.6,56.0,1017.6,2.1,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,32.0,2.0,HARD,20.0,False,1,8.0,True,,89.986,False,False,26.4,30.5,56.0,1017.6,2.6,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,33.0,2.0,HARD,21.0,False,1,8.0,True,,89.839,False,False,26.3,30.5,57.0,1017.6,3.0,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,34.0,2.0,HARD,22.0,False,1,8.0,True,,89.65,False,False,26.3,30.4,57.0,1017.7,1.2,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,35.0,2.0,HARD,23.0,False,1,8.0,True,,90.225,False,False,26.3,30.3,57.0,1017.6,2.5,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,36.0,2.0,HARD,24.0,False,1,9.0,True,,90.419,False,False,26.3,30.3,57.0,1017.8,1.7,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,37.0,2.0,HARD,25.0,False,1,9.0,False,,91.999,True,False,26.3,30.3,58.0,1017.7,2.0,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,38.0,3.0,HARD,2.0,False,1,12.0,False,,109.629,False,True,26.2,30.4,58.0,1017.7,1.7,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,39.0,3.0,HARD,3.0,False,1,12.0,True,,88.735,False,False,26.2,30.2,58.0,1017.8,3.3,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,40.0,3.0,HARD,4.0,False,1,11.0,True,,88.937,False,False,26.1,30.2,58.0,1017.8,2.3,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,41.0,3.0,HARD,5.0,False,1,11.0,True,,88.402,False,False,26.2,30.2,58.0,1017.8,0.8,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,42.0,3.0,HARD,6.0,False,1,11.0,True,,88.379,False,False,26.1,30.0,58.0,1017.7,1.9,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,43.0,3.0,HARD,7.0,False,1,11.0,True,,88.729,False,False,26.1,30.1,58.0,1017.8,1.7,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,44.0,3.0,HARD,8.0,False,1,11.0,True,,89.066,False,False,26.1,30.1,58.0,1017.8,1.5,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,45.0,3.0,HARD,9.0,False,1,10.0,True,,88.238,False,False,26.1,30.0,58.0,1017.7,3.2,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,46.0,3.0,HARD,10.0,False,1,10.0,True,,88.583,False,False,26.0,29.8,58.0,1017.8,3.0,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,47.0,3.0,HARD,11.0,False,1,10.0,True,,88.231,False,False,26.0,29.7,59.0,1017.8,1.6,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,48.0,3.0,HARD,12.0,False,1,10.0,True,,87.997,False,False,26.0,29.7,59.0,1017.9,2.5,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,49.0,3.0,HARD,13.0,False,1,10.0,True,,88.372,False,False,26.0,29.5,59.0,1017.9,2.1,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,50.0,3.0,HARD,14.0,False,1,10.0,True,,88.709,False,False,26.0,29.6,59.0,1017.9,2.1,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,51.0,3.0,HARD,15.0,False,1,9.0,True,,87.948,False,False,26.0,29.4,59.0,1017.9,2.0,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,52.0,3.0,HARD,16.0,False,1,9.0,True,,88.277,False,False,25.9,29.4,59.0,1017.9,3.0,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,53.0,3.0,HARD,17.0,False,1,9.0,True,,88.231,False,False,25.9,29.4,59.0,1018.0,2.7,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,54.0,3.0,HARD,18.0,False,1,9.0,True,,88.214,False,False,25.9,29.3,60.0,1017.8,2.0,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,55.0,3.0,HARD,19.0,False,1,9.0,True,,88.281,False,False,25.9,29.3,60.0,1017.9,3.2,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,56.0,3.0,HARD,20.0,False,1,9.0,True,,88.276,False,False,25.9,29.4,60.0,1018.0,2.1,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,57.0,3.0,HARD,21.0,False,12,9.0,True,,88.937,False,False,25.9,29.4,60.0,1018.0,2.4,False,2024,24,Abu Dhabi Grand Prix
+ALO,Aston Martin,58.0,3.0,HARD,22.0,False,1,9.0,True,,88.621,False,False,25.9,29.3,60.0,1018.0,2.6,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,1.0,1.0,MEDIUM,1.0,True,12,8.0,False,,97.644,False,False,27.0,32.1,49.0,1017.2,2.0,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,2.0,1.0,MEDIUM,2.0,True,126,8.0,False,,113.013,False,False,27.0,32.2,49.0,1017.2,1.3,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,3.0,1.0,MEDIUM,3.0,True,671,8.0,False,,99.656,False,False,27.0,31.8,49.0,1017.2,1.4,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,4.0,1.0,MEDIUM,4.0,True,1,8.0,True,,89.273,False,False,26.9,31.9,50.0,1017.2,1.4,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,5.0,1.0,MEDIUM,5.0,True,1,8.0,True,,89.753,False,False,26.9,31.7,50.0,1017.3,0.8,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,6.0,1.0,MEDIUM,6.0,True,1,8.0,True,,89.997,False,False,26.9,31.8,50.0,1017.4,1.7,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,7.0,1.0,MEDIUM,7.0,True,1,7.0,True,,89.538,False,False,26.8,31.8,50.0,1017.3,0.9,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,8.0,1.0,MEDIUM,8.0,True,1,7.0,True,,89.784,False,False,26.9,31.9,51.0,1017.3,1.3,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,9.0,1.0,MEDIUM,9.0,True,1,7.0,True,,89.913,False,False,26.8,31.6,51.0,1017.4,1.4,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,10.0,1.0,MEDIUM,10.0,True,1,6.0,True,,90.008,False,False,26.8,31.7,51.0,1017.4,1.7,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,11.0,1.0,MEDIUM,11.0,True,1,6.0,True,,90.268,False,False,26.9,31.2,51.0,1017.4,2.0,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,12.0,1.0,MEDIUM,12.0,True,1,5.0,True,,89.507,False,False,26.8,31.5,51.0,1017.4,2.1,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,13.0,1.0,MEDIUM,13.0,True,1,5.0,True,,89.834,False,False,26.8,31.6,52.0,1017.4,1.5,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,14.0,1.0,MEDIUM,14.0,True,1,5.0,True,,89.516,False,False,26.8,31.5,52.0,1017.5,2.5,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,15.0,1.0,MEDIUM,15.0,True,1,4.0,True,,89.675,False,False,26.8,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,16.0,1.0,MEDIUM,16.0,True,1,4.0,True,,89.82,False,False,26.8,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,17.0,1.0,MEDIUM,17.0,True,1,4.0,True,,89.57,False,False,26.7,31.2,52.0,1017.5,1.8,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,18.0,1.0,MEDIUM,18.0,True,1,4.0,True,,89.841,False,False,26.6,31.2,52.0,1017.5,1.1,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,19.0,1.0,MEDIUM,19.0,True,1,4.0,True,,90.082,False,False,26.7,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,20.0,1.0,MEDIUM,20.0,True,1,4.0,False,,92.189,True,False,26.6,31.4,52.0,1017.5,1.1,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,21.0,2.0,HARD,1.0,True,1,8.0,False,,108.662,False,True,26.6,31.2,53.0,1017.5,1.5,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,22.0,2.0,HARD,2.0,True,1,8.0,True,,89.802,False,False,26.6,31.0,53.0,1017.5,2.2,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,23.0,2.0,HARD,3.0,True,1,7.0,True,,90.437,False,False,26.5,31.0,53.0,1017.5,1.4,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,24.0,2.0,HARD,4.0,True,1,6.0,True,,89.185,False,False,26.5,31.1,53.0,1017.6,1.8,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,25.0,2.0,HARD,5.0,True,1,6.0,True,,88.912,False,False,26.5,30.9,54.0,1017.6,0.8,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,26.0,2.0,HARD,6.0,True,1,6.0,True,,89.084,False,False,26.5,30.9,54.0,1017.5,1.3,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,27.0,2.0,HARD,7.0,True,1,5.0,True,,88.873,False,False,26.5,30.8,54.0,1017.6,1.8,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,28.0,2.0,HARD,8.0,True,1,5.0,True,,88.443,False,False,26.4,30.7,55.0,1017.7,1.2,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,29.0,2.0,HARD,9.0,True,1,5.0,True,,88.56,False,False,26.4,30.8,55.0,1017.6,1.4,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,30.0,2.0,HARD,10.0,True,12,4.0,True,,88.609,False,False,26.4,30.8,56.0,1017.7,2.8,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,31.0,2.0,HARD,11.0,True,21,4.0,True,,88.485,False,False,26.4,30.6,56.0,1017.6,2.1,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,32.0,2.0,HARD,12.0,True,1,4.0,True,,88.536,False,False,26.4,30.5,56.0,1017.6,2.6,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,33.0,2.0,HARD,13.0,True,1,4.0,True,,88.518,False,False,26.3,30.5,57.0,1017.6,3.0,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,34.0,2.0,HARD,14.0,True,1,3.0,True,,88.536,False,False,26.3,30.4,57.0,1017.7,1.2,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,35.0,2.0,HARD,15.0,True,1,3.0,True,,88.312,False,False,26.3,30.3,57.0,1017.6,2.5,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,36.0,2.0,HARD,16.0,True,1,3.0,True,,88.09,False,False,26.3,30.3,57.0,1017.8,1.7,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,37.0,2.0,HARD,17.0,True,1,3.0,True,,88.305,False,False,26.3,30.3,58.0,1017.7,2.0,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,38.0,2.0,HARD,18.0,True,1,3.0,True,,88.189,False,False,26.3,30.3,58.0,1017.7,2.1,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,39.0,2.0,HARD,19.0,True,1,3.0,True,,88.135,False,False,26.2,30.1,58.0,1017.7,1.1,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,40.0,2.0,HARD,20.0,True,1,3.0,True,,88.565,False,False,26.2,30.2,58.0,1017.8,3.3,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,41.0,2.0,HARD,21.0,True,1,3.0,True,,88.403,False,False,26.1,30.1,58.0,1017.8,1.9,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,42.0,2.0,HARD,22.0,True,1,3.0,True,,88.49,False,False,26.2,30.2,58.0,1017.8,0.8,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,43.0,2.0,HARD,23.0,True,1,3.0,True,,88.571,False,False,26.1,30.1,58.0,1017.6,2.1,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,44.0,2.0,HARD,24.0,True,1,3.0,True,,88.743,False,False,26.1,30.1,58.0,1017.8,1.7,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,45.0,2.0,HARD,25.0,True,1,3.0,True,,88.312,False,False,26.1,30.0,58.0,1017.8,2.4,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,46.0,2.0,HARD,26.0,True,1,3.0,True,,88.303,False,False,26.1,30.0,58.0,1017.7,3.2,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,47.0,2.0,HARD,27.0,True,1,3.0,True,,88.252,False,False,26.0,29.7,59.0,1017.8,2.2,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,48.0,2.0,HARD,28.0,True,1,3.0,True,,88.171,False,False,26.0,29.7,59.0,1017.8,1.6,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,49.0,2.0,HARD,29.0,True,1,3.0,True,,88.36,False,False,26.0,29.6,59.0,1017.8,1.7,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,50.0,2.0,HARD,30.0,True,1,3.0,True,,88.213,False,False,26.0,29.5,59.0,1017.9,2.1,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,51.0,2.0,HARD,31.0,True,1,3.0,True,,88.018,False,False,26.0,29.4,59.0,1017.9,2.0,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,52.0,2.0,HARD,32.0,True,1,3.0,True,,88.455,False,False,25.9,29.4,59.0,1017.9,2.8,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,53.0,2.0,HARD,33.0,True,1,3.0,True,,88.518,False,False,25.9,29.4,59.0,1018.0,2.7,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,54.0,2.0,HARD,34.0,True,1,3.0,True,,88.47,False,False,25.9,29.4,60.0,1017.8,2.9,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,55.0,2.0,HARD,35.0,True,1,3.0,True,,88.387,False,False,25.9,29.3,60.0,1017.9,3.2,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,56.0,2.0,HARD,36.0,True,1,3.0,True,,88.22,False,False,25.9,29.4,60.0,1018.0,2.4,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,57.0,2.0,HARD,37.0,True,12,3.0,True,,88.296,False,False,25.9,29.4,60.0,1018.0,2.1,False,2024,24,Abu Dhabi Grand Prix
+LEC,Ferrari,58.0,2.0,HARD,38.0,True,21,3.0,True,,89.918,False,False,25.9,29.3,60.0,1018.0,1.9,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,1.0,1.0,MEDIUM,2.0,False,12,9.0,False,,98.324,False,False,27.0,32.1,49.0,1017.2,2.0,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,2.0,1.0,MEDIUM,3.0,False,126,9.0,False,,113.356,False,False,27.0,32.2,49.0,1017.2,1.3,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,3.0,1.0,MEDIUM,4.0,False,671,9.0,False,,99.525,False,False,27.0,31.8,49.0,1017.2,1.4,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,4.0,1.0,MEDIUM,5.0,False,1,9.0,True,,89.685,False,False,26.9,31.9,50.0,1017.2,1.4,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,5.0,1.0,MEDIUM,6.0,False,1,9.0,True,,90.05,False,False,26.9,31.7,50.0,1017.3,0.8,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,6.0,1.0,MEDIUM,7.0,False,1,10.0,True,,91.119,False,False,26.9,31.8,50.0,1017.4,1.7,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,7.0,1.0,MEDIUM,8.0,False,1,10.0,True,,90.19,False,False,26.8,31.8,50.0,1017.3,0.9,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,8.0,1.0,MEDIUM,9.0,False,1,10.0,True,,90.467,False,False,26.9,31.5,51.0,1017.4,1.8,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,9.0,1.0,MEDIUM,10.0,False,1,10.0,True,,90.505,False,False,26.8,31.6,51.0,1017.4,1.4,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,10.0,1.0,MEDIUM,11.0,False,1,10.0,True,,90.836,False,False,26.9,31.7,51.0,1017.4,1.4,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,11.0,1.0,MEDIUM,12.0,False,1,11.0,False,,92.854,True,False,26.9,31.2,51.0,1017.4,2.0,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,12.0,2.0,HARD,2.0,False,1,16.0,False,,111.685,False,True,26.8,31.6,52.0,1017.4,1.7,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,13.0,2.0,HARD,3.0,False,1,13.0,True,,89.88,False,False,26.8,31.6,52.0,1017.4,1.5,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,14.0,2.0,HARD,4.0,False,1,14.0,True,,90.544,False,False,26.8,31.3,51.0,1017.5,1.8,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,15.0,2.0,HARD,5.0,False,1,14.0,True,,89.963,False,False,26.8,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,16.0,2.0,HARD,6.0,False,1,14.0,True,,90.032,False,False,26.7,31.3,52.0,1017.4,2.2,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,17.0,2.0,HARD,7.0,False,1,14.0,True,,89.772,False,False,26.7,31.2,52.0,1017.5,1.8,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,18.0,2.0,HARD,8.0,False,1,14.0,True,,89.744,False,False,26.7,31.3,52.0,1017.4,1.0,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,19.0,2.0,HARD,9.0,False,1,14.0,True,,90.074,False,False,26.7,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,20.0,2.0,HARD,10.0,False,1,14.0,True,,90.375,False,False,26.7,31.3,52.0,1017.5,1.3,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,21.0,2.0,HARD,11.0,False,1,14.0,True,,90.348,False,False,26.6,31.2,53.0,1017.5,1.5,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,22.0,2.0,HARD,12.0,False,1,14.0,True,,90.376,False,False,26.6,31.0,53.0,1017.5,2.2,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,23.0,2.0,HARD,13.0,False,1,12.0,True,,90.297,False,False,26.6,31.1,53.0,1017.5,1.6,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,24.0,2.0,HARD,14.0,False,1,11.0,True,,90.425,False,False,26.5,31.1,53.0,1017.6,1.8,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,25.0,2.0,HARD,15.0,False,1,11.0,True,,90.24,False,False,26.5,30.9,54.0,1017.6,1.0,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,26.0,2.0,HARD,16.0,False,1,11.0,True,,90.185,False,False,26.5,30.9,54.0,1017.5,1.3,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,27.0,2.0,HARD,17.0,False,1,11.0,True,,90.163,False,False,26.4,30.8,55.0,1017.7,1.7,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,28.0,2.0,HARD,18.0,False,1,11.0,True,,90.32,False,False,26.4,30.7,55.0,1017.7,1.2,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,29.0,2.0,HARD,19.0,False,1,11.0,True,,90.162,False,False,26.4,30.8,55.0,1017.6,1.7,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,30.0,2.0,HARD,20.0,False,12,10.0,True,,90.13,False,False,26.4,30.8,56.0,1017.7,2.8,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,31.0,2.0,HARD,21.0,False,1,11.0,True,,90.696,False,False,26.4,30.5,56.0,1017.7,1.8,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,32.0,2.0,HARD,22.0,False,1,12.0,False,,92.228,True,False,26.4,30.5,56.0,1017.6,2.6,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,33.0,3.0,HARD,1.0,False,1,14.0,False,,110.047,False,True,26.3,30.6,57.0,1017.7,1.8,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,34.0,3.0,HARD,2.0,False,1,14.0,True,,89.589,False,False,26.3,30.4,57.0,1017.7,1.2,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,35.0,3.0,HARD,3.0,False,1,14.0,True,,89.398,False,False,26.3,30.4,57.0,1017.8,2.4,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,36.0,3.0,HARD,4.0,False,1,14.0,True,,88.853,False,False,26.3,30.3,57.0,1017.8,1.7,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,37.0,3.0,HARD,5.0,False,1,14.0,True,,88.798,False,False,26.3,30.3,58.0,1017.7,2.1,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,38.0,3.0,HARD,6.0,False,1,15.0,True,,89.877,False,False,26.2,30.4,58.0,1017.7,1.7,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,39.0,3.0,HARD,7.0,False,1,15.0,True,,89.453,False,False,26.2,30.2,58.0,1017.8,3.3,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,40.0,3.0,HARD,8.0,False,1,13.0,True,,89.037,False,False,26.1,30.2,58.0,1017.8,2.3,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,41.0,3.0,HARD,9.0,False,1,13.0,True,,88.995,False,False,26.2,30.2,58.0,1017.8,0.8,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,42.0,3.0,HARD,10.0,False,1,13.0,True,,88.604,False,False,26.1,30.0,58.0,1017.7,1.9,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,43.0,3.0,HARD,11.0,False,1,13.0,True,,88.804,False,False,26.1,30.1,58.0,1017.8,1.7,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,44.0,3.0,HARD,12.0,False,1,13.0,True,,88.731,False,False,26.1,30.1,58.0,1017.8,1.5,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,45.0,3.0,HARD,13.0,False,1,13.0,True,,88.777,False,False,26.1,30.0,58.0,1017.7,3.2,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,46.0,3.0,HARD,14.0,False,1,13.0,True,,89.006,False,False,26.0,29.8,58.0,1017.8,3.0,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,47.0,3.0,HARD,15.0,False,1,13.0,True,,88.794,False,False,26.0,29.7,59.0,1017.8,1.6,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,48.0,3.0,HARD,16.0,False,1,13.0,True,,88.831,False,False,26.0,29.7,59.0,1017.9,2.5,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,49.0,3.0,HARD,17.0,False,1,13.0,True,,90.413,False,False,26.0,29.5,59.0,1017.9,2.1,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,50.0,3.0,HARD,18.0,False,1,13.0,True,,89.244,False,False,26.0,29.6,59.0,1017.9,2.1,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,51.0,3.0,HARD,19.0,False,1,13.0,True,,89.847,False,False,25.9,29.4,59.0,1017.9,2.8,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,52.0,3.0,HARD,20.0,False,1,13.0,True,,90.945,False,False,25.9,29.4,59.0,1017.9,3.0,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,53.0,3.0,HARD,21.0,False,1,13.0,True,,89.525,False,False,25.9,29.4,60.0,1017.8,2.9,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,54.0,3.0,HARD,22.0,False,1,13.0,True,,89.568,False,False,25.9,29.3,60.0,1017.8,2.0,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,55.0,3.0,HARD,23.0,False,1,12.0,True,,88.618,False,False,25.9,29.4,60.0,1018.0,2.4,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,56.0,3.0,HARD,24.0,False,1,12.0,True,,89.126,False,False,25.9,29.4,60.0,1018.0,2.1,False,2024,24,Abu Dhabi Grand Prix
+STR,Aston Martin,57.0,3.0,HARD,25.0,False,12,12.0,True,,89.334,False,False,25.9,29.3,60.0,1018.0,1.9,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,1.0,1.0,MEDIUM,1.0,True,12,7.0,False,,96.949,False,False,27.0,32.1,49.0,1017.2,2.0,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,2.0,1.0,MEDIUM,2.0,True,126,7.0,False,,110.197,False,False,27.0,32.2,49.0,1017.2,1.3,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,3.0,1.0,MEDIUM,3.0,True,671,7.0,False,,102.283,False,False,27.0,31.8,49.0,1017.2,1.4,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,4.0,1.0,MEDIUM,4.0,True,1,7.0,True,,89.202,False,False,26.9,31.9,50.0,1017.2,1.4,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,5.0,1.0,MEDIUM,5.0,True,1,7.0,True,,90.04,False,False,26.9,31.7,50.0,1017.3,0.8,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,6.0,1.0,MEDIUM,6.0,True,1,7.0,True,,90.186,False,False,26.8,31.8,50.0,1017.4,1.2,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,7.0,1.0,MEDIUM,7.0,True,1,8.0,True,,91.078,False,False,26.8,31.8,50.0,1017.3,0.9,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,8.0,1.0,MEDIUM,8.0,True,1,8.0,True,,90.423,False,False,26.9,31.5,51.0,1017.4,1.8,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,9.0,1.0,MEDIUM,9.0,True,1,9.0,True,,91.089,False,False,26.8,31.6,51.0,1017.4,1.4,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,10.0,1.0,MEDIUM,10.0,True,1,9.0,True,,91.035,False,False,26.9,31.7,51.0,1017.4,1.4,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,11.0,1.0,MEDIUM,11.0,True,1,9.0,True,,90.943,False,False,26.9,31.2,51.0,1017.4,2.0,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,12.0,1.0,MEDIUM,12.0,True,1,9.0,False,,92.565,True,False,26.8,31.6,52.0,1017.4,1.7,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,13.0,2.0,HARD,1.0,True,1,15.0,False,,113.873,False,True,26.8,31.6,52.0,1017.4,1.5,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,14.0,2.0,HARD,2.0,True,1,15.0,True,,89.826,False,False,26.8,31.3,51.0,1017.5,1.8,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,15.0,2.0,HARD,3.0,True,1,15.0,True,,89.899,False,False,26.8,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,16.0,2.0,HARD,4.0,True,1,15.0,True,,90.014,False,False,26.7,31.3,52.0,1017.4,2.2,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,17.0,2.0,HARD,5.0,True,1,15.0,True,,89.941,False,False,26.6,31.2,52.0,1017.5,1.1,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,18.0,2.0,HARD,6.0,True,1,15.0,True,,89.837,False,False,26.7,31.3,52.0,1017.4,1.0,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,19.0,2.0,HARD,7.0,True,1,15.0,True,,90.041,False,False,26.6,31.4,52.0,1017.5,1.1,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,20.0,2.0,HARD,8.0,True,1,15.0,True,,90.819,False,False,26.7,31.3,52.0,1017.5,1.3,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,21.0,2.0,HARD,9.0,True,1,15.0,True,,90.025,False,False,26.6,31.3,53.0,1017.5,1.1,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,22.0,2.0,HARD,10.0,True,1,15.0,True,,90.25,False,False,26.6,31.0,53.0,1017.5,2.2,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,23.0,2.0,HARD,11.0,True,1,13.0,True,,90.293,False,False,26.6,31.1,53.0,1017.5,1.6,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,24.0,2.0,HARD,12.0,True,1,12.0,True,,90.352,False,False,26.5,31.1,53.0,1017.6,1.8,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,25.0,2.0,HARD,13.0,True,1,12.0,True,,90.418,False,False,26.5,30.9,54.0,1017.6,1.0,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,26.0,2.0,HARD,14.0,True,1,12.0,True,,90.514,False,False,26.5,30.9,54.0,1017.5,1.3,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,27.0,2.0,HARD,15.0,True,1,12.0,True,,90.623,False,False,26.4,30.8,55.0,1017.7,1.7,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,28.0,2.0,HARD,16.0,True,1,12.0,True,,90.42,False,False,26.4,30.7,55.0,1017.7,1.2,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,29.0,2.0,HARD,17.0,True,1,13.0,False,,91.849,True,False,26.4,30.8,55.0,1017.6,1.7,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,30.0,3.0,HARD,1.0,True,12,16.0,False,,121.98,True,True,26.4,30.8,56.0,1017.7,2.8,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,31.0,4.0,SOFT,1.0,True,1,16.0,False,,112.368,False,True,26.4,30.5,56.0,1017.7,1.8,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,32.0,4.0,SOFT,2.0,True,1,16.0,True,,87.235,False,False,26.3,30.5,57.0,1017.6,3.0,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,33.0,4.0,SOFT,3.0,True,1,16.0,True,,89.175,False,False,26.3,30.6,57.0,1017.7,1.8,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,34.0,4.0,SOFT,4.0,True,1,16.0,True,,89.457,False,False,26.3,30.3,57.0,1017.6,2.5,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,35.0,4.0,SOFT,5.0,True,1,16.0,True,,89.382,False,False,26.3,30.4,57.0,1017.8,2.4,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,36.0,4.0,SOFT,6.0,True,1,16.0,True,,89.176,False,False,26.3,30.3,58.0,1017.7,2.0,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,37.0,4.0,SOFT,7.0,True,1,16.0,True,,88.996,False,False,26.3,30.3,58.0,1017.7,2.1,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,38.0,4.0,SOFT,8.0,True,1,16.0,True,,88.655,False,False,26.2,30.1,58.0,1017.7,1.1,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,39.0,4.0,SOFT,9.0,True,1,16.0,True,,88.842,False,False,26.2,30.2,58.0,1017.8,3.3,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,40.0,4.0,SOFT,10.0,True,1,16.0,True,,88.917,False,False,26.1,30.1,58.0,1017.8,1.9,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,41.0,4.0,SOFT,11.0,True,1,16.0,True,,88.637,False,False,26.2,30.2,58.0,1017.8,0.8,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,42.0,4.0,SOFT,12.0,True,1,16.0,True,,89.086,False,False,26.1,30.1,58.0,1017.6,2.1,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,43.0,4.0,SOFT,13.0,True,1,16.0,True,,88.89,False,False,26.1,30.1,58.0,1017.8,1.7,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,44.0,4.0,SOFT,14.0,True,1,16.0,True,,91.131,False,False,26.1,30.0,58.0,1017.8,2.4,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,45.0,4.0,SOFT,15.0,True,1,16.0,True,,89.632,False,False,26.1,30.0,58.0,1017.7,3.2,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,46.0,4.0,SOFT,16.0,True,1,16.0,True,,89.66,False,False,26.0,29.7,59.0,1017.8,2.2,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,47.0,4.0,SOFT,17.0,True,1,16.0,True,,90.841,False,False,26.0,29.7,59.0,1017.8,1.6,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,48.0,4.0,SOFT,18.0,True,1,16.0,True,,90.029,False,False,26.0,29.6,59.0,1017.8,1.7,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,49.0,4.0,SOFT,19.0,True,1,16.0,True,,90.332,False,False,26.0,29.5,59.0,1017.9,2.1,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,50.0,4.0,SOFT,20.0,True,1,16.0,True,,91.11,False,False,26.0,29.4,59.0,1017.9,2.0,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,51.0,4.0,SOFT,21.0,True,1,16.0,True,,90.043,False,False,25.9,29.4,59.0,1017.9,2.8,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,52.0,4.0,SOFT,22.0,True,1,16.0,True,,90.322,False,False,25.9,29.4,59.0,1018.0,2.7,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,53.0,4.0,SOFT,23.0,True,1,16.0,True,,90.215,False,False,25.9,29.4,60.0,1017.8,2.9,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,54.0,4.0,SOFT,24.0,True,1,16.0,True,,91.204,False,False,25.9,29.3,60.0,1017.9,3.2,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,55.0,4.0,SOFT,25.0,True,1,16.0,False,,91.958,True,False,25.9,29.4,60.0,1018.0,2.4,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,56.0,5.0,SOFT,4.0,False,12,16.0,False,,112.994,False,True,25.9,29.4,60.0,1018.0,2.4,False,2024,24,Abu Dhabi Grand Prix
+MAG,Haas F1 Team,57.0,5.0,SOFT,5.0,False,1,16.0,True,,85.637,False,False,25.9,29.3,60.0,1018.0,2.6,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,1.0,1.0,MEDIUM,1.0,True,12,17.0,False,,102.007,False,False,27.0,32.1,49.0,1017.2,2.0,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,2.0,1.0,MEDIUM,2.0,True,26,17.0,False,,121.592,False,False,27.0,32.2,49.0,1017.2,1.3,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,3.0,1.0,MEDIUM,3.0,True,671,16.0,False,,94.821,False,False,27.0,31.8,49.0,1017.2,1.4,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,4.0,1.0,MEDIUM,4.0,True,1,16.0,True,,90.115,False,False,26.9,31.9,50.0,1017.2,1.4,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,5.0,1.0,MEDIUM,5.0,True,1,16.0,True,,90.343,False,False,26.9,31.7,50.0,1017.3,0.8,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,6.0,1.0,MEDIUM,6.0,True,1,15.0,True,,90.747,False,False,26.9,31.8,50.0,1017.4,1.7,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,7.0,1.0,MEDIUM,7.0,True,1,15.0,True,,90.436,False,False,26.8,31.8,50.0,1017.3,0.9,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,8.0,1.0,MEDIUM,8.0,True,1,15.0,True,,90.392,False,False,26.9,31.5,51.0,1017.4,1.8,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,9.0,1.0,MEDIUM,9.0,True,1,15.0,True,,90.656,False,False,26.8,31.6,51.0,1017.4,1.4,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,10.0,1.0,MEDIUM,10.0,True,1,15.0,True,,90.79,False,False,26.9,31.7,51.0,1017.4,1.4,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,11.0,1.0,MEDIUM,11.0,True,1,15.0,True,,90.835,False,False,26.9,31.2,51.0,1017.4,2.0,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,12.0,1.0,MEDIUM,12.0,True,1,13.0,True,,90.675,False,False,26.8,31.6,52.0,1017.4,1.7,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,13.0,1.0,MEDIUM,13.0,True,1,11.0,True,,90.727,False,False,26.8,31.6,52.0,1017.4,1.5,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,14.0,1.0,MEDIUM,14.0,True,1,9.0,True,,90.916,False,False,26.8,31.3,51.0,1017.5,1.8,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,15.0,1.0,MEDIUM,15.0,True,1,8.0,True,,90.686,False,False,26.8,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,16.0,1.0,MEDIUM,16.0,True,1,8.0,True,,90.714,False,False,26.7,31.3,52.0,1017.4,2.2,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,17.0,1.0,MEDIUM,17.0,True,1,9.0,True,,92.003,False,False,26.7,31.2,52.0,1017.5,1.8,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,18.0,1.0,MEDIUM,18.0,True,1,9.0,True,,91.196,False,False,26.7,31.3,52.0,1017.4,1.0,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,19.0,1.0,MEDIUM,19.0,True,1,10.0,True,,91.681,False,False,26.7,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,20.0,1.0,MEDIUM,20.0,True,1,10.0,True,,91.265,False,False,26.7,31.3,52.0,1017.5,1.3,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,21.0,1.0,MEDIUM,21.0,True,1,10.0,True,,91.218,False,False,26.6,31.2,53.0,1017.5,1.5,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,22.0,1.0,MEDIUM,22.0,True,1,10.0,False,,92.597,True,False,26.6,31.0,53.0,1017.5,2.2,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,23.0,2.0,HARD,1.0,True,1,16.0,False,,110.323,False,True,26.5,31.0,53.0,1017.5,1.4,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,24.0,2.0,HARD,2.0,True,1,15.0,True,,89.905,False,False,26.5,31.1,53.0,1017.6,1.8,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,25.0,2.0,HARD,3.0,True,1,15.0,True,,89.911,False,False,26.5,30.9,54.0,1017.6,1.0,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,26.0,2.0,HARD,4.0,True,1,15.0,True,,89.863,False,False,26.5,30.9,54.0,1017.5,1.3,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,27.0,2.0,HARD,5.0,True,1,15.0,True,,89.703,False,False,26.4,30.8,55.0,1017.7,1.7,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,28.0,2.0,HARD,6.0,True,1,15.0,True,,89.775,False,False,26.4,30.7,55.0,1017.7,1.2,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,29.0,2.0,HARD,7.0,True,1,15.0,True,,89.582,False,False,26.4,30.8,55.0,1017.6,1.7,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,30.0,2.0,HARD,8.0,True,12,14.0,True,,89.511,False,False,26.4,30.8,56.0,1017.7,2.8,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,31.0,2.0,HARD,9.0,True,1,14.0,True,,89.757,False,False,26.4,30.5,56.0,1017.7,1.8,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,32.0,2.0,HARD,10.0,True,1,14.0,True,,89.904,False,False,26.4,30.5,56.0,1017.6,2.6,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,33.0,2.0,HARD,11.0,True,1,12.0,True,,89.741,False,False,26.3,30.6,57.0,1017.7,1.8,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,34.0,2.0,HARD,12.0,True,1,12.0,True,,89.566,False,False,26.3,30.4,57.0,1017.7,1.2,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,35.0,2.0,HARD,13.0,True,1,12.0,True,,89.49,False,False,26.3,30.4,57.0,1017.8,2.4,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,36.0,2.0,HARD,14.0,True,1,12.0,True,,89.335,False,False,26.3,30.3,57.0,1017.8,1.7,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,37.0,2.0,HARD,15.0,True,1,12.0,True,,89.626,False,False,26.3,30.3,58.0,1017.7,2.1,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,38.0,2.0,HARD,16.0,True,1,11.0,True,,89.462,False,False,26.2,30.4,58.0,1017.7,1.7,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,39.0,2.0,HARD,17.0,True,1,11.0,True,,89.26,False,False,26.2,30.2,58.0,1017.8,3.3,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,40.0,2.0,HARD,18.0,True,1,10.0,True,,89.567,False,False,26.1,30.2,58.0,1017.8,2.3,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,41.0,2.0,HARD,19.0,True,1,10.0,True,,89.2,False,False,26.2,30.2,58.0,1017.8,0.8,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,42.0,2.0,HARD,20.0,True,1,10.0,True,,89.348,False,False,26.1,30.0,58.0,1017.7,1.9,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,43.0,2.0,HARD,21.0,True,1,10.0,True,,89.412,False,False,26.1,30.1,58.0,1017.8,1.7,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,44.0,2.0,HARD,22.0,True,1,10.0,True,,89.432,False,False,26.1,30.1,58.0,1017.8,1.5,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,45.0,2.0,HARD,23.0,True,1,11.0,True,,90.557,False,False,26.1,30.0,58.0,1017.7,3.2,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,46.0,2.0,HARD,24.0,True,1,11.0,True,,89.8,False,False,26.0,29.8,58.0,1017.8,3.0,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,47.0,2.0,HARD,25.0,True,1,11.0,True,,89.505,False,False,26.0,29.7,59.0,1017.8,1.6,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,48.0,2.0,HARD,26.0,True,1,12.0,True,,90.439,False,False,26.0,29.7,59.0,1017.9,2.5,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,49.0,2.0,HARD,27.0,True,1,12.0,True,,89.671,False,False,26.0,29.5,59.0,1017.9,2.1,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,50.0,2.0,HARD,28.0,True,1,12.0,True,,91.091,False,False,26.0,29.6,59.0,1017.9,2.1,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,51.0,2.0,HARD,29.0,True,1,12.0,True,,89.772,False,False,25.9,29.4,59.0,1017.9,2.8,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,52.0,2.0,HARD,30.0,True,1,12.0,True,,89.308,False,False,25.9,29.4,59.0,1017.9,3.0,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,53.0,2.0,HARD,31.0,True,1,12.0,True,,91.043,False,False,25.9,29.4,60.0,1017.8,2.9,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,54.0,2.0,HARD,32.0,True,1,12.0,True,,89.543,False,False,25.9,29.3,60.0,1017.8,2.0,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,55.0,2.0,HARD,33.0,True,1,13.0,True,,90.255,False,False,25.9,29.4,60.0,1018.0,2.4,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,56.0,2.0,HARD,34.0,True,1,13.0,True,,89.429,False,False,25.9,29.4,60.0,1018.0,2.1,False,2024,24,Abu Dhabi Grand Prix
+TSU,RB,57.0,2.0,HARD,35.0,True,12,13.0,True,,89.531,False,False,25.9,29.3,60.0,1018.0,1.9,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,1.0,1.0,MEDIUM,1.0,True,12,15.0,False,,101.19,False,False,27.0,32.1,49.0,1017.2,2.0,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,2.0,1.0,MEDIUM,2.0,True,26,15.0,False,,120.191,False,False,27.0,32.2,49.0,1017.2,1.3,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,3.0,1.0,MEDIUM,3.0,True,671,15.0,False,,95.776,False,False,27.0,31.8,49.0,1017.2,1.4,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,4.0,1.0,MEDIUM,4.0,True,1,15.0,True,,90.06,False,False,26.9,31.9,50.0,1017.2,1.4,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,5.0,1.0,MEDIUM,5.0,True,1,15.0,True,,90.369,False,False,26.9,31.7,50.0,1017.3,0.8,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,6.0,1.0,MEDIUM,6.0,True,1,14.0,True,,90.815,False,False,26.9,31.8,50.0,1017.4,1.7,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,7.0,1.0,MEDIUM,7.0,True,1,14.0,True,,90.317,False,False,26.8,31.8,50.0,1017.3,0.9,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,8.0,1.0,MEDIUM,8.0,True,1,14.0,True,,90.705,False,False,26.9,31.5,51.0,1017.4,1.8,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,9.0,1.0,MEDIUM,9.0,True,1,14.0,True,,90.469,False,False,26.8,31.6,51.0,1017.4,1.4,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,10.0,1.0,MEDIUM,10.0,True,1,14.0,True,,90.748,False,False,26.9,31.7,51.0,1017.4,1.4,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,11.0,1.0,MEDIUM,11.0,True,1,14.0,True,,90.758,False,False,26.9,31.2,51.0,1017.4,2.0,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,12.0,1.0,MEDIUM,12.0,True,1,14.0,False,,92.201,True,False,26.8,31.6,52.0,1017.4,1.7,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,13.0,2.0,HARD,1.0,True,1,16.0,False,,109.973,False,True,26.8,31.6,52.0,1017.4,1.5,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,14.0,2.0,HARD,2.0,True,1,16.0,True,,89.897,False,False,26.8,31.3,51.0,1017.5,1.8,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,15.0,2.0,HARD,3.0,True,1,16.0,True,,89.994,False,False,26.8,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,16.0,2.0,HARD,4.0,True,1,16.0,True,,89.927,False,False,26.7,31.3,52.0,1017.4,2.2,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,17.0,2.0,HARD,5.0,True,1,16.0,True,,89.711,False,False,26.6,31.2,52.0,1017.5,1.1,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,18.0,2.0,HARD,6.0,True,1,16.0,True,,89.854,False,False,26.7,31.3,52.0,1017.4,1.0,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,19.0,2.0,HARD,7.0,True,1,16.0,True,,90.012,False,False,26.6,31.4,52.0,1017.5,1.1,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,20.0,2.0,HARD,8.0,True,1,16.0,True,,90.183,False,False,26.7,31.3,52.0,1017.5,1.3,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,21.0,2.0,HARD,9.0,True,1,16.0,True,,90.23,False,False,26.6,31.3,53.0,1017.5,1.1,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,22.0,2.0,HARD,10.0,True,1,16.0,True,,90.183,False,False,26.6,31.0,53.0,1017.5,2.2,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,23.0,2.0,HARD,11.0,True,1,14.0,True,,89.987,False,False,26.6,31.1,53.0,1017.5,1.6,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,24.0,2.0,HARD,12.0,True,1,13.0,True,,89.99,False,False,26.5,31.1,53.0,1017.6,1.8,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,25.0,2.0,HARD,13.0,True,1,13.0,True,,90.095,False,False,26.5,30.9,54.0,1017.6,1.0,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,26.0,2.0,HARD,14.0,True,1,13.0,True,,90.197,False,False,26.5,30.9,54.0,1017.5,1.3,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,27.0,2.0,HARD,15.0,True,1,13.0,True,,90.326,False,False,26.4,30.8,55.0,1017.7,1.7,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,28.0,2.0,HARD,16.0,True,1,13.0,True,,90.058,False,False,26.4,30.7,55.0,1017.7,1.2,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,29.0,2.0,HARD,17.0,True,1,12.0,True,,90.082,False,False,26.4,30.8,55.0,1017.6,1.7,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,30.0,2.0,HARD,18.0,True,12,12.0,True,,89.835,False,False,26.4,30.8,56.0,1017.7,2.8,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,31.0,2.0,HARD,19.0,True,1,12.0,True,,90.108,False,False,26.4,30.5,56.0,1017.7,1.8,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,32.0,2.0,HARD,20.0,True,1,11.0,True,,89.837,False,False,26.4,30.5,56.0,1017.6,2.6,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,33.0,2.0,HARD,21.0,True,1,10.0,True,,89.712,False,False,26.3,30.6,57.0,1017.7,1.8,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,34.0,2.0,HARD,22.0,True,1,10.0,True,,89.768,False,False,26.3,30.4,57.0,1017.7,1.2,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,35.0,2.0,HARD,23.0,True,1,10.0,True,,89.683,False,False,26.3,30.4,57.0,1017.8,2.4,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,36.0,2.0,HARD,24.0,True,1,10.0,True,,89.539,False,False,26.3,30.3,57.0,1017.8,1.7,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,37.0,2.0,HARD,25.0,True,1,10.0,True,,89.576,False,False,26.3,30.3,58.0,1017.7,2.1,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,38.0,2.0,HARD,26.0,True,1,9.0,True,,89.589,False,False,26.2,30.4,58.0,1017.7,1.7,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,39.0,2.0,HARD,27.0,True,1,9.0,True,,89.536,False,False,26.2,30.2,58.0,1017.8,3.3,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,40.0,2.0,HARD,28.0,True,1,9.0,True,,89.549,False,False,26.1,30.2,58.0,1017.8,2.3,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,41.0,2.0,HARD,29.0,True,1,9.0,True,,89.471,False,False,26.2,30.2,58.0,1017.8,0.8,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,42.0,2.0,HARD,30.0,True,1,9.0,True,,89.615,False,False,26.1,30.0,58.0,1017.7,1.9,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,43.0,2.0,HARD,31.0,True,1,9.0,True,,89.696,False,False,26.1,30.1,58.0,1017.8,1.7,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,44.0,2.0,HARD,32.0,True,1,9.0,True,,89.622,False,False,26.1,30.1,58.0,1017.8,1.5,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,45.0,2.0,HARD,33.0,True,1,9.0,True,,89.475,False,False,26.1,30.0,58.0,1017.7,3.2,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,46.0,2.0,HARD,34.0,True,1,9.0,True,,89.438,False,False,26.0,29.8,58.0,1017.8,3.0,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,47.0,2.0,HARD,35.0,True,1,9.0,True,,89.471,False,False,26.0,29.7,59.0,1017.8,2.2,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,48.0,2.0,HARD,36.0,True,1,9.0,True,,90.058,False,False,26.0,29.7,59.0,1017.9,2.5,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,49.0,2.0,HARD,37.0,True,1,9.0,True,,89.944,False,False,26.0,29.6,59.0,1017.8,1.7,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,50.0,2.0,HARD,38.0,True,1,9.0,True,,89.699,False,False,26.0,29.6,59.0,1017.9,2.1,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,51.0,2.0,HARD,39.0,True,1,10.0,True,,90.973,False,False,26.0,29.4,59.0,1017.9,2.0,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,52.0,2.0,HARD,40.0,True,1,10.0,True,,90.136,False,False,25.9,29.4,59.0,1017.9,3.0,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,53.0,2.0,HARD,41.0,True,1,11.0,True,,91.212,False,False,25.9,29.4,59.0,1018.0,2.7,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,54.0,2.0,HARD,42.0,True,1,11.0,True,,91.529,False,False,25.9,29.3,60.0,1017.8,2.0,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,55.0,2.0,HARD,43.0,True,1,11.0,True,,90.406,False,False,25.9,29.4,60.0,1018.0,2.4,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,56.0,2.0,HARD,44.0,True,1,11.0,True,,91.909,False,False,25.9,29.4,60.0,1018.0,2.1,False,2024,24,Abu Dhabi Grand Prix
+ALB,Williams,57.0,2.0,HARD,45.0,True,12,11.0,True,,90.858,False,False,25.9,29.3,60.0,1018.0,1.9,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,1.0,1.0,MEDIUM,1.0,True,12,14.0,False,,100.718,False,False,27.0,32.1,49.0,1017.2,2.0,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,2.0,1.0,MEDIUM,2.0,True,26,14.0,False,,119.827,False,False,27.0,32.2,49.0,1017.2,1.3,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,3.0,1.0,MEDIUM,3.0,True,671,14.0,False,,95.927,False,False,27.0,31.8,49.0,1017.2,1.4,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,4.0,1.0,MEDIUM,4.0,True,1,14.0,True,,89.966,False,False,26.9,31.9,50.0,1017.2,1.4,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,5.0,1.0,MEDIUM,5.0,True,1,14.0,True,,90.462,False,False,26.9,31.7,50.0,1017.3,0.8,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,6.0,1.0,MEDIUM,6.0,True,1,13.0,True,,89.914,False,False,26.9,31.8,50.0,1017.4,1.7,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,7.0,1.0,MEDIUM,7.0,True,1,13.0,True,,90.541,False,False,26.8,31.8,50.0,1017.3,0.9,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,8.0,1.0,MEDIUM,8.0,True,1,13.0,True,,90.298,False,False,26.9,31.5,51.0,1017.4,1.8,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,9.0,1.0,MEDIUM,9.0,True,1,13.0,True,,90.42,False,False,26.8,31.6,51.0,1017.4,1.4,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,10.0,1.0,MEDIUM,10.0,True,1,13.0,True,,90.523,False,False,26.9,31.7,51.0,1017.4,1.4,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,11.0,1.0,MEDIUM,11.0,True,1,13.0,True,,90.808,False,False,26.9,31.2,51.0,1017.4,2.0,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,12.0,1.0,MEDIUM,12.0,True,1,12.0,False,,92.863,True,False,26.8,31.6,52.0,1017.4,1.7,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,13.0,2.0,HARD,1.0,True,1,17.0,False,,112.329,False,True,26.8,31.6,52.0,1017.4,1.5,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,14.0,2.0,HARD,2.0,True,1,17.0,True,,90.128,False,False,26.8,31.3,51.0,1017.5,1.8,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,15.0,2.0,HARD,3.0,True,1,17.0,True,,90.086,False,False,26.8,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,16.0,2.0,HARD,4.0,True,1,17.0,True,,90.136,False,False,26.7,31.3,52.0,1017.4,2.2,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,17.0,2.0,HARD,5.0,True,1,17.0,True,,90.264,False,False,26.6,31.2,52.0,1017.5,1.1,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,18.0,2.0,HARD,6.0,True,1,17.0,True,,90.04,False,False,26.7,31.3,52.0,1017.4,1.0,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,19.0,2.0,HARD,7.0,True,1,17.0,True,,90.017,False,False,26.6,31.4,52.0,1017.5,1.1,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,20.0,2.0,HARD,8.0,True,1,17.0,True,,89.984,False,False,26.7,31.3,52.0,1017.5,1.3,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,21.0,2.0,HARD,9.0,True,1,17.0,True,,89.928,False,False,26.6,31.3,53.0,1017.5,1.1,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,22.0,2.0,HARD,10.0,True,1,17.0,True,,90.298,False,False,26.6,31.0,53.0,1017.5,2.2,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,23.0,2.0,HARD,11.0,True,1,15.0,True,,89.946,False,False,26.6,31.1,53.0,1017.5,1.6,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,24.0,2.0,HARD,12.0,True,1,14.0,True,,89.935,False,False,26.5,31.1,53.0,1017.6,1.8,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,25.0,2.0,HARD,13.0,True,1,14.0,True,,90.31,False,False,26.5,30.9,54.0,1017.6,1.0,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,26.0,2.0,HARD,14.0,True,1,14.0,True,,90.126,False,False,26.5,30.9,54.0,1017.5,1.3,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,27.0,2.0,HARD,15.0,True,1,14.0,True,,90.238,False,False,26.4,30.8,55.0,1017.7,1.7,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,28.0,2.0,HARD,16.0,True,1,14.0,True,,90.148,False,False,26.4,30.7,55.0,1017.7,1.2,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,29.0,2.0,HARD,17.0,True,1,14.0,True,,90.244,False,False,26.4,30.8,55.0,1017.6,1.7,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,30.0,2.0,HARD,18.0,True,12,13.0,True,,90.241,False,False,26.4,30.8,56.0,1017.7,2.8,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,31.0,2.0,HARD,19.0,True,1,13.0,True,,90.609,False,False,26.4,30.5,56.0,1017.7,1.8,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,32.0,2.0,HARD,20.0,True,1,13.0,True,,90.212,False,False,26.4,30.5,56.0,1017.6,2.6,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,33.0,2.0,HARD,21.0,True,1,11.0,True,,90.014,False,False,26.3,30.6,57.0,1017.7,1.8,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,34.0,2.0,HARD,22.0,True,1,11.0,True,,89.912,False,False,26.3,30.4,57.0,1017.7,1.2,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,35.0,2.0,HARD,23.0,True,1,11.0,True,,89.834,False,False,26.3,30.4,57.0,1017.8,2.4,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,36.0,2.0,HARD,24.0,True,1,11.0,True,,89.753,False,False,26.3,30.3,57.0,1017.8,1.7,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,37.0,2.0,HARD,25.0,True,1,11.0,True,,89.708,False,False,26.3,30.3,58.0,1017.7,2.1,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,38.0,2.0,HARD,26.0,True,1,10.0,True,,89.736,False,False,26.2,30.4,58.0,1017.7,1.7,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,39.0,2.0,HARD,27.0,True,1,10.0,False,,91.75,True,False,26.2,30.2,58.0,1017.8,3.3,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,40.0,3.0,HARD,1.0,True,1,15.0,False,,116.496,False,True,26.1,30.2,58.0,1017.8,2.3,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,41.0,3.0,HARD,2.0,True,1,15.0,True,,88.255,False,False,26.2,30.2,58.0,1017.8,0.8,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,42.0,3.0,HARD,3.0,True,1,15.0,True,,88.303,False,False,26.1,30.1,58.0,1017.6,2.1,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,43.0,3.0,HARD,4.0,True,1,15.0,True,,88.69,False,False,26.1,30.1,58.0,1017.8,1.7,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,44.0,3.0,HARD,5.0,True,1,15.0,True,,88.678,False,False,26.1,30.0,58.0,1017.8,2.4,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,45.0,3.0,HARD,6.0,True,1,15.0,True,,88.689,False,False,26.1,30.0,58.0,1017.7,3.2,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,46.0,3.0,HARD,7.0,True,1,15.0,True,,88.862,False,False,26.0,29.8,58.0,1017.8,3.0,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,47.0,3.0,HARD,8.0,True,1,15.0,True,,88.682,False,False,26.0,29.7,59.0,1017.8,1.6,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,48.0,3.0,HARD,9.0,True,1,15.0,True,,88.619,False,False,26.0,29.7,59.0,1017.9,2.5,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,49.0,3.0,HARD,10.0,True,1,15.0,True,,89.096,False,False,26.0,29.5,59.0,1017.9,2.1,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,50.0,3.0,HARD,11.0,True,1,15.0,True,,90.162,False,False,26.0,29.6,59.0,1017.9,2.1,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,51.0,3.0,HARD,12.0,True,1,14.0,True,,88.732,False,False,25.9,29.4,59.0,1017.9,2.8,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,52.0,3.0,HARD,13.0,True,1,14.0,True,,88.23,False,False,25.9,29.4,59.0,1017.9,3.0,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,53.0,3.0,HARD,14.0,True,1,14.0,True,,88.483,False,False,25.9,29.4,60.0,1017.8,2.9,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,54.0,3.0,HARD,15.0,True,1,14.0,True,,88.022,False,False,25.9,29.3,60.0,1017.8,2.0,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,55.0,3.0,HARD,16.0,True,1,14.0,True,,88.047,False,False,25.9,29.4,60.0,1018.0,2.4,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,56.0,3.0,HARD,17.0,True,12,14.0,True,,87.982,False,False,25.9,29.4,60.0,1018.0,2.1,False,2024,24,Abu Dhabi Grand Prix
+ZHO,Kick Sauber,57.0,3.0,HARD,18.0,True,21,14.0,True,,88.374,False,False,25.9,29.3,60.0,1018.0,1.9,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,1.0,1.0,MEDIUM,1.0,True,12,5.0,False,,95.498,False,False,27.0,32.1,49.0,1017.2,2.0,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,2.0,1.0,MEDIUM,2.0,True,126,5.0,False,,109.887,False,False,27.0,32.2,49.0,1017.2,1.3,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,3.0,1.0,MEDIUM,3.0,True,671,5.0,False,,102.689,False,False,27.0,31.8,49.0,1017.2,1.4,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,4.0,1.0,MEDIUM,4.0,True,1,5.0,True,,89.348,False,False,26.9,31.8,49.0,1017.3,2.6,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,5.0,1.0,MEDIUM,5.0,True,1,5.0,True,,89.968,False,False,26.9,31.7,50.0,1017.3,0.8,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,6.0,1.0,MEDIUM,6.0,True,1,5.0,True,,89.787,False,False,26.8,31.8,50.0,1017.4,1.2,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,7.0,1.0,MEDIUM,7.0,True,1,5.0,True,,89.76,False,False,26.8,31.8,50.0,1017.3,0.9,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,8.0,1.0,MEDIUM,8.0,True,1,5.0,True,,90.089,False,False,26.9,31.9,51.0,1017.3,1.3,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,9.0,1.0,MEDIUM,9.0,True,1,5.0,True,,89.959,False,False,26.8,31.6,51.0,1017.4,1.4,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,10.0,1.0,MEDIUM,10.0,True,1,5.0,True,,90.401,False,False,26.8,31.7,51.0,1017.4,1.7,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,11.0,1.0,MEDIUM,11.0,True,1,5.0,True,,90.744,False,False,26.9,31.2,51.0,1017.4,2.0,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,12.0,1.0,MEDIUM,12.0,True,1,6.0,True,,91.288,False,False,26.8,31.5,51.0,1017.4,2.1,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,13.0,1.0,MEDIUM,13.0,True,1,7.0,False,,92.49,True,False,26.8,31.6,52.0,1017.4,1.5,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,14.0,2.0,HARD,1.0,True,1,11.0,False,,109.649,False,True,26.8,31.3,51.0,1017.5,1.8,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,15.0,2.0,HARD,2.0,True,1,11.0,True,,89.786,False,False,26.8,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,16.0,2.0,HARD,3.0,True,1,11.0,True,,89.985,False,False,26.7,31.3,52.0,1017.4,2.2,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,17.0,2.0,HARD,4.0,True,1,10.0,True,,89.152,False,False,26.7,31.2,52.0,1017.5,1.8,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,18.0,2.0,HARD,5.0,True,1,10.0,True,,89.806,False,False,26.7,31.3,52.0,1017.4,1.0,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,19.0,2.0,HARD,6.0,True,1,9.0,True,,89.496,False,False,26.7,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,20.0,2.0,HARD,7.0,True,1,9.0,True,,89.872,False,False,26.7,31.3,52.0,1017.5,1.3,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,21.0,2.0,HARD,8.0,True,1,9.0,True,,89.891,False,False,26.6,31.2,53.0,1017.5,1.5,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,22.0,2.0,HARD,9.0,True,1,9.0,True,,90.1,False,False,26.6,31.0,53.0,1017.5,2.2,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,23.0,2.0,HARD,10.0,True,1,8.0,True,,89.987,False,False,26.5,31.0,53.0,1017.5,1.4,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,24.0,2.0,HARD,11.0,True,1,8.0,True,,90.006,False,False,26.5,31.1,53.0,1017.6,1.8,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,25.0,2.0,HARD,12.0,True,1,8.0,True,,90.113,False,False,26.5,30.9,54.0,1017.6,0.8,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,26.0,2.0,HARD,13.0,True,1,8.0,True,,89.715,False,False,26.5,30.9,54.0,1017.5,1.3,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,27.0,2.0,HARD,14.0,True,1,8.0,True,,89.808,False,False,26.5,30.8,54.0,1017.6,1.8,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,28.0,2.0,HARD,15.0,True,1,8.0,True,,89.572,False,False,26.4,30.7,55.0,1017.7,1.2,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,29.0,2.0,HARD,16.0,True,1,8.0,True,,89.784,False,False,26.4,30.8,55.0,1017.6,1.4,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,30.0,2.0,HARD,17.0,True,12,7.0,True,,89.322,False,False,26.4,30.8,56.0,1017.7,2.8,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,31.0,2.0,HARD,18.0,True,21,7.0,True,,89.727,False,False,26.4,30.6,56.0,1017.6,2.1,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,32.0,2.0,HARD,19.0,True,1,7.0,True,,89.676,False,False,26.4,30.5,56.0,1017.6,2.6,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,33.0,2.0,HARD,20.0,True,1,7.0,True,,89.331,False,False,26.3,30.5,57.0,1017.6,3.0,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,34.0,2.0,HARD,21.0,True,1,7.0,True,,89.535,False,False,26.3,30.4,57.0,1017.7,1.2,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,35.0,2.0,HARD,22.0,True,1,6.0,True,,89.358,False,False,26.3,30.3,57.0,1017.6,2.5,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,36.0,2.0,HARD,23.0,True,1,6.0,True,,89.457,False,False,26.3,30.3,57.0,1017.8,1.7,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,37.0,2.0,HARD,24.0,True,1,6.0,True,,89.277,False,False,26.3,30.3,58.0,1017.7,2.0,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,38.0,2.0,HARD,25.0,True,1,6.0,True,,89.682,False,False,26.2,30.4,58.0,1017.7,1.7,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,39.0,2.0,HARD,26.0,True,1,6.0,True,,89.234,False,False,26.2,30.1,58.0,1017.7,1.1,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,40.0,2.0,HARD,27.0,True,1,7.0,True,,90.404,False,False,26.1,30.2,58.0,1017.8,2.3,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,41.0,2.0,HARD,28.0,True,1,7.0,True,,89.416,False,False,26.1,30.1,58.0,1017.8,1.9,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,42.0,2.0,HARD,29.0,True,1,7.0,True,,89.379,False,False,26.1,30.0,58.0,1017.7,1.9,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,43.0,2.0,HARD,30.0,True,1,8.0,True,,90.47,False,False,26.1,30.1,58.0,1017.6,2.1,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,44.0,2.0,HARD,31.0,True,1,8.0,True,,89.595,False,False,26.1,30.1,58.0,1017.8,1.5,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,45.0,2.0,HARD,32.0,True,1,8.0,True,,89.756,False,False,26.1,30.0,58.0,1017.8,2.4,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,46.0,2.0,HARD,33.0,True,1,8.0,True,,89.592,False,False,26.0,29.8,58.0,1017.8,3.0,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,47.0,2.0,HARD,34.0,True,1,8.0,True,,89.331,False,False,26.0,29.7,59.0,1017.8,2.2,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,48.0,2.0,HARD,35.0,True,1,8.0,True,,89.573,False,False,26.0,29.7,59.0,1017.9,2.5,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,49.0,2.0,HARD,36.0,True,1,8.0,True,,89.359,False,False,26.0,29.6,59.0,1017.8,1.7,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,50.0,2.0,HARD,37.0,True,1,8.0,True,,89.595,False,False,26.0,29.6,59.0,1017.9,2.1,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,51.0,2.0,HARD,38.0,True,1,8.0,True,,89.448,False,False,26.0,29.4,59.0,1017.9,2.0,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,52.0,2.0,HARD,39.0,True,1,8.0,True,,89.518,False,False,25.9,29.4,59.0,1017.9,3.0,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,53.0,2.0,HARD,40.0,True,1,8.0,True,,90.107,False,False,25.9,29.4,59.0,1018.0,2.7,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,54.0,2.0,HARD,41.0,True,1,8.0,True,,89.819,False,False,25.9,29.3,60.0,1017.8,2.0,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,55.0,2.0,HARD,42.0,True,1,8.0,True,,89.939,False,False,25.9,29.3,60.0,1017.9,3.2,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,56.0,2.0,HARD,43.0,True,1,8.0,True,,89.991,False,False,25.9,29.4,60.0,1018.0,2.1,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,57.0,2.0,HARD,44.0,True,12,8.0,True,,90.284,False,False,25.9,29.4,60.0,1018.0,2.4,False,2024,24,Abu Dhabi Grand Prix
+HUL,Haas F1 Team,58.0,2.0,HARD,45.0,True,1,8.0,True,,90.04,False,False,25.9,29.3,60.0,1018.0,2.6,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,1.0,1.0,MEDIUM,1.0,True,12,10.0,False,,99.017,False,False,27.0,32.1,49.0,1017.2,2.0,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,2.0,1.0,MEDIUM,2.0,True,126,10.0,False,,114.148,False,False,27.0,32.2,49.0,1017.2,1.3,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,3.0,1.0,MEDIUM,3.0,True,671,11.0,False,,100.324,False,False,27.0,31.8,49.0,1017.2,1.4,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,4.0,1.0,MEDIUM,4.0,True,1,11.0,True,,89.738,False,False,26.9,31.9,50.0,1017.2,1.4,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,5.0,1.0,MEDIUM,5.0,True,1,11.0,True,,89.869,False,False,26.9,31.7,50.0,1017.3,0.8,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,6.0,1.0,MEDIUM,6.0,True,1,11.0,True,,90.563,False,False,26.9,31.8,50.0,1017.4,1.7,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,7.0,1.0,MEDIUM,7.0,True,1,11.0,True,,90.264,False,False,26.8,31.8,50.0,1017.3,0.9,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,8.0,1.0,MEDIUM,8.0,True,1,11.0,True,,90.345,False,False,26.9,31.5,51.0,1017.4,1.8,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,9.0,1.0,MEDIUM,9.0,True,1,11.0,True,,90.303,False,False,26.8,31.6,51.0,1017.4,1.4,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,10.0,1.0,MEDIUM,10.0,True,1,11.0,True,,90.759,False,False,26.9,31.7,51.0,1017.4,1.4,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,11.0,1.0,MEDIUM,11.0,True,1,10.0,True,,90.989,False,False,26.9,31.2,51.0,1017.4,2.0,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,12.0,1.0,MEDIUM,12.0,True,1,11.0,True,,91.887,False,False,26.8,31.6,52.0,1017.4,1.7,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,13.0,1.0,MEDIUM,13.0,True,1,10.0,True,,91.234,False,False,26.8,31.6,52.0,1017.4,1.5,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,14.0,1.0,MEDIUM,14.0,True,1,8.0,True,,90.795,False,False,26.8,31.3,51.0,1017.5,1.8,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,15.0,1.0,MEDIUM,15.0,True,1,7.0,True,,90.46,False,False,26.8,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,16.0,1.0,MEDIUM,16.0,True,1,7.0,True,,90.62,False,False,26.7,31.3,52.0,1017.4,2.2,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,17.0,1.0,MEDIUM,17.0,True,1,7.0,True,,90.556,False,False,26.7,31.2,52.0,1017.5,1.8,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,18.0,1.0,MEDIUM,18.0,True,1,7.0,True,,90.723,False,False,26.7,31.3,52.0,1017.4,1.0,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,19.0,1.0,MEDIUM,19.0,True,1,7.0,True,,90.896,False,False,26.7,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,20.0,1.0,MEDIUM,20.0,True,1,7.0,True,,90.725,False,False,26.7,31.3,52.0,1017.5,1.3,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,21.0,1.0,MEDIUM,21.0,True,1,6.0,True,,90.796,False,False,26.6,31.2,53.0,1017.5,1.5,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,22.0,1.0,MEDIUM,22.0,True,1,6.0,True,,91.167,False,False,26.6,31.0,53.0,1017.5,2.2,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,23.0,1.0,MEDIUM,23.0,True,1,9.0,False,,94.497,True,False,26.5,31.0,53.0,1017.5,1.4,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,24.0,2.0,HARD,1.0,True,1,16.0,False,,116.467,True,True,26.5,31.1,53.0,1017.6,1.8,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,25.0,3.0,HARD,2.0,False,1,18.0,False,,110.532,False,True,26.5,30.9,54.0,1017.6,1.0,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,26.0,3.0,HARD,3.0,False,1,18.0,True,,89.611,False,False,26.5,30.8,54.0,1017.6,1.8,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,27.0,3.0,HARD,4.0,False,1,18.0,True,,89.637,False,False,26.4,30.8,55.0,1017.7,1.7,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,28.0,3.0,HARD,5.0,False,1,18.0,True,,89.585,False,False,26.4,30.8,55.0,1017.6,1.4,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,29.0,3.0,HARD,6.0,False,1,18.0,False,,92.322,True,False,26.4,30.8,55.0,1017.6,1.7,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,30.0,4.0,HARD,7.0,False,12,17.0,False,,123.413,False,True,26.4,30.6,56.0,1017.6,2.1,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,31.0,4.0,HARD,8.0,False,1,17.0,True,,89.599,False,False,26.4,30.5,56.0,1017.6,2.6,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,32.0,4.0,HARD,9.0,False,1,17.0,True,,89.434,False,False,26.3,30.5,57.0,1017.6,3.0,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,33.0,4.0,HARD,10.0,False,1,17.0,True,,89.25,False,False,26.3,30.4,57.0,1017.7,1.2,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,34.0,4.0,HARD,11.0,False,1,17.0,True,,89.315,False,False,26.3,30.3,57.0,1017.6,2.5,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,35.0,4.0,HARD,12.0,False,1,17.0,True,,89.143,False,False,26.3,30.3,57.0,1017.8,1.7,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,36.0,4.0,HARD,13.0,False,1,17.0,True,,89.307,False,False,26.3,30.3,58.0,1017.7,2.0,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,37.0,4.0,HARD,14.0,False,1,17.0,True,,89.562,False,False,26.2,30.4,58.0,1017.7,1.7,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,38.0,4.0,HARD,15.0,False,1,17.0,True,,89.492,False,False,26.2,30.1,58.0,1017.7,1.1,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,39.0,4.0,HARD,16.0,False,1,17.0,True,,89.459,False,False,26.1,30.2,58.0,1017.8,2.3,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,40.0,4.0,HARD,17.0,False,1,17.0,True,,89.195,False,False,26.1,30.1,58.0,1017.8,1.9,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,41.0,4.0,HARD,18.0,False,1,17.0,True,,89.079,False,False,26.1,30.0,58.0,1017.7,1.9,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,42.0,4.0,HARD,19.0,False,1,17.0,True,,88.994,False,False,26.1,30.1,58.0,1017.6,2.1,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,43.0,4.0,HARD,20.0,False,1,17.0,True,,91.416,False,False,26.1,30.1,58.0,1017.8,1.5,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,44.0,4.0,HARD,21.0,False,1,17.0,True,,89.297,False,False,26.1,30.0,58.0,1017.8,2.4,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,45.0,4.0,HARD,22.0,False,1,17.0,True,,89.188,False,False,26.0,29.8,58.0,1017.8,3.0,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,46.0,4.0,HARD,23.0,False,1,17.0,True,,89.048,False,False,26.0,29.7,59.0,1017.8,2.2,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,47.0,4.0,HARD,24.0,False,1,17.0,True,,91.416,False,False,26.0,29.7,59.0,1017.9,2.5,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,48.0,4.0,HARD,25.0,False,1,17.0,True,,89.587,False,False,26.0,29.6,59.0,1017.8,1.7,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,49.0,4.0,HARD,26.0,False,1,17.0,True,,89.558,False,False,26.0,29.6,59.0,1017.9,2.1,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,50.0,4.0,HARD,27.0,False,1,17.0,True,,88.851,False,False,26.0,29.4,59.0,1017.9,2.0,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,51.0,4.0,HARD,28.0,False,1,17.0,True,,88.96,False,False,25.9,29.4,59.0,1017.9,3.0,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,52.0,4.0,HARD,29.0,False,1,17.0,True,,88.751,False,False,25.9,29.4,59.0,1018.0,2.7,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,53.0,4.0,HARD,30.0,False,1,17.0,True,,88.803,False,False,25.9,29.3,60.0,1017.8,2.0,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,54.0,4.0,HARD,31.0,False,1,17.0,True,,88.819,False,False,25.9,29.3,60.0,1017.9,3.2,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,55.0,4.0,HARD,32.0,False,1,17.0,True,,89.184,False,False,25.9,29.4,60.0,1018.0,2.4,False,2024,24,Abu Dhabi Grand Prix
+LAW,RB,56.0,4.0,HARD,33.0,False,12,,False,,,False,False,25.9,29.4,60.0,1018.0,2.4,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,1.0,1.0,MEDIUM,1.0,True,12,1.0,False,,91.142,False,False,27.0,32.1,49.0,1017.2,2.0,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,2.0,1.0,MEDIUM,2.0,True,126,1.0,False,,108.349,False,False,27.0,32.2,49.0,1017.2,1.3,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,3.0,1.0,MEDIUM,3.0,True,671,1.0,False,,103.313,False,False,27.0,31.8,49.0,1017.2,1.4,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,4.0,1.0,MEDIUM,4.0,True,1,1.0,True,,89.01,False,False,26.9,31.8,49.0,1017.3,2.6,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,5.0,1.0,MEDIUM,5.0,True,1,1.0,True,,89.104,False,False,26.9,31.7,50.0,1017.3,0.8,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,6.0,1.0,MEDIUM,6.0,True,1,1.0,True,,89.361,False,False,26.8,31.8,50.0,1017.4,1.2,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,7.0,1.0,MEDIUM,7.0,True,1,1.0,True,,89.024,False,False,26.8,31.8,50.0,1017.3,0.9,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,8.0,1.0,MEDIUM,8.0,True,1,1.0,True,,88.86,False,False,26.9,31.9,51.0,1017.3,1.3,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,9.0,1.0,MEDIUM,9.0,True,1,1.0,True,,89.007,False,False,26.8,31.6,51.0,1017.4,1.4,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,10.0,1.0,MEDIUM,10.0,True,1,1.0,True,,89.244,False,False,26.8,31.7,51.0,1017.4,1.7,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,11.0,1.0,MEDIUM,11.0,True,1,1.0,True,,89.128,False,False,26.9,31.2,51.0,1017.4,2.0,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,12.0,1.0,MEDIUM,12.0,True,1,1.0,True,,89.084,False,False,26.8,31.5,51.0,1017.4,2.1,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,13.0,1.0,MEDIUM,13.0,True,1,1.0,True,,89.272,False,False,26.8,31.6,52.0,1017.4,1.5,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,14.0,1.0,MEDIUM,14.0,True,1,1.0,True,,89.039,False,False,26.8,31.5,52.0,1017.5,2.5,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,15.0,1.0,MEDIUM,15.0,True,1,1.0,True,,89.07,False,False,26.8,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,16.0,1.0,MEDIUM,16.0,True,1,1.0,True,,88.951,False,False,26.8,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,17.0,1.0,MEDIUM,17.0,True,1,1.0,True,,88.955,False,False,26.7,31.2,52.0,1017.5,1.8,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,18.0,1.0,MEDIUM,18.0,True,1,1.0,True,,89.222,False,False,26.6,31.2,52.0,1017.5,1.1,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,19.0,1.0,MEDIUM,19.0,True,1,1.0,True,,89.139,False,False,26.7,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,20.0,1.0,MEDIUM,20.0,True,1,1.0,True,,89.213,False,False,26.6,31.4,52.0,1017.5,1.1,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,21.0,1.0,MEDIUM,21.0,True,1,1.0,True,,89.133,False,False,26.6,31.2,53.0,1017.5,1.5,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,22.0,1.0,MEDIUM,22.0,True,1,1.0,True,,89.189,False,False,26.6,31.3,53.0,1017.5,1.1,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,23.0,1.0,MEDIUM,23.0,True,1,1.0,True,,89.262,False,False,26.5,31.0,53.0,1017.5,1.4,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,24.0,1.0,MEDIUM,24.0,True,1,1.0,True,,89.484,False,False,26.6,31.1,53.0,1017.5,1.6,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,25.0,1.0,MEDIUM,25.0,True,1,1.0,True,,89.21,False,False,26.5,30.9,54.0,1017.6,0.8,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,26.0,1.0,MEDIUM,26.0,True,1,1.0,False,,91.567,True,False,26.5,30.9,54.0,1017.6,1.0,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,27.0,2.0,HARD,1.0,True,1,1.0,False,,107.513,False,True,26.5,30.8,54.0,1017.6,1.8,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,28.0,2.0,HARD,2.0,True,1,1.0,True,,88.325,False,False,26.4,30.8,55.0,1017.7,1.7,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,29.0,2.0,HARD,3.0,True,1,1.0,True,,88.439,False,False,26.4,30.8,55.0,1017.6,1.4,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,30.0,2.0,HARD,4.0,True,1,1.0,True,,88.235,False,False,26.4,30.8,55.0,1017.6,1.7,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,31.0,2.0,HARD,5.0,True,12,1.0,True,,88.362,False,False,26.4,30.6,56.0,1017.6,2.1,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,32.0,2.0,HARD,6.0,True,1,1.0,True,,88.414,False,False,26.4,30.5,56.0,1017.7,1.8,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,33.0,2.0,HARD,7.0,True,1,1.0,True,,88.126,False,False,26.3,30.5,57.0,1017.6,3.0,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,34.0,2.0,HARD,8.0,True,1,1.0,True,,88.108,False,False,26.3,30.6,57.0,1017.7,1.8,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,35.0,2.0,HARD,9.0,True,1,1.0,True,,87.974,False,False,26.3,30.3,57.0,1017.6,2.5,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,36.0,2.0,HARD,10.0,True,1,1.0,True,,87.875,False,False,26.3,30.4,57.0,1017.8,2.4,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,37.0,2.0,HARD,11.0,True,1,1.0,True,,88.076,False,False,26.3,30.3,58.0,1017.7,2.0,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,38.0,2.0,HARD,12.0,True,1,1.0,True,,87.907,False,False,26.3,30.3,58.0,1017.7,2.1,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,39.0,2.0,HARD,13.0,True,1,1.0,True,,87.76,False,False,26.2,30.1,58.0,1017.7,1.1,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,40.0,2.0,HARD,14.0,True,1,1.0,True,,87.707,False,False,26.2,30.2,58.0,1017.8,3.3,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,41.0,2.0,HARD,15.0,True,1,1.0,True,,87.857,False,False,26.1,30.2,58.0,1017.8,2.3,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,42.0,2.0,HARD,16.0,True,1,1.0,True,,88.162,False,False,26.2,30.2,58.0,1017.8,0.8,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,43.0,2.0,HARD,17.0,True,1,1.0,True,,88.002,False,False,26.1,30.0,58.0,1017.7,1.9,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,44.0,2.0,HARD,18.0,True,1,1.0,True,,87.962,False,False,26.1,30.1,58.0,1017.8,1.7,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,45.0,2.0,HARD,19.0,True,1,1.0,True,,88.055,False,False,26.1,30.1,58.0,1017.8,1.5,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,46.0,2.0,HARD,20.0,True,1,1.0,True,,88.078,False,False,26.1,30.0,58.0,1017.7,3.2,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,47.0,2.0,HARD,21.0,True,1,1.0,True,,88.237,False,False,26.0,29.8,58.0,1017.8,3.0,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,48.0,2.0,HARD,22.0,True,1,1.0,True,,88.205,False,False,26.0,29.7,59.0,1017.8,1.6,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,49.0,2.0,HARD,23.0,True,1,1.0,True,,88.371,False,False,26.0,29.7,59.0,1017.9,2.5,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,50.0,2.0,HARD,24.0,True,1,1.0,True,,88.128,False,False,26.0,29.5,59.0,1017.9,2.1,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,51.0,2.0,HARD,25.0,True,1,1.0,True,,87.867,False,False,26.0,29.6,59.0,1017.9,2.1,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,52.0,2.0,HARD,26.0,True,1,1.0,True,,87.438,False,False,25.9,29.4,59.0,1017.9,2.8,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,53.0,2.0,HARD,27.0,True,1,1.0,True,,87.52,False,False,25.9,29.4,59.0,1017.9,3.0,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,54.0,2.0,HARD,28.0,True,1,1.0,True,,88.124,False,False,25.9,29.4,60.0,1017.8,2.9,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,55.0,2.0,HARD,29.0,True,1,1.0,True,,87.647,False,False,25.9,29.3,60.0,1017.8,2.0,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,56.0,2.0,HARD,30.0,True,1,1.0,True,,87.698,False,False,25.9,29.3,60.0,1017.9,3.2,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,57.0,2.0,HARD,31.0,True,1,1.0,True,,87.929,False,False,25.9,29.4,60.0,1018.0,2.1,False,2024,24,Abu Dhabi Grand Prix
+NOR,McLaren,58.0,2.0,HARD,32.0,True,12,1.0,True,,89.858,False,False,25.9,29.4,60.0,1018.0,2.4,False,2024,24,Abu Dhabi Grand Prix
+COL,Williams,1.0,1.0,MEDIUM,1.0,True,12,18.0,False,,102.506,False,False,27.0,32.1,49.0,1017.2,2.0,False,2024,24,Abu Dhabi Grand Prix
+COL,Williams,2.0,1.0,MEDIUM,2.0,True,26,18.0,False,,122.028,False,False,27.0,32.2,49.0,1017.2,1.3,False,2024,24,Abu Dhabi Grand Prix
+COL,Williams,3.0,1.0,MEDIUM,3.0,True,671,19.0,False,,130.71,True,False,27.0,31.8,49.0,1017.2,1.4,False,2024,24,Abu Dhabi Grand Prix
+COL,Williams,4.0,2.0,HARD,1.0,True,1,19.0,False,,115.146,False,True,26.9,31.9,50.0,1017.2,1.4,False,2024,24,Abu Dhabi Grand Prix
+COL,Williams,5.0,2.0,HARD,2.0,True,1,19.0,True,,89.411,False,False,26.8,31.8,50.0,1017.4,1.2,False,2024,24,Abu Dhabi Grand Prix
+COL,Williams,6.0,2.0,HARD,3.0,True,1,19.0,True,,89.861,False,False,26.8,31.8,50.0,1017.3,0.9,False,2024,24,Abu Dhabi Grand Prix
+COL,Williams,7.0,2.0,HARD,4.0,True,1,19.0,True,,90.034,False,False,26.9,31.9,51.0,1017.3,1.3,False,2024,24,Abu Dhabi Grand Prix
+COL,Williams,8.0,2.0,HARD,5.0,True,1,19.0,True,,90.27,False,False,26.8,31.6,51.0,1017.4,1.4,False,2024,24,Abu Dhabi Grand Prix
+COL,Williams,9.0,2.0,HARD,6.0,True,1,19.0,True,,89.938,False,False,26.8,31.7,51.0,1017.4,1.7,False,2024,24,Abu Dhabi Grand Prix
+COL,Williams,10.0,2.0,HARD,7.0,True,1,19.0,True,,90.4,False,False,26.9,31.2,51.0,1017.4,2.0,False,2024,24,Abu Dhabi Grand Prix
+COL,Williams,11.0,2.0,HARD,8.0,True,1,19.0,True,,90.459,False,False,26.8,31.5,51.0,1017.4,2.1,False,2024,24,Abu Dhabi Grand Prix
+COL,Williams,12.0,2.0,HARD,9.0,True,1,19.0,True,,90.208,False,False,26.8,31.6,52.0,1017.4,1.5,False,2024,24,Abu Dhabi Grand Prix
+COL,Williams,13.0,2.0,HARD,10.0,True,1,19.0,True,,90.26,False,False,26.8,31.5,52.0,1017.5,2.5,False,2024,24,Abu Dhabi Grand Prix
+COL,Williams,14.0,2.0,HARD,11.0,True,1,19.0,True,,92.731,False,False,26.8,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+COL,Williams,15.0,2.0,HARD,12.0,True,1,19.0,True,,92.892,False,False,26.8,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+COL,Williams,16.0,2.0,HARD,13.0,True,1,19.0,True,,90.464,False,False,26.7,31.2,52.0,1017.5,1.8,False,2024,24,Abu Dhabi Grand Prix
+COL,Williams,17.0,2.0,HARD,14.0,True,1,19.0,True,,90.197,False,False,26.6,31.2,52.0,1017.5,1.1,False,2024,24,Abu Dhabi Grand Prix
+COL,Williams,18.0,2.0,HARD,15.0,True,1,19.0,True,,90.259,False,False,26.7,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+COL,Williams,19.0,2.0,HARD,16.0,True,1,19.0,True,,90.441,False,False,26.6,31.4,52.0,1017.5,1.1,False,2024,24,Abu Dhabi Grand Prix
+COL,Williams,20.0,2.0,HARD,17.0,True,1,19.0,True,,90.066,False,False,26.6,31.2,53.0,1017.5,1.5,False,2024,24,Abu Dhabi Grand Prix
+COL,Williams,21.0,2.0,HARD,18.0,True,1,19.0,True,,90.149,False,False,26.6,31.3,53.0,1017.5,1.1,False,2024,24,Abu Dhabi Grand Prix
+COL,Williams,22.0,2.0,HARD,19.0,True,1,19.0,True,,90.317,False,False,26.5,31.0,53.0,1017.5,1.4,False,2024,24,Abu Dhabi Grand Prix
+COL,Williams,23.0,2.0,HARD,20.0,True,1,19.0,True,,90.387,False,False,26.6,31.1,53.0,1017.5,1.6,False,2024,24,Abu Dhabi Grand Prix
+COL,Williams,24.0,2.0,HARD,21.0,True,1,19.0,True,,90.528,False,False,26.5,30.9,54.0,1017.6,0.8,False,2024,24,Abu Dhabi Grand Prix
+COL,Williams,25.0,2.0,HARD,22.0,True,1,19.0,True,,90.254,False,False,26.5,30.9,54.0,1017.6,1.0,False,2024,24,Abu Dhabi Grand Prix
+COL,Williams,26.0,2.0,HARD,23.0,True,1,19.0,False,,100.514,True,False,26.5,30.8,54.0,1017.6,1.8,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,1.0,1.0,HARD,1.0,True,12,12.0,False,,99.884,False,False,27.0,32.1,49.0,1017.2,2.0,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,2.0,1.0,HARD,2.0,True,126,12.0,False,,116.731,False,False,27.0,32.2,49.0,1017.2,1.3,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,3.0,1.0,HARD,3.0,True,671,12.0,False,,97.736,False,False,27.0,31.8,49.0,1017.2,1.4,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,4.0,1.0,HARD,4.0,True,1,12.0,True,,89.666,False,False,26.9,31.9,50.0,1017.2,1.4,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,5.0,1.0,HARD,5.0,True,1,12.0,True,,89.733,False,False,26.9,31.7,50.0,1017.3,0.8,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,6.0,1.0,HARD,6.0,True,1,12.0,True,,90.693,False,False,26.9,31.8,50.0,1017.4,1.7,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,7.0,1.0,HARD,7.0,True,1,12.0,True,,90.355,False,False,26.8,31.8,50.0,1017.3,0.9,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,8.0,1.0,HARD,8.0,True,1,12.0,True,,90.218,False,False,26.9,31.5,51.0,1017.4,1.8,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,9.0,1.0,HARD,9.0,True,1,12.0,True,,90.296,False,False,26.8,31.6,51.0,1017.4,1.4,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,10.0,1.0,HARD,10.0,True,1,12.0,True,,90.655,False,False,26.9,31.7,51.0,1017.4,1.4,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,11.0,1.0,HARD,11.0,True,1,12.0,True,,91.066,False,False,26.9,31.2,51.0,1017.4,2.0,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,12.0,1.0,HARD,12.0,True,1,10.0,True,,89.955,False,False,26.8,31.6,52.0,1017.4,1.7,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,13.0,1.0,HARD,13.0,True,1,9.0,True,,90.28,False,False,26.8,31.6,52.0,1017.4,1.5,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,14.0,1.0,HARD,14.0,True,1,7.0,True,,90.038,False,False,26.8,31.3,51.0,1017.5,1.8,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,15.0,1.0,HARD,15.0,True,1,6.0,True,,89.872,False,False,26.8,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,16.0,1.0,HARD,16.0,True,1,6.0,True,,89.966,False,False,26.7,31.3,52.0,1017.4,2.2,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,17.0,1.0,HARD,17.0,True,1,6.0,True,,89.637,False,False,26.7,31.2,52.0,1017.5,1.8,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,18.0,1.0,HARD,18.0,True,1,6.0,True,,89.756,False,False,26.7,31.3,52.0,1017.4,1.0,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,19.0,1.0,HARD,19.0,True,1,6.0,True,,89.849,False,False,26.7,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,20.0,1.0,HARD,20.0,True,1,6.0,True,,89.807,False,False,26.7,31.3,52.0,1017.5,1.3,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,21.0,1.0,HARD,21.0,True,1,5.0,True,,89.719,False,False,26.6,31.2,53.0,1017.5,1.5,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,22.0,1.0,HARD,22.0,True,1,5.0,True,,89.655,False,False,26.6,31.0,53.0,1017.5,2.2,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,23.0,1.0,HARD,23.0,True,1,5.0,True,,89.787,False,False,26.5,31.0,53.0,1017.5,1.4,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,24.0,1.0,HARD,24.0,True,1,5.0,True,,89.698,False,False,26.5,31.1,53.0,1017.6,1.8,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,25.0,1.0,HARD,25.0,True,1,5.0,True,,89.616,False,False,26.5,30.9,54.0,1017.6,0.8,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,26.0,1.0,HARD,26.0,True,1,5.0,True,,89.833,False,False,26.5,30.9,54.0,1017.5,1.3,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,27.0,1.0,HARD,27.0,True,1,4.0,True,,89.844,False,False,26.5,30.8,54.0,1017.6,1.8,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,28.0,1.0,HARD,28.0,True,1,4.0,True,,89.481,False,False,26.4,30.7,55.0,1017.7,1.2,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,29.0,1.0,HARD,29.0,True,1,4.0,True,,89.756,False,False,26.4,30.8,55.0,1017.6,1.4,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,30.0,1.0,HARD,30.0,True,1,3.0,True,,89.486,False,False,26.4,30.8,56.0,1017.7,2.8,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,31.0,1.0,HARD,31.0,True,12,3.0,True,,89.714,False,False,26.4,30.6,56.0,1017.6,2.1,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,32.0,1.0,HARD,32.0,True,1,3.0,True,,89.802,False,False,26.4,30.5,56.0,1017.6,2.6,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,33.0,1.0,HARD,33.0,True,1,3.0,True,,89.589,False,False,26.3,30.5,57.0,1017.6,3.0,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,34.0,1.0,HARD,34.0,True,1,4.0,False,,91.792,True,False,26.3,30.4,57.0,1017.7,1.2,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,35.0,2.0,MEDIUM,2.0,False,1,7.0,False,,108.722,False,True,26.3,30.3,57.0,1017.6,2.5,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,36.0,2.0,MEDIUM,3.0,False,1,7.0,True,,87.803,False,False,26.3,30.3,57.0,1017.8,1.7,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,37.0,2.0,MEDIUM,4.0,False,1,7.0,True,,87.741,False,False,26.3,30.3,58.0,1017.7,2.0,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,38.0,2.0,MEDIUM,5.0,False,1,7.0,True,,88.061,False,False,26.2,30.4,58.0,1017.7,1.7,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,39.0,2.0,MEDIUM,6.0,False,1,7.0,True,,88.001,False,False,26.2,30.1,58.0,1017.7,1.1,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,40.0,2.0,MEDIUM,7.0,False,1,6.0,True,,87.726,False,False,26.1,30.2,58.0,1017.8,2.3,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,41.0,2.0,MEDIUM,8.0,False,1,6.0,True,,88.653,False,False,26.1,30.1,58.0,1017.8,1.9,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,42.0,2.0,MEDIUM,9.0,False,1,5.0,True,,87.692,False,False,26.1,30.0,58.0,1017.7,1.9,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,43.0,2.0,MEDIUM,10.0,False,1,5.0,True,,87.556,False,False,26.1,30.1,58.0,1017.6,2.1,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,44.0,2.0,MEDIUM,11.0,False,1,5.0,True,,87.278,False,False,26.1,30.1,58.0,1017.8,1.5,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,45.0,2.0,MEDIUM,12.0,False,1,5.0,True,,87.629,False,False,26.1,30.0,58.0,1017.8,2.4,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,46.0,2.0,MEDIUM,13.0,False,1,5.0,True,,87.571,False,False,26.0,29.8,58.0,1017.8,3.0,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,47.0,2.0,MEDIUM,14.0,False,1,5.0,True,,87.586,False,False,26.0,29.7,59.0,1017.8,2.2,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,48.0,2.0,MEDIUM,15.0,False,1,5.0,True,,87.727,False,False,26.0,29.7,59.0,1017.8,1.6,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,49.0,2.0,MEDIUM,16.0,False,1,5.0,True,,87.49,False,False,26.0,29.6,59.0,1017.8,1.7,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,50.0,2.0,MEDIUM,17.0,False,1,5.0,True,,87.735,False,False,26.0,29.5,59.0,1017.9,2.1,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,51.0,2.0,MEDIUM,18.0,False,1,5.0,True,,87.319,False,False,26.0,29.4,59.0,1017.9,2.0,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,52.0,2.0,MEDIUM,19.0,False,1,5.0,True,,87.799,False,False,25.9,29.4,59.0,1017.9,2.8,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,53.0,2.0,MEDIUM,20.0,False,1,5.0,True,,87.707,False,False,25.9,29.4,59.0,1018.0,2.7,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,54.0,2.0,MEDIUM,21.0,False,1,5.0,True,,87.342,False,False,25.9,29.4,60.0,1017.8,2.9,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,55.0,2.0,MEDIUM,22.0,False,1,5.0,True,,87.398,False,False,25.9,29.3,60.0,1017.9,3.2,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,56.0,2.0,MEDIUM,23.0,False,1,5.0,True,,87.738,False,False,25.9,29.4,60.0,1018.0,2.4,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,57.0,2.0,MEDIUM,24.0,False,12,5.0,True,,87.751,False,False,25.9,29.4,60.0,1018.0,2.4,False,2024,24,Abu Dhabi Grand Prix
+HAM,Mercedes,58.0,2.0,MEDIUM,25.0,False,21,4.0,True,,87.784,False,False,25.9,29.3,60.0,1018.0,1.9,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,1.0,1.0,MEDIUM,1.0,True,12,2.0,False,,92.999,False,False,27.0,32.1,49.0,1017.2,2.0,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,2.0,1.0,MEDIUM,2.0,True,126,2.0,False,,109.77,False,False,27.0,32.2,49.0,1017.2,1.3,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,3.0,1.0,MEDIUM,3.0,True,671,2.0,False,,102.795,False,False,27.0,31.8,49.0,1017.2,1.4,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,4.0,1.0,MEDIUM,4.0,True,1,2.0,True,,88.995,False,False,26.9,31.8,49.0,1017.3,2.6,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,5.0,1.0,MEDIUM,5.0,True,1,2.0,True,,89.25,False,False,26.9,31.7,50.0,1017.3,0.8,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,6.0,1.0,MEDIUM,6.0,True,1,2.0,True,,89.253,False,False,26.8,31.8,50.0,1017.4,1.2,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,7.0,1.0,MEDIUM,7.0,True,1,2.0,True,,89.063,False,False,26.8,31.8,50.0,1017.3,0.9,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,8.0,1.0,MEDIUM,8.0,True,1,2.0,True,,89.202,False,False,26.9,31.9,51.0,1017.3,1.3,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,9.0,1.0,MEDIUM,9.0,True,1,2.0,True,,89.187,False,False,26.8,31.6,51.0,1017.4,1.4,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,10.0,1.0,MEDIUM,10.0,True,1,2.0,True,,89.32,False,False,26.8,31.7,51.0,1017.4,1.7,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,11.0,1.0,MEDIUM,11.0,True,1,2.0,True,,89.246,False,False,26.9,31.2,51.0,1017.4,2.0,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,12.0,1.0,MEDIUM,12.0,True,1,2.0,True,,89.15,False,False,26.8,31.5,51.0,1017.4,2.1,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,13.0,1.0,MEDIUM,13.0,True,1,2.0,True,,89.192,False,False,26.8,31.6,52.0,1017.4,1.5,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,14.0,1.0,MEDIUM,14.0,True,1,2.0,True,,89.14,False,False,26.8,31.5,52.0,1017.5,2.5,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,15.0,1.0,MEDIUM,15.0,True,1,2.0,True,,89.222,False,False,26.8,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,16.0,1.0,MEDIUM,16.0,True,1,2.0,True,,89.224,False,False,26.8,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,17.0,1.0,MEDIUM,17.0,True,1,2.0,True,,89.187,False,False,26.7,31.2,52.0,1017.5,1.8,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,18.0,1.0,MEDIUM,18.0,True,1,2.0,True,,89.01,False,False,26.6,31.2,52.0,1017.5,1.1,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,19.0,1.0,MEDIUM,19.0,True,1,2.0,True,,89.32,False,False,26.7,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,20.0,1.0,MEDIUM,20.0,True,1,2.0,True,,89.208,False,False,26.6,31.4,52.0,1017.5,1.1,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,21.0,1.0,MEDIUM,21.0,True,1,2.0,True,,89.191,False,False,26.6,31.2,53.0,1017.5,1.5,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,22.0,1.0,MEDIUM,22.0,True,1,2.0,True,,88.909,False,False,26.6,31.3,53.0,1017.5,1.1,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,23.0,1.0,MEDIUM,23.0,True,1,2.0,True,,89.157,False,False,26.5,31.0,53.0,1017.5,1.4,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,24.0,1.0,MEDIUM,24.0,True,1,2.0,True,,89.372,False,False,26.6,31.1,53.0,1017.5,1.6,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,25.0,1.0,MEDIUM,25.0,True,1,2.0,False,,90.842,True,False,26.5,30.9,54.0,1017.6,0.8,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,26.0,2.0,HARD,1.0,True,1,2.0,False,,107.557,False,True,26.5,30.9,54.0,1017.6,1.0,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,27.0,2.0,HARD,2.0,True,1,2.0,True,,88.177,False,False,26.5,30.8,54.0,1017.6,1.8,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,28.0,2.0,HARD,3.0,True,1,2.0,True,,88.482,False,False,26.4,30.8,55.0,1017.7,1.7,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,29.0,2.0,HARD,4.0,True,1,2.0,True,,88.399,False,False,26.4,30.8,55.0,1017.6,1.4,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,30.0,2.0,HARD,5.0,True,1,2.0,True,,88.184,False,False,26.4,30.8,55.0,1017.6,1.7,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,31.0,2.0,HARD,6.0,True,12,2.0,True,,88.388,False,False,26.4,30.6,56.0,1017.6,2.1,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,32.0,2.0,HARD,7.0,True,1,2.0,True,,88.333,False,False,26.4,30.5,56.0,1017.7,1.8,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,33.0,2.0,HARD,8.0,True,1,2.0,True,,88.37,False,False,26.3,30.5,57.0,1017.6,3.0,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,34.0,2.0,HARD,9.0,True,1,2.0,True,,88.251,False,False,26.3,30.6,57.0,1017.7,1.8,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,35.0,2.0,HARD,10.0,True,1,2.0,True,,88.22,False,False,26.3,30.3,57.0,1017.6,2.5,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,36.0,2.0,HARD,11.0,True,1,2.0,True,,88.367,False,False,26.3,30.4,57.0,1017.8,2.4,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,37.0,2.0,HARD,12.0,True,1,2.0,True,,88.202,False,False,26.3,30.3,58.0,1017.7,2.0,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,38.0,2.0,HARD,13.0,True,1,2.0,True,,88.103,False,False,26.3,30.3,58.0,1017.7,2.1,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,39.0,2.0,HARD,14.0,True,1,2.0,True,,87.924,False,False,26.2,30.1,58.0,1017.7,1.1,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,40.0,2.0,HARD,15.0,True,1,2.0,True,,88.662,False,False,26.2,30.2,58.0,1017.8,3.3,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,41.0,2.0,HARD,16.0,True,1,2.0,True,,88.032,False,False,26.1,30.1,58.0,1017.8,1.9,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,42.0,2.0,HARD,17.0,True,1,2.0,True,,88.255,False,False,26.2,30.2,58.0,1017.8,0.8,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,43.0,2.0,HARD,18.0,True,1,2.0,True,,87.854,False,False,26.1,30.0,58.0,1017.7,1.9,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,44.0,2.0,HARD,19.0,True,1,2.0,True,,88.148,False,False,26.1,30.1,58.0,1017.8,1.7,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,45.0,2.0,HARD,20.0,True,1,2.0,True,,88.331,False,False,26.1,30.1,58.0,1017.8,1.5,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,46.0,2.0,HARD,21.0,True,1,2.0,True,,88.682,False,False,26.1,30.0,58.0,1017.7,3.2,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,47.0,2.0,HARD,22.0,True,1,2.0,True,,88.404,False,False,26.0,29.8,58.0,1017.8,3.0,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,48.0,2.0,HARD,23.0,True,1,2.0,True,,88.144,False,False,26.0,29.7,59.0,1017.8,1.6,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,49.0,2.0,HARD,24.0,True,1,2.0,True,,87.871,False,False,26.0,29.7,59.0,1017.9,2.5,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,50.0,2.0,HARD,25.0,True,1,2.0,True,,87.885,False,False,26.0,29.5,59.0,1017.9,2.1,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,51.0,2.0,HARD,26.0,True,1,2.0,True,,88.476,False,False,26.0,29.6,59.0,1017.9,2.1,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,52.0,2.0,HARD,27.0,True,1,2.0,True,,88.266,False,False,25.9,29.4,59.0,1017.9,2.8,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,53.0,2.0,HARD,28.0,True,1,2.0,True,,88.297,False,False,25.9,29.4,59.0,1017.9,3.0,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,54.0,2.0,HARD,29.0,True,1,2.0,True,,88.183,False,False,25.9,29.4,60.0,1017.8,2.9,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,55.0,2.0,HARD,30.0,True,1,2.0,True,,87.765,False,False,25.9,29.3,60.0,1017.8,2.0,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,56.0,2.0,HARD,31.0,True,1,2.0,True,,87.825,False,False,25.9,29.4,60.0,1018.0,2.4,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,57.0,2.0,HARD,32.0,True,1,2.0,True,,87.851,False,False,25.9,29.4,60.0,1018.0,2.1,False,2024,24,Abu Dhabi Grand Prix
+SAI,Ferrari,58.0,2.0,HARD,33.0,True,12,2.0,True,,88.031,False,False,25.9,29.3,60.0,1018.0,1.9,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,1.0,1.0,MEDIUM,1.0,True,12,16.0,False,,101.564,False,False,27.0,32.1,49.0,1017.2,2.0,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,2.0,1.0,MEDIUM,2.0,True,26,16.0,False,,120.814,False,False,27.0,32.2,49.0,1017.2,1.3,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,3.0,1.0,MEDIUM,3.0,True,671,17.0,False,,96.802,False,False,27.0,31.8,49.0,1017.2,1.4,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,4.0,1.0,MEDIUM,4.0,True,1,17.0,True,,90.198,False,False,26.9,31.9,50.0,1017.2,1.4,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,5.0,1.0,MEDIUM,5.0,True,1,17.0,True,,90.457,False,False,26.9,31.7,50.0,1017.3,0.8,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,6.0,1.0,MEDIUM,6.0,True,1,17.0,True,,90.503,False,False,26.9,31.8,50.0,1017.4,1.7,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,7.0,1.0,MEDIUM,7.0,True,1,16.0,True,,90.775,False,False,26.8,31.8,50.0,1017.3,0.9,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,8.0,1.0,MEDIUM,8.0,True,1,16.0,True,,90.952,False,False,26.9,31.5,51.0,1017.4,1.8,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,9.0,1.0,MEDIUM,9.0,True,1,16.0,True,,90.96,False,False,26.8,31.6,51.0,1017.4,1.4,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,10.0,1.0,MEDIUM,10.0,True,1,16.0,True,,91.054,False,False,26.9,31.7,51.0,1017.4,1.4,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,11.0,1.0,MEDIUM,11.0,True,1,16.0,True,,90.825,False,False,26.9,31.2,51.0,1017.4,2.0,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,12.0,1.0,MEDIUM,12.0,True,1,15.0,True,,90.859,False,False,26.8,31.6,52.0,1017.4,1.7,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,13.0,1.0,MEDIUM,13.0,True,1,12.0,True,,90.584,False,False,26.8,31.6,52.0,1017.4,1.5,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,14.0,1.0,MEDIUM,14.0,True,1,10.0,True,,90.61,False,False,26.8,31.3,51.0,1017.5,1.8,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,15.0,1.0,MEDIUM,15.0,True,1,10.0,True,,92.119,False,False,26.8,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,16.0,1.0,MEDIUM,16.0,True,1,10.0,True,,91.1,False,False,26.7,31.3,52.0,1017.4,2.2,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,17.0,1.0,MEDIUM,17.0,True,1,11.0,True,,91.563,False,False,26.7,31.2,52.0,1017.5,1.8,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,18.0,1.0,MEDIUM,18.0,True,1,11.0,True,,90.964,False,False,26.7,31.3,52.0,1017.4,1.0,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,19.0,1.0,MEDIUM,19.0,True,1,11.0,True,,90.902,False,False,26.7,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,20.0,1.0,MEDIUM,20.0,True,1,11.0,True,,90.94,False,False,26.7,31.3,52.0,1017.5,1.3,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,21.0,1.0,MEDIUM,21.0,True,1,11.0,True,,90.92,False,False,26.6,31.2,53.0,1017.5,1.5,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,22.0,1.0,MEDIUM,22.0,True,1,13.0,False,,93.037,True,False,26.6,31.0,53.0,1017.5,2.2,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,23.0,2.0,HARD,1.0,True,1,18.0,False,,110.994,False,True,26.5,31.0,53.0,1017.5,1.4,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,24.0,2.0,HARD,2.0,True,1,18.0,True,,89.815,False,False,26.5,31.1,53.0,1017.6,1.8,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,25.0,2.0,HARD,3.0,True,1,16.0,True,,89.949,False,False,26.5,30.9,54.0,1017.6,1.0,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,26.0,2.0,HARD,4.0,True,1,16.0,True,,90.411,False,False,26.5,30.9,54.0,1017.5,1.3,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,27.0,2.0,HARD,5.0,True,1,16.0,True,,90.173,False,False,26.4,30.8,55.0,1017.7,1.7,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,28.0,2.0,HARD,6.0,True,1,16.0,True,,90.089,False,False,26.4,30.7,55.0,1017.7,1.2,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,29.0,2.0,HARD,7.0,True,1,16.0,True,,90.212,False,False,26.4,30.8,55.0,1017.6,1.7,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,30.0,2.0,HARD,8.0,True,12,15.0,True,,90.119,False,False,26.4,30.8,56.0,1017.7,2.8,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,31.0,2.0,HARD,9.0,True,1,15.0,True,,90.072,False,False,26.4,30.5,56.0,1017.7,1.8,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,32.0,2.0,HARD,10.0,True,1,15.0,True,,90.404,False,False,26.4,30.5,56.0,1017.6,2.6,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,33.0,2.0,HARD,11.0,True,1,13.0,True,,90.131,False,False,26.3,30.6,57.0,1017.7,1.8,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,34.0,2.0,HARD,12.0,True,1,13.0,True,,90.025,False,False,26.3,30.4,57.0,1017.7,1.2,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,35.0,2.0,HARD,13.0,True,1,13.0,True,,89.713,False,False,26.3,30.4,57.0,1017.8,2.4,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,36.0,2.0,HARD,14.0,True,1,13.0,True,,89.449,False,False,26.3,30.3,57.0,1017.8,1.7,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,37.0,2.0,HARD,15.0,True,1,13.0,True,,89.495,False,False,26.3,30.3,58.0,1017.7,2.1,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,38.0,2.0,HARD,16.0,True,1,13.0,True,,89.501,False,False,26.2,30.4,58.0,1017.7,1.7,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,39.0,2.0,HARD,17.0,True,1,14.0,True,,90.663,False,False,26.2,30.2,58.0,1017.8,3.3,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,40.0,2.0,HARD,18.0,True,1,14.0,True,,90.987,False,False,26.1,30.2,58.0,1017.8,2.3,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,41.0,2.0,HARD,19.0,True,1,14.0,True,,90.023,False,False,26.2,30.2,58.0,1017.8,0.8,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,42.0,2.0,HARD,20.0,True,1,14.0,True,,89.592,False,False,26.1,30.0,58.0,1017.7,1.9,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,43.0,2.0,HARD,21.0,True,1,14.0,True,,91.232,False,False,26.1,30.1,58.0,1017.8,1.7,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,44.0,2.0,HARD,22.0,True,1,14.0,True,,89.753,False,False,26.1,30.1,58.0,1017.8,1.5,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,45.0,2.0,HARD,23.0,True,1,14.0,True,,89.493,False,False,26.1,30.0,58.0,1017.7,3.2,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,46.0,2.0,HARD,24.0,True,1,14.0,True,,92.136,False,False,26.0,29.8,58.0,1017.8,3.0,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,47.0,2.0,HARD,25.0,True,1,14.0,True,,89.753,False,False,26.0,29.7,59.0,1017.8,1.6,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,48.0,2.0,HARD,26.0,True,1,14.0,True,,89.454,False,False,26.0,29.7,59.0,1017.9,2.5,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,49.0,2.0,HARD,27.0,True,1,14.0,True,,89.617,False,False,26.0,29.5,59.0,1017.9,2.1,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,50.0,2.0,HARD,28.0,True,1,14.0,True,,90.537,False,False,26.0,29.6,59.0,1017.9,2.1,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,51.0,2.0,HARD,29.0,True,1,15.0,True,,90.38,False,False,25.9,29.4,59.0,1017.9,2.8,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,52.0,2.0,HARD,30.0,True,1,15.0,True,,89.582,False,False,25.9,29.4,59.0,1017.9,3.0,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,53.0,2.0,HARD,31.0,True,1,15.0,True,,89.717,False,False,25.9,29.4,60.0,1017.8,2.9,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,54.0,2.0,HARD,32.0,True,1,15.0,True,,89.539,False,False,25.9,29.3,60.0,1017.8,2.0,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,55.0,2.0,HARD,33.0,True,1,15.0,True,,89.647,False,False,25.9,29.4,60.0,1018.0,2.4,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,56.0,2.0,HARD,34.0,True,12,15.0,True,,89.121,False,False,25.9,29.4,60.0,1018.0,2.1,False,2024,24,Abu Dhabi Grand Prix
+DOO,Alpine,57.0,2.0,HARD,35.0,True,21,15.0,True,,89.566,False,False,25.9,29.3,60.0,1018.0,1.9,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,1.0,1.0,MEDIUM,2.0,False,12,4.0,False,,94.679,False,False,27.0,32.1,49.0,1017.2,2.0,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,2.0,1.0,MEDIUM,3.0,False,126,4.0,False,,109.838,False,False,27.0,32.2,49.0,1017.2,1.3,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,3.0,1.0,MEDIUM,4.0,False,671,4.0,False,,102.811,False,False,27.0,31.8,49.0,1017.2,1.4,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,4.0,1.0,MEDIUM,5.0,False,1,4.0,True,,89.488,False,False,26.9,31.8,49.0,1017.3,2.6,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,5.0,1.0,MEDIUM,6.0,False,1,4.0,True,,89.796,False,False,26.9,31.7,50.0,1017.3,0.8,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,6.0,1.0,MEDIUM,7.0,False,1,4.0,True,,89.791,False,False,26.8,31.8,50.0,1017.4,1.2,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,7.0,1.0,MEDIUM,8.0,False,1,4.0,True,,89.738,False,False,26.8,31.8,50.0,1017.3,0.9,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,8.0,1.0,MEDIUM,9.0,False,1,4.0,True,,89.988,False,False,26.9,31.9,51.0,1017.3,1.3,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,9.0,1.0,MEDIUM,10.0,False,1,4.0,True,,89.816,False,False,26.8,31.6,51.0,1017.4,1.4,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,10.0,1.0,MEDIUM,11.0,False,1,4.0,True,,90.056,False,False,26.8,31.7,51.0,1017.4,1.7,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,11.0,1.0,MEDIUM,12.0,False,1,4.0,True,,90.055,False,False,26.9,31.2,51.0,1017.4,2.0,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,12.0,1.0,MEDIUM,13.0,False,1,4.0,True,,90.038,False,False,26.8,31.5,51.0,1017.4,2.1,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,13.0,1.0,MEDIUM,14.0,False,1,4.0,True,,90.08,False,False,26.8,31.6,52.0,1017.4,1.5,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,14.0,1.0,MEDIUM,15.0,False,1,3.0,True,,89.967,False,False,26.8,31.5,52.0,1017.5,2.5,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,15.0,1.0,MEDIUM,16.0,False,1,3.0,True,,90.094,False,False,26.8,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,16.0,1.0,MEDIUM,17.0,False,1,3.0,True,,89.795,False,False,26.8,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,17.0,1.0,MEDIUM,18.0,False,1,3.0,True,,89.766,False,False,26.7,31.2,52.0,1017.5,1.8,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,18.0,1.0,MEDIUM,19.0,False,1,3.0,True,,89.919,False,False,26.6,31.2,52.0,1017.5,1.1,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,19.0,1.0,MEDIUM,20.0,False,1,3.0,True,,89.857,False,False,26.7,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,20.0,1.0,MEDIUM,21.0,False,1,3.0,True,,89.903,False,False,26.6,31.4,52.0,1017.5,1.1,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,21.0,1.0,MEDIUM,22.0,False,1,3.0,True,,90.368,False,False,26.6,31.2,53.0,1017.5,1.5,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,22.0,1.0,MEDIUM,23.0,False,1,3.0,True,,89.896,False,False,26.6,31.3,53.0,1017.5,1.1,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,23.0,1.0,MEDIUM,24.0,False,1,3.0,True,,90.295,False,False,26.5,31.0,53.0,1017.5,1.4,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,24.0,1.0,MEDIUM,25.0,False,1,3.0,True,,89.922,False,False,26.6,31.1,53.0,1017.5,1.6,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,25.0,1.0,MEDIUM,26.0,False,1,3.0,True,,89.945,False,False,26.5,30.9,54.0,1017.6,0.8,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,26.0,1.0,MEDIUM,27.0,False,1,3.0,False,,92.057,True,False,26.5,30.9,54.0,1017.6,1.0,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,27.0,2.0,HARD,1.0,True,1,6.0,False,,108.853,False,True,26.5,30.8,54.0,1017.6,1.8,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,28.0,2.0,HARD,2.0,True,1,6.0,True,,88.47,False,False,26.4,30.7,55.0,1017.7,1.2,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,29.0,2.0,HARD,3.0,True,1,6.0,True,,88.48,False,False,26.4,30.8,55.0,1017.6,1.4,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,30.0,2.0,HARD,4.0,True,12,5.0,True,,88.35,False,False,26.4,30.8,56.0,1017.7,2.8,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,31.0,2.0,HARD,5.0,True,21,5.0,True,,88.981,False,False,26.4,30.6,56.0,1017.6,2.1,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,32.0,2.0,HARD,6.0,True,1,5.0,True,,88.447,False,False,26.4,30.5,56.0,1017.6,2.6,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,33.0,2.0,HARD,7.0,True,1,5.0,True,,88.611,False,False,26.3,30.5,57.0,1017.6,3.0,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,34.0,2.0,HARD,8.0,True,1,5.0,True,,88.373,False,False,26.3,30.4,57.0,1017.7,1.2,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,35.0,2.0,HARD,9.0,True,1,4.0,True,,88.473,False,False,26.3,30.3,57.0,1017.6,2.5,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,36.0,2.0,HARD,10.0,True,1,4.0,True,,88.501,False,False,26.3,30.3,57.0,1017.8,1.7,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,37.0,2.0,HARD,11.0,True,1,4.0,True,,88.498,False,False,26.3,30.3,58.0,1017.7,2.0,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,38.0,2.0,HARD,12.0,True,1,4.0,True,,88.463,False,False,26.2,30.4,58.0,1017.7,1.7,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,39.0,2.0,HARD,13.0,True,1,4.0,True,,88.329,False,False,26.2,30.1,58.0,1017.7,1.1,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,40.0,2.0,HARD,14.0,True,1,4.0,True,,88.454,False,False,26.2,30.2,58.0,1017.8,3.3,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,41.0,2.0,HARD,15.0,True,1,4.0,True,,88.677,False,False,26.1,30.1,58.0,1017.8,1.9,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,42.0,2.0,HARD,16.0,True,1,4.0,True,,88.438,False,False,26.2,30.2,58.0,1017.8,0.8,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,43.0,2.0,HARD,17.0,True,1,4.0,True,,88.329,False,False,26.1,30.1,58.0,1017.6,2.1,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,44.0,2.0,HARD,18.0,True,1,4.0,True,,88.436,False,False,26.1,30.1,58.0,1017.8,1.7,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,45.0,2.0,HARD,19.0,True,1,4.0,True,,88.709,False,False,26.1,30.0,58.0,1017.8,2.4,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,46.0,2.0,HARD,20.0,True,1,4.0,True,,88.549,False,False,26.1,30.0,58.0,1017.7,3.2,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,47.0,2.0,HARD,21.0,True,1,4.0,True,,88.836,False,False,26.0,29.7,59.0,1017.8,2.2,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,48.0,2.0,HARD,22.0,True,1,4.0,True,,88.505,False,False,26.0,29.7,59.0,1017.8,1.6,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,49.0,2.0,HARD,23.0,True,1,4.0,True,,88.42,False,False,26.0,29.6,59.0,1017.8,1.7,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,50.0,2.0,HARD,24.0,True,1,4.0,True,,88.623,False,False,26.0,29.5,59.0,1017.9,2.1,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,51.0,2.0,HARD,25.0,True,1,4.0,True,,88.25,False,False,26.0,29.4,59.0,1017.9,2.0,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,52.0,2.0,HARD,26.0,True,1,4.0,True,,88.394,False,False,25.9,29.4,59.0,1017.9,2.8,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,53.0,2.0,HARD,27.0,True,1,4.0,True,,88.687,False,False,25.9,29.4,59.0,1018.0,2.7,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,54.0,2.0,HARD,28.0,True,1,4.0,True,,88.38,False,False,25.9,29.4,60.0,1017.8,2.9,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,55.0,2.0,HARD,29.0,True,1,4.0,True,,88.361,False,False,25.9,29.3,60.0,1017.9,3.2,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,56.0,2.0,HARD,30.0,True,1,4.0,True,,88.195,False,False,25.9,29.4,60.0,1018.0,2.4,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,57.0,2.0,HARD,31.0,True,12,4.0,True,,88.207,False,False,25.9,29.4,60.0,1018.0,2.4,False,2024,24,Abu Dhabi Grand Prix
+RUS,Mercedes,58.0,2.0,HARD,32.0,True,21,5.0,True,,89.592,False,False,25.9,29.3,60.0,1018.0,1.9,False,2024,24,Abu Dhabi Grand Prix
+BOT,Kick Sauber,1.0,1.0,MEDIUM,1.0,True,12,13.0,False,,100.183,False,False,27.0,32.1,49.0,1017.2,2.0,False,2024,24,Abu Dhabi Grand Prix
+BOT,Kick Sauber,2.0,1.0,MEDIUM,2.0,True,126,13.0,False,,117.544,False,False,27.0,32.2,49.0,1017.2,1.3,False,2024,24,Abu Dhabi Grand Prix
+BOT,Kick Sauber,3.0,1.0,MEDIUM,3.0,True,671,13.0,False,,98.101,False,False,27.0,31.8,49.0,1017.2,1.4,False,2024,24,Abu Dhabi Grand Prix
+BOT,Kick Sauber,4.0,1.0,MEDIUM,4.0,True,1,13.0,True,,89.944,False,False,26.9,31.9,50.0,1017.2,1.4,False,2024,24,Abu Dhabi Grand Prix
+BOT,Kick Sauber,5.0,1.0,MEDIUM,5.0,True,1,13.0,True,,90.474,False,False,26.9,31.7,50.0,1017.3,0.8,False,2024,24,Abu Dhabi Grand Prix
+BOT,Kick Sauber,6.0,1.0,MEDIUM,6.0,True,1,16.0,False,,93.388,True,False,26.9,31.8,50.0,1017.4,1.7,False,2024,24,Abu Dhabi Grand Prix
+BOT,Kick Sauber,7.0,2.0,HARD,1.0,True,1,18.0,False,,130.132,False,True,26.8,31.8,50.0,1017.3,0.9,False,2024,24,Abu Dhabi Grand Prix
+BOT,Kick Sauber,8.0,2.0,HARD,2.0,True,1,18.0,True,,89.597,False,False,26.9,31.5,51.0,1017.4,1.8,False,2024,24,Abu Dhabi Grand Prix
+BOT,Kick Sauber,9.0,2.0,HARD,3.0,True,1,18.0,True,,89.903,False,False,26.8,31.7,51.0,1017.4,1.7,False,2024,24,Abu Dhabi Grand Prix
+BOT,Kick Sauber,10.0,2.0,HARD,4.0,True,1,18.0,True,,89.838,False,False,26.9,31.7,51.0,1017.4,1.4,False,2024,24,Abu Dhabi Grand Prix
+BOT,Kick Sauber,11.0,2.0,HARD,5.0,True,1,18.0,True,,89.893,False,False,26.8,31.5,51.0,1017.4,2.1,False,2024,24,Abu Dhabi Grand Prix
+BOT,Kick Sauber,12.0,2.0,HARD,6.0,True,1,18.0,True,,89.883,False,False,26.8,31.6,52.0,1017.4,1.7,False,2024,24,Abu Dhabi Grand Prix
+BOT,Kick Sauber,13.0,2.0,HARD,7.0,True,1,18.0,True,,89.812,False,False,26.8,31.5,52.0,1017.5,2.5,False,2024,24,Abu Dhabi Grand Prix
+BOT,Kick Sauber,14.0,2.0,HARD,8.0,True,1,18.0,True,,89.482,False,False,26.8,31.3,51.0,1017.5,1.8,False,2024,24,Abu Dhabi Grand Prix
+BOT,Kick Sauber,15.0,2.0,HARD,9.0,True,1,18.0,True,,89.572,False,False,26.8,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+BOT,Kick Sauber,16.0,2.0,HARD,10.0,True,1,18.0,True,,89.582,False,False,26.7,31.3,52.0,1017.4,2.2,False,2024,24,Abu Dhabi Grand Prix
+BOT,Kick Sauber,17.0,2.0,HARD,11.0,True,1,18.0,True,,89.819,False,False,26.6,31.2,52.0,1017.5,1.1,False,2024,24,Abu Dhabi Grand Prix
+BOT,Kick Sauber,18.0,2.0,HARD,12.0,True,1,18.0,True,,89.68,False,False,26.7,31.3,52.0,1017.4,1.0,False,2024,24,Abu Dhabi Grand Prix
+BOT,Kick Sauber,19.0,2.0,HARD,13.0,True,1,18.0,True,,90.046,False,False,26.6,31.4,52.0,1017.5,1.1,False,2024,24,Abu Dhabi Grand Prix
+BOT,Kick Sauber,20.0,2.0,HARD,14.0,True,1,18.0,True,,90.103,False,False,26.7,31.3,52.0,1017.5,1.3,False,2024,24,Abu Dhabi Grand Prix
+BOT,Kick Sauber,21.0,2.0,HARD,15.0,True,1,18.0,True,,89.823,False,False,26.6,31.3,53.0,1017.5,1.1,False,2024,24,Abu Dhabi Grand Prix
+BOT,Kick Sauber,22.0,2.0,HARD,16.0,True,1,18.0,True,,90.476,False,False,26.6,31.0,53.0,1017.5,2.2,False,2024,24,Abu Dhabi Grand Prix
+BOT,Kick Sauber,23.0,2.0,HARD,17.0,True,1,17.0,True,,90.799,False,False,26.6,31.1,53.0,1017.5,1.6,False,2024,24,Abu Dhabi Grand Prix
+BOT,Kick Sauber,24.0,2.0,HARD,18.0,True,1,17.0,True,,90.673,False,False,26.5,31.1,53.0,1017.6,1.8,False,2024,24,Abu Dhabi Grand Prix
+BOT,Kick Sauber,25.0,2.0,HARD,19.0,True,1,17.0,True,,91.52,False,False,26.5,30.9,54.0,1017.6,1.0,False,2024,24,Abu Dhabi Grand Prix
+BOT,Kick Sauber,26.0,2.0,HARD,20.0,True,1,17.0,True,,91.252,False,False,26.5,30.9,54.0,1017.5,1.3,False,2024,24,Abu Dhabi Grand Prix
+BOT,Kick Sauber,27.0,2.0,HARD,21.0,True,1,17.0,True,,90.814,False,False,26.4,30.8,55.0,1017.7,1.7,False,2024,24,Abu Dhabi Grand Prix
+BOT,Kick Sauber,28.0,2.0,HARD,22.0,True,1,17.0,True,,90.702,False,False,26.4,30.7,55.0,1017.7,1.2,False,2024,24,Abu Dhabi Grand Prix
+BOT,Kick Sauber,29.0,2.0,HARD,23.0,True,1,17.0,True,,90.691,False,False,26.4,30.8,55.0,1017.6,1.7,False,2024,24,Abu Dhabi Grand Prix
+BOT,Kick Sauber,30.0,2.0,HARD,24.0,True,12,18.0,False,,143.554,True,False,26.4,30.8,56.0,1017.7,2.8,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,1.0,1.0,MEDIUM,1.0,True,12,19.0,False,,103.757,False,False,27.0,32.1,49.0,1017.2,2.0,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,2.0,1.0,MEDIUM,2.0,True,26,19.0,False,,121.916,False,False,27.0,32.2,49.0,1017.2,1.3,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,3.0,1.0,MEDIUM,3.0,True,671,18.0,False,,94.86,False,False,27.0,31.8,49.0,1017.2,1.4,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,4.0,1.0,MEDIUM,4.0,True,1,18.0,False,,92.201,True,False,26.9,31.9,50.0,1017.2,1.4,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,5.0,2.0,HARD,1.0,True,1,18.0,False,,110.887,False,True,26.9,31.7,50.0,1017.3,0.8,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,6.0,2.0,HARD,2.0,True,1,18.0,True,,88.95,False,False,26.9,31.8,50.0,1017.4,1.7,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,7.0,2.0,HARD,3.0,True,1,17.0,True,,89.152,False,False,26.9,31.9,51.0,1017.3,1.3,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,8.0,2.0,HARD,4.0,True,1,17.0,True,,89.482,False,False,26.9,31.5,51.0,1017.4,1.8,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,9.0,2.0,HARD,5.0,True,1,17.0,True,,89.553,False,False,26.8,31.7,51.0,1017.4,1.7,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,10.0,2.0,HARD,6.0,True,1,17.0,True,,89.669,False,False,26.9,31.7,51.0,1017.4,1.4,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,11.0,2.0,HARD,7.0,True,1,17.0,True,,89.317,False,False,26.8,31.5,51.0,1017.4,2.1,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,12.0,2.0,HARD,8.0,True,1,17.0,True,,89.841,False,False,26.8,31.6,52.0,1017.4,1.7,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,13.0,2.0,HARD,9.0,True,1,14.0,True,,89.567,False,False,26.8,31.5,52.0,1017.5,2.5,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,14.0,2.0,HARD,10.0,True,1,13.0,True,,89.319,False,False,26.8,31.3,51.0,1017.5,1.8,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,15.0,2.0,HARD,11.0,True,1,13.0,True,,89.895,False,False,26.8,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,16.0,2.0,HARD,12.0,True,1,13.0,True,,89.904,False,False,26.7,31.3,52.0,1017.4,2.2,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,17.0,2.0,HARD,13.0,True,1,13.0,True,,89.659,False,False,26.7,31.2,52.0,1017.5,1.8,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,18.0,2.0,HARD,14.0,True,1,13.0,True,,89.607,False,False,26.7,31.3,52.0,1017.4,1.0,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,19.0,2.0,HARD,15.0,True,1,13.0,True,,90.058,False,False,26.7,31.3,52.0,1017.4,1.6,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,20.0,2.0,HARD,16.0,True,1,13.0,True,,90.191,False,False,26.7,31.3,52.0,1017.5,1.3,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,21.0,2.0,HARD,17.0,True,1,13.0,True,,90.277,False,False,26.6,31.2,53.0,1017.5,1.5,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,22.0,2.0,HARD,18.0,True,1,12.0,True,,90.173,False,False,26.6,31.0,53.0,1017.5,2.2,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,23.0,2.0,HARD,19.0,True,1,11.0,True,,89.661,False,False,26.5,31.0,53.0,1017.5,1.4,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,24.0,2.0,HARD,20.0,True,1,10.0,True,,89.79,False,False,26.5,31.1,53.0,1017.6,1.8,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,25.0,2.0,HARD,21.0,True,1,10.0,True,,89.894,False,False,26.5,30.9,54.0,1017.6,0.8,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,26.0,2.0,HARD,22.0,True,1,10.0,True,,89.669,False,False,26.5,30.9,54.0,1017.5,1.3,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,27.0,2.0,HARD,23.0,True,1,10.0,True,,89.631,False,False,26.5,30.8,54.0,1017.6,1.8,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,28.0,2.0,HARD,24.0,True,1,10.0,True,,90.036,False,False,26.4,30.7,55.0,1017.7,1.2,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,29.0,2.0,HARD,25.0,True,1,10.0,True,,89.735,False,False,26.4,30.8,55.0,1017.6,1.4,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,30.0,2.0,HARD,26.0,True,12,9.0,True,,89.907,False,False,26.4,30.8,56.0,1017.7,2.8,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,31.0,2.0,HARD,27.0,True,1,9.0,True,,90.169,False,False,26.4,30.6,56.0,1017.6,2.1,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,32.0,2.0,HARD,28.0,True,1,9.0,False,,91.627,True,False,26.4,30.5,56.0,1017.6,2.6,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,33.0,3.0,HARD,1.0,True,1,15.0,False,,120.448,False,True,26.3,30.5,57.0,1017.6,3.0,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,34.0,3.0,HARD,2.0,True,1,15.0,True,,88.576,False,False,26.3,30.4,57.0,1017.7,1.2,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,35.0,3.0,HARD,3.0,True,1,15.0,True,,88.193,False,False,26.3,30.4,57.0,1017.8,2.4,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,36.0,3.0,HARD,4.0,True,1,15.0,True,,87.931,False,False,26.3,30.3,57.0,1017.8,1.7,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,37.0,3.0,HARD,5.0,True,1,15.0,True,,88.469,False,False,26.3,30.3,58.0,1017.7,2.1,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,38.0,3.0,HARD,6.0,True,1,14.0,True,,88.238,False,False,26.2,30.4,58.0,1017.7,1.7,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,39.0,3.0,HARD,7.0,True,1,13.0,True,,88.206,False,False,26.2,30.2,58.0,1017.8,3.3,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,40.0,3.0,HARD,8.0,True,1,12.0,True,,88.325,False,False,26.1,30.2,58.0,1017.8,2.3,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,41.0,3.0,HARD,9.0,True,1,12.0,True,,88.112,False,False,26.2,30.2,58.0,1017.8,0.8,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,42.0,3.0,HARD,10.0,True,1,12.0,True,,88.067,False,False,26.1,30.0,58.0,1017.7,1.9,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,43.0,3.0,HARD,11.0,True,1,12.0,True,,88.052,False,False,26.1,30.1,58.0,1017.8,1.7,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,44.0,3.0,HARD,12.0,True,1,12.0,True,,88.497,False,False,26.1,30.1,58.0,1017.8,1.5,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,45.0,3.0,HARD,13.0,True,1,12.0,True,,90.015,False,False,26.1,30.0,58.0,1017.7,3.2,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,46.0,3.0,HARD,14.0,True,1,12.0,True,,89.677,False,False,26.0,29.8,58.0,1017.8,3.0,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,47.0,3.0,HARD,15.0,True,1,12.0,True,,89.671,False,False,26.0,29.7,59.0,1017.8,1.6,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,48.0,3.0,HARD,16.0,True,1,11.0,True,,88.407,False,False,26.0,29.7,59.0,1017.9,2.5,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,49.0,3.0,HARD,17.0,True,1,11.0,True,,87.928,False,False,26.0,29.5,59.0,1017.9,2.1,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,50.0,3.0,HARD,18.0,True,1,11.0,True,,87.705,False,False,26.0,29.6,59.0,1017.9,2.1,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,51.0,3.0,HARD,19.0,True,1,11.0,True,,87.69,False,False,25.9,29.4,59.0,1017.9,2.8,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,52.0,3.0,HARD,20.0,True,1,11.0,True,,88.491,False,False,25.9,29.4,59.0,1017.9,3.0,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,53.0,3.0,HARD,21.0,True,1,10.0,True,,88.168,False,False,25.9,29.4,59.0,1018.0,2.7,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,54.0,3.0,HARD,22.0,True,1,10.0,True,,87.731,False,False,25.9,29.3,60.0,1017.8,2.0,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,55.0,3.0,HARD,23.0,True,1,10.0,True,,87.781,False,False,25.9,29.3,60.0,1017.9,3.2,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,56.0,3.0,HARD,24.0,True,1,10.0,True,,87.816,False,False,25.9,29.4,60.0,1018.0,2.1,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,57.0,3.0,HARD,25.0,True,12,10.0,True,,88.554,False,False,25.9,29.4,60.0,1018.0,2.4,False,2024,24,Abu Dhabi Grand Prix
+PIA,McLaren,58.0,3.0,HARD,26.0,True,1,10.0,True,,88.01,False,False,25.9,29.3,60.0,1018.0,2.6,False,2024,24,Abu Dhabi Grand Prix

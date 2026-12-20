@@ -1,0 +1,986 @@
+Driver,Team,LapNumber,Stint,Compound,TyreLife,FreshTyre,TrackStatus,Position,IsAccurate,Deleted,LapTimeSec,PitInLap,PitOutLap,AirTemp,TrackTemp,Humidity,Pressure,WindSpeed,Rainfall,Year,Round,EventName
+OCO,Alpine,1.0,1.0,INTERMEDIATE,1.0,True,124,2.0,False,,119.634,False,False,26.6,31.3,71.3,978.6,0.2,True,2021,11,Hungarian Grand Prix
+OCO,Alpine,2.0,1.0,INTERMEDIATE,2.0,True,45,2.0,False,,169.656,True,False,26.6,31.9,71.7,978.3,0.5,True,2021,11,Hungarian Grand Prix
+OCO,Alpine,3.0,2.0,INTERMEDIATE,1.0,True,1,1.0,False,,,True,True,27.6,36.2,74.7,977.4,0.6,True,2021,11,Hungarian Grand Prix
+OCO,Alpine,4.0,3.0,MEDIUM,1.0,True,1,2.0,False,,123.712,False,True,27.8,36.4,73.0,977.2,0.7,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,5.0,3.0,MEDIUM,2.0,True,1,1.0,True,,84.575,False,False,28.0,37.6,70.1,977.0,0.9,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,6.0,3.0,MEDIUM,3.0,True,1,1.0,True,,84.374,False,False,28.1,37.9,69.1,977.0,0.6,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,7.0,3.0,MEDIUM,4.0,True,1,1.0,True,,84.159,False,False,28.1,38.2,68.9,976.9,0.6,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,8.0,3.0,MEDIUM,5.0,True,1,1.0,True,,84.384,False,False,28.1,38.9,67.7,976.8,0.7,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,9.0,3.0,MEDIUM,6.0,True,1,1.0,True,,84.056,False,False,28.1,39.1,67.2,976.9,0.6,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,10.0,3.0,MEDIUM,7.0,True,1,1.0,True,,84.104,False,False,28.3,39.6,68.3,976.9,0.6,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,11.0,3.0,MEDIUM,8.0,True,1,1.0,True,,83.983,False,False,28.4,39.9,67.7,976.9,0.6,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,12.0,3.0,MEDIUM,9.0,True,1,1.0,True,,83.907,False,False,28.5,39.9,67.7,976.9,0.6,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,13.0,3.0,MEDIUM,10.0,True,1,1.0,True,,83.822,False,False,28.6,41.6,64.7,976.9,0.6,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,14.0,3.0,MEDIUM,11.0,True,1,1.0,True,,84.046,False,False,28.8,41.6,65.2,976.8,0.7,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,15.0,3.0,MEDIUM,12.0,True,1,1.0,True,,84.129,False,False,28.7,41.7,65.5,977.0,1.0,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,16.0,3.0,MEDIUM,13.0,True,1,1.0,True,,84.091,False,False,28.7,41.7,65.8,976.9,1.0,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,17.0,3.0,MEDIUM,14.0,True,1,1.0,True,,84.113,False,False,28.7,42.1,66.7,976.9,0.9,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,18.0,3.0,MEDIUM,15.0,True,1,1.0,True,,83.696,False,False,28.5,41.6,67.6,976.6,0.8,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,19.0,3.0,MEDIUM,16.0,True,1,1.0,True,,83.582,False,False,28.2,40.8,66.9,976.5,1.2,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,20.0,3.0,MEDIUM,17.0,True,1,1.0,True,,83.902,False,False,28.1,40.3,68.9,976.7,0.8,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,21.0,3.0,MEDIUM,18.0,True,1,1.0,True,,83.738,False,False,28.0,41.1,69.0,976.6,1.1,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,22.0,3.0,MEDIUM,19.0,True,1,1.0,True,,83.584,False,False,27.6,40.6,69.8,976.6,1.2,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,23.0,3.0,MEDIUM,20.0,True,1,1.0,True,,83.711,False,False,27.4,39.6,71.0,976.7,1.2,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,24.0,3.0,MEDIUM,21.0,True,1,1.0,True,,83.278,False,False,27.4,39.6,71.8,976.7,1.1,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,25.0,3.0,MEDIUM,22.0,True,1,1.0,True,,83.324,False,False,27.3,39.7,72.1,976.8,1.0,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,26.0,3.0,MEDIUM,23.0,True,1,1.0,True,,83.114,False,False,27.3,38.9,73.2,976.8,1.1,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,27.0,3.0,MEDIUM,24.0,True,1,1.0,True,,82.881,False,False,27.2,38.4,72.9,976.6,0.8,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,28.0,3.0,MEDIUM,25.0,True,1,1.0,True,,82.752,False,False,26.8,37.9,74.6,976.7,0.8,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,29.0,3.0,MEDIUM,26.0,True,1,1.0,True,,82.811,False,False,26.7,37.1,74.5,976.8,0.8,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,30.0,3.0,MEDIUM,27.0,True,1,1.0,True,,83.043,False,False,26.6,36.9,74.4,976.7,0.8,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,31.0,3.0,MEDIUM,28.0,True,1,1.0,True,,82.992,False,False,26.3,36.6,75.2,976.7,0.8,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,32.0,3.0,MEDIUM,29.0,True,1,1.0,True,,82.942,False,False,26.3,36.6,75.7,976.6,1.0,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,33.0,3.0,MEDIUM,30.0,True,1,1.0,True,,82.863,False,False,26.1,36.2,73.9,976.7,1.0,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,34.0,3.0,MEDIUM,31.0,True,1,1.0,True,,83.183,False,False,26.1,36.0,73.4,976.7,0.6,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,35.0,3.0,MEDIUM,32.0,True,1,1.0,True,,82.893,False,False,26.0,36.0,74.2,976.9,0.5,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,36.0,3.0,MEDIUM,33.0,True,1,1.0,True,,82.816,False,False,25.9,35.8,74.6,976.8,0.6,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,37.0,3.0,MEDIUM,34.0,True,1,1.0,False,,85.071,True,False,25.8,35.9,74.4,976.5,0.5,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,38.0,4.0,HARD,1.0,True,1,2.0,False,,100.201,False,True,25.7,35.8,73.8,976.8,0.6,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,39.0,4.0,HARD,2.0,True,1,2.0,True,,81.762,False,False,25.7,35.8,74.9,976.7,0.7,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,40.0,4.0,HARD,3.0,True,1,1.0,True,,81.839,False,False,25.7,35.6,75.1,977.0,0.4,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,41.0,4.0,HARD,4.0,True,1,1.0,True,,81.912,False,False,25.7,35.5,74.2,977.1,0.4,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,42.0,4.0,HARD,5.0,True,1,1.0,True,,82.127,False,False,25.7,35.8,75.1,977.1,0.6,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,43.0,4.0,HARD,6.0,True,1,1.0,True,,81.804,False,False,25.7,38.4,74.0,977.0,0.7,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,44.0,4.0,HARD,7.0,True,1,1.0,True,,82.022,False,False,25.8,37.6,74.1,976.9,0.7,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,45.0,4.0,HARD,8.0,True,1,1.0,True,,81.925,False,False,25.9,37.0,74.1,976.9,0.5,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,46.0,4.0,HARD,9.0,True,1,1.0,True,,82.297,False,False,26.1,36.8,72.8,977.0,0.6,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,47.0,4.0,HARD,10.0,True,1,1.0,True,,82.459,False,False,26.1,38.0,73.5,976.9,0.6,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,48.0,4.0,HARD,11.0,True,1,1.0,True,,82.77,False,False,26.1,39.2,72.7,977.1,0.8,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,49.0,4.0,HARD,12.0,True,1,1.0,True,,82.433,False,False,26.2,39.2,72.6,977.0,0.5,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,50.0,4.0,HARD,13.0,True,1,1.0,True,,81.832,False,False,26.3,38.9,72.1,977.0,0.5,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,51.0,4.0,HARD,14.0,True,1,1.0,True,,81.886,False,False,26.3,37.0,72.4,977.1,0.6,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,52.0,4.0,HARD,15.0,True,1,1.0,True,,81.784,False,False,26.1,37.6,72.6,977.2,0.7,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,53.0,4.0,HARD,16.0,True,1,1.0,True,,81.717,False,False,26.1,37.8,74.0,977.1,0.6,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,54.0,4.0,HARD,17.0,True,1,1.0,True,,81.421,False,False,26.1,38.6,72.0,977.1,0.6,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,55.0,4.0,HARD,18.0,True,1,1.0,True,,81.578,False,False,26.2,38.6,72.2,977.0,0.7,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,56.0,4.0,HARD,19.0,True,1,1.0,True,,81.671,False,False,26.2,38.2,72.2,977.0,0.6,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,57.0,4.0,HARD,20.0,True,1,1.0,True,,81.693,False,False,26.2,38.2,72.5,976.9,0.8,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,58.0,4.0,HARD,21.0,True,1,1.0,True,,81.594,False,False,26.2,38.3,72.9,976.9,0.8,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,59.0,4.0,HARD,22.0,True,1,1.0,True,,81.586,False,False,26.2,38.3,72.6,976.8,0.6,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,60.0,4.0,HARD,23.0,True,1,1.0,True,,81.551,False,False,26.2,37.8,72.8,976.8,0.6,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,61.0,4.0,HARD,24.0,True,1,1.0,True,,81.7,False,False,26.2,37.7,72.1,976.9,0.6,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,62.0,4.0,HARD,25.0,True,1,1.0,True,,81.686,False,False,26.2,37.4,72.6,977.0,0.5,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,63.0,4.0,HARD,26.0,True,12,1.0,True,,82.089,False,False,26.2,37.4,72.3,976.9,0.5,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,64.0,4.0,HARD,27.0,True,1,1.0,True,,81.429,False,False,26.3,37.4,72.0,976.8,0.5,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,65.0,4.0,HARD,28.0,True,1,1.0,True,,81.503,False,False,26.3,37.3,71.7,976.8,0.5,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,66.0,4.0,HARD,29.0,True,1,1.0,True,,81.591,False,False,26.3,37.0,72.2,976.9,0.6,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,67.0,4.0,HARD,30.0,True,1,1.0,True,,81.687,False,False,26.2,36.8,71.7,977.0,0.6,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,68.0,4.0,HARD,31.0,True,1,1.0,True,,81.942,False,False,26.2,36.8,72.1,976.7,0.4,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,69.0,4.0,HARD,32.0,True,1,1.0,True,,81.855,False,False,26.2,36.8,71.5,976.6,0.4,False,2021,11,Hungarian Grand Prix
+OCO,Alpine,70.0,4.0,HARD,33.0,True,1,1.0,True,,82.085,False,False,26.2,36.4,71.6,976.5,0.6,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,1.0,1.0,INTERMEDIATE,1.0,True,124,1.0,False,,118.069,False,False,26.6,31.3,71.3,978.6,0.2,True,2021,11,Hungarian Grand Prix
+HAM,Mercedes,2.0,1.0,INTERMEDIATE,2.0,True,45,1.0,False,,169.02,True,False,26.6,31.9,71.7,978.3,0.5,True,2021,11,Hungarian Grand Prix
+HAM,Mercedes,3.0,2.0,INTERMEDIATE,1.0,True,1,13.0,False,,,False,True,27.6,36.2,74.7,977.4,0.6,True,2021,11,Hungarian Grand Prix
+HAM,Mercedes,4.0,2.0,INTERMEDIATE,2.0,True,1,1.0,False,,109.712,True,False,27.8,36.4,73.0,977.2,0.7,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,5.0,3.0,MEDIUM,4.0,False,1,14.0,False,,103.232,False,True,28.0,37.6,70.1,977.0,0.9,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,6.0,3.0,MEDIUM,5.0,False,1,14.0,True,,83.637,False,False,28.1,37.9,69.1,977.0,0.6,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,7.0,3.0,MEDIUM,6.0,False,1,14.0,True,,85.597,False,False,28.1,38.6,69.5,977.0,0.8,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,8.0,3.0,MEDIUM,7.0,False,1,14.0,True,,85.736,False,False,28.1,38.9,67.7,976.8,0.7,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,9.0,3.0,MEDIUM,8.0,False,1,14.0,True,,85.71,False,False,28.3,39.1,68.4,977.0,0.5,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,10.0,3.0,MEDIUM,9.0,False,1,13.0,True,,84.966,False,False,28.3,39.6,68.3,976.9,0.6,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,11.0,3.0,MEDIUM,10.0,False,1,13.0,True,,85.237,False,False,28.4,39.9,67.7,976.9,0.6,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,12.0,3.0,MEDIUM,11.0,False,1,13.0,True,,85.421,False,False,28.6,41.1,66.7,976.9,0.7,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,13.0,3.0,MEDIUM,12.0,False,1,13.0,True,,85.255,False,False,28.6,41.6,64.7,976.9,0.6,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,14.0,3.0,MEDIUM,13.0,False,1,13.0,True,,86.772,False,False,28.8,41.8,64.8,977.0,1.1,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,15.0,3.0,MEDIUM,14.0,False,1,13.0,True,,85.614,False,False,28.7,41.7,65.5,977.0,1.0,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,16.0,3.0,MEDIUM,15.0,False,1,11.0,True,,83.219,False,False,28.7,42.1,66.7,976.9,0.9,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,17.0,3.0,MEDIUM,16.0,False,1,11.0,True,,83.432,False,False,28.6,42.1,66.7,976.7,0.8,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,18.0,3.0,MEDIUM,17.0,False,1,11.0,True,,83.596,False,False,28.5,41.6,67.6,976.6,0.8,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,19.0,3.0,MEDIUM,18.0,False,1,11.0,False,,86.667,True,False,28.2,40.8,69.0,976.6,1.0,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,20.0,4.0,HARD,1.0,True,1,12.0,False,,99.467,False,True,28.1,40.3,68.9,976.7,0.8,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,21.0,4.0,HARD,2.0,True,1,10.0,True,,81.531,False,False,27.6,40.6,69.8,976.6,1.2,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,22.0,4.0,HARD,3.0,True,1,9.0,True,,81.076,False,False,27.6,40.1,70.8,976.6,0.9,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,23.0,4.0,HARD,4.0,True,1,9.0,True,,84.186,False,False,27.4,39.6,71.8,976.7,1.1,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,24.0,4.0,HARD,5.0,True,1,8.0,True,,80.609,False,False,27.3,39.9,71.3,976.7,0.6,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,25.0,4.0,HARD,6.0,True,1,8.0,True,,81.223,False,False,27.3,39.7,72.1,976.8,1.0,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,26.0,4.0,HARD,7.0,True,1,8.0,True,,82.812,False,False,27.2,38.4,72.9,976.6,0.8,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,27.0,4.0,HARD,8.0,True,1,7.0,True,,81.534,False,False,27.2,38.2,74.0,976.6,1.0,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,28.0,4.0,HARD,9.0,True,1,7.0,True,,82.594,False,False,26.8,37.9,74.6,976.7,0.8,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,29.0,4.0,HARD,10.0,True,1,7.0,True,,83.111,False,False,26.6,36.9,74.4,976.7,0.8,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,30.0,4.0,HARD,11.0,True,1,7.0,True,,83.091,False,False,26.5,36.7,74.6,976.6,0.9,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,31.0,4.0,HARD,12.0,True,1,6.0,True,,82.977,False,False,26.3,36.6,75.7,976.6,1.0,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,32.0,4.0,HARD,13.0,True,1,5.0,True,,81.596,False,False,26.2,36.4,74.3,976.6,0.8,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,33.0,4.0,HARD,14.0,True,1,5.0,True,,81.422,False,False,26.1,36.2,73.9,976.7,1.0,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,34.0,4.0,HARD,15.0,True,1,5.0,True,,81.237,False,False,26.0,36.0,74.2,976.9,0.5,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,35.0,4.0,HARD,16.0,True,1,5.0,True,,81.494,False,False,25.9,35.8,74.0,976.8,0.6,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,36.0,4.0,HARD,17.0,True,1,5.0,True,,81.174,False,False,25.9,35.8,74.6,976.8,0.6,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,37.0,4.0,HARD,18.0,True,1,5.0,True,,81.584,False,False,25.8,35.9,74.7,976.8,0.7,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,38.0,4.0,HARD,19.0,True,1,5.0,True,,82.101,False,False,25.7,35.8,73.8,976.8,0.6,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,39.0,4.0,HARD,20.0,True,1,5.0,True,,81.649,False,False,25.7,35.8,74.9,976.7,0.7,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,40.0,4.0,HARD,21.0,True,1,4.0,True,,81.439,False,False,25.7,35.6,75.1,977.0,0.4,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,41.0,4.0,HARD,22.0,True,1,4.0,True,,81.612,False,False,25.7,35.5,74.2,977.1,0.4,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,42.0,4.0,HARD,23.0,True,1,4.0,True,,81.509,False,False,25.7,35.8,75.1,977.1,0.6,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,43.0,4.0,HARD,24.0,True,1,4.0,True,,81.628,False,False,25.7,38.4,74.0,977.0,0.7,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,44.0,4.0,HARD,25.0,True,1,4.0,True,,81.733,False,False,25.8,37.6,74.1,976.9,0.7,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,45.0,4.0,HARD,26.0,True,1,4.0,True,,82.307,False,False,26.0,37.0,73.7,977.1,0.4,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,46.0,4.0,HARD,27.0,True,1,4.0,True,,81.954,False,False,26.1,36.8,72.8,977.0,0.6,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,47.0,4.0,HARD,28.0,True,1,4.0,False,,84.232,True,False,26.1,38.0,73.5,976.9,0.6,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,48.0,5.0,MEDIUM,1.0,True,1,5.0,False,,96.937,False,True,26.1,39.2,72.7,977.1,0.8,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,49.0,5.0,MEDIUM,2.0,True,1,5.0,True,,78.715,False,False,26.2,39.2,72.6,977.0,0.5,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,50.0,5.0,MEDIUM,3.0,True,1,5.0,True,,79.028,False,False,26.3,37.8,71.9,977.1,0.6,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,51.0,5.0,MEDIUM,4.0,True,1,5.0,True,,79.104,False,False,26.3,37.0,72.4,977.1,0.6,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,52.0,5.0,MEDIUM,5.0,True,1,5.0,True,,79.652,False,False,26.1,37.6,72.6,977.2,0.7,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,53.0,5.0,MEDIUM,6.0,True,1,5.0,True,,80.344,False,False,26.1,37.9,73.4,977.1,0.6,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,54.0,5.0,MEDIUM,7.0,True,1,5.0,True,,80.55,False,False,26.1,38.6,72.0,977.1,0.6,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,55.0,5.0,MEDIUM,8.0,True,1,5.0,True,,82.538,False,False,26.2,38.6,72.2,977.0,0.7,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,56.0,5.0,MEDIUM,9.0,True,1,5.0,True,,81.155,False,False,26.1,38.2,72.5,977.0,0.7,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,57.0,5.0,MEDIUM,10.0,True,1,5.0,True,,82.207,False,False,26.2,38.2,72.5,976.9,0.8,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,58.0,5.0,MEDIUM,11.0,True,1,5.0,True,,81.301,False,False,26.2,38.3,72.9,976.9,0.8,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,59.0,5.0,MEDIUM,12.0,True,1,5.0,True,,81.316,False,False,26.2,38.3,72.6,976.8,0.6,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,60.0,5.0,MEDIUM,13.0,True,1,5.0,True,,81.725,False,False,26.2,37.8,72.8,976.8,0.6,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,61.0,5.0,MEDIUM,14.0,True,1,5.0,True,,81.755,False,False,26.2,37.7,72.1,976.9,0.6,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,62.0,5.0,MEDIUM,15.0,True,1,5.0,True,,81.386,False,False,26.2,37.4,72.6,977.0,0.5,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,63.0,5.0,MEDIUM,16.0,True,12,5.0,True,,82.57,False,False,26.2,37.4,72.3,976.9,0.5,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,64.0,5.0,MEDIUM,17.0,True,1,5.0,True,,81.687,False,False,26.3,37.4,72.4,976.9,0.6,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,65.0,5.0,MEDIUM,18.0,True,1,4.0,True,,80.809,False,False,26.3,37.3,71.7,976.8,0.5,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,66.0,5.0,MEDIUM,19.0,True,1,4.0,True,,82.95,False,False,26.3,37.0,72.2,976.9,0.6,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,67.0,5.0,MEDIUM,20.0,True,1,3.0,True,,80.479,False,False,26.2,36.8,71.9,976.8,0.6,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,68.0,5.0,MEDIUM,21.0,True,1,3.0,True,,79.306,False,False,26.2,36.8,72.1,976.7,0.4,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,69.0,5.0,MEDIUM,22.0,True,1,3.0,True,,79.663,False,False,26.2,36.8,71.5,976.6,0.4,False,2021,11,Hungarian Grand Prix
+HAM,Mercedes,70.0,5.0,MEDIUM,23.0,True,1,3.0,True,,80.111,False,False,26.2,36.4,71.6,976.5,0.6,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,1.0,1.0,INTERMEDIATE,1.0,True,124,4.0,False,,123.261,False,False,26.6,31.3,71.3,978.6,0.2,True,2021,11,Hungarian Grand Prix
+SAI,Ferrari,2.0,1.0,INTERMEDIATE,2.0,True,45,4.0,False,,171.406,True,False,26.6,31.9,71.7,978.3,0.5,True,2021,11,Hungarian Grand Prix
+SAI,Ferrari,3.0,2.0,INTERMEDIATE,1.0,True,1,3.0,False,,,True,True,27.6,36.2,74.7,977.4,0.6,True,2021,11,Hungarian Grand Prix
+SAI,Ferrari,4.0,3.0,MEDIUM,1.0,True,1,6.0,False,,127.453,False,True,27.8,36.4,73.0,977.2,0.7,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,5.0,3.0,MEDIUM,2.0,True,1,5.0,True,,86.393,False,False,28.0,37.6,70.1,977.0,0.9,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,6.0,3.0,MEDIUM,3.0,True,1,5.0,True,,86.146,False,False,28.1,37.9,69.1,977.0,0.6,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,7.0,3.0,MEDIUM,4.0,True,1,5.0,True,,85.023,False,False,28.1,38.6,69.5,977.0,0.8,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,8.0,3.0,MEDIUM,5.0,True,1,5.0,True,,84.752,False,False,28.1,38.9,67.7,976.8,0.7,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,9.0,3.0,MEDIUM,6.0,True,1,5.0,True,,84.837,False,False,28.1,39.1,67.2,976.9,0.6,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,10.0,3.0,MEDIUM,7.0,True,1,5.0,True,,84.878,False,False,28.3,39.6,68.3,976.9,0.6,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,11.0,3.0,MEDIUM,8.0,True,1,5.0,True,,84.726,False,False,28.4,39.9,67.7,976.9,0.6,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,12.0,3.0,MEDIUM,9.0,True,1,5.0,True,,84.723,False,False,28.6,41.1,66.7,976.9,0.7,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,13.0,3.0,MEDIUM,10.0,True,1,5.0,True,,84.731,False,False,28.6,41.6,64.7,976.9,0.6,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,14.0,3.0,MEDIUM,11.0,True,1,5.0,True,,84.623,False,False,28.8,41.6,65.2,976.8,0.7,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,15.0,3.0,MEDIUM,12.0,True,1,5.0,True,,84.379,False,False,28.7,41.7,65.5,977.0,1.0,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,16.0,3.0,MEDIUM,13.0,True,1,5.0,True,,84.36,False,False,28.7,41.7,65.8,976.9,1.0,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,17.0,3.0,MEDIUM,14.0,True,1,5.0,True,,84.241,False,False,28.6,42.1,66.7,976.7,0.8,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,18.0,3.0,MEDIUM,15.0,True,1,5.0,True,,84.549,False,False,28.5,41.6,67.6,976.6,0.8,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,19.0,3.0,MEDIUM,16.0,True,1,5.0,True,,84.52,False,False,28.2,40.8,66.9,976.5,1.2,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,20.0,3.0,MEDIUM,17.0,True,1,5.0,True,,84.558,False,False,28.1,40.3,68.9,976.7,0.8,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,21.0,3.0,MEDIUM,18.0,True,1,5.0,True,,84.249,False,False,28.0,41.1,69.0,976.6,1.1,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,22.0,3.0,MEDIUM,19.0,True,1,4.0,True,,84.063,False,False,27.6,40.1,70.8,976.6,0.9,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,23.0,3.0,MEDIUM,20.0,True,1,3.0,True,,82.588,False,False,27.4,39.6,71.0,976.7,1.2,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,24.0,3.0,MEDIUM,21.0,True,1,3.0,True,,81.898,False,False,27.4,39.6,71.8,976.7,1.1,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,25.0,3.0,MEDIUM,22.0,True,1,3.0,True,,82.156,False,False,27.3,39.7,72.1,976.8,1.0,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,26.0,3.0,MEDIUM,23.0,True,1,3.0,True,,83.213,False,False,27.3,38.9,73.2,976.8,1.1,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,27.0,3.0,MEDIUM,24.0,True,1,3.0,True,,82.14,False,False,27.2,38.2,74.0,976.6,1.0,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,28.0,3.0,MEDIUM,25.0,True,1,3.0,True,,82.281,False,False,26.8,37.9,74.6,976.7,0.8,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,29.0,3.0,MEDIUM,26.0,True,1,3.0,True,,82.444,False,False,26.7,37.1,74.5,976.8,0.8,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,30.0,3.0,MEDIUM,27.0,True,1,3.0,True,,82.57,False,False,26.5,36.7,74.6,976.6,0.9,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,31.0,3.0,MEDIUM,28.0,True,1,3.0,True,,82.403,False,False,26.3,36.6,75.2,976.7,0.8,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,32.0,3.0,MEDIUM,29.0,True,1,3.0,False,,84.716,True,False,26.3,36.6,75.7,976.6,1.0,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,33.0,4.0,HARD,1.0,True,1,4.0,False,,100.905,False,True,26.1,36.2,73.9,976.7,1.0,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,34.0,4.0,HARD,2.0,True,1,4.0,True,,81.893,False,False,26.0,36.0,74.2,976.9,0.5,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,35.0,4.0,HARD,3.0,True,1,4.0,True,,81.884,False,False,25.9,35.8,74.0,976.8,0.6,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,36.0,4.0,HARD,4.0,True,1,4.0,True,,81.733,False,False,25.9,35.8,74.6,976.8,0.6,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,37.0,4.0,HARD,5.0,True,1,4.0,True,,81.581,False,False,25.8,35.9,74.7,976.8,0.7,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,38.0,4.0,HARD,6.0,True,1,4.0,True,,81.762,False,False,25.7,35.8,73.8,976.8,0.6,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,39.0,4.0,HARD,7.0,True,1,4.0,True,,81.631,False,False,25.7,35.8,74.9,976.7,0.7,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,40.0,4.0,HARD,8.0,True,1,3.0,True,,81.626,False,False,25.7,35.6,75.1,977.0,0.4,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,41.0,4.0,HARD,9.0,True,1,3.0,True,,81.645,False,False,25.7,35.5,74.2,977.1,0.4,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,42.0,4.0,HARD,10.0,True,1,3.0,True,,81.578,False,False,25.7,35.8,75.1,977.1,0.6,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,43.0,4.0,HARD,11.0,True,1,3.0,True,,81.827,False,False,25.7,38.4,74.0,977.0,0.7,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,44.0,4.0,HARD,12.0,True,1,3.0,True,,81.626,False,False,25.8,37.6,74.1,976.9,0.7,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,45.0,4.0,HARD,13.0,True,1,3.0,True,,82.189,False,False,26.0,37.0,73.7,977.1,0.4,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,46.0,4.0,HARD,14.0,True,1,3.0,True,,82.008,False,False,26.1,36.8,72.8,977.0,0.6,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,47.0,4.0,HARD,15.0,True,1,3.0,True,,82.071,False,False,26.1,38.0,73.5,976.9,0.6,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,48.0,4.0,HARD,16.0,True,1,3.0,True,,82.192,False,False,26.1,39.2,72.7,977.1,0.8,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,49.0,4.0,HARD,17.0,True,1,3.0,True,,82.454,False,False,26.2,39.2,72.6,977.0,0.5,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,50.0,4.0,HARD,18.0,True,1,3.0,True,,82.195,False,False,26.3,38.9,72.1,977.0,0.5,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,51.0,4.0,HARD,19.0,True,1,3.0,True,,83.271,False,False,26.3,37.0,72.4,977.1,0.6,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,52.0,4.0,HARD,20.0,True,1,3.0,True,,82.085,False,False,26.1,37.6,72.6,977.2,0.7,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,53.0,4.0,HARD,21.0,True,1,3.0,True,,82.106,False,False,26.1,37.9,73.4,977.1,0.6,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,54.0,4.0,HARD,22.0,True,1,3.0,True,,81.423,False,False,26.1,38.6,72.0,977.1,0.6,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,55.0,4.0,HARD,23.0,True,1,3.0,True,,81.549,False,False,26.2,38.6,72.2,977.0,0.7,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,56.0,4.0,HARD,24.0,True,1,3.0,True,,81.737,False,False,26.1,38.2,72.5,977.0,0.7,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,57.0,4.0,HARD,25.0,True,1,3.0,True,,81.711,False,False,26.2,38.2,72.5,976.9,0.8,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,58.0,4.0,HARD,26.0,True,1,3.0,True,,81.8,False,False,26.2,38.3,72.9,976.9,0.8,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,59.0,4.0,HARD,27.0,True,1,3.0,True,,81.657,False,False,26.2,38.3,72.6,976.8,0.6,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,60.0,4.0,HARD,28.0,True,1,3.0,True,,81.622,False,False,26.2,37.8,72.8,976.8,0.6,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,61.0,4.0,HARD,29.0,True,1,3.0,True,,81.873,False,False,26.2,37.7,72.1,976.9,0.6,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,62.0,4.0,HARD,30.0,True,1,3.0,True,,81.754,False,False,26.2,37.4,72.6,977.0,0.5,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,63.0,4.0,HARD,31.0,True,12,3.0,True,,81.844,False,False,26.2,37.4,72.3,976.9,0.5,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,64.0,4.0,HARD,32.0,True,1,3.0,True,,82.029,False,False,26.3,37.4,72.0,976.8,0.5,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,65.0,4.0,HARD,33.0,True,1,3.0,True,,82.203,False,False,26.3,37.3,71.7,976.8,0.5,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,66.0,4.0,HARD,34.0,True,1,3.0,True,,83.358,False,False,26.3,37.0,72.2,976.9,0.6,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,67.0,4.0,HARD,35.0,True,1,4.0,True,,84.284,False,False,26.2,36.8,71.9,976.8,0.6,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,68.0,4.0,HARD,36.0,True,1,4.0,True,,82.371,False,False,26.2,36.8,72.1,976.7,0.4,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,69.0,4.0,HARD,37.0,True,1,4.0,True,,82.211,False,False,26.2,36.8,71.5,976.6,0.4,False,2021,11,Hungarian Grand Prix
+SAI,Ferrari,70.0,4.0,HARD,38.0,True,1,4.0,True,,83.122,False,False,26.2,36.4,71.6,976.5,0.6,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,1.0,1.0,INTERMEDIATE,1.0,True,124,7.0,False,,128.062,False,False,26.6,31.3,71.3,978.6,0.2,True,2021,11,Hungarian Grand Prix
+ALO,Alpine,2.0,1.0,INTERMEDIATE,2.0,True,45,7.0,False,,176.381,True,False,26.6,31.9,71.7,978.3,0.5,True,2021,11,Hungarian Grand Prix
+ALO,Alpine,3.0,2.0,INTERMEDIATE,1.0,True,1,6.0,False,,,True,True,27.6,36.2,74.7,977.4,0.6,True,2021,11,Hungarian Grand Prix
+ALO,Alpine,4.0,3.0,MEDIUM,1.0,True,1,7.0,False,,120.505,False,True,27.8,36.4,73.0,977.2,0.7,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,5.0,3.0,MEDIUM,2.0,True,1,6.0,True,,86.338,False,False,28.0,37.6,70.1,977.0,0.9,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,6.0,3.0,MEDIUM,3.0,True,1,6.0,True,,85.864,False,False,28.1,37.9,69.1,977.0,0.6,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,7.0,3.0,MEDIUM,4.0,True,1,6.0,True,,85.836,False,False,28.1,38.6,69.5,977.0,0.8,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,8.0,3.0,MEDIUM,5.0,True,1,6.0,True,,84.946,False,False,28.1,38.9,67.7,976.8,0.7,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,9.0,3.0,MEDIUM,6.0,True,1,6.0,True,,85.068,False,False,28.1,39.1,67.2,976.9,0.6,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,10.0,3.0,MEDIUM,7.0,True,1,6.0,True,,85.262,False,False,28.3,39.6,68.3,976.9,0.6,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,11.0,3.0,MEDIUM,8.0,True,1,6.0,True,,85.345,False,False,28.4,39.9,67.7,976.9,0.6,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,12.0,3.0,MEDIUM,9.0,True,1,6.0,True,,85.071,False,False,28.6,41.1,66.7,976.9,0.7,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,13.0,3.0,MEDIUM,10.0,True,1,6.0,True,,85.799,False,False,28.6,41.6,64.7,976.9,0.6,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,14.0,3.0,MEDIUM,11.0,True,1,6.0,True,,84.32,False,False,28.8,41.8,64.8,977.0,1.1,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,15.0,3.0,MEDIUM,12.0,True,1,6.0,True,,84.282,False,False,28.7,41.7,65.5,977.0,1.0,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,16.0,3.0,MEDIUM,13.0,True,1,6.0,True,,84.18,False,False,28.7,41.7,65.8,976.9,1.0,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,17.0,3.0,MEDIUM,14.0,True,1,6.0,True,,83.962,False,False,28.6,42.1,66.7,976.7,0.8,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,18.0,3.0,MEDIUM,15.0,True,1,6.0,True,,84.083,False,False,28.5,41.6,67.6,976.6,0.8,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,19.0,3.0,MEDIUM,16.0,True,1,6.0,True,,84.493,False,False,28.2,40.8,69.0,976.6,1.0,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,20.0,3.0,MEDIUM,17.0,True,1,6.0,True,,83.877,False,False,28.1,40.3,68.9,976.7,0.8,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,21.0,3.0,MEDIUM,18.0,True,1,6.0,True,,84.002,False,False,28.0,41.1,69.0,976.6,1.1,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,22.0,3.0,MEDIUM,19.0,True,1,6.0,True,,83.973,False,False,27.6,40.1,70.8,976.6,0.9,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,23.0,3.0,MEDIUM,20.0,True,1,5.0,True,,82.951,False,False,27.4,39.6,71.0,976.7,1.2,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,24.0,3.0,MEDIUM,21.0,True,1,4.0,True,,82.625,False,False,27.3,39.9,71.3,976.7,0.6,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,25.0,3.0,MEDIUM,22.0,True,1,4.0,True,,82.612,False,False,27.3,39.7,72.1,976.8,1.0,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,26.0,3.0,MEDIUM,23.0,True,1,4.0,True,,82.382,False,False,27.3,38.9,73.2,976.8,1.1,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,27.0,3.0,MEDIUM,24.0,True,1,4.0,True,,82.6,False,False,27.2,38.2,74.0,976.6,1.0,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,28.0,3.0,MEDIUM,25.0,True,1,4.0,True,,82.599,False,False,26.8,37.9,74.6,976.7,0.8,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,29.0,3.0,MEDIUM,26.0,True,1,4.0,True,,82.625,False,False,26.7,37.1,74.5,976.8,0.8,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,30.0,3.0,MEDIUM,27.0,True,1,4.0,True,,82.514,False,False,26.5,36.7,74.6,976.6,0.9,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,31.0,3.0,MEDIUM,28.0,True,1,4.0,True,,82.575,False,False,26.3,36.6,75.2,976.7,0.8,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,32.0,3.0,MEDIUM,29.0,True,1,4.0,True,,82.188,False,False,26.2,36.4,74.3,976.6,0.8,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,33.0,3.0,MEDIUM,30.0,True,1,3.0,True,,82.777,False,False,26.1,36.2,73.9,976.7,1.0,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,34.0,3.0,MEDIUM,31.0,True,1,3.0,True,,82.809,False,False,26.1,36.0,73.4,976.7,0.6,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,35.0,3.0,MEDIUM,32.0,True,1,3.0,True,,82.638,False,False,25.9,35.8,74.0,976.8,0.6,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,36.0,3.0,MEDIUM,33.0,True,1,3.0,True,,82.427,False,False,25.9,35.8,74.6,976.8,0.6,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,37.0,3.0,MEDIUM,34.0,True,1,2.0,True,,82.824,False,False,25.8,35.9,74.4,976.5,0.5,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,38.0,3.0,MEDIUM,35.0,True,1,1.0,True,,82.935,False,False,25.7,35.8,73.8,976.8,0.6,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,39.0,3.0,MEDIUM,36.0,True,1,1.0,False,,85.494,True,False,25.7,35.8,74.9,976.7,0.7,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,40.0,4.0,HARD,1.0,True,1,5.0,False,,99.729,False,True,25.7,35.6,75.1,977.0,0.4,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,41.0,4.0,HARD,2.0,True,1,5.0,True,,80.359,False,False,25.7,35.5,74.2,977.1,0.4,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,42.0,4.0,HARD,3.0,True,1,5.0,True,,81.004,False,False,25.7,36.1,74.5,977.2,0.7,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,43.0,4.0,HARD,4.0,True,1,5.0,True,,80.928,False,False,25.7,38.4,74.0,977.0,0.7,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,44.0,4.0,HARD,5.0,True,1,5.0,True,,80.917,False,False,25.8,37.6,74.1,976.9,0.7,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,45.0,4.0,HARD,6.0,True,1,5.0,True,,81.531,False,False,26.0,37.0,73.7,977.1,0.4,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,46.0,4.0,HARD,7.0,True,1,5.0,True,,81.436,False,False,26.1,36.8,72.8,977.0,0.6,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,47.0,4.0,HARD,8.0,True,1,5.0,True,,81.416,False,False,26.1,38.0,73.5,976.9,0.6,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,48.0,4.0,HARD,9.0,True,1,4.0,True,,81.379,False,False,26.1,39.2,72.7,977.1,0.8,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,49.0,4.0,HARD,10.0,True,1,4.0,True,,81.194,False,False,26.2,39.2,72.6,977.0,0.5,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,50.0,4.0,HARD,11.0,True,1,4.0,True,,81.326,False,False,26.3,38.9,72.1,977.0,0.5,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,51.0,4.0,HARD,12.0,True,1,4.0,True,,82.417,False,False,26.3,37.0,72.4,977.1,0.6,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,52.0,4.0,HARD,13.0,True,1,4.0,True,,82.322,False,False,26.1,37.6,72.6,977.2,0.7,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,53.0,4.0,HARD,14.0,True,1,4.0,True,,82.122,False,False,26.1,37.9,73.4,977.1,0.6,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,54.0,4.0,HARD,15.0,True,1,4.0,True,,81.757,False,False,26.1,38.6,72.0,977.1,0.6,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,55.0,4.0,HARD,16.0,True,1,4.0,True,,82.337,False,False,26.2,38.6,72.2,977.0,0.7,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,56.0,4.0,HARD,17.0,True,1,4.0,True,,81.313,False,False,26.1,38.2,72.5,977.0,0.7,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,57.0,4.0,HARD,18.0,True,1,4.0,True,,82.138,False,False,26.2,38.2,72.5,976.9,0.8,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,58.0,4.0,HARD,19.0,True,1,4.0,True,,81.269,False,False,26.2,38.3,72.9,976.9,0.8,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,59.0,4.0,HARD,20.0,True,1,4.0,True,,81.428,False,False,26.2,38.3,72.6,976.8,0.6,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,60.0,4.0,HARD,21.0,True,1,4.0,True,,81.644,False,False,26.2,37.8,72.8,976.8,0.6,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,61.0,4.0,HARD,22.0,True,1,4.0,True,,81.792,False,False,26.2,37.7,72.1,976.9,0.6,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,62.0,4.0,HARD,23.0,True,1,4.0,True,,81.639,False,False,26.2,37.4,72.6,977.0,0.5,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,63.0,4.0,HARD,24.0,True,12,4.0,True,,82.241,False,False,26.2,37.4,72.3,976.9,0.5,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,64.0,4.0,HARD,25.0,True,1,4.0,True,,81.932,False,False,26.3,37.4,72.4,976.9,0.6,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,65.0,4.0,HARD,26.0,True,1,5.0,True,,82.988,False,False,26.3,37.3,71.7,976.8,0.5,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,66.0,4.0,HARD,27.0,True,1,5.0,True,,82.463,False,False,26.3,37.0,72.2,976.9,0.6,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,67.0,4.0,HARD,28.0,True,1,5.0,True,,83.667,False,False,26.2,36.8,71.9,976.8,0.6,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,68.0,4.0,HARD,29.0,True,1,5.0,True,,82.409,False,False,26.2,36.8,72.1,976.7,0.4,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,69.0,4.0,HARD,30.0,True,1,5.0,True,,82.328,False,False,26.2,36.8,71.5,976.6,0.4,False,2021,11,Hungarian Grand Prix
+ALO,Alpine,70.0,4.0,HARD,31.0,True,1,5.0,True,,82.911,False,False,26.2,36.4,71.6,976.5,0.6,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,1.0,1.0,INTERMEDIATE,1.0,True,124,12.0,False,,135.203,False,False,26.6,31.3,71.3,978.6,0.2,True,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,2.0,1.0,INTERMEDIATE,2.0,True,45,11.0,False,,181.679,True,False,26.6,31.9,71.7,978.3,0.5,True,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,3.0,2.0,INTERMEDIATE,1.0,True,1,10.0,False,,,True,True,27.6,36.2,74.7,977.4,0.6,True,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,4.0,3.0,MEDIUM,1.0,True,1,13.0,False,,122.87,False,True,27.8,36.4,73.0,977.2,0.7,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,5.0,3.0,MEDIUM,2.0,True,1,12.0,True,,86.653,False,False,28.0,37.6,70.1,977.0,0.9,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,6.0,3.0,MEDIUM,3.0,True,1,12.0,True,,86.384,False,False,28.1,37.9,69.1,977.0,0.6,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,7.0,3.0,MEDIUM,4.0,True,1,12.0,True,,86.276,False,False,28.1,38.6,69.5,977.0,0.8,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,8.0,3.0,MEDIUM,5.0,True,1,12.0,True,,85.754,False,False,28.1,38.9,67.7,976.8,0.7,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,9.0,3.0,MEDIUM,6.0,True,1,12.0,True,,85.731,False,False,28.3,39.1,68.4,977.0,0.5,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,10.0,3.0,MEDIUM,7.0,True,1,12.0,True,,86.105,False,False,28.3,39.6,68.3,976.9,0.6,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,11.0,3.0,MEDIUM,8.0,True,1,12.0,True,,85.184,False,False,28.4,39.9,67.7,976.9,0.6,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,12.0,3.0,MEDIUM,9.0,True,1,12.0,True,,85.555,False,False,28.6,41.1,66.7,976.9,0.7,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,13.0,3.0,MEDIUM,10.0,True,1,12.0,True,,85.194,False,False,28.6,41.6,64.7,976.9,0.6,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,14.0,3.0,MEDIUM,11.0,True,1,12.0,True,,86.554,False,False,28.8,41.8,64.8,977.0,1.1,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,15.0,3.0,MEDIUM,12.0,True,1,11.0,True,,83.889,False,False,28.7,41.7,65.5,977.0,1.0,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,16.0,3.0,MEDIUM,13.0,True,1,10.0,True,,83.936,False,False,28.7,41.7,65.8,976.9,1.0,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,17.0,3.0,MEDIUM,14.0,True,1,10.0,True,,83.776,False,False,28.6,42.1,66.7,976.7,0.8,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,18.0,3.0,MEDIUM,15.0,True,1,10.0,True,,84.116,False,False,28.5,41.6,67.6,976.6,0.8,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,19.0,3.0,MEDIUM,16.0,True,1,10.0,True,,84.401,False,False,28.2,40.8,69.0,976.6,1.0,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,20.0,3.0,MEDIUM,17.0,True,1,9.0,True,,84.441,False,False,28.1,40.3,68.9,976.7,0.8,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,21.0,3.0,MEDIUM,18.0,True,1,8.0,True,,83.526,False,False,27.6,40.6,69.8,976.6,1.2,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,22.0,3.0,MEDIUM,19.0,True,1,7.0,True,,83.375,False,False,27.6,40.1,70.8,976.6,0.9,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,23.0,3.0,MEDIUM,20.0,True,1,6.0,True,,83.214,False,False,27.4,39.6,71.0,976.7,1.2,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,24.0,3.0,MEDIUM,21.0,True,1,5.0,True,,83.332,False,False,27.3,39.9,71.3,976.7,0.6,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,25.0,3.0,MEDIUM,22.0,True,1,5.0,True,,82.825,False,False,27.3,39.7,72.1,976.8,1.0,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,26.0,3.0,MEDIUM,23.0,True,1,5.0,True,,83.014,False,False,27.3,38.9,73.2,976.8,1.1,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,27.0,3.0,MEDIUM,24.0,True,1,5.0,True,,83.162,False,False,27.2,38.2,74.0,976.6,1.0,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,28.0,3.0,MEDIUM,25.0,True,1,5.0,True,,83.014,False,False,26.8,37.9,74.6,976.7,0.8,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,29.0,3.0,MEDIUM,26.0,True,1,5.0,True,,83.2,False,False,26.6,36.9,74.4,976.7,0.8,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,30.0,3.0,MEDIUM,27.0,True,1,5.0,False,,85.694,True,False,26.5,36.7,74.6,976.6,0.9,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,31.0,4.0,HARD,1.0,True,1,8.0,False,,100.278,False,True,26.3,36.6,75.2,976.7,0.8,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,32.0,4.0,HARD,2.0,True,1,8.0,True,,82.0,False,False,26.2,36.4,74.3,976.6,0.8,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,33.0,4.0,HARD,3.0,True,1,8.0,True,,82.356,False,False,26.1,36.2,73.9,976.7,1.0,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,34.0,4.0,HARD,4.0,True,1,8.0,True,,82.591,False,False,26.0,36.0,74.2,976.9,0.5,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,35.0,4.0,HARD,5.0,True,1,8.0,True,,82.632,False,False,25.9,35.8,74.0,976.8,0.6,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,36.0,4.0,HARD,6.0,True,1,8.0,True,,82.415,False,False,25.8,35.9,74.4,976.5,0.5,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,37.0,4.0,HARD,7.0,True,1,8.0,True,,82.863,False,False,25.8,35.9,74.7,976.8,0.7,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,38.0,4.0,HARD,8.0,True,1,8.0,True,,82.814,False,False,25.7,35.8,73.8,976.8,0.6,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,39.0,4.0,HARD,9.0,True,1,8.0,True,,83.327,False,False,25.7,35.8,74.4,976.9,0.8,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,40.0,4.0,HARD,10.0,True,1,7.0,True,,82.211,False,False,25.7,35.6,75.1,977.0,0.4,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,41.0,4.0,HARD,11.0,True,1,7.0,True,,82.45,False,False,25.7,35.5,74.2,977.1,0.4,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,42.0,4.0,HARD,12.0,True,1,7.0,True,,82.197,False,False,25.7,36.1,74.5,977.2,0.7,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,43.0,4.0,HARD,13.0,True,1,7.0,True,,82.179,False,False,25.7,38.4,74.0,977.0,0.7,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,44.0,4.0,HARD,14.0,True,1,7.0,True,,82.314,False,False,25.9,37.0,74.1,976.9,0.5,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,45.0,4.0,HARD,15.0,True,1,7.0,True,,82.251,False,False,26.0,37.0,73.7,977.1,0.4,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,46.0,4.0,HARD,16.0,True,1,7.0,True,,82.477,False,False,26.1,36.8,72.8,977.0,0.6,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,47.0,4.0,HARD,17.0,True,1,7.0,True,,82.583,False,False,26.1,38.6,73.9,977.0,0.5,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,48.0,4.0,HARD,18.0,True,1,7.0,True,,82.616,False,False,26.1,39.2,72.7,977.1,0.8,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,49.0,4.0,HARD,19.0,True,1,6.0,True,,82.535,False,False,26.2,39.2,72.6,977.0,0.5,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,50.0,4.0,HARD,20.0,True,1,6.0,True,,82.362,False,False,26.3,37.8,71.9,977.1,0.6,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,51.0,4.0,HARD,21.0,True,1,6.0,True,,82.193,False,False,26.3,37.0,72.4,977.1,0.6,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,52.0,4.0,HARD,22.0,True,1,6.0,True,,82.139,False,False,26.1,37.8,74.0,977.1,0.6,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,53.0,4.0,HARD,23.0,True,1,6.0,True,,84.313,False,False,26.1,37.9,73.4,977.1,0.6,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,54.0,4.0,HARD,24.0,True,1,6.0,True,,81.585,False,False,26.1,38.6,72.0,977.1,0.6,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,55.0,4.0,HARD,25.0,True,1,6.0,True,,82.431,False,False,26.2,38.2,72.2,977.0,0.6,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,56.0,4.0,HARD,26.0,True,1,6.0,True,,82.305,False,False,26.1,38.2,72.5,977.0,0.7,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,57.0,4.0,HARD,27.0,True,1,6.0,True,,82.18,False,False,26.2,38.2,72.5,976.9,0.8,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,58.0,4.0,HARD,28.0,True,1,6.0,True,,82.207,False,False,26.2,38.3,72.8,976.7,0.6,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,59.0,4.0,HARD,29.0,True,1,6.0,True,,81.33,False,False,26.2,38.3,72.6,976.8,0.6,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,60.0,4.0,HARD,30.0,True,1,6.0,True,,82.176,False,False,26.2,37.7,72.1,976.9,0.6,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,61.0,4.0,HARD,31.0,True,1,6.0,True,,82.592,False,False,26.2,37.6,72.2,976.9,0.6,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,62.0,4.0,HARD,32.0,True,1,6.0,True,,82.479,False,False,26.2,37.4,72.6,977.0,0.5,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,63.0,4.0,HARD,33.0,True,12,6.0,True,,82.51,False,False,26.3,37.4,72.0,976.8,0.5,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,64.0,4.0,HARD,34.0,True,1,6.0,True,,82.234,False,False,26.3,37.4,72.4,976.9,0.6,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,65.0,4.0,HARD,35.0,True,1,6.0,True,,82.315,False,False,26.3,37.3,71.7,976.8,0.5,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,66.0,4.0,HARD,36.0,True,1,6.0,True,,82.516,False,False,26.2,36.8,71.7,977.0,0.6,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,67.0,4.0,HARD,37.0,True,1,6.0,True,,82.491,False,False,26.2,36.8,71.9,976.8,0.6,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,68.0,4.0,HARD,38.0,True,1,6.0,False,,85.133,True,False,26.2,36.8,71.5,976.6,0.4,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,69.0,5.0,SOFT,4.0,False,1,6.0,False,,102.306,False,True,26.2,36.7,71.2,976.6,0.5,False,2021,11,Hungarian Grand Prix
+GAS,AlphaTauri,70.0,5.0,SOFT,5.0,False,1,6.0,True,,78.394,False,False,26.1,36.2,71.9,976.6,0.6,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,1.0,1.0,INTERMEDIATE,1.0,True,124,5.0,False,,125.307,False,False,26.6,31.3,71.3,978.6,0.2,True,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,2.0,1.0,INTERMEDIATE,2.0,True,45,5.0,False,,172.817,True,False,26.6,31.9,71.7,978.3,0.5,True,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,3.0,2.0,INTERMEDIATE,1.0,True,1,4.0,False,,,True,True,27.6,36.2,74.7,977.4,0.6,True,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,4.0,3.0,MEDIUM,1.0,True,1,5.0,False,,126.065,False,True,27.8,36.4,73.0,977.2,0.7,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,5.0,3.0,MEDIUM,2.0,True,1,4.0,True,,86.207,False,False,28.0,37.6,70.1,977.0,0.9,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,6.0,3.0,MEDIUM,3.0,True,1,4.0,True,,85.952,False,False,28.1,37.9,69.1,977.0,0.6,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,7.0,3.0,MEDIUM,4.0,True,1,4.0,True,,85.144,False,False,28.1,38.6,69.5,977.0,0.8,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,8.0,3.0,MEDIUM,5.0,True,1,4.0,True,,84.377,False,False,28.1,38.9,67.7,976.8,0.7,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,9.0,3.0,MEDIUM,6.0,True,1,4.0,True,,84.413,False,False,28.1,39.1,67.2,976.9,0.6,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,10.0,3.0,MEDIUM,7.0,True,1,4.0,True,,85.05,False,False,28.3,39.6,68.3,976.9,0.6,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,11.0,3.0,MEDIUM,8.0,True,1,4.0,True,,84.721,False,False,28.4,39.9,67.7,976.9,0.6,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,12.0,3.0,MEDIUM,9.0,True,1,4.0,True,,84.576,False,False,28.6,41.1,66.7,976.9,0.7,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,13.0,3.0,MEDIUM,10.0,True,1,4.0,True,,84.652,False,False,28.6,41.6,64.7,976.9,0.6,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,14.0,3.0,MEDIUM,11.0,True,1,4.0,True,,84.472,False,False,28.8,41.6,65.2,976.8,0.7,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,15.0,3.0,MEDIUM,12.0,True,1,4.0,True,,84.428,False,False,28.7,41.7,65.5,977.0,1.0,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,16.0,3.0,MEDIUM,13.0,True,1,4.0,True,,84.166,False,False,28.7,41.7,65.8,976.9,1.0,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,17.0,3.0,MEDIUM,14.0,True,1,4.0,True,,84.597,False,False,28.6,42.1,66.7,976.7,0.8,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,18.0,3.0,MEDIUM,15.0,True,1,4.0,True,,84.219,False,False,28.5,41.6,67.6,976.6,0.8,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,19.0,3.0,MEDIUM,16.0,True,1,4.0,True,,84.762,False,False,28.2,40.8,66.9,976.5,1.2,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,20.0,3.0,MEDIUM,17.0,True,1,4.0,True,,84.677,False,False,28.1,40.3,68.9,976.7,0.8,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,21.0,3.0,MEDIUM,18.0,True,1,4.0,True,,84.388,False,False,28.0,41.1,69.0,976.6,1.1,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,22.0,3.0,MEDIUM,19.0,True,1,5.0,False,,86.468,True,False,27.6,40.1,70.8,976.6,0.9,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,23.0,4.0,HARD,1.0,True,1,7.0,False,,100.28,False,True,27.4,39.6,71.0,976.7,1.2,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,24.0,4.0,HARD,2.0,True,1,6.0,True,,83.687,False,False,27.3,39.9,71.3,976.7,0.6,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,25.0,4.0,HARD,3.0,True,1,6.0,True,,82.878,False,False,27.3,39.7,72.1,976.8,1.0,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,26.0,4.0,HARD,4.0,True,1,6.0,True,,83.137,False,False,27.2,38.4,72.9,976.6,0.8,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,27.0,4.0,HARD,5.0,True,1,6.0,True,,82.79,False,False,27.2,38.2,74.0,976.6,1.0,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,28.0,4.0,HARD,6.0,True,1,6.0,True,,83.049,False,False,26.8,37.9,74.6,976.7,0.8,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,29.0,4.0,HARD,7.0,True,1,6.0,True,,83.137,False,False,26.6,36.9,74.4,976.7,0.8,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,30.0,4.0,HARD,8.0,True,1,6.0,True,,83.177,False,False,26.5,36.7,74.6,976.6,0.9,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,31.0,4.0,HARD,9.0,True,1,5.0,True,,83.136,False,False,26.3,36.6,75.2,976.7,0.8,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,32.0,4.0,HARD,10.0,True,1,6.0,True,,84.907,False,False,26.2,36.4,74.3,976.6,0.8,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,33.0,4.0,HARD,11.0,True,1,6.0,True,,83.949,False,False,26.1,36.2,73.9,976.7,1.0,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,34.0,4.0,HARD,12.0,True,1,6.0,True,,83.359,False,False,26.0,36.0,74.2,976.9,0.5,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,35.0,4.0,HARD,13.0,True,1,6.0,True,,83.079,False,False,25.9,35.8,74.0,976.8,0.6,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,36.0,4.0,HARD,14.0,True,1,6.0,True,,83.109,False,False,25.9,35.8,74.6,976.8,0.6,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,37.0,4.0,HARD,15.0,True,1,6.0,True,,83.097,False,False,25.8,35.9,74.7,976.8,0.7,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,38.0,4.0,HARD,16.0,True,1,6.0,True,,83.182,False,False,25.7,35.8,73.8,976.8,0.6,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,39.0,4.0,HARD,17.0,True,1,6.0,True,,83.456,False,False,25.7,35.8,74.4,976.9,0.8,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,40.0,4.0,HARD,18.0,True,1,6.0,True,,83.17,False,False,25.7,35.6,75.1,977.0,0.4,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,41.0,4.0,HARD,19.0,True,1,6.0,True,,83.16,False,False,25.7,35.5,74.2,977.1,0.4,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,42.0,4.0,HARD,20.0,True,1,6.0,True,,82.726,False,False,25.7,36.1,74.5,977.2,0.7,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,43.0,4.0,HARD,21.0,True,1,6.0,True,,82.45,False,False,25.7,38.4,74.0,977.0,0.7,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,44.0,4.0,HARD,22.0,True,1,6.0,True,,82.712,False,False,25.9,37.0,74.1,976.9,0.5,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,45.0,4.0,HARD,23.0,True,1,6.0,True,,82.787,False,False,26.0,37.0,73.7,977.1,0.4,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,46.0,4.0,HARD,24.0,True,1,6.0,True,,82.851,False,False,26.1,36.8,72.8,977.0,0.6,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,47.0,4.0,HARD,25.0,True,1,6.0,True,,82.682,False,False,26.1,38.6,73.9,977.0,0.5,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,48.0,4.0,HARD,26.0,True,1,6.0,True,,82.792,False,False,26.1,39.2,72.7,977.1,0.8,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,49.0,4.0,HARD,27.0,True,1,7.0,True,,85.747,False,False,26.2,39.2,72.6,977.0,0.5,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,50.0,4.0,HARD,28.0,True,1,7.0,True,,82.975,False,False,26.3,37.8,71.9,977.1,0.6,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,51.0,4.0,HARD,29.0,True,1,7.0,True,,82.684,False,False,26.3,37.0,72.4,977.1,0.6,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,52.0,4.0,HARD,30.0,True,1,7.0,True,,82.658,False,False,26.1,37.8,74.0,977.1,0.6,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,53.0,4.0,HARD,31.0,True,1,7.0,True,,83.155,False,False,26.1,37.9,73.4,977.1,0.6,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,54.0,4.0,HARD,32.0,True,1,7.0,True,,82.693,False,False,26.1,38.6,72.0,977.1,0.6,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,55.0,4.0,HARD,33.0,True,1,7.0,True,,82.707,False,False,26.2,38.2,72.2,977.0,0.6,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,56.0,4.0,HARD,34.0,True,1,7.0,True,,82.624,False,False,26.1,38.2,72.5,977.0,0.7,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,57.0,4.0,HARD,35.0,True,1,7.0,True,,82.771,False,False,26.2,38.3,72.9,976.9,0.8,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,58.0,4.0,HARD,36.0,True,1,7.0,True,,82.964,False,False,26.2,38.3,72.8,976.7,0.6,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,59.0,4.0,HARD,37.0,True,1,7.0,True,,82.987,False,False,26.2,38.3,72.6,976.8,0.6,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,60.0,4.0,HARD,38.0,True,1,7.0,True,,83.085,False,False,26.2,37.7,72.1,976.9,0.6,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,61.0,4.0,HARD,39.0,True,1,7.0,True,,82.932,False,False,26.2,37.6,72.2,976.9,0.6,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,62.0,4.0,HARD,40.0,True,1,7.0,True,,82.828,False,False,26.2,37.4,72.6,977.0,0.5,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,63.0,4.0,HARD,41.0,True,12,7.0,True,,93.351,False,False,26.3,37.4,72.0,976.8,0.5,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,64.0,4.0,HARD,42.0,True,1,7.0,True,,83.801,False,False,26.3,37.4,72.4,976.9,0.6,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,65.0,4.0,HARD,43.0,True,1,7.0,True,,83.645,False,False,26.3,37.0,72.2,976.9,0.6,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,66.0,4.0,HARD,44.0,True,1,7.0,True,,83.568,False,False,26.2,36.8,71.7,977.0,0.6,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,67.0,4.0,HARD,45.0,True,1,7.0,True,,84.323,False,False,26.2,36.8,72.1,976.7,0.4,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,68.0,4.0,HARD,46.0,True,1,7.0,True,,83.745,False,False,26.2,36.8,71.5,976.6,0.4,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,69.0,4.0,HARD,47.0,True,1,7.0,True,,84.363,False,False,26.2,36.7,71.2,976.6,0.5,False,2021,11,Hungarian Grand Prix
+TSU,AlphaTauri,70.0,4.0,HARD,48.0,True,1,7.0,True,,84.682,False,False,26.1,36.2,71.9,976.6,0.6,False,2021,11,Hungarian Grand Prix
+LAT,Williams,1.0,1.0,INTERMEDIATE,1.0,True,124,6.0,False,,126.501,False,False,26.6,31.3,71.3,978.6,0.2,True,2021,11,Hungarian Grand Prix
+LAT,Williams,2.0,1.0,INTERMEDIATE,2.0,True,45,6.0,False,,174.068,True,False,26.6,31.9,71.7,978.3,0.5,True,2021,11,Hungarian Grand Prix
+LAT,Williams,3.0,2.0,INTERMEDIATE,1.0,True,1,5.0,False,,,True,True,27.6,36.2,74.7,977.4,0.6,True,2021,11,Hungarian Grand Prix
+LAT,Williams,4.0,3.0,MEDIUM,1.0,True,1,4.0,False,,124.546,False,True,27.8,36.4,73.0,977.2,0.7,False,2021,11,Hungarian Grand Prix
+LAT,Williams,5.0,3.0,MEDIUM,2.0,True,1,3.0,True,,85.975,False,False,28.0,37.6,70.1,977.0,0.9,False,2021,11,Hungarian Grand Prix
+LAT,Williams,6.0,3.0,MEDIUM,3.0,True,1,3.0,True,,85.819,False,False,28.1,37.9,69.1,977.0,0.6,False,2021,11,Hungarian Grand Prix
+LAT,Williams,7.0,3.0,MEDIUM,4.0,True,1,3.0,True,,85.199,False,False,28.1,38.6,69.5,977.0,0.8,False,2021,11,Hungarian Grand Prix
+LAT,Williams,8.0,3.0,MEDIUM,5.0,True,1,3.0,True,,84.574,False,False,28.1,38.9,67.7,976.8,0.7,False,2021,11,Hungarian Grand Prix
+LAT,Williams,9.0,3.0,MEDIUM,6.0,True,1,3.0,True,,84.508,False,False,28.1,39.1,67.2,976.9,0.6,False,2021,11,Hungarian Grand Prix
+LAT,Williams,10.0,3.0,MEDIUM,7.0,True,1,3.0,True,,84.46,False,False,28.3,39.6,68.3,976.9,0.6,False,2021,11,Hungarian Grand Prix
+LAT,Williams,11.0,3.0,MEDIUM,8.0,True,1,3.0,True,,84.611,False,False,28.4,39.9,67.7,976.9,0.6,False,2021,11,Hungarian Grand Prix
+LAT,Williams,12.0,3.0,MEDIUM,9.0,True,1,3.0,True,,84.543,False,False,28.6,41.1,66.7,976.9,0.7,False,2021,11,Hungarian Grand Prix
+LAT,Williams,13.0,3.0,MEDIUM,10.0,True,1,3.0,True,,84.636,False,False,28.6,41.6,64.7,976.9,0.6,False,2021,11,Hungarian Grand Prix
+LAT,Williams,14.0,3.0,MEDIUM,11.0,True,1,3.0,True,,84.329,False,False,28.8,41.6,65.2,976.8,0.7,False,2021,11,Hungarian Grand Prix
+LAT,Williams,15.0,3.0,MEDIUM,12.0,True,1,3.0,True,,84.399,False,False,28.7,41.7,65.5,977.0,1.0,False,2021,11,Hungarian Grand Prix
+LAT,Williams,16.0,3.0,MEDIUM,13.0,True,1,3.0,True,,84.297,False,False,28.7,41.7,65.8,976.9,1.0,False,2021,11,Hungarian Grand Prix
+LAT,Williams,17.0,3.0,MEDIUM,14.0,True,1,3.0,True,,84.455,False,False,28.6,42.1,66.7,976.7,0.8,False,2021,11,Hungarian Grand Prix
+LAT,Williams,18.0,3.0,MEDIUM,15.0,True,1,3.0,True,,84.34,False,False,28.5,41.6,67.6,976.6,0.8,False,2021,11,Hungarian Grand Prix
+LAT,Williams,19.0,3.0,MEDIUM,16.0,True,1,3.0,True,,84.555,False,False,28.2,40.8,66.9,976.5,1.2,False,2021,11,Hungarian Grand Prix
+LAT,Williams,20.0,3.0,MEDIUM,17.0,True,1,3.0,True,,84.797,False,False,28.1,40.3,68.9,976.7,0.8,False,2021,11,Hungarian Grand Prix
+LAT,Williams,21.0,3.0,MEDIUM,18.0,True,1,3.0,True,,84.604,False,False,28.0,41.1,69.0,976.6,1.1,False,2021,11,Hungarian Grand Prix
+LAT,Williams,22.0,3.0,MEDIUM,19.0,True,1,3.0,True,,84.676,False,False,27.6,40.1,70.8,976.6,0.9,False,2021,11,Hungarian Grand Prix
+LAT,Williams,23.0,3.0,MEDIUM,20.0,True,1,4.0,False,,86.212,True,False,27.4,39.6,71.0,976.7,1.2,False,2021,11,Hungarian Grand Prix
+LAT,Williams,24.0,4.0,HARD,1.0,True,1,7.0,False,,102.72,False,True,27.3,39.9,71.3,976.7,0.6,False,2021,11,Hungarian Grand Prix
+LAT,Williams,25.0,4.0,HARD,2.0,True,1,7.0,True,,83.145,False,False,27.3,39.7,72.1,976.8,1.0,False,2021,11,Hungarian Grand Prix
+LAT,Williams,26.0,4.0,HARD,3.0,True,1,7.0,True,,83.496,False,False,27.2,38.4,72.9,976.6,0.8,False,2021,11,Hungarian Grand Prix
+LAT,Williams,27.0,4.0,HARD,4.0,True,1,8.0,True,,84.129,False,False,27.2,38.2,74.0,976.6,1.0,False,2021,11,Hungarian Grand Prix
+LAT,Williams,28.0,4.0,HARD,5.0,True,1,8.0,True,,83.629,False,False,26.8,37.9,74.6,976.7,0.8,False,2021,11,Hungarian Grand Prix
+LAT,Williams,29.0,4.0,HARD,6.0,True,1,8.0,True,,83.519,False,False,26.6,36.9,74.4,976.7,0.8,False,2021,11,Hungarian Grand Prix
+LAT,Williams,30.0,4.0,HARD,7.0,True,1,8.0,True,,83.65,False,False,26.5,36.7,74.6,976.6,0.9,False,2021,11,Hungarian Grand Prix
+LAT,Williams,31.0,4.0,HARD,8.0,True,1,7.0,True,,83.435,False,False,26.3,36.6,75.7,976.6,1.0,False,2021,11,Hungarian Grand Prix
+LAT,Williams,32.0,4.0,HARD,9.0,True,1,7.0,True,,83.436,False,False,26.2,36.4,74.3,976.6,0.8,False,2021,11,Hungarian Grand Prix
+LAT,Williams,33.0,4.0,HARD,10.0,True,1,7.0,True,,83.697,False,False,26.1,36.2,73.9,976.7,1.0,False,2021,11,Hungarian Grand Prix
+LAT,Williams,34.0,4.0,HARD,11.0,True,1,7.0,True,,83.666,False,False,26.0,36.0,74.2,976.9,0.5,False,2021,11,Hungarian Grand Prix
+LAT,Williams,35.0,4.0,HARD,12.0,True,1,7.0,True,,83.246,False,False,25.9,35.8,74.0,976.8,0.6,False,2021,11,Hungarian Grand Prix
+LAT,Williams,36.0,4.0,HARD,13.0,True,1,7.0,True,,83.325,False,False,25.8,35.9,74.4,976.5,0.5,False,2021,11,Hungarian Grand Prix
+LAT,Williams,37.0,4.0,HARD,14.0,True,1,7.0,True,,83.276,False,False,25.8,35.9,74.7,976.8,0.7,False,2021,11,Hungarian Grand Prix
+LAT,Williams,38.0,4.0,HARD,15.0,True,1,7.0,True,,83.43,False,False,25.7,35.8,73.8,976.8,0.6,False,2021,11,Hungarian Grand Prix
+LAT,Williams,39.0,4.0,HARD,16.0,True,1,7.0,True,,83.481,False,False,25.7,35.8,74.4,976.9,0.8,False,2021,11,Hungarian Grand Prix
+LAT,Williams,40.0,4.0,HARD,17.0,True,1,8.0,True,,85.01,False,False,25.7,35.6,75.1,977.0,0.4,False,2021,11,Hungarian Grand Prix
+LAT,Williams,41.0,4.0,HARD,18.0,True,1,8.0,True,,83.49,False,False,25.7,35.8,75.1,977.1,0.6,False,2021,11,Hungarian Grand Prix
+LAT,Williams,42.0,4.0,HARD,19.0,True,1,8.0,True,,83.146,False,False,25.7,36.1,74.5,977.2,0.7,False,2021,11,Hungarian Grand Prix
+LAT,Williams,43.0,4.0,HARD,20.0,True,1,8.0,True,,83.265,False,False,25.7,38.4,74.0,977.0,0.7,False,2021,11,Hungarian Grand Prix
+LAT,Williams,44.0,4.0,HARD,21.0,True,1,8.0,True,,83.2,False,False,25.9,37.0,74.1,976.9,0.5,False,2021,11,Hungarian Grand Prix
+LAT,Williams,45.0,4.0,HARD,22.0,True,1,8.0,True,,83.346,False,False,26.0,37.0,73.7,977.1,0.4,False,2021,11,Hungarian Grand Prix
+LAT,Williams,46.0,4.0,HARD,23.0,True,1,8.0,True,,83.263,False,False,26.1,36.8,72.8,977.0,0.6,False,2021,11,Hungarian Grand Prix
+LAT,Williams,47.0,4.0,HARD,24.0,True,1,8.0,True,,83.308,False,False,26.1,38.6,73.9,977.0,0.5,False,2021,11,Hungarian Grand Prix
+LAT,Williams,48.0,4.0,HARD,25.0,True,1,8.0,True,,83.344,False,False,26.1,39.2,72.7,977.1,0.8,False,2021,11,Hungarian Grand Prix
+LAT,Williams,49.0,4.0,HARD,26.0,True,1,8.0,True,,83.239,False,False,26.3,38.9,72.1,977.0,0.5,False,2021,11,Hungarian Grand Prix
+LAT,Williams,50.0,4.0,HARD,27.0,True,1,8.0,True,,83.298,False,False,26.3,37.8,71.9,977.1,0.6,False,2021,11,Hungarian Grand Prix
+LAT,Williams,51.0,4.0,HARD,28.0,True,1,8.0,True,,83.208,False,False,26.3,37.0,72.4,977.1,0.6,False,2021,11,Hungarian Grand Prix
+LAT,Williams,52.0,4.0,HARD,29.0,True,1,8.0,True,,83.608,False,False,26.1,37.8,74.0,977.1,0.6,False,2021,11,Hungarian Grand Prix
+LAT,Williams,53.0,4.0,HARD,30.0,True,1,8.0,True,,83.311,False,False,26.1,37.9,73.4,977.1,0.6,False,2021,11,Hungarian Grand Prix
+LAT,Williams,54.0,4.0,HARD,31.0,True,1,8.0,True,,83.368,False,False,26.2,38.6,72.2,977.0,0.7,False,2021,11,Hungarian Grand Prix
+LAT,Williams,55.0,4.0,HARD,32.0,True,1,8.0,True,,83.426,False,False,26.2,38.2,72.2,977.0,0.6,False,2021,11,Hungarian Grand Prix
+LAT,Williams,56.0,4.0,HARD,33.0,True,1,8.0,True,,83.438,False,False,26.1,38.2,72.5,977.0,0.7,False,2021,11,Hungarian Grand Prix
+LAT,Williams,57.0,4.0,HARD,34.0,True,1,8.0,True,,83.373,False,False,26.2,38.3,72.9,976.9,0.8,False,2021,11,Hungarian Grand Prix
+LAT,Williams,58.0,4.0,HARD,35.0,True,1,8.0,True,,83.192,False,False,26.2,38.3,72.8,976.7,0.6,False,2021,11,Hungarian Grand Prix
+LAT,Williams,59.0,4.0,HARD,36.0,True,1,8.0,True,,82.883,False,False,26.2,37.8,72.8,976.8,0.6,False,2021,11,Hungarian Grand Prix
+LAT,Williams,60.0,4.0,HARD,37.0,True,1,8.0,True,,83.016,False,False,26.2,37.7,72.1,976.9,0.6,False,2021,11,Hungarian Grand Prix
+LAT,Williams,61.0,4.0,HARD,38.0,True,1,8.0,True,,83.177,False,False,26.2,37.6,72.2,976.9,0.6,False,2021,11,Hungarian Grand Prix
+LAT,Williams,62.0,4.0,HARD,39.0,True,1,8.0,True,,82.831,False,False,26.2,37.4,72.3,976.9,0.5,False,2021,11,Hungarian Grand Prix
+LAT,Williams,63.0,4.0,HARD,40.0,True,12,8.0,True,,83.935,False,False,26.3,37.4,72.0,976.8,0.5,False,2021,11,Hungarian Grand Prix
+LAT,Williams,64.0,4.0,HARD,41.0,True,1,8.0,True,,83.582,False,False,26.3,37.4,72.4,976.9,0.6,False,2021,11,Hungarian Grand Prix
+LAT,Williams,65.0,4.0,HARD,42.0,True,1,8.0,True,,83.508,False,False,26.3,37.0,72.2,976.9,0.6,False,2021,11,Hungarian Grand Prix
+LAT,Williams,66.0,4.0,HARD,43.0,True,1,8.0,True,,83.535,False,False,26.2,36.8,71.7,977.0,0.6,False,2021,11,Hungarian Grand Prix
+LAT,Williams,67.0,4.0,HARD,44.0,True,1,8.0,True,,83.613,False,False,26.2,36.8,72.1,976.7,0.4,False,2021,11,Hungarian Grand Prix
+LAT,Williams,68.0,4.0,HARD,45.0,True,1,8.0,True,,83.787,False,False,26.2,36.8,71.5,976.6,0.4,False,2021,11,Hungarian Grand Prix
+LAT,Williams,69.0,4.0,HARD,46.0,True,1,8.0,True,,83.675,False,False,26.2,36.7,71.2,976.6,0.5,False,2021,11,Hungarian Grand Prix
+LAT,Williams,70.0,4.0,HARD,47.0,True,1,8.0,True,,84.474,False,False,26.1,36.2,71.9,976.6,0.6,False,2021,11,Hungarian Grand Prix
+RUS,Williams,1.0,1.0,INTERMEDIATE,1.0,True,124,8.0,False,,129.639,False,False,26.6,31.3,71.3,978.6,0.2,True,2021,11,Hungarian Grand Prix
+RUS,Williams,2.0,1.0,INTERMEDIATE,2.0,True,45,8.0,False,,178.569,True,False,26.6,31.9,71.7,978.3,0.5,True,2021,11,Hungarian Grand Prix
+RUS,Williams,3.0,2.0,INTERMEDIATE,1.0,True,1,7.0,False,,,True,True,27.6,36.2,74.7,977.4,0.6,True,2021,11,Hungarian Grand Prix
+RUS,Williams,4.0,3.0,MEDIUM,1.0,True,1,8.0,False,,121.055,False,True,27.8,36.4,73.0,977.2,0.7,False,2021,11,Hungarian Grand Prix
+RUS,Williams,5.0,3.0,MEDIUM,2.0,True,1,7.0,True,,86.873,False,False,28.0,37.6,70.1,977.0,0.9,False,2021,11,Hungarian Grand Prix
+RUS,Williams,6.0,3.0,MEDIUM,3.0,True,1,7.0,True,,85.94,False,False,28.1,37.9,69.1,977.0,0.6,False,2021,11,Hungarian Grand Prix
+RUS,Williams,7.0,3.0,MEDIUM,4.0,True,1,7.0,True,,85.767,False,False,28.1,38.6,69.5,977.0,0.8,False,2021,11,Hungarian Grand Prix
+RUS,Williams,8.0,3.0,MEDIUM,5.0,True,1,7.0,True,,85.31,False,False,28.1,38.9,67.7,976.8,0.7,False,2021,11,Hungarian Grand Prix
+RUS,Williams,9.0,3.0,MEDIUM,6.0,True,1,7.0,True,,85.273,False,False,28.1,39.1,67.2,976.9,0.6,False,2021,11,Hungarian Grand Prix
+RUS,Williams,10.0,3.0,MEDIUM,7.0,True,1,7.0,True,,85.432,False,False,28.3,39.6,68.3,976.9,0.6,False,2021,11,Hungarian Grand Prix
+RUS,Williams,11.0,3.0,MEDIUM,8.0,True,1,7.0,True,,85.192,False,False,28.4,39.9,67.7,976.9,0.6,False,2021,11,Hungarian Grand Prix
+RUS,Williams,12.0,3.0,MEDIUM,9.0,True,1,7.0,True,,85.096,False,False,28.6,41.1,66.7,976.9,0.7,False,2021,11,Hungarian Grand Prix
+RUS,Williams,13.0,3.0,MEDIUM,10.0,True,1,7.0,True,,85.602,False,False,28.6,41.6,64.7,976.9,0.6,False,2021,11,Hungarian Grand Prix
+RUS,Williams,14.0,3.0,MEDIUM,11.0,True,1,7.0,True,,85.031,False,False,28.8,41.8,64.8,977.0,1.1,False,2021,11,Hungarian Grand Prix
+RUS,Williams,15.0,3.0,MEDIUM,12.0,True,1,7.0,True,,84.681,False,False,28.7,41.7,65.5,977.0,1.0,False,2021,11,Hungarian Grand Prix
+RUS,Williams,16.0,3.0,MEDIUM,13.0,True,1,7.0,True,,84.493,False,False,28.7,41.7,65.8,976.9,1.0,False,2021,11,Hungarian Grand Prix
+RUS,Williams,17.0,3.0,MEDIUM,14.0,True,1,7.0,True,,84.645,False,False,28.6,42.1,66.7,976.7,0.8,False,2021,11,Hungarian Grand Prix
+RUS,Williams,18.0,3.0,MEDIUM,15.0,True,1,7.0,True,,84.768,False,False,28.5,41.6,67.6,976.6,0.8,False,2021,11,Hungarian Grand Prix
+RUS,Williams,19.0,3.0,MEDIUM,16.0,True,1,7.0,True,,85.027,False,False,28.2,40.8,69.0,976.6,1.0,False,2021,11,Hungarian Grand Prix
+RUS,Williams,20.0,3.0,MEDIUM,17.0,True,1,7.0,True,,84.87,False,False,28.1,40.3,68.9,976.7,0.8,False,2021,11,Hungarian Grand Prix
+RUS,Williams,21.0,3.0,MEDIUM,18.0,True,1,7.0,False,,86.392,True,False,28.0,41.1,69.0,976.6,1.1,False,2021,11,Hungarian Grand Prix
+RUS,Williams,22.0,4.0,HARD,1.0,True,1,10.0,False,,102.131,False,True,27.6,40.1,70.8,976.6,0.9,False,2021,11,Hungarian Grand Prix
+RUS,Williams,23.0,4.0,HARD,2.0,True,1,10.0,True,,83.67,False,False,27.4,39.6,71.8,976.7,1.1,False,2021,11,Hungarian Grand Prix
+RUS,Williams,24.0,4.0,HARD,3.0,True,1,10.0,True,,84.077,False,False,27.3,39.9,71.3,976.7,0.6,False,2021,11,Hungarian Grand Prix
+RUS,Williams,25.0,4.0,HARD,4.0,True,1,10.0,True,,83.637,False,False,27.3,39.7,72.1,976.8,1.0,False,2021,11,Hungarian Grand Prix
+RUS,Williams,26.0,4.0,HARD,5.0,True,1,10.0,True,,84.243,False,False,27.2,38.4,72.9,976.6,0.8,False,2021,11,Hungarian Grand Prix
+RUS,Williams,27.0,4.0,HARD,6.0,True,1,10.0,True,,84.623,False,False,27.2,38.2,74.0,976.6,1.0,False,2021,11,Hungarian Grand Prix
+RUS,Williams,28.0,4.0,HARD,7.0,True,1,10.0,True,,84.441,False,False,26.7,37.1,74.5,976.8,0.8,False,2021,11,Hungarian Grand Prix
+RUS,Williams,29.0,4.0,HARD,8.0,True,1,10.0,True,,84.68,False,False,26.6,36.9,74.4,976.7,0.8,False,2021,11,Hungarian Grand Prix
+RUS,Williams,30.0,4.0,HARD,9.0,True,1,10.0,True,,85.022,False,False,26.5,36.7,74.6,976.6,0.9,False,2021,11,Hungarian Grand Prix
+RUS,Williams,31.0,4.0,HARD,10.0,True,1,10.0,True,,84.469,False,False,26.3,36.6,75.7,976.6,1.0,False,2021,11,Hungarian Grand Prix
+RUS,Williams,32.0,4.0,HARD,11.0,True,1,10.0,True,,84.613,False,False,26.2,36.4,74.3,976.6,0.8,False,2021,11,Hungarian Grand Prix
+RUS,Williams,33.0,4.0,HARD,12.0,True,1,9.0,True,,84.001,False,False,26.1,36.0,73.4,976.7,0.6,False,2021,11,Hungarian Grand Prix
+RUS,Williams,34.0,4.0,HARD,13.0,True,1,9.0,True,,83.191,False,False,26.0,36.0,74.2,976.9,0.5,False,2021,11,Hungarian Grand Prix
+RUS,Williams,35.0,4.0,HARD,14.0,True,1,9.0,True,,83.028,False,False,25.9,35.8,74.0,976.8,0.6,False,2021,11,Hungarian Grand Prix
+RUS,Williams,36.0,4.0,HARD,15.0,True,1,9.0,True,,83.452,False,False,25.8,35.9,74.4,976.5,0.5,False,2021,11,Hungarian Grand Prix
+RUS,Williams,37.0,4.0,HARD,16.0,True,1,9.0,True,,83.377,False,False,25.8,35.9,74.7,976.8,0.7,False,2021,11,Hungarian Grand Prix
+RUS,Williams,38.0,4.0,HARD,17.0,True,1,9.0,True,,83.607,False,False,25.7,35.8,74.9,976.7,0.7,False,2021,11,Hungarian Grand Prix
+RUS,Williams,39.0,4.0,HARD,18.0,True,1,9.0,True,,83.692,False,False,25.7,35.8,74.4,976.9,0.8,False,2021,11,Hungarian Grand Prix
+RUS,Williams,40.0,4.0,HARD,19.0,True,1,9.0,True,,83.493,False,False,25.7,35.6,75.1,977.0,0.4,False,2021,11,Hungarian Grand Prix
+RUS,Williams,41.0,4.0,HARD,20.0,True,1,9.0,True,,83.447,False,False,25.7,35.8,75.1,977.1,0.6,False,2021,11,Hungarian Grand Prix
+RUS,Williams,42.0,4.0,HARD,21.0,True,1,9.0,True,,83.4,False,False,25.7,36.1,74.5,977.2,0.7,False,2021,11,Hungarian Grand Prix
+RUS,Williams,43.0,4.0,HARD,22.0,True,1,9.0,True,,83.426,False,False,25.8,37.6,74.1,976.9,0.7,False,2021,11,Hungarian Grand Prix
+RUS,Williams,44.0,4.0,HARD,23.0,True,1,9.0,True,,83.205,False,False,25.9,37.0,74.1,976.9,0.5,False,2021,11,Hungarian Grand Prix
+RUS,Williams,45.0,4.0,HARD,24.0,True,1,9.0,True,,83.557,False,False,26.0,37.0,73.7,977.1,0.4,False,2021,11,Hungarian Grand Prix
+RUS,Williams,46.0,4.0,HARD,25.0,True,1,9.0,True,,83.496,False,False,26.1,38.0,73.5,976.9,0.6,False,2021,11,Hungarian Grand Prix
+RUS,Williams,47.0,4.0,HARD,26.0,True,1,9.0,True,,83.514,False,False,26.1,38.6,73.9,977.0,0.5,False,2021,11,Hungarian Grand Prix
+RUS,Williams,48.0,4.0,HARD,27.0,True,1,9.0,True,,83.178,False,False,26.2,39.2,72.6,977.0,0.5,False,2021,11,Hungarian Grand Prix
+RUS,Williams,49.0,4.0,HARD,28.0,True,1,9.0,True,,83.414,False,False,26.3,38.9,72.1,977.0,0.5,False,2021,11,Hungarian Grand Prix
+RUS,Williams,50.0,4.0,HARD,29.0,True,1,9.0,True,,83.112,False,False,26.3,37.8,71.9,977.1,0.6,False,2021,11,Hungarian Grand Prix
+RUS,Williams,51.0,4.0,HARD,30.0,True,1,9.0,True,,83.334,False,False,26.1,37.6,72.6,977.2,0.7,False,2021,11,Hungarian Grand Prix
+RUS,Williams,52.0,4.0,HARD,31.0,True,1,9.0,True,,83.22,False,False,26.1,37.8,74.0,977.1,0.6,False,2021,11,Hungarian Grand Prix
+RUS,Williams,53.0,4.0,HARD,32.0,True,1,9.0,True,,83.4,False,False,26.1,37.9,73.4,977.1,0.6,False,2021,11,Hungarian Grand Prix
+RUS,Williams,54.0,4.0,HARD,33.0,True,1,9.0,True,,83.055,False,False,26.2,38.6,72.2,977.0,0.7,False,2021,11,Hungarian Grand Prix
+RUS,Williams,55.0,4.0,HARD,34.0,True,1,9.0,True,,82.865,False,False,26.2,38.2,72.2,977.0,0.6,False,2021,11,Hungarian Grand Prix
+RUS,Williams,56.0,4.0,HARD,35.0,True,1,9.0,True,,82.686,False,False,26.2,38.2,72.5,976.9,0.8,False,2021,11,Hungarian Grand Prix
+RUS,Williams,57.0,4.0,HARD,36.0,True,1,9.0,True,,82.695,False,False,26.2,38.3,72.9,976.9,0.8,False,2021,11,Hungarian Grand Prix
+RUS,Williams,58.0,4.0,HARD,37.0,True,1,9.0,True,,82.511,False,False,26.2,38.3,72.8,976.7,0.6,False,2021,11,Hungarian Grand Prix
+RUS,Williams,59.0,4.0,HARD,38.0,True,1,9.0,True,,82.574,False,False,26.2,37.8,72.8,976.8,0.6,False,2021,11,Hungarian Grand Prix
+RUS,Williams,60.0,4.0,HARD,39.0,True,1,9.0,True,,82.58,False,False,26.2,37.7,72.1,976.9,0.6,False,2021,11,Hungarian Grand Prix
+RUS,Williams,61.0,4.0,HARD,40.0,True,1,9.0,True,,82.446,False,False,26.2,37.6,72.2,976.9,0.6,False,2021,11,Hungarian Grand Prix
+RUS,Williams,62.0,4.0,HARD,41.0,True,1,9.0,True,,82.112,False,False,26.2,37.4,72.3,976.9,0.5,False,2021,11,Hungarian Grand Prix
+RUS,Williams,63.0,4.0,HARD,42.0,True,12,9.0,True,,82.149,False,False,26.3,37.4,72.0,976.8,0.5,False,2021,11,Hungarian Grand Prix
+RUS,Williams,64.0,4.0,HARD,43.0,True,1,9.0,True,,82.137,False,False,26.3,37.3,71.7,976.8,0.5,False,2021,11,Hungarian Grand Prix
+RUS,Williams,65.0,4.0,HARD,44.0,True,1,9.0,True,,82.176,False,False,26.3,37.0,72.2,976.9,0.6,False,2021,11,Hungarian Grand Prix
+RUS,Williams,66.0,4.0,HARD,45.0,True,1,9.0,True,,82.199,False,False,26.2,36.8,71.7,977.0,0.6,False,2021,11,Hungarian Grand Prix
+RUS,Williams,67.0,4.0,HARD,46.0,True,1,9.0,True,,82.698,False,False,26.2,36.8,72.1,976.7,0.4,False,2021,11,Hungarian Grand Prix
+RUS,Williams,68.0,4.0,HARD,47.0,True,1,9.0,True,,82.673,False,False,26.2,36.8,71.5,976.6,0.4,False,2021,11,Hungarian Grand Prix
+RUS,Williams,69.0,4.0,HARD,48.0,True,1,9.0,True,,82.541,False,False,26.2,36.7,71.2,976.6,0.5,False,2021,11,Hungarian Grand Prix
+RUS,Williams,70.0,4.0,HARD,49.0,True,1,9.0,True,,83.42,False,False,26.1,36.2,71.9,976.6,0.6,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,1.0,1.0,INTERMEDIATE,1.0,True,124,9.0,False,,130.591,True,False,26.6,31.3,71.3,978.6,0.2,True,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,2.0,2.0,INTERMEDIATE,1.0,True,45,13.0,False,,194.104,True,True,26.6,31.9,71.7,978.3,0.5,True,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,3.0,3.0,INTERMEDIATE,1.0,True,1,12.0,False,,,True,True,27.6,36.2,74.7,977.4,0.6,True,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,4.0,4.0,MEDIUM,1.0,True,1,12.0,False,,120.218,False,True,27.8,36.4,73.0,977.2,0.7,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,5.0,4.0,MEDIUM,2.0,True,1,11.0,True,,87.173,False,False,28.0,37.6,70.1,977.0,0.9,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,6.0,4.0,MEDIUM,3.0,True,1,11.0,True,,86.414,False,False,28.1,37.9,69.1,977.0,0.6,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,7.0,4.0,MEDIUM,4.0,True,1,11.0,True,,86.066,False,False,28.1,38.6,69.5,977.0,0.8,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,8.0,4.0,MEDIUM,5.0,True,1,11.0,True,,85.854,False,False,28.1,38.9,67.7,976.8,0.7,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,9.0,4.0,MEDIUM,6.0,True,1,11.0,True,,85.907,False,False,28.3,39.1,68.4,977.0,0.5,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,10.0,4.0,MEDIUM,7.0,True,1,11.0,True,,85.806,False,False,28.3,39.6,68.3,976.9,0.6,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,11.0,4.0,MEDIUM,8.0,True,1,11.0,True,,85.387,False,False,28.4,39.9,67.7,976.9,0.6,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,12.0,4.0,MEDIUM,9.0,True,1,11.0,True,,85.469,False,False,28.6,41.1,66.7,976.9,0.7,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,13.0,4.0,MEDIUM,10.0,True,1,11.0,True,,85.143,False,False,28.6,41.6,64.7,976.9,0.6,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,14.0,4.0,MEDIUM,11.0,True,1,10.0,True,,85.041,False,False,28.8,41.8,64.8,977.0,1.1,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,15.0,4.0,MEDIUM,12.0,True,1,10.0,True,,84.479,False,False,28.7,41.7,65.5,977.0,1.0,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,16.0,4.0,MEDIUM,13.0,True,1,9.0,True,,83.832,False,False,28.7,41.7,65.8,976.9,1.0,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,17.0,4.0,MEDIUM,14.0,True,1,9.0,True,,84.135,False,False,28.6,42.1,66.7,976.7,0.8,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,18.0,4.0,MEDIUM,15.0,True,1,9.0,True,,84.271,False,False,28.5,41.6,67.6,976.6,0.8,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,19.0,4.0,MEDIUM,16.0,True,1,9.0,True,,84.322,False,False,28.2,40.8,69.0,976.6,1.0,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,20.0,4.0,MEDIUM,17.0,True,1,10.0,False,,87.006,True,False,28.1,40.3,68.9,976.7,0.8,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,21.0,5.0,HARD,1.0,True,1,12.0,False,,101.531,False,True,27.6,40.6,69.8,976.6,1.2,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,22.0,5.0,HARD,2.0,True,1,12.0,True,,84.133,False,False,27.6,40.1,70.8,976.6,0.9,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,23.0,5.0,HARD,3.0,True,1,12.0,True,,83.545,False,False,27.4,39.6,71.8,976.7,1.1,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,24.0,5.0,HARD,4.0,True,1,12.0,True,,83.739,False,False,27.3,39.9,71.3,976.7,0.6,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,25.0,5.0,HARD,5.0,True,1,12.0,True,,84.01,False,False,27.3,39.7,72.1,976.8,1.0,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,26.0,5.0,HARD,6.0,True,1,12.0,True,,83.994,False,False,27.2,38.4,72.9,976.6,0.8,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,27.0,5.0,HARD,7.0,True,1,12.0,True,,84.414,False,False,27.2,38.2,74.0,976.6,1.0,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,28.0,5.0,HARD,8.0,True,1,12.0,True,,84.528,False,False,26.7,37.1,74.5,976.8,0.8,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,29.0,5.0,HARD,9.0,True,1,12.0,True,,84.905,False,False,26.6,36.9,74.4,976.7,0.8,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,30.0,5.0,HARD,10.0,True,1,12.0,True,,84.734,False,False,26.5,36.7,74.6,976.6,0.9,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,31.0,5.0,HARD,11.0,True,1,12.0,True,,84.517,False,False,26.3,36.6,75.7,976.6,1.0,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,32.0,5.0,HARD,12.0,True,1,12.0,True,,84.627,False,False,26.2,36.4,74.3,976.6,0.8,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,33.0,5.0,HARD,13.0,True,1,12.0,True,,85.479,False,False,26.1,36.0,73.4,976.7,0.6,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,34.0,5.0,HARD,14.0,True,1,11.0,True,,83.926,False,False,26.0,36.0,74.2,976.9,0.5,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,35.0,5.0,HARD,15.0,True,1,11.0,True,,83.255,False,False,25.9,35.8,74.0,976.8,0.6,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,36.0,5.0,HARD,16.0,True,1,11.0,True,,82.764,False,False,25.8,35.9,74.4,976.5,0.5,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,37.0,5.0,HARD,17.0,True,1,11.0,True,,83.477,False,False,25.8,35.9,74.7,976.8,0.7,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,38.0,5.0,HARD,18.0,True,1,11.0,True,,83.151,False,False,25.7,35.8,74.9,976.7,0.7,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,39.0,5.0,HARD,19.0,True,1,11.0,True,,83.13,False,False,25.7,35.8,74.4,976.9,0.8,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,40.0,5.0,HARD,20.0,True,1,11.0,False,,85.176,True,False,25.7,35.6,75.1,977.0,0.4,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,41.0,6.0,MEDIUM,6.0,False,1,12.0,False,,98.489,False,True,25.7,35.8,75.1,977.1,0.6,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,42.0,6.0,MEDIUM,7.0,False,1,12.0,True,,81.014,False,False,25.7,36.1,74.5,977.2,0.7,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,43.0,6.0,MEDIUM,8.0,False,1,12.0,True,,80.945,False,False,25.8,37.6,74.1,976.9,0.7,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,44.0,6.0,MEDIUM,9.0,False,1,12.0,True,,81.164,False,False,25.9,37.0,74.1,976.9,0.5,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,45.0,6.0,MEDIUM,10.0,False,1,12.0,True,,81.518,False,False,26.1,36.8,72.8,977.0,0.6,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,46.0,6.0,MEDIUM,11.0,False,1,12.0,True,,81.354,False,False,26.1,38.0,73.5,976.9,0.6,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,47.0,6.0,MEDIUM,12.0,False,1,12.0,True,,81.215,False,False,26.1,38.6,73.9,977.0,0.5,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,48.0,6.0,MEDIUM,13.0,False,1,12.0,True,,81.506,False,False,26.2,39.2,72.6,977.0,0.5,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,49.0,6.0,MEDIUM,14.0,False,1,12.0,True,,82.612,False,False,26.3,38.9,72.1,977.0,0.5,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,50.0,6.0,MEDIUM,15.0,False,1,11.0,True,,82.064,False,False,26.3,37.8,71.9,977.1,0.6,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,51.0,6.0,MEDIUM,16.0,False,1,11.0,True,,82.845,False,False,26.1,37.6,72.6,977.2,0.7,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,52.0,6.0,MEDIUM,17.0,False,1,11.0,True,,83.249,False,False,26.1,37.8,74.0,977.1,0.6,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,53.0,6.0,MEDIUM,18.0,False,1,11.0,True,,83.19,False,False,26.1,37.9,73.4,977.1,0.6,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,54.0,6.0,MEDIUM,19.0,False,1,11.0,True,,83.203,False,False,26.2,38.6,72.2,977.0,0.7,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,55.0,6.0,MEDIUM,20.0,False,1,11.0,True,,83.043,False,False,26.2,38.2,72.2,977.0,0.6,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,56.0,6.0,MEDIUM,21.0,False,1,11.0,True,,83.046,False,False,26.2,38.2,72.5,976.9,0.8,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,57.0,6.0,MEDIUM,22.0,False,1,11.0,True,,82.904,False,False,26.2,38.3,72.9,976.9,0.8,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,58.0,6.0,MEDIUM,23.0,False,1,11.0,True,,83.06,False,False,26.2,38.3,72.8,976.7,0.6,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,59.0,6.0,MEDIUM,24.0,False,1,11.0,True,,82.73,False,False,26.2,37.8,72.8,976.8,0.6,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,60.0,6.0,MEDIUM,25.0,False,1,10.0,True,,81.43,False,False,26.2,37.7,72.1,976.9,0.6,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,61.0,6.0,MEDIUM,26.0,False,1,10.0,True,,81.492,False,False,26.2,37.4,72.6,977.0,0.5,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,62.0,6.0,MEDIUM,27.0,False,1,10.0,True,,81.869,False,False,26.2,37.4,72.3,976.9,0.5,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,63.0,6.0,MEDIUM,28.0,False,12,10.0,True,,82.048,False,False,26.3,37.4,72.0,976.8,0.5,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,64.0,6.0,MEDIUM,29.0,False,1,10.0,True,,82.273,False,False,26.3,37.3,71.7,976.8,0.5,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,65.0,6.0,MEDIUM,30.0,False,1,10.0,True,,82.299,False,False,26.3,37.0,72.2,976.9,0.6,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,66.0,6.0,MEDIUM,31.0,False,1,10.0,True,,82.242,False,False,26.2,36.8,71.7,977.0,0.6,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,67.0,6.0,MEDIUM,32.0,False,1,10.0,True,,82.524,False,False,26.2,36.8,72.1,976.7,0.4,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,68.0,6.0,MEDIUM,33.0,False,1,10.0,True,,82.826,False,False,26.2,36.8,71.5,976.6,0.4,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,69.0,6.0,MEDIUM,34.0,False,1,10.0,True,,82.646,False,False,26.2,36.7,71.2,976.6,0.5,False,2021,11,Hungarian Grand Prix
+VER,Red Bull Racing,70.0,6.0,MEDIUM,35.0,False,1,10.0,True,,83.261,False,False,26.1,36.2,71.9,976.6,0.6,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,1.0,1.0,INTERMEDIATE,1.0,True,124,10.0,False,,130.748,False,False,26.6,31.3,71.3,978.6,0.2,True,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,2.0,1.0,INTERMEDIATE,2.0,True,45,9.0,False,,180.622,True,False,26.6,31.9,71.7,978.3,0.5,True,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,3.0,2.0,INTERMEDIATE,1.0,True,1,8.0,False,,,True,True,27.6,36.2,74.7,977.4,0.6,True,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,4.0,3.0,MEDIUM,1.0,True,1,9.0,False,,120.984,False,True,27.8,36.4,73.0,977.2,0.7,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,5.0,3.0,MEDIUM,2.0,True,1,8.0,True,,87.155,False,False,28.0,37.6,70.1,977.0,0.9,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,6.0,3.0,MEDIUM,3.0,True,1,8.0,True,,85.887,False,False,28.1,37.9,69.1,977.0,0.6,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,7.0,3.0,MEDIUM,4.0,True,1,8.0,True,,85.98,False,False,28.1,38.6,69.5,977.0,0.8,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,8.0,3.0,MEDIUM,5.0,True,1,8.0,True,,85.481,False,False,28.1,38.9,67.7,976.8,0.7,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,9.0,3.0,MEDIUM,6.0,True,1,8.0,True,,85.062,False,False,28.1,39.1,67.2,976.9,0.6,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,10.0,3.0,MEDIUM,7.0,True,1,8.0,True,,85.605,False,False,28.3,39.6,68.3,976.9,0.6,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,11.0,3.0,MEDIUM,8.0,True,1,8.0,True,,85.145,False,False,28.4,39.9,67.7,976.9,0.6,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,12.0,3.0,MEDIUM,9.0,True,1,8.0,True,,85.162,False,False,28.6,41.1,66.7,976.9,0.7,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,13.0,3.0,MEDIUM,10.0,True,1,8.0,True,,85.628,False,False,28.6,41.6,64.7,976.9,0.6,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,14.0,3.0,MEDIUM,11.0,True,1,8.0,True,,85.169,False,False,28.8,41.8,64.8,977.0,1.1,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,15.0,3.0,MEDIUM,12.0,True,1,9.0,False,,87.487,True,False,28.7,41.7,65.5,977.0,1.0,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,16.0,4.0,HARD,1.0,True,1,14.0,False,,116.162,False,True,28.7,41.7,65.8,976.9,1.0,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,17.0,4.0,HARD,2.0,True,1,14.0,True,,83.333,False,False,28.6,42.1,66.7,976.7,0.8,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,18.0,4.0,HARD,3.0,True,1,13.0,True,,83.243,False,False,28.2,40.8,66.9,976.5,1.2,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,19.0,4.0,HARD,4.0,True,1,13.0,True,,83.165,False,False,28.2,40.8,69.0,976.6,1.0,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,20.0,4.0,HARD,5.0,True,1,13.0,True,,83.733,False,False,28.0,41.1,69.0,976.6,1.1,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,21.0,4.0,HARD,6.0,True,1,13.0,True,,83.499,False,False,27.6,40.6,69.8,976.6,1.2,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,22.0,4.0,HARD,7.0,True,1,13.0,True,,83.958,False,False,27.6,40.1,70.8,976.6,0.9,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,23.0,4.0,HARD,8.0,True,1,13.0,True,,83.006,False,False,27.4,39.6,71.8,976.7,1.1,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,24.0,4.0,HARD,9.0,True,1,13.0,True,,83.054,False,False,27.3,39.9,71.3,976.7,0.6,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,25.0,4.0,HARD,10.0,True,1,13.0,True,,83.328,False,False,27.3,39.7,72.1,976.8,1.0,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,26.0,4.0,HARD,11.0,True,1,13.0,True,,83.264,False,False,27.2,38.4,72.9,976.6,0.8,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,27.0,4.0,HARD,12.0,True,1,13.0,True,,83.596,False,False,27.2,38.2,74.0,976.6,1.0,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,28.0,4.0,HARD,13.0,True,1,13.0,True,,83.752,False,False,26.7,37.1,74.5,976.8,0.8,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,29.0,4.0,HARD,14.0,True,1,13.0,True,,84.431,False,False,26.6,36.9,74.4,976.7,0.8,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,30.0,4.0,HARD,15.0,True,1,13.0,True,,85.103,False,False,26.5,36.7,74.6,976.6,0.9,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,31.0,4.0,HARD,16.0,True,1,13.0,True,,83.82,False,False,26.3,36.6,75.7,976.6,1.0,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,32.0,4.0,HARD,17.0,True,1,13.0,True,,83.955,False,False,26.2,36.4,74.3,976.6,0.8,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,33.0,4.0,HARD,18.0,True,1,13.0,True,,85.163,False,False,26.1,36.0,73.4,976.7,0.6,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,34.0,4.0,HARD,19.0,True,1,12.0,True,,85.699,False,False,26.0,36.0,74.2,976.9,0.5,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,35.0,4.0,HARD,20.0,True,1,12.0,True,,83.075,False,False,25.9,35.8,74.6,976.8,0.6,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,36.0,4.0,HARD,21.0,True,1,12.0,True,,82.946,False,False,25.8,35.9,74.4,976.5,0.5,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,37.0,4.0,HARD,22.0,True,1,12.0,True,,83.455,False,False,25.8,35.9,74.7,976.8,0.7,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,38.0,4.0,HARD,23.0,True,1,12.0,True,,83.079,False,False,25.7,35.8,74.9,976.7,0.7,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,39.0,4.0,HARD,24.0,True,1,12.0,True,,83.243,False,False,25.7,35.8,74.4,976.9,0.8,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,40.0,4.0,HARD,25.0,True,1,12.0,True,,83.128,False,False,25.7,35.6,75.1,977.0,0.4,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,41.0,4.0,HARD,26.0,True,1,11.0,True,,83.018,False,False,25.7,35.8,75.1,977.1,0.6,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,42.0,4.0,HARD,27.0,True,1,11.0,True,,83.055,False,False,25.7,36.1,74.5,977.2,0.7,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,43.0,4.0,HARD,28.0,True,1,11.0,True,,83.063,False,False,25.8,37.6,74.1,976.9,0.7,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,44.0,4.0,HARD,29.0,True,1,11.0,True,,83.181,False,False,25.9,37.0,74.1,976.9,0.5,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,45.0,4.0,HARD,30.0,True,1,11.0,True,,83.184,False,False,26.0,37.0,73.7,977.1,0.4,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,46.0,4.0,HARD,31.0,True,1,11.0,True,,83.491,False,False,26.1,38.0,73.5,976.9,0.6,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,47.0,4.0,HARD,32.0,True,1,11.0,True,,83.415,False,False,26.1,38.6,73.9,977.0,0.5,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,48.0,4.0,HARD,33.0,True,1,11.0,True,,83.431,False,False,26.2,39.2,72.6,977.0,0.5,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,49.0,4.0,HARD,34.0,True,1,11.0,True,,83.305,False,False,26.3,38.9,72.1,977.0,0.5,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,50.0,4.0,HARD,35.0,True,1,12.0,True,,84.356,False,False,26.3,37.8,71.9,977.1,0.6,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,51.0,4.0,HARD,36.0,True,1,12.0,True,,83.492,False,False,26.1,37.6,72.6,977.2,0.7,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,52.0,4.0,HARD,37.0,True,1,12.0,True,,83.262,False,False,26.1,37.8,74.0,977.1,0.6,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,53.0,4.0,HARD,38.0,True,1,12.0,False,,86.133,True,False,26.1,38.6,72.0,977.1,0.6,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,54.0,5.0,SOFT,1.0,True,1,12.0,False,,102.182,False,True,26.2,38.6,72.2,977.0,0.7,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,55.0,5.0,SOFT,2.0,True,1,12.0,True,,81.766,False,False,26.1,38.2,72.5,977.0,0.7,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,56.0,5.0,SOFT,3.0,True,1,12.0,True,,82.278,False,False,26.2,38.2,72.5,976.9,0.8,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,57.0,5.0,SOFT,4.0,True,1,12.0,True,,81.622,False,False,26.2,38.3,72.9,976.9,0.8,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,58.0,5.0,SOFT,5.0,True,1,12.0,True,,81.518,False,False,26.2,38.3,72.6,976.8,0.6,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,59.0,5.0,SOFT,6.0,True,1,12.0,True,,81.788,False,False,26.2,37.8,72.8,976.8,0.6,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,60.0,5.0,SOFT,7.0,True,1,12.0,True,,82.278,False,False,26.2,37.7,72.1,976.9,0.6,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,61.0,5.0,SOFT,8.0,True,1,12.0,True,,82.317,False,False,26.2,37.4,72.6,977.0,0.5,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,62.0,5.0,SOFT,9.0,True,12,12.0,True,,81.988,False,False,26.2,37.4,72.3,976.9,0.5,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,63.0,5.0,SOFT,10.0,True,1,12.0,True,,82.2,False,False,26.3,37.4,72.4,976.9,0.6,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,64.0,5.0,SOFT,11.0,True,1,12.0,True,,81.882,False,False,26.3,37.3,71.7,976.8,0.5,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,65.0,5.0,SOFT,12.0,True,1,12.0,True,,81.921,False,False,26.3,37.0,72.2,976.9,0.6,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,66.0,5.0,SOFT,13.0,True,1,12.0,True,,84.688,False,False,26.2,36.8,71.9,976.8,0.6,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,67.0,5.0,SOFT,14.0,True,1,11.0,True,,82.146,False,False,26.2,36.8,72.1,976.7,0.4,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,68.0,5.0,SOFT,15.0,True,1,11.0,True,,81.855,False,False,26.2,36.8,71.5,976.6,0.4,False,2021,11,Hungarian Grand Prix
+RAI,Alfa Romeo Racing,69.0,5.0,SOFT,16.0,True,1,11.0,True,,81.644,False,False,26.2,36.4,71.6,976.5,0.6,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,1.0,1.0,INTERMEDIATE,1.0,True,124,14.0,False,,142.328,False,False,26.6,31.3,71.3,978.6,0.2,True,2021,11,Hungarian Grand Prix
+RIC,McLaren,2.0,1.0,INTERMEDIATE,2.0,True,45,12.0,False,,178.411,True,False,26.6,32.0,72.4,978.3,0.4,True,2021,11,Hungarian Grand Prix
+RIC,McLaren,3.0,2.0,INTERMEDIATE,1.0,True,1,11.0,False,,,True,True,27.6,36.2,74.7,977.4,0.6,True,2021,11,Hungarian Grand Prix
+RIC,McLaren,4.0,3.0,MEDIUM,1.0,True,1,10.0,False,,119.686,False,True,27.8,36.4,73.0,977.2,0.7,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,5.0,3.0,MEDIUM,2.0,True,1,9.0,True,,87.257,False,False,28.0,37.6,70.1,977.0,0.9,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,6.0,3.0,MEDIUM,3.0,True,1,9.0,True,,86.203,False,False,28.1,37.9,69.1,977.0,0.6,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,7.0,3.0,MEDIUM,4.0,True,1,9.0,True,,85.891,False,False,28.1,38.6,69.5,977.0,0.8,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,8.0,3.0,MEDIUM,5.0,True,1,9.0,True,,85.704,False,False,28.1,38.9,67.7,976.8,0.7,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,9.0,3.0,MEDIUM,6.0,True,1,9.0,True,,85.213,False,False,28.1,39.1,67.2,976.9,0.6,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,10.0,3.0,MEDIUM,7.0,True,1,9.0,True,,84.994,False,False,28.3,39.6,68.3,976.9,0.6,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,11.0,3.0,MEDIUM,8.0,True,1,9.0,True,,85.491,False,False,28.4,39.9,67.7,976.9,0.6,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,12.0,3.0,MEDIUM,9.0,True,1,9.0,True,,85.18,False,False,28.6,41.1,66.7,976.9,0.7,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,13.0,3.0,MEDIUM,10.0,True,1,9.0,True,,85.182,False,False,28.6,41.6,64.7,976.9,0.6,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,14.0,3.0,MEDIUM,11.0,True,1,9.0,True,,85.51,False,False,28.8,41.8,64.8,977.0,1.1,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,15.0,3.0,MEDIUM,12.0,True,1,8.0,True,,85.057,False,False,28.7,41.7,65.5,977.0,1.0,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,16.0,3.0,MEDIUM,13.0,True,1,8.0,True,,83.913,False,False,28.7,41.7,65.8,976.9,1.0,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,17.0,3.0,MEDIUM,14.0,True,1,8.0,True,,84.088,False,False,28.6,42.1,66.7,976.7,0.8,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,18.0,3.0,MEDIUM,15.0,True,1,8.0,True,,84.471,False,False,28.5,41.6,67.6,976.6,0.8,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,19.0,3.0,MEDIUM,16.0,True,1,8.0,True,,84.947,False,False,28.2,40.8,69.0,976.6,1.0,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,20.0,3.0,MEDIUM,17.0,True,1,8.0,False,,87.13,True,False,28.1,40.3,68.9,976.7,0.8,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,21.0,4.0,HARD,1.0,True,1,11.0,False,,101.819,False,True,27.6,40.6,69.8,976.6,1.2,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,22.0,4.0,HARD,2.0,True,1,11.0,True,,84.477,False,False,27.6,40.1,70.8,976.6,0.9,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,23.0,4.0,HARD,3.0,True,1,11.0,True,,83.524,False,False,27.4,39.6,71.8,976.7,1.1,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,24.0,4.0,HARD,4.0,True,1,11.0,True,,83.778,False,False,27.3,39.9,71.3,976.7,0.6,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,25.0,4.0,HARD,5.0,True,1,11.0,True,,83.891,False,False,27.3,39.7,72.1,976.8,1.0,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,26.0,4.0,HARD,6.0,True,1,11.0,True,,84.11,False,False,27.2,38.4,72.9,976.6,0.8,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,27.0,4.0,HARD,7.0,True,1,11.0,True,,84.429,False,False,27.2,38.2,74.0,976.6,1.0,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,28.0,4.0,HARD,8.0,True,1,11.0,True,,84.615,False,False,26.7,37.1,74.5,976.8,0.8,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,29.0,4.0,HARD,9.0,True,1,11.0,True,,84.703,False,False,26.6,36.9,74.4,976.7,0.8,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,30.0,4.0,HARD,10.0,True,1,11.0,True,,84.927,False,False,26.5,36.7,74.6,976.6,0.9,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,31.0,4.0,HARD,11.0,True,1,11.0,True,,84.5,False,False,26.3,36.6,75.7,976.6,1.0,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,32.0,4.0,HARD,12.0,True,1,11.0,True,,84.707,False,False,26.2,36.4,74.3,976.6,0.8,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,33.0,4.0,HARD,13.0,True,1,11.0,True,,85.357,False,False,26.1,36.0,73.4,976.7,0.6,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,34.0,4.0,HARD,14.0,True,1,10.0,True,,83.284,False,False,26.0,36.0,74.2,976.9,0.5,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,35.0,4.0,HARD,15.0,True,1,10.0,True,,82.894,False,False,25.9,35.8,74.0,976.8,0.6,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,36.0,4.0,HARD,16.0,True,1,10.0,True,,82.928,False,False,25.8,35.9,74.4,976.5,0.5,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,37.0,4.0,HARD,17.0,True,1,10.0,True,,83.491,False,False,25.8,35.9,74.7,976.8,0.7,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,38.0,4.0,HARD,18.0,True,1,10.0,True,,83.13,False,False,25.7,35.8,74.9,976.7,0.7,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,39.0,4.0,HARD,19.0,True,1,10.0,True,,83.38,False,False,25.7,35.8,74.4,976.9,0.8,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,40.0,4.0,HARD,20.0,True,1,10.0,True,,83.537,False,False,25.7,35.6,75.1,977.0,0.4,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,41.0,4.0,HARD,21.0,True,1,10.0,True,,83.579,False,False,25.7,35.8,75.1,977.1,0.6,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,42.0,4.0,HARD,22.0,True,1,10.0,True,,83.27,False,False,25.7,36.1,74.5,977.2,0.7,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,43.0,4.0,HARD,23.0,True,1,10.0,True,,83.238,False,False,25.8,37.6,74.1,976.9,0.7,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,44.0,4.0,HARD,24.0,True,1,10.0,True,,83.404,False,False,25.9,37.0,74.1,976.9,0.5,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,45.0,4.0,HARD,25.0,True,1,10.0,True,,83.482,False,False,26.0,37.0,73.7,977.1,0.4,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,46.0,4.0,HARD,26.0,True,1,10.0,True,,83.561,False,False,26.1,38.0,73.5,976.9,0.6,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,47.0,4.0,HARD,27.0,True,1,10.0,True,,83.407,False,False,26.1,38.6,73.9,977.0,0.5,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,48.0,4.0,HARD,28.0,True,1,10.0,True,,83.154,False,False,26.2,39.2,72.6,977.0,0.5,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,49.0,4.0,HARD,29.0,True,1,10.0,True,,83.57,False,False,26.3,38.9,72.1,977.0,0.5,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,50.0,4.0,HARD,30.0,True,1,10.0,True,,83.27,False,False,26.3,37.8,71.9,977.1,0.6,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,51.0,4.0,HARD,31.0,True,1,10.0,True,,83.007,False,False,26.1,37.6,72.6,977.2,0.7,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,52.0,4.0,HARD,32.0,True,1,10.0,True,,83.415,False,False,26.1,37.8,74.0,977.1,0.6,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,53.0,4.0,HARD,33.0,True,1,10.0,True,,83.178,False,False,26.1,37.9,73.4,977.1,0.6,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,54.0,4.0,HARD,34.0,True,1,10.0,True,,83.179,False,False,26.2,38.6,72.2,977.0,0.7,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,55.0,4.0,HARD,35.0,True,1,10.0,True,,83.151,False,False,26.2,38.2,72.2,977.0,0.6,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,56.0,4.0,HARD,36.0,True,1,10.0,True,,82.92,False,False,26.2,38.2,72.5,976.9,0.8,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,57.0,4.0,HARD,37.0,True,1,10.0,True,,82.945,False,False,26.2,38.3,72.9,976.9,0.8,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,58.0,4.0,HARD,38.0,True,1,10.0,True,,82.802,False,False,26.2,38.3,72.8,976.7,0.6,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,59.0,4.0,HARD,39.0,True,1,10.0,True,,83.071,False,False,26.2,37.8,72.8,976.8,0.6,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,60.0,4.0,HARD,40.0,True,1,11.0,True,,84.777,False,False,26.2,37.7,72.1,976.9,0.6,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,61.0,4.0,HARD,41.0,True,1,11.0,True,,83.874,False,False,26.2,37.4,72.6,977.0,0.5,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,62.0,4.0,HARD,42.0,True,12,11.0,True,,83.498,False,False,26.2,37.4,72.3,976.9,0.5,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,63.0,4.0,HARD,43.0,True,21,11.0,True,,86.809,False,False,26.3,37.4,72.0,976.8,0.5,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,64.0,4.0,HARD,44.0,True,1,11.0,True,,84.154,False,False,26.3,37.3,71.7,976.8,0.5,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,65.0,4.0,HARD,45.0,True,1,11.0,True,,84.341,False,False,26.3,37.0,72.2,976.9,0.6,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,66.0,4.0,HARD,46.0,True,1,11.0,True,,88.88,False,False,26.2,36.8,71.9,976.8,0.6,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,67.0,4.0,HARD,47.0,True,1,12.0,True,,86.288,False,False,26.2,36.8,72.1,976.7,0.4,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,68.0,4.0,HARD,48.0,True,1,12.0,True,,85.273,False,False,26.2,36.7,71.2,976.6,0.5,False,2021,11,Hungarian Grand Prix
+RIC,McLaren,69.0,4.0,HARD,49.0,True,1,12.0,True,,86.155,False,False,26.2,36.4,71.6,976.5,0.6,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,1.0,1.0,INTERMEDIATE,1.0,True,124,11.0,False,,133.44,False,False,26.6,31.3,71.3,978.6,0.2,True,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,2.0,1.0,INTERMEDIATE,2.0,True,45,10.0,False,,180.155,True,False,26.6,31.9,71.7,978.3,0.5,True,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,3.0,2.0,INTERMEDIATE,1.0,True,1,9.0,False,,,True,True,27.6,36.2,74.7,977.4,0.6,True,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,4.0,3.0,MEDIUM,1.0,True,1,11.0,False,,121.816,False,True,27.8,36.4,73.0,977.2,0.7,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,5.0,3.0,MEDIUM,2.0,True,1,10.0,True,,87.211,False,False,28.0,37.6,70.1,977.0,0.9,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,6.0,3.0,MEDIUM,3.0,True,1,10.0,True,,86.235,False,False,28.1,37.9,69.1,977.0,0.6,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,7.0,3.0,MEDIUM,4.0,True,1,10.0,True,,86.121,False,False,28.1,38.6,69.5,977.0,0.8,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,8.0,3.0,MEDIUM,5.0,True,1,10.0,True,,85.735,False,False,28.1,38.9,67.7,976.8,0.7,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,9.0,3.0,MEDIUM,6.0,True,1,10.0,True,,85.977,False,False,28.3,39.1,68.4,977.0,0.5,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,10.0,3.0,MEDIUM,7.0,True,1,10.0,True,,85.551,False,False,28.3,39.6,68.3,976.9,0.6,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,11.0,3.0,MEDIUM,8.0,True,1,10.0,True,,85.49,False,False,28.4,39.9,67.7,976.9,0.6,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,12.0,3.0,MEDIUM,9.0,True,1,10.0,True,,85.395,False,False,28.6,41.1,66.7,976.9,0.7,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,13.0,3.0,MEDIUM,10.0,True,1,10.0,True,,85.491,False,False,28.6,41.6,64.7,976.9,0.6,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,14.0,3.0,MEDIUM,11.0,True,1,11.0,True,,87.278,False,False,28.8,41.8,64.8,977.0,1.1,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,15.0,3.0,MEDIUM,12.0,True,1,12.0,True,,86.62,False,False,28.7,41.7,65.5,977.0,1.0,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,16.0,3.0,MEDIUM,13.0,True,1,12.0,True,,86.52,False,False,28.7,42.1,66.7,976.9,0.9,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,17.0,3.0,MEDIUM,14.0,True,1,12.0,True,,85.428,False,False,28.6,42.1,66.7,976.7,0.8,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,18.0,3.0,MEDIUM,15.0,True,1,12.0,True,,85.793,False,False,28.5,41.6,67.6,976.6,0.8,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,19.0,3.0,MEDIUM,16.0,True,1,12.0,True,,85.268,False,False,28.2,40.8,69.0,976.6,1.0,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,20.0,3.0,MEDIUM,17.0,True,1,11.0,True,,85.245,False,False,28.1,40.3,68.9,976.7,0.8,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,21.0,3.0,MEDIUM,18.0,True,1,9.0,True,,84.74,False,False,27.6,40.6,69.8,976.6,1.2,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,22.0,3.0,MEDIUM,19.0,True,1,8.0,True,,84.765,False,False,27.6,40.1,70.8,976.6,0.9,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,23.0,3.0,MEDIUM,20.0,True,1,8.0,True,,85.204,False,False,27.4,39.6,71.0,976.7,1.2,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,24.0,3.0,MEDIUM,21.0,True,1,9.0,True,,85.791,False,False,27.3,39.9,71.3,976.7,0.6,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,25.0,3.0,MEDIUM,22.0,True,1,9.0,True,,84.717,False,False,27.3,39.7,72.1,976.8,1.0,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,26.0,3.0,MEDIUM,23.0,True,1,9.0,True,,84.482,False,False,27.2,38.4,72.9,976.6,0.8,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,27.0,3.0,MEDIUM,24.0,True,1,9.0,True,,84.604,False,False,27.2,38.2,74.0,976.6,1.0,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,28.0,3.0,MEDIUM,25.0,True,1,9.0,True,,84.542,False,False,26.7,37.1,74.5,976.8,0.8,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,29.0,3.0,MEDIUM,26.0,True,1,9.0,True,,84.821,False,False,26.6,36.9,74.4,976.7,0.8,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,30.0,3.0,MEDIUM,27.0,True,1,9.0,True,,84.862,False,False,26.5,36.7,74.6,976.6,0.9,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,31.0,3.0,MEDIUM,28.0,True,1,9.0,True,,84.409,False,False,26.3,36.6,75.7,976.6,1.0,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,32.0,3.0,MEDIUM,29.0,True,1,9.0,True,,84.728,False,False,26.2,36.4,74.3,976.6,0.8,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,33.0,3.0,MEDIUM,30.0,True,1,10.0,True,,86.555,False,False,26.1,36.0,73.4,976.7,0.6,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,34.0,3.0,MEDIUM,31.0,True,1,13.0,False,,90.363,True,False,26.0,36.0,74.2,976.9,0.5,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,35.0,4.0,HARD,1.0,True,1,13.0,False,,102.189,False,True,25.9,35.8,74.6,976.8,0.6,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,36.0,4.0,HARD,2.0,True,1,13.0,True,,82.983,False,False,25.8,35.9,74.4,976.5,0.5,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,37.0,4.0,HARD,3.0,True,1,13.0,True,,83.158,False,False,25.7,35.8,73.8,976.8,0.6,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,38.0,4.0,HARD,4.0,True,1,13.0,True,,82.936,False,False,25.7,35.8,74.9,976.7,0.7,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,39.0,4.0,HARD,5.0,True,1,13.0,True,,82.876,False,False,25.7,35.8,74.4,976.9,0.8,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,40.0,4.0,HARD,6.0,True,1,13.0,True,,83.12,False,False,25.7,35.5,74.2,977.1,0.4,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,41.0,4.0,HARD,7.0,True,1,13.0,True,,83.051,False,False,25.7,35.8,75.1,977.1,0.6,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,42.0,4.0,HARD,8.0,True,1,13.0,True,,83.152,False,False,25.7,38.4,74.0,977.0,0.7,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,43.0,4.0,HARD,9.0,True,1,13.0,True,,83.037,False,False,25.8,37.6,74.1,976.9,0.7,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,44.0,4.0,HARD,10.0,True,1,13.0,True,,82.711,False,False,25.9,37.0,74.1,976.9,0.5,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,45.0,4.0,HARD,11.0,True,1,13.0,True,,83.246,False,False,26.1,36.8,72.8,977.0,0.6,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,46.0,4.0,HARD,12.0,True,1,13.0,True,,82.931,False,False,26.1,38.0,73.5,976.9,0.6,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,47.0,4.0,HARD,13.0,True,1,13.0,True,,83.373,False,False,26.1,38.6,73.9,977.0,0.5,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,48.0,4.0,HARD,14.0,True,1,13.0,True,,82.851,False,False,26.2,39.2,72.6,977.0,0.5,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,49.0,4.0,HARD,15.0,True,1,13.0,True,,82.721,False,False,26.3,38.9,72.1,977.0,0.5,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,50.0,4.0,HARD,16.0,True,1,13.0,True,,86.915,False,False,26.3,37.0,72.4,977.1,0.6,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,51.0,4.0,HARD,17.0,True,1,13.0,True,,83.285,False,False,26.1,37.6,72.6,977.2,0.7,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,52.0,4.0,HARD,18.0,True,1,13.0,True,,86.069,False,False,26.1,37.8,74.0,977.1,0.6,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,53.0,4.0,HARD,19.0,True,1,13.0,True,,84.233,False,False,26.1,38.6,72.0,977.1,0.6,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,54.0,4.0,HARD,20.0,True,1,13.0,True,,83.724,False,False,26.2,38.6,72.2,977.0,0.7,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,55.0,4.0,HARD,21.0,True,1,13.0,True,,83.481,False,False,26.1,38.2,72.5,977.0,0.7,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,56.0,4.0,HARD,22.0,True,1,13.0,True,,83.671,False,False,26.2,38.2,72.5,976.9,0.8,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,57.0,4.0,HARD,23.0,True,1,13.0,True,,83.464,False,False,26.2,38.3,72.8,976.7,0.6,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,58.0,4.0,HARD,24.0,True,1,13.0,True,,83.357,False,False,26.2,38.3,72.6,976.8,0.6,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,59.0,4.0,HARD,25.0,True,1,13.0,True,,83.311,False,False,26.2,37.8,72.8,976.8,0.6,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,60.0,4.0,HARD,26.0,True,1,13.0,True,,83.367,False,False,26.2,37.6,72.2,976.9,0.6,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,61.0,4.0,HARD,27.0,True,1,13.0,True,,83.041,False,False,26.2,37.4,72.6,977.0,0.5,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,62.0,4.0,HARD,28.0,True,12,13.0,True,,83.123,False,False,26.2,37.4,72.3,976.9,0.5,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,63.0,4.0,HARD,29.0,True,1,13.0,True,,83.443,False,False,26.3,37.4,72.4,976.9,0.6,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,64.0,4.0,HARD,30.0,True,1,13.0,True,,83.138,False,False,26.3,37.3,71.7,976.8,0.5,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,65.0,4.0,HARD,31.0,True,1,13.0,True,,83.214,False,False,26.2,36.8,71.7,977.0,0.6,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,66.0,4.0,HARD,32.0,True,1,13.0,True,,83.117,False,False,26.2,36.8,71.9,976.8,0.6,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,67.0,4.0,HARD,33.0,True,1,13.0,True,,83.192,False,False,26.2,36.8,72.1,976.7,0.4,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,68.0,4.0,HARD,34.0,True,1,13.0,True,,83.112,False,False,26.2,36.7,71.2,976.6,0.5,False,2021,11,Hungarian Grand Prix
+MSC,Haas F1 Team,69.0,4.0,HARD,35.0,True,1,13.0,True,,83.694,False,False,26.2,36.4,71.6,976.5,0.6,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,1.0,1.0,MEDIUM,1.0,True,124,16.0,False,,162.558,True,True,26.6,31.3,71.3,978.6,0.2,True,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,2.0,2.0,INTERMEDIATE,1.0,True,45,16.0,False,,172.852,True,True,26.6,32.0,72.4,978.3,0.4,True,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,3.0,3.0,INTERMEDIATE,1.0,True,1,15.0,False,,,True,True,27.6,36.2,74.7,977.4,0.6,True,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,4.0,4.0,MEDIUM,2.0,False,1,14.0,False,,120.644,False,True,27.8,36.4,73.0,977.2,0.7,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,5.0,4.0,MEDIUM,3.0,False,1,13.0,True,,85.801,False,False,28.0,37.6,70.1,977.0,0.9,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,6.0,4.0,MEDIUM,4.0,False,1,13.0,True,,85.923,False,False,28.1,37.9,69.1,977.0,0.6,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,7.0,4.0,MEDIUM,5.0,False,1,13.0,True,,86.093,False,False,28.1,38.6,69.5,977.0,0.8,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,8.0,4.0,MEDIUM,6.0,False,1,13.0,True,,85.872,False,False,28.1,38.9,67.7,976.8,0.7,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,9.0,4.0,MEDIUM,7.0,False,1,13.0,True,,85.892,False,False,28.3,39.1,68.4,977.0,0.5,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,10.0,4.0,MEDIUM,8.0,False,1,14.0,True,,86.656,False,False,28.3,39.6,68.3,976.9,0.6,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,11.0,4.0,MEDIUM,9.0,False,1,14.0,False,,88.208,True,False,28.4,39.9,67.7,976.9,0.6,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,12.0,5.0,MEDIUM,10.0,False,1,14.0,False,,110.025,False,True,28.6,41.1,66.7,976.9,0.7,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,13.0,5.0,MEDIUM,11.0,False,1,14.0,True,,83.988,False,False,28.8,41.6,65.2,976.8,0.7,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,14.0,5.0,MEDIUM,12.0,False,1,14.0,True,,84.412,False,False,28.8,41.8,64.8,977.0,1.1,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,15.0,5.0,MEDIUM,13.0,False,1,14.0,True,,84.297,False,False,28.7,41.7,65.8,976.9,1.0,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,16.0,5.0,MEDIUM,14.0,False,1,13.0,True,,84.632,False,False,28.7,42.1,66.7,976.9,0.9,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,17.0,5.0,MEDIUM,15.0,False,1,13.0,True,,84.355,False,False,28.6,42.1,66.7,976.7,0.8,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,18.0,5.0,MEDIUM,16.0,False,1,14.0,True,,86.54,False,False,28.2,40.8,66.9,976.5,1.2,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,19.0,5.0,MEDIUM,17.0,False,1,14.0,True,,84.235,False,False,28.2,40.8,69.0,976.6,1.0,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,20.0,5.0,MEDIUM,18.0,False,1,14.0,True,,84.12,False,False,28.0,41.1,69.0,976.6,1.1,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,21.0,5.0,MEDIUM,19.0,False,1,14.0,True,,84.209,False,False,27.6,40.6,69.8,976.6,1.2,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,22.0,5.0,MEDIUM,20.0,False,1,14.0,True,,83.8,False,False,27.6,40.1,70.8,976.6,0.9,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,23.0,5.0,MEDIUM,21.0,False,1,14.0,True,,83.74,False,False,27.4,39.6,71.8,976.7,1.1,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,24.0,5.0,MEDIUM,22.0,False,1,14.0,True,,83.682,False,False,27.3,39.9,71.3,976.7,0.6,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,25.0,5.0,MEDIUM,23.0,False,1,14.0,True,,83.774,False,False,27.3,38.9,73.2,976.8,1.1,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,26.0,5.0,MEDIUM,24.0,False,1,14.0,True,,83.464,False,False,27.2,38.4,72.9,976.6,0.8,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,27.0,5.0,MEDIUM,25.0,False,1,14.0,True,,83.537,False,False,27.2,38.2,74.0,976.6,1.0,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,28.0,5.0,MEDIUM,26.0,False,1,14.0,True,,83.87,False,False,26.7,37.1,74.5,976.8,0.8,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,29.0,5.0,MEDIUM,27.0,False,1,14.0,True,,84.144,False,False,26.6,36.9,74.4,976.7,0.8,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,30.0,5.0,MEDIUM,28.0,False,1,14.0,True,,84.171,False,False,26.3,36.6,75.2,976.7,0.8,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,31.0,5.0,MEDIUM,29.0,False,1,14.0,True,,83.89,False,False,26.3,36.6,75.7,976.6,1.0,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,32.0,5.0,MEDIUM,30.0,False,1,14.0,True,,84.045,False,False,26.2,36.4,74.3,976.6,0.8,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,33.0,5.0,MEDIUM,31.0,False,1,14.0,False,,86.449,True,False,26.1,36.0,73.4,976.7,0.6,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,34.0,6.0,HARD,1.0,True,1,14.0,False,,101.621,False,True,26.0,36.0,74.2,976.9,0.5,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,35.0,6.0,HARD,2.0,True,1,14.0,True,,83.514,False,False,25.9,35.8,74.6,976.8,0.6,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,36.0,6.0,HARD,3.0,True,1,14.0,True,,83.244,False,False,25.8,35.9,74.4,976.5,0.5,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,37.0,6.0,HARD,4.0,True,1,14.0,True,,83.349,False,False,25.7,35.8,73.8,976.8,0.6,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,38.0,6.0,HARD,5.0,True,1,14.0,True,,83.001,False,False,25.7,35.8,74.9,976.7,0.7,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,39.0,6.0,HARD,6.0,True,1,14.0,True,,82.995,False,False,25.7,35.8,74.4,976.9,0.8,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,40.0,6.0,HARD,7.0,True,1,14.0,True,,83.057,False,False,25.7,35.5,74.2,977.1,0.4,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,41.0,6.0,HARD,8.0,True,1,14.0,True,,82.949,False,False,25.7,35.8,75.1,977.1,0.6,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,42.0,6.0,HARD,9.0,True,1,14.0,True,,83.173,False,False,25.7,38.4,74.0,977.0,0.7,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,43.0,6.0,HARD,10.0,True,1,14.0,True,,83.004,False,False,25.8,37.6,74.1,976.9,0.7,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,44.0,6.0,HARD,11.0,True,1,14.0,True,,82.736,False,False,25.9,37.0,74.1,976.9,0.5,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,45.0,6.0,HARD,12.0,True,1,14.0,True,,83.074,False,False,26.1,36.8,72.8,977.0,0.6,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,46.0,6.0,HARD,13.0,True,1,14.0,True,,83.302,False,False,26.1,38.0,73.5,976.9,0.6,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,47.0,6.0,HARD,14.0,True,1,14.0,True,,83.657,False,False,26.1,39.2,72.7,977.1,0.8,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,48.0,6.0,HARD,15.0,True,1,14.0,True,,86.03,False,False,26.2,39.2,72.6,977.0,0.5,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,49.0,6.0,HARD,16.0,True,1,14.0,True,,82.748,False,False,26.3,38.9,72.1,977.0,0.5,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,50.0,6.0,HARD,17.0,True,1,14.0,True,,86.409,False,False,26.3,37.0,72.4,977.1,0.6,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,51.0,6.0,HARD,18.0,True,1,14.0,True,,83.443,False,False,26.1,37.6,72.6,977.2,0.7,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,52.0,6.0,HARD,19.0,True,1,14.0,True,,84.64,False,False,26.1,37.9,73.4,977.1,0.6,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,53.0,6.0,HARD,20.0,True,1,14.0,True,,82.754,False,False,26.1,38.6,72.0,977.1,0.6,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,54.0,6.0,HARD,21.0,True,1,14.0,True,,83.609,False,False,26.2,38.6,72.2,977.0,0.7,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,55.0,6.0,HARD,22.0,True,1,14.0,True,,83.148,False,False,26.1,38.2,72.5,977.0,0.7,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,56.0,6.0,HARD,23.0,True,1,14.0,True,,83.236,False,False,26.2,38.2,72.5,976.9,0.8,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,57.0,6.0,HARD,24.0,True,1,14.0,True,,83.436,False,False,26.2,38.3,72.8,976.7,0.6,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,58.0,6.0,HARD,25.0,True,1,14.0,True,,83.261,False,False,26.2,38.3,72.6,976.8,0.6,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,59.0,6.0,HARD,26.0,True,1,14.0,True,,83.424,False,False,26.2,37.8,72.8,976.8,0.6,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,60.0,6.0,HARD,27.0,True,1,14.0,True,,83.405,False,False,26.2,37.6,72.2,976.9,0.6,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,61.0,6.0,HARD,28.0,True,1,14.0,True,,83.008,False,False,26.2,37.4,72.6,977.0,0.5,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,62.0,6.0,HARD,29.0,True,12,14.0,True,,82.886,False,False,26.2,37.4,72.3,976.9,0.5,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,63.0,6.0,HARD,30.0,True,1,14.0,True,,83.519,False,False,26.3,37.4,72.4,976.9,0.6,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,64.0,6.0,HARD,31.0,True,1,14.0,True,,83.307,False,False,26.3,37.3,71.7,976.8,0.5,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,65.0,6.0,HARD,32.0,True,1,14.0,True,,83.23,False,False,26.2,36.8,71.7,977.0,0.6,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,66.0,6.0,HARD,33.0,True,1,14.0,True,,83.025,False,False,26.2,36.8,71.9,976.8,0.6,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,67.0,6.0,HARD,34.0,True,1,14.0,True,,83.401,False,False,26.2,36.8,72.1,976.7,0.4,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,68.0,6.0,HARD,35.0,True,1,14.0,True,,83.032,False,False,26.2,36.7,71.2,976.6,0.5,False,2021,11,Hungarian Grand Prix
+GIO,Alfa Romeo Racing,69.0,6.0,HARD,36.0,True,1,14.0,True,,83.713,False,False,26.2,36.4,71.6,976.5,0.6,False,2021,11,Hungarian Grand Prix
+MAZ,Haas F1 Team,1.0,1.0,INTERMEDIATE,1.0,True,124,13.0,False,,137.794,True,False,26.6,31.3,71.3,978.6,0.2,True,2021,11,Hungarian Grand Prix
+MAZ,Haas F1 Team,2.0,2.0,INTERMEDIATE,1.0,True,45,14.0,False,,189.487,True,True,26.6,31.9,71.7,978.3,0.5,True,2021,11,Hungarian Grand Prix
+MAZ,Haas F1 Team,3.0,3.0,INTERMEDIATE,1.0,True,1,14.0,False,,,True,True,27.6,36.2,74.7,977.4,0.6,True,2021,11,Hungarian Grand Prix
+NOR,McLaren,1.0,1.0,INTERMEDIATE,1.0,True,124,15.0,False,,142.425,True,False,26.6,31.3,71.3,978.6,0.2,True,2021,11,Hungarian Grand Prix
+NOR,McLaren,2.0,2.0,INTERMEDIATE,1.0,True,45,15.0,False,,186.733,True,True,26.6,32.0,72.4,978.3,0.4,True,2021,11,Hungarian Grand Prix
+BOT,Mercedes,1.0,1.0,INTERMEDIATE,1.0,True,124,,False,,,False,False,26.6,31.3,71.3,978.6,0.2,True,2021,11,Hungarian Grand Prix
+PER,Red Bull Racing,1.0,1.0,INTERMEDIATE,1.0,True,124,,False,,,False,False,26.6,31.3,71.3,978.6,0.2,True,2021,11,Hungarian Grand Prix
+LEC,Ferrari,1.0,1.0,INTERMEDIATE,1.0,True,124,,False,,,False,False,26.6,31.3,71.3,978.6,0.2,True,2021,11,Hungarian Grand Prix
+STR,Aston Martin,1.0,1.0,INTERMEDIATE,1.0,True,124,,False,,,False,False,26.6,31.3,71.3,978.6,0.2,True,2021,11,Hungarian Grand Prix
+VET,Aston Martin,1.0,1.0,INTERMEDIATE,1.0,True,124,3.0,False,,121.406,False,False,26.6,31.3,71.3,978.6,0.2,True,2021,11,Hungarian Grand Prix
+VET,Aston Martin,2.0,1.0,INTERMEDIATE,2.0,True,45,3.0,False,,171.41,True,False,26.6,31.9,71.7,978.3,0.5,True,2021,11,Hungarian Grand Prix
+VET,Aston Martin,3.0,2.0,INTERMEDIATE,1.0,True,1,2.0,False,,,True,True,27.6,36.2,74.7,977.4,0.6,True,2021,11,Hungarian Grand Prix
+VET,Aston Martin,4.0,3.0,MEDIUM,1.0,True,1,3.0,False,,123.935,False,True,27.8,36.4,73.0,977.2,0.7,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,5.0,3.0,MEDIUM,2.0,True,1,2.0,True,,84.897,False,False,28.0,37.6,70.1,977.0,0.9,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,6.0,3.0,MEDIUM,3.0,True,1,2.0,True,,84.399,False,False,28.1,37.9,69.1,977.0,0.6,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,7.0,3.0,MEDIUM,4.0,True,1,2.0,True,,84.579,False,False,28.1,38.2,68.9,976.9,0.6,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,8.0,3.0,MEDIUM,5.0,True,1,2.0,True,,84.228,False,False,28.1,38.9,67.7,976.8,0.7,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,9.0,3.0,MEDIUM,6.0,True,1,2.0,True,,84.083,False,False,28.1,39.1,67.2,976.9,0.6,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,10.0,3.0,MEDIUM,7.0,True,1,2.0,True,,83.808,False,False,28.3,39.6,68.3,976.9,0.6,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,11.0,3.0,MEDIUM,8.0,True,1,2.0,True,,84.021,False,False,28.4,39.9,67.7,976.9,0.6,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,12.0,3.0,MEDIUM,9.0,True,1,2.0,True,,83.827,False,False,28.5,39.9,67.7,976.9,0.6,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,13.0,3.0,MEDIUM,10.0,True,1,2.0,True,,83.945,False,False,28.6,41.6,64.7,976.9,0.6,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,14.0,3.0,MEDIUM,11.0,True,1,2.0,True,,83.982,False,False,28.8,41.6,65.2,976.8,0.7,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,15.0,3.0,MEDIUM,12.0,True,1,2.0,True,,84.118,False,False,28.7,41.7,65.5,977.0,1.0,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,16.0,3.0,MEDIUM,13.0,True,1,2.0,True,,84.133,False,False,28.7,41.7,65.8,976.9,1.0,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,17.0,3.0,MEDIUM,14.0,True,1,2.0,True,,83.715,False,False,28.7,42.1,66.7,976.9,0.9,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,18.0,3.0,MEDIUM,15.0,True,1,2.0,True,,83.792,False,False,28.5,41.6,67.6,976.6,0.8,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,19.0,3.0,MEDIUM,16.0,True,1,2.0,True,,83.88,False,False,28.2,40.8,66.9,976.5,1.2,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,20.0,3.0,MEDIUM,17.0,True,1,2.0,True,,83.887,False,False,28.1,40.3,68.9,976.7,0.8,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,21.0,3.0,MEDIUM,18.0,True,1,2.0,True,,83.559,False,False,28.0,41.1,69.0,976.6,1.1,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,22.0,3.0,MEDIUM,19.0,True,1,2.0,True,,83.674,False,False,27.6,40.6,69.8,976.6,1.2,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,23.0,3.0,MEDIUM,20.0,True,1,2.0,True,,83.293,False,False,27.4,39.6,71.0,976.7,1.2,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,24.0,3.0,MEDIUM,21.0,True,1,2.0,True,,83.692,False,False,27.4,39.6,71.8,976.7,1.1,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,25.0,3.0,MEDIUM,22.0,True,1,2.0,True,,83.715,False,False,27.3,39.7,72.1,976.8,1.0,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,26.0,3.0,MEDIUM,23.0,True,1,2.0,True,,83.118,False,False,27.3,38.9,73.2,976.8,1.1,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,27.0,3.0,MEDIUM,24.0,True,1,2.0,True,,83.089,False,False,27.2,38.4,72.9,976.6,0.8,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,28.0,3.0,MEDIUM,25.0,True,1,2.0,True,,82.829,False,False,26.8,37.9,74.6,976.7,0.8,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,29.0,3.0,MEDIUM,26.0,True,1,2.0,True,,83.067,False,False,26.7,37.1,74.5,976.8,0.8,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,30.0,3.0,MEDIUM,27.0,True,1,2.0,True,,83.247,False,False,26.5,36.7,74.6,976.6,0.9,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,31.0,3.0,MEDIUM,28.0,True,1,2.0,True,,82.994,False,False,26.3,36.6,75.2,976.7,0.8,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,32.0,3.0,MEDIUM,29.0,True,1,2.0,True,,83.003,False,False,26.3,36.6,75.7,976.6,1.0,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,33.0,3.0,MEDIUM,30.0,True,1,2.0,True,,83.056,False,False,26.1,36.2,73.9,976.7,1.0,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,34.0,3.0,MEDIUM,31.0,True,1,2.0,True,,82.996,False,False,26.1,36.0,73.4,976.7,0.6,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,35.0,3.0,MEDIUM,32.0,True,1,2.0,True,,83.172,False,False,26.0,36.0,74.2,976.9,0.5,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,36.0,3.0,MEDIUM,33.0,True,1,2.0,False,,85.373,True,False,25.9,35.8,74.6,976.8,0.6,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,37.0,4.0,HARD,1.0,True,1,3.0,False,,98.807,False,True,25.8,35.9,74.4,976.5,0.5,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,38.0,4.0,HARD,2.0,True,1,3.0,True,,82.239,False,False,25.7,35.8,73.8,976.8,0.6,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,39.0,4.0,HARD,3.0,True,1,3.0,True,,81.873,False,False,25.7,35.8,74.9,976.7,0.7,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,40.0,4.0,HARD,4.0,True,1,2.0,True,,81.875,False,False,25.7,35.6,75.1,977.0,0.4,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,41.0,4.0,HARD,5.0,True,1,2.0,True,,81.676,False,False,25.7,35.5,74.2,977.1,0.4,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,42.0,4.0,HARD,6.0,True,1,2.0,True,,82.565,False,False,25.7,35.8,75.1,977.1,0.6,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,43.0,4.0,HARD,7.0,True,1,2.0,True,,81.724,False,False,25.7,38.4,74.0,977.0,0.7,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,44.0,4.0,HARD,8.0,True,1,2.0,True,,81.796,False,False,25.8,37.6,74.1,976.9,0.7,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,45.0,4.0,HARD,9.0,True,1,2.0,True,,82.246,False,False,25.9,37.0,74.1,976.9,0.5,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,46.0,4.0,HARD,10.0,True,1,2.0,True,,82.236,False,False,26.1,36.8,72.8,977.0,0.6,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,47.0,4.0,HARD,11.0,True,1,2.0,True,,82.061,False,False,26.1,38.0,73.5,976.9,0.6,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,48.0,4.0,HARD,12.0,True,1,2.0,True,,82.502,False,False,26.1,39.2,72.7,977.1,0.8,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,49.0,4.0,HARD,13.0,True,1,2.0,True,,82.56,False,False,26.2,39.2,72.6,977.0,0.5,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,50.0,4.0,HARD,14.0,True,1,2.0,True,,82.184,False,False,26.3,38.9,72.1,977.0,0.5,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,51.0,4.0,HARD,15.0,True,1,2.0,True,,81.985,False,False,26.3,37.0,72.4,977.1,0.6,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,52.0,4.0,HARD,16.0,True,1,2.0,True,,81.806,False,False,26.1,37.6,72.6,977.2,0.7,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,53.0,4.0,HARD,17.0,True,1,2.0,True,,81.475,False,False,26.1,37.8,74.0,977.1,0.6,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,54.0,4.0,HARD,18.0,True,1,2.0,True,,81.774,False,False,26.1,38.6,72.0,977.1,0.6,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,55.0,4.0,HARD,19.0,True,1,2.0,True,,81.464,False,False,26.2,38.6,72.2,977.0,0.7,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,56.0,4.0,HARD,20.0,True,1,2.0,True,,81.644,False,False,26.2,38.2,72.2,977.0,0.6,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,57.0,4.0,HARD,21.0,True,1,2.0,True,,81.807,False,False,26.2,38.2,72.5,976.9,0.8,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,58.0,4.0,HARD,22.0,True,1,2.0,True,,81.491,False,False,26.2,38.3,72.9,976.9,0.8,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,59.0,4.0,HARD,23.0,True,1,2.0,True,,81.685,False,False,26.2,38.3,72.6,976.8,0.6,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,60.0,4.0,HARD,24.0,True,1,2.0,True,,81.459,False,False,26.2,37.8,72.8,976.8,0.6,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,61.0,4.0,HARD,25.0,True,1,2.0,True,,81.557,False,False,26.2,37.7,72.1,976.9,0.6,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,62.0,4.0,HARD,26.0,True,1,2.0,True,,81.571,False,False,26.2,37.4,72.6,977.0,0.5,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,63.0,4.0,HARD,27.0,True,12,2.0,True,,81.986,False,False,26.2,37.4,72.3,976.9,0.5,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,64.0,4.0,HARD,28.0,True,1,2.0,True,,81.792,False,False,26.3,37.4,72.0,976.8,0.5,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,65.0,4.0,HARD,29.0,True,1,2.0,True,,81.778,False,False,26.3,37.3,71.7,976.8,0.5,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,66.0,4.0,HARD,30.0,True,1,2.0,True,,81.723,False,False,26.3,37.0,72.2,976.9,0.6,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,67.0,4.0,HARD,31.0,True,1,2.0,True,,81.755,False,False,26.2,36.8,71.7,977.0,0.6,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,68.0,4.0,HARD,32.0,True,1,2.0,True,,81.799,False,False,26.2,36.8,72.1,976.7,0.4,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,69.0,4.0,HARD,33.0,True,1,2.0,True,,81.863,False,False,26.2,36.8,71.5,976.6,0.4,False,2021,11,Hungarian Grand Prix
+VET,Aston Martin,70.0,4.0,HARD,34.0,True,1,2.0,True,,82.426,False,False,26.2,36.4,71.6,976.5,0.6,False,2021,11,Hungarian Grand Prix

@@ -1,0 +1,21 @@
+# Claude settings (kept local)
+.claude/
+
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# FastF1 download cache (only needed to re-download; rebuilt automatically)
+data/fastf1_cache/
+
+# Large generated tables (rebuilt by data_science_midterm.ipynb); key_results.json is kept
+data/processed/*.csv
+
+# Large binaries: archives and demo videos
+*.zip
+*.mp4
+
+# Office lock files
+~$*

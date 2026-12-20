@@ -1,0 +1,939 @@
+Driver,Team,LapNumber,Stint,Compound,TyreLife,FreshTyre,TrackStatus,Position,IsAccurate,Deleted,LapTimeSec,PitInLap,PitOutLap,AirTemp,TrackTemp,Humidity,Pressure,WindSpeed,Rainfall,Year,Round,EventName
+RUS,Mercedes,1.0,1.0,MEDIUM,2.0,False,1,1.0,False,,103.267,False,False,18.0,18.0,51.0,935.8,2.7,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,2.0,1.0,MEDIUM,3.0,False,1,1.0,True,,99.077,False,False,18.0,18.2,50.0,936.0,1.2,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,3.0,1.0,MEDIUM,4.0,False,1,1.0,True,,98.864,False,False,18.0,18.0,50.0,935.9,1.1,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,4.0,1.0,MEDIUM,5.0,False,1,1.0,True,,98.748,False,False,18.0,17.9,50.0,936.0,2.7,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,5.0,1.0,MEDIUM,6.0,False,1,1.0,True,,98.136,False,False,17.9,17.8,50.0,935.9,2.7,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,6.0,1.0,MEDIUM,7.0,False,1,1.0,True,,98.33,False,False,17.9,17.7,51.0,935.9,2.0,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,7.0,1.0,MEDIUM,8.0,False,1,1.0,True,,98.498,False,False,17.9,17.7,50.0,935.9,2.7,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,8.0,1.0,MEDIUM,9.0,False,1,1.0,True,,98.353,False,False,17.9,17.6,50.0,935.9,2.9,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,9.0,1.0,MEDIUM,10.0,False,1,1.0,True,,98.751,False,False,17.9,17.6,51.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,10.0,1.0,MEDIUM,11.0,False,1,1.0,True,,98.681,False,False,17.9,17.6,50.0,935.9,2.2,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,11.0,1.0,MEDIUM,12.0,False,1,1.0,True,,98.689,False,False,17.9,17.6,51.0,935.9,3.1,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,12.0,1.0,MEDIUM,13.0,False,1,1.0,False,,103.522,True,False,17.9,17.7,51.0,936.0,1.7,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,13.0,2.0,HARD,2.0,False,1,2.0,False,,114.754,False,True,17.9,17.5,50.0,936.0,2.4,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,14.0,2.0,HARD,3.0,False,1,1.0,True,,98.296,False,False,17.8,17.5,50.0,936.0,3.0,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,15.0,2.0,HARD,4.0,False,1,1.0,True,,98.331,False,False,17.7,17.5,50.0,936.0,2.5,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,16.0,2.0,HARD,5.0,False,1,1.0,True,,97.913,False,False,17.7,17.4,50.0,936.0,3.9,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,17.0,2.0,HARD,6.0,False,1,1.0,True,,97.869,False,False,17.7,17.4,50.0,936.2,3.7,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,18.0,2.0,HARD,7.0,False,1,1.0,True,,97.964,False,False,17.6,17.3,50.0,936.2,3.0,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,19.0,2.0,HARD,8.0,False,1,1.0,True,,98.003,False,False,17.6,17.3,50.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,20.0,2.0,HARD,9.0,False,1,1.0,True,,97.733,False,False,17.6,17.4,49.0,935.9,2.4,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,21.0,2.0,HARD,10.0,False,1,1.0,True,,97.359,False,False,17.6,17.4,49.0,935.9,3.3,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,22.0,2.0,HARD,11.0,False,1,1.0,True,,97.556,False,False,17.6,17.4,49.0,936.1,3.4,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,23.0,2.0,HARD,12.0,False,1,1.0,True,,97.73,False,False,17.6,17.3,48.0,935.8,3.7,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,24.0,2.0,HARD,13.0,False,1,1.0,True,,97.576,False,False,17.6,17.2,49.0,935.9,3.4,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,25.0,2.0,HARD,14.0,False,1,1.0,True,,97.724,False,False,17.5,17.1,49.0,936.0,3.5,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,26.0,2.0,HARD,15.0,False,1,1.0,True,,97.467,False,False,17.6,17.2,48.0,936.1,4.7,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,27.0,2.0,HARD,16.0,False,1,1.0,True,,97.609,False,False,17.6,17.2,48.0,936.0,2.5,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,28.0,2.0,HARD,17.0,False,1,1.0,True,,97.896,False,False,17.5,17.1,47.0,936.0,4.9,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,29.0,2.0,HARD,18.0,False,1,1.0,True,,97.556,False,False,17.6,17.0,47.0,936.2,2.9,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,30.0,2.0,HARD,19.0,False,1,1.0,True,,97.544,False,False,17.5,17.0,47.0,936.1,4.1,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,31.0,2.0,HARD,20.0,False,1,1.0,True,,97.801,False,False,17.5,17.1,46.0,936.0,3.4,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,32.0,2.0,HARD,21.0,False,1,1.0,False,,102.229,True,False,17.5,17.0,46.0,936.1,2.8,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,33.0,3.0,HARD,2.0,False,1,1.0,False,,113.703,False,True,17.5,17.0,46.0,936.3,3.2,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,34.0,3.0,HARD,3.0,False,1,1.0,True,,97.621,False,False,17.4,17.0,45.0,936.0,3.5,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,35.0,3.0,HARD,4.0,False,1,1.0,True,,97.246,False,False,17.3,17.0,44.0,936.1,3.5,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,36.0,3.0,HARD,5.0,False,1,1.0,True,,97.021,False,False,17.3,16.9,44.0,936.0,4.4,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,37.0,3.0,HARD,6.0,False,1,1.0,True,,96.844,False,False,17.4,16.9,44.0,936.1,2.7,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,38.0,3.0,HARD,7.0,False,1,1.0,True,,96.407,False,False,17.3,16.9,43.0,936.1,3.4,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,39.0,3.0,HARD,8.0,False,1,1.0,True,,96.275,False,False,17.3,16.9,43.0,936.0,4.0,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,40.0,3.0,HARD,9.0,False,1,1.0,True,,96.358,False,False,17.3,16.8,43.0,936.0,3.4,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,41.0,3.0,HARD,10.0,False,1,1.0,True,,96.559,False,False,17.2,16.8,43.0,935.9,3.2,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,42.0,3.0,HARD,11.0,False,1,1.0,True,,96.344,False,False,17.2,16.8,43.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,43.0,3.0,HARD,12.0,False,1,1.0,True,,95.951,False,False,17.2,16.8,43.0,936.1,4.7,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,44.0,3.0,HARD,13.0,False,1,1.0,True,,95.946,False,False,17.2,16.8,43.0,936.1,3.8,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,45.0,3.0,HARD,14.0,False,1,1.0,True,,96.057,False,False,17.1,16.8,43.0,936.0,3.0,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,46.0,3.0,HARD,15.0,False,1,1.0,False,,95.717,False,False,17.1,16.7,43.0,936.2,4.4,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,47.0,3.0,HARD,16.0,False,1,1.0,False,,96.36,False,False,17.0,16.7,43.0,936.2,5.0,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,48.0,3.0,HARD,17.0,False,1,1.0,True,,96.663,False,False,17.1,16.7,43.0,936.2,3.4,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,49.0,3.0,HARD,18.0,False,1,1.0,True,,97.204,False,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+RUS,Mercedes,50.0,3.0,HARD,19.0,False,1,1.0,True,,97.867,False,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,1.0,1.0,MEDIUM,1.0,True,1,10.0,False,,109.116,False,False,18.0,18.0,51.0,935.8,2.7,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,2.0,1.0,MEDIUM,2.0,True,1,10.0,True,,100.033,False,False,18.0,18.2,50.0,936.0,1.2,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,3.0,1.0,MEDIUM,3.0,True,1,10.0,True,,99.403,False,False,18.0,18.0,50.0,935.9,1.1,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,4.0,1.0,MEDIUM,4.0,True,1,10.0,True,,99.157,False,False,18.0,17.9,50.0,936.0,2.7,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,5.0,1.0,MEDIUM,5.0,True,1,10.0,True,,99.207,False,False,17.9,17.8,50.0,935.9,2.7,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,6.0,1.0,MEDIUM,6.0,True,1,9.0,True,,98.648,False,False,17.9,17.7,51.0,935.9,2.0,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,7.0,1.0,MEDIUM,7.0,True,1,9.0,True,,100.235,False,False,17.9,17.7,50.0,935.9,2.7,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,8.0,1.0,MEDIUM,8.0,True,1,8.0,True,,99.095,False,False,17.9,17.6,50.0,935.9,2.9,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,9.0,1.0,MEDIUM,9.0,True,1,5.0,True,,100.926,False,False,17.9,17.6,51.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,10.0,1.0,MEDIUM,10.0,True,1,4.0,True,,100.2,False,False,17.9,17.7,50.0,936.0,2.0,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,11.0,1.0,MEDIUM,11.0,True,1,3.0,True,,99.007,False,False,17.9,17.6,51.0,935.9,3.1,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,12.0,1.0,MEDIUM,12.0,True,1,2.0,True,,99.078,False,False,17.9,17.7,51.0,936.0,1.7,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,13.0,1.0,MEDIUM,13.0,True,1,1.0,False,,103.19,True,False,17.9,17.5,50.0,935.8,2.1,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,14.0,2.0,HARD,2.0,False,1,8.0,False,,114.928,False,True,17.8,17.5,50.0,936.0,3.0,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,15.0,2.0,HARD,3.0,False,1,7.0,True,,97.772,False,False,17.7,17.5,50.0,936.0,2.5,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,16.0,2.0,HARD,4.0,False,1,6.0,True,,97.091,False,False,17.7,17.4,50.0,936.0,3.9,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,17.0,2.0,HARD,5.0,False,1,5.0,True,,99.354,False,False,17.7,17.4,50.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,18.0,2.0,HARD,6.0,False,1,5.0,True,,97.668,False,False,17.6,17.3,50.0,936.2,3.0,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,19.0,2.0,HARD,7.0,False,1,5.0,True,,98.14,False,False,17.6,17.3,50.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,20.0,2.0,HARD,8.0,False,1,5.0,True,,97.275,False,False,17.6,17.4,49.0,935.9,2.4,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,21.0,2.0,HARD,9.0,False,1,5.0,True,,97.355,False,False,17.6,17.4,49.0,935.9,3.3,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,22.0,2.0,HARD,10.0,False,1,5.0,True,,97.086,False,False,17.6,17.2,49.0,936.0,2.4,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,23.0,2.0,HARD,11.0,False,1,5.0,True,,97.121,False,False,17.6,17.3,48.0,935.8,3.7,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,24.0,2.0,HARD,12.0,False,1,5.0,True,,97.323,False,False,17.6,17.2,49.0,935.9,3.4,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,25.0,2.0,HARD,13.0,False,1,5.0,True,,98.213,False,False,17.6,17.2,48.0,936.0,3.3,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,26.0,2.0,HARD,14.0,False,1,5.0,True,,97.055,False,False,17.6,17.2,48.0,936.1,4.7,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,27.0,2.0,HARD,15.0,False,1,5.0,False,,103.83,True,False,17.6,17.2,48.0,936.0,2.5,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,28.0,3.0,HARD,2.0,False,1,6.0,False,,112.902,False,True,17.5,17.1,46.0,936.1,3.0,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,29.0,3.0,HARD,3.0,False,1,5.0,True,,96.951,False,False,17.6,17.0,47.0,936.2,2.9,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,30.0,3.0,HARD,4.0,False,1,5.0,True,,96.748,False,False,17.5,17.1,47.0,936.0,4.2,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,31.0,3.0,HARD,5.0,False,1,3.0,True,,96.412,False,False,17.5,17.1,46.0,936.0,4.5,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,32.0,3.0,HARD,6.0,False,1,2.0,True,,96.96,False,False,17.5,17.0,46.0,936.1,2.8,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,33.0,3.0,HARD,7.0,False,1,2.0,True,,97.293,False,False,17.4,17.0,45.0,936.1,3.2,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,34.0,3.0,HARD,8.0,False,1,2.0,True,,96.685,False,False,17.4,17.0,45.0,936.0,3.5,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,35.0,3.0,HARD,9.0,False,1,2.0,True,,96.397,False,False,17.3,17.0,44.0,936.1,3.5,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,36.0,3.0,HARD,10.0,False,1,2.0,True,,96.288,False,False,17.3,16.9,44.0,936.0,4.4,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,37.0,3.0,HARD,11.0,False,1,2.0,True,,96.177,False,False,17.4,16.9,44.0,936.1,2.7,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,38.0,3.0,HARD,12.0,False,1,2.0,True,,96.148,False,False,17.3,16.9,43.0,936.1,3.4,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,39.0,3.0,HARD,13.0,False,1,2.0,True,,95.88,False,False,17.3,16.8,43.0,936.0,4.3,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,40.0,3.0,HARD,14.0,False,1,2.0,True,,95.928,False,False,17.3,16.8,43.0,936.0,3.4,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,41.0,3.0,HARD,15.0,False,1,2.0,True,,95.48,False,False,17.2,16.8,43.0,935.9,3.2,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,42.0,3.0,HARD,16.0,False,1,2.0,True,,95.884,False,False,17.2,16.8,43.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,43.0,3.0,HARD,17.0,False,1,2.0,True,,95.863,False,False,17.2,16.8,43.0,936.1,4.7,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,44.0,3.0,HARD,18.0,False,1,2.0,True,,95.662,False,False,17.1,16.8,43.0,936.1,3.2,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,45.0,3.0,HARD,19.0,False,1,2.0,True,,95.988,False,False,17.1,16.8,43.0,936.0,3.0,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,46.0,3.0,HARD,20.0,False,1,2.0,False,,95.877,False,False,17.1,16.7,43.0,936.2,4.4,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,47.0,3.0,HARD,21.0,False,1,2.0,True,,97.086,False,False,17.0,16.7,43.0,936.2,5.0,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,48.0,3.0,HARD,22.0,False,1,2.0,True,,97.457,False,False,17.1,16.7,43.0,936.2,3.4,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,49.0,3.0,HARD,23.0,False,1,2.0,True,,97.593,False,False,17.1,16.7,43.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+HAM,Mercedes,50.0,3.0,HARD,24.0,False,1,2.0,True,,98.117,False,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,1.0,1.0,MEDIUM,1.0,True,1,3.0,False,,104.812,False,False,18.0,18.0,51.0,935.8,2.7,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,2.0,1.0,MEDIUM,2.0,True,1,3.0,True,,99.466,False,False,18.0,18.2,50.0,936.0,1.2,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,3.0,1.0,MEDIUM,3.0,True,1,3.0,True,,98.581,False,False,18.0,18.0,50.0,935.9,1.1,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,4.0,1.0,MEDIUM,4.0,True,1,3.0,True,,98.537,False,False,18.0,17.9,50.0,936.0,2.7,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,5.0,1.0,MEDIUM,5.0,True,1,3.0,True,,98.394,False,False,17.9,17.8,50.0,935.9,2.7,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,6.0,1.0,MEDIUM,6.0,True,1,3.0,True,,98.708,False,False,17.9,17.7,51.0,935.9,2.0,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,7.0,1.0,MEDIUM,7.0,True,1,2.0,True,,99.042,False,False,17.9,17.7,50.0,935.9,2.7,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,8.0,1.0,MEDIUM,8.0,True,1,2.0,True,,99.584,False,False,17.9,17.6,50.0,935.9,2.9,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,9.0,1.0,MEDIUM,9.0,True,1,2.0,True,,100.512,False,False,17.9,17.6,51.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,10.0,1.0,MEDIUM,10.0,True,1,3.0,False,,106.562,True,False,17.9,17.7,50.0,936.0,2.0,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,11.0,2.0,HARD,1.0,True,1,11.0,False,,114.659,False,True,17.9,17.6,51.0,935.9,3.1,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,12.0,2.0,HARD,2.0,True,1,8.0,True,,100.794,False,False,17.9,17.7,51.0,936.0,1.7,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,13.0,2.0,HARD,3.0,True,1,6.0,True,,99.627,False,False,17.9,17.5,50.0,935.8,2.1,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,14.0,2.0,HARD,4.0,True,1,4.0,True,,97.921,False,False,17.8,17.5,50.0,936.1,2.5,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,15.0,2.0,HARD,5.0,True,1,4.0,True,,98.22,False,False,17.7,17.5,50.0,936.0,2.5,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,16.0,2.0,HARD,6.0,True,1,3.0,True,,98.868,False,False,17.7,17.4,50.0,936.0,3.9,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,17.0,2.0,HARD,7.0,True,1,3.0,True,,97.967,False,False,17.7,17.4,50.0,936.2,3.7,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,18.0,2.0,HARD,8.0,True,1,3.0,True,,98.076,False,False,17.6,17.3,50.0,936.2,3.0,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,19.0,2.0,HARD,9.0,True,1,3.0,True,,97.763,False,False,17.6,17.3,50.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,20.0,2.0,HARD,10.0,True,1,3.0,True,,97.774,False,False,17.6,17.4,49.0,935.9,2.4,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,21.0,2.0,HARD,11.0,True,1,3.0,True,,97.546,False,False,17.6,17.4,49.0,935.9,3.3,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,22.0,2.0,HARD,12.0,True,1,3.0,True,,97.514,False,False,17.6,17.2,49.0,936.0,2.4,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,23.0,2.0,HARD,13.0,True,1,3.0,True,,97.477,False,False,17.6,17.3,48.0,935.8,3.7,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,24.0,2.0,HARD,14.0,True,1,3.0,True,,97.919,False,False,17.6,17.2,49.0,935.9,3.4,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,25.0,2.0,HARD,15.0,True,1,3.0,True,,97.944,False,False,17.6,17.2,48.0,936.0,3.3,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,26.0,2.0,HARD,16.0,True,1,3.0,True,,98.321,False,False,17.6,17.2,48.0,936.1,4.7,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,27.0,2.0,HARD,17.0,True,1,4.0,True,,101.611,False,False,17.6,17.2,48.0,936.0,2.5,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,28.0,2.0,HARD,18.0,True,1,3.0,False,,103.655,True,False,17.5,17.1,47.0,936.0,4.9,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,29.0,3.0,HARD,1.0,True,1,6.0,False,,113.088,False,True,17.6,17.0,47.0,936.2,2.9,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,30.0,3.0,HARD,2.0,True,1,6.0,True,,97.353,False,False,17.5,17.1,47.0,936.0,4.2,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,31.0,3.0,HARD,3.0,True,1,5.0,True,,96.973,False,False,17.5,17.1,46.0,936.0,4.5,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,32.0,3.0,HARD,4.0,True,1,4.0,True,,97.397,False,False,17.5,17.0,46.0,936.1,2.8,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,33.0,3.0,HARD,5.0,True,1,4.0,True,,97.524,False,False,17.4,17.0,45.0,936.1,3.2,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,34.0,3.0,HARD,6.0,True,1,4.0,True,,97.146,False,False,17.3,17.0,45.0,936.1,1.7,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,35.0,3.0,HARD,7.0,True,1,4.0,True,,96.641,False,False,17.3,17.0,44.0,936.1,3.5,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,36.0,3.0,HARD,8.0,True,1,4.0,True,,96.519,False,False,17.3,16.9,44.0,936.0,4.4,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,37.0,3.0,HARD,9.0,True,1,4.0,True,,96.509,False,False,17.4,16.9,44.0,936.1,2.7,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,38.0,3.0,HARD,10.0,True,1,4.0,True,,96.125,False,False,17.3,16.9,43.0,936.1,3.4,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,39.0,3.0,HARD,11.0,True,1,4.0,True,,96.196,False,False,17.3,16.8,43.0,936.0,4.3,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,40.0,3.0,HARD,12.0,True,1,4.0,True,,96.043,False,False,17.3,16.8,43.0,936.0,3.4,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,41.0,3.0,HARD,13.0,True,1,3.0,True,,96.507,False,False,17.2,16.8,43.0,935.9,3.2,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,42.0,3.0,HARD,14.0,True,1,3.0,True,,96.223,False,False,17.2,16.8,43.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,43.0,3.0,HARD,15.0,True,1,3.0,True,,96.302,False,False,17.2,16.8,43.0,936.1,4.7,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,44.0,3.0,HARD,16.0,True,1,3.0,True,,95.875,False,False,17.1,16.8,43.0,936.1,3.2,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,45.0,3.0,HARD,17.0,True,1,3.0,True,,96.34,False,False,17.1,16.8,43.0,936.0,3.0,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,46.0,3.0,HARD,18.0,True,1,3.0,False,,96.139,False,False,17.1,16.7,43.0,936.2,4.4,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,47.0,3.0,HARD,19.0,True,1,3.0,True,,95.88,False,False,17.0,16.7,43.0,936.2,5.0,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,48.0,3.0,HARD,20.0,True,1,3.0,True,,96.015,False,False,17.1,16.7,43.0,936.2,3.4,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,49.0,3.0,HARD,21.0,True,1,3.0,True,,96.467,False,False,17.1,16.7,43.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+SAI,Ferrari,50.0,3.0,HARD,22.0,True,1,3.0,True,,96.759,False,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,1.0,1.0,MEDIUM,1.0,True,1,2.0,False,,103.882,False,False,18.0,18.0,51.0,935.8,2.7,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,2.0,1.0,MEDIUM,2.0,True,1,2.0,True,,99.333,False,False,18.0,18.2,50.0,936.0,1.2,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,3.0,1.0,MEDIUM,3.0,True,1,2.0,True,,98.329,False,False,18.0,18.0,50.0,935.9,1.1,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,4.0,1.0,MEDIUM,4.0,True,1,2.0,True,,98.501,False,False,18.0,17.9,50.0,936.0,2.7,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,5.0,1.0,MEDIUM,5.0,True,1,2.0,True,,99.177,False,False,17.9,17.8,50.0,935.9,2.7,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,6.0,1.0,MEDIUM,6.0,True,1,2.0,True,,98.652,False,False,17.9,17.7,51.0,935.9,2.0,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,7.0,1.0,MEDIUM,7.0,True,1,3.0,True,,100.006,False,False,17.9,17.7,50.0,935.9,2.7,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,8.0,1.0,MEDIUM,8.0,True,1,4.0,True,,101.841,False,False,17.9,17.6,50.0,935.9,2.9,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,9.0,1.0,MEDIUM,9.0,True,1,7.0,False,,107.546,True,False,17.9,17.6,51.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,10.0,2.0,HARD,1.0,True,1,16.0,False,,114.299,False,True,17.9,17.7,50.0,936.0,2.0,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,11.0,2.0,HARD,2.0,True,1,12.0,True,,98.818,False,False,17.8,17.6,51.0,936.0,1.8,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,12.0,2.0,HARD,3.0,True,1,10.0,True,,99.962,False,False,17.9,17.7,51.0,936.0,1.7,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,13.0,2.0,HARD,4.0,True,1,7.0,True,,99.948,False,False,17.9,17.5,50.0,935.8,2.1,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,14.0,2.0,HARD,5.0,True,1,6.0,True,,98.893,False,False,17.8,17.5,50.0,936.1,2.5,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,15.0,2.0,HARD,6.0,True,1,5.0,True,,98.237,False,False,17.7,17.5,50.0,936.0,2.5,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,16.0,2.0,HARD,7.0,True,1,5.0,True,,98.316,False,False,17.7,17.4,50.0,936.0,3.9,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,17.0,2.0,HARD,8.0,True,1,4.0,True,,99.487,False,False,17.7,17.4,50.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,18.0,2.0,HARD,9.0,True,1,4.0,True,,98.251,False,False,17.6,17.3,50.0,936.2,3.0,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,19.0,2.0,HARD,10.0,True,1,4.0,True,,97.978,False,False,17.6,17.3,50.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,20.0,2.0,HARD,11.0,True,1,4.0,True,,97.295,False,False,17.6,17.4,49.0,935.9,2.4,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,21.0,2.0,HARD,12.0,True,1,4.0,True,,97.448,False,False,17.6,17.4,49.0,935.9,3.3,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,22.0,2.0,HARD,13.0,True,1,4.0,True,,97.13,False,False,17.6,17.2,49.0,936.0,2.4,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,23.0,2.0,HARD,14.0,True,1,4.0,True,,97.177,False,False,17.6,17.3,48.0,935.8,3.7,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,24.0,2.0,HARD,15.0,True,1,4.0,True,,97.256,False,False,17.6,17.2,49.0,935.9,3.4,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,25.0,2.0,HARD,16.0,True,1,4.0,True,,97.291,False,False,17.6,17.2,48.0,936.0,3.3,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,26.0,2.0,HARD,17.0,True,1,4.0,True,,97.933,False,False,17.6,17.2,48.0,936.1,4.7,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,27.0,2.0,HARD,18.0,True,1,2.0,True,,98.698,False,False,17.6,17.2,48.0,936.0,2.5,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,28.0,2.0,HARD,19.0,True,1,2.0,True,,98.07,False,False,17.5,17.1,47.0,936.0,4.9,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,29.0,2.0,HARD,20.0,True,1,2.0,True,,97.95,False,False,17.6,17.0,47.0,936.2,2.9,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,30.0,2.0,HARD,21.0,True,1,2.0,True,,98.458,False,False,17.5,17.1,47.0,936.0,4.2,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,31.0,2.0,HARD,22.0,True,1,2.0,False,,102.968,True,False,17.5,17.1,46.0,936.0,3.4,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,32.0,3.0,HARD,1.0,True,1,5.0,False,,115.014,False,True,17.5,17.0,46.0,936.1,2.8,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,33.0,3.0,HARD,2.0,True,1,5.0,True,,98.017,False,False,17.4,17.0,45.0,936.1,3.2,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,34.0,3.0,HARD,3.0,True,1,5.0,True,,97.081,False,False,17.3,17.0,45.0,936.1,1.7,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,35.0,3.0,HARD,4.0,True,1,5.0,True,,96.481,False,False,17.3,17.0,44.0,936.1,3.5,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,36.0,3.0,HARD,5.0,True,1,5.0,True,,96.285,False,False,17.3,16.9,44.0,936.0,4.4,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,37.0,3.0,HARD,6.0,True,1,5.0,True,,96.177,False,False,17.4,16.9,44.0,936.1,2.7,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,38.0,3.0,HARD,7.0,True,1,5.0,True,,96.079,False,False,17.3,16.9,43.0,936.1,3.4,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,39.0,3.0,HARD,8.0,True,1,5.0,True,,96.102,False,False,17.3,16.8,43.0,936.0,4.3,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,40.0,3.0,HARD,9.0,True,1,5.0,True,,95.674,False,False,17.3,16.8,43.0,936.0,3.4,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,41.0,3.0,HARD,10.0,True,1,5.0,True,,96.469,False,False,17.2,16.8,43.0,935.9,3.2,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,42.0,3.0,HARD,11.0,True,1,5.0,True,,96.873,False,False,17.2,16.8,43.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,43.0,3.0,HARD,12.0,True,1,5.0,True,,96.055,False,False,17.2,16.8,43.0,936.1,4.7,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,44.0,3.0,HARD,13.0,True,1,5.0,True,,96.543,False,False,17.1,16.8,43.0,936.1,3.2,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,45.0,3.0,HARD,14.0,True,1,5.0,False,,96.031,False,False,17.1,16.8,43.0,936.0,3.0,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,46.0,3.0,HARD,15.0,True,1,4.0,False,,96.333,False,False,17.1,16.7,43.0,936.2,4.4,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,47.0,3.0,HARD,16.0,True,1,4.0,True,,96.054,False,False,17.0,16.7,43.0,936.2,5.0,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,48.0,3.0,HARD,17.0,True,1,4.0,True,,96.065,False,False,17.1,16.7,43.0,936.2,3.4,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,49.0,3.0,HARD,18.0,True,1,4.0,True,,96.571,False,False,17.1,16.7,43.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+LEC,Ferrari,50.0,3.0,HARD,19.0,True,1,4.0,True,,97.218,False,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,1.0,1.0,MEDIUM,1.0,True,1,5.0,False,,105.917,False,False,18.0,18.0,51.0,935.8,2.7,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,2.0,1.0,MEDIUM,2.0,True,1,5.0,True,,99.861,False,False,18.0,18.2,50.0,936.0,1.2,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,3.0,1.0,MEDIUM,3.0,True,1,5.0,True,,99.345,False,False,18.0,18.0,50.0,935.9,1.1,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,4.0,1.0,MEDIUM,4.0,True,1,4.0,True,,98.713,False,False,18.0,17.9,50.0,936.0,2.7,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,5.0,1.0,MEDIUM,5.0,True,1,4.0,True,,98.472,False,False,17.9,17.8,50.0,935.9,2.7,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,6.0,1.0,MEDIUM,6.0,True,1,4.0,True,,98.661,False,False,17.9,17.7,51.0,935.9,2.0,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,7.0,1.0,MEDIUM,7.0,True,1,4.0,True,,98.906,False,False,17.9,17.7,50.0,935.9,2.7,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,8.0,1.0,MEDIUM,8.0,True,1,3.0,True,,99.047,False,False,17.9,17.6,50.0,935.9,2.9,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,9.0,1.0,MEDIUM,9.0,True,1,3.0,True,,99.79,False,False,17.9,17.6,51.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,10.0,1.0,MEDIUM,10.0,True,1,2.0,True,,100.064,False,False,17.9,17.7,50.0,936.0,2.0,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,11.0,1.0,MEDIUM,11.0,True,1,2.0,False,,104.351,True,False,17.9,17.6,51.0,935.9,3.1,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,12.0,2.0,HARD,1.0,True,1,5.0,False,,115.018,False,True,17.9,17.7,51.0,936.0,1.7,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,13.0,2.0,HARD,2.0,True,1,5.0,True,,98.307,False,False,17.9,17.5,50.0,935.8,2.1,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,14.0,2.0,HARD,3.0,True,1,3.0,True,,98.376,False,False,17.8,17.5,50.0,936.1,2.5,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,15.0,2.0,HARD,4.0,True,1,2.0,True,,98.648,False,False,17.7,17.5,50.0,936.0,2.5,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,16.0,2.0,HARD,5.0,True,1,2.0,True,,98.563,False,False,17.7,17.4,50.0,936.0,3.9,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,17.0,2.0,HARD,6.0,True,1,2.0,True,,98.055,False,False,17.7,17.4,50.0,936.2,3.7,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,18.0,2.0,HARD,7.0,True,1,2.0,True,,97.956,False,False,17.6,17.3,50.0,936.2,3.0,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,19.0,2.0,HARD,8.0,True,1,2.0,True,,97.678,False,False,17.6,17.3,50.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,20.0,2.0,HARD,9.0,True,1,2.0,True,,97.846,False,False,17.6,17.4,49.0,935.9,2.4,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,21.0,2.0,HARD,10.0,True,1,2.0,True,,97.59,False,False,17.6,17.4,49.0,935.9,3.3,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,22.0,2.0,HARD,11.0,True,1,2.0,True,,97.679,False,False,17.6,17.2,49.0,936.0,2.4,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,23.0,2.0,HARD,12.0,True,1,2.0,True,,97.524,False,False,17.6,17.3,48.0,935.8,3.7,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,24.0,2.0,HARD,13.0,True,1,2.0,True,,97.695,False,False,17.6,17.2,49.0,935.9,3.4,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,25.0,2.0,HARD,14.0,True,1,2.0,True,,98.038,False,False,17.5,17.1,49.0,936.0,3.5,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,26.0,2.0,HARD,15.0,True,1,2.0,True,,98.362,False,False,17.6,17.2,48.0,936.1,4.7,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,27.0,2.0,HARD,16.0,True,1,3.0,False,,103.108,True,False,17.6,17.2,48.0,936.0,2.5,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,28.0,3.0,HARD,1.0,True,1,5.0,False,,114.746,False,True,17.5,17.1,47.0,936.0,4.9,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,29.0,3.0,HARD,2.0,True,1,4.0,True,,97.386,False,False,17.6,17.0,47.0,936.2,2.9,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,30.0,3.0,HARD,3.0,True,1,3.0,True,,97.549,False,False,17.5,17.1,47.0,936.0,4.2,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,31.0,3.0,HARD,4.0,True,1,4.0,True,,97.996,False,False,17.5,17.1,46.0,936.0,4.5,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,32.0,3.0,HARD,5.0,True,1,3.0,True,,97.714,False,False,17.5,17.0,46.0,936.1,2.8,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,33.0,3.0,HARD,6.0,True,1,3.0,True,,97.579,False,False,17.4,17.0,45.0,936.1,3.2,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,34.0,3.0,HARD,7.0,True,1,3.0,True,,97.484,False,False,17.3,17.0,45.0,936.1,1.7,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,35.0,3.0,HARD,8.0,True,1,3.0,True,,97.243,False,False,17.3,17.0,44.0,936.1,3.5,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,36.0,3.0,HARD,9.0,True,1,3.0,True,,97.001,False,False,17.3,16.9,44.0,936.0,4.4,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,37.0,3.0,HARD,10.0,True,1,3.0,True,,96.72,False,False,17.4,16.9,44.0,936.1,2.7,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,38.0,3.0,HARD,11.0,True,1,3.0,True,,96.979,False,False,17.3,16.9,43.0,936.1,3.4,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,39.0,3.0,HARD,12.0,True,1,3.0,True,,96.344,False,False,17.3,16.8,43.0,936.0,4.3,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,40.0,3.0,HARD,13.0,True,1,3.0,True,,96.495,False,False,17.3,16.8,43.0,936.0,3.4,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,41.0,3.0,HARD,14.0,True,1,4.0,True,,97.522,False,False,17.2,16.8,43.0,935.9,3.2,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,42.0,3.0,HARD,15.0,True,1,4.0,True,,96.489,False,False,17.2,16.8,43.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,43.0,3.0,HARD,16.0,True,1,4.0,True,,96.248,False,False,17.2,16.8,43.0,936.1,4.7,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,44.0,3.0,HARD,17.0,True,1,4.0,True,,96.279,False,False,17.1,16.8,43.0,936.1,3.2,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,45.0,3.0,HARD,18.0,True,1,4.0,True,,96.394,False,False,17.1,16.8,43.0,936.0,3.0,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,46.0,3.0,HARD,19.0,True,1,5.0,False,,96.929,False,False,17.1,16.7,43.0,936.2,4.4,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,47.0,3.0,HARD,20.0,True,1,5.0,True,,96.736,False,False,17.0,16.7,43.0,936.2,5.0,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,48.0,3.0,HARD,21.0,True,1,5.0,True,,96.922,False,False,17.1,16.7,43.0,936.2,3.4,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,49.0,3.0,HARD,22.0,True,1,5.0,True,,97.016,False,False,17.1,16.7,43.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+VER,Red Bull Racing,50.0,3.0,HARD,23.0,True,1,5.0,True,,97.21,False,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,1.0,1.0,MEDIUM,1.0,True,1,6.0,False,,106.792,False,False,18.0,18.0,51.0,935.8,2.7,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,2.0,1.0,MEDIUM,2.0,True,1,6.0,True,,99.907,False,False,18.0,18.2,50.0,936.0,1.2,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,3.0,1.0,MEDIUM,3.0,True,1,6.0,True,,99.197,False,False,18.0,18.0,50.0,935.9,1.1,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,4.0,1.0,MEDIUM,4.0,True,1,6.0,True,,99.094,False,False,18.0,17.9,50.0,936.0,2.7,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,5.0,1.0,MEDIUM,5.0,True,1,6.0,True,,99.49,False,False,17.9,17.8,50.0,935.9,2.7,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,6.0,1.0,MEDIUM,6.0,True,1,6.0,True,,98.848,False,False,17.9,17.7,51.0,935.9,2.0,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,7.0,1.0,MEDIUM,7.0,True,1,6.0,True,,99.716,False,False,17.9,17.7,50.0,935.9,2.7,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,8.0,1.0,MEDIUM,8.0,True,1,5.0,True,,100.573,False,False,17.9,17.6,50.0,935.9,2.9,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,9.0,1.0,MEDIUM,9.0,True,1,10.0,False,,105.24,True,False,17.9,17.6,51.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,10.0,2.0,HARD,1.0,True,1,17.0,False,,114.247,False,True,17.9,17.7,50.0,936.0,2.0,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,11.0,2.0,HARD,2.0,True,1,14.0,True,,97.795,False,False,17.8,17.6,51.0,936.0,1.8,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,12.0,2.0,HARD,3.0,True,1,11.0,True,,99.909,False,False,17.9,17.7,51.0,936.0,1.7,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,13.0,2.0,HARD,4.0,True,1,9.0,True,,100.365,False,False,17.9,17.5,50.0,935.8,2.1,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,14.0,2.0,HARD,5.0,True,1,7.0,True,,99.798,False,False,17.8,17.5,50.0,936.1,2.5,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,15.0,2.0,HARD,6.0,True,1,6.0,True,,98.236,False,False,17.7,17.5,50.0,936.0,2.5,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,16.0,2.0,HARD,7.0,True,1,7.0,True,,98.165,False,False,17.7,17.4,50.0,936.0,3.9,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,17.0,2.0,HARD,8.0,True,1,6.0,True,,99.928,False,False,17.7,17.4,50.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,18.0,2.0,HARD,9.0,True,1,6.0,True,,98.152,False,False,17.6,17.3,50.0,936.2,3.0,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,19.0,2.0,HARD,10.0,True,1,6.0,True,,98.232,False,False,17.6,17.3,50.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,20.0,2.0,HARD,11.0,True,1,6.0,True,,98.166,False,False,17.6,17.4,49.0,935.9,2.4,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,21.0,2.0,HARD,12.0,True,1,6.0,True,,98.14,False,False,17.6,17.4,49.0,935.9,3.3,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,22.0,2.0,HARD,13.0,True,1,6.0,True,,98.444,False,False,17.6,17.2,49.0,936.0,2.4,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,23.0,2.0,HARD,14.0,True,1,6.0,True,,98.283,False,False,17.6,17.3,48.0,935.8,3.7,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,24.0,2.0,HARD,15.0,True,1,6.0,True,,98.434,False,False,17.6,17.2,49.0,935.9,3.4,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,25.0,2.0,HARD,16.0,True,1,6.0,True,,98.529,False,False,17.6,17.2,48.0,936.0,3.3,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,26.0,2.0,HARD,17.0,True,1,6.0,True,,98.819,False,False,17.6,17.2,48.0,936.1,4.7,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,27.0,2.0,HARD,18.0,True,1,6.0,True,,98.795,False,False,17.6,17.2,48.0,936.0,2.5,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,28.0,2.0,HARD,19.0,True,1,4.0,True,,98.892,False,False,17.5,17.1,46.0,936.1,3.0,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,29.0,2.0,HARD,20.0,True,1,3.0,True,,99.05,False,False,17.6,17.0,47.0,936.2,2.9,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,30.0,2.0,HARD,21.0,True,1,4.0,False,,104.646,True,False,17.5,17.1,47.0,936.0,4.2,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,31.0,3.0,HARD,1.0,True,1,7.0,False,,113.261,False,True,17.5,17.1,46.0,936.0,4.5,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,32.0,3.0,HARD,2.0,True,1,7.0,True,,97.649,False,False,17.5,17.0,46.0,936.3,3.2,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,33.0,3.0,HARD,3.0,True,1,6.0,True,,97.886,False,False,17.4,17.0,45.0,936.1,3.2,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,34.0,3.0,HARD,4.0,True,1,6.0,True,,97.587,False,False,17.3,17.0,45.0,936.1,1.7,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,35.0,3.0,HARD,5.0,True,1,6.0,True,,97.355,False,False,17.3,17.0,44.0,936.1,3.5,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,36.0,3.0,HARD,6.0,True,1,6.0,True,,96.845,False,False,17.3,16.9,44.0,936.0,4.4,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,37.0,3.0,HARD,7.0,True,1,6.0,True,,96.473,False,False,17.4,17.0,44.0,936.2,5.2,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,38.0,3.0,HARD,8.0,True,1,6.0,True,,96.447,False,False,17.3,16.9,43.0,936.1,3.4,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,39.0,3.0,HARD,9.0,True,1,6.0,True,,96.237,False,False,17.3,16.8,43.0,936.0,4.3,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,40.0,3.0,HARD,10.0,True,1,6.0,True,,95.843,False,False,17.3,16.8,43.0,936.0,3.4,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,41.0,3.0,HARD,11.0,True,1,6.0,True,,95.983,False,False,17.2,16.8,43.0,935.9,3.2,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,42.0,3.0,HARD,12.0,True,1,6.0,True,,95.601,False,False,17.3,16.8,43.0,936.0,2.9,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,43.0,3.0,HARD,13.0,True,1,6.0,True,,95.876,False,False,17.2,16.8,43.0,936.1,4.7,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,44.0,3.0,HARD,14.0,True,1,6.0,True,,95.527,False,False,17.1,16.8,43.0,936.1,3.2,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,45.0,3.0,HARD,15.0,True,1,6.0,True,,96.363,False,False,17.1,16.8,43.0,936.0,3.0,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,46.0,3.0,HARD,16.0,True,1,6.0,True,,96.006,False,False,17.1,16.7,43.0,936.2,4.4,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,47.0,3.0,HARD,17.0,True,1,6.0,True,,96.445,False,False,17.1,16.7,43.0,936.2,3.8,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,48.0,3.0,HARD,18.0,True,1,6.0,False,,100.9,True,False,17.1,16.7,43.0,936.2,3.4,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,49.0,4.0,SOFT,5.0,False,1,6.0,False,,112.312,False,True,17.1,16.7,43.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+NOR,McLaren,50.0,4.0,SOFT,6.0,False,1,6.0,False,,94.876,False,False,17.0,16.7,43.0,936.2,3.5,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,1.0,1.0,MEDIUM,1.0,True,1,8.0,False,,108.433,False,False,18.0,18.0,51.0,935.8,2.7,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,2.0,1.0,MEDIUM,2.0,True,1,9.0,True,,100.495,False,False,18.0,18.2,50.0,936.0,1.2,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,3.0,1.0,MEDIUM,3.0,True,1,9.0,True,,99.144,False,False,18.0,18.0,50.0,935.9,1.1,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,4.0,1.0,MEDIUM,4.0,True,1,9.0,True,,99.226,False,False,18.0,17.9,50.0,936.0,2.7,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,5.0,1.0,MEDIUM,5.0,True,1,8.0,True,,99.01,False,False,17.9,17.8,50.0,935.9,2.7,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,6.0,1.0,MEDIUM,6.0,True,1,8.0,True,,99.097,False,False,17.9,17.7,51.0,935.9,2.0,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,7.0,1.0,MEDIUM,7.0,True,1,8.0,True,,100.118,False,False,17.9,17.7,50.0,935.9,2.7,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,8.0,1.0,MEDIUM,8.0,True,1,9.0,True,,100.351,False,False,17.9,17.6,50.0,935.9,2.9,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,9.0,1.0,MEDIUM,9.0,True,1,8.0,True,,101.986,False,False,17.9,17.6,51.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,10.0,1.0,MEDIUM,10.0,True,1,11.0,False,,105.43,True,False,17.9,17.7,50.0,936.0,2.0,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,11.0,2.0,HARD,1.0,True,1,18.0,False,,121.018,False,True,17.9,17.6,51.0,935.9,3.1,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,12.0,2.0,HARD,2.0,True,1,16.0,True,,98.137,False,False,17.9,17.7,51.0,936.0,1.7,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,13.0,2.0,HARD,3.0,True,1,15.0,True,,97.942,False,False,17.9,17.5,50.0,935.8,2.1,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,14.0,2.0,HARD,4.0,True,1,15.0,True,,98.85,False,False,17.8,17.5,50.0,936.1,2.5,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,15.0,2.0,HARD,5.0,True,1,12.0,True,,98.556,False,False,17.7,17.5,50.0,936.0,2.5,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,16.0,2.0,HARD,6.0,True,1,10.0,True,,99.691,False,False,17.7,17.4,50.0,936.0,3.9,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,17.0,2.0,HARD,7.0,True,1,9.0,True,,99.28,False,False,17.7,17.4,50.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,18.0,2.0,HARD,8.0,True,1,8.0,True,,98.127,False,False,17.6,17.3,50.0,936.2,3.0,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,19.0,2.0,HARD,9.0,True,1,8.0,True,,98.439,False,False,17.6,17.3,50.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,20.0,2.0,HARD,10.0,True,1,8.0,True,,98.301,False,False,17.7,17.5,49.0,936.0,2.1,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,21.0,2.0,HARD,11.0,True,1,8.0,True,,98.458,False,False,17.6,17.4,49.0,935.9,3.3,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,22.0,2.0,HARD,12.0,True,1,8.0,True,,99.05,False,False,17.6,17.2,49.0,936.0,2.4,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,23.0,2.0,HARD,13.0,True,1,8.0,True,,98.849,False,False,17.6,17.3,48.0,936.1,3.1,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,24.0,2.0,HARD,14.0,True,1,8.0,True,,99.168,False,False,17.6,17.2,49.0,935.9,3.4,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,25.0,2.0,HARD,15.0,True,1,9.0,False,,103.929,True,False,17.6,17.2,48.0,936.0,3.3,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,26.0,3.0,HARD,1.0,True,1,14.0,False,,114.146,False,True,17.6,17.1,48.0,936.0,3.3,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,27.0,3.0,HARD,2.0,True,1,14.0,True,,97.906,False,False,17.5,17.1,47.0,936.0,4.9,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,28.0,3.0,HARD,3.0,True,1,13.0,True,,98.108,False,False,17.5,17.1,46.0,936.1,3.0,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,29.0,3.0,HARD,4.0,True,1,13.0,True,,97.582,False,False,17.5,17.0,47.0,936.1,4.1,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,30.0,3.0,HARD,5.0,True,1,11.0,True,,98.11,False,False,17.5,17.1,47.0,936.0,4.2,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,31.0,3.0,HARD,6.0,True,1,10.0,True,,98.356,False,False,17.5,17.1,46.0,936.0,4.5,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,32.0,3.0,HARD,7.0,True,1,9.0,True,,98.495,False,False,17.5,17.0,46.0,936.3,3.2,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,33.0,3.0,HARD,8.0,True,1,8.0,True,,98.689,False,False,17.4,17.0,45.0,936.1,3.2,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,34.0,3.0,HARD,9.0,True,1,7.0,True,,97.841,False,False,17.3,17.0,45.0,936.1,1.7,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,35.0,3.0,HARD,10.0,True,1,7.0,True,,97.431,False,False,17.4,17.0,44.0,936.1,3.0,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,36.0,3.0,HARD,11.0,True,1,7.0,True,,97.201,False,False,17.3,16.9,44.0,936.0,4.4,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,37.0,3.0,HARD,12.0,True,1,7.0,True,,96.74,False,False,17.4,17.0,44.0,936.2,5.2,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,38.0,3.0,HARD,13.0,True,1,7.0,True,,97.607,False,False,17.3,16.9,43.0,936.1,3.4,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,39.0,3.0,HARD,14.0,True,1,7.0,True,,97.144,False,False,17.3,16.8,43.0,936.0,4.3,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,40.0,3.0,HARD,15.0,True,1,7.0,True,,97.586,False,False,17.3,16.9,43.0,936.0,3.4,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,41.0,3.0,HARD,16.0,True,1,7.0,False,,97.188,False,False,17.2,16.8,43.0,935.9,3.2,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,42.0,3.0,HARD,17.0,True,1,7.0,True,,97.295,False,False,17.3,16.8,43.0,936.0,2.9,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,43.0,3.0,HARD,18.0,True,1,7.0,True,,97.097,False,False,17.2,16.8,43.0,936.1,3.8,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,44.0,3.0,HARD,19.0,True,1,7.0,True,,96.598,False,False,17.1,16.8,43.0,936.1,3.2,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,45.0,3.0,HARD,20.0,True,1,7.0,True,,97.089,False,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,46.0,3.0,HARD,21.0,True,1,7.0,True,,97.047,False,False,17.1,16.7,43.0,936.2,4.4,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,47.0,3.0,HARD,22.0,True,1,7.0,True,,97.122,False,False,17.1,16.7,43.0,936.2,3.8,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,48.0,3.0,HARD,23.0,True,1,7.0,True,,97.847,False,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,49.0,3.0,HARD,24.0,True,1,7.0,True,,97.752,False,False,17.1,16.7,43.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+PIA,McLaren,50.0,3.0,HARD,25.0,True,1,7.0,True,,98.272,False,False,17.0,16.7,43.0,936.2,3.5,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,1.0,1.0,MEDIUM,1.0,True,1,9.0,False,,108.675,False,False,18.0,18.0,51.0,935.8,2.7,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,2.0,1.0,MEDIUM,2.0,True,1,8.0,True,,99.76,False,False,18.0,18.2,50.0,936.0,1.2,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,3.0,1.0,MEDIUM,3.0,True,1,8.0,True,,99.073,False,False,18.0,18.0,50.0,935.9,1.1,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,4.0,1.0,MEDIUM,4.0,True,1,8.0,True,,98.998,False,False,18.0,17.9,50.0,936.0,2.7,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,5.0,1.0,MEDIUM,5.0,True,1,9.0,True,,100.092,False,False,17.9,17.8,50.0,935.9,2.7,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,6.0,1.0,MEDIUM,6.0,True,1,10.0,True,,100.615,False,False,17.9,17.7,51.0,935.9,2.0,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,7.0,1.0,MEDIUM,7.0,True,1,10.0,True,,99.687,False,False,17.9,17.7,50.0,935.9,2.7,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,8.0,1.0,MEDIUM,8.0,True,1,10.0,True,,100.577,False,False,17.9,17.6,50.0,935.9,2.9,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,9.0,1.0,MEDIUM,9.0,True,1,9.0,True,,100.925,False,False,17.9,17.6,51.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,10.0,1.0,MEDIUM,10.0,True,1,5.0,True,,100.934,False,False,17.9,17.7,50.0,936.0,2.0,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,11.0,1.0,MEDIUM,11.0,True,1,4.0,True,,100.865,False,False,17.9,17.6,51.0,935.9,3.1,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,12.0,1.0,MEDIUM,12.0,True,1,3.0,True,,100.972,False,False,17.9,17.7,51.0,936.0,1.7,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,13.0,1.0,MEDIUM,13.0,True,1,4.0,True,,101.171,False,False,17.9,17.5,50.0,935.8,2.1,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,14.0,1.0,MEDIUM,14.0,True,1,5.0,False,,106.441,True,False,17.8,17.5,50.0,936.0,3.0,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,15.0,2.0,HARD,1.0,True,1,15.0,False,,115.523,False,True,17.7,17.5,50.0,936.0,2.5,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,16.0,2.0,HARD,2.0,True,1,15.0,True,,98.986,False,False,17.7,17.4,50.0,936.0,3.9,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,17.0,2.0,HARD,3.0,True,1,12.0,True,,98.54,False,False,17.7,17.4,50.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,18.0,2.0,HARD,4.0,True,1,11.0,True,,98.481,False,False,17.6,17.3,50.0,936.2,3.0,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,19.0,2.0,HARD,5.0,True,1,10.0,True,,98.372,False,False,17.6,17.3,50.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,20.0,2.0,HARD,6.0,True,1,10.0,True,,97.634,False,False,17.7,17.5,49.0,936.0,2.1,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,21.0,2.0,HARD,7.0,True,1,10.0,True,,97.98,False,False,17.6,17.4,49.0,935.9,3.3,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,22.0,2.0,HARD,8.0,True,1,9.0,True,,97.948,False,False,17.6,17.2,49.0,936.0,2.4,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,23.0,2.0,HARD,9.0,True,1,9.0,True,,98.264,False,False,17.6,17.3,48.0,936.1,3.1,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,24.0,2.0,HARD,10.0,True,1,9.0,True,,98.166,False,False,17.6,17.2,49.0,935.9,3.4,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,25.0,2.0,HARD,11.0,True,1,8.0,True,,98.705,False,False,17.6,17.2,48.0,936.0,3.3,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,26.0,2.0,HARD,12.0,True,1,8.0,True,,98.539,False,False,17.6,17.1,48.0,936.0,3.3,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,27.0,2.0,HARD,13.0,True,1,8.0,True,,98.706,False,False,17.6,17.2,48.0,936.0,2.5,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,28.0,2.0,HARD,14.0,True,1,8.0,True,,98.986,False,False,17.5,17.1,46.0,936.1,3.0,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,29.0,2.0,HARD,15.0,True,1,7.0,True,,99.469,False,False,17.6,17.0,47.0,936.2,2.9,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,30.0,2.0,HARD,16.0,True,1,7.0,True,,98.817,False,False,17.5,17.1,47.0,936.0,4.2,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,31.0,2.0,HARD,17.0,True,1,6.0,True,,98.6,False,False,17.5,17.1,46.0,936.0,4.5,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,32.0,2.0,HARD,18.0,True,1,6.0,True,,98.741,False,False,17.5,17.0,46.0,936.1,2.8,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,33.0,2.0,HARD,19.0,True,1,7.0,False,,103.457,True,False,17.4,17.0,45.0,936.1,3.2,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,34.0,3.0,HARD,1.0,True,1,11.0,False,,115.136,False,True,17.3,17.0,45.0,936.1,1.7,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,35.0,3.0,HARD,2.0,True,1,11.0,True,,98.045,False,False,17.4,17.0,44.0,936.1,3.0,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,36.0,3.0,HARD,3.0,True,1,9.0,True,,97.73,False,False,17.3,16.9,44.0,936.0,4.4,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,37.0,3.0,HARD,4.0,True,1,9.0,True,,97.526,False,False,17.4,17.0,44.0,936.2,5.2,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,38.0,3.0,HARD,5.0,True,1,9.0,True,,97.528,False,False,17.3,16.9,43.0,936.0,4.0,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,39.0,3.0,HARD,6.0,True,1,9.0,True,,97.228,False,False,17.3,16.8,43.0,936.0,4.3,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,40.0,3.0,HARD,7.0,True,1,9.0,True,,97.687,False,False,17.3,16.9,43.0,936.0,3.4,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,41.0,3.0,HARD,8.0,True,1,9.0,True,,98.226,False,False,17.2,16.8,43.0,935.9,3.2,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,42.0,3.0,HARD,9.0,True,1,9.0,True,,97.999,False,False,17.3,16.8,43.0,936.0,2.9,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,43.0,3.0,HARD,10.0,True,1,9.0,True,,97.556,False,False,17.2,16.8,43.0,936.1,3.8,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,44.0,3.0,HARD,11.0,True,1,8.0,True,,96.893,False,False,17.1,16.8,43.0,936.1,3.2,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,45.0,3.0,HARD,12.0,True,1,8.0,True,,96.68,False,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,46.0,3.0,HARD,13.0,True,1,8.0,True,,96.986,False,False,17.0,16.7,43.0,936.2,5.0,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,47.0,3.0,HARD,14.0,True,1,8.0,True,,96.994,False,False,17.1,16.7,43.0,936.2,3.8,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,48.0,3.0,HARD,15.0,True,1,8.0,True,,96.585,False,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,49.0,3.0,HARD,16.0,True,1,8.0,True,,96.704,False,False,17.1,16.7,43.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+HUL,Haas F1 Team,50.0,3.0,HARD,17.0,True,1,8.0,True,,97.575,False,False,17.0,16.7,43.0,936.2,3.5,False,2024,22,Las Vegas Grand Prix
+TSU,RB,1.0,1.0,MEDIUM,1.0,True,1,7.0,False,,107.34,False,False,18.0,18.0,51.0,935.8,2.7,False,2024,22,Las Vegas Grand Prix
+TSU,RB,2.0,1.0,MEDIUM,2.0,True,1,7.0,True,,100.026,False,False,18.0,18.2,50.0,936.0,1.2,False,2024,22,Las Vegas Grand Prix
+TSU,RB,3.0,1.0,MEDIUM,3.0,True,1,7.0,True,,99.407,False,False,18.0,18.0,50.0,935.9,1.1,False,2024,22,Las Vegas Grand Prix
+TSU,RB,4.0,1.0,MEDIUM,4.0,True,1,7.0,True,,99.071,False,False,18.0,17.9,50.0,936.0,2.7,False,2024,22,Las Vegas Grand Prix
+TSU,RB,5.0,1.0,MEDIUM,5.0,True,1,7.0,True,,99.366,False,False,17.9,17.8,50.0,935.9,2.7,False,2024,22,Las Vegas Grand Prix
+TSU,RB,6.0,1.0,MEDIUM,6.0,True,1,7.0,True,,99.428,False,False,17.9,17.7,51.0,935.9,2.0,False,2024,22,Las Vegas Grand Prix
+TSU,RB,7.0,1.0,MEDIUM,7.0,True,1,7.0,True,,99.507,False,False,17.9,17.7,50.0,935.9,2.7,False,2024,22,Las Vegas Grand Prix
+TSU,RB,8.0,1.0,MEDIUM,8.0,True,1,7.0,True,,99.973,False,False,17.9,17.6,50.0,935.9,2.9,False,2024,22,Las Vegas Grand Prix
+TSU,RB,9.0,1.0,MEDIUM,9.0,True,1,6.0,True,,102.418,False,False,17.9,17.6,51.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+TSU,RB,10.0,1.0,MEDIUM,10.0,True,1,10.0,False,,105.973,True,False,17.9,17.7,50.0,936.0,2.0,False,2024,22,Las Vegas Grand Prix
+TSU,RB,11.0,2.0,HARD,2.0,False,1,15.0,False,,115.855,False,True,17.9,17.6,51.0,935.9,3.1,False,2024,22,Las Vegas Grand Prix
+TSU,RB,12.0,2.0,HARD,3.0,False,1,12.0,True,,98.177,False,False,17.9,17.7,51.0,936.0,1.7,False,2024,22,Las Vegas Grand Prix
+TSU,RB,13.0,2.0,HARD,4.0,False,1,12.0,True,,98.304,False,False,17.9,17.5,50.0,935.8,2.1,False,2024,22,Las Vegas Grand Prix
+TSU,RB,14.0,2.0,HARD,5.0,False,1,12.0,True,,100.19,False,False,17.8,17.5,50.0,936.1,2.5,False,2024,22,Las Vegas Grand Prix
+TSU,RB,15.0,2.0,HARD,6.0,False,1,9.0,True,,100.745,False,False,17.7,17.5,50.0,936.0,2.5,False,2024,22,Las Vegas Grand Prix
+TSU,RB,16.0,2.0,HARD,7.0,False,1,8.0,True,,100.708,False,False,17.7,17.4,50.0,936.0,3.9,False,2024,22,Las Vegas Grand Prix
+TSU,RB,17.0,2.0,HARD,8.0,False,1,8.0,True,,98.549,False,False,17.7,17.4,50.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+TSU,RB,18.0,2.0,HARD,9.0,False,1,7.0,True,,98.576,False,False,17.6,17.3,50.0,936.2,3.0,False,2024,22,Las Vegas Grand Prix
+TSU,RB,19.0,2.0,HARD,10.0,False,1,7.0,True,,98.49,False,False,17.6,17.3,50.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+TSU,RB,20.0,2.0,HARD,11.0,False,1,7.0,True,,98.258,False,False,17.7,17.5,49.0,936.0,2.1,False,2024,22,Las Vegas Grand Prix
+TSU,RB,21.0,2.0,HARD,12.0,False,1,7.0,True,,98.387,False,False,17.6,17.4,49.0,935.9,3.3,False,2024,22,Las Vegas Grand Prix
+TSU,RB,22.0,2.0,HARD,13.0,False,1,7.0,True,,98.831,False,False,17.6,17.2,49.0,936.0,2.4,False,2024,22,Las Vegas Grand Prix
+TSU,RB,23.0,2.0,HARD,14.0,False,1,7.0,True,,98.925,False,False,17.6,17.3,48.0,936.1,3.1,False,2024,22,Las Vegas Grand Prix
+TSU,RB,24.0,2.0,HARD,15.0,False,1,7.0,True,,100.038,False,False,17.6,17.2,49.0,935.9,3.4,False,2024,22,Las Vegas Grand Prix
+TSU,RB,25.0,2.0,HARD,16.0,False,1,7.0,True,,98.985,False,False,17.6,17.2,48.0,936.0,3.3,False,2024,22,Las Vegas Grand Prix
+TSU,RB,26.0,2.0,HARD,17.0,False,1,7.0,True,,98.932,False,False,17.6,17.1,48.0,936.0,3.3,False,2024,22,Las Vegas Grand Prix
+TSU,RB,27.0,2.0,HARD,18.0,False,1,7.0,True,,98.827,False,False,17.6,17.2,48.0,936.0,2.5,False,2024,22,Las Vegas Grand Prix
+TSU,RB,28.0,2.0,HARD,19.0,False,1,7.0,True,,99.213,False,False,17.5,17.1,46.0,936.1,3.0,False,2024,22,Las Vegas Grand Prix
+TSU,RB,29.0,2.0,HARD,20.0,False,1,8.0,False,,104.582,True,False,17.6,17.0,47.0,936.2,2.9,False,2024,22,Las Vegas Grand Prix
+TSU,RB,30.0,3.0,HARD,2.0,False,1,13.0,False,,115.356,False,True,17.5,17.1,47.0,936.0,4.2,False,2024,22,Las Vegas Grand Prix
+TSU,RB,31.0,3.0,HARD,3.0,False,1,13.0,True,,98.72,False,False,17.5,17.1,46.0,936.0,4.5,False,2024,22,Las Vegas Grand Prix
+TSU,RB,32.0,3.0,HARD,4.0,False,1,13.0,True,,98.174,False,False,17.5,17.0,46.0,936.3,3.2,False,2024,22,Las Vegas Grand Prix
+TSU,RB,33.0,3.0,HARD,5.0,False,1,12.0,True,,98.044,False,False,17.4,17.0,45.0,936.1,3.2,False,2024,22,Las Vegas Grand Prix
+TSU,RB,34.0,3.0,HARD,6.0,False,1,9.0,True,,98.088,False,False,17.3,17.0,45.0,936.1,1.7,False,2024,22,Las Vegas Grand Prix
+TSU,RB,35.0,3.0,HARD,7.0,False,1,8.0,True,,98.173,False,False,17.4,17.0,44.0,936.1,3.0,False,2024,22,Las Vegas Grand Prix
+TSU,RB,36.0,3.0,HARD,8.0,False,1,8.0,True,,98.514,False,False,17.3,16.9,44.0,936.0,4.4,False,2024,22,Las Vegas Grand Prix
+TSU,RB,37.0,3.0,HARD,9.0,False,1,8.0,True,,97.6,False,False,17.4,17.0,44.0,936.2,5.2,False,2024,22,Las Vegas Grand Prix
+TSU,RB,38.0,3.0,HARD,10.0,False,1,8.0,True,,98.146,False,False,17.3,16.9,43.0,936.0,4.0,False,2024,22,Las Vegas Grand Prix
+TSU,RB,39.0,3.0,HARD,11.0,False,1,8.0,True,,97.802,False,False,17.3,16.8,43.0,936.0,4.3,False,2024,22,Las Vegas Grand Prix
+TSU,RB,40.0,3.0,HARD,12.0,False,1,8.0,True,,97.624,False,False,17.3,16.9,43.0,936.0,3.4,False,2024,22,Las Vegas Grand Prix
+TSU,RB,41.0,3.0,HARD,13.0,False,1,8.0,True,,98.223,False,False,17.2,16.8,43.0,935.9,3.2,False,2024,22,Las Vegas Grand Prix
+TSU,RB,42.0,3.0,HARD,14.0,False,1,8.0,True,,97.721,False,False,17.3,16.8,43.0,936.0,2.9,False,2024,22,Las Vegas Grand Prix
+TSU,RB,43.0,3.0,HARD,15.0,False,1,8.0,True,,97.478,False,False,17.2,16.8,43.0,936.1,3.8,False,2024,22,Las Vegas Grand Prix
+TSU,RB,44.0,3.0,HARD,16.0,False,1,9.0,True,,97.976,False,False,17.1,16.8,43.0,936.1,3.2,False,2024,22,Las Vegas Grand Prix
+TSU,RB,45.0,3.0,HARD,17.0,False,1,9.0,True,,97.381,False,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+TSU,RB,46.0,3.0,HARD,18.0,False,1,9.0,True,,97.323,False,False,17.0,16.7,43.0,936.2,5.0,False,2024,22,Las Vegas Grand Prix
+TSU,RB,47.0,3.0,HARD,19.0,False,1,9.0,True,,97.028,False,False,17.1,16.7,43.0,936.2,3.8,False,2024,22,Las Vegas Grand Prix
+TSU,RB,48.0,3.0,HARD,20.0,False,1,9.0,True,,96.957,False,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+TSU,RB,49.0,3.0,HARD,21.0,False,1,9.0,True,,97.304,False,False,17.1,16.7,43.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+TSU,RB,50.0,3.0,HARD,22.0,False,1,9.0,True,,98.064,False,False,17.0,16.7,43.0,936.2,3.5,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,1.0,1.0,HARD,1.0,True,1,17.0,False,,113.292,False,False,18.0,18.0,51.0,935.8,2.7,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,2.0,1.0,HARD,2.0,True,1,16.0,True,,102.106,False,False,18.0,18.2,50.0,936.0,1.2,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,3.0,1.0,HARD,3.0,True,1,16.0,True,,100.45,False,False,18.0,18.0,50.0,935.9,1.1,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,4.0,1.0,HARD,4.0,True,1,15.0,True,,100.282,False,False,18.0,17.9,50.0,936.0,2.7,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,5.0,1.0,HARD,5.0,True,1,15.0,True,,99.277,False,False,18.0,17.7,51.0,935.9,3.3,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,6.0,1.0,HARD,6.0,True,1,15.0,True,,98.985,False,False,17.9,17.7,51.0,935.9,2.0,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,7.0,1.0,HARD,7.0,True,1,14.0,True,,99.368,False,False,17.9,17.7,50.0,935.9,2.7,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,8.0,1.0,HARD,8.0,True,1,14.0,True,,98.882,False,False,17.9,17.6,50.0,935.9,2.9,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,9.0,1.0,HARD,9.0,True,1,13.0,True,,99.523,False,False,17.9,17.6,51.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,10.0,1.0,HARD,10.0,True,1,8.0,True,,99.229,False,False,17.9,17.7,50.0,936.0,2.0,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,11.0,1.0,HARD,11.0,True,1,5.0,True,,100.706,False,False,17.9,17.6,51.0,935.9,3.1,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,12.0,1.0,HARD,12.0,True,1,4.0,True,,99.663,False,False,17.9,17.7,51.0,936.0,1.7,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,13.0,1.0,HARD,13.0,True,1,3.0,True,,100.107,False,False,17.9,17.5,50.0,935.8,2.1,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,14.0,1.0,HARD,14.0,True,1,2.0,True,,100.897,False,False,17.8,17.5,50.0,936.0,3.0,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,15.0,1.0,HARD,15.0,True,1,3.0,True,,101.565,False,False,17.7,17.5,50.0,936.0,2.5,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,16.0,1.0,HARD,16.0,True,1,4.0,True,,100.939,False,False,17.7,17.4,50.0,936.0,3.9,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,17.0,1.0,HARD,17.0,True,1,7.0,False,,108.327,True,False,17.7,17.4,50.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,18.0,2.0,MEDIUM,1.0,True,1,14.0,False,,116.44,False,True,17.6,17.3,50.0,936.2,3.0,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,19.0,2.0,MEDIUM,2.0,True,1,14.0,True,,98.953,False,False,17.6,17.3,50.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,20.0,2.0,MEDIUM,3.0,True,1,14.0,True,,98.25,False,False,17.7,17.5,49.0,936.0,2.1,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,21.0,2.0,MEDIUM,4.0,True,1,14.0,True,,98.109,False,False,17.6,17.4,49.0,936.1,3.4,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,22.0,2.0,MEDIUM,5.0,True,1,14.0,True,,98.112,False,False,17.6,17.2,49.0,936.0,2.4,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,23.0,2.0,MEDIUM,6.0,True,1,14.0,True,,98.007,False,False,17.6,17.3,48.0,936.1,3.1,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,24.0,2.0,MEDIUM,7.0,True,1,12.0,True,,98.326,False,False,17.6,17.2,49.0,935.9,3.4,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,25.0,2.0,MEDIUM,8.0,True,1,11.0,True,,98.1,False,False,17.6,17.2,48.0,936.0,3.3,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,26.0,2.0,MEDIUM,9.0,True,1,9.0,True,,97.931,False,False,17.6,17.1,48.0,936.0,3.3,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,27.0,2.0,MEDIUM,10.0,True,1,9.0,True,,98.36,False,False,17.6,17.2,48.0,936.0,2.5,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,28.0,2.0,MEDIUM,11.0,True,1,9.0,True,,97.997,False,False,17.5,17.1,46.0,936.1,3.0,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,29.0,2.0,MEDIUM,12.0,True,1,9.0,True,,97.883,False,False,17.5,17.0,47.0,936.1,4.1,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,30.0,2.0,MEDIUM,13.0,True,1,8.0,True,,98.317,False,False,17.5,17.1,47.0,936.0,4.2,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,31.0,2.0,MEDIUM,14.0,True,1,8.0,True,,99.896,False,False,17.5,17.1,46.0,936.0,4.5,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,32.0,2.0,MEDIUM,15.0,True,1,8.0,False,,103.652,True,False,17.5,17.0,46.0,936.3,3.2,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,33.0,3.0,HARD,1.0,True,1,15.0,False,,114.573,False,True,17.4,17.0,45.0,936.1,3.2,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,34.0,3.0,HARD,2.0,True,1,15.0,True,,97.262,False,False,17.3,17.0,45.0,936.1,1.7,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,35.0,3.0,HARD,3.0,True,1,14.0,True,,97.112,False,False,17.4,17.0,44.0,936.1,3.0,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,36.0,3.0,HARD,4.0,True,1,14.0,True,,96.983,False,False,17.3,16.9,44.0,936.0,4.4,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,37.0,3.0,HARD,5.0,True,1,12.0,True,,98.607,False,False,17.4,17.0,44.0,936.2,5.2,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,38.0,3.0,HARD,6.0,True,1,12.0,True,,97.542,False,False,17.3,16.9,43.0,936.0,4.0,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,39.0,3.0,HARD,7.0,True,1,11.0,True,,98.613,False,False,17.3,16.8,43.0,936.0,4.3,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,40.0,3.0,HARD,8.0,True,1,11.0,True,,97.536,False,False,17.3,16.9,43.0,936.0,3.4,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,41.0,3.0,HARD,9.0,True,1,11.0,True,,96.579,False,False,17.2,16.8,43.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,42.0,3.0,HARD,10.0,True,1,11.0,True,,96.326,False,False,17.3,16.8,43.0,936.0,2.9,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,43.0,3.0,HARD,11.0,True,1,11.0,True,,96.491,False,False,17.2,16.8,43.0,936.1,3.8,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,44.0,3.0,HARD,12.0,True,1,11.0,True,,97.037,False,False,17.1,16.8,43.0,936.1,3.2,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,45.0,3.0,HARD,13.0,True,1,10.0,True,,97.396,False,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,46.0,3.0,HARD,14.0,True,1,10.0,True,,96.95,False,False,17.0,16.7,43.0,936.2,5.0,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,47.0,3.0,HARD,15.0,True,1,10.0,True,,96.473,False,False,17.1,16.7,43.0,936.2,3.8,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,48.0,3.0,HARD,16.0,True,1,10.0,True,,96.716,False,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,49.0,3.0,HARD,17.0,True,1,10.0,True,,96.939,False,False,17.1,16.7,43.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+PER,Red Bull Racing,50.0,3.0,HARD,18.0,True,1,10.0,True,,98.017,False,False,17.0,16.7,43.0,936.2,3.5,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,1.0,1.0,SOFT,1.0,True,1,15.0,False,,112.823,False,False,18.0,18.0,51.0,935.8,2.7,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,2.0,1.0,SOFT,2.0,True,1,14.0,True,,100.592,False,False,18.0,18.2,50.0,936.0,1.2,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,3.0,1.0,SOFT,3.0,True,1,14.0,True,,100.165,False,False,18.0,18.0,50.0,935.9,1.1,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,4.0,1.0,SOFT,4.0,True,1,19.0,False,,105.129,True,False,18.0,17.9,50.0,936.0,2.7,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,5.0,2.0,HARD,2.0,False,1,20.0,False,,115.61,False,True,18.0,17.7,51.0,935.9,3.3,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,6.0,2.0,HARD,3.0,False,1,20.0,True,,99.777,False,False,17.9,17.7,51.0,935.9,2.0,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,7.0,2.0,HARD,4.0,False,1,20.0,True,,99.233,False,False,17.9,17.7,50.0,935.9,2.7,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,8.0,2.0,HARD,5.0,False,1,20.0,True,,99.614,False,False,17.9,17.6,50.0,936.0,3.9,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,9.0,2.0,HARD,6.0,False,1,20.0,True,,99.125,False,False,17.9,17.6,51.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,10.0,2.0,HARD,7.0,False,1,18.0,True,,98.935,False,False,17.9,17.7,50.0,936.0,2.0,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,11.0,2.0,HARD,8.0,False,1,17.0,True,,98.578,False,False,17.8,17.6,51.0,936.0,1.8,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,12.0,2.0,HARD,9.0,False,1,14.0,True,,98.615,False,False,17.9,17.7,51.0,936.0,1.7,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,13.0,2.0,HARD,10.0,False,1,14.0,True,,98.437,False,False,17.9,17.5,50.0,935.8,2.1,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,14.0,2.0,HARD,11.0,False,1,14.0,True,,99.368,False,False,17.8,17.5,50.0,936.1,2.5,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,15.0,2.0,HARD,12.0,False,1,13.0,True,,102.232,False,False,17.7,17.5,50.0,936.0,2.5,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,16.0,2.0,HARD,13.0,False,1,12.0,True,,101.595,False,False,17.7,17.4,50.0,936.0,3.9,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,17.0,2.0,HARD,14.0,False,1,10.0,True,,100.366,False,False,17.7,17.4,50.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,18.0,2.0,HARD,15.0,False,1,10.0,True,,99.432,False,False,17.6,17.3,50.0,936.2,3.0,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,19.0,2.0,HARD,16.0,False,1,11.0,True,,99.761,False,False,17.6,17.3,50.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,20.0,2.0,HARD,17.0,False,1,11.0,True,,98.612,False,False,17.7,17.5,49.0,936.0,2.1,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,21.0,2.0,HARD,18.0,False,1,11.0,True,,98.989,False,False,17.6,17.4,49.0,935.9,3.3,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,22.0,2.0,HARD,19.0,False,1,11.0,True,,99.515,False,False,17.6,17.2,49.0,936.0,2.4,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,23.0,2.0,HARD,20.0,False,1,12.0,True,,101.065,False,False,17.6,17.3,48.0,936.1,3.1,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,24.0,2.0,HARD,21.0,False,1,15.0,False,,104.985,True,False,17.6,17.2,49.0,935.9,3.4,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,25.0,3.0,HARD,2.0,False,1,17.0,False,,114.074,False,True,17.6,17.2,48.0,936.0,3.3,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,26.0,3.0,HARD,3.0,False,1,16.0,True,,97.924,False,False,17.6,17.1,48.0,936.0,3.3,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,27.0,3.0,HARD,4.0,False,1,15.0,True,,98.422,False,False,17.5,17.1,47.0,936.0,4.9,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,28.0,3.0,HARD,5.0,False,1,15.0,True,,98.655,False,False,17.5,17.1,46.0,936.1,3.0,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,29.0,3.0,HARD,6.0,False,1,14.0,True,,98.034,False,False,17.5,17.0,47.0,936.1,4.1,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,30.0,3.0,HARD,7.0,False,1,14.0,True,,97.818,False,False,17.5,17.1,46.0,936.0,3.4,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,31.0,3.0,HARD,8.0,False,1,14.0,True,,98.053,False,False,17.5,17.1,46.0,936.0,4.5,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,32.0,3.0,HARD,9.0,False,1,14.0,True,,97.531,False,False,17.5,17.0,46.0,936.3,3.2,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,33.0,3.0,HARD,10.0,False,1,13.0,True,,97.634,False,False,17.4,17.0,45.0,936.1,3.2,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,34.0,3.0,HARD,11.0,False,1,13.0,True,,97.932,False,False,17.3,17.0,45.0,936.1,1.7,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,35.0,3.0,HARD,12.0,False,1,12.0,True,,97.883,False,False,17.4,17.0,44.0,936.1,3.0,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,36.0,3.0,HARD,13.0,False,1,11.0,True,,98.853,False,False,17.3,16.9,44.0,936.0,4.4,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,37.0,3.0,HARD,14.0,False,1,10.0,True,,97.82,False,False,17.4,17.0,44.0,936.2,5.2,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,38.0,3.0,HARD,15.0,False,1,10.0,True,,97.565,False,False,17.3,16.9,43.0,936.0,4.0,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,39.0,3.0,HARD,16.0,False,1,10.0,True,,96.553,False,False,17.3,16.8,43.0,936.0,4.3,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,40.0,3.0,HARD,17.0,False,1,10.0,True,,97.174,False,False,17.3,16.9,43.0,936.0,3.4,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,41.0,3.0,HARD,18.0,False,1,10.0,True,,97.681,False,False,17.2,16.8,43.0,935.9,3.2,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,42.0,3.0,HARD,19.0,False,1,10.0,True,,98.078,False,False,17.3,16.8,43.0,936.0,2.9,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,43.0,3.0,HARD,20.0,False,1,10.0,True,,97.775,False,False,17.2,16.8,43.0,936.1,3.8,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,44.0,3.0,HARD,21.0,False,1,10.0,True,,97.754,False,False,17.1,16.8,43.0,936.1,3.2,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,45.0,3.0,HARD,22.0,False,1,11.0,True,,98.527,False,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,46.0,3.0,HARD,23.0,False,1,11.0,True,,98.513,False,False,17.0,16.7,43.0,936.2,5.0,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,47.0,3.0,HARD,24.0,False,1,11.0,True,,98.136,False,False,17.1,16.7,43.0,936.2,3.8,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,48.0,3.0,HARD,25.0,False,1,11.0,True,,98.338,False,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,49.0,3.0,HARD,26.0,False,1,11.0,True,,97.904,False,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+ALO,Aston Martin,50.0,3.0,HARD,27.0,False,1,11.0,True,,97.98,False,False,17.0,16.7,43.0,936.2,3.5,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,1.0,1.0,MEDIUM,1.0,True,1,14.0,False,,112.614,False,False,18.0,18.0,51.0,935.8,2.7,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,2.0,1.0,MEDIUM,2.0,True,1,15.0,True,,102.38,False,False,18.0,18.2,50.0,936.0,1.2,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,3.0,1.0,MEDIUM,3.0,True,1,15.0,True,,100.169,False,False,18.0,18.0,50.0,935.9,1.1,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,4.0,1.0,MEDIUM,4.0,True,1,14.0,True,,100.422,False,False,18.0,17.9,50.0,936.0,2.7,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,5.0,1.0,MEDIUM,5.0,True,1,14.0,True,,99.314,False,False,18.0,17.7,51.0,935.9,3.3,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,6.0,1.0,MEDIUM,6.0,True,1,14.0,True,,98.923,False,False,17.9,17.7,51.0,935.9,2.0,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,7.0,1.0,MEDIUM,7.0,True,1,15.0,True,,100.623,False,False,17.9,17.7,50.0,935.9,2.7,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,8.0,1.0,MEDIUM,8.0,True,1,15.0,True,,99.595,False,False,17.9,17.6,50.0,935.9,2.9,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,9.0,1.0,MEDIUM,9.0,True,1,15.0,True,,100.151,False,False,17.9,17.6,51.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,10.0,1.0,MEDIUM,10.0,True,1,13.0,True,,101.368,False,False,17.9,17.7,50.0,936.0,2.0,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,11.0,1.0,MEDIUM,11.0,True,1,7.0,True,,101.267,False,False,17.8,17.6,51.0,936.0,1.8,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,12.0,1.0,MEDIUM,12.0,True,1,6.0,True,,101.935,False,False,17.9,17.7,51.0,936.0,1.7,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,13.0,1.0,MEDIUM,13.0,True,1,8.0,True,,102.195,False,False,17.9,17.5,50.0,935.8,2.1,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,14.0,1.0,MEDIUM,14.0,True,1,9.0,True,,102.439,False,False,17.8,17.5,50.0,936.1,2.5,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,15.0,1.0,MEDIUM,15.0,True,1,8.0,True,,101.962,False,False,17.7,17.5,50.0,936.0,2.5,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,16.0,1.0,MEDIUM,16.0,True,1,9.0,True,,101.85,False,False,17.7,17.4,50.0,936.0,3.9,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,17.0,1.0,MEDIUM,17.0,True,1,14.0,False,,107.306,True,False,17.7,17.4,50.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,18.0,2.0,HARD,1.0,True,1,18.0,False,,117.747,False,True,17.6,17.3,50.0,936.2,3.0,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,19.0,2.0,HARD,2.0,True,1,18.0,True,,99.918,False,False,17.6,17.3,50.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,20.0,2.0,HARD,3.0,True,1,18.0,True,,99.233,False,False,17.7,17.5,49.0,936.0,2.1,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,21.0,2.0,HARD,4.0,True,1,18.0,True,,99.503,False,False,17.6,17.4,49.0,936.1,3.4,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,22.0,2.0,HARD,5.0,True,1,18.0,True,,99.03,False,False,17.6,17.2,49.0,936.0,2.4,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,23.0,2.0,HARD,6.0,True,1,18.0,True,,99.182,False,False,17.6,17.3,48.0,936.1,3.1,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,24.0,2.0,HARD,7.0,True,1,18.0,True,,98.696,False,False,17.5,17.1,49.0,936.0,3.5,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,25.0,2.0,HARD,8.0,True,1,18.0,True,,99.087,False,False,17.6,17.2,48.0,936.0,3.3,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,26.0,2.0,HARD,9.0,True,1,17.0,True,,98.295,False,False,17.6,17.1,48.0,936.0,3.3,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,27.0,2.0,HARD,10.0,True,1,16.0,True,,99.412,False,False,17.5,17.1,47.0,936.0,4.9,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,28.0,2.0,HARD,11.0,True,1,16.0,True,,98.627,False,False,17.5,17.1,46.0,936.1,3.0,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,29.0,2.0,HARD,12.0,True,1,15.0,True,,98.43,False,False,17.5,17.0,47.0,936.1,4.1,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,30.0,2.0,HARD,13.0,True,1,15.0,True,,98.261,False,False,17.5,17.1,46.0,936.0,3.4,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,31.0,2.0,HARD,14.0,True,1,15.0,True,,98.073,False,False,17.5,17.1,46.0,936.0,4.5,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,32.0,2.0,HARD,15.0,True,1,15.0,True,,97.948,False,False,17.5,17.0,46.0,936.3,3.2,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,33.0,2.0,HARD,16.0,True,1,14.0,True,,97.731,False,False,17.4,17.0,45.0,936.0,3.5,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,34.0,2.0,HARD,17.0,True,1,14.0,True,,97.68,False,False,17.3,17.0,45.0,936.1,1.7,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,35.0,2.0,HARD,18.0,True,1,13.0,True,,97.371,False,False,17.4,17.0,44.0,936.1,3.0,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,36.0,2.0,HARD,19.0,True,1,13.0,True,,98.043,False,False,17.3,16.9,44.0,936.0,4.4,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,37.0,2.0,HARD,20.0,True,1,14.0,True,,100.547,False,False,17.4,17.0,44.0,936.2,5.2,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,38.0,2.0,HARD,21.0,True,1,13.0,True,,99.44,False,False,17.3,16.9,43.0,936.0,4.0,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,39.0,2.0,HARD,22.0,True,1,13.0,True,,97.857,False,False,17.3,16.8,43.0,936.0,4.3,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,40.0,2.0,HARD,23.0,True,1,12.0,True,,97.831,False,False,17.3,16.9,43.0,936.0,3.4,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,41.0,2.0,HARD,24.0,True,1,12.0,True,,97.945,False,False,17.2,16.8,43.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,42.0,2.0,HARD,25.0,True,1,12.0,True,,97.555,False,False,17.3,16.8,43.0,936.0,2.9,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,43.0,2.0,HARD,26.0,True,1,12.0,True,,97.881,False,False,17.2,16.8,43.0,936.1,3.8,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,44.0,2.0,HARD,27.0,True,1,12.0,True,,97.784,False,False,17.1,16.8,43.0,936.0,3.0,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,45.0,2.0,HARD,28.0,True,1,12.0,True,,97.471,False,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,46.0,2.0,HARD,29.0,True,1,12.0,True,,97.228,False,False,17.0,16.7,43.0,936.2,5.0,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,47.0,2.0,HARD,30.0,True,1,12.0,True,,96.775,False,False,17.1,16.7,43.0,936.2,3.8,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,48.0,2.0,HARD,31.0,True,1,12.0,True,,96.816,False,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,49.0,2.0,HARD,32.0,True,1,12.0,True,,96.557,False,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+MAG,Haas F1 Team,50.0,2.0,HARD,33.0,True,1,12.0,True,,97.305,False,False,17.0,16.7,43.0,936.2,3.5,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,1.0,1.0,MEDIUM,2.0,False,1,12.0,False,,110.678,False,False,18.0,18.0,51.0,935.8,2.7,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,2.0,1.0,MEDIUM,3.0,False,1,12.0,True,,100.366,False,False,18.0,18.2,50.0,936.0,1.2,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,3.0,1.0,MEDIUM,4.0,False,1,12.0,True,,99.399,False,False,18.0,18.0,50.0,935.9,1.1,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,4.0,1.0,MEDIUM,5.0,False,1,12.0,True,,99.307,False,False,18.0,17.9,50.0,936.0,2.7,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,5.0,1.0,MEDIUM,6.0,False,1,12.0,True,,99.398,False,False,17.9,17.8,50.0,935.9,2.7,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,6.0,1.0,MEDIUM,7.0,False,1,12.0,True,,99.769,False,False,17.9,17.7,51.0,935.9,2.0,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,7.0,1.0,MEDIUM,8.0,False,1,12.0,True,,99.911,False,False,17.9,17.7,50.0,935.9,2.7,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,8.0,1.0,MEDIUM,9.0,False,1,12.0,True,,100.168,False,False,17.9,17.6,50.0,935.9,2.9,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,9.0,1.0,MEDIUM,10.0,False,1,12.0,True,,100.819,False,False,17.9,17.6,51.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,10.0,1.0,MEDIUM,11.0,False,1,7.0,True,,101.281,False,False,17.9,17.7,50.0,936.0,2.0,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,11.0,1.0,MEDIUM,12.0,False,1,9.0,False,,106.469,True,False,17.9,17.6,51.0,935.9,3.1,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,12.0,2.0,HARD,2.0,False,1,18.0,False,,119.067,False,True,17.9,17.7,51.0,936.0,1.7,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,13.0,2.0,HARD,3.0,False,1,17.0,True,,99.928,False,False,17.9,17.5,50.0,935.8,2.1,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,14.0,2.0,HARD,4.0,False,1,17.0,True,,99.349,False,False,17.8,17.5,50.0,936.1,2.5,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,15.0,2.0,HARD,5.0,False,1,16.0,True,,98.978,False,False,17.7,17.5,50.0,936.1,2.6,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,16.0,2.0,HARD,6.0,False,1,16.0,True,,99.212,False,False,17.7,17.4,50.0,936.0,3.9,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,17.0,2.0,HARD,7.0,False,1,13.0,True,,99.144,False,False,17.7,17.4,50.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,18.0,2.0,HARD,8.0,False,1,12.0,True,,98.902,False,False,17.6,17.3,50.0,936.2,3.0,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,19.0,2.0,HARD,9.0,False,1,12.0,True,,98.981,False,False,17.6,17.3,50.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,20.0,2.0,HARD,10.0,False,1,12.0,True,,98.775,False,False,17.7,17.5,49.0,936.0,2.1,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,21.0,2.0,HARD,11.0,False,1,12.0,True,,98.846,False,False,17.6,17.4,49.0,935.9,3.3,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,22.0,2.0,HARD,12.0,False,1,12.0,True,,98.846,False,False,17.6,17.2,49.0,936.0,2.4,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,23.0,2.0,HARD,13.0,False,1,11.0,True,,99.691,False,False,17.6,17.3,48.0,936.1,3.1,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,24.0,2.0,HARD,14.0,False,1,11.0,True,,99.382,False,False,17.6,17.2,49.0,935.9,3.4,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,25.0,2.0,HARD,15.0,False,1,10.0,True,,99.8,False,False,17.6,17.2,48.0,936.0,3.3,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,26.0,2.0,HARD,16.0,False,1,10.0,True,,100.098,False,False,17.6,17.1,48.0,936.0,3.3,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,27.0,2.0,HARD,17.0,False,1,10.0,True,,99.643,False,False,17.6,17.2,48.0,936.0,2.5,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,28.0,2.0,HARD,18.0,False,1,10.0,True,,99.644,False,False,17.5,17.1,46.0,936.1,3.0,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,29.0,2.0,HARD,19.0,False,1,10.0,True,,99.313,False,False,17.5,17.0,47.0,936.1,4.1,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,30.0,2.0,HARD,20.0,False,1,9.0,True,,99.663,False,False,17.5,17.1,47.0,936.0,4.2,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,31.0,2.0,HARD,21.0,False,1,9.0,True,,99.674,False,False,17.5,17.1,46.0,936.0,4.5,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,32.0,2.0,HARD,22.0,False,1,10.0,True,,100.016,False,False,17.5,17.0,46.0,936.3,3.2,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,33.0,2.0,HARD,23.0,False,1,9.0,True,,99.448,False,False,17.4,17.0,45.0,936.1,3.2,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,34.0,2.0,HARD,24.0,False,1,12.0,False,,104.144,True,False,17.3,17.0,45.0,936.1,1.7,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,35.0,3.0,HARD,1.0,True,1,16.0,False,,115.582,False,True,17.4,17.0,44.0,936.1,3.0,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,36.0,3.0,HARD,2.0,True,1,16.0,True,,97.95,False,False,17.4,16.9,44.0,936.1,2.7,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,37.0,3.0,HARD,3.0,True,1,16.0,True,,97.553,False,False,17.4,17.0,44.0,936.2,5.2,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,38.0,3.0,HARD,4.0,True,1,16.0,True,,97.515,False,False,17.3,16.9,43.0,936.0,4.0,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,39.0,3.0,HARD,5.0,True,1,15.0,True,,97.189,False,False,17.3,16.8,43.0,936.0,3.4,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,40.0,3.0,HARD,6.0,True,1,15.0,True,,96.913,False,False,17.3,16.9,43.0,936.0,3.4,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,41.0,3.0,HARD,7.0,True,1,15.0,True,,97.003,False,False,17.2,16.8,43.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,42.0,3.0,HARD,8.0,True,1,15.0,True,,97.183,False,False,17.3,16.8,43.0,936.0,2.9,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,43.0,3.0,HARD,9.0,True,1,15.0,True,,96.766,False,False,17.2,16.8,43.0,936.1,3.8,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,44.0,3.0,HARD,10.0,True,1,14.0,True,,97.082,False,False,17.1,16.8,43.0,936.0,3.0,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,45.0,3.0,HARD,11.0,True,1,14.0,True,,96.542,False,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,46.0,3.0,HARD,12.0,True,1,14.0,True,,96.324,False,False,17.0,16.7,43.0,936.2,5.0,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,47.0,3.0,HARD,13.0,True,1,14.0,True,,96.36,False,False,17.1,16.7,43.0,936.2,3.8,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,48.0,3.0,HARD,14.0,True,1,14.0,True,,96.609,False,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,49.0,3.0,HARD,15.0,True,1,14.0,True,,96.975,False,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+ZHO,Kick Sauber,50.0,3.0,HARD,16.0,True,1,13.0,True,,98.399,False,False,17.0,16.7,43.0,936.2,3.5,False,2024,22,Las Vegas Grand Prix
+COL,Williams,1.0,1.0,HARD,1.0,True,1,20.0,False,,115.624,False,True,18.0,18.0,51.0,935.8,2.7,False,2024,22,Las Vegas Grand Prix
+COL,Williams,2.0,1.0,HARD,2.0,True,1,20.0,True,,102.181,False,False,18.0,18.2,50.0,935.9,2.1,False,2024,22,Las Vegas Grand Prix
+COL,Williams,3.0,1.0,HARD,3.0,True,1,20.0,True,,101.198,False,False,18.0,18.0,50.0,935.9,1.1,False,2024,22,Las Vegas Grand Prix
+COL,Williams,4.0,1.0,HARD,4.0,True,1,20.0,True,,99.852,False,False,18.0,17.9,50.0,936.0,2.7,False,2024,22,Las Vegas Grand Prix
+COL,Williams,5.0,1.0,HARD,5.0,True,1,19.0,True,,99.837,False,False,18.0,17.7,51.0,935.9,3.3,False,2024,22,Las Vegas Grand Prix
+COL,Williams,6.0,1.0,HARD,6.0,True,1,19.0,True,,99.204,False,False,17.9,17.7,51.0,935.9,2.0,False,2024,22,Las Vegas Grand Prix
+COL,Williams,7.0,1.0,HARD,7.0,True,1,19.0,True,,100.57,False,False,17.9,17.7,50.0,935.9,2.7,False,2024,22,Las Vegas Grand Prix
+COL,Williams,8.0,1.0,HARD,8.0,True,1,19.0,True,,99.397,False,False,17.9,17.6,50.0,936.0,3.9,False,2024,22,Las Vegas Grand Prix
+COL,Williams,9.0,1.0,HARD,9.0,True,1,17.0,True,,99.574,False,False,17.9,17.6,51.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+COL,Williams,10.0,1.0,HARD,10.0,True,1,15.0,True,,99.335,False,False,17.9,17.7,50.0,936.0,2.0,False,2024,22,Las Vegas Grand Prix
+COL,Williams,11.0,1.0,HARD,11.0,True,1,10.0,True,,100.973,False,False,17.8,17.6,51.0,936.0,1.8,False,2024,22,Las Vegas Grand Prix
+COL,Williams,12.0,1.0,HARD,12.0,True,1,9.0,True,,102.436,False,False,17.9,17.7,51.0,936.0,1.7,False,2024,22,Las Vegas Grand Prix
+COL,Williams,13.0,1.0,HARD,13.0,True,1,11.0,True,,102.309,False,False,17.9,17.5,50.0,935.8,2.1,False,2024,22,Las Vegas Grand Prix
+COL,Williams,14.0,1.0,HARD,14.0,True,1,11.0,True,,102.135,False,False,17.8,17.5,50.0,936.1,2.5,False,2024,22,Las Vegas Grand Prix
+COL,Williams,15.0,1.0,HARD,15.0,True,1,11.0,True,,102.397,False,False,17.7,17.5,50.0,936.0,2.5,False,2024,22,Las Vegas Grand Prix
+COL,Williams,16.0,1.0,HARD,16.0,True,1,14.0,False,,106.201,True,False,17.7,17.4,50.0,936.0,3.9,False,2024,22,Las Vegas Grand Prix
+COL,Williams,17.0,2.0,MEDIUM,1.0,True,1,19.0,False,,115.655,False,True,17.7,17.4,50.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+COL,Williams,18.0,2.0,MEDIUM,2.0,True,1,17.0,True,,99.217,False,False,17.7,17.3,50.0,936.2,2.1,False,2024,22,Las Vegas Grand Prix
+COL,Williams,19.0,2.0,MEDIUM,3.0,True,1,17.0,True,,98.805,False,False,17.6,17.3,50.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+COL,Williams,20.0,2.0,MEDIUM,4.0,True,1,17.0,True,,98.316,False,False,17.7,17.5,49.0,936.0,2.1,False,2024,22,Las Vegas Grand Prix
+COL,Williams,21.0,2.0,MEDIUM,5.0,True,1,17.0,True,,97.978,False,False,17.6,17.4,49.0,936.1,3.4,False,2024,22,Las Vegas Grand Prix
+COL,Williams,22.0,2.0,MEDIUM,6.0,True,1,17.0,True,,98.175,False,False,17.6,17.2,49.0,936.0,2.4,False,2024,22,Las Vegas Grand Prix
+COL,Williams,23.0,2.0,MEDIUM,7.0,True,1,17.0,True,,98.095,False,False,17.6,17.3,48.0,936.1,3.1,False,2024,22,Las Vegas Grand Prix
+COL,Williams,24.0,2.0,MEDIUM,8.0,True,1,17.0,True,,97.947,False,False,17.5,17.1,49.0,936.0,3.5,False,2024,22,Las Vegas Grand Prix
+COL,Williams,25.0,2.0,MEDIUM,9.0,True,1,16.0,True,,97.866,False,False,17.6,17.2,48.0,936.0,3.3,False,2024,22,Las Vegas Grand Prix
+COL,Williams,26.0,2.0,MEDIUM,10.0,True,1,15.0,False,,102.724,True,False,17.6,17.1,48.0,936.0,3.3,False,2024,22,Las Vegas Grand Prix
+COL,Williams,27.0,3.0,HARD,1.0,True,1,18.0,False,,112.302,False,True,17.5,17.1,47.0,936.0,4.9,False,2024,22,Las Vegas Grand Prix
+COL,Williams,28.0,3.0,HARD,2.0,True,1,18.0,True,,97.959,False,False,17.5,17.1,46.0,936.1,3.0,False,2024,22,Las Vegas Grand Prix
+COL,Williams,29.0,3.0,HARD,3.0,True,1,17.0,True,,98.333,False,False,17.5,17.0,47.0,936.1,4.1,False,2024,22,Las Vegas Grand Prix
+COL,Williams,30.0,3.0,HARD,4.0,True,1,17.0,True,,98.219,False,False,17.5,17.1,46.0,936.0,3.4,False,2024,22,Las Vegas Grand Prix
+COL,Williams,31.0,3.0,HARD,5.0,True,1,17.0,True,,98.367,False,False,17.5,17.1,46.0,936.0,4.5,False,2024,22,Las Vegas Grand Prix
+COL,Williams,32.0,3.0,HARD,6.0,True,1,16.0,True,,98.901,False,False,17.5,17.0,46.0,936.3,3.2,False,2024,22,Las Vegas Grand Prix
+COL,Williams,33.0,3.0,HARD,7.0,True,1,16.0,True,,97.89,False,False,17.4,17.0,45.0,936.0,3.5,False,2024,22,Las Vegas Grand Prix
+COL,Williams,34.0,3.0,HARD,8.0,True,1,16.0,True,,97.419,False,False,17.3,17.0,45.0,936.1,1.7,False,2024,22,Las Vegas Grand Prix
+COL,Williams,35.0,3.0,HARD,9.0,True,1,15.0,True,,96.981,False,False,17.4,17.0,44.0,936.1,3.0,False,2024,22,Las Vegas Grand Prix
+COL,Williams,36.0,3.0,HARD,10.0,True,1,15.0,True,,97.374,False,False,17.3,16.9,44.0,936.0,4.4,False,2024,22,Las Vegas Grand Prix
+COL,Williams,37.0,3.0,HARD,11.0,True,1,15.0,True,,96.867,False,False,17.4,17.0,44.0,936.2,5.2,False,2024,22,Las Vegas Grand Prix
+COL,Williams,38.0,3.0,HARD,12.0,True,1,14.0,True,,98.55,False,False,17.3,16.9,43.0,936.0,4.0,False,2024,22,Las Vegas Grand Prix
+COL,Williams,39.0,3.0,HARD,13.0,True,1,14.0,True,,97.974,False,False,17.3,16.8,43.0,936.0,4.3,False,2024,22,Las Vegas Grand Prix
+COL,Williams,40.0,3.0,HARD,14.0,True,1,14.0,True,,98.569,False,False,17.3,16.9,43.0,936.0,3.4,False,2024,22,Las Vegas Grand Prix
+COL,Williams,41.0,3.0,HARD,15.0,True,1,13.0,True,,98.474,False,False,17.2,16.8,43.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+COL,Williams,42.0,3.0,HARD,16.0,True,1,13.0,True,,97.187,False,False,17.3,16.8,43.0,936.0,2.9,False,2024,22,Las Vegas Grand Prix
+COL,Williams,43.0,3.0,HARD,17.0,True,1,13.0,True,,96.929,False,False,17.2,16.8,43.0,936.1,3.8,False,2024,22,Las Vegas Grand Prix
+COL,Williams,44.0,3.0,HARD,18.0,True,1,13.0,True,,97.774,False,False,17.1,16.8,43.0,936.0,3.0,False,2024,22,Las Vegas Grand Prix
+COL,Williams,45.0,3.0,HARD,19.0,True,1,13.0,True,,98.056,False,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+COL,Williams,46.0,3.0,HARD,20.0,True,1,13.0,True,,98.007,False,False,17.0,16.7,43.0,936.2,5.0,False,2024,22,Las Vegas Grand Prix
+COL,Williams,47.0,3.0,HARD,21.0,True,1,13.0,True,,97.018,False,False,17.1,16.7,43.0,936.2,3.8,False,2024,22,Las Vegas Grand Prix
+COL,Williams,48.0,3.0,HARD,22.0,True,1,13.0,True,,97.02,False,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+COL,Williams,49.0,3.0,HARD,23.0,True,1,13.0,True,,97.239,False,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+COL,Williams,50.0,3.0,HARD,24.0,True,1,14.0,True,,99.731,False,False,17.0,16.7,43.0,936.2,3.5,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,1.0,1.0,MEDIUM,2.0,False,1,18.0,False,,113.727,False,False,18.0,18.0,51.0,935.8,2.7,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,2.0,1.0,MEDIUM,3.0,False,1,18.0,True,,102.752,False,False,18.0,18.2,50.0,936.0,1.2,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,3.0,1.0,MEDIUM,4.0,False,1,18.0,True,,100.483,False,False,18.0,18.0,50.0,935.9,1.1,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,4.0,1.0,MEDIUM,5.0,False,1,17.0,True,,100.502,False,False,18.0,17.9,50.0,936.0,2.7,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,5.0,1.0,MEDIUM,6.0,False,1,17.0,True,,99.447,False,False,18.0,17.7,51.0,935.9,3.3,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,6.0,1.0,MEDIUM,7.0,False,1,17.0,True,,99.006,False,False,17.9,17.7,51.0,935.9,2.0,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,7.0,1.0,MEDIUM,8.0,False,1,17.0,True,,99.302,False,False,17.9,17.7,50.0,935.9,2.7,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,8.0,1.0,MEDIUM,9.0,False,1,17.0,True,,100.168,False,False,17.9,17.6,50.0,936.0,3.9,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,9.0,1.0,MEDIUM,10.0,False,1,19.0,False,,105.282,True,False,17.9,17.6,51.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,10.0,2.0,HARD,2.0,False,1,20.0,False,,129.226,False,True,17.9,17.7,50.0,936.0,2.0,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,11.0,2.0,HARD,3.0,False,1,20.0,True,,98.691,False,False,17.8,17.6,51.0,936.0,1.8,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,12.0,2.0,HARD,4.0,False,1,20.0,True,,99.976,False,False,17.9,17.5,50.0,936.0,2.4,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,13.0,2.0,HARD,5.0,False,1,20.0,True,,99.89,False,False,17.9,17.5,50.0,935.8,2.1,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,14.0,2.0,HARD,6.0,False,1,20.0,True,,99.287,False,False,17.8,17.5,50.0,936.1,2.5,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,15.0,2.0,HARD,7.0,False,1,20.0,True,,98.708,False,False,17.7,17.5,50.0,936.1,2.6,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,16.0,2.0,HARD,8.0,False,1,19.0,True,,99.039,False,False,17.7,17.4,50.0,936.0,3.9,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,17.0,2.0,HARD,9.0,False,1,18.0,True,,98.598,False,False,17.7,17.4,50.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,18.0,2.0,HARD,10.0,False,1,16.0,True,,98.688,False,False,17.7,17.3,50.0,936.2,2.1,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,19.0,2.0,HARD,11.0,False,1,16.0,True,,98.562,False,False,17.6,17.3,50.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,20.0,2.0,HARD,12.0,False,1,16.0,True,,98.424,False,False,17.7,17.5,49.0,936.0,2.1,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,21.0,2.0,HARD,13.0,False,1,16.0,True,,98.452,False,False,17.6,17.4,49.0,936.1,3.4,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,22.0,2.0,HARD,14.0,False,1,16.0,True,,98.545,False,False,17.6,17.2,49.0,936.0,2.4,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,23.0,2.0,HARD,15.0,False,1,16.0,True,,98.614,False,False,17.6,17.3,48.0,936.1,3.1,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,24.0,2.0,HARD,16.0,False,1,16.0,True,,98.531,False,False,17.5,17.1,49.0,936.0,3.5,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,25.0,2.0,HARD,17.0,False,1,15.0,True,,99.488,False,False,17.6,17.2,48.0,936.0,3.3,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,26.0,2.0,HARD,18.0,False,1,13.0,True,,99.384,False,False,17.6,17.1,48.0,936.0,3.3,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,27.0,2.0,HARD,19.0,False,1,13.0,True,,99.778,False,False,17.6,17.2,48.0,936.0,2.5,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,28.0,2.0,HARD,20.0,False,1,14.0,False,,106.525,True,False,17.5,17.1,46.0,936.1,3.0,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,29.0,3.0,HARD,2.0,False,1,18.0,False,,115.15,False,True,17.5,17.0,47.0,936.1,4.1,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,30.0,3.0,HARD,3.0,False,1,18.0,True,,98.748,False,False,17.5,17.1,46.0,936.0,3.4,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,31.0,3.0,HARD,4.0,False,1,18.0,True,,98.352,False,False,17.5,17.1,46.0,936.0,4.5,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,32.0,3.0,HARD,5.0,False,1,18.0,True,,97.893,False,False,17.5,17.0,46.0,936.3,3.2,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,33.0,3.0,HARD,6.0,False,1,18.0,True,,97.918,False,False,17.4,17.0,45.0,936.0,3.5,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,34.0,3.0,HARD,7.0,False,1,18.0,True,,97.828,False,False,17.3,17.0,45.0,936.1,1.7,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,35.0,3.0,HARD,8.0,False,1,17.0,True,,99.434,False,False,17.4,17.0,44.0,936.1,3.0,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,36.0,3.0,HARD,9.0,False,1,17.0,True,,98.606,False,False,17.4,16.9,44.0,936.1,2.7,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,37.0,3.0,HARD,10.0,False,1,17.0,True,,97.702,False,False,17.4,17.0,44.0,936.2,5.2,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,38.0,3.0,HARD,11.0,False,1,17.0,True,,97.955,False,False,17.3,16.9,43.0,936.0,4.0,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,39.0,3.0,HARD,12.0,False,1,16.0,True,,98.027,False,False,17.3,16.8,43.0,936.0,3.4,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,40.0,3.0,HARD,13.0,False,1,16.0,True,,97.473,False,False,17.3,16.9,43.0,936.0,3.4,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,41.0,3.0,HARD,14.0,False,1,16.0,True,,97.47,False,False,17.2,16.8,43.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,42.0,3.0,HARD,15.0,False,1,16.0,True,,97.37,False,False,17.3,16.8,43.0,936.0,2.9,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,43.0,3.0,HARD,16.0,False,1,16.0,True,,97.179,False,False,17.2,16.8,43.0,936.1,3.8,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,44.0,3.0,HARD,17.0,False,1,16.0,True,,98.92,False,False,17.1,16.8,43.0,936.0,3.0,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,45.0,3.0,HARD,18.0,False,1,15.0,True,,97.641,False,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,46.0,3.0,HARD,19.0,False,1,15.0,True,,97.313,False,False,17.0,16.7,43.0,936.2,5.0,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,47.0,3.0,HARD,20.0,False,1,15.0,True,,97.239,False,False,17.1,16.7,43.0,936.2,3.4,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,48.0,3.0,HARD,21.0,False,1,15.0,True,,97.388,False,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,49.0,3.0,HARD,22.0,False,1,15.0,True,,97.451,False,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+STR,Aston Martin,50.0,3.0,HARD,23.0,False,1,15.0,True,,97.939,False,False,17.0,16.7,43.0,936.2,3.5,False,2024,22,Las Vegas Grand Prix
+LAW,RB,1.0,1.0,MEDIUM,1.0,True,1,13.0,False,,112.392,False,False,18.0,18.0,51.0,935.8,2.7,False,2024,22,Las Vegas Grand Prix
+LAW,RB,2.0,1.0,MEDIUM,2.0,True,1,13.0,True,,100.447,False,False,18.0,18.2,50.0,936.0,1.2,False,2024,22,Las Vegas Grand Prix
+LAW,RB,3.0,1.0,MEDIUM,3.0,True,1,13.0,True,,99.729,False,False,18.0,18.0,50.0,935.9,1.1,False,2024,22,Las Vegas Grand Prix
+LAW,RB,4.0,1.0,MEDIUM,4.0,True,1,13.0,True,,99.839,False,False,18.0,17.9,50.0,936.0,2.7,False,2024,22,Las Vegas Grand Prix
+LAW,RB,5.0,1.0,MEDIUM,5.0,True,1,13.0,True,,99.698,False,False,17.9,17.8,50.0,935.9,2.7,False,2024,22,Las Vegas Grand Prix
+LAW,RB,6.0,1.0,MEDIUM,6.0,True,1,13.0,True,,99.71,False,False,17.9,17.7,51.0,935.9,2.0,False,2024,22,Las Vegas Grand Prix
+LAW,RB,7.0,1.0,MEDIUM,7.0,True,1,13.0,True,,99.404,False,False,17.9,17.7,50.0,935.9,2.7,False,2024,22,Las Vegas Grand Prix
+LAW,RB,8.0,1.0,MEDIUM,8.0,True,1,13.0,True,,100.095,False,False,17.9,17.6,50.0,935.9,2.9,False,2024,22,Las Vegas Grand Prix
+LAW,RB,9.0,1.0,MEDIUM,9.0,True,1,14.0,True,,101.469,False,False,17.9,17.6,51.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+LAW,RB,10.0,1.0,MEDIUM,10.0,True,1,12.0,True,,100.967,False,False,17.9,17.7,50.0,936.0,2.0,False,2024,22,Las Vegas Grand Prix
+LAW,RB,11.0,1.0,MEDIUM,11.0,True,1,13.0,False,,106.707,True,False,17.9,17.6,51.0,935.9,3.1,False,2024,22,Las Vegas Grand Prix
+LAW,RB,12.0,2.0,HARD,2.0,False,1,19.0,False,,117.446,False,True,17.9,17.7,51.0,936.0,1.7,False,2024,22,Las Vegas Grand Prix
+LAW,RB,13.0,2.0,HARD,3.0,False,1,18.0,True,,100.237,False,False,17.9,17.5,50.0,935.8,2.1,False,2024,22,Las Vegas Grand Prix
+LAW,RB,14.0,2.0,HARD,4.0,False,1,18.0,True,,99.219,False,False,17.8,17.5,50.0,936.1,2.5,False,2024,22,Las Vegas Grand Prix
+LAW,RB,15.0,2.0,HARD,5.0,False,1,17.0,True,,98.988,False,False,17.7,17.5,50.0,936.1,2.6,False,2024,22,Las Vegas Grand Prix
+LAW,RB,16.0,2.0,HARD,6.0,False,1,17.0,True,,98.939,False,False,17.7,17.4,50.0,936.0,3.9,False,2024,22,Las Vegas Grand Prix
+LAW,RB,17.0,2.0,HARD,7.0,False,1,15.0,True,,99.249,False,False,17.7,17.4,50.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+LAW,RB,18.0,2.0,HARD,8.0,False,1,13.0,True,,99.416,False,False,17.6,17.3,50.0,936.2,3.0,False,2024,22,Las Vegas Grand Prix
+LAW,RB,19.0,2.0,HARD,9.0,False,1,13.0,True,,99.226,False,False,17.6,17.3,50.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+LAW,RB,20.0,2.0,HARD,10.0,False,1,13.0,True,,99.385,False,False,17.7,17.5,49.0,936.0,2.1,False,2024,22,Las Vegas Grand Prix
+LAW,RB,21.0,2.0,HARD,11.0,False,1,13.0,True,,99.297,False,False,17.6,17.4,49.0,935.9,3.3,False,2024,22,Las Vegas Grand Prix
+LAW,RB,22.0,2.0,HARD,12.0,False,1,13.0,True,,99.694,False,False,17.6,17.2,49.0,936.0,2.4,False,2024,22,Las Vegas Grand Prix
+LAW,RB,23.0,2.0,HARD,13.0,False,1,13.0,True,,99.04,False,False,17.6,17.3,48.0,936.1,3.1,False,2024,22,Las Vegas Grand Prix
+LAW,RB,24.0,2.0,HARD,14.0,False,1,13.0,True,,99.658,False,False,17.6,17.2,49.0,935.9,3.4,False,2024,22,Las Vegas Grand Prix
+LAW,RB,25.0,2.0,HARD,15.0,False,1,12.0,True,,99.676,False,False,17.6,17.2,48.0,936.0,3.3,False,2024,22,Las Vegas Grand Prix
+LAW,RB,26.0,2.0,HARD,16.0,False,1,11.0,True,,98.737,False,False,17.6,17.1,48.0,936.0,3.3,False,2024,22,Las Vegas Grand Prix
+LAW,RB,27.0,2.0,HARD,17.0,False,1,11.0,True,,99.98,False,False,17.6,17.2,48.0,936.0,2.5,False,2024,22,Las Vegas Grand Prix
+LAW,RB,28.0,2.0,HARD,18.0,False,1,12.0,True,,100.637,False,False,17.5,17.1,46.0,936.1,3.0,False,2024,22,Las Vegas Grand Prix
+LAW,RB,29.0,2.0,HARD,19.0,False,1,12.0,True,,98.861,False,False,17.5,17.0,47.0,936.1,4.1,False,2024,22,Las Vegas Grand Prix
+LAW,RB,30.0,2.0,HARD,20.0,False,1,12.0,True,,99.243,False,False,17.5,17.1,47.0,936.0,4.2,False,2024,22,Las Vegas Grand Prix
+LAW,RB,31.0,2.0,HARD,21.0,False,1,12.0,True,,99.853,False,False,17.5,17.1,46.0,936.0,4.5,False,2024,22,Las Vegas Grand Prix
+LAW,RB,32.0,2.0,HARD,22.0,False,1,12.0,True,,99.134,False,False,17.5,17.0,46.0,936.3,3.2,False,2024,22,Las Vegas Grand Prix
+LAW,RB,33.0,2.0,HARD,23.0,False,1,11.0,True,,99.583,False,False,17.4,17.0,45.0,936.1,3.2,False,2024,22,Las Vegas Grand Prix
+LAW,RB,34.0,2.0,HARD,24.0,False,1,10.0,True,,100.525,False,False,17.3,17.0,45.0,936.1,1.7,False,2024,22,Las Vegas Grand Prix
+LAW,RB,35.0,2.0,HARD,25.0,False,1,10.0,True,,99.045,False,False,17.4,17.0,44.0,936.1,3.0,False,2024,22,Las Vegas Grand Prix
+LAW,RB,36.0,2.0,HARD,26.0,False,1,12.0,True,,100.531,False,False,17.3,16.9,44.0,936.0,4.4,False,2024,22,Las Vegas Grand Prix
+LAW,RB,37.0,2.0,HARD,27.0,False,1,13.0,True,,100.72,False,False,17.4,17.0,44.0,936.2,5.2,False,2024,22,Las Vegas Grand Prix
+LAW,RB,38.0,2.0,HARD,28.0,False,1,15.0,False,,105.262,True,False,17.3,16.9,43.0,936.0,4.0,False,2024,22,Las Vegas Grand Prix
+LAW,RB,39.0,3.0,HARD,2.0,False,1,17.0,False,,114.487,False,True,17.3,16.8,43.0,936.0,4.3,False,2024,22,Las Vegas Grand Prix
+LAW,RB,40.0,3.0,HARD,3.0,False,1,17.0,True,,98.166,False,False,17.3,16.9,43.0,936.0,3.4,False,2024,22,Las Vegas Grand Prix
+LAW,RB,41.0,3.0,HARD,4.0,False,1,17.0,True,,97.463,False,False,17.2,16.8,43.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+LAW,RB,42.0,3.0,HARD,5.0,False,1,17.0,True,,97.318,False,False,17.2,16.8,43.0,936.1,4.7,False,2024,22,Las Vegas Grand Prix
+LAW,RB,43.0,3.0,HARD,6.0,False,1,17.0,True,,97.195,False,False,17.2,16.8,43.0,936.1,3.8,False,2024,22,Las Vegas Grand Prix
+LAW,RB,44.0,3.0,HARD,7.0,False,1,17.0,True,,97.102,False,False,17.1,16.8,43.0,936.0,3.0,False,2024,22,Las Vegas Grand Prix
+LAW,RB,45.0,3.0,HARD,8.0,False,1,17.0,False,,96.98,False,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+LAW,RB,46.0,3.0,HARD,9.0,False,1,16.0,False,,97.106,False,False,17.0,16.7,43.0,936.2,5.0,False,2024,22,Las Vegas Grand Prix
+LAW,RB,47.0,3.0,HARD,10.0,False,1,16.0,True,,97.288,False,False,17.1,16.7,43.0,936.2,3.4,False,2024,22,Las Vegas Grand Prix
+LAW,RB,48.0,3.0,HARD,11.0,False,1,16.0,True,,97.033,False,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+LAW,RB,49.0,3.0,HARD,12.0,False,1,16.0,True,,97.279,False,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+LAW,RB,50.0,3.0,HARD,13.0,False,1,16.0,True,,97.519,False,False,17.1,16.7,42.0,936.2,3.4,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,1.0,1.0,MEDIUM,1.0,True,1,11.0,False,,110.001,False,False,18.0,18.0,51.0,935.8,2.7,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,2.0,1.0,MEDIUM,2.0,True,1,11.0,True,,100.137,False,False,18.0,18.2,50.0,936.0,1.2,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,3.0,1.0,MEDIUM,3.0,True,1,11.0,True,,99.585,False,False,18.0,18.0,50.0,935.9,1.1,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,4.0,1.0,MEDIUM,4.0,True,1,11.0,True,,99.367,False,False,18.0,17.9,50.0,936.0,2.7,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,5.0,1.0,MEDIUM,5.0,True,1,11.0,True,,99.388,False,False,17.9,17.8,50.0,935.9,2.7,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,6.0,1.0,MEDIUM,6.0,True,1,11.0,True,,99.597,False,False,17.9,17.7,51.0,935.9,2.0,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,7.0,1.0,MEDIUM,7.0,True,1,11.0,True,,99.898,False,False,17.9,17.7,50.0,935.9,2.7,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,8.0,1.0,MEDIUM,8.0,True,1,11.0,True,,100.498,False,False,17.9,17.6,50.0,935.9,2.9,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,9.0,1.0,MEDIUM,9.0,True,1,11.0,True,,100.852,False,False,17.9,17.6,51.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,10.0,1.0,MEDIUM,10.0,True,1,6.0,True,,101.095,False,False,17.9,17.7,50.0,936.0,2.0,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,11.0,1.0,MEDIUM,11.0,True,1,6.0,False,,105.832,True,False,17.9,17.6,51.0,935.9,3.1,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,12.0,2.0,MEDIUM,12.0,False,1,15.0,False,,114.887,True,True,17.9,17.7,51.0,936.0,1.7,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,13.0,3.0,HARD,1.0,True,1,19.0,False,,116.03,False,True,17.9,17.5,50.0,935.8,2.1,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,14.0,3.0,HARD,2.0,True,1,19.0,True,,98.931,False,False,17.8,17.5,50.0,936.1,2.5,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,15.0,3.0,HARD,3.0,True,1,19.0,True,,98.645,False,False,17.7,17.5,50.0,936.1,2.6,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,16.0,3.0,HARD,4.0,True,1,18.0,True,,98.955,False,False,17.7,17.4,50.0,936.0,3.9,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,17.0,3.0,HARD,5.0,True,1,17.0,True,,98.871,False,False,17.7,17.4,50.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,18.0,3.0,HARD,6.0,True,1,15.0,True,,98.766,False,False,17.7,17.3,50.0,936.2,2.1,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,19.0,3.0,HARD,7.0,True,1,15.0,True,,98.629,False,False,17.6,17.3,50.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,20.0,3.0,HARD,8.0,True,1,15.0,True,,98.495,False,False,17.7,17.5,49.0,936.0,2.1,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,21.0,3.0,HARD,9.0,True,1,15.0,True,,98.306,False,False,17.6,17.4,49.0,936.1,3.4,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,22.0,3.0,HARD,10.0,True,1,15.0,True,,98.673,False,False,17.6,17.2,49.0,936.0,2.4,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,23.0,3.0,HARD,11.0,True,1,15.0,True,,98.435,False,False,17.6,17.3,48.0,936.1,3.1,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,24.0,3.0,HARD,12.0,True,1,14.0,True,,98.207,False,False,17.6,17.2,49.0,935.9,3.4,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,25.0,3.0,HARD,13.0,True,1,13.0,True,,98.825,False,False,17.6,17.2,48.0,936.0,3.3,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,26.0,3.0,HARD,14.0,True,1,12.0,True,,98.271,False,False,17.6,17.1,48.0,936.0,3.3,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,27.0,3.0,HARD,15.0,True,1,12.0,True,,99.589,False,False,17.6,17.2,48.0,936.0,2.5,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,28.0,3.0,HARD,16.0,True,1,11.0,True,,99.635,False,False,17.5,17.1,46.0,936.1,3.0,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,29.0,3.0,HARD,17.0,True,1,11.0,True,,98.9,False,False,17.5,17.0,47.0,936.1,4.1,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,30.0,3.0,HARD,18.0,True,1,10.0,True,,99.029,False,False,17.5,17.1,47.0,936.0,4.2,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,31.0,3.0,HARD,19.0,True,1,11.0,True,,100.267,False,False,17.5,17.1,46.0,936.0,4.5,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,32.0,3.0,HARD,20.0,True,1,11.0,True,,99.182,False,False,17.5,17.0,46.0,936.3,3.2,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,33.0,3.0,HARD,21.0,True,1,10.0,True,,99.436,False,False,17.4,17.0,45.0,936.1,3.2,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,34.0,3.0,HARD,22.0,True,1,8.0,True,,99.238,False,False,17.3,17.0,45.0,936.1,1.7,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,35.0,3.0,HARD,23.0,True,1,9.0,True,,99.64,False,False,17.4,17.0,44.0,936.1,3.0,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,36.0,3.0,HARD,24.0,True,1,10.0,True,,100.334,False,False,17.3,16.9,44.0,936.0,4.4,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,37.0,3.0,HARD,25.0,True,1,11.0,True,,99.508,False,False,17.4,17.0,44.0,936.2,5.2,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,38.0,3.0,HARD,26.0,True,1,11.0,True,,99.605,False,False,17.3,16.9,43.0,936.0,4.0,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,39.0,3.0,HARD,27.0,True,1,12.0,True,,99.576,False,False,17.3,16.8,43.0,936.0,4.3,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,40.0,3.0,HARD,28.0,True,1,13.0,True,,99.823,False,False,17.3,16.9,43.0,936.0,3.4,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,41.0,3.0,HARD,29.0,True,1,14.0,True,,99.919,False,False,17.2,16.8,43.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,42.0,3.0,HARD,30.0,True,1,14.0,True,,98.799,False,False,17.3,16.8,43.0,936.0,2.9,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,43.0,3.0,HARD,31.0,True,1,14.0,True,,98.783,False,False,17.2,16.8,43.0,936.1,3.8,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,44.0,3.0,HARD,32.0,True,1,15.0,True,,98.928,False,False,17.1,16.8,43.0,936.0,3.0,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,45.0,3.0,HARD,33.0,True,1,16.0,False,,103.454,True,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,46.0,4.0,SOFT,1.0,True,1,17.0,False,,114.485,False,True,17.0,16.7,43.0,936.2,5.0,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,47.0,4.0,SOFT,2.0,True,1,17.0,True,,96.511,False,False,17.1,16.7,43.0,936.2,3.4,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,48.0,4.0,SOFT,3.0,True,1,17.0,True,,96.649,False,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+OCO,Alpine,49.0,4.0,SOFT,4.0,True,1,17.0,True,,97.563,False,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,1.0,1.0,HARD,1.0,True,1,19.0,False,,114.609,False,False,18.0,18.0,51.0,935.8,2.7,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,2.0,1.0,HARD,2.0,True,1,19.0,True,,102.556,False,False,18.0,18.2,50.0,935.9,2.1,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,3.0,1.0,HARD,3.0,True,1,19.0,True,,100.669,False,False,18.0,18.0,50.0,935.9,1.1,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,4.0,1.0,HARD,4.0,True,1,18.0,True,,100.459,False,False,18.0,17.9,50.0,936.0,2.7,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,5.0,1.0,HARD,5.0,True,1,18.0,True,,99.498,False,False,18.0,17.7,51.0,935.9,3.3,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,6.0,1.0,HARD,6.0,True,1,18.0,True,,99.75,False,False,17.9,17.7,51.0,935.9,2.0,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,7.0,1.0,HARD,7.0,True,1,18.0,True,,99.581,False,False,17.9,17.7,50.0,935.9,2.7,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,8.0,1.0,HARD,8.0,True,1,18.0,True,,99.93,False,False,17.9,17.6,50.0,936.0,3.9,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,9.0,1.0,HARD,9.0,True,1,16.0,True,,99.566,False,False,17.9,17.6,51.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,10.0,1.0,HARD,10.0,True,1,14.0,True,,99.756,False,False,17.9,17.7,50.0,936.0,2.0,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,11.0,1.0,HARD,11.0,True,1,8.0,True,,100.916,False,False,17.8,17.6,51.0,936.0,1.8,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,12.0,1.0,HARD,12.0,True,1,7.0,True,,101.845,False,False,17.9,17.7,51.0,936.0,1.7,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,13.0,1.0,HARD,13.0,True,1,10.0,True,,102.69,False,False,17.9,17.5,50.0,935.8,2.1,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,14.0,1.0,HARD,14.0,True,1,10.0,True,,102.256,False,False,17.8,17.5,50.0,936.1,2.5,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,15.0,1.0,HARD,15.0,True,1,10.0,True,,102.233,False,False,17.7,17.5,50.0,936.0,2.5,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,16.0,1.0,HARD,16.0,True,1,11.0,True,,103.358,False,False,17.7,17.4,50.0,936.0,3.9,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,17.0,1.0,HARD,17.0,True,1,16.0,False,,107.928,True,False,17.7,17.4,50.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,18.0,2.0,MEDIUM,1.0,True,1,19.0,False,,115.486,False,True,17.7,17.3,50.0,936.2,2.1,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,19.0,2.0,MEDIUM,2.0,True,1,19.0,True,,99.697,False,False,17.6,17.3,50.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,20.0,2.0,MEDIUM,3.0,True,1,19.0,True,,99.349,False,False,17.7,17.5,49.0,936.0,2.1,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,21.0,2.0,MEDIUM,4.0,True,1,19.0,True,,99.342,False,False,17.6,17.4,49.0,936.1,3.4,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,22.0,2.0,MEDIUM,5.0,True,1,19.0,True,,99.177,False,False,17.6,17.2,49.0,936.0,2.4,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,23.0,2.0,MEDIUM,6.0,True,1,19.0,True,,99.193,False,False,17.6,17.3,48.0,936.1,3.1,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,24.0,2.0,MEDIUM,7.0,True,1,19.0,True,,98.631,False,False,17.5,17.1,49.0,936.0,3.5,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,25.0,2.0,MEDIUM,8.0,True,1,19.0,True,,99.697,False,False,17.6,17.2,48.0,936.0,3.3,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,26.0,2.0,MEDIUM,9.0,True,1,18.0,True,,98.693,False,False,17.6,17.1,48.0,936.0,3.3,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,27.0,2.0,MEDIUM,10.0,True,1,17.0,True,,98.676,False,False,17.5,17.1,47.0,936.0,4.9,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,28.0,2.0,MEDIUM,11.0,True,1,17.0,True,,98.594,False,False,17.5,17.1,46.0,936.1,3.0,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,29.0,2.0,MEDIUM,12.0,True,1,16.0,True,,98.756,False,False,17.5,17.0,47.0,936.1,4.1,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,30.0,2.0,MEDIUM,13.0,True,1,16.0,True,,99.452,False,False,17.5,17.1,46.0,936.0,3.4,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,31.0,2.0,MEDIUM,14.0,True,1,16.0,True,,100.085,False,False,17.5,17.1,46.0,936.0,4.5,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,32.0,2.0,MEDIUM,15.0,True,1,17.0,True,,100.589,False,False,17.5,17.0,46.0,936.3,3.2,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,33.0,2.0,MEDIUM,16.0,True,1,17.0,True,,100.195,False,False,17.4,17.0,45.0,936.0,3.5,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,34.0,2.0,MEDIUM,17.0,True,1,17.0,True,,100.828,False,False,17.3,17.0,45.0,936.1,1.7,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,35.0,2.0,MEDIUM,18.0,True,1,18.0,False,,107.595,True,False,17.4,17.0,44.0,936.1,3.0,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,36.0,3.0,HARD,1.0,True,1,18.0,False,,117.069,False,True,17.4,16.9,44.0,936.1,2.7,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,37.0,3.0,HARD,2.0,True,1,18.0,True,,97.506,False,False,17.3,16.9,43.0,936.1,3.4,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,38.0,3.0,HARD,3.0,True,1,18.0,True,,97.092,False,False,17.3,16.9,43.0,936.0,4.0,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,39.0,3.0,HARD,4.0,True,1,18.0,True,,96.89,False,False,17.3,16.8,43.0,936.0,3.4,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,40.0,3.0,HARD,5.0,True,1,18.0,False,,99.608,False,False,17.2,16.8,43.0,935.9,3.2,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,41.0,3.0,HARD,6.0,True,1,18.0,True,,98.3,False,False,17.2,16.8,43.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,42.0,3.0,HARD,7.0,True,1,18.0,True,,98.341,False,False,17.2,16.8,43.0,936.1,4.7,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,43.0,3.0,HARD,8.0,True,1,18.0,True,,97.062,False,False,17.1,16.8,43.0,936.1,3.2,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,44.0,3.0,HARD,9.0,True,1,18.0,True,,96.621,False,False,17.1,16.8,43.0,936.0,3.0,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,45.0,3.0,HARD,10.0,True,1,18.0,False,,96.762,False,False,17.1,16.7,43.0,936.2,4.4,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,46.0,3.0,HARD,11.0,True,1,18.0,True,,96.601,False,False,17.0,16.7,43.0,936.2,5.0,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,47.0,3.0,HARD,12.0,True,1,18.0,True,,96.728,False,False,17.1,16.7,43.0,936.2,3.4,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,48.0,3.0,HARD,13.0,True,1,18.0,True,,98.301,False,False,17.1,16.7,43.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+BOT,Kick Sauber,49.0,3.0,HARD,14.0,True,1,18.0,True,,98.738,False,False,17.1,16.7,43.0,936.1,4.0,False,2024,22,Las Vegas Grand Prix
+ALB,Williams,1.0,1.0,MEDIUM,1.0,True,1,16.0,False,,113.147,False,False,18.0,18.0,51.0,935.8,2.7,False,2024,22,Las Vegas Grand Prix
+ALB,Williams,2.0,1.0,MEDIUM,2.0,True,1,17.0,True,,102.776,False,False,18.0,18.2,50.0,936.0,1.2,False,2024,22,Las Vegas Grand Prix
+ALB,Williams,3.0,1.0,MEDIUM,3.0,True,1,17.0,True,,100.535,False,False,18.0,18.0,50.0,935.9,1.1,False,2024,22,Las Vegas Grand Prix
+ALB,Williams,4.0,1.0,MEDIUM,4.0,True,1,16.0,True,,100.351,False,False,18.0,17.9,50.0,936.0,2.7,False,2024,22,Las Vegas Grand Prix
+ALB,Williams,5.0,1.0,MEDIUM,5.0,True,1,16.0,True,,99.537,False,False,18.0,17.7,51.0,935.9,3.3,False,2024,22,Las Vegas Grand Prix
+ALB,Williams,6.0,1.0,MEDIUM,6.0,True,1,16.0,True,,98.803,False,False,17.9,17.7,51.0,935.9,2.0,False,2024,22,Las Vegas Grand Prix
+ALB,Williams,7.0,1.0,MEDIUM,7.0,True,1,16.0,True,,99.597,False,False,17.9,17.7,50.0,935.9,2.7,False,2024,22,Las Vegas Grand Prix
+ALB,Williams,8.0,1.0,MEDIUM,8.0,True,1,16.0,True,,99.714,False,False,17.9,17.6,50.0,936.0,3.9,False,2024,22,Las Vegas Grand Prix
+ALB,Williams,9.0,1.0,MEDIUM,9.0,True,1,18.0,False,,104.883,True,False,17.9,17.6,51.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+ALB,Williams,10.0,2.0,HARD,1.0,True,1,19.0,False,,116.773,False,True,17.9,17.7,50.0,936.0,2.0,False,2024,22,Las Vegas Grand Prix
+ALB,Williams,11.0,2.0,HARD,2.0,True,1,19.0,True,,99.066,False,False,17.8,17.6,51.0,936.0,1.8,False,2024,22,Las Vegas Grand Prix
+ALB,Williams,12.0,2.0,HARD,3.0,True,1,17.0,True,,99.211,False,False,17.9,17.5,50.0,936.0,2.4,False,2024,22,Las Vegas Grand Prix
+ALB,Williams,13.0,2.0,HARD,4.0,True,1,16.0,True,,98.6,False,False,17.9,17.5,50.0,935.8,2.1,False,2024,22,Las Vegas Grand Prix
+ALB,Williams,14.0,2.0,HARD,5.0,True,1,16.0,True,,98.768,False,False,17.8,17.5,50.0,936.1,2.5,False,2024,22,Las Vegas Grand Prix
+ALB,Williams,15.0,2.0,HARD,6.0,True,1,14.0,True,,98.866,False,False,17.7,17.5,50.0,936.0,2.5,False,2024,22,Las Vegas Grand Prix
+ALB,Williams,16.0,2.0,HARD,7.0,True,1,13.0,True,,99.506,False,False,17.7,17.4,50.0,936.0,3.9,False,2024,22,Las Vegas Grand Prix
+ALB,Williams,17.0,2.0,HARD,8.0,True,1,11.0,True,,100.51,False,False,17.7,17.4,50.0,936.2,3.2,False,2024,22,Las Vegas Grand Prix
+ALB,Williams,18.0,2.0,HARD,9.0,True,1,9.0,True,,98.525,False,False,17.6,17.3,50.0,936.2,3.0,False,2024,22,Las Vegas Grand Prix
+ALB,Williams,19.0,2.0,HARD,10.0,True,1,9.0,True,,98.66,False,False,17.6,17.3,50.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+ALB,Williams,20.0,2.0,HARD,11.0,True,1,9.0,True,,98.046,False,False,17.7,17.5,49.0,936.0,2.1,False,2024,22,Las Vegas Grand Prix
+ALB,Williams,21.0,2.0,HARD,12.0,True,1,9.0,True,,98.008,False,False,17.6,17.4,49.0,935.9,3.3,False,2024,22,Las Vegas Grand Prix
+ALB,Williams,22.0,2.0,HARD,13.0,True,1,10.0,True,,99.147,False,False,17.6,17.2,49.0,936.0,2.4,False,2024,22,Las Vegas Grand Prix
+ALB,Williams,23.0,2.0,HARD,14.0,True,1,10.0,True,,99.713,False,False,17.6,17.3,48.0,936.1,3.1,False,2024,22,Las Vegas Grand Prix
+ALB,Williams,24.0,2.0,HARD,15.0,True,1,10.0,True,,100.174,False,False,17.6,17.2,49.0,935.9,3.4,False,2024,22,Las Vegas Grand Prix
+ALB,Williams,25.0,2.0,HARD,16.0,True,1,14.0,False,,109.105,True,False,17.6,17.2,48.0,936.0,3.3,False,2024,22,Las Vegas Grand Prix
+GAS,Alpine,1.0,1.0,MEDIUM,1.0,True,1,4.0,False,,105.33,False,False,18.0,18.0,51.0,935.8,2.7,False,2024,22,Las Vegas Grand Prix
+GAS,Alpine,2.0,1.0,MEDIUM,2.0,True,1,4.0,True,,99.956,False,False,18.0,18.2,50.0,936.0,1.2,False,2024,22,Las Vegas Grand Prix
+GAS,Alpine,3.0,1.0,MEDIUM,3.0,True,1,4.0,True,,99.234,False,False,18.0,18.0,50.0,935.9,1.1,False,2024,22,Las Vegas Grand Prix
+GAS,Alpine,4.0,1.0,MEDIUM,4.0,True,1,5.0,True,,99.635,False,False,18.0,17.9,50.0,936.0,2.7,False,2024,22,Las Vegas Grand Prix
+GAS,Alpine,5.0,1.0,MEDIUM,5.0,True,1,5.0,True,,99.24,False,False,17.9,17.8,50.0,935.9,2.7,False,2024,22,Las Vegas Grand Prix
+GAS,Alpine,6.0,1.0,MEDIUM,6.0,True,1,5.0,True,,99.408,False,False,17.9,17.7,51.0,935.9,2.0,False,2024,22,Las Vegas Grand Prix
+GAS,Alpine,7.0,1.0,MEDIUM,7.0,True,1,5.0,True,,99.668,False,False,17.9,17.7,50.0,935.9,2.7,False,2024,22,Las Vegas Grand Prix
+GAS,Alpine,8.0,1.0,MEDIUM,8.0,True,1,6.0,True,,101.258,False,False,17.9,17.6,50.0,935.9,2.9,False,2024,22,Las Vegas Grand Prix
+GAS,Alpine,9.0,1.0,MEDIUM,9.0,True,1,4.0,True,,101.862,False,False,17.9,17.6,51.0,936.0,3.1,False,2024,22,Las Vegas Grand Prix
+GAS,Alpine,10.0,1.0,MEDIUM,10.0,True,1,9.0,False,,106.263,True,False,17.9,17.7,50.0,936.0,2.0,False,2024,22,Las Vegas Grand Prix
+GAS,Alpine,11.0,2.0,HARD,1.0,True,1,16.0,False,,116.714,False,True,17.9,17.6,51.0,935.9,3.1,False,2024,22,Las Vegas Grand Prix
+GAS,Alpine,12.0,2.0,HARD,2.0,True,1,13.0,True,,98.621,False,False,17.9,17.7,51.0,936.0,1.7,False,2024,22,Las Vegas Grand Prix
+GAS,Alpine,13.0,2.0,HARD,3.0,True,1,13.0,True,,98.314,False,False,17.9,17.5,50.0,935.8,2.1,False,2024,22,Las Vegas Grand Prix
+GAS,Alpine,14.0,2.0,HARD,4.0,True,1,13.0,True,,100.248,False,False,17.8,17.5,50.0,936.1,2.5,False,2024,22,Las Vegas Grand Prix
+GAS,Alpine,15.0,2.0,HARD,5.0,True,1,18.0,False,,111.222,True,False,17.7,17.5,50.0,936.0,2.5,False,2024,22,Las Vegas Grand Prix

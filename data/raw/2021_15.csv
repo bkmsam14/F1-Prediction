@@ -1,0 +1,1026 @@
+Driver,Team,LapNumber,Stint,Compound,TyreLife,FreshTyre,TrackStatus,Position,IsAccurate,Deleted,LapTimeSec,PitInLap,PitOutLap,AirTemp,TrackTemp,Humidity,Pressure,WindSpeed,Rainfall,Year,Round,EventName
+HAM,Mercedes,1.0,1.0,MEDIUM,1.0,True,1,7.0,False,,109.826,False,False,19.2,22.0,58.8,1023.2,0.3,False,2021,15,Russian Grand Prix
+HAM,Mercedes,2.0,1.0,MEDIUM,2.0,True,12,6.0,True,,102.034,False,False,19.2,22.1,59.0,1023.3,0.1,False,2021,15,Russian Grand Prix
+HAM,Mercedes,3.0,1.0,MEDIUM,3.0,True,1,6.0,True,,102.1,False,False,19.2,22.0,59.3,1023.2,0.4,False,2021,15,Russian Grand Prix
+HAM,Mercedes,4.0,1.0,MEDIUM,4.0,True,1,6.0,True,,102.734,False,False,19.3,22.0,59.6,1023.2,0.6,False,2021,15,Russian Grand Prix
+HAM,Mercedes,5.0,1.0,MEDIUM,5.0,True,1,6.0,True,,102.718,False,False,19.3,21.9,59.2,1023.2,0.3,False,2021,15,Russian Grand Prix
+HAM,Mercedes,6.0,1.0,MEDIUM,6.0,True,1,6.0,True,,102.414,False,False,19.3,22.0,59.0,1023.2,0.1,False,2021,15,Russian Grand Prix
+HAM,Mercedes,7.0,1.0,MEDIUM,7.0,True,1,6.0,True,,102.3,False,False,19.4,22.0,59.2,1023.2,0.5,False,2021,15,Russian Grand Prix
+HAM,Mercedes,8.0,1.0,MEDIUM,8.0,True,1,6.0,True,,102.076,False,False,19.3,22.0,60.1,1023.2,0.4,False,2021,15,Russian Grand Prix
+HAM,Mercedes,9.0,1.0,MEDIUM,9.0,True,1,6.0,True,,102.134,False,False,19.3,21.9,60.6,1023.2,0.2,False,2021,15,Russian Grand Prix
+HAM,Mercedes,10.0,1.0,MEDIUM,10.0,True,1,6.0,True,,102.211,False,False,19.3,21.9,60.3,1023.2,0.5,False,2021,15,Russian Grand Prix
+HAM,Mercedes,11.0,1.0,MEDIUM,11.0,True,1,6.0,True,,102.348,False,False,19.3,21.9,60.4,1023.1,0.3,False,2021,15,Russian Grand Prix
+HAM,Mercedes,12.0,1.0,MEDIUM,12.0,True,1,5.0,True,,102.263,False,False,19.4,22.0,60.3,1023.1,0.1,False,2021,15,Russian Grand Prix
+HAM,Mercedes,13.0,1.0,MEDIUM,13.0,True,1,4.0,True,,101.953,False,False,19.3,22.0,60.4,1023.1,0.4,False,2021,15,Russian Grand Prix
+HAM,Mercedes,14.0,1.0,MEDIUM,14.0,True,1,4.0,True,,101.942,False,False,19.4,21.9,60.7,1023.0,0.4,False,2021,15,Russian Grand Prix
+HAM,Mercedes,15.0,1.0,MEDIUM,15.0,True,1,3.0,True,,101.434,False,False,19.4,22.0,60.7,1023.0,0.1,False,2021,15,Russian Grand Prix
+HAM,Mercedes,16.0,1.0,MEDIUM,16.0,True,1,3.0,True,,101.491,False,False,19.3,21.8,60.9,1023.0,0.1,False,2021,15,Russian Grand Prix
+HAM,Mercedes,17.0,1.0,MEDIUM,17.0,True,1,3.0,True,,101.552,False,False,19.4,21.8,60.9,1023.0,0.1,False,2021,15,Russian Grand Prix
+HAM,Mercedes,18.0,1.0,MEDIUM,18.0,True,1,3.0,True,,101.478,False,False,19.4,21.9,61.2,1023.1,0.1,False,2021,15,Russian Grand Prix
+HAM,Mercedes,19.0,1.0,MEDIUM,19.0,True,1,3.0,True,,101.642,False,False,19.4,21.8,61.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+HAM,Mercedes,20.0,1.0,MEDIUM,20.0,True,1,3.0,True,,101.799,False,False,19.5,21.8,61.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+HAM,Mercedes,21.0,1.0,MEDIUM,21.0,True,1,3.0,True,,101.787,False,False,19.5,21.8,61.3,1023.0,0.2,False,2021,15,Russian Grand Prix
+HAM,Mercedes,22.0,1.0,MEDIUM,22.0,True,1,2.0,True,,101.381,False,False,19.4,21.8,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+HAM,Mercedes,23.0,1.0,MEDIUM,23.0,True,1,2.0,True,,100.281,False,False,19.4,21.8,61.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+HAM,Mercedes,24.0,1.0,MEDIUM,24.0,True,1,2.0,True,,99.908,False,False,19.5,21.8,60.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+HAM,Mercedes,25.0,1.0,MEDIUM,25.0,True,1,2.0,True,,100.051,False,False,19.4,21.8,61.1,1023.0,0.3,False,2021,15,Russian Grand Prix
+HAM,Mercedes,26.0,1.0,MEDIUM,26.0,True,1,4.0,False,,105.751,True,False,19.4,21.7,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+HAM,Mercedes,27.0,2.0,HARD,1.0,True,1,9.0,False,,119.008,False,True,19.4,21.7,60.9,1023.0,0.5,False,2021,15,Russian Grand Prix
+HAM,Mercedes,28.0,2.0,HARD,2.0,True,1,8.0,True,,100.471,False,False,19.4,21.6,60.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+HAM,Mercedes,29.0,2.0,HARD,3.0,True,1,7.0,True,,98.844,False,False,19.4,21.6,60.9,1023.0,0.5,False,2021,15,Russian Grand Prix
+HAM,Mercedes,30.0,2.0,HARD,4.0,True,1,5.0,True,,98.244,False,False,19.3,21.5,61.1,1023.0,0.4,False,2021,15,Russian Grand Prix
+HAM,Mercedes,31.0,2.0,HARD,5.0,True,1,5.0,True,,98.009,False,False,19.3,21.5,61.0,1023.0,0.1,False,2021,15,Russian Grand Prix
+HAM,Mercedes,32.0,2.0,HARD,6.0,True,1,5.0,True,,98.134,False,False,19.4,21.5,61.4,1022.9,0.1,False,2021,15,Russian Grand Prix
+HAM,Mercedes,33.0,2.0,HARD,7.0,True,1,5.0,True,,98.316,False,False,19.4,21.5,61.7,1022.9,0.3,False,2021,15,Russian Grand Prix
+HAM,Mercedes,34.0,2.0,HARD,8.0,True,1,5.0,True,,98.007,False,False,19.4,21.5,61.7,1022.9,0.3,False,2021,15,Russian Grand Prix
+HAM,Mercedes,35.0,2.0,HARD,9.0,True,1,4.0,True,,98.2,False,False,19.4,21.4,62.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+HAM,Mercedes,36.0,2.0,HARD,10.0,True,1,3.0,True,,98.273,False,False,19.4,21.4,62.4,1023.0,0.4,False,2021,15,Russian Grand Prix
+HAM,Mercedes,37.0,2.0,HARD,11.0,True,1,2.0,True,,97.77,False,False,19.4,21.4,62.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+HAM,Mercedes,38.0,2.0,HARD,12.0,True,1,2.0,True,,97.689,False,False,19.4,21.3,62.7,1023.0,0.0,False,2021,15,Russian Grand Prix
+HAM,Mercedes,39.0,2.0,HARD,13.0,True,1,2.0,True,,97.719,False,False,19.4,21.3,62.7,1023.0,0.0,False,2021,15,Russian Grand Prix
+HAM,Mercedes,40.0,2.0,HARD,14.0,True,1,2.0,True,,97.608,False,False,19.3,21.4,62.9,1023.1,0.3,False,2021,15,Russian Grand Prix
+HAM,Mercedes,41.0,2.0,HARD,15.0,True,1,2.0,True,,97.832,False,False,19.3,21.3,63.0,1022.9,0.2,False,2021,15,Russian Grand Prix
+HAM,Mercedes,42.0,2.0,HARD,16.0,True,1,2.0,True,,97.678,False,False,19.4,21.3,63.8,1023.0,0.3,False,2021,15,Russian Grand Prix
+HAM,Mercedes,43.0,2.0,HARD,17.0,True,1,2.0,True,,97.575,False,False,19.4,21.1,63.6,1023.0,0.1,False,2021,15,Russian Grand Prix
+HAM,Mercedes,44.0,2.0,HARD,18.0,True,1,2.0,True,,97.789,False,False,19.4,21.1,63.6,1023.0,0.1,False,2021,15,Russian Grand Prix
+HAM,Mercedes,45.0,2.0,HARD,19.0,True,1,2.0,True,,98.092,False,False,19.3,21.2,62.8,1023.0,0.2,False,2021,15,Russian Grand Prix
+HAM,Mercedes,46.0,2.0,HARD,20.0,True,1,2.0,True,,98.942,False,False,19.3,21.1,62.1,1022.9,0.2,False,2021,15,Russian Grand Prix
+HAM,Mercedes,47.0,2.0,HARD,21.0,True,1,2.0,True,,102.612,False,False,19.2,21.1,62.1,1022.9,0.2,False,2021,15,Russian Grand Prix
+HAM,Mercedes,48.0,2.0,HARD,22.0,True,12,2.0,True,,115.73,False,False,18.9,21.1,62.4,1022.9,0.3,True,2021,15,Russian Grand Prix
+HAM,Mercedes,49.0,2.0,HARD,23.0,True,12,2.0,False,,116.879,True,False,18.7,21.0,62.7,1023.0,0.0,True,2021,15,Russian Grand Prix
+HAM,Mercedes,50.0,3.0,INTERMEDIATE,1.0,True,1,2.0,False,,126.316,False,True,18.5,20.9,63.3,1023.1,0.7,True,2021,15,Russian Grand Prix
+HAM,Mercedes,51.0,3.0,INTERMEDIATE,2.0,True,12,1.0,True,,113.532,False,False,18.2,20.7,65.7,1023.1,0.8,True,2021,15,Russian Grand Prix
+HAM,Mercedes,52.0,3.0,INTERMEDIATE,3.0,True,12,1.0,True,,112.659,False,False,18.0,19.6,69.8,1023.0,0.7,True,2021,15,Russian Grand Prix
+HAM,Mercedes,53.0,3.0,INTERMEDIATE,4.0,True,1,1.0,True,,111.465,False,False,17.8,19.6,72.4,1023.1,0.2,True,2021,15,Russian Grand Prix
+VER,Red Bull Racing,1.0,1.0,HARD,1.0,True,1,17.0,False,,114.968,False,False,19.2,22.0,58.8,1023.2,0.3,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,2.0,1.0,HARD,2.0,True,12,16.0,True,,105.39,False,False,19.2,22.1,59.0,1023.3,0.1,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,3.0,1.0,HARD,3.0,True,1,16.0,True,,103.964,False,False,19.2,22.0,59.3,1023.2,0.4,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,4.0,1.0,HARD,4.0,True,1,15.0,True,,101.814,False,False,19.3,22.0,59.6,1023.2,0.6,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,5.0,1.0,HARD,5.0,True,1,15.0,True,,102.08,False,False,19.3,21.9,59.2,1023.2,0.3,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,6.0,1.0,HARD,6.0,True,1,14.0,True,,102.521,False,False,19.3,22.0,59.0,1023.2,0.1,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,7.0,1.0,HARD,7.0,True,1,14.0,True,,102.384,False,False,19.4,22.0,59.8,1023.1,0.2,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,8.0,1.0,HARD,8.0,True,1,13.0,True,,101.703,False,False,19.3,22.0,60.1,1023.2,0.4,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,9.0,1.0,HARD,9.0,True,1,13.0,True,,101.952,False,False,19.3,21.9,60.6,1023.2,0.2,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,10.0,1.0,HARD,10.0,True,1,12.0,True,,103.052,False,False,19.3,21.9,60.3,1023.2,0.5,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,11.0,1.0,HARD,11.0,True,1,12.0,True,,102.048,False,False,19.3,21.9,60.4,1023.1,0.3,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,12.0,1.0,HARD,12.0,True,1,12.0,True,,102.3,False,False,19.4,22.0,60.3,1023.1,0.1,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,13.0,1.0,HARD,13.0,True,1,10.0,True,,101.548,False,False,19.3,22.0,60.4,1023.1,0.4,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,14.0,1.0,HARD,14.0,True,1,9.0,True,,101.676,False,False,19.4,21.9,60.7,1023.0,0.4,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,15.0,1.0,HARD,15.0,True,1,6.0,True,,101.745,False,False,19.4,22.0,60.7,1023.0,0.1,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,16.0,1.0,HARD,16.0,True,1,6.0,True,,100.295,False,False,19.3,21.8,60.9,1023.0,0.1,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,17.0,1.0,HARD,17.0,True,1,6.0,True,,100.272,False,False,19.4,21.9,61.2,1023.1,0.1,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,18.0,1.0,HARD,18.0,True,1,6.0,True,,100.178,False,False,19.4,21.9,61.2,1023.1,0.1,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,19.0,1.0,HARD,19.0,True,1,6.0,True,,100.602,False,False,19.4,21.8,61.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,20.0,1.0,HARD,20.0,True,1,6.0,True,,101.386,False,False,19.5,21.8,61.3,1023.0,0.2,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,21.0,1.0,HARD,21.0,True,1,6.0,True,,101.095,False,False,19.5,21.8,61.3,1023.0,0.2,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,22.0,1.0,HARD,22.0,True,1,5.0,True,,101.555,False,False,19.4,21.8,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,23.0,1.0,HARD,23.0,True,1,5.0,True,,101.112,False,False,19.4,21.8,61.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,24.0,1.0,HARD,24.0,True,1,5.0,True,,101.239,False,False,19.5,21.8,60.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,25.0,1.0,HARD,25.0,True,1,5.0,True,,101.044,False,False,19.4,21.8,61.1,1023.0,0.3,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,26.0,1.0,HARD,26.0,True,1,6.0,False,,105.393,True,False,19.4,21.7,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,27.0,2.0,MEDIUM,1.0,True,1,12.0,False,,119.772,False,True,19.4,21.7,60.9,1023.0,0.5,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,28.0,2.0,MEDIUM,2.0,True,1,11.0,True,,98.396,False,False,19.4,21.6,60.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,29.0,2.0,MEDIUM,3.0,True,1,10.0,True,,98.91,False,False,19.4,21.6,60.9,1023.0,0.5,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,30.0,2.0,MEDIUM,4.0,True,1,10.0,True,,99.676,False,False,19.3,21.5,61.1,1023.0,0.4,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,31.0,2.0,MEDIUM,5.0,True,1,10.0,True,,101.151,False,False,19.3,21.5,61.0,1023.0,0.1,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,32.0,2.0,MEDIUM,6.0,True,1,9.0,True,,99.978,False,False,19.4,21.5,61.4,1022.9,0.1,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,33.0,2.0,MEDIUM,7.0,True,1,8.0,True,,101.65,False,False,19.4,21.5,61.7,1022.9,0.3,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,34.0,2.0,MEDIUM,8.0,True,1,8.0,True,,100.528,False,False,19.4,21.5,61.7,1022.9,0.3,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,35.0,2.0,MEDIUM,9.0,True,1,8.0,True,,99.977,False,False,19.4,21.4,62.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,36.0,2.0,MEDIUM,10.0,True,1,7.0,True,,100.32,False,False,19.4,21.4,62.4,1023.0,0.4,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,37.0,2.0,MEDIUM,11.0,True,1,6.0,True,,100.972,False,False,19.4,21.4,62.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,38.0,2.0,MEDIUM,12.0,True,1,7.0,True,,102.004,False,False,19.4,21.3,62.7,1023.0,0.0,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,39.0,2.0,MEDIUM,13.0,True,1,7.0,True,,100.979,False,False,19.3,21.4,62.5,1022.9,0.2,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,40.0,2.0,MEDIUM,14.0,True,1,7.0,True,,100.444,False,False,19.3,21.4,62.9,1023.1,0.3,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,41.0,2.0,MEDIUM,15.0,True,1,7.0,True,,100.237,False,False,19.3,21.3,63.0,1022.9,0.2,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,42.0,2.0,MEDIUM,16.0,True,1,7.0,True,,99.356,False,False,19.4,21.3,63.8,1023.0,0.3,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,43.0,2.0,MEDIUM,17.0,True,1,7.0,True,,99.642,False,False,19.4,21.1,63.6,1023.0,0.1,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,44.0,2.0,MEDIUM,18.0,True,1,7.0,True,,99.3,False,False,19.3,21.1,63.7,1022.9,0.1,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,45.0,2.0,MEDIUM,19.0,True,1,7.0,True,,99.806,False,False,19.3,21.2,62.8,1023.0,0.2,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,46.0,2.0,MEDIUM,20.0,True,1,7.0,True,,100.497,False,False,19.3,21.1,62.1,1022.9,0.2,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,47.0,2.0,MEDIUM,21.0,True,12,7.0,True,,106.932,False,False,19.2,21.1,62.1,1022.9,0.1,False,2021,15,Russian Grand Prix
+VER,Red Bull Racing,48.0,2.0,MEDIUM,22.0,True,12,6.0,False,,123.08,True,False,18.8,21.1,62.4,1022.9,0.3,True,2021,15,Russian Grand Prix
+VER,Red Bull Racing,49.0,3.0,INTERMEDIATE,1.0,True,1,7.0,False,,127.65,False,True,18.6,20.9,63.3,1023.1,0.7,True,2021,15,Russian Grand Prix
+VER,Red Bull Racing,50.0,3.0,INTERMEDIATE,2.0,True,12,3.0,True,,112.546,False,False,18.5,20.8,63.9,1023.1,0.5,True,2021,15,Russian Grand Prix
+VER,Red Bull Racing,51.0,3.0,INTERMEDIATE,3.0,True,12,2.0,True,,112.992,False,False,18.2,20.2,67.9,1023.0,0.9,True,2021,15,Russian Grand Prix
+VER,Red Bull Racing,52.0,3.0,INTERMEDIATE,4.0,True,1,2.0,True,,111.87,False,False,18.0,19.6,70.5,1023.1,0.4,True,2021,15,Russian Grand Prix
+VER,Red Bull Racing,53.0,3.0,INTERMEDIATE,5.0,True,1,2.0,True,,112.291,False,False,17.7,19.6,71.9,1023.1,0.9,True,2021,15,Russian Grand Prix
+SAI,Ferrari,1.0,1.0,MEDIUM,1.0,True,1,1.0,False,,102.997,False,False,19.2,22.0,58.8,1023.2,0.3,False,2021,15,Russian Grand Prix
+SAI,Ferrari,2.0,1.0,MEDIUM,2.0,True,12,1.0,True,,102.076,False,False,19.2,22.1,59.0,1023.3,0.1,False,2021,15,Russian Grand Prix
+SAI,Ferrari,3.0,1.0,MEDIUM,3.0,True,1,1.0,True,,101.668,False,False,19.2,22.0,59.6,1023.2,0.3,False,2021,15,Russian Grand Prix
+SAI,Ferrari,4.0,1.0,MEDIUM,4.0,True,1,1.0,True,,101.533,False,False,19.3,22.0,59.6,1023.2,0.6,False,2021,15,Russian Grand Prix
+SAI,Ferrari,5.0,1.0,MEDIUM,5.0,True,1,1.0,True,,101.396,False,False,19.3,21.9,59.2,1023.2,0.3,False,2021,15,Russian Grand Prix
+SAI,Ferrari,6.0,1.0,MEDIUM,6.0,True,1,1.0,True,,101.734,False,False,19.3,22.0,59.0,1023.2,0.1,False,2021,15,Russian Grand Prix
+SAI,Ferrari,7.0,1.0,MEDIUM,7.0,True,1,1.0,True,,102.291,False,False,19.4,22.0,59.2,1023.2,0.5,False,2021,15,Russian Grand Prix
+SAI,Ferrari,8.0,1.0,MEDIUM,8.0,True,1,1.0,True,,102.444,False,False,19.3,22.0,60.1,1023.2,0.4,False,2021,15,Russian Grand Prix
+SAI,Ferrari,9.0,1.0,MEDIUM,9.0,True,1,1.0,True,,102.426,False,False,19.3,21.9,60.6,1023.2,0.2,False,2021,15,Russian Grand Prix
+SAI,Ferrari,10.0,1.0,MEDIUM,10.0,True,1,1.0,True,,102.336,False,False,19.3,21.9,60.3,1023.1,0.4,False,2021,15,Russian Grand Prix
+SAI,Ferrari,11.0,1.0,MEDIUM,11.0,True,1,1.0,True,,102.566,False,False,19.3,21.9,60.4,1023.1,0.3,False,2021,15,Russian Grand Prix
+SAI,Ferrari,12.0,1.0,MEDIUM,12.0,True,1,1.0,True,,102.81,False,False,19.4,22.0,60.3,1023.1,0.1,False,2021,15,Russian Grand Prix
+SAI,Ferrari,13.0,1.0,MEDIUM,13.0,True,1,2.0,True,,103.871,False,False,19.3,22.0,60.4,1023.1,0.4,False,2021,15,Russian Grand Prix
+SAI,Ferrari,14.0,1.0,MEDIUM,14.0,True,1,3.0,False,,108.223,True,False,19.4,21.9,60.7,1023.0,0.4,False,2021,15,Russian Grand Prix
+SAI,Ferrari,15.0,2.0,HARD,1.0,True,1,13.0,False,,121.968,False,True,19.4,22.0,60.7,1023.0,0.1,False,2021,15,Russian Grand Prix
+SAI,Ferrari,16.0,2.0,HARD,2.0,True,1,11.0,True,,100.86,False,False,19.3,21.8,60.9,1023.0,0.1,False,2021,15,Russian Grand Prix
+SAI,Ferrari,17.0,2.0,HARD,3.0,True,1,11.0,True,,101.118,False,False,19.4,21.9,61.2,1023.1,0.1,False,2021,15,Russian Grand Prix
+SAI,Ferrari,18.0,2.0,HARD,4.0,True,1,11.0,True,,100.677,False,False,19.4,21.9,61.2,1023.1,0.1,False,2021,15,Russian Grand Prix
+SAI,Ferrari,19.0,2.0,HARD,5.0,True,1,11.0,True,,100.797,False,False,19.4,21.8,61.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+SAI,Ferrari,20.0,2.0,HARD,6.0,True,1,11.0,True,,100.941,False,False,19.5,21.8,61.3,1023.0,0.2,False,2021,15,Russian Grand Prix
+SAI,Ferrari,21.0,2.0,HARD,7.0,True,1,11.0,True,,101.242,False,False,19.5,21.8,61.3,1023.0,0.2,False,2021,15,Russian Grand Prix
+SAI,Ferrari,22.0,2.0,HARD,8.0,True,1,11.0,True,,101.239,False,False,19.4,21.8,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+SAI,Ferrari,23.0,2.0,HARD,9.0,True,1,10.0,True,,101.272,False,False,19.4,21.8,61.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+SAI,Ferrari,24.0,2.0,HARD,10.0,True,1,10.0,True,,101.403,False,False,19.5,21.8,60.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+SAI,Ferrari,25.0,2.0,HARD,11.0,True,1,10.0,True,,101.402,False,False,19.4,21.8,61.1,1023.0,0.3,False,2021,15,Russian Grand Prix
+SAI,Ferrari,26.0,2.0,HARD,12.0,True,1,9.0,True,,101.356,False,False,19.4,21.7,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+SAI,Ferrari,27.0,2.0,HARD,13.0,True,1,6.0,True,,100.747,False,False,19.4,21.6,60.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+SAI,Ferrari,28.0,2.0,HARD,14.0,True,1,6.0,True,,100.792,False,False,19.4,21.6,60.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+SAI,Ferrari,29.0,2.0,HARD,15.0,True,1,6.0,True,,101.328,False,False,19.4,21.6,60.9,1023.0,0.5,False,2021,15,Russian Grand Prix
+SAI,Ferrari,30.0,2.0,HARD,16.0,True,1,7.0,True,,101.646,False,False,19.3,21.5,61.1,1023.0,0.4,False,2021,15,Russian Grand Prix
+SAI,Ferrari,31.0,2.0,HARD,17.0,True,1,7.0,True,,101.384,False,False,19.3,21.5,61.0,1023.0,0.1,False,2021,15,Russian Grand Prix
+SAI,Ferrari,32.0,2.0,HARD,18.0,True,1,7.0,True,,101.488,False,False,19.4,21.5,61.4,1022.9,0.1,False,2021,15,Russian Grand Prix
+SAI,Ferrari,33.0,2.0,HARD,19.0,True,1,6.0,True,,101.332,False,False,19.4,21.5,61.7,1022.9,0.3,False,2021,15,Russian Grand Prix
+SAI,Ferrari,34.0,2.0,HARD,20.0,True,1,6.0,True,,100.053,False,False,19.4,21.5,61.7,1022.9,0.3,False,2021,15,Russian Grand Prix
+SAI,Ferrari,35.0,2.0,HARD,21.0,True,1,6.0,True,,99.557,False,False,19.4,21.4,62.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+SAI,Ferrari,36.0,2.0,HARD,22.0,True,1,5.0,True,,99.9,False,False,19.4,21.4,62.4,1023.0,0.4,False,2021,15,Russian Grand Prix
+SAI,Ferrari,37.0,2.0,HARD,23.0,True,1,3.0,True,,99.391,False,False,19.4,21.4,62.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+SAI,Ferrari,38.0,2.0,HARD,24.0,True,1,3.0,True,,99.646,False,False,19.4,21.3,62.7,1023.0,0.0,False,2021,15,Russian Grand Prix
+SAI,Ferrari,39.0,2.0,HARD,25.0,True,1,3.0,True,,99.446,False,False,19.3,21.4,62.5,1022.9,0.2,False,2021,15,Russian Grand Prix
+SAI,Ferrari,40.0,2.0,HARD,26.0,True,1,3.0,True,,99.294,False,False,19.3,21.4,62.9,1023.1,0.3,False,2021,15,Russian Grand Prix
+SAI,Ferrari,41.0,2.0,HARD,27.0,True,1,3.0,True,,99.665,False,False,19.3,21.3,63.0,1022.9,0.2,False,2021,15,Russian Grand Prix
+SAI,Ferrari,42.0,2.0,HARD,28.0,True,1,3.0,True,,99.725,False,False,19.4,21.3,63.8,1023.0,0.3,False,2021,15,Russian Grand Prix
+SAI,Ferrari,43.0,2.0,HARD,29.0,True,1,3.0,True,,99.528,False,False,19.4,21.1,63.6,1023.0,0.1,False,2021,15,Russian Grand Prix
+SAI,Ferrari,44.0,2.0,HARD,30.0,True,1,3.0,True,,99.552,False,False,19.3,21.1,63.7,1022.9,0.1,False,2021,15,Russian Grand Prix
+SAI,Ferrari,45.0,2.0,HARD,31.0,True,1,3.0,True,,100.005,False,False,19.3,21.2,62.8,1023.0,0.2,False,2021,15,Russian Grand Prix
+SAI,Ferrari,46.0,2.0,HARD,32.0,True,1,3.0,True,,100.703,False,False,19.3,21.1,62.1,1022.9,0.2,False,2021,15,Russian Grand Prix
+SAI,Ferrari,47.0,2.0,HARD,33.0,True,12,4.0,True,,108.246,False,False,19.2,21.1,62.1,1022.9,0.1,False,2021,15,Russian Grand Prix
+SAI,Ferrari,48.0,2.0,HARD,34.0,True,21,7.0,False,,132.87,True,False,18.8,21.1,62.4,1022.9,0.3,True,2021,15,Russian Grand Prix
+SAI,Ferrari,49.0,3.0,INTERMEDIATE,7.0,False,1,8.0,False,,130.409,False,True,18.6,20.9,63.3,1023.1,0.7,True,2021,15,Russian Grand Prix
+SAI,Ferrari,50.0,3.0,INTERMEDIATE,8.0,False,12,6.0,True,,113.285,False,False,18.5,20.8,63.9,1023.1,0.5,True,2021,15,Russian Grand Prix
+SAI,Ferrari,51.0,3.0,INTERMEDIATE,9.0,False,12,3.0,True,,113.632,False,False,18.2,20.2,67.9,1023.0,0.9,True,2021,15,Russian Grand Prix
+SAI,Ferrari,52.0,3.0,INTERMEDIATE,10.0,False,1,3.0,True,,113.72,False,False,18.0,19.6,70.5,1023.1,0.4,True,2021,15,Russian Grand Prix
+SAI,Ferrari,53.0,3.0,INTERMEDIATE,11.0,False,1,3.0,True,,113.486,False,False,17.7,19.6,71.9,1023.1,0.9,True,2021,15,Russian Grand Prix
+RIC,McLaren,1.0,1.0,MEDIUM,1.0,True,1,5.0,False,,108.221,False,False,19.2,22.0,58.8,1023.2,0.3,False,2021,15,Russian Grand Prix
+RIC,McLaren,2.0,1.0,MEDIUM,2.0,True,12,5.0,True,,102.835,False,False,19.2,22.1,59.0,1023.3,0.1,False,2021,15,Russian Grand Prix
+RIC,McLaren,3.0,1.0,MEDIUM,3.0,True,1,5.0,True,,102.415,False,False,19.2,22.0,59.3,1023.2,0.4,False,2021,15,Russian Grand Prix
+RIC,McLaren,4.0,1.0,MEDIUM,4.0,True,1,5.0,True,,102.741,False,False,19.3,22.0,59.6,1023.2,0.6,False,2021,15,Russian Grand Prix
+RIC,McLaren,5.0,1.0,MEDIUM,5.0,True,1,5.0,True,,102.682,False,False,19.3,21.9,59.2,1023.2,0.3,False,2021,15,Russian Grand Prix
+RIC,McLaren,6.0,1.0,MEDIUM,6.0,True,1,5.0,True,,102.401,False,False,19.3,22.0,59.0,1023.2,0.1,False,2021,15,Russian Grand Prix
+RIC,McLaren,7.0,1.0,MEDIUM,7.0,True,1,5.0,True,,102.171,False,False,19.4,22.0,59.2,1023.2,0.5,False,2021,15,Russian Grand Prix
+RIC,McLaren,8.0,1.0,MEDIUM,8.0,True,1,5.0,True,,102.052,False,False,19.3,22.0,60.1,1023.2,0.4,False,2021,15,Russian Grand Prix
+RIC,McLaren,9.0,1.0,MEDIUM,9.0,True,1,5.0,True,,101.945,False,False,19.3,21.9,60.6,1023.2,0.2,False,2021,15,Russian Grand Prix
+RIC,McLaren,10.0,1.0,MEDIUM,10.0,True,1,5.0,True,,102.298,False,False,19.3,21.9,60.3,1023.1,0.4,False,2021,15,Russian Grand Prix
+RIC,McLaren,11.0,1.0,MEDIUM,11.0,True,1,5.0,True,,102.233,False,False,19.3,21.9,60.4,1023.1,0.3,False,2021,15,Russian Grand Prix
+RIC,McLaren,12.0,1.0,MEDIUM,12.0,True,1,4.0,True,,102.215,False,False,19.4,22.0,60.3,1023.1,0.1,False,2021,15,Russian Grand Prix
+RIC,McLaren,13.0,1.0,MEDIUM,13.0,True,1,3.0,True,,102.109,False,False,19.3,22.0,60.4,1023.1,0.4,False,2021,15,Russian Grand Prix
+RIC,McLaren,14.0,1.0,MEDIUM,14.0,True,1,2.0,True,,101.647,False,False,19.4,21.9,60.7,1023.0,0.4,False,2021,15,Russian Grand Prix
+RIC,McLaren,15.0,1.0,MEDIUM,15.0,True,1,2.0,True,,101.519,False,False,19.4,22.0,60.7,1023.0,0.1,False,2021,15,Russian Grand Prix
+RIC,McLaren,16.0,1.0,MEDIUM,16.0,True,1,2.0,True,,101.57,False,False,19.3,21.8,60.9,1023.0,0.1,False,2021,15,Russian Grand Prix
+RIC,McLaren,17.0,1.0,MEDIUM,17.0,True,1,2.0,True,,101.548,False,False,19.4,21.8,60.9,1023.0,0.1,False,2021,15,Russian Grand Prix
+RIC,McLaren,18.0,1.0,MEDIUM,18.0,True,1,2.0,True,,101.414,False,False,19.4,21.9,61.2,1023.1,0.1,False,2021,15,Russian Grand Prix
+RIC,McLaren,19.0,1.0,MEDIUM,19.0,True,1,2.0,True,,101.704,False,False,19.4,21.8,61.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+RIC,McLaren,20.0,1.0,MEDIUM,20.0,True,1,2.0,True,,101.789,False,False,19.5,21.8,61.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+RIC,McLaren,21.0,1.0,MEDIUM,21.0,True,1,2.0,True,,101.715,False,False,19.5,21.8,61.3,1023.0,0.2,False,2021,15,Russian Grand Prix
+RIC,McLaren,22.0,1.0,MEDIUM,22.0,True,1,6.0,False,,106.2,True,False,19.4,21.8,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+RIC,McLaren,23.0,2.0,HARD,1.0,True,1,14.0,False,,125.09,False,True,19.4,21.8,61.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+RIC,McLaren,24.0,2.0,HARD,2.0,True,1,13.0,True,,99.124,False,False,19.5,21.8,60.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+RIC,McLaren,25.0,2.0,HARD,3.0,True,1,13.0,True,,99.596,False,False,19.4,21.8,61.1,1023.0,0.3,False,2021,15,Russian Grand Prix
+RIC,McLaren,26.0,2.0,HARD,4.0,True,1,12.0,True,,99.92,False,False,19.4,21.7,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+RIC,McLaren,27.0,2.0,HARD,5.0,True,1,10.0,True,,100.208,False,False,19.4,21.6,60.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+RIC,McLaren,28.0,2.0,HARD,6.0,True,1,9.0,True,,99.48,False,False,19.4,21.6,60.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+RIC,McLaren,29.0,2.0,HARD,7.0,True,1,9.0,True,,99.787,False,False,19.4,21.6,60.9,1023.0,0.5,False,2021,15,Russian Grand Prix
+RIC,McLaren,30.0,2.0,HARD,8.0,True,1,9.0,True,,100.61,False,False,19.3,21.5,61.1,1023.0,0.4,False,2021,15,Russian Grand Prix
+RIC,McLaren,31.0,2.0,HARD,9.0,True,1,8.0,True,,100.31,False,False,19.3,21.5,61.0,1023.0,0.1,False,2021,15,Russian Grand Prix
+RIC,McLaren,32.0,2.0,HARD,10.0,True,1,8.0,True,,101.098,False,False,19.4,21.5,61.4,1022.9,0.1,False,2021,15,Russian Grand Prix
+RIC,McLaren,33.0,2.0,HARD,11.0,True,1,7.0,True,,101.532,False,False,19.4,21.5,61.7,1022.9,0.3,False,2021,15,Russian Grand Prix
+RIC,McLaren,34.0,2.0,HARD,12.0,True,1,7.0,True,,100.319,False,False,19.4,21.5,61.7,1022.9,0.3,False,2021,15,Russian Grand Prix
+RIC,McLaren,35.0,2.0,HARD,13.0,True,1,7.0,True,,99.761,False,False,19.4,21.4,62.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+RIC,McLaren,36.0,2.0,HARD,14.0,True,1,6.0,True,,99.935,False,False,19.4,21.4,62.4,1023.0,0.4,False,2021,15,Russian Grand Prix
+RIC,McLaren,37.0,2.0,HARD,15.0,True,1,4.0,True,,99.847,False,False,19.4,21.4,62.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+RIC,McLaren,38.0,2.0,HARD,16.0,True,1,4.0,True,,99.603,False,False,19.4,21.3,62.7,1023.0,0.0,False,2021,15,Russian Grand Prix
+RIC,McLaren,39.0,2.0,HARD,17.0,True,1,4.0,True,,99.683,False,False,19.3,21.4,62.5,1022.9,0.2,False,2021,15,Russian Grand Prix
+RIC,McLaren,40.0,2.0,HARD,18.0,True,1,4.0,True,,99.722,False,False,19.3,21.4,62.9,1023.1,0.3,False,2021,15,Russian Grand Prix
+RIC,McLaren,41.0,2.0,HARD,19.0,True,1,4.0,True,,100.05,False,False,19.3,21.3,63.0,1022.9,0.2,False,2021,15,Russian Grand Prix
+RIC,McLaren,42.0,2.0,HARD,20.0,True,1,4.0,True,,99.303,False,False,19.4,21.3,63.8,1023.0,0.3,False,2021,15,Russian Grand Prix
+RIC,McLaren,43.0,2.0,HARD,21.0,True,1,4.0,True,,99.481,False,False,19.4,21.1,63.6,1023.0,0.1,False,2021,15,Russian Grand Prix
+RIC,McLaren,44.0,2.0,HARD,22.0,True,1,5.0,True,,102.111,False,False,19.3,21.1,63.7,1022.9,0.1,False,2021,15,Russian Grand Prix
+RIC,McLaren,45.0,2.0,HARD,23.0,True,1,5.0,True,,100.299,False,False,19.3,21.2,62.8,1023.0,0.2,False,2021,15,Russian Grand Prix
+RIC,McLaren,46.0,2.0,HARD,24.0,True,1,5.0,True,,100.681,False,False,19.3,21.1,62.1,1022.9,0.2,False,2021,15,Russian Grand Prix
+RIC,McLaren,47.0,2.0,HARD,25.0,True,12,6.0,True,,107.423,False,False,19.2,21.1,62.1,1022.9,0.1,False,2021,15,Russian Grand Prix
+RIC,McLaren,48.0,2.0,HARD,26.0,True,12,8.0,False,,130.096,True,False,18.8,21.1,62.4,1022.9,0.3,True,2021,15,Russian Grand Prix
+RIC,McLaren,49.0,3.0,INTERMEDIATE,4.0,False,1,9.0,False,,132.503,False,True,18.6,20.9,63.3,1023.1,0.7,True,2021,15,Russian Grand Prix
+RIC,McLaren,50.0,3.0,INTERMEDIATE,5.0,False,12,8.0,True,,113.443,False,False,18.5,20.8,63.9,1023.1,0.5,True,2021,15,Russian Grand Prix
+RIC,McLaren,51.0,3.0,INTERMEDIATE,6.0,False,12,5.0,True,,115.603,False,False,18.2,20.2,67.9,1023.0,0.9,True,2021,15,Russian Grand Prix
+RIC,McLaren,52.0,3.0,INTERMEDIATE,7.0,False,1,4.0,True,,112.106,False,False,18.0,19.6,70.5,1023.1,0.4,True,2021,15,Russian Grand Prix
+RIC,McLaren,53.0,3.0,INTERMEDIATE,8.0,False,1,4.0,True,,112.46,False,False,17.7,19.6,71.9,1023.1,0.9,True,2021,15,Russian Grand Prix
+BOT,Mercedes,1.0,1.0,HARD,1.0,True,1,15.0,False,,114.016,False,False,19.2,22.0,58.8,1023.2,0.3,False,2021,15,Russian Grand Prix
+BOT,Mercedes,2.0,1.0,HARD,2.0,True,12,15.0,True,,105.895,False,False,19.2,22.1,59.0,1023.3,0.1,False,2021,15,Russian Grand Prix
+BOT,Mercedes,3.0,1.0,HARD,3.0,True,1,15.0,True,,103.892,False,False,19.2,22.0,59.3,1023.2,0.4,False,2021,15,Russian Grand Prix
+BOT,Mercedes,4.0,1.0,HARD,4.0,True,1,14.0,True,,101.437,False,False,19.3,22.0,59.6,1023.2,0.6,False,2021,15,Russian Grand Prix
+BOT,Mercedes,5.0,1.0,HARD,5.0,True,1,14.0,True,,102.259,False,False,19.3,21.9,59.2,1023.2,0.3,False,2021,15,Russian Grand Prix
+BOT,Mercedes,6.0,1.0,HARD,6.0,True,1,15.0,True,,103.825,False,False,19.3,22.0,59.0,1023.2,0.1,False,2021,15,Russian Grand Prix
+BOT,Mercedes,7.0,1.0,HARD,7.0,True,1,15.0,True,,102.366,False,False,19.4,22.0,59.8,1023.1,0.2,False,2021,15,Russian Grand Prix
+BOT,Mercedes,8.0,1.0,HARD,8.0,True,1,15.0,True,,102.839,False,False,19.3,22.0,60.1,1023.2,0.4,False,2021,15,Russian Grand Prix
+BOT,Mercedes,9.0,1.0,HARD,9.0,True,1,15.0,True,,102.203,False,False,19.3,21.9,60.6,1023.2,0.2,False,2021,15,Russian Grand Prix
+BOT,Mercedes,10.0,1.0,HARD,10.0,True,1,15.0,True,,103.615,False,False,19.3,21.9,60.3,1023.2,0.5,False,2021,15,Russian Grand Prix
+BOT,Mercedes,11.0,1.0,HARD,11.0,True,1,15.0,True,,102.188,False,False,19.3,21.9,60.4,1023.1,0.3,False,2021,15,Russian Grand Prix
+BOT,Mercedes,12.0,1.0,HARD,12.0,True,1,15.0,True,,102.112,False,False,19.4,22.0,60.3,1023.1,0.1,False,2021,15,Russian Grand Prix
+BOT,Mercedes,13.0,1.0,HARD,13.0,True,1,14.0,True,,102.309,False,False,19.3,22.0,60.4,1023.1,0.4,False,2021,15,Russian Grand Prix
+BOT,Mercedes,14.0,1.0,HARD,14.0,True,1,13.0,True,,102.953,False,False,19.4,21.9,61.2,1023.1,0.2,False,2021,15,Russian Grand Prix
+BOT,Mercedes,15.0,1.0,HARD,15.0,True,1,12.0,True,,102.565,False,False,19.4,22.0,60.7,1023.0,0.1,False,2021,15,Russian Grand Prix
+BOT,Mercedes,16.0,1.0,HARD,16.0,True,1,10.0,True,,102.461,False,False,19.3,21.8,60.9,1023.0,0.1,False,2021,15,Russian Grand Prix
+BOT,Mercedes,17.0,1.0,HARD,17.0,True,1,10.0,True,,101.8,False,False,19.4,21.9,61.2,1023.1,0.1,False,2021,15,Russian Grand Prix
+BOT,Mercedes,18.0,1.0,HARD,18.0,True,1,10.0,True,,101.449,False,False,19.4,21.9,61.2,1023.1,0.1,False,2021,15,Russian Grand Prix
+BOT,Mercedes,19.0,1.0,HARD,19.0,True,1,10.0,True,,101.474,False,False,19.4,21.8,61.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+BOT,Mercedes,20.0,1.0,HARD,20.0,True,1,10.0,True,,101.694,False,False,19.5,21.8,61.3,1023.0,0.2,False,2021,15,Russian Grand Prix
+BOT,Mercedes,21.0,1.0,HARD,21.0,True,1,10.0,True,,101.606,False,False,19.5,21.8,61.3,1023.0,0.2,False,2021,15,Russian Grand Prix
+BOT,Mercedes,22.0,1.0,HARD,22.0,True,1,10.0,True,,101.56,False,False,19.4,21.8,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+BOT,Mercedes,23.0,1.0,HARD,23.0,True,1,9.0,True,,101.011,False,False,19.4,21.8,61.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+BOT,Mercedes,24.0,1.0,HARD,24.0,True,1,9.0,True,,101.286,False,False,19.5,21.8,60.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+BOT,Mercedes,25.0,1.0,HARD,25.0,True,1,9.0,True,,101.438,False,False,19.4,21.8,61.1,1023.0,0.3,False,2021,15,Russian Grand Prix
+BOT,Mercedes,26.0,1.0,HARD,26.0,True,1,8.0,True,,101.932,False,False,19.4,21.7,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+BOT,Mercedes,27.0,1.0,HARD,27.0,True,1,7.0,True,,102.362,False,False,19.4,21.6,60.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+BOT,Mercedes,28.0,1.0,HARD,28.0,True,1,10.0,False,,105.623,True,False,19.4,21.6,60.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+BOT,Mercedes,29.0,2.0,MEDIUM,1.0,True,1,16.0,False,,118.45,False,True,19.4,21.6,60.9,1023.0,0.5,False,2021,15,Russian Grand Prix
+BOT,Mercedes,30.0,2.0,MEDIUM,2.0,True,1,16.0,True,,99.547,False,False,19.3,21.5,61.1,1023.0,0.4,False,2021,15,Russian Grand Prix
+BOT,Mercedes,31.0,2.0,MEDIUM,3.0,True,1,15.0,True,,98.216,False,False,19.3,21.5,61.1,1022.9,0.3,False,2021,15,Russian Grand Prix
+BOT,Mercedes,32.0,2.0,MEDIUM,4.0,True,1,15.0,True,,98.931,False,False,19.4,21.5,61.4,1022.9,0.1,False,2021,15,Russian Grand Prix
+BOT,Mercedes,33.0,2.0,MEDIUM,5.0,True,1,15.0,True,,98.849,False,False,19.4,21.5,61.7,1022.9,0.3,False,2021,15,Russian Grand Prix
+BOT,Mercedes,34.0,2.0,MEDIUM,6.0,True,1,14.0,True,,99.783,False,False,19.4,21.4,62.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+BOT,Mercedes,35.0,2.0,MEDIUM,7.0,True,1,14.0,True,,100.24,False,False,19.4,21.4,62.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+BOT,Mercedes,36.0,2.0,MEDIUM,8.0,True,1,14.0,True,,101.236,False,False,19.4,21.4,62.4,1023.0,0.4,False,2021,15,Russian Grand Prix
+BOT,Mercedes,37.0,2.0,MEDIUM,9.0,True,1,14.0,True,,100.674,False,False,19.4,21.4,62.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+BOT,Mercedes,38.0,2.0,MEDIUM,10.0,True,1,14.0,True,,100.613,False,False,19.4,21.3,62.7,1023.0,0.0,False,2021,15,Russian Grand Prix
+BOT,Mercedes,39.0,2.0,MEDIUM,11.0,True,1,14.0,True,,100.76,False,False,19.3,21.4,62.5,1022.9,0.2,False,2021,15,Russian Grand Prix
+BOT,Mercedes,40.0,2.0,MEDIUM,12.0,True,1,14.0,True,,101.316,False,False,19.3,21.3,63.0,1022.9,0.2,False,2021,15,Russian Grand Prix
+BOT,Mercedes,41.0,2.0,MEDIUM,13.0,True,1,14.0,True,,100.366,False,False,19.3,21.3,63.0,1022.9,0.2,False,2021,15,Russian Grand Prix
+BOT,Mercedes,42.0,2.0,MEDIUM,14.0,True,1,14.0,True,,101.106,False,False,19.4,21.3,63.8,1023.0,0.3,False,2021,15,Russian Grand Prix
+BOT,Mercedes,43.0,2.0,MEDIUM,15.0,True,1,14.0,True,,101.933,False,False,19.4,21.1,63.6,1023.0,0.1,False,2021,15,Russian Grand Prix
+BOT,Mercedes,44.0,2.0,MEDIUM,16.0,True,1,14.0,True,,101.155,False,False,19.3,21.1,63.7,1022.9,0.1,False,2021,15,Russian Grand Prix
+BOT,Mercedes,45.0,2.0,MEDIUM,17.0,True,1,14.0,True,,101.185,False,False,19.3,21.2,62.8,1023.0,0.2,False,2021,15,Russian Grand Prix
+BOT,Mercedes,46.0,2.0,MEDIUM,18.0,True,1,14.0,True,,102.242,False,False,19.2,21.1,62.1,1022.9,0.2,False,2021,15,Russian Grand Prix
+BOT,Mercedes,47.0,2.0,MEDIUM,19.0,True,12,14.0,False,,116.105,True,False,19.2,21.1,62.1,1022.9,0.1,False,2021,15,Russian Grand Prix
+BOT,Mercedes,48.0,3.0,INTERMEDIATE,1.0,True,12,13.0,False,,127.04,False,True,18.8,21.1,62.4,1022.9,0.3,True,2021,15,Russian Grand Prix
+BOT,Mercedes,49.0,3.0,INTERMEDIATE,2.0,True,1,12.0,True,,109.681,False,False,18.5,20.9,63.3,1023.1,0.7,True,2021,15,Russian Grand Prix
+BOT,Mercedes,50.0,3.0,INTERMEDIATE,3.0,True,12,9.0,True,,115.759,False,False,18.5,20.8,63.9,1023.1,0.5,True,2021,15,Russian Grand Prix
+BOT,Mercedes,51.0,3.0,INTERMEDIATE,4.0,True,21,6.0,True,,111.609,False,False,18.2,20.2,67.9,1023.0,0.9,True,2021,15,Russian Grand Prix
+BOT,Mercedes,52.0,3.0,INTERMEDIATE,5.0,True,1,5.0,True,,111.263,False,False,18.0,19.6,70.5,1023.1,0.4,True,2021,15,Russian Grand Prix
+BOT,Mercedes,53.0,3.0,INTERMEDIATE,6.0,True,1,5.0,True,,110.305,False,False,17.7,19.6,71.9,1023.1,0.9,True,2021,15,Russian Grand Prix
+ALO,Alpine,1.0,1.0,HARD,1.0,True,1,6.0,False,,109.347,False,False,19.2,22.0,58.8,1023.2,0.3,False,2021,15,Russian Grand Prix
+ALO,Alpine,2.0,1.0,HARD,2.0,True,12,7.0,True,,104.282,False,False,19.2,22.1,59.0,1023.3,0.1,False,2021,15,Russian Grand Prix
+ALO,Alpine,3.0,1.0,HARD,3.0,True,1,8.0,True,,103.653,False,False,19.2,22.0,59.3,1023.2,0.4,False,2021,15,Russian Grand Prix
+ALO,Alpine,4.0,1.0,HARD,4.0,True,1,8.0,True,,102.442,False,False,19.3,22.0,59.6,1023.2,0.6,False,2021,15,Russian Grand Prix
+ALO,Alpine,5.0,1.0,HARD,5.0,True,1,8.0,True,,102.597,False,False,19.3,21.9,59.2,1023.2,0.3,False,2021,15,Russian Grand Prix
+ALO,Alpine,6.0,1.0,HARD,6.0,True,1,8.0,True,,102.382,False,False,19.3,22.0,59.0,1023.2,0.1,False,2021,15,Russian Grand Prix
+ALO,Alpine,7.0,1.0,HARD,7.0,True,1,8.0,True,,102.348,False,False,19.4,22.0,59.2,1023.2,0.5,False,2021,15,Russian Grand Prix
+ALO,Alpine,8.0,1.0,HARD,8.0,True,1,8.0,True,,103.012,False,False,19.3,22.0,60.1,1023.2,0.4,False,2021,15,Russian Grand Prix
+ALO,Alpine,9.0,1.0,HARD,9.0,True,1,8.0,True,,101.762,False,False,19.3,21.9,60.6,1023.2,0.2,False,2021,15,Russian Grand Prix
+ALO,Alpine,10.0,1.0,HARD,10.0,True,1,8.0,True,,102.163,False,False,19.3,21.9,60.3,1023.2,0.5,False,2021,15,Russian Grand Prix
+ALO,Alpine,11.0,1.0,HARD,11.0,True,1,8.0,True,,102.059,False,False,19.3,21.9,60.4,1023.1,0.3,False,2021,15,Russian Grand Prix
+ALO,Alpine,12.0,1.0,HARD,12.0,True,1,8.0,True,,101.911,False,False,19.4,22.0,60.3,1023.1,0.1,False,2021,15,Russian Grand Prix
+ALO,Alpine,13.0,1.0,HARD,13.0,True,1,7.0,True,,101.986,False,False,19.3,22.0,60.4,1023.1,0.4,False,2021,15,Russian Grand Prix
+ALO,Alpine,14.0,1.0,HARD,14.0,True,1,6.0,True,,101.848,False,False,19.4,21.9,60.7,1023.0,0.4,False,2021,15,Russian Grand Prix
+ALO,Alpine,15.0,1.0,HARD,15.0,True,1,5.0,True,,101.733,False,False,19.4,22.0,60.7,1023.0,0.1,False,2021,15,Russian Grand Prix
+ALO,Alpine,16.0,1.0,HARD,16.0,True,1,5.0,True,,101.374,False,False,19.3,21.8,60.9,1023.0,0.1,False,2021,15,Russian Grand Prix
+ALO,Alpine,17.0,1.0,HARD,17.0,True,1,5.0,True,,101.412,False,False,19.4,21.8,60.9,1023.0,0.1,False,2021,15,Russian Grand Prix
+ALO,Alpine,18.0,1.0,HARD,18.0,True,1,5.0,True,,101.441,False,False,19.4,21.9,61.2,1023.1,0.1,False,2021,15,Russian Grand Prix
+ALO,Alpine,19.0,1.0,HARD,19.0,True,1,5.0,True,,101.446,False,False,19.4,21.8,61.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+ALO,Alpine,20.0,1.0,HARD,20.0,True,1,5.0,True,,101.692,False,False,19.5,21.8,61.3,1023.0,0.2,False,2021,15,Russian Grand Prix
+ALO,Alpine,21.0,1.0,HARD,21.0,True,1,5.0,True,,101.1,False,False,19.5,21.8,61.3,1023.0,0.2,False,2021,15,Russian Grand Prix
+ALO,Alpine,22.0,1.0,HARD,22.0,True,1,4.0,True,,101.543,False,False,19.4,21.8,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+ALO,Alpine,23.0,1.0,HARD,23.0,True,1,4.0,True,,100.982,False,False,19.4,21.8,61.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+ALO,Alpine,24.0,1.0,HARD,24.0,True,1,4.0,True,,100.947,False,False,19.5,21.8,60.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+ALO,Alpine,25.0,1.0,HARD,25.0,True,1,4.0,True,,100.836,False,False,19.4,21.8,61.1,1023.0,0.3,False,2021,15,Russian Grand Prix
+ALO,Alpine,26.0,1.0,HARD,26.0,True,1,3.0,True,,100.441,False,False,19.4,21.7,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+ALO,Alpine,27.0,1.0,HARD,27.0,True,1,3.0,True,,100.314,False,False,19.4,21.7,60.9,1023.0,0.5,False,2021,15,Russian Grand Prix
+ALO,Alpine,28.0,1.0,HARD,28.0,True,1,3.0,True,,100.277,False,False,19.4,21.6,60.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+ALO,Alpine,29.0,1.0,HARD,29.0,True,1,2.0,True,,100.098,False,False,19.4,21.6,60.9,1023.0,0.5,False,2021,15,Russian Grand Prix
+ALO,Alpine,30.0,1.0,HARD,30.0,True,1,2.0,True,,99.946,False,False,19.3,21.6,61.3,1022.9,0.1,False,2021,15,Russian Grand Prix
+ALO,Alpine,31.0,1.0,HARD,31.0,True,1,2.0,True,,100.353,False,False,19.3,21.5,61.0,1023.0,0.1,False,2021,15,Russian Grand Prix
+ALO,Alpine,32.0,1.0,HARD,32.0,True,1,2.0,True,,100.379,False,False,19.4,21.5,61.4,1022.9,0.1,False,2021,15,Russian Grand Prix
+ALO,Alpine,33.0,1.0,HARD,33.0,True,1,2.0,True,,100.304,False,False,19.4,21.5,61.4,1022.9,0.1,False,2021,15,Russian Grand Prix
+ALO,Alpine,34.0,1.0,HARD,34.0,True,1,2.0,True,,100.592,False,False,19.4,21.5,61.7,1022.9,0.3,False,2021,15,Russian Grand Prix
+ALO,Alpine,35.0,1.0,HARD,35.0,True,1,2.0,True,,100.13,False,False,19.4,21.4,62.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+ALO,Alpine,36.0,1.0,HARD,36.0,True,1,4.0,False,,105.367,True,False,19.4,21.4,62.4,1023.0,0.4,False,2021,15,Russian Grand Prix
+ALO,Alpine,37.0,2.0,MEDIUM,1.0,True,1,7.0,False,,120.677,False,True,19.4,21.4,62.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+ALO,Alpine,38.0,2.0,MEDIUM,2.0,True,1,6.0,True,,100.222,False,False,19.4,21.3,62.7,1023.0,0.0,False,2021,15,Russian Grand Prix
+ALO,Alpine,39.0,2.0,MEDIUM,3.0,True,1,6.0,True,,100.93,False,False,19.3,21.4,62.5,1022.9,0.2,False,2021,15,Russian Grand Prix
+ALO,Alpine,40.0,2.0,MEDIUM,4.0,True,1,6.0,True,,100.494,False,False,19.3,21.4,62.9,1023.1,0.3,False,2021,15,Russian Grand Prix
+ALO,Alpine,41.0,2.0,MEDIUM,5.0,True,1,6.0,True,,100.009,False,False,19.3,21.3,63.0,1022.9,0.2,False,2021,15,Russian Grand Prix
+ALO,Alpine,42.0,2.0,MEDIUM,6.0,True,1,6.0,True,,99.303,False,False,19.4,21.3,63.8,1023.0,0.3,False,2021,15,Russian Grand Prix
+ALO,Alpine,43.0,2.0,MEDIUM,7.0,True,1,6.0,True,,99.445,False,False,19.4,21.1,63.6,1023.0,0.1,False,2021,15,Russian Grand Prix
+ALO,Alpine,44.0,2.0,MEDIUM,8.0,True,1,6.0,True,,98.686,False,False,19.3,21.1,63.7,1022.9,0.1,False,2021,15,Russian Grand Prix
+ALO,Alpine,45.0,2.0,MEDIUM,9.0,True,1,6.0,True,,99.22,False,False,19.3,21.2,62.8,1023.0,0.2,False,2021,15,Russian Grand Prix
+ALO,Alpine,46.0,2.0,MEDIUM,10.0,True,1,6.0,True,,100.673,False,False,19.3,21.1,62.1,1022.9,0.2,False,2021,15,Russian Grand Prix
+ALO,Alpine,47.0,2.0,MEDIUM,11.0,True,12,5.0,True,,105.093,False,False,19.2,21.1,62.1,1022.9,0.1,False,2021,15,Russian Grand Prix
+ALO,Alpine,48.0,2.0,MEDIUM,12.0,True,12,4.0,True,,119.419,False,False,18.8,21.1,62.4,1022.9,0.3,True,2021,15,Russian Grand Prix
+ALO,Alpine,49.0,2.0,MEDIUM,13.0,True,1,3.0,True,,112.063,False,False,18.6,20.9,63.3,1023.1,0.7,True,2021,15,Russian Grand Prix
+ALO,Alpine,50.0,2.0,MEDIUM,14.0,True,12,5.0,False,,139.378,True,False,18.5,20.8,63.9,1023.1,0.5,True,2021,15,Russian Grand Prix
+ALO,Alpine,51.0,3.0,INTERMEDIATE,1.0,True,12,7.0,False,,138.546,False,True,18.2,20.2,67.9,1023.0,0.9,True,2021,15,Russian Grand Prix
+ALO,Alpine,52.0,3.0,INTERMEDIATE,2.0,True,1,6.0,True,,111.226,False,False,18.0,19.6,70.5,1023.1,0.4,True,2021,15,Russian Grand Prix
+ALO,Alpine,53.0,3.0,INTERMEDIATE,3.0,True,1,6.0,True,,112.439,False,False,17.7,19.6,71.9,1023.1,0.9,True,2021,15,Russian Grand Prix
+NOR,McLaren,1.0,1.0,MEDIUM,1.0,True,1,2.0,False,,104.272,False,False,19.2,22.0,58.8,1023.2,0.3,False,2021,15,Russian Grand Prix
+NOR,McLaren,2.0,1.0,MEDIUM,2.0,True,12,2.0,True,,102.204,False,False,19.2,22.1,59.0,1023.3,0.1,False,2021,15,Russian Grand Prix
+NOR,McLaren,3.0,1.0,MEDIUM,3.0,True,1,2.0,True,,101.697,False,False,19.2,22.0,59.6,1023.2,0.3,False,2021,15,Russian Grand Prix
+NOR,McLaren,4.0,1.0,MEDIUM,4.0,True,1,2.0,True,,101.84,False,False,19.3,22.0,59.6,1023.2,0.6,False,2021,15,Russian Grand Prix
+NOR,McLaren,5.0,1.0,MEDIUM,5.0,True,1,2.0,True,,101.739,False,False,19.3,21.9,59.2,1023.2,0.3,False,2021,15,Russian Grand Prix
+NOR,McLaren,6.0,1.0,MEDIUM,6.0,True,1,2.0,True,,101.883,False,False,19.3,22.0,59.0,1023.2,0.1,False,2021,15,Russian Grand Prix
+NOR,McLaren,7.0,1.0,MEDIUM,7.0,True,1,2.0,True,,101.804,False,False,19.4,22.0,59.2,1023.2,0.5,False,2021,15,Russian Grand Prix
+NOR,McLaren,8.0,1.0,MEDIUM,8.0,True,1,2.0,True,,101.755,False,False,19.3,22.0,60.1,1023.2,0.4,False,2021,15,Russian Grand Prix
+NOR,McLaren,9.0,1.0,MEDIUM,9.0,True,1,2.0,True,,102.202,False,False,19.3,21.9,60.6,1023.2,0.2,False,2021,15,Russian Grand Prix
+NOR,McLaren,10.0,1.0,MEDIUM,10.0,True,1,2.0,True,,102.278,False,False,19.3,21.9,60.3,1023.1,0.4,False,2021,15,Russian Grand Prix
+NOR,McLaren,11.0,1.0,MEDIUM,11.0,True,1,2.0,True,,103.453,False,False,19.3,21.9,60.4,1023.1,0.3,False,2021,15,Russian Grand Prix
+NOR,McLaren,12.0,1.0,MEDIUM,12.0,True,1,2.0,True,,102.558,False,False,19.4,22.0,60.3,1023.1,0.1,False,2021,15,Russian Grand Prix
+NOR,McLaren,13.0,1.0,MEDIUM,13.0,True,1,1.0,True,,101.142,False,False,19.3,22.0,60.4,1023.1,0.4,False,2021,15,Russian Grand Prix
+NOR,McLaren,14.0,1.0,MEDIUM,14.0,True,1,1.0,True,,101.531,False,False,19.4,21.9,60.7,1023.0,0.4,False,2021,15,Russian Grand Prix
+NOR,McLaren,15.0,1.0,MEDIUM,15.0,True,1,1.0,True,,101.361,False,False,19.4,22.0,60.7,1023.0,0.1,False,2021,15,Russian Grand Prix
+NOR,McLaren,16.0,1.0,MEDIUM,16.0,True,1,1.0,True,,101.175,False,False,19.3,21.8,60.9,1023.0,0.1,False,2021,15,Russian Grand Prix
+NOR,McLaren,17.0,1.0,MEDIUM,17.0,True,1,1.0,True,,100.829,False,False,19.4,21.8,60.9,1023.0,0.1,False,2021,15,Russian Grand Prix
+NOR,McLaren,18.0,1.0,MEDIUM,18.0,True,1,1.0,True,,100.863,False,False,19.4,21.9,61.2,1023.1,0.1,False,2021,15,Russian Grand Prix
+NOR,McLaren,19.0,1.0,MEDIUM,19.0,True,1,1.0,True,,100.849,False,False,19.4,21.8,61.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+NOR,McLaren,20.0,1.0,MEDIUM,20.0,True,1,1.0,True,,100.866,False,False,19.5,21.8,61.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+NOR,McLaren,21.0,1.0,MEDIUM,21.0,True,1,1.0,True,,100.689,False,False,19.5,21.8,61.3,1023.0,0.2,False,2021,15,Russian Grand Prix
+NOR,McLaren,22.0,1.0,MEDIUM,22.0,True,1,1.0,True,,100.906,False,False,19.4,21.8,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+NOR,McLaren,23.0,1.0,MEDIUM,23.0,True,1,1.0,True,,100.788,False,False,19.4,21.8,61.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+NOR,McLaren,24.0,1.0,MEDIUM,24.0,True,1,1.0,True,,100.638,False,False,19.5,21.8,60.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+NOR,McLaren,25.0,1.0,MEDIUM,25.0,True,1,1.0,True,,101.057,False,False,19.4,21.8,61.1,1023.0,0.3,False,2021,15,Russian Grand Prix
+NOR,McLaren,26.0,1.0,MEDIUM,26.0,True,1,1.0,True,,101.118,False,False,19.4,21.8,61.1,1023.0,0.3,False,2021,15,Russian Grand Prix
+NOR,McLaren,27.0,1.0,MEDIUM,27.0,True,1,1.0,True,,100.933,False,False,19.4,21.7,60.9,1023.0,0.5,False,2021,15,Russian Grand Prix
+NOR,McLaren,28.0,1.0,MEDIUM,28.0,True,1,1.0,False,,105.622,True,False,19.4,21.6,60.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+NOR,McLaren,29.0,2.0,HARD,1.0,True,1,4.0,False,,119.439,False,True,19.4,21.6,60.9,1023.0,0.5,False,2021,15,Russian Grand Prix
+NOR,McLaren,30.0,2.0,HARD,2.0,True,1,4.0,True,,98.642,False,False,19.3,21.6,61.3,1022.9,0.1,False,2021,15,Russian Grand Prix
+NOR,McLaren,31.0,2.0,HARD,3.0,True,1,4.0,True,,98.889,False,False,19.3,21.5,61.0,1023.0,0.1,False,2021,15,Russian Grand Prix
+NOR,McLaren,32.0,2.0,HARD,4.0,True,1,4.0,True,,98.788,False,False,19.4,21.5,61.4,1022.9,0.1,False,2021,15,Russian Grand Prix
+NOR,McLaren,33.0,2.0,HARD,5.0,True,1,4.0,True,,99.458,False,False,19.4,21.5,61.4,1022.9,0.1,False,2021,15,Russian Grand Prix
+NOR,McLaren,34.0,2.0,HARD,6.0,True,1,3.0,True,,98.649,False,False,19.4,21.5,61.7,1022.9,0.3,False,2021,15,Russian Grand Prix
+NOR,McLaren,35.0,2.0,HARD,7.0,True,1,3.0,True,,98.797,False,False,19.4,21.4,62.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+NOR,McLaren,36.0,2.0,HARD,8.0,True,1,2.0,True,,99.074,False,False,19.4,21.4,62.4,1023.0,0.4,False,2021,15,Russian Grand Prix
+NOR,McLaren,37.0,2.0,HARD,9.0,True,1,1.0,True,,98.91,False,False,19.4,21.4,62.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+NOR,McLaren,38.0,2.0,HARD,10.0,True,1,1.0,True,,98.118,False,False,19.4,21.3,62.7,1023.0,0.0,False,2021,15,Russian Grand Prix
+NOR,McLaren,39.0,2.0,HARD,11.0,True,1,1.0,True,,97.423,False,False,19.4,21.3,62.7,1023.0,0.0,False,2021,15,Russian Grand Prix
+NOR,McLaren,40.0,2.0,HARD,12.0,True,1,1.0,True,,97.834,False,False,19.3,21.4,62.9,1023.1,0.3,False,2021,15,Russian Grand Prix
+NOR,McLaren,41.0,2.0,HARD,13.0,True,1,1.0,True,,97.913,False,False,19.3,21.3,63.0,1022.9,0.2,False,2021,15,Russian Grand Prix
+NOR,McLaren,42.0,2.0,HARD,14.0,True,1,1.0,True,,97.873,False,False,19.4,21.3,63.8,1023.0,0.3,False,2021,15,Russian Grand Prix
+NOR,McLaren,43.0,2.0,HARD,15.0,True,1,1.0,True,,97.755,False,False,19.4,21.1,63.6,1023.0,0.1,False,2021,15,Russian Grand Prix
+NOR,McLaren,44.0,2.0,HARD,16.0,True,1,1.0,True,,97.84,False,False,19.4,21.1,63.6,1023.0,0.1,False,2021,15,Russian Grand Prix
+NOR,McLaren,45.0,2.0,HARD,17.0,True,1,1.0,True,,98.067,False,False,19.3,21.2,62.8,1023.0,0.2,False,2021,15,Russian Grand Prix
+NOR,McLaren,46.0,2.0,HARD,18.0,True,1,1.0,True,,99.12,False,False,19.3,21.1,62.1,1022.9,0.2,False,2021,15,Russian Grand Prix
+NOR,McLaren,47.0,2.0,HARD,19.0,True,1,1.0,True,,102.783,False,False,19.2,21.1,62.1,1022.9,0.2,False,2021,15,Russian Grand Prix
+NOR,McLaren,48.0,2.0,HARD,20.0,True,12,1.0,True,,114.639,False,False,18.9,21.1,62.4,1022.9,0.3,True,2021,15,Russian Grand Prix
+NOR,McLaren,49.0,2.0,HARD,21.0,True,12,1.0,True,,112.785,False,False,18.7,21.0,62.7,1023.0,0.0,True,2021,15,Russian Grand Prix
+NOR,McLaren,50.0,2.0,HARD,22.0,True,1,1.0,True,,117.502,False,False,18.5,20.9,63.3,1023.1,0.7,True,2021,15,Russian Grand Prix
+NOR,McLaren,51.0,2.0,HARD,23.0,True,12,4.0,False,,191.081,True,False,18.2,20.7,65.7,1023.1,0.8,True,2021,15,Russian Grand Prix
+NOR,McLaren,52.0,3.0,INTERMEDIATE,6.0,False,1,8.0,False,,136.377,False,True,18.0,19.6,70.5,1023.1,0.4,True,2021,15,Russian Grand Prix
+NOR,McLaren,53.0,3.0,INTERMEDIATE,7.0,False,1,7.0,True,,112.417,False,False,17.7,19.6,71.9,1023.1,0.9,True,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,1.0,1.0,MEDIUM,1.0,True,1,10.0,False,,111.778,False,False,19.2,22.0,58.8,1023.2,0.3,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,2.0,1.0,MEDIUM,2.0,True,12,10.0,True,,104.594,False,False,19.2,22.1,59.0,1023.3,0.1,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,3.0,1.0,MEDIUM,3.0,True,1,10.0,True,,102.94,False,False,19.2,22.0,59.3,1023.2,0.4,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,4.0,1.0,MEDIUM,4.0,True,1,10.0,True,,102.363,False,False,19.3,22.0,59.6,1023.2,0.6,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,5.0,1.0,MEDIUM,5.0,True,1,10.0,True,,102.99,False,False,19.3,21.9,59.2,1023.2,0.3,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,6.0,1.0,MEDIUM,6.0,True,1,10.0,True,,102.602,False,False,19.3,22.0,59.0,1023.2,0.1,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,7.0,1.0,MEDIUM,7.0,True,1,10.0,True,,102.451,False,False,19.4,22.0,59.2,1023.2,0.5,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,8.0,1.0,MEDIUM,8.0,True,1,10.0,True,,102.41,False,False,19.3,22.0,60.1,1023.2,0.4,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,9.0,1.0,MEDIUM,9.0,True,1,10.0,True,,102.598,False,False,19.3,21.9,60.6,1023.2,0.2,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,10.0,1.0,MEDIUM,10.0,True,1,10.0,True,,102.351,False,False,19.3,21.9,60.3,1023.2,0.5,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,11.0,1.0,MEDIUM,11.0,True,1,10.0,True,,102.296,False,False,19.3,21.9,60.4,1023.1,0.3,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,12.0,1.0,MEDIUM,12.0,True,1,10.0,True,,102.278,False,False,19.4,22.0,60.3,1023.1,0.1,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,13.0,1.0,MEDIUM,13.0,True,1,9.0,True,,102.295,False,False,19.3,22.0,60.4,1023.1,0.4,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,14.0,1.0,MEDIUM,14.0,True,1,8.0,True,,102.506,False,False,19.4,21.9,60.7,1023.0,0.4,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,15.0,1.0,MEDIUM,15.0,True,1,10.0,False,,106.725,True,False,19.4,22.0,60.7,1023.0,0.1,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,16.0,2.0,HARD,1.0,True,1,16.0,False,,122.624,False,True,19.3,21.8,60.9,1023.0,0.1,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,17.0,2.0,HARD,2.0,True,1,16.0,True,,101.204,False,False,19.4,21.9,61.2,1023.1,0.1,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,18.0,2.0,HARD,3.0,True,1,16.0,True,,101.315,False,False,19.4,21.9,61.1,1023.0,0.1,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,19.0,2.0,HARD,4.0,True,1,16.0,True,,100.956,False,False,19.4,21.8,61.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,20.0,2.0,HARD,5.0,True,1,16.0,True,,101.322,False,False,19.5,21.8,61.3,1023.0,0.2,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,21.0,2.0,HARD,6.0,True,1,16.0,True,,100.823,False,False,19.5,21.8,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,22.0,2.0,HARD,7.0,True,1,16.0,True,,101.001,False,False,19.4,21.8,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,23.0,2.0,HARD,8.0,True,1,16.0,True,,101.317,False,False,19.4,21.8,61.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,24.0,2.0,HARD,9.0,True,1,15.0,True,,100.308,False,False,19.5,21.8,60.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,25.0,2.0,HARD,10.0,True,1,15.0,True,,100.826,False,False,19.4,21.8,61.1,1023.0,0.3,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,26.0,2.0,HARD,11.0,True,1,15.0,True,,101.186,False,False,19.4,21.7,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,27.0,2.0,HARD,12.0,True,1,14.0,True,,101.391,False,False,19.4,21.6,60.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,28.0,2.0,HARD,13.0,True,1,14.0,True,,100.902,False,False,19.4,21.6,60.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,29.0,2.0,HARD,14.0,True,1,13.0,True,,100.995,False,False,19.4,21.6,60.9,1023.0,0.5,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,30.0,2.0,HARD,15.0,True,1,13.0,True,,100.563,False,False,19.3,21.5,61.1,1023.0,0.4,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,31.0,2.0,HARD,16.0,True,1,13.0,True,,100.753,False,False,19.3,21.5,61.1,1022.9,0.3,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,32.0,2.0,HARD,17.0,True,1,13.0,True,,100.631,False,False,19.4,21.5,61.4,1022.9,0.1,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,33.0,2.0,HARD,18.0,True,1,13.0,True,,100.686,False,False,19.4,21.5,61.7,1022.9,0.3,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,34.0,2.0,HARD,19.0,True,1,12.0,True,,100.289,False,False,19.4,21.4,62.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,35.0,2.0,HARD,20.0,True,1,12.0,True,,100.47,False,False,19.4,21.4,62.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,36.0,2.0,HARD,21.0,True,1,11.0,True,,100.588,False,False,19.4,21.4,62.4,1023.0,0.4,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,37.0,2.0,HARD,22.0,True,1,11.0,True,,100.831,False,False,19.4,21.4,62.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,38.0,2.0,HARD,23.0,True,1,11.0,True,,100.777,False,False,19.4,21.3,62.7,1023.0,0.0,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,39.0,2.0,HARD,24.0,True,1,11.0,True,,100.503,False,False,19.3,21.4,62.5,1022.9,0.2,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,40.0,2.0,HARD,25.0,True,1,12.0,True,,101.655,False,False,19.3,21.3,63.0,1022.9,0.2,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,41.0,2.0,HARD,26.0,True,1,12.0,True,,100.816,False,False,19.3,21.3,63.0,1022.9,0.2,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,42.0,2.0,HARD,27.0,True,1,12.0,True,,101.283,False,False,19.4,21.3,63.8,1023.0,0.3,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,43.0,2.0,HARD,28.0,True,1,13.0,True,,102.308,False,False,19.4,21.1,63.6,1023.0,0.1,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,44.0,2.0,HARD,29.0,True,1,13.0,True,,101.073,False,False,19.3,21.1,63.7,1022.9,0.1,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,45.0,2.0,HARD,30.0,True,1,13.0,True,,101.08,False,False,19.3,21.2,62.8,1023.0,0.2,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,46.0,2.0,HARD,31.0,True,1,13.0,True,,101.804,False,False,19.2,21.1,62.1,1022.9,0.2,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,47.0,2.0,HARD,32.0,True,12,15.0,False,,118.451,True,False,19.2,21.1,62.1,1022.9,0.1,False,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,48.0,3.0,INTERMEDIATE,1.0,True,12,15.0,False,,130.407,False,True,18.8,21.1,62.4,1022.9,0.3,True,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,49.0,3.0,INTERMEDIATE,2.0,True,1,14.0,True,,114.619,False,False,18.5,20.9,63.3,1023.1,0.7,True,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,50.0,3.0,INTERMEDIATE,3.0,True,12,10.0,True,,115.617,False,False,18.2,20.7,65.7,1023.1,0.8,True,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,51.0,3.0,INTERMEDIATE,4.0,True,21,8.0,True,,116.517,False,False,18.2,20.2,67.9,1023.0,0.9,True,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,52.0,3.0,INTERMEDIATE,5.0,True,1,7.0,True,,114.289,False,False,18.0,19.6,70.5,1023.1,0.4,True,2021,15,Russian Grand Prix
+RAI,Alfa Romeo Racing,53.0,3.0,INTERMEDIATE,6.0,True,1,8.0,True,,114.599,False,False,17.7,19.6,71.9,1023.1,0.9,True,2021,15,Russian Grand Prix
+PER,Red Bull Racing,1.0,1.0,HARD,1.0,True,1,8.0,False,,110.617,False,False,19.2,22.0,58.8,1023.2,0.3,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,2.0,1.0,HARD,2.0,True,12,8.0,True,,103.853,False,False,19.2,22.1,59.0,1023.3,0.1,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,3.0,1.0,HARD,3.0,True,1,7.0,True,,101.628,False,False,19.2,22.0,59.3,1023.2,0.4,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,4.0,1.0,HARD,4.0,True,1,7.0,True,,101.781,False,False,19.3,22.0,59.6,1023.2,0.6,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,5.0,1.0,HARD,5.0,True,1,7.0,True,,102.236,False,False,19.3,21.9,59.2,1023.2,0.3,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,6.0,1.0,HARD,6.0,True,1,7.0,True,,102.474,False,False,19.3,22.0,59.0,1023.2,0.1,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,7.0,1.0,HARD,7.0,True,1,7.0,True,,102.246,False,False,19.4,22.0,59.2,1023.2,0.5,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,8.0,1.0,HARD,8.0,True,1,7.0,True,,102.072,False,False,19.3,22.0,60.1,1023.2,0.4,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,9.0,1.0,HARD,9.0,True,1,7.0,True,,102.209,False,False,19.3,21.9,60.6,1023.2,0.2,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,10.0,1.0,HARD,10.0,True,1,7.0,True,,102.162,False,False,19.3,21.9,60.3,1023.2,0.5,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,11.0,1.0,HARD,11.0,True,1,7.0,True,,102.224,False,False,19.3,21.9,60.4,1023.1,0.3,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,12.0,1.0,HARD,12.0,True,1,6.0,True,,102.521,False,False,19.4,22.0,60.3,1023.1,0.1,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,13.0,1.0,HARD,13.0,True,1,5.0,True,,102.08,False,False,19.3,22.0,60.4,1023.1,0.4,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,14.0,1.0,HARD,14.0,True,1,5.0,True,,101.818,False,False,19.4,21.9,60.7,1023.0,0.4,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,15.0,1.0,HARD,15.0,True,1,4.0,True,,101.822,False,False,19.4,22.0,60.7,1023.0,0.1,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,16.0,1.0,HARD,16.0,True,1,4.0,True,,101.372,False,False,19.3,21.8,60.9,1023.0,0.1,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,17.0,1.0,HARD,17.0,True,1,4.0,True,,101.4,False,False,19.4,21.8,60.9,1023.0,0.1,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,18.0,1.0,HARD,18.0,True,1,4.0,True,,101.498,False,False,19.4,21.9,61.2,1023.1,0.1,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,19.0,1.0,HARD,19.0,True,1,4.0,True,,101.637,False,False,19.4,21.8,61.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,20.0,1.0,HARD,20.0,True,1,4.0,True,,101.708,False,False,19.5,21.8,61.3,1023.0,0.2,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,21.0,1.0,HARD,21.0,True,1,4.0,True,,101.615,False,False,19.5,21.8,61.3,1023.0,0.2,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,22.0,1.0,HARD,22.0,True,1,3.0,True,,101.63,False,False,19.4,21.8,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,23.0,1.0,HARD,23.0,True,1,3.0,True,,100.671,False,False,19.4,21.8,61.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,24.0,1.0,HARD,24.0,True,1,3.0,True,,100.525,False,False,19.5,21.8,60.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,25.0,1.0,HARD,25.0,True,1,3.0,True,,100.247,False,False,19.4,21.8,61.1,1023.0,0.3,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,26.0,1.0,HARD,26.0,True,1,2.0,True,,100.255,False,False,19.4,21.7,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,27.0,1.0,HARD,27.0,True,1,2.0,True,,99.547,False,False,19.4,21.7,60.9,1023.0,0.5,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,28.0,1.0,HARD,28.0,True,1,2.0,True,,99.888,False,False,19.4,21.6,60.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,29.0,1.0,HARD,29.0,True,1,1.0,True,,99.516,False,False,19.4,21.6,60.9,1023.0,0.5,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,30.0,1.0,HARD,30.0,True,1,1.0,True,,99.547,False,False,19.3,21.6,61.3,1022.9,0.1,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,31.0,1.0,HARD,31.0,True,1,1.0,True,,99.36,False,False,19.3,21.5,61.0,1023.0,0.1,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,32.0,1.0,HARD,32.0,True,1,1.0,True,,99.618,False,False,19.4,21.5,61.4,1022.9,0.1,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,33.0,1.0,HARD,33.0,True,1,1.0,True,,99.556,False,False,19.4,21.5,61.4,1022.9,0.1,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,34.0,1.0,HARD,34.0,True,1,1.0,True,,99.625,False,False,19.4,21.5,61.7,1022.9,0.3,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,35.0,1.0,HARD,35.0,True,1,1.0,True,,100.384,False,False,19.4,21.4,62.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,36.0,1.0,HARD,36.0,True,1,1.0,False,,105.808,True,False,19.4,21.4,62.4,1023.0,0.4,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,37.0,2.0,MEDIUM,1.0,True,1,5.0,False,,125.912,False,True,19.4,21.4,62.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,38.0,2.0,MEDIUM,2.0,True,1,5.0,True,,99.46,False,False,19.4,21.3,62.7,1023.0,0.0,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,39.0,2.0,MEDIUM,3.0,True,1,5.0,True,,99.631,False,False,19.3,21.4,62.5,1022.9,0.2,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,40.0,2.0,MEDIUM,4.0,True,1,5.0,True,,99.693,False,False,19.3,21.4,62.9,1023.1,0.3,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,41.0,2.0,MEDIUM,5.0,True,1,5.0,True,,100.196,False,False,19.3,21.3,63.0,1022.9,0.2,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,42.0,2.0,MEDIUM,6.0,True,1,5.0,True,,99.218,False,False,19.4,21.3,63.8,1023.0,0.3,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,43.0,2.0,MEDIUM,7.0,True,1,5.0,True,,99.475,False,False,19.4,21.1,63.6,1023.0,0.1,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,44.0,2.0,MEDIUM,8.0,True,1,4.0,True,,100.078,False,False,19.3,21.1,63.7,1022.9,0.1,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,45.0,2.0,MEDIUM,9.0,True,1,4.0,True,,99.215,False,False,19.3,21.2,62.8,1023.0,0.2,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,46.0,2.0,MEDIUM,10.0,True,1,4.0,True,,99.368,False,False,19.3,21.1,62.1,1022.9,0.2,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,47.0,2.0,MEDIUM,11.0,True,12,3.0,True,,104.92,False,False,19.2,21.1,62.1,1022.9,0.1,False,2021,15,Russian Grand Prix
+PER,Red Bull Racing,48.0,2.0,MEDIUM,12.0,True,21,3.0,True,,123.134,False,False,18.8,21.1,62.4,1022.9,0.3,True,2021,15,Russian Grand Prix
+PER,Red Bull Racing,49.0,2.0,MEDIUM,13.0,True,1,4.0,True,,114.125,False,False,18.6,20.9,63.3,1023.1,0.7,True,2021,15,Russian Grand Prix
+PER,Red Bull Racing,50.0,2.0,MEDIUM,14.0,True,12,7.0,False,,142.334,True,False,18.5,20.8,63.9,1023.1,0.5,True,2021,15,Russian Grand Prix
+PER,Red Bull Racing,51.0,3.0,INTERMEDIATE,1.0,True,12,9.0,False,,139.167,False,True,18.2,20.2,67.9,1023.0,0.9,True,2021,15,Russian Grand Prix
+PER,Red Bull Racing,52.0,3.0,INTERMEDIATE,2.0,True,1,9.0,True,,114.875,False,False,18.0,19.6,70.5,1023.1,0.4,True,2021,15,Russian Grand Prix
+PER,Red Bull Racing,53.0,3.0,INTERMEDIATE,3.0,True,1,9.0,True,,113.126,False,False,17.7,19.6,71.9,1023.1,0.9,True,2021,15,Russian Grand Prix
+RUS,Williams,1.0,1.0,MEDIUM,1.0,True,1,3.0,False,,106.318,False,False,19.2,22.0,58.8,1023.2,0.3,False,2021,15,Russian Grand Prix
+RUS,Williams,2.0,1.0,MEDIUM,2.0,True,12,3.0,True,,102.795,False,False,19.2,22.1,59.0,1023.3,0.1,False,2021,15,Russian Grand Prix
+RUS,Williams,3.0,1.0,MEDIUM,3.0,True,1,3.0,True,,102.882,False,False,19.2,22.0,59.3,1023.2,0.4,False,2021,15,Russian Grand Prix
+RUS,Williams,4.0,1.0,MEDIUM,4.0,True,1,3.0,True,,102.79,False,False,19.3,22.0,59.6,1023.2,0.6,False,2021,15,Russian Grand Prix
+RUS,Williams,5.0,1.0,MEDIUM,5.0,True,1,3.0,True,,102.657,False,False,19.3,21.9,59.2,1023.2,0.3,False,2021,15,Russian Grand Prix
+RUS,Williams,6.0,1.0,MEDIUM,6.0,True,1,3.0,True,,102.262,False,False,19.3,22.0,59.0,1023.2,0.1,False,2021,15,Russian Grand Prix
+RUS,Williams,7.0,1.0,MEDIUM,7.0,True,1,3.0,True,,102.006,False,False,19.4,22.0,59.2,1023.2,0.5,False,2021,15,Russian Grand Prix
+RUS,Williams,8.0,1.0,MEDIUM,8.0,True,1,3.0,True,,102.043,False,False,19.3,22.0,60.1,1023.2,0.4,False,2021,15,Russian Grand Prix
+RUS,Williams,9.0,1.0,MEDIUM,9.0,True,1,3.0,True,,102.075,False,False,19.3,21.9,60.6,1023.2,0.2,False,2021,15,Russian Grand Prix
+RUS,Williams,10.0,1.0,MEDIUM,10.0,True,1,3.0,True,,102.197,False,False,19.3,21.9,60.3,1023.1,0.4,False,2021,15,Russian Grand Prix
+RUS,Williams,11.0,1.0,MEDIUM,11.0,True,1,3.0,True,,102.26,False,False,19.3,21.9,60.4,1023.1,0.3,False,2021,15,Russian Grand Prix
+RUS,Williams,12.0,1.0,MEDIUM,12.0,True,1,3.0,True,,102.281,False,False,19.4,22.0,60.3,1023.1,0.1,False,2021,15,Russian Grand Prix
+RUS,Williams,13.0,1.0,MEDIUM,13.0,True,1,6.0,False,,106.855,True,False,19.3,22.0,60.4,1023.1,0.4,False,2021,15,Russian Grand Prix
+RUS,Williams,14.0,2.0,HARD,1.0,True,1,15.0,False,,122.549,False,True,19.4,21.9,60.7,1023.0,0.4,False,2021,15,Russian Grand Prix
+RUS,Williams,15.0,2.0,HARD,2.0,True,1,15.0,True,,101.768,False,False,19.4,22.0,60.7,1023.0,0.1,False,2021,15,Russian Grand Prix
+RUS,Williams,16.0,2.0,HARD,3.0,True,1,13.0,True,,101.346,False,False,19.3,21.8,60.9,1023.0,0.1,False,2021,15,Russian Grand Prix
+RUS,Williams,17.0,2.0,HARD,4.0,True,1,13.0,True,,101.377,False,False,19.4,21.9,61.2,1023.1,0.1,False,2021,15,Russian Grand Prix
+RUS,Williams,18.0,2.0,HARD,5.0,True,1,13.0,True,,101.439,False,False,19.4,21.9,61.2,1023.1,0.1,False,2021,15,Russian Grand Prix
+RUS,Williams,19.0,2.0,HARD,6.0,True,1,13.0,True,,101.915,False,False,19.4,21.8,61.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+RUS,Williams,20.0,2.0,HARD,7.0,True,1,13.0,True,,101.608,False,False,19.5,21.8,61.3,1023.0,0.2,False,2021,15,Russian Grand Prix
+RUS,Williams,21.0,2.0,HARD,8.0,True,1,13.0,True,,101.205,False,False,19.5,21.8,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+RUS,Williams,22.0,2.0,HARD,9.0,True,1,13.0,True,,101.614,False,False,19.4,21.8,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+RUS,Williams,23.0,2.0,HARD,10.0,True,1,12.0,True,,101.632,False,False,19.4,21.8,61.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+RUS,Williams,24.0,2.0,HARD,11.0,True,1,12.0,True,,101.365,False,False,19.5,21.8,60.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+RUS,Williams,25.0,2.0,HARD,12.0,True,1,12.0,True,,101.372,False,False,19.4,21.8,61.1,1023.0,0.3,False,2021,15,Russian Grand Prix
+RUS,Williams,26.0,2.0,HARD,13.0,True,1,13.0,True,,102.247,False,False,19.4,21.7,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+RUS,Williams,27.0,2.0,HARD,14.0,True,1,11.0,True,,101.856,False,False,19.4,21.6,60.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+RUS,Williams,28.0,2.0,HARD,15.0,True,1,12.0,True,,101.854,False,False,19.4,21.6,60.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+RUS,Williams,29.0,2.0,HARD,16.0,True,1,11.0,True,,101.006,False,False,19.4,21.6,60.9,1023.0,0.5,False,2021,15,Russian Grand Prix
+RUS,Williams,30.0,2.0,HARD,17.0,True,1,11.0,True,,100.869,False,False,19.3,21.5,61.1,1023.0,0.4,False,2021,15,Russian Grand Prix
+RUS,Williams,31.0,2.0,HARD,18.0,True,1,11.0,True,,100.739,False,False,19.3,21.5,61.0,1023.0,0.1,False,2021,15,Russian Grand Prix
+RUS,Williams,32.0,2.0,HARD,19.0,True,1,11.0,True,,100.731,False,False,19.4,21.5,61.4,1022.9,0.1,False,2021,15,Russian Grand Prix
+RUS,Williams,33.0,2.0,HARD,20.0,True,1,11.0,True,,100.685,False,False,19.4,21.5,61.7,1022.9,0.3,False,2021,15,Russian Grand Prix
+RUS,Williams,34.0,2.0,HARD,21.0,True,1,10.0,True,,100.673,False,False,19.4,21.4,62.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+RUS,Williams,35.0,2.0,HARD,22.0,True,1,10.0,True,,100.727,False,False,19.4,21.4,62.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+RUS,Williams,36.0,2.0,HARD,23.0,True,1,9.0,True,,100.789,False,False,19.4,21.4,62.4,1023.0,0.4,False,2021,15,Russian Grand Prix
+RUS,Williams,37.0,2.0,HARD,24.0,True,1,9.0,True,,100.704,False,False,19.4,21.4,62.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+RUS,Williams,38.0,2.0,HARD,25.0,True,1,9.0,True,,100.599,False,False,19.4,21.3,62.7,1023.0,0.0,False,2021,15,Russian Grand Prix
+RUS,Williams,39.0,2.0,HARD,26.0,True,1,9.0,True,,100.66,False,False,19.3,21.4,62.5,1022.9,0.2,False,2021,15,Russian Grand Prix
+RUS,Williams,40.0,2.0,HARD,27.0,True,1,9.0,True,,100.596,False,False,19.3,21.3,63.0,1022.9,0.2,False,2021,15,Russian Grand Prix
+RUS,Williams,41.0,2.0,HARD,28.0,True,1,9.0,True,,100.804,False,False,19.3,21.3,63.0,1022.9,0.2,False,2021,15,Russian Grand Prix
+RUS,Williams,42.0,2.0,HARD,29.0,True,1,10.0,True,,102.208,False,False,19.4,21.3,63.8,1023.0,0.3,False,2021,15,Russian Grand Prix
+RUS,Williams,43.0,2.0,HARD,30.0,True,1,10.0,True,,100.881,False,False,19.4,21.1,63.6,1023.0,0.1,False,2021,15,Russian Grand Prix
+RUS,Williams,44.0,2.0,HARD,31.0,True,1,10.0,True,,101.102,False,False,19.3,21.1,63.7,1022.9,0.1,False,2021,15,Russian Grand Prix
+RUS,Williams,45.0,2.0,HARD,32.0,True,1,10.0,True,,101.091,False,False,19.3,21.2,62.8,1023.0,0.2,False,2021,15,Russian Grand Prix
+RUS,Williams,46.0,2.0,HARD,33.0,True,1,11.0,True,,103.194,False,False,19.2,21.1,62.1,1022.9,0.2,False,2021,15,Russian Grand Prix
+RUS,Williams,47.0,2.0,HARD,34.0,True,12,13.0,False,,118.652,True,False,19.2,21.1,62.1,1022.9,0.1,False,2021,15,Russian Grand Prix
+RUS,Williams,48.0,3.0,INTERMEDIATE,5.0,False,12,14.0,False,,132.545,False,True,18.8,21.1,62.4,1022.9,0.3,True,2021,15,Russian Grand Prix
+RUS,Williams,49.0,3.0,INTERMEDIATE,6.0,False,1,13.0,True,,114.598,False,False,18.5,20.9,63.3,1023.1,0.7,True,2021,15,Russian Grand Prix
+RUS,Williams,50.0,3.0,INTERMEDIATE,7.0,False,12,11.0,True,,117.84,False,False,18.2,20.7,65.7,1023.1,0.8,True,2021,15,Russian Grand Prix
+RUS,Williams,51.0,3.0,INTERMEDIATE,8.0,False,21,10.0,True,,119.971,False,False,18.2,20.2,67.9,1023.0,0.9,True,2021,15,Russian Grand Prix
+RUS,Williams,52.0,3.0,INTERMEDIATE,9.0,False,1,10.0,True,,118.22,False,False,18.0,19.6,70.5,1023.1,0.4,True,2021,15,Russian Grand Prix
+RUS,Williams,53.0,3.0,INTERMEDIATE,10.0,False,1,10.0,True,,117.1,False,False,17.7,19.6,71.9,1023.1,0.9,True,2021,15,Russian Grand Prix
+STR,Aston Martin,1.0,1.0,MEDIUM,1.0,True,1,4.0,False,,107.279,False,False,19.2,22.0,58.8,1023.2,0.3,False,2021,15,Russian Grand Prix
+STR,Aston Martin,2.0,1.0,MEDIUM,2.0,True,12,4.0,True,,102.732,False,False,19.2,22.1,59.0,1023.3,0.1,False,2021,15,Russian Grand Prix
+STR,Aston Martin,3.0,1.0,MEDIUM,3.0,True,1,4.0,True,,102.709,False,False,19.2,22.0,59.3,1023.2,0.4,False,2021,15,Russian Grand Prix
+STR,Aston Martin,4.0,1.0,MEDIUM,4.0,True,1,4.0,True,,102.848,False,False,19.3,22.0,59.6,1023.2,0.6,False,2021,15,Russian Grand Prix
+STR,Aston Martin,5.0,1.0,MEDIUM,5.0,True,1,4.0,True,,102.628,False,False,19.3,21.9,59.2,1023.2,0.3,False,2021,15,Russian Grand Prix
+STR,Aston Martin,6.0,1.0,MEDIUM,6.0,True,1,4.0,True,,102.326,False,False,19.3,22.0,59.0,1023.2,0.1,False,2021,15,Russian Grand Prix
+STR,Aston Martin,7.0,1.0,MEDIUM,7.0,True,1,4.0,True,,102.1,False,False,19.4,22.0,59.2,1023.2,0.5,False,2021,15,Russian Grand Prix
+STR,Aston Martin,8.0,1.0,MEDIUM,8.0,True,1,4.0,True,,102.064,False,False,19.3,22.0,60.1,1023.2,0.4,False,2021,15,Russian Grand Prix
+STR,Aston Martin,9.0,1.0,MEDIUM,9.0,True,1,4.0,True,,101.999,False,False,19.3,21.9,60.6,1023.2,0.2,False,2021,15,Russian Grand Prix
+STR,Aston Martin,10.0,1.0,MEDIUM,10.0,True,1,4.0,True,,102.281,False,False,19.3,21.9,60.3,1023.1,0.4,False,2021,15,Russian Grand Prix
+STR,Aston Martin,11.0,1.0,MEDIUM,11.0,True,1,4.0,True,,102.223,False,False,19.3,21.9,60.4,1023.1,0.3,False,2021,15,Russian Grand Prix
+STR,Aston Martin,12.0,1.0,MEDIUM,12.0,True,1,7.0,False,,106.628,True,False,19.4,22.0,60.3,1023.1,0.1,False,2021,15,Russian Grand Prix
+STR,Aston Martin,13.0,2.0,HARD,1.0,True,1,15.0,False,,121.392,False,True,19.3,22.0,60.4,1023.1,0.4,False,2021,15,Russian Grand Prix
+STR,Aston Martin,14.0,2.0,HARD,2.0,True,1,14.0,True,,100.793,False,False,19.4,21.9,61.2,1023.1,0.2,False,2021,15,Russian Grand Prix
+STR,Aston Martin,15.0,2.0,HARD,3.0,True,1,14.0,True,,102.195,False,False,19.4,22.0,60.7,1023.0,0.1,False,2021,15,Russian Grand Prix
+STR,Aston Martin,16.0,2.0,HARD,4.0,True,1,12.0,True,,101.058,False,False,19.3,21.8,60.9,1023.0,0.1,False,2021,15,Russian Grand Prix
+STR,Aston Martin,17.0,2.0,HARD,5.0,True,1,12.0,True,,101.325,False,False,19.4,21.9,61.2,1023.1,0.1,False,2021,15,Russian Grand Prix
+STR,Aston Martin,18.0,2.0,HARD,6.0,True,1,12.0,True,,101.1,False,False,19.4,21.9,61.2,1023.1,0.1,False,2021,15,Russian Grand Prix
+STR,Aston Martin,19.0,2.0,HARD,7.0,True,1,12.0,True,,101.033,False,False,19.4,21.8,61.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+STR,Aston Martin,20.0,2.0,HARD,8.0,True,1,12.0,True,,101.137,False,False,19.5,21.8,61.3,1023.0,0.2,False,2021,15,Russian Grand Prix
+STR,Aston Martin,21.0,2.0,HARD,9.0,True,1,12.0,True,,101.16,False,False,19.5,21.8,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+STR,Aston Martin,22.0,2.0,HARD,10.0,True,1,12.0,True,,100.964,False,False,19.4,21.8,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+STR,Aston Martin,23.0,2.0,HARD,11.0,True,1,11.0,True,,100.863,False,False,19.4,21.8,61.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+STR,Aston Martin,24.0,2.0,HARD,12.0,True,1,11.0,True,,100.962,False,False,19.5,21.8,60.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+STR,Aston Martin,25.0,2.0,HARD,13.0,True,1,11.0,True,,101.077,False,False,19.4,21.8,61.1,1023.0,0.3,False,2021,15,Russian Grand Prix
+STR,Aston Martin,26.0,2.0,HARD,14.0,True,1,11.0,True,,101.017,False,False,19.4,21.7,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+STR,Aston Martin,27.0,2.0,HARD,15.0,True,1,8.0,True,,101.615,False,False,19.4,21.6,60.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+STR,Aston Martin,28.0,2.0,HARD,16.0,True,1,7.0,True,,100.964,False,False,19.4,21.6,60.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+STR,Aston Martin,29.0,2.0,HARD,17.0,True,1,8.0,True,,101.44,False,False,19.4,21.6,60.9,1023.0,0.5,False,2021,15,Russian Grand Prix
+STR,Aston Martin,30.0,2.0,HARD,18.0,True,1,8.0,True,,100.617,False,False,19.3,21.5,61.1,1023.0,0.4,False,2021,15,Russian Grand Prix
+STR,Aston Martin,31.0,2.0,HARD,19.0,True,1,9.0,True,,102.234,False,False,19.3,21.5,61.0,1023.0,0.1,False,2021,15,Russian Grand Prix
+STR,Aston Martin,32.0,2.0,HARD,20.0,True,1,10.0,True,,101.612,False,False,19.4,21.5,61.4,1022.9,0.1,False,2021,15,Russian Grand Prix
+STR,Aston Martin,33.0,2.0,HARD,21.0,True,1,9.0,True,,101.215,False,False,19.4,21.5,61.7,1022.9,0.3,False,2021,15,Russian Grand Prix
+STR,Aston Martin,34.0,2.0,HARD,22.0,True,1,9.0,True,,100.883,False,False,19.4,21.5,61.7,1022.9,0.3,False,2021,15,Russian Grand Prix
+STR,Aston Martin,35.0,2.0,HARD,23.0,True,1,9.0,True,,100.464,False,False,19.4,21.4,62.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+STR,Aston Martin,36.0,2.0,HARD,24.0,True,1,8.0,True,,100.534,False,False,19.4,21.4,62.4,1023.0,0.4,False,2021,15,Russian Grand Prix
+STR,Aston Martin,37.0,2.0,HARD,25.0,True,1,8.0,True,,101.392,False,False,19.4,21.4,62.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+STR,Aston Martin,38.0,2.0,HARD,26.0,True,1,8.0,True,,101.066,False,False,19.4,21.3,62.7,1023.0,0.0,False,2021,15,Russian Grand Prix
+STR,Aston Martin,39.0,2.0,HARD,27.0,True,1,8.0,True,,100.84,False,False,19.3,21.4,62.5,1022.9,0.2,False,2021,15,Russian Grand Prix
+STR,Aston Martin,40.0,2.0,HARD,28.0,True,1,8.0,True,,100.576,False,False,19.3,21.3,63.0,1022.9,0.2,False,2021,15,Russian Grand Prix
+STR,Aston Martin,41.0,2.0,HARD,29.0,True,1,8.0,True,,100.508,False,False,19.3,21.3,63.0,1022.9,0.2,False,2021,15,Russian Grand Prix
+STR,Aston Martin,42.0,2.0,HARD,30.0,True,1,8.0,True,,100.984,False,False,19.4,21.3,63.8,1023.0,0.3,False,2021,15,Russian Grand Prix
+STR,Aston Martin,43.0,2.0,HARD,31.0,True,1,8.0,True,,101.06,False,False,19.4,21.1,63.6,1023.0,0.1,False,2021,15,Russian Grand Prix
+STR,Aston Martin,44.0,2.0,HARD,32.0,True,1,9.0,True,,101.976,False,False,19.3,21.1,63.7,1022.9,0.1,False,2021,15,Russian Grand Prix
+STR,Aston Martin,45.0,2.0,HARD,33.0,True,1,9.0,True,,101.689,False,False,19.3,21.2,62.8,1023.0,0.2,False,2021,15,Russian Grand Prix
+STR,Aston Martin,46.0,2.0,HARD,34.0,True,1,9.0,True,,102.16,False,False,19.2,21.1,62.1,1022.9,0.2,False,2021,15,Russian Grand Prix
+STR,Aston Martin,47.0,2.0,HARD,35.0,True,12,10.0,True,,112.923,False,False,19.2,21.1,62.1,1022.9,0.1,False,2021,15,Russian Grand Prix
+STR,Aston Martin,48.0,2.0,HARD,36.0,True,12,12.0,False,,135.262,True,False,18.8,21.1,62.4,1022.9,0.3,True,2021,15,Russian Grand Prix
+STR,Aston Martin,49.0,3.0,INTERMEDIATE,1.0,True,1,16.0,False,,146.082,False,True,18.6,20.9,63.3,1023.1,0.7,True,2021,15,Russian Grand Prix
+STR,Aston Martin,50.0,3.0,INTERMEDIATE,2.0,True,12,13.0,True,,118.043,False,False,18.2,20.7,65.7,1023.1,0.8,True,2021,15,Russian Grand Prix
+STR,Aston Martin,51.0,3.0,INTERMEDIATE,3.0,True,12,11.0,True,,114.079,False,False,18.0,19.6,69.8,1023.0,0.7,True,2021,15,Russian Grand Prix
+STR,Aston Martin,52.0,3.0,INTERMEDIATE,4.0,True,1,11.0,True,,111.645,False,False,17.8,19.6,72.4,1023.1,0.2,True,2021,15,Russian Grand Prix
+STR,Aston Martin,53.0,3.0,INTERMEDIATE,5.0,True,1,11.0,True,,111.443,False,False,17.6,19.5,71.0,1023.0,0.9,True,2021,15,Russian Grand Prix
+VET,Aston Martin,1.0,1.0,MEDIUM,1.0,True,1,11.0,False,,112.276,False,False,19.2,22.0,58.8,1023.2,0.3,False,2021,15,Russian Grand Prix
+VET,Aston Martin,2.0,1.0,MEDIUM,2.0,True,12,11.0,True,,104.638,False,False,19.2,22.1,59.0,1023.3,0.1,False,2021,15,Russian Grand Prix
+VET,Aston Martin,3.0,1.0,MEDIUM,3.0,True,1,11.0,True,,103.059,False,False,19.2,22.0,59.3,1023.2,0.4,False,2021,15,Russian Grand Prix
+VET,Aston Martin,4.0,1.0,MEDIUM,4.0,True,1,11.0,True,,102.348,False,False,19.3,22.0,59.6,1023.2,0.6,False,2021,15,Russian Grand Prix
+VET,Aston Martin,5.0,1.0,MEDIUM,5.0,True,1,11.0,True,,103.144,False,False,19.3,21.9,59.2,1023.2,0.3,False,2021,15,Russian Grand Prix
+VET,Aston Martin,6.0,1.0,MEDIUM,6.0,True,1,11.0,True,,102.773,False,False,19.3,22.0,59.0,1023.2,0.1,False,2021,15,Russian Grand Prix
+VET,Aston Martin,7.0,1.0,MEDIUM,7.0,True,1,11.0,True,,102.316,False,False,19.4,22.0,59.8,1023.1,0.2,False,2021,15,Russian Grand Prix
+VET,Aston Martin,8.0,1.0,MEDIUM,8.0,True,1,11.0,True,,102.425,False,False,19.3,22.0,60.1,1023.2,0.4,False,2021,15,Russian Grand Prix
+VET,Aston Martin,9.0,1.0,MEDIUM,9.0,True,1,11.0,True,,102.609,False,False,19.3,21.9,60.6,1023.2,0.2,False,2021,15,Russian Grand Prix
+VET,Aston Martin,10.0,1.0,MEDIUM,10.0,True,1,11.0,True,,103.342,False,False,19.3,21.9,60.3,1023.2,0.5,False,2021,15,Russian Grand Prix
+VET,Aston Martin,11.0,1.0,MEDIUM,11.0,True,1,11.0,True,,101.955,False,False,19.3,21.9,60.4,1023.1,0.3,False,2021,15,Russian Grand Prix
+VET,Aston Martin,12.0,1.0,MEDIUM,12.0,True,1,11.0,True,,102.28,False,False,19.4,22.0,60.3,1023.1,0.1,False,2021,15,Russian Grand Prix
+VET,Aston Martin,13.0,1.0,MEDIUM,13.0,True,1,11.0,True,,103.587,False,False,19.3,22.0,60.4,1023.1,0.4,False,2021,15,Russian Grand Prix
+VET,Aston Martin,14.0,1.0,MEDIUM,14.0,True,1,11.0,True,,103.447,False,False,19.4,21.9,60.7,1023.0,0.4,False,2021,15,Russian Grand Prix
+VET,Aston Martin,15.0,1.0,MEDIUM,15.0,True,1,9.0,True,,102.365,False,False,19.4,22.0,60.7,1023.0,0.1,False,2021,15,Russian Grand Prix
+VET,Aston Martin,16.0,1.0,MEDIUM,16.0,True,1,8.0,True,,101.835,False,False,19.3,21.8,60.9,1023.0,0.1,False,2021,15,Russian Grand Prix
+VET,Aston Martin,17.0,1.0,MEDIUM,17.0,True,1,8.0,True,,101.574,False,False,19.4,21.9,61.2,1023.1,0.1,False,2021,15,Russian Grand Prix
+VET,Aston Martin,18.0,1.0,MEDIUM,18.0,True,1,8.0,True,,101.453,False,False,19.4,21.9,61.2,1023.1,0.1,False,2021,15,Russian Grand Prix
+VET,Aston Martin,19.0,1.0,MEDIUM,19.0,True,1,8.0,True,,101.325,False,False,19.4,21.8,61.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+VET,Aston Martin,20.0,1.0,MEDIUM,20.0,True,1,8.0,True,,102.174,False,False,19.5,21.8,61.3,1023.0,0.2,False,2021,15,Russian Grand Prix
+VET,Aston Martin,21.0,1.0,MEDIUM,21.0,True,1,8.0,True,,101.4,False,False,19.5,21.8,61.3,1023.0,0.2,False,2021,15,Russian Grand Prix
+VET,Aston Martin,22.0,1.0,MEDIUM,22.0,True,1,8.0,True,,101.37,False,False,19.4,21.8,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+VET,Aston Martin,23.0,1.0,MEDIUM,23.0,True,1,7.0,True,,101.351,False,False,19.4,21.8,61.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+VET,Aston Martin,24.0,1.0,MEDIUM,24.0,True,1,7.0,True,,101.419,False,False,19.5,21.8,60.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+VET,Aston Martin,25.0,1.0,MEDIUM,25.0,True,1,7.0,True,,101.46,False,False,19.4,21.8,61.1,1023.0,0.3,False,2021,15,Russian Grand Prix
+VET,Aston Martin,26.0,1.0,MEDIUM,26.0,True,1,10.0,False,,105.825,True,False,19.4,21.7,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+VET,Aston Martin,27.0,2.0,HARD,1.0,True,1,16.0,False,,119.82,False,True,19.4,21.6,60.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+VET,Aston Martin,28.0,2.0,HARD,2.0,True,1,16.0,True,,99.559,False,False,19.4,21.6,60.8,1023.1,0.2,False,2021,15,Russian Grand Prix
+VET,Aston Martin,29.0,2.0,HARD,3.0,True,1,14.0,True,,101.004,False,False,19.4,21.6,60.9,1023.0,0.5,False,2021,15,Russian Grand Prix
+VET,Aston Martin,30.0,2.0,HARD,4.0,True,1,14.0,True,,99.99,False,False,19.3,21.5,61.1,1023.0,0.4,False,2021,15,Russian Grand Prix
+VET,Aston Martin,31.0,2.0,HARD,5.0,True,1,14.0,True,,99.358,False,False,19.3,21.5,61.1,1022.9,0.3,False,2021,15,Russian Grand Prix
+VET,Aston Martin,32.0,2.0,HARD,6.0,True,1,14.0,True,,99.786,False,False,19.4,21.5,61.4,1022.9,0.1,False,2021,15,Russian Grand Prix
+VET,Aston Martin,33.0,2.0,HARD,7.0,True,1,14.0,True,,99.892,False,False,19.4,21.5,61.7,1022.9,0.3,False,2021,15,Russian Grand Prix
+VET,Aston Martin,34.0,2.0,HARD,8.0,True,1,13.0,True,,100.0,False,False,19.4,21.4,62.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+VET,Aston Martin,35.0,2.0,HARD,9.0,True,1,13.0,True,,100.31,False,False,19.4,21.4,62.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+VET,Aston Martin,36.0,2.0,HARD,10.0,True,1,12.0,True,,100.672,False,False,19.4,21.4,62.4,1023.0,0.4,False,2021,15,Russian Grand Prix
+VET,Aston Martin,37.0,2.0,HARD,11.0,True,1,12.0,True,,100.655,False,False,19.4,21.4,62.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+VET,Aston Martin,38.0,2.0,HARD,12.0,True,1,12.0,True,,100.823,False,False,19.4,21.3,62.7,1023.0,0.0,False,2021,15,Russian Grand Prix
+VET,Aston Martin,39.0,2.0,HARD,13.0,True,1,13.0,True,,101.264,False,False,19.3,21.4,62.5,1022.9,0.2,False,2021,15,Russian Grand Prix
+VET,Aston Martin,40.0,2.0,HARD,14.0,True,1,13.0,True,,100.897,False,False,19.3,21.3,63.0,1022.9,0.2,False,2021,15,Russian Grand Prix
+VET,Aston Martin,41.0,2.0,HARD,15.0,True,1,13.0,True,,100.818,False,False,19.3,21.3,63.0,1022.9,0.2,False,2021,15,Russian Grand Prix
+VET,Aston Martin,42.0,2.0,HARD,16.0,True,1,13.0,True,,101.154,False,False,19.4,21.3,63.8,1023.0,0.3,False,2021,15,Russian Grand Prix
+VET,Aston Martin,43.0,2.0,HARD,17.0,True,1,12.0,True,,100.404,False,False,19.4,21.1,63.6,1023.0,0.1,False,2021,15,Russian Grand Prix
+VET,Aston Martin,44.0,2.0,HARD,18.0,True,1,11.0,True,,99.251,False,False,19.3,21.1,63.7,1022.9,0.1,False,2021,15,Russian Grand Prix
+VET,Aston Martin,45.0,2.0,HARD,19.0,True,1,11.0,True,,100.647,False,False,19.3,21.2,62.8,1023.0,0.2,False,2021,15,Russian Grand Prix
+VET,Aston Martin,46.0,2.0,HARD,20.0,True,1,10.0,True,,100.54,False,False,19.2,21.1,62.1,1022.9,0.2,False,2021,15,Russian Grand Prix
+VET,Aston Martin,47.0,2.0,HARD,21.0,True,12,9.0,True,,107.499,False,False,19.2,21.1,62.1,1022.9,0.1,False,2021,15,Russian Grand Prix
+VET,Aston Martin,48.0,2.0,HARD,22.0,True,12,9.0,True,,114.467,False,False,18.8,21.1,62.4,1022.9,0.3,True,2021,15,Russian Grand Prix
+VET,Aston Martin,49.0,2.0,HARD,23.0,True,1,6.0,True,,114.396,False,False,18.6,20.9,63.3,1023.1,0.7,True,2021,15,Russian Grand Prix
+VET,Aston Martin,50.0,2.0,HARD,24.0,True,12,12.0,False,,159.588,True,False,18.5,20.8,63.9,1023.1,0.5,True,2021,15,Russian Grand Prix
+VET,Aston Martin,51.0,3.0,INTERMEDIATE,1.0,True,12,12.0,False,,135.571,False,True,18.0,19.6,69.8,1023.0,0.7,True,2021,15,Russian Grand Prix
+VET,Aston Martin,52.0,3.0,INTERMEDIATE,2.0,True,1,12.0,True,,110.141,False,False,17.8,19.6,72.4,1023.1,0.2,True,2021,15,Russian Grand Prix
+GAS,AlphaTauri,1.0,1.0,HARD,1.0,True,1,14.0,False,,113.699,False,False,19.2,22.0,58.8,1023.2,0.3,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,2.0,1.0,HARD,2.0,True,12,14.0,True,,105.494,False,False,19.2,22.1,59.0,1023.3,0.1,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,3.0,1.0,HARD,3.0,True,1,13.0,True,,102.868,False,False,19.2,22.0,59.3,1023.2,0.4,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,4.0,1.0,HARD,4.0,True,1,13.0,True,,102.339,False,False,19.3,22.0,59.6,1023.2,0.6,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,5.0,1.0,HARD,5.0,True,1,13.0,True,,102.392,False,False,19.3,21.9,59.2,1023.2,0.3,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,6.0,1.0,HARD,6.0,True,1,13.0,True,,103.159,False,False,19.3,22.0,59.0,1023.2,0.1,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,7.0,1.0,HARD,7.0,True,1,13.0,True,,102.358,False,False,19.4,22.0,59.8,1023.1,0.2,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,8.0,1.0,HARD,8.0,True,1,14.0,True,,103.465,False,False,19.3,22.0,60.1,1023.2,0.4,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,9.0,1.0,HARD,9.0,True,1,14.0,True,,102.113,False,False,19.3,21.9,60.6,1023.2,0.2,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,10.0,1.0,HARD,10.0,True,1,14.0,True,,103.609,False,False,19.3,21.9,60.3,1023.2,0.5,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,11.0,1.0,HARD,11.0,True,1,14.0,True,,102.134,False,False,19.3,21.9,60.4,1023.1,0.3,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,12.0,1.0,HARD,12.0,True,1,14.0,True,,102.295,False,False,19.4,22.0,60.3,1023.1,0.1,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,13.0,1.0,HARD,13.0,True,1,13.0,True,,102.255,False,False,19.3,22.0,60.4,1023.1,0.4,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,14.0,1.0,HARD,14.0,True,1,12.0,True,,102.841,False,False,19.4,21.9,61.2,1023.1,0.2,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,15.0,1.0,HARD,15.0,True,1,11.0,True,,102.619,False,False,19.4,22.0,60.7,1023.0,0.1,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,16.0,1.0,HARD,16.0,True,1,9.0,True,,102.437,False,False,19.3,21.8,60.9,1023.0,0.1,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,17.0,1.0,HARD,17.0,True,1,9.0,True,,101.724,False,False,19.4,21.9,61.2,1023.1,0.1,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,18.0,1.0,HARD,18.0,True,1,9.0,True,,101.594,False,False,19.4,21.9,61.2,1023.1,0.1,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,19.0,1.0,HARD,19.0,True,1,9.0,True,,101.305,False,False,19.4,21.8,61.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,20.0,1.0,HARD,20.0,True,1,9.0,True,,101.814,False,False,19.5,21.8,61.3,1023.0,0.2,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,21.0,1.0,HARD,21.0,True,1,9.0,True,,101.397,False,False,19.5,21.8,61.3,1023.0,0.2,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,22.0,1.0,HARD,22.0,True,1,9.0,True,,101.272,False,False,19.4,21.8,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,23.0,1.0,HARD,23.0,True,1,8.0,True,,101.51,False,False,19.4,21.8,61.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,24.0,1.0,HARD,24.0,True,1,8.0,True,,101.244,False,False,19.5,21.8,60.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,25.0,1.0,HARD,25.0,True,1,8.0,True,,101.612,False,False,19.4,21.8,61.1,1023.0,0.3,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,26.0,1.0,HARD,26.0,True,1,7.0,True,,101.583,False,False,19.4,21.7,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,27.0,1.0,HARD,27.0,True,1,5.0,True,,101.324,False,False,19.4,21.6,60.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,28.0,1.0,HARD,28.0,True,1,5.0,True,,100.907,False,False,19.4,21.6,60.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,29.0,1.0,HARD,29.0,True,1,5.0,True,,101.201,False,False,19.4,21.6,60.9,1023.0,0.5,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,30.0,1.0,HARD,30.0,True,1,6.0,True,,101.817,False,False,19.3,21.5,61.1,1023.0,0.4,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,31.0,1.0,HARD,31.0,True,1,6.0,True,,101.306,False,False,19.3,21.5,61.0,1023.0,0.1,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,32.0,1.0,HARD,32.0,True,1,6.0,True,,101.611,False,False,19.4,21.5,61.4,1022.9,0.1,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,33.0,1.0,HARD,33.0,True,1,10.0,False,,105.981,True,False,19.4,21.5,61.7,1022.9,0.3,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,34.0,2.0,MEDIUM,1.0,True,1,16.0,False,,119.518,False,True,19.4,21.5,61.7,1022.9,0.3,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,35.0,2.0,MEDIUM,2.0,True,1,15.0,True,,98.279,False,False,19.4,21.4,62.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,36.0,2.0,MEDIUM,3.0,True,1,15.0,True,,99.007,False,False,19.4,21.4,62.4,1023.0,0.4,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,37.0,2.0,MEDIUM,4.0,True,1,15.0,True,,98.949,False,False,19.4,21.4,62.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,38.0,2.0,MEDIUM,5.0,True,1,15.0,True,,99.015,False,False,19.4,21.3,62.7,1023.0,0.0,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,39.0,2.0,MEDIUM,6.0,True,1,15.0,True,,99.207,False,False,19.3,21.4,62.5,1022.9,0.2,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,40.0,2.0,MEDIUM,7.0,True,1,15.0,True,,100.509,False,False,19.3,21.3,63.0,1022.9,0.2,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,41.0,2.0,MEDIUM,8.0,True,1,15.0,True,,100.265,False,False,19.3,21.3,63.0,1022.9,0.2,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,42.0,2.0,MEDIUM,9.0,True,1,15.0,True,,100.987,False,False,19.4,21.3,63.8,1023.0,0.3,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,43.0,2.0,MEDIUM,10.0,True,1,15.0,True,,102.043,False,False,19.4,21.1,63.6,1023.0,0.1,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,44.0,2.0,MEDIUM,11.0,True,1,15.0,True,,101.577,False,False,19.3,21.1,63.7,1022.9,0.1,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,45.0,2.0,MEDIUM,12.0,True,1,15.0,True,,101.581,False,False,19.3,21.2,62.8,1023.0,0.2,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,46.0,2.0,MEDIUM,13.0,True,1,15.0,True,,102.338,False,False,19.2,21.1,62.1,1022.9,0.2,False,2021,15,Russian Grand Prix
+GAS,AlphaTauri,47.0,2.0,MEDIUM,14.0,True,12,12.0,True,,109.754,False,False,18.9,21.1,62.4,1022.9,0.3,True,2021,15,Russian Grand Prix
+GAS,AlphaTauri,48.0,2.0,MEDIUM,15.0,True,12,11.0,True,,121.03,False,False,18.8,21.1,62.4,1022.9,0.3,True,2021,15,Russian Grand Prix
+GAS,AlphaTauri,49.0,2.0,MEDIUM,16.0,True,1,10.0,True,,114.255,False,False,18.6,20.9,63.3,1023.1,0.7,True,2021,15,Russian Grand Prix
+GAS,AlphaTauri,50.0,2.0,MEDIUM,17.0,True,12,14.0,False,,181.813,True,False,18.5,20.8,63.9,1023.1,0.5,True,2021,15,Russian Grand Prix
+GAS,AlphaTauri,51.0,3.0,INTERMEDIATE,1.0,True,21,14.0,False,,133.506,False,True,18.0,19.6,69.8,1023.0,0.7,True,2021,15,Russian Grand Prix
+GAS,AlphaTauri,52.0,3.0,INTERMEDIATE,2.0,True,1,13.0,True,,108.907,False,False,17.7,19.6,71.9,1023.1,0.9,True,2021,15,Russian Grand Prix
+OCO,Alpine,1.0,1.0,MEDIUM,1.0,True,1,9.0,False,,111.098,False,False,19.2,22.0,58.8,1023.2,0.3,False,2021,15,Russian Grand Prix
+OCO,Alpine,2.0,1.0,MEDIUM,2.0,True,12,9.0,True,,104.295,False,False,19.2,22.1,59.0,1023.3,0.1,False,2021,15,Russian Grand Prix
+OCO,Alpine,3.0,1.0,MEDIUM,3.0,True,1,9.0,True,,102.951,False,False,19.2,22.0,59.3,1023.2,0.4,False,2021,15,Russian Grand Prix
+OCO,Alpine,4.0,1.0,MEDIUM,4.0,True,1,9.0,True,,102.456,False,False,19.3,22.0,59.6,1023.2,0.6,False,2021,15,Russian Grand Prix
+OCO,Alpine,5.0,1.0,MEDIUM,5.0,True,1,9.0,True,,102.753,False,False,19.3,21.9,59.2,1023.2,0.3,False,2021,15,Russian Grand Prix
+OCO,Alpine,6.0,1.0,MEDIUM,6.0,True,1,9.0,True,,102.635,False,False,19.3,22.0,59.0,1023.2,0.1,False,2021,15,Russian Grand Prix
+OCO,Alpine,7.0,1.0,MEDIUM,7.0,True,1,9.0,True,,102.3,False,False,19.4,22.0,59.2,1023.2,0.5,False,2021,15,Russian Grand Prix
+OCO,Alpine,8.0,1.0,MEDIUM,8.0,True,1,9.0,True,,102.657,False,False,19.3,22.0,60.1,1023.2,0.4,False,2021,15,Russian Grand Prix
+OCO,Alpine,9.0,1.0,MEDIUM,9.0,True,1,9.0,True,,102.438,False,False,19.3,21.9,60.6,1023.2,0.2,False,2021,15,Russian Grand Prix
+OCO,Alpine,10.0,1.0,MEDIUM,10.0,True,1,9.0,True,,102.255,False,False,19.3,21.9,60.3,1023.2,0.5,False,2021,15,Russian Grand Prix
+OCO,Alpine,11.0,1.0,MEDIUM,11.0,True,1,9.0,True,,102.226,False,False,19.3,21.9,60.4,1023.1,0.3,False,2021,15,Russian Grand Prix
+OCO,Alpine,12.0,1.0,MEDIUM,12.0,True,1,9.0,True,,102.334,False,False,19.4,22.0,60.3,1023.1,0.1,False,2021,15,Russian Grand Prix
+OCO,Alpine,13.0,1.0,MEDIUM,13.0,True,1,8.0,True,,102.243,False,False,19.3,22.0,60.4,1023.1,0.4,False,2021,15,Russian Grand Prix
+OCO,Alpine,14.0,1.0,MEDIUM,14.0,True,1,7.0,True,,102.278,False,False,19.4,21.9,60.7,1023.0,0.4,False,2021,15,Russian Grand Prix
+OCO,Alpine,15.0,1.0,MEDIUM,15.0,True,1,8.0,False,,106.731,True,False,19.4,22.0,60.7,1023.0,0.1,False,2021,15,Russian Grand Prix
+OCO,Alpine,16.0,2.0,HARD,1.0,True,1,15.0,False,,121.779,False,True,19.3,21.8,60.9,1023.0,0.1,False,2021,15,Russian Grand Prix
+OCO,Alpine,17.0,2.0,HARD,2.0,True,1,15.0,True,,100.879,False,False,19.4,21.9,61.2,1023.1,0.1,False,2021,15,Russian Grand Prix
+OCO,Alpine,18.0,2.0,HARD,3.0,True,1,15.0,True,,100.95,False,False,19.4,21.9,61.1,1023.0,0.1,False,2021,15,Russian Grand Prix
+OCO,Alpine,19.0,2.0,HARD,4.0,True,1,15.0,True,,100.775,False,False,19.4,21.8,61.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+OCO,Alpine,20.0,2.0,HARD,5.0,True,1,15.0,True,,101.2,False,False,19.5,21.8,61.3,1023.0,0.2,False,2021,15,Russian Grand Prix
+OCO,Alpine,21.0,2.0,HARD,6.0,True,1,15.0,True,,101.009,False,False,19.5,21.8,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+OCO,Alpine,22.0,2.0,HARD,7.0,True,1,14.0,True,,100.737,False,False,19.4,21.8,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+OCO,Alpine,23.0,2.0,HARD,8.0,True,1,13.0,True,,100.986,False,False,19.4,21.8,61.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+OCO,Alpine,24.0,2.0,HARD,9.0,True,1,14.0,True,,101.696,False,False,19.5,21.8,60.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+OCO,Alpine,25.0,2.0,HARD,10.0,True,1,14.0,True,,100.704,False,False,19.4,21.8,61.1,1023.0,0.3,False,2021,15,Russian Grand Prix
+OCO,Alpine,26.0,2.0,HARD,11.0,True,1,14.0,True,,100.896,False,False,19.4,21.7,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+OCO,Alpine,27.0,2.0,HARD,12.0,True,1,13.0,True,,101.772,False,False,19.4,21.6,60.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+OCO,Alpine,28.0,2.0,HARD,13.0,True,1,13.0,True,,101.029,False,False,19.4,21.6,60.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+OCO,Alpine,29.0,2.0,HARD,14.0,True,1,12.0,True,,100.809,False,False,19.4,21.6,60.9,1023.0,0.5,False,2021,15,Russian Grand Prix
+OCO,Alpine,30.0,2.0,HARD,15.0,True,1,12.0,True,,100.929,False,False,19.3,21.5,61.1,1023.0,0.4,False,2021,15,Russian Grand Prix
+OCO,Alpine,31.0,2.0,HARD,16.0,True,1,12.0,True,,100.795,False,False,19.3,21.5,61.1,1022.9,0.3,False,2021,15,Russian Grand Prix
+OCO,Alpine,32.0,2.0,HARD,17.0,True,1,12.0,True,,100.933,False,False,19.4,21.5,61.4,1022.9,0.1,False,2021,15,Russian Grand Prix
+OCO,Alpine,33.0,2.0,HARD,18.0,True,1,12.0,True,,100.807,False,False,19.4,21.5,61.7,1022.9,0.3,False,2021,15,Russian Grand Prix
+OCO,Alpine,34.0,2.0,HARD,19.0,True,1,11.0,True,,100.598,False,False,19.4,21.4,62.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+OCO,Alpine,35.0,2.0,HARD,20.0,True,1,11.0,True,,100.786,False,False,19.4,21.4,62.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+OCO,Alpine,36.0,2.0,HARD,21.0,True,1,10.0,True,,100.782,False,False,19.4,21.4,62.4,1023.0,0.4,False,2021,15,Russian Grand Prix
+OCO,Alpine,37.0,2.0,HARD,22.0,True,1,10.0,True,,100.714,False,False,19.4,21.4,62.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+OCO,Alpine,38.0,2.0,HARD,23.0,True,1,10.0,True,,100.806,False,False,19.4,21.3,62.7,1023.0,0.0,False,2021,15,Russian Grand Prix
+OCO,Alpine,39.0,2.0,HARD,24.0,True,1,10.0,True,,100.609,False,False,19.3,21.4,62.5,1022.9,0.2,False,2021,15,Russian Grand Prix
+OCO,Alpine,40.0,2.0,HARD,25.0,True,1,11.0,True,,101.53,False,False,19.3,21.3,63.0,1022.9,0.2,False,2021,15,Russian Grand Prix
+OCO,Alpine,41.0,2.0,HARD,26.0,True,1,11.0,True,,100.905,False,False,19.3,21.3,63.0,1022.9,0.2,False,2021,15,Russian Grand Prix
+OCO,Alpine,42.0,2.0,HARD,27.0,True,1,11.0,True,,101.361,False,False,19.4,21.3,63.8,1023.0,0.3,False,2021,15,Russian Grand Prix
+OCO,Alpine,43.0,2.0,HARD,28.0,True,1,11.0,True,,100.852,False,False,19.4,21.1,63.6,1023.0,0.1,False,2021,15,Russian Grand Prix
+OCO,Alpine,44.0,2.0,HARD,29.0,True,1,12.0,True,,101.502,False,False,19.3,21.1,63.7,1022.9,0.1,False,2021,15,Russian Grand Prix
+OCO,Alpine,45.0,2.0,HARD,30.0,True,1,12.0,True,,101.433,False,False,19.3,21.2,62.8,1023.0,0.2,False,2021,15,Russian Grand Prix
+OCO,Alpine,46.0,2.0,HARD,31.0,True,1,12.0,True,,102.147,False,False,19.2,21.1,62.1,1022.9,0.2,False,2021,15,Russian Grand Prix
+OCO,Alpine,47.0,2.0,HARD,32.0,True,12,11.0,True,,112.836,False,False,19.2,21.1,62.1,1022.9,0.1,False,2021,15,Russian Grand Prix
+OCO,Alpine,48.0,2.0,HARD,33.0,True,12,10.0,True,,121.726,False,False,18.8,21.1,62.4,1022.9,0.3,True,2021,15,Russian Grand Prix
+OCO,Alpine,49.0,2.0,HARD,34.0,True,1,11.0,True,,120.34,False,False,18.6,20.9,63.3,1023.1,0.7,True,2021,15,Russian Grand Prix
+OCO,Alpine,50.0,2.0,HARD,35.0,True,12,15.0,False,,185.511,True,False,18.5,20.8,63.9,1023.1,0.5,True,2021,15,Russian Grand Prix
+OCO,Alpine,51.0,3.0,INTERMEDIATE,1.0,True,1,15.0,False,,135.361,False,True,18.0,19.6,69.8,1023.0,0.7,True,2021,15,Russian Grand Prix
+OCO,Alpine,52.0,3.0,INTERMEDIATE,2.0,True,1,14.0,True,,110.61,False,False,17.7,19.6,71.9,1023.1,0.9,True,2021,15,Russian Grand Prix
+LEC,Ferrari,1.0,1.0,HARD,1.0,True,1,12.0,False,,112.66,False,False,19.2,22.0,58.8,1023.2,0.3,False,2021,15,Russian Grand Prix
+LEC,Ferrari,2.0,1.0,HARD,2.0,True,12,12.0,True,,105.188,False,False,19.2,22.1,59.0,1023.3,0.1,False,2021,15,Russian Grand Prix
+LEC,Ferrari,3.0,1.0,HARD,3.0,True,1,12.0,True,,103.003,False,False,19.2,22.0,59.3,1023.2,0.4,False,2021,15,Russian Grand Prix
+LEC,Ferrari,4.0,1.0,HARD,4.0,True,1,12.0,True,,102.081,False,False,19.3,22.0,59.6,1023.2,0.6,False,2021,15,Russian Grand Prix
+LEC,Ferrari,5.0,1.0,HARD,5.0,True,1,12.0,True,,103.036,False,False,19.3,21.9,59.2,1023.2,0.3,False,2021,15,Russian Grand Prix
+LEC,Ferrari,6.0,1.0,HARD,6.0,True,1,12.0,True,,103.147,False,False,19.3,22.0,59.0,1023.2,0.1,False,2021,15,Russian Grand Prix
+LEC,Ferrari,7.0,1.0,HARD,7.0,True,1,12.0,True,,102.089,False,False,19.4,22.0,59.8,1023.1,0.2,False,2021,15,Russian Grand Prix
+LEC,Ferrari,8.0,1.0,HARD,8.0,True,1,12.0,True,,102.333,False,False,19.3,22.0,60.1,1023.2,0.4,False,2021,15,Russian Grand Prix
+LEC,Ferrari,9.0,1.0,HARD,9.0,True,1,12.0,True,,102.561,False,False,19.3,21.9,60.6,1023.2,0.2,False,2021,15,Russian Grand Prix
+LEC,Ferrari,10.0,1.0,HARD,10.0,True,1,13.0,True,,104.637,False,False,19.3,21.9,60.3,1023.2,0.5,False,2021,15,Russian Grand Prix
+LEC,Ferrari,11.0,1.0,HARD,11.0,True,1,13.0,True,,101.905,False,False,19.3,21.9,60.4,1023.1,0.3,False,2021,15,Russian Grand Prix
+LEC,Ferrari,12.0,1.0,HARD,12.0,True,1,13.0,True,,102.186,False,False,19.4,22.0,60.3,1023.1,0.1,False,2021,15,Russian Grand Prix
+LEC,Ferrari,13.0,1.0,HARD,13.0,True,1,12.0,True,,102.405,False,False,19.3,22.0,60.4,1023.1,0.4,False,2021,15,Russian Grand Prix
+LEC,Ferrari,14.0,1.0,HARD,14.0,True,1,10.0,True,,100.993,False,False,19.4,21.9,60.7,1023.0,0.4,False,2021,15,Russian Grand Prix
+LEC,Ferrari,15.0,1.0,HARD,15.0,True,1,7.0,True,,101.707,False,False,19.4,22.0,60.7,1023.0,0.1,False,2021,15,Russian Grand Prix
+LEC,Ferrari,16.0,1.0,HARD,16.0,True,1,7.0,True,,101.152,False,False,19.3,21.8,60.9,1023.0,0.1,False,2021,15,Russian Grand Prix
+LEC,Ferrari,17.0,1.0,HARD,17.0,True,1,7.0,True,,100.867,False,False,19.4,21.9,61.2,1023.1,0.1,False,2021,15,Russian Grand Prix
+LEC,Ferrari,18.0,1.0,HARD,18.0,True,1,7.0,True,,100.587,False,False,19.4,21.9,61.2,1023.1,0.1,False,2021,15,Russian Grand Prix
+LEC,Ferrari,19.0,1.0,HARD,19.0,True,1,7.0,True,,100.952,False,False,19.4,21.8,61.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+LEC,Ferrari,20.0,1.0,HARD,20.0,True,1,7.0,True,,100.565,False,False,19.5,21.8,61.3,1023.0,0.2,False,2021,15,Russian Grand Prix
+LEC,Ferrari,21.0,1.0,HARD,21.0,True,1,7.0,True,,100.639,False,False,19.5,21.8,61.3,1023.0,0.2,False,2021,15,Russian Grand Prix
+LEC,Ferrari,22.0,1.0,HARD,22.0,True,1,7.0,True,,100.767,False,False,19.4,21.8,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+LEC,Ferrari,23.0,1.0,HARD,23.0,True,1,6.0,True,,101.024,False,False,19.4,21.8,61.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+LEC,Ferrari,24.0,1.0,HARD,24.0,True,1,6.0,True,,101.413,False,False,19.5,21.8,60.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+LEC,Ferrari,25.0,1.0,HARD,25.0,True,1,6.0,True,,100.889,False,False,19.4,21.8,61.1,1023.0,0.3,False,2021,15,Russian Grand Prix
+LEC,Ferrari,26.0,1.0,HARD,26.0,True,1,5.0,True,,100.873,False,False,19.4,21.7,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+LEC,Ferrari,27.0,1.0,HARD,27.0,True,1,4.0,True,,100.411,False,False,19.4,21.7,60.9,1023.0,0.5,False,2021,15,Russian Grand Prix
+LEC,Ferrari,28.0,1.0,HARD,28.0,True,1,4.0,True,,100.336,False,False,19.4,21.6,60.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+LEC,Ferrari,29.0,1.0,HARD,29.0,True,1,3.0,True,,100.264,False,False,19.4,21.6,60.9,1023.0,0.5,False,2021,15,Russian Grand Prix
+LEC,Ferrari,30.0,1.0,HARD,30.0,True,1,3.0,True,,100.223,False,False,19.3,21.6,61.3,1022.9,0.1,False,2021,15,Russian Grand Prix
+LEC,Ferrari,31.0,1.0,HARD,31.0,True,1,3.0,True,,100.442,False,False,19.3,21.5,61.0,1023.0,0.1,False,2021,15,Russian Grand Prix
+LEC,Ferrari,32.0,1.0,HARD,32.0,True,1,3.0,True,,100.582,False,False,19.4,21.5,61.4,1022.9,0.1,False,2021,15,Russian Grand Prix
+LEC,Ferrari,33.0,1.0,HARD,33.0,True,1,3.0,True,,100.564,False,False,19.4,21.5,61.4,1022.9,0.1,False,2021,15,Russian Grand Prix
+LEC,Ferrari,34.0,1.0,HARD,34.0,True,1,4.0,True,,102.317,False,False,19.4,21.5,61.7,1022.9,0.3,False,2021,15,Russian Grand Prix
+LEC,Ferrari,35.0,1.0,HARD,35.0,True,1,5.0,False,,106.626,True,False,19.4,21.4,62.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+LEC,Ferrari,36.0,2.0,MEDIUM,1.0,True,1,13.0,False,,123.068,False,True,19.4,21.4,62.4,1023.0,0.4,False,2021,15,Russian Grand Prix
+LEC,Ferrari,37.0,2.0,MEDIUM,2.0,True,1,13.0,True,,100.863,False,False,19.4,21.4,62.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+LEC,Ferrari,38.0,2.0,MEDIUM,3.0,True,1,13.0,True,,100.696,False,False,19.4,21.3,62.7,1023.0,0.0,False,2021,15,Russian Grand Prix
+LEC,Ferrari,39.0,2.0,MEDIUM,4.0,True,1,12.0,True,,99.894,False,False,19.3,21.4,62.5,1022.9,0.2,False,2021,15,Russian Grand Prix
+LEC,Ferrari,40.0,2.0,MEDIUM,5.0,True,1,10.0,True,,99.158,False,False,19.3,21.3,63.0,1022.9,0.2,False,2021,15,Russian Grand Prix
+LEC,Ferrari,41.0,2.0,MEDIUM,6.0,True,1,10.0,True,,99.664,False,False,19.3,21.3,63.0,1022.9,0.2,False,2021,15,Russian Grand Prix
+LEC,Ferrari,42.0,2.0,MEDIUM,7.0,True,1,9.0,True,,99.212,False,False,19.4,21.3,63.8,1023.0,0.3,False,2021,15,Russian Grand Prix
+LEC,Ferrari,43.0,2.0,MEDIUM,8.0,True,1,9.0,True,,99.076,False,False,19.4,21.1,63.6,1023.0,0.1,False,2021,15,Russian Grand Prix
+LEC,Ferrari,44.0,2.0,MEDIUM,9.0,True,1,8.0,True,,99.034,False,False,19.3,21.1,63.7,1022.9,0.1,False,2021,15,Russian Grand Prix
+LEC,Ferrari,45.0,2.0,MEDIUM,10.0,True,1,8.0,True,,98.994,False,False,19.3,21.2,62.8,1023.0,0.2,False,2021,15,Russian Grand Prix
+LEC,Ferrari,46.0,2.0,MEDIUM,11.0,True,1,8.0,True,,99.581,False,False,19.2,21.1,62.1,1022.9,0.2,False,2021,15,Russian Grand Prix
+LEC,Ferrari,47.0,2.0,MEDIUM,12.0,True,12,8.0,True,,104.838,False,False,19.2,21.1,62.1,1022.9,0.1,False,2021,15,Russian Grand Prix
+LEC,Ferrari,48.0,2.0,MEDIUM,13.0,True,12,5.0,True,,116.506,False,False,18.8,21.1,62.4,1022.9,0.3,True,2021,15,Russian Grand Prix
+LEC,Ferrari,49.0,2.0,MEDIUM,14.0,True,1,5.0,True,,110.485,False,False,18.6,20.9,63.3,1023.1,0.7,True,2021,15,Russian Grand Prix
+LEC,Ferrari,50.0,2.0,MEDIUM,15.0,True,12,4.0,True,,135.695,False,False,18.5,20.8,63.9,1023.1,0.5,True,2021,15,Russian Grand Prix
+LEC,Ferrari,51.0,2.0,MEDIUM,16.0,True,12,13.0,False,,199.316,True,False,18.2,20.2,67.9,1023.0,0.9,True,2021,15,Russian Grand Prix
+LEC,Ferrari,52.0,3.0,INTERMEDIATE,1.0,True,1,15.0,False,,141.156,False,True,17.8,19.6,72.4,1023.1,0.2,True,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,1.0,1.0,HARD,1.0,True,1,19.0,False,,116.132,False,False,19.2,22.0,58.8,1023.2,0.3,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,2.0,1.0,HARD,2.0,True,12,18.0,True,,105.941,False,False,19.2,22.1,59.0,1023.3,0.1,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,3.0,1.0,HARD,3.0,True,1,18.0,True,,103.939,False,False,19.2,22.0,59.3,1023.2,0.4,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,4.0,1.0,HARD,4.0,True,1,18.0,True,,103.568,False,False,19.3,22.0,59.6,1023.2,0.6,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,5.0,1.0,HARD,5.0,True,1,18.0,True,,103.251,False,False,19.3,21.9,59.2,1023.2,0.3,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,6.0,1.0,HARD,6.0,True,1,18.0,True,,103.411,False,False,19.3,22.0,59.0,1023.2,0.1,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,7.0,1.0,HARD,7.0,True,1,18.0,True,,104.325,False,False,19.4,22.0,59.8,1023.1,0.2,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,8.0,1.0,HARD,8.0,True,1,18.0,True,,105.532,False,False,19.3,22.0,60.1,1023.2,0.4,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,9.0,1.0,HARD,9.0,True,1,18.0,True,,103.532,False,False,19.3,21.9,60.6,1023.2,0.2,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,10.0,1.0,HARD,10.0,True,1,18.0,True,,103.975,False,False,19.3,21.9,60.3,1023.2,0.5,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,11.0,1.0,HARD,11.0,True,1,17.0,True,,103.939,False,False,19.4,22.0,60.3,1023.1,0.1,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,12.0,1.0,HARD,12.0,True,1,17.0,True,,104.175,False,False,19.4,22.0,60.3,1023.1,0.1,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,13.0,1.0,HARD,13.0,True,1,16.0,True,,101.849,False,False,19.3,22.0,60.4,1023.1,0.4,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,14.0,1.0,HARD,14.0,True,1,16.0,True,,102.224,False,False,19.4,21.9,61.2,1023.1,0.2,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,15.0,1.0,HARD,15.0,True,1,16.0,True,,102.113,False,False,19.4,22.0,60.7,1023.0,0.1,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,16.0,1.0,HARD,16.0,True,1,14.0,True,,101.998,False,False,19.3,21.8,60.9,1023.0,0.1,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,17.0,1.0,HARD,17.0,True,1,14.0,True,,101.647,False,False,19.4,21.9,61.2,1023.1,0.1,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,18.0,1.0,HARD,18.0,True,1,14.0,True,,101.413,False,False,19.4,21.9,61.1,1023.0,0.1,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,19.0,1.0,HARD,19.0,True,1,14.0,True,,101.465,False,False,19.4,21.8,61.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,20.0,1.0,HARD,20.0,True,1,14.0,True,,101.693,False,False,19.5,21.8,61.3,1023.0,0.2,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,21.0,1.0,HARD,21.0,True,1,14.0,True,,101.321,False,False,19.5,21.8,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,22.0,1.0,HARD,22.0,True,1,15.0,True,,102.866,False,False,19.4,21.8,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,23.0,1.0,HARD,23.0,True,1,15.0,True,,102.541,False,False,19.4,21.8,61.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,24.0,1.0,HARD,24.0,True,1,16.0,True,,103.48,False,False,19.5,21.8,60.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,25.0,1.0,HARD,25.0,True,1,16.0,True,,101.496,False,False,19.4,21.8,61.1,1023.0,0.3,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,26.0,1.0,HARD,26.0,True,1,16.0,True,,101.61,False,False,19.4,21.7,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,27.0,1.0,HARD,27.0,True,1,15.0,True,,101.344,False,False,19.4,21.6,60.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,28.0,1.0,HARD,28.0,True,1,15.0,True,,101.318,False,False,19.4,21.6,60.8,1023.1,0.2,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,29.0,1.0,HARD,29.0,True,1,15.0,True,,103.313,False,False,19.4,21.6,60.9,1023.0,0.5,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,30.0,1.0,HARD,30.0,True,1,15.0,True,,102.21,False,False,19.3,21.5,61.1,1023.0,0.4,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,31.0,1.0,HARD,31.0,True,1,16.0,True,,101.691,False,False,19.3,21.5,61.1,1022.9,0.3,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,32.0,1.0,HARD,32.0,True,1,16.0,True,,101.26,False,False,19.4,21.5,61.4,1022.9,0.1,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,33.0,1.0,HARD,33.0,True,1,16.0,True,,101.056,False,False,19.4,21.5,61.7,1022.9,0.3,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,34.0,1.0,HARD,34.0,True,1,15.0,True,,101.0,False,False,19.4,21.4,62.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,35.0,1.0,HARD,35.0,True,1,16.0,True,,102.38,False,False,19.4,21.4,62.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,36.0,1.0,HARD,36.0,True,1,16.0,False,,106.508,True,False,19.4,21.4,62.4,1023.0,0.4,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,37.0,2.0,MEDIUM,1.0,True,1,18.0,False,,121.557,False,True,19.4,21.4,62.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,38.0,2.0,MEDIUM,2.0,True,1,18.0,True,,99.116,False,False,19.4,21.3,62.7,1023.0,0.0,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,39.0,2.0,MEDIUM,3.0,True,1,18.0,True,,99.058,False,False,19.3,21.4,62.9,1023.1,0.3,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,40.0,2.0,MEDIUM,4.0,True,1,18.0,True,,99.456,False,False,19.3,21.3,63.0,1022.9,0.2,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,41.0,2.0,MEDIUM,5.0,True,1,18.0,True,,99.725,False,False,19.4,21.3,63.8,1023.0,0.3,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,42.0,2.0,MEDIUM,6.0,True,1,18.0,True,,99.652,False,False,19.4,21.1,63.6,1023.0,0.1,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,43.0,2.0,MEDIUM,7.0,True,1,18.0,True,,99.645,False,False,19.4,21.1,63.6,1023.0,0.1,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,44.0,2.0,MEDIUM,8.0,True,1,18.0,True,,99.707,False,False,19.3,21.2,62.8,1023.0,0.2,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,45.0,2.0,MEDIUM,9.0,True,1,18.0,True,,101.67,False,False,19.3,21.1,62.1,1022.9,0.2,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,46.0,2.0,MEDIUM,10.0,True,1,18.0,True,,103.308,False,False,19.2,21.1,62.1,1022.9,0.2,False,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,47.0,2.0,MEDIUM,11.0,True,12,16.0,True,,118.854,False,False,18.9,21.1,62.4,1022.9,0.3,True,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,48.0,2.0,MEDIUM,12.0,True,12,16.0,True,,118.0,False,False,18.7,21.0,62.7,1023.0,0.0,True,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,49.0,2.0,MEDIUM,13.0,True,1,15.0,True,,117.169,False,False,18.5,20.9,63.3,1023.1,0.7,True,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,50.0,2.0,MEDIUM,14.0,True,12,16.0,False,,172.338,True,False,18.2,20.7,65.7,1023.1,0.8,True,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,51.0,3.0,INTERMEDIATE,1.0,True,1,16.0,False,,144.163,False,True,18.0,19.6,70.5,1023.1,0.4,True,2021,15,Russian Grand Prix
+GIO,Alfa Romeo Racing,52.0,3.0,INTERMEDIATE,2.0,True,1,16.0,True,,118.579,False,False,17.7,19.6,71.9,1023.1,0.9,True,2021,15,Russian Grand Prix
+TSU,AlphaTauri,1.0,1.0,MEDIUM,1.0,True,1,20.0,False,,116.581,False,False,19.2,22.0,58.8,1023.2,0.3,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,2.0,1.0,MEDIUM,2.0,True,12,20.0,True,,106.433,False,False,19.2,22.1,59.0,1023.3,0.1,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,3.0,1.0,MEDIUM,3.0,True,1,20.0,True,,104.403,False,False,19.2,22.0,59.3,1023.2,0.4,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,4.0,1.0,MEDIUM,4.0,True,1,19.0,True,,102.965,False,False,19.3,22.0,59.6,1023.2,0.6,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,5.0,1.0,MEDIUM,5.0,True,1,19.0,True,,103.342,False,False,19.3,21.9,59.2,1023.2,0.3,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,6.0,1.0,MEDIUM,6.0,True,1,19.0,True,,103.463,False,False,19.3,22.0,59.0,1023.2,0.1,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,7.0,1.0,MEDIUM,7.0,True,1,19.0,True,,104.263,False,False,19.4,22.0,59.8,1023.1,0.2,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,8.0,1.0,MEDIUM,8.0,True,1,19.0,True,,105.576,False,False,19.3,22.0,60.1,1023.2,0.4,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,9.0,1.0,MEDIUM,9.0,True,1,19.0,True,,104.334,False,False,19.3,21.9,60.6,1023.2,0.2,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,10.0,1.0,MEDIUM,10.0,True,1,19.0,True,,103.663,False,False,19.3,21.9,60.3,1023.2,0.5,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,11.0,1.0,MEDIUM,11.0,True,1,19.0,True,,105.06,False,False,19.4,22.0,60.3,1023.1,0.1,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,12.0,1.0,MEDIUM,12.0,True,1,19.0,True,,104.388,False,False,19.4,22.0,60.3,1023.1,0.1,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,13.0,1.0,MEDIUM,13.0,True,1,20.0,False,,108.912,True,False,19.3,22.0,60.4,1023.1,0.4,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,14.0,2.0,HARD,1.0,True,1,20.0,False,,122.484,False,True,19.4,21.9,61.2,1023.1,0.2,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,15.0,2.0,HARD,2.0,True,1,20.0,True,,103.458,False,False,19.4,22.0,60.9,1023.1,0.2,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,16.0,2.0,HARD,3.0,True,1,19.0,True,,101.946,False,False,19.4,21.8,60.9,1023.0,0.1,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,17.0,2.0,HARD,4.0,True,1,19.0,True,,101.233,False,False,19.4,21.9,61.2,1023.1,0.1,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,18.0,2.0,HARD,5.0,True,1,19.0,True,,100.924,False,False,19.4,21.9,61.1,1023.0,0.1,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,19.0,2.0,HARD,6.0,True,1,19.0,True,,101.336,False,False,19.5,21.8,61.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,20.0,2.0,HARD,7.0,True,1,19.0,True,,101.187,False,False,19.5,21.8,61.3,1023.0,0.2,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,21.0,2.0,HARD,8.0,True,1,18.0,True,,101.318,False,False,19.5,21.8,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,22.0,2.0,HARD,9.0,True,1,18.0,True,,101.422,False,False,19.4,21.8,61.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,23.0,2.0,HARD,10.0,True,1,18.0,True,,101.295,False,False,19.5,21.8,60.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,24.0,2.0,HARD,11.0,True,1,18.0,True,,101.198,False,False,19.5,21.8,60.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,25.0,2.0,HARD,12.0,True,1,18.0,True,,101.743,False,False,19.4,21.8,61.1,1023.0,0.3,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,26.0,2.0,HARD,13.0,True,1,18.0,True,,101.14,False,False,19.4,21.7,60.9,1023.0,0.5,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,27.0,2.0,HARD,14.0,True,1,18.0,True,,101.44,False,False,19.4,21.6,60.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,28.0,2.0,HARD,15.0,True,1,18.0,True,,100.882,False,False,19.4,21.6,60.8,1023.1,0.2,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,29.0,2.0,HARD,16.0,True,1,18.0,True,,100.907,False,False,19.3,21.6,61.3,1022.9,0.1,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,30.0,2.0,HARD,17.0,True,1,18.0,True,,100.999,False,False,19.3,21.5,61.1,1023.0,0.4,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,31.0,2.0,HARD,18.0,True,1,18.0,True,,100.869,False,False,19.3,21.5,61.1,1022.9,0.3,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,32.0,2.0,HARD,19.0,True,1,18.0,True,,101.009,False,False,19.4,21.5,61.4,1022.9,0.1,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,33.0,2.0,HARD,20.0,True,1,18.0,True,,100.863,False,False,19.4,21.5,61.7,1022.9,0.3,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,34.0,2.0,HARD,21.0,True,1,18.0,True,,101.215,False,False,19.4,21.4,62.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,35.0,2.0,HARD,22.0,True,1,18.0,True,,100.739,False,False,19.4,21.4,62.4,1023.0,0.4,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,36.0,2.0,HARD,23.0,True,1,18.0,True,,100.945,False,False,19.4,21.4,62.4,1023.0,0.4,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,37.0,2.0,HARD,24.0,True,1,17.0,True,,100.612,False,False,19.4,21.4,62.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,38.0,2.0,HARD,25.0,True,1,17.0,True,,100.589,False,False,19.4,21.3,62.7,1023.0,0.0,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,39.0,2.0,HARD,26.0,True,1,17.0,True,,100.384,False,False,19.3,21.4,62.5,1022.9,0.2,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,40.0,2.0,HARD,27.0,True,1,17.0,True,,100.236,False,False,19.3,21.3,63.0,1022.9,0.2,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,41.0,2.0,HARD,28.0,True,1,17.0,True,,100.147,False,False,19.4,21.3,63.8,1023.0,0.3,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,42.0,2.0,HARD,29.0,True,1,17.0,True,,99.96,False,False,19.4,21.3,63.8,1023.0,0.3,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,43.0,2.0,HARD,30.0,True,1,17.0,True,,100.033,False,False,19.4,21.1,63.6,1023.0,0.1,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,44.0,2.0,HARD,31.0,True,1,17.0,True,,100.63,False,False,19.3,21.2,62.8,1023.0,0.2,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,45.0,2.0,HARD,32.0,True,1,17.0,True,,101.536,False,False,19.3,21.2,62.8,1023.0,0.2,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,46.0,2.0,HARD,33.0,True,1,17.0,True,,104.232,False,False,19.2,21.1,62.1,1022.9,0.2,False,2021,15,Russian Grand Prix
+TSU,AlphaTauri,47.0,2.0,HARD,34.0,True,12,18.0,False,,136.543,True,False,18.9,21.1,62.4,1022.9,0.3,True,2021,15,Russian Grand Prix
+TSU,AlphaTauri,48.0,3.0,SOFT,1.0,True,21,17.0,False,,143.412,False,True,18.7,21.0,62.7,1023.0,0.0,True,2021,15,Russian Grand Prix
+TSU,AlphaTauri,49.0,3.0,SOFT,2.0,True,12,17.0,False,,144.845,True,False,18.5,20.8,63.9,1023.1,0.5,True,2021,15,Russian Grand Prix
+TSU,AlphaTauri,50.0,4.0,INTERMEDIATE,4.0,False,12,17.0,False,,147.373,False,True,18.2,20.2,67.9,1023.0,0.9,True,2021,15,Russian Grand Prix
+TSU,AlphaTauri,51.0,4.0,INTERMEDIATE,5.0,False,1,17.0,True,,121.058,False,False,18.0,19.6,70.5,1023.1,0.4,True,2021,15,Russian Grand Prix
+TSU,AlphaTauri,52.0,4.0,INTERMEDIATE,6.0,False,1,17.0,True,,116.963,False,False,17.7,19.6,71.9,1023.1,0.9,True,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,1.0,1.0,MEDIUM,1.0,True,1,13.0,False,,113.218,False,False,19.2,22.0,58.8,1023.2,0.3,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,2.0,1.0,MEDIUM,2.0,True,12,13.0,True,,105.317,False,False,19.2,22.1,59.0,1023.3,0.1,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,3.0,1.0,MEDIUM,3.0,True,1,14.0,True,,104.684,False,False,19.2,22.0,59.3,1023.2,0.4,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,4.0,1.0,MEDIUM,4.0,True,1,16.0,True,,104.639,False,False,19.3,22.0,59.6,1023.2,0.6,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,5.0,1.0,MEDIUM,5.0,True,1,16.0,True,,103.117,False,False,19.3,21.9,59.2,1023.2,0.3,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,6.0,1.0,MEDIUM,6.0,True,1,16.0,True,,103.583,False,False,19.3,22.0,59.0,1023.2,0.1,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,7.0,1.0,MEDIUM,7.0,True,1,16.0,True,,104.749,False,False,19.4,22.0,59.8,1023.1,0.2,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,8.0,1.0,MEDIUM,8.0,True,1,16.0,True,,104.601,False,False,19.3,22.0,60.1,1023.2,0.4,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,9.0,1.0,MEDIUM,9.0,True,1,16.0,True,,104.059,False,False,19.3,21.9,60.6,1023.2,0.2,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,10.0,1.0,MEDIUM,10.0,True,1,16.0,True,,104.021,False,False,19.3,21.9,60.3,1023.2,0.5,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,11.0,1.0,MEDIUM,11.0,True,1,16.0,True,,104.52,False,False,19.4,22.0,60.3,1023.1,0.1,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,12.0,1.0,MEDIUM,12.0,True,1,16.0,True,,104.678,False,False,19.4,22.0,60.3,1023.1,0.1,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,13.0,1.0,MEDIUM,13.0,True,1,17.0,True,,104.751,False,False,19.3,22.0,60.4,1023.1,0.4,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,14.0,1.0,MEDIUM,14.0,True,1,17.0,False,,107.794,True,False,19.4,21.9,61.2,1023.1,0.2,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,15.0,2.0,HARD,1.0,True,1,19.0,False,,123.999,False,True,19.4,22.0,60.9,1023.1,0.2,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,16.0,2.0,HARD,2.0,True,1,20.0,True,,104.918,False,False,19.4,21.8,60.9,1023.0,0.1,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,17.0,2.0,HARD,3.0,True,1,20.0,True,,102.559,False,False,19.4,21.9,61.2,1023.1,0.1,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,18.0,2.0,HARD,4.0,True,1,20.0,True,,102.301,False,False,19.4,21.9,61.1,1023.0,0.1,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,19.0,2.0,HARD,5.0,True,1,20.0,True,,102.003,False,False,19.5,21.8,61.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,20.0,2.0,HARD,6.0,True,1,20.0,True,,102.032,False,False,19.5,21.8,61.3,1023.0,0.2,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,21.0,2.0,HARD,7.0,True,1,19.0,True,,102.259,False,False,19.5,21.8,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,22.0,2.0,HARD,8.0,True,1,19.0,True,,102.436,False,False,19.4,21.8,61.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,23.0,2.0,HARD,9.0,True,1,19.0,True,,102.178,False,False,19.5,21.8,60.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,24.0,2.0,HARD,10.0,True,1,19.0,True,,101.713,False,False,19.5,21.8,60.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,25.0,2.0,HARD,11.0,True,1,19.0,True,,102.019,False,False,19.4,21.8,61.1,1023.0,0.3,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,26.0,2.0,HARD,12.0,True,1,19.0,True,,101.722,False,False,19.4,21.7,60.9,1023.0,0.5,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,27.0,2.0,HARD,13.0,True,1,19.0,True,,101.837,False,False,19.4,21.6,60.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,28.0,2.0,HARD,14.0,True,1,19.0,True,,101.72,False,False,19.4,21.6,60.8,1023.1,0.2,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,29.0,2.0,HARD,15.0,True,1,19.0,True,,102.425,False,False,19.3,21.6,61.3,1022.9,0.1,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,30.0,2.0,HARD,16.0,True,1,19.0,True,,101.837,False,False,19.3,21.5,61.0,1023.0,0.1,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,31.0,2.0,HARD,17.0,True,1,20.0,True,,105.109,False,False,19.3,21.5,61.1,1022.9,0.3,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,32.0,2.0,HARD,18.0,True,1,19.0,True,,102.84,False,False,19.4,21.5,61.4,1022.9,0.1,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,33.0,2.0,HARD,19.0,True,1,19.0,True,,102.044,False,False,19.4,21.5,61.7,1022.9,0.3,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,34.0,2.0,HARD,20.0,True,1,19.0,True,,102.866,False,False,19.4,21.4,62.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,35.0,2.0,HARD,21.0,True,1,19.0,True,,102.928,False,False,19.4,21.4,62.4,1023.0,0.4,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,36.0,2.0,HARD,22.0,True,1,19.0,True,,102.921,False,False,19.4,21.4,62.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,37.0,2.0,HARD,23.0,True,1,19.0,True,,102.868,False,False,19.4,21.3,62.7,1023.0,0.0,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,38.0,2.0,HARD,24.0,True,1,19.0,True,,105.387,False,False,19.4,21.3,62.7,1023.0,0.0,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,39.0,2.0,HARD,25.0,True,1,19.0,True,,102.957,False,False,19.3,21.4,62.9,1023.1,0.3,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,40.0,2.0,HARD,26.0,True,1,19.0,True,,103.295,False,False,19.3,21.3,63.0,1022.9,0.2,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,41.0,2.0,HARD,27.0,True,1,19.0,True,,103.132,False,False,19.4,21.3,63.8,1023.0,0.3,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,42.0,2.0,HARD,28.0,True,1,19.0,True,,103.093,False,False,19.4,21.1,63.6,1023.0,0.1,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,43.0,2.0,HARD,29.0,True,1,19.0,True,,103.621,False,False,19.3,21.1,63.7,1022.9,0.1,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,44.0,2.0,HARD,30.0,True,1,19.0,True,,113.968,False,False,19.3,21.2,62.8,1023.0,0.2,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,45.0,2.0,HARD,31.0,True,1,19.0,True,,107.431,False,False,19.2,21.1,62.1,1022.9,0.2,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,46.0,2.0,HARD,32.0,True,12,19.0,False,,133.746,True,False,19.2,21.1,62.1,1022.9,0.1,False,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,47.0,3.0,INTERMEDIATE,1.0,True,12,19.0,False,,139.226,False,True,18.7,21.0,62.7,1023.0,0.0,True,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,48.0,3.0,INTERMEDIATE,2.0,True,1,18.0,True,,120.309,False,False,18.5,20.9,63.3,1023.1,0.7,True,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,49.0,3.0,INTERMEDIATE,3.0,True,12,18.0,True,,126.584,False,False,18.2,20.7,65.7,1023.1,0.8,True,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,50.0,3.0,INTERMEDIATE,4.0,True,12,18.0,True,,124.949,False,False,18.0,19.6,69.8,1023.0,0.7,True,2021,15,Russian Grand Prix
+MAZ,Haas F1 Team,51.0,3.0,INTERMEDIATE,5.0,True,1,18.0,True,,116.061,False,False,17.8,19.6,72.4,1023.1,0.2,True,2021,15,Russian Grand Prix
+LAT,Williams,1.0,1.0,MEDIUM,1.0,True,1,16.0,False,,114.413,False,False,19.2,22.0,58.8,1023.2,0.3,False,2021,15,Russian Grand Prix
+LAT,Williams,2.0,1.0,MEDIUM,2.0,True,12,17.0,True,,106.95,False,False,19.2,22.1,59.0,1023.3,0.1,False,2021,15,Russian Grand Prix
+LAT,Williams,3.0,1.0,MEDIUM,3.0,True,1,17.0,True,,103.851,False,False,19.2,22.0,59.3,1023.2,0.4,False,2021,15,Russian Grand Prix
+LAT,Williams,4.0,1.0,MEDIUM,4.0,True,1,17.0,True,,103.635,False,False,19.3,22.0,59.6,1023.2,0.6,False,2021,15,Russian Grand Prix
+LAT,Williams,5.0,1.0,MEDIUM,5.0,True,1,17.0,True,,103.169,False,False,19.3,21.9,59.2,1023.2,0.3,False,2021,15,Russian Grand Prix
+LAT,Williams,6.0,1.0,MEDIUM,6.0,True,1,17.0,True,,103.379,False,False,19.3,22.0,59.0,1023.2,0.1,False,2021,15,Russian Grand Prix
+LAT,Williams,7.0,1.0,MEDIUM,7.0,True,1,17.0,True,,104.666,False,False,19.4,22.0,59.8,1023.1,0.2,False,2021,15,Russian Grand Prix
+LAT,Williams,8.0,1.0,MEDIUM,8.0,True,1,17.0,True,,105.362,False,False,19.3,22.0,60.1,1023.2,0.4,False,2021,15,Russian Grand Prix
+LAT,Williams,9.0,1.0,MEDIUM,9.0,True,1,17.0,True,,103.363,False,False,19.3,21.9,60.6,1023.2,0.2,False,2021,15,Russian Grand Prix
+LAT,Williams,10.0,1.0,MEDIUM,10.0,True,1,17.0,True,,104.119,False,False,19.3,21.9,60.3,1023.2,0.5,False,2021,15,Russian Grand Prix
+LAT,Williams,11.0,1.0,MEDIUM,11.0,True,1,18.0,True,,106.205,False,False,19.4,22.0,60.3,1023.1,0.1,False,2021,15,Russian Grand Prix
+LAT,Williams,12.0,1.0,MEDIUM,12.0,True,1,18.0,True,,104.06,False,False,19.4,22.0,60.3,1023.1,0.1,False,2021,15,Russian Grand Prix
+LAT,Williams,13.0,1.0,MEDIUM,13.0,True,1,19.0,False,,108.268,True,False,19.3,22.0,60.4,1023.1,0.4,False,2021,15,Russian Grand Prix
+LAT,Williams,14.0,2.0,HARD,1.0,True,1,19.0,False,,121.725,False,True,19.4,21.9,61.2,1023.1,0.2,False,2021,15,Russian Grand Prix
+LAT,Williams,15.0,2.0,HARD,2.0,True,1,18.0,True,,101.457,False,False,19.4,22.0,60.9,1023.1,0.2,False,2021,15,Russian Grand Prix
+LAT,Williams,16.0,2.0,HARD,3.0,True,1,18.0,True,,101.383,False,False,19.4,21.8,60.9,1023.0,0.1,False,2021,15,Russian Grand Prix
+LAT,Williams,17.0,2.0,HARD,4.0,True,1,18.0,True,,101.372,False,False,19.4,21.9,61.2,1023.1,0.1,False,2021,15,Russian Grand Prix
+LAT,Williams,18.0,2.0,HARD,5.0,True,1,18.0,True,,102.123,False,False,19.4,21.9,61.1,1023.0,0.1,False,2021,15,Russian Grand Prix
+LAT,Williams,19.0,2.0,HARD,6.0,True,1,18.0,True,,101.836,False,False,19.5,21.8,61.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+LAT,Williams,20.0,2.0,HARD,7.0,True,1,18.0,True,,101.492,False,False,19.5,21.8,61.3,1023.0,0.2,False,2021,15,Russian Grand Prix
+LAT,Williams,21.0,2.0,HARD,8.0,True,1,17.0,True,,101.439,False,False,19.5,21.8,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+LAT,Williams,22.0,2.0,HARD,9.0,True,1,17.0,True,,101.377,False,False,19.4,21.8,61.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+LAT,Williams,23.0,2.0,HARD,10.0,True,1,17.0,True,,102.02,False,False,19.4,21.8,61.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+LAT,Williams,24.0,2.0,HARD,11.0,True,1,17.0,True,,101.82,False,False,19.5,21.8,60.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+LAT,Williams,25.0,2.0,HARD,12.0,True,1,17.0,True,,101.644,False,False,19.4,21.8,61.1,1023.0,0.3,False,2021,15,Russian Grand Prix
+LAT,Williams,26.0,2.0,HARD,13.0,True,1,17.0,True,,100.865,False,False,19.4,21.7,60.9,1023.0,0.5,False,2021,15,Russian Grand Prix
+LAT,Williams,27.0,2.0,HARD,14.0,True,1,17.0,True,,101.044,False,False,19.4,21.6,60.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+LAT,Williams,28.0,2.0,HARD,15.0,True,1,17.0,True,,100.679,False,False,19.4,21.6,60.8,1023.1,0.2,False,2021,15,Russian Grand Prix
+LAT,Williams,29.0,2.0,HARD,16.0,True,1,17.0,True,,100.809,False,False,19.3,21.6,61.3,1022.9,0.1,False,2021,15,Russian Grand Prix
+LAT,Williams,30.0,2.0,HARD,17.0,True,1,17.0,True,,100.841,False,False,19.3,21.5,61.1,1023.0,0.4,False,2021,15,Russian Grand Prix
+LAT,Williams,31.0,2.0,HARD,18.0,True,1,17.0,True,,100.908,False,False,19.3,21.5,61.1,1022.9,0.3,False,2021,15,Russian Grand Prix
+LAT,Williams,32.0,2.0,HARD,19.0,True,1,17.0,True,,100.585,False,False,19.4,21.5,61.4,1022.9,0.1,False,2021,15,Russian Grand Prix
+LAT,Williams,33.0,2.0,HARD,20.0,True,1,17.0,True,,100.82,False,False,19.4,21.5,61.7,1022.9,0.3,False,2021,15,Russian Grand Prix
+LAT,Williams,34.0,2.0,HARD,21.0,True,1,17.0,True,,100.524,False,False,19.4,21.4,62.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+LAT,Williams,35.0,2.0,HARD,22.0,True,1,17.0,True,,100.463,False,False,19.4,21.4,62.4,1023.0,0.4,False,2021,15,Russian Grand Prix
+LAT,Williams,36.0,2.0,HARD,23.0,True,1,17.0,True,,100.628,False,False,19.4,21.4,62.4,1023.0,0.4,False,2021,15,Russian Grand Prix
+LAT,Williams,37.0,2.0,HARD,24.0,True,1,16.0,True,,100.293,False,False,19.4,21.4,62.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+LAT,Williams,38.0,2.0,HARD,25.0,True,1,16.0,True,,100.121,False,False,19.4,21.3,62.7,1023.0,0.0,False,2021,15,Russian Grand Prix
+LAT,Williams,39.0,2.0,HARD,26.0,True,1,16.0,True,,100.34,False,False,19.3,21.4,62.5,1022.9,0.2,False,2021,15,Russian Grand Prix
+LAT,Williams,40.0,2.0,HARD,27.0,True,1,16.0,True,,100.236,False,False,19.3,21.3,63.0,1022.9,0.2,False,2021,15,Russian Grand Prix
+LAT,Williams,41.0,2.0,HARD,28.0,True,1,16.0,True,,100.443,False,False,19.4,21.3,63.8,1023.0,0.3,False,2021,15,Russian Grand Prix
+LAT,Williams,42.0,2.0,HARD,29.0,True,1,16.0,True,,100.0,False,False,19.4,21.3,63.8,1023.0,0.3,False,2021,15,Russian Grand Prix
+LAT,Williams,43.0,2.0,HARD,30.0,True,1,16.0,True,,100.117,False,False,19.4,21.1,63.6,1023.0,0.1,False,2021,15,Russian Grand Prix
+LAT,Williams,44.0,2.0,HARD,31.0,True,1,16.0,True,,100.414,False,False,19.3,21.2,62.8,1023.0,0.2,False,2021,15,Russian Grand Prix
+LAT,Williams,45.0,2.0,HARD,32.0,True,1,16.0,True,,100.79,False,False,19.3,21.2,62.8,1023.0,0.2,False,2021,15,Russian Grand Prix
+LAT,Williams,46.0,2.0,HARD,33.0,True,1,16.0,True,,101.642,False,False,19.2,21.1,62.1,1022.9,0.2,False,2021,15,Russian Grand Prix
+LAT,Williams,47.0,2.0,HARD,34.0,True,12,17.0,False,,137.724,True,False,18.9,21.1,62.4,1022.9,0.3,True,2021,15,Russian Grand Prix
+MSC,Haas F1 Team,1.0,1.0,MEDIUM,1.0,True,1,18.0,False,,115.78,False,False,19.2,22.0,58.8,1023.2,0.3,False,2021,15,Russian Grand Prix
+MSC,Haas F1 Team,2.0,1.0,MEDIUM,2.0,True,12,19.0,True,,106.75,False,False,19.2,22.1,59.0,1023.3,0.1,False,2021,15,Russian Grand Prix
+MSC,Haas F1 Team,3.0,1.0,MEDIUM,3.0,True,1,19.0,True,,104.331,False,False,19.2,22.0,59.3,1023.2,0.4,False,2021,15,Russian Grand Prix
+MSC,Haas F1 Team,4.0,1.0,MEDIUM,4.0,True,1,20.0,True,,104.586,False,False,19.3,22.0,59.6,1023.2,0.6,False,2021,15,Russian Grand Prix
+MSC,Haas F1 Team,5.0,1.0,MEDIUM,5.0,True,1,20.0,True,,103.579,False,False,19.3,21.9,59.2,1023.2,0.3,False,2021,15,Russian Grand Prix
+MSC,Haas F1 Team,6.0,1.0,MEDIUM,6.0,True,1,20.0,True,,103.712,False,False,19.3,22.0,59.0,1023.2,0.1,False,2021,15,Russian Grand Prix
+MSC,Haas F1 Team,7.0,1.0,MEDIUM,7.0,True,1,20.0,True,,103.801,False,False,19.4,22.0,59.8,1023.1,0.2,False,2021,15,Russian Grand Prix
+MSC,Haas F1 Team,8.0,1.0,MEDIUM,8.0,True,1,20.0,True,,105.062,False,False,19.3,22.0,60.1,1023.2,0.4,False,2021,15,Russian Grand Prix
+MSC,Haas F1 Team,9.0,1.0,MEDIUM,9.0,True,1,20.0,True,,104.737,False,False,19.3,21.9,60.6,1023.2,0.2,False,2021,15,Russian Grand Prix
+MSC,Haas F1 Team,10.0,1.0,MEDIUM,10.0,True,1,20.0,True,,104.293,False,False,19.3,21.9,60.3,1023.2,0.5,False,2021,15,Russian Grand Prix
+MSC,Haas F1 Team,11.0,1.0,MEDIUM,11.0,True,1,20.0,True,,104.574,False,False,19.4,22.0,60.3,1023.1,0.1,False,2021,15,Russian Grand Prix
+MSC,Haas F1 Team,12.0,1.0,MEDIUM,12.0,True,1,20.0,True,,104.99,False,False,19.4,22.0,60.3,1023.1,0.1,False,2021,15,Russian Grand Prix
+MSC,Haas F1 Team,13.0,1.0,MEDIUM,13.0,True,1,18.0,True,,104.631,False,False,19.3,22.0,60.4,1023.1,0.4,False,2021,15,Russian Grand Prix
+MSC,Haas F1 Team,14.0,1.0,MEDIUM,14.0,True,1,18.0,True,,104.289,False,False,19.4,21.9,61.2,1023.1,0.2,False,2021,15,Russian Grand Prix
+MSC,Haas F1 Team,15.0,1.0,MEDIUM,15.0,True,1,17.0,True,,103.419,False,False,19.4,22.0,60.9,1023.1,0.2,False,2021,15,Russian Grand Prix
+MSC,Haas F1 Team,16.0,1.0,MEDIUM,16.0,True,1,17.0,True,,103.647,False,False,19.3,21.8,60.9,1023.0,0.1,False,2021,15,Russian Grand Prix
+MSC,Haas F1 Team,17.0,1.0,MEDIUM,17.0,True,1,17.0,True,,103.197,False,False,19.4,21.9,61.2,1023.1,0.1,False,2021,15,Russian Grand Prix
+MSC,Haas F1 Team,18.0,1.0,MEDIUM,18.0,True,1,17.0,True,,103.133,False,False,19.4,21.9,61.1,1023.0,0.1,False,2021,15,Russian Grand Prix
+MSC,Haas F1 Team,19.0,1.0,MEDIUM,19.0,True,1,17.0,True,,104.054,False,False,19.5,21.8,61.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+MSC,Haas F1 Team,20.0,1.0,MEDIUM,20.0,True,1,17.0,False,,108.013,True,False,19.5,21.8,61.3,1023.0,0.2,False,2021,15,Russian Grand Prix
+MSC,Haas F1 Team,21.0,2.0,HARD,1.0,True,1,20.0,False,,122.492,False,True,19.5,21.8,60.9,1023.0,0.3,False,2021,15,Russian Grand Prix
+MSC,Haas F1 Team,22.0,2.0,HARD,2.0,True,1,20.0,True,,100.276,False,False,19.4,21.8,61.0,1023.0,0.3,False,2021,15,Russian Grand Prix
+MSC,Haas F1 Team,23.0,2.0,HARD,3.0,True,1,20.0,True,,100.333,False,False,19.5,21.8,60.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+MSC,Haas F1 Team,24.0,2.0,HARD,4.0,True,1,20.0,True,,100.552,False,False,19.5,21.8,60.4,1023.0,0.3,False,2021,15,Russian Grand Prix
+MSC,Haas F1 Team,25.0,2.0,HARD,5.0,True,1,20.0,True,,100.769,False,False,19.4,21.8,61.1,1023.0,0.3,False,2021,15,Russian Grand Prix
+MSC,Haas F1 Team,26.0,2.0,HARD,6.0,True,1,20.0,True,,100.698,False,False,19.4,21.7,60.9,1023.0,0.5,False,2021,15,Russian Grand Prix
+MSC,Haas F1 Team,27.0,2.0,HARD,7.0,True,1,20.0,True,,101.093,False,False,19.4,21.6,60.5,1023.0,0.1,False,2021,15,Russian Grand Prix
+MSC,Haas F1 Team,28.0,2.0,HARD,8.0,True,1,20.0,True,,101.5,False,False,19.4,21.6,60.8,1023.1,0.2,False,2021,15,Russian Grand Prix
+MSC,Haas F1 Team,29.0,2.0,HARD,9.0,True,1,20.0,True,,102.243,False,False,19.3,21.6,61.3,1022.9,0.1,False,2021,15,Russian Grand Prix
+MSC,Haas F1 Team,30.0,2.0,HARD,10.0,True,1,20.0,True,,101.901,False,False,19.3,21.5,61.0,1023.0,0.1,False,2021,15,Russian Grand Prix
+MSC,Haas F1 Team,31.0,2.0,HARD,11.0,True,1,19.0,True,,102.539,False,False,19.3,21.5,61.1,1022.9,0.3,False,2021,15,Russian Grand Prix
+MSC,Haas F1 Team,32.0,2.0,HARD,12.0,True,1,20.0,False,,107.201,True,False,19.4,21.5,61.4,1022.9,0.1,False,2021,15,Russian Grand Prix

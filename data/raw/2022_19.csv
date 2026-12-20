@@ -1,0 +1,993 @@
+Driver,Team,LapNumber,Stint,Compound,TyreLife,FreshTyre,TrackStatus,Position,IsAccurate,Deleted,LapTimeSec,PitInLap,PitOutLap,AirTemp,TrackTemp,Humidity,Pressure,WindSpeed,Rainfall,Year,Round,EventName
+VER,Red Bull Racing,1.0,1.0,MEDIUM,1.0,True,12,1.0,False,,101.343,False,False,28.9,34.6,52.0,991.7,2.0,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,2.0,1.0,MEDIUM,2.0,True,1,1.0,True,,101.696,False,False,28.9,34.6,52.0,991.5,3.9,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,3.0,1.0,MEDIUM,3.0,True,1,1.0,True,,101.893,False,False,28.9,34.6,50.0,991.7,4.3,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,4.0,1.0,MEDIUM,4.0,True,1,1.0,True,,102.581,False,False,29.0,34.8,50.0,991.4,4.0,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,5.0,1.0,MEDIUM,5.0,True,1,1.0,True,,102.87,False,False,29.0,34.7,50.0,991.5,5.8,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,6.0,1.0,MEDIUM,6.0,True,1,1.0,True,,102.826,False,False,29.0,34.6,50.0,991.5,7.0,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,7.0,1.0,MEDIUM,7.0,True,1,1.0,True,,102.314,False,False,28.8,34.8,50.0,991.4,6.1,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,8.0,1.0,MEDIUM,8.0,True,1,1.0,True,,102.83,False,False,28.9,35.2,50.0,991.5,5.3,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,9.0,1.0,MEDIUM,9.0,True,1,1.0,True,,102.412,False,False,28.9,35.3,50.0,991.2,5.3,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,10.0,1.0,MEDIUM,10.0,True,1,1.0,True,,102.492,False,False,29.1,35.4,50.0,991.2,6.8,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,11.0,1.0,MEDIUM,11.0,True,1,1.0,True,,102.583,False,False,29.2,35.8,51.0,991.4,6.0,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,12.0,1.0,MEDIUM,12.0,True,1,1.0,True,,103.011,False,False,29.1,35.9,51.0,991.4,4.5,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,13.0,1.0,MEDIUM,13.0,True,1,1.0,False,,102.675,True,False,29.3,36.0,48.0,991.4,4.9,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,14.0,2.0,HARD,1.0,True,1,2.0,False,,122.112,False,True,29.5,36.4,49.0,991.0,4.4,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,15.0,2.0,HARD,2.0,True,1,1.0,True,,102.424,False,False,29.4,36.4,49.0,991.0,7.0,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,16.0,2.0,HARD,3.0,True,1,1.0,True,,101.905,False,False,29.6,36.2,50.0,991.2,5.5,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,17.0,2.0,HARD,4.0,True,1,1.0,True,,102.483,False,False,29.5,36.0,50.0,991.0,4.4,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,18.0,2.0,HARD,5.0,True,124,2.0,False,,119.72,False,False,29.5,35.4,49.0,991.0,4.5,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,19.0,2.0,HARD,6.0,True,4,1.0,False,,164.08,False,False,29.4,35.7,48.0,991.0,7.1,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,20.0,2.0,HARD,7.0,True,4,1.0,False,,156.056,False,False,29.6,35.5,49.0,991.0,5.5,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,21.0,2.0,HARD,8.0,True,41,1.0,False,,161.966,False,False,29.7,36.1,49.0,990.7,5.5,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,22.0,2.0,HARD,9.0,True,124,1.0,False,,122.17,False,False,29.9,36.3,48.0,990.7,5.5,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,23.0,2.0,HARD,10.0,True,4,1.0,False,,171.677,False,False,29.9,36.3,47.0,990.7,6.4,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,24.0,2.0,HARD,11.0,True,4,1.0,False,,172.898,False,False,29.7,35.9,48.0,990.9,6.0,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,25.0,2.0,HARD,12.0,True,41,1.0,False,,157.141,False,False,29.7,36.5,48.0,990.5,5.0,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,26.0,2.0,HARD,13.0,True,1,1.0,True,,101.378,False,False,29.8,36.2,49.0,990.7,6.3,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,27.0,2.0,HARD,14.0,True,1,1.0,True,,101.505,False,False,29.7,35.8,50.0,990.5,7.5,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,28.0,2.0,HARD,15.0,True,1,1.0,True,,101.538,False,False,29.6,35.9,48.0,990.5,6.5,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,29.0,2.0,HARD,16.0,True,1,1.0,True,,101.045,False,False,29.8,35.8,49.0,990.5,5.3,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,30.0,2.0,HARD,17.0,True,1,1.0,True,,101.184,False,False,29.8,36.3,48.0,990.4,6.1,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,31.0,2.0,HARD,18.0,True,1,1.0,True,,101.411,False,False,29.8,36.3,48.0,990.2,5.0,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,32.0,2.0,HARD,19.0,True,1,1.0,True,,101.338,False,False,29.9,35.7,49.0,990.2,6.3,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,33.0,2.0,HARD,20.0,True,1,1.0,True,,101.721,False,False,29.6,35.6,49.0,990.5,4.6,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,34.0,2.0,HARD,21.0,True,1,1.0,True,,101.242,False,False,29.6,36.2,47.0,990.2,5.8,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,35.0,2.0,HARD,22.0,True,1,1.0,False,,101.289,True,False,29.4,36.8,48.0,990.2,6.6,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,36.0,3.0,MEDIUM,1.0,True,1,6.0,False,,127.712,False,True,29.5,36.6,48.0,990.2,8.1,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,37.0,3.0,MEDIUM,2.0,True,1,5.0,True,,99.541,False,False,29.6,36.5,49.0,990.2,6.3,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,38.0,3.0,MEDIUM,3.0,True,1,5.0,True,,100.211,False,False,29.3,35.9,49.0,990.2,5.4,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,39.0,3.0,MEDIUM,4.0,True,1,3.0,True,,100.337,False,False,29.4,35.7,50.0,990.2,5.6,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,40.0,3.0,MEDIUM,5.0,True,1,3.0,True,,100.108,False,False,29.4,35.8,49.0,990.2,5.5,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,41.0,3.0,MEDIUM,6.0,True,1,3.0,True,,100.077,False,False,29.8,36.9,48.0,990.0,5.6,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,42.0,3.0,MEDIUM,7.0,True,1,2.0,True,,100.01,False,False,30.4,37.5,46.0,990.2,4.6,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,43.0,3.0,MEDIUM,8.0,True,1,2.0,True,,99.776,False,False,30.4,37.5,46.0,990.2,2.2,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,44.0,3.0,MEDIUM,9.0,True,1,2.0,True,,100.41,False,False,30.6,37.3,45.0,990.0,7.9,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,45.0,3.0,MEDIUM,10.0,True,1,2.0,True,,99.986,False,False,30.3,37.5,46.0,990.0,8.6,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,46.0,3.0,MEDIUM,11.0,True,1,2.0,True,,99.945,False,False,30.4,37.5,46.0,990.0,6.6,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,47.0,3.0,MEDIUM,12.0,True,1,2.0,True,,100.058,False,False,30.5,37.5,46.0,990.2,3.7,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,48.0,3.0,MEDIUM,13.0,True,1,2.0,True,,100.271,False,False,30.5,36.9,47.0,990.0,4.6,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,49.0,3.0,MEDIUM,14.0,True,1,2.0,True,,100.23,False,False,30.6,37.2,47.0,990.0,4.1,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,50.0,3.0,MEDIUM,15.0,True,1,1.0,True,,100.83,False,False,30.5,36.8,46.0,990.0,3.7,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,51.0,3.0,MEDIUM,16.0,True,1,1.0,True,,100.152,False,False,30.4,36.8,46.0,990.0,5.8,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,52.0,3.0,MEDIUM,17.0,True,1,1.0,True,,100.431,False,False,30.5,37.2,46.0,990.0,4.6,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,53.0,3.0,MEDIUM,18.0,True,1,1.0,True,,100.297,False,False,30.6,38.1,46.0,990.0,4.8,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,54.0,3.0,MEDIUM,19.0,True,1,1.0,True,,100.168,False,False,30.6,38.1,46.0,990.0,5.3,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,55.0,3.0,MEDIUM,20.0,True,1,1.0,True,,100.674,False,False,30.5,37.9,45.0,989.9,4.4,False,2022,19,United States Grand Prix
+VER,Red Bull Racing,56.0,3.0,MEDIUM,21.0,True,1,1.0,True,,100.654,False,False,30.3,37.9,45.0,990.0,4.6,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,1.0,1.0,MEDIUM,1.0,True,12,8.0,False,,108.408,False,False,28.9,34.6,52.0,991.7,2.0,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,2.0,1.0,MEDIUM,2.0,True,1,8.0,True,,104.501,False,False,28.9,34.6,52.0,991.5,3.9,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,3.0,1.0,MEDIUM,3.0,True,1,8.0,True,,103.602,False,False,28.9,34.6,50.0,991.7,4.3,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,4.0,1.0,MEDIUM,4.0,True,1,7.0,True,,103.571,False,False,29.0,34.8,50.0,991.4,4.0,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,5.0,1.0,MEDIUM,5.0,True,1,9.0,True,,106.435,False,False,29.1,34.7,50.0,991.5,6.4,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,6.0,1.0,MEDIUM,6.0,True,1,9.0,True,,104.44,False,False,29.0,34.6,50.0,991.5,7.0,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,7.0,1.0,MEDIUM,7.0,True,1,8.0,True,,103.604,False,False,28.8,34.8,50.0,991.4,6.1,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,8.0,1.0,MEDIUM,8.0,True,1,8.0,True,,104.596,False,False,28.9,35.2,50.0,991.5,5.3,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,9.0,1.0,MEDIUM,9.0,True,1,8.0,True,,105.019,False,False,29.0,35.3,50.0,991.4,7.5,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,10.0,1.0,MEDIUM,10.0,True,1,8.0,True,,104.23,False,False,29.1,35.4,50.0,991.2,6.8,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,11.0,1.0,MEDIUM,11.0,True,1,8.0,False,,104.328,True,False,29.2,35.8,51.0,991.4,6.0,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,12.0,2.0,HARD,2.0,False,1,13.0,False,,122.948,False,True,29.2,36.0,50.0,991.2,3.2,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,13.0,2.0,HARD,3.0,False,1,13.0,True,,103.808,False,False,29.3,36.4,48.0,991.4,5.3,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,14.0,2.0,HARD,4.0,False,1,13.0,True,,103.743,False,False,29.5,36.4,49.0,991.0,7.0,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,15.0,2.0,HARD,5.0,False,1,12.0,True,,103.974,False,False,29.4,36.4,49.0,991.0,7.0,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,16.0,2.0,HARD,6.0,False,1,12.0,True,,103.878,False,False,29.6,36.2,50.0,991.2,5.5,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,17.0,2.0,HARD,7.0,False,12,11.0,True,,103.587,False,False,29.4,35.6,49.0,991.0,5.6,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,18.0,2.0,HARD,8.0,False,24,11.0,False,,128.477,False,False,29.4,35.6,49.0,991.0,4.9,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,19.0,2.0,HARD,9.0,False,4,8.0,False,,140.99,False,False,29.5,35.5,48.0,990.7,6.8,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,20.0,2.0,HARD,10.0,False,4,8.0,False,,150.948,False,False,29.6,35.5,49.0,991.0,5.5,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,21.0,2.0,HARD,11.0,False,41,8.0,False,,150.583,False,False,29.8,36.2,48.0,990.9,4.3,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,22.0,2.0,HARD,12.0,False,124,7.0,False,,128.449,False,False,29.9,36.3,48.0,990.7,5.5,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,23.0,2.0,HARD,13.0,False,4,7.0,False,,172.927,False,False,29.9,36.3,47.0,990.7,6.4,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,24.0,2.0,HARD,14.0,False,4,7.0,False,,171.367,False,False,29.7,35.9,48.0,990.9,6.0,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,25.0,2.0,HARD,15.0,False,41,7.0,False,,150.979,False,False,29.7,36.5,48.0,990.5,5.0,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,26.0,2.0,HARD,16.0,False,1,7.0,True,,104.212,False,False,29.8,36.2,49.0,990.7,6.3,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,27.0,2.0,HARD,17.0,False,1,7.0,True,,103.433,False,False,29.7,35.8,50.0,990.5,7.5,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,28.0,2.0,HARD,18.0,False,1,7.0,True,,104.265,False,False,29.6,35.9,48.0,990.5,6.5,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,29.0,2.0,HARD,19.0,False,1,7.0,True,,102.85,False,False,29.8,35.8,49.0,990.5,5.3,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,30.0,2.0,HARD,20.0,False,1,7.0,True,,103.439,False,False,29.8,36.3,48.0,990.4,6.1,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,31.0,2.0,HARD,21.0,False,1,7.0,True,,103.032,False,False,29.8,36.3,48.0,990.2,5.0,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,32.0,2.0,HARD,22.0,False,1,7.0,False,,103.083,True,False,29.9,35.7,49.0,990.2,6.3,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,33.0,3.0,HARD,2.0,False,1,17.0,False,,128.784,False,True,29.6,35.6,48.0,990.4,6.1,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,34.0,3.0,HARD,3.0,False,1,17.0,True,,102.542,False,False,29.7,36.7,48.0,990.2,6.9,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,35.0,3.0,HARD,4.0,False,1,17.0,True,,102.332,False,False,29.4,36.8,48.0,990.2,6.6,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,36.0,3.0,HARD,5.0,False,1,16.0,True,,102.537,False,False,29.5,36.5,49.0,990.2,7.3,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,37.0,3.0,HARD,6.0,False,1,16.0,True,,102.497,False,False,29.5,36.0,49.0,990.2,5.3,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,38.0,3.0,HARD,7.0,False,1,15.0,True,,103.103,False,False,29.3,35.8,49.0,990.2,5.8,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,39.0,3.0,HARD,8.0,False,1,15.0,True,,102.474,False,False,29.4,35.7,50.0,990.2,5.6,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,40.0,3.0,HARD,9.0,False,1,14.0,True,,102.402,False,False,29.6,36.6,49.0,990.0,7.0,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,41.0,3.0,HARD,10.0,False,1,14.0,True,,102.622,False,False,30.1,37.1,47.0,990.2,5.1,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,42.0,3.0,HARD,11.0,False,1,14.0,True,,102.72,False,False,30.4,37.5,46.0,990.2,4.6,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,43.0,3.0,HARD,12.0,False,1,14.0,True,,102.581,False,False,30.6,37.3,45.0,989.9,6.0,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,44.0,3.0,HARD,13.0,False,1,14.0,True,,102.211,False,False,30.3,37.5,45.0,990.0,8.5,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,45.0,3.0,HARD,14.0,False,1,14.0,True,,102.876,False,False,30.4,37.5,46.0,990.0,6.6,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,46.0,3.0,HARD,15.0,False,1,13.0,True,,102.523,False,False,30.5,37.5,46.0,990.0,5.4,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,47.0,3.0,HARD,16.0,False,1,13.0,True,,102.7,False,False,30.5,37.2,46.0,990.0,6.5,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,48.0,3.0,HARD,17.0,False,1,13.0,True,,102.348,False,False,30.6,37.2,47.0,990.0,4.1,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,49.0,3.0,HARD,18.0,False,1,13.0,True,,102.169,False,False,30.6,37.2,46.0,990.0,4.5,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,50.0,3.0,HARD,19.0,False,1,13.0,True,,102.069,False,False,30.5,36.7,46.0,989.9,4.3,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,51.0,3.0,HARD,20.0,False,1,13.0,True,,102.904,False,False,30.5,37.2,46.0,990.0,4.6,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,52.0,3.0,HARD,21.0,False,1,13.0,True,,103.311,False,False,30.6,37.7,46.0,990.2,5.5,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,53.0,3.0,HARD,22.0,False,1,12.0,True,,104.175,False,False,30.7,38.1,46.0,990.0,5.3,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,54.0,3.0,HARD,23.0,False,1,12.0,True,,103.757,False,False,30.5,38.1,46.0,990.0,5.1,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,55.0,3.0,HARD,24.0,False,1,11.0,True,,101.674,False,False,30.3,37.9,45.0,990.0,4.6,False,2022,19,United States Grand Prix
+GAS,AlphaTauri,56.0,3.0,HARD,25.0,False,1,11.0,True,,102.433,False,False,30.2,37.8,45.0,989.7,5.0,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,1.0,1.0,MEDIUM,1.0,True,12,7.0,False,,107.523,False,False,28.9,34.6,52.0,991.7,2.0,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,2.0,1.0,MEDIUM,2.0,True,1,6.0,True,,103.173,False,False,28.9,34.6,52.0,991.5,3.9,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,3.0,1.0,MEDIUM,3.0,True,1,6.0,True,,102.47,False,False,28.9,34.6,50.0,991.7,4.3,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,4.0,1.0,MEDIUM,4.0,True,1,5.0,True,,102.679,False,False,29.0,34.8,50.0,991.4,4.0,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,5.0,1.0,MEDIUM,5.0,True,1,5.0,True,,103.791,False,False,29.1,34.7,50.0,991.5,6.4,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,6.0,1.0,MEDIUM,6.0,True,1,4.0,True,,102.752,False,False,29.0,34.6,50.0,991.5,7.0,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,7.0,1.0,MEDIUM,7.0,True,1,4.0,True,,102.738,False,False,28.8,34.8,50.0,991.4,6.1,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,8.0,1.0,MEDIUM,8.0,True,1,4.0,True,,103.075,False,False,28.9,35.2,50.0,991.5,5.3,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,9.0,1.0,MEDIUM,9.0,True,1,4.0,True,,103.178,False,False,28.9,35.3,50.0,991.2,5.3,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,10.0,1.0,MEDIUM,10.0,True,1,4.0,True,,103.321,False,False,29.1,35.4,50.0,991.2,6.8,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,11.0,1.0,MEDIUM,11.0,True,1,4.0,True,,103.424,False,False,29.2,35.8,51.0,991.4,6.0,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,12.0,1.0,MEDIUM,12.0,True,1,4.0,True,,103.527,False,False,29.2,36.0,50.0,991.2,3.2,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,13.0,1.0,MEDIUM,13.0,True,1,3.0,True,,103.747,False,False,29.3,36.0,48.0,991.4,4.9,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,14.0,1.0,MEDIUM,14.0,True,1,1.0,False,,102.81,True,False,29.5,36.4,49.0,991.0,4.4,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,15.0,2.0,HARD,1.0,True,1,6.0,False,,122.16,False,True,29.4,36.4,49.0,991.0,7.0,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,16.0,2.0,HARD,2.0,True,1,5.0,True,,101.952,False,False,29.6,36.2,50.0,991.2,5.5,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,17.0,2.0,HARD,3.0,True,1,5.0,True,,102.513,False,False,29.4,35.6,49.0,991.0,5.6,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,18.0,2.0,HARD,4.0,True,124,5.0,False,,120.356,False,False,29.5,35.4,49.0,991.0,4.5,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,19.0,2.0,HARD,5.0,True,4,3.0,False,,153.333,False,False,29.4,35.7,48.0,991.0,7.1,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,20.0,2.0,HARD,6.0,True,4,3.0,False,,155.215,False,False,29.6,35.5,49.0,991.0,5.5,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,21.0,2.0,HARD,7.0,True,41,3.0,False,,159.844,False,False,29.7,36.1,49.0,990.7,5.5,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,22.0,2.0,HARD,8.0,True,124,3.0,False,,123.245,False,False,29.9,36.3,48.0,990.7,5.5,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,23.0,2.0,HARD,9.0,True,4,3.0,False,,172.903,False,False,29.9,36.3,47.0,990.7,6.4,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,24.0,2.0,HARD,10.0,True,4,3.0,False,,171.072,False,False,29.7,35.9,48.0,990.9,6.0,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,25.0,2.0,HARD,11.0,True,41,3.0,False,,156.727,False,False,29.7,36.5,48.0,990.5,5.0,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,26.0,2.0,HARD,12.0,True,1,3.0,True,,102.391,False,False,29.8,36.2,49.0,990.7,6.3,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,27.0,2.0,HARD,13.0,True,1,3.0,True,,101.809,False,False,29.7,35.8,50.0,990.5,7.5,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,28.0,2.0,HARD,14.0,True,1,3.0,True,,101.677,False,False,29.6,35.9,48.0,990.5,6.5,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,29.0,2.0,HARD,15.0,True,1,3.0,True,,102.312,False,False,29.8,35.8,49.0,990.5,5.3,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,30.0,2.0,HARD,16.0,True,1,4.0,True,,103.39,False,False,29.8,36.3,48.0,990.4,6.1,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,31.0,2.0,HARD,17.0,True,1,4.0,True,,101.724,False,False,29.8,36.3,48.0,990.2,5.0,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,32.0,2.0,HARD,18.0,True,1,4.0,True,,102.237,False,False,29.9,35.7,49.0,990.2,6.3,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,33.0,2.0,HARD,19.0,True,1,4.0,True,,102.044,False,False,29.6,35.6,49.0,990.5,4.6,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,34.0,2.0,HARD,20.0,True,1,4.0,True,,101.595,False,False,29.6,36.2,47.0,990.2,5.8,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,35.0,2.0,HARD,21.0,True,1,3.0,True,,101.942,False,False,29.4,36.8,48.0,990.2,6.6,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,36.0,2.0,HARD,22.0,True,1,1.0,True,,102.246,False,False,29.5,36.6,48.0,990.2,8.1,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,37.0,2.0,HARD,23.0,True,1,1.0,True,,101.657,False,False,29.6,36.5,49.0,990.2,6.3,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,38.0,2.0,HARD,24.0,True,1,1.0,False,,101.47,True,False,29.3,35.9,49.0,990.2,5.4,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,39.0,3.0,MEDIUM,1.0,True,1,5.0,False,,121.04,False,True,29.4,35.7,50.0,990.2,5.6,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,40.0,3.0,MEDIUM,2.0,True,1,5.0,True,,100.156,False,False,29.6,36.6,49.0,990.0,7.0,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,41.0,3.0,MEDIUM,3.0,True,1,5.0,True,,100.307,False,False,29.8,36.9,48.0,990.0,5.6,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,42.0,3.0,MEDIUM,4.0,True,1,4.0,True,,99.657,False,False,30.4,37.5,46.0,990.2,4.6,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,43.0,3.0,MEDIUM,5.0,True,1,4.0,True,,99.901,False,False,30.6,37.3,45.0,989.9,6.0,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,44.0,3.0,MEDIUM,6.0,True,1,4.0,True,,99.563,False,False,30.6,37.3,45.0,990.0,7.9,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,45.0,3.0,MEDIUM,7.0,True,1,4.0,True,,100.31,False,False,30.3,37.5,46.0,990.0,8.6,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,46.0,3.0,MEDIUM,8.0,True,1,4.0,True,,100.305,False,False,30.5,37.5,46.0,990.0,5.4,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,47.0,3.0,MEDIUM,9.0,True,1,4.0,True,,99.936,False,False,30.5,37.5,46.0,990.2,3.7,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,48.0,3.0,MEDIUM,10.0,True,1,4.0,True,,100.042,False,False,30.5,36.9,47.0,990.0,4.6,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,49.0,3.0,MEDIUM,11.0,True,1,4.0,True,,100.08,False,False,30.6,37.2,46.0,990.0,4.5,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,50.0,3.0,MEDIUM,12.0,True,1,4.0,True,,100.727,False,False,30.5,36.8,46.0,990.0,3.7,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,51.0,3.0,MEDIUM,13.0,True,1,4.0,True,,100.511,False,False,30.4,36.8,46.0,990.0,5.8,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,52.0,3.0,MEDIUM,14.0,True,1,4.0,True,,100.855,False,False,30.6,37.7,46.0,990.2,5.5,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,53.0,3.0,MEDIUM,15.0,True,1,4.0,True,,100.639,False,False,30.6,38.1,46.0,990.0,4.8,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,54.0,3.0,MEDIUM,16.0,True,1,4.0,True,,100.724,False,False,30.6,38.1,46.0,990.0,5.3,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,55.0,3.0,MEDIUM,17.0,True,1,4.0,True,,100.433,False,False,30.5,37.9,45.0,989.9,4.4,False,2022,19,United States Grand Prix
+PER,Red Bull Racing,56.0,3.0,MEDIUM,18.0,True,1,4.0,True,,100.772,False,False,30.3,37.9,45.0,990.0,4.6,False,2022,19,United States Grand Prix
+ALO,Alpine,1.0,1.0,HARD,1.0,True,12,12.0,False,,110.722,False,False,28.9,34.6,52.0,991.7,2.0,False,2022,19,United States Grand Prix
+ALO,Alpine,2.0,1.0,HARD,2.0,True,1,12.0,True,,105.239,False,False,28.9,34.6,51.0,991.5,4.1,False,2022,19,United States Grand Prix
+ALO,Alpine,3.0,1.0,HARD,3.0,True,1,12.0,True,,104.501,False,False,28.9,34.6,50.0,991.7,4.3,False,2022,19,United States Grand Prix
+ALO,Alpine,4.0,1.0,HARD,4.0,True,1,12.0,True,,104.541,False,False,29.0,34.8,50.0,991.4,4.0,False,2022,19,United States Grand Prix
+ALO,Alpine,5.0,1.0,HARD,5.0,True,1,11.0,True,,104.939,False,False,29.1,34.7,50.0,991.5,6.4,False,2022,19,United States Grand Prix
+ALO,Alpine,6.0,1.0,HARD,6.0,True,1,11.0,True,,104.505,False,False,28.9,34.7,50.0,991.2,6.6,False,2022,19,United States Grand Prix
+ALO,Alpine,7.0,1.0,HARD,7.0,True,1,11.0,True,,104.272,False,False,28.8,34.8,50.0,991.4,6.1,False,2022,19,United States Grand Prix
+ALO,Alpine,8.0,1.0,HARD,8.0,True,1,11.0,True,,104.635,False,False,28.9,35.2,50.0,991.5,5.3,False,2022,19,United States Grand Prix
+ALO,Alpine,9.0,1.0,HARD,9.0,True,1,11.0,True,,104.471,False,False,29.0,35.3,50.0,991.4,7.5,False,2022,19,United States Grand Prix
+ALO,Alpine,10.0,1.0,HARD,10.0,True,1,11.0,True,,104.665,False,False,29.1,35.4,50.0,991.2,6.8,False,2022,19,United States Grand Prix
+ALO,Alpine,11.0,1.0,HARD,11.0,True,1,10.0,True,,104.695,False,False,29.2,35.8,51.0,991.4,6.0,False,2022,19,United States Grand Prix
+ALO,Alpine,12.0,1.0,HARD,12.0,True,1,9.0,True,,104.846,False,False,29.2,36.0,50.0,991.2,3.2,False,2022,19,United States Grand Prix
+ALO,Alpine,13.0,1.0,HARD,13.0,True,1,9.0,True,,104.864,False,False,29.3,36.4,48.0,991.4,5.3,False,2022,19,United States Grand Prix
+ALO,Alpine,14.0,1.0,HARD,14.0,True,1,8.0,True,,103.963,False,False,29.5,36.4,49.0,991.0,4.4,False,2022,19,United States Grand Prix
+ALO,Alpine,15.0,1.0,HARD,15.0,True,1,7.0,True,,104.004,False,False,29.4,36.4,49.0,991.0,7.0,False,2022,19,United States Grand Prix
+ALO,Alpine,16.0,1.0,HARD,16.0,True,1,7.0,True,,104.61,False,False,29.6,36.2,50.0,991.2,5.5,False,2022,19,United States Grand Prix
+ALO,Alpine,17.0,1.0,HARD,17.0,True,1,7.0,True,,104.44,False,False,29.4,35.6,49.0,991.0,5.6,False,2022,19,United States Grand Prix
+ALO,Alpine,18.0,1.0,HARD,18.0,True,124,7.0,False,,123.212,True,False,29.5,35.4,49.0,991.0,4.5,False,2022,19,United States Grand Prix
+ALO,Alpine,19.0,2.0,MEDIUM,1.0,True,4,9.0,False,,157.991,False,True,29.4,35.7,48.0,991.0,7.1,False,2022,19,United States Grand Prix
+ALO,Alpine,20.0,2.0,MEDIUM,2.0,True,4,9.0,False,,151.821,False,False,29.6,35.5,49.0,991.0,5.5,False,2022,19,United States Grand Prix
+ALO,Alpine,21.0,2.0,MEDIUM,3.0,True,41,9.0,False,,149.043,False,False,29.8,36.2,48.0,990.9,4.3,False,2022,19,United States Grand Prix
+ALO,Alpine,22.0,2.0,MEDIUM,4.0,True,124,14.0,False,,138.743,True,False,29.9,36.3,48.0,990.7,5.5,False,2022,19,United States Grand Prix
+ALO,Alpine,23.0,3.0,HARD,1.0,True,4,17.0,False,,179.538,False,True,29.9,36.3,47.0,990.7,6.4,False,2022,19,United States Grand Prix
+ALO,Alpine,24.0,3.0,HARD,2.0,True,4,16.0,False,,169.704,False,False,29.7,35.9,48.0,990.9,6.0,False,2022,19,United States Grand Prix
+ALO,Alpine,25.0,3.0,HARD,3.0,True,41,16.0,False,,140.554,False,False,29.7,36.5,48.0,990.5,5.0,False,2022,19,United States Grand Prix
+ALO,Alpine,26.0,3.0,HARD,4.0,True,1,16.0,True,,105.509,False,False,29.8,35.9,49.0,990.5,5.4,False,2022,19,United States Grand Prix
+ALO,Alpine,27.0,3.0,HARD,5.0,True,1,16.0,True,,104.982,False,False,29.7,35.8,50.0,990.5,7.5,False,2022,19,United States Grand Prix
+ALO,Alpine,28.0,3.0,HARD,6.0,True,1,15.0,True,,103.454,False,False,29.6,35.9,48.0,990.5,6.5,False,2022,19,United States Grand Prix
+ALO,Alpine,29.0,3.0,HARD,7.0,True,1,15.0,True,,103.619,False,False,29.8,35.8,49.0,990.5,5.3,False,2022,19,United States Grand Prix
+ALO,Alpine,30.0,3.0,HARD,8.0,True,1,15.0,True,,103.983,False,False,29.8,36.4,48.0,990.4,5.5,False,2022,19,United States Grand Prix
+ALO,Alpine,31.0,3.0,HARD,9.0,True,1,14.0,True,,103.563,False,False,29.8,36.3,48.0,990.2,5.0,False,2022,19,United States Grand Prix
+ALO,Alpine,32.0,3.0,HARD,10.0,True,1,14.0,True,,103.618,False,False,29.9,35.7,49.0,990.2,6.3,False,2022,19,United States Grand Prix
+ALO,Alpine,33.0,3.0,HARD,11.0,True,1,12.0,True,,103.27,False,False,29.6,35.6,48.0,990.4,6.1,False,2022,19,United States Grand Prix
+ALO,Alpine,34.0,3.0,HARD,12.0,True,1,10.0,True,,103.174,False,False,29.6,36.2,47.0,990.2,5.8,False,2022,19,United States Grand Prix
+ALO,Alpine,35.0,3.0,HARD,13.0,True,1,9.0,True,,103.086,False,False,29.4,36.8,48.0,990.2,6.6,False,2022,19,United States Grand Prix
+ALO,Alpine,36.0,3.0,HARD,14.0,True,1,9.0,True,,103.235,False,False,29.5,36.5,49.0,990.2,7.3,False,2022,19,United States Grand Prix
+ALO,Alpine,37.0,3.0,HARD,15.0,True,1,9.0,True,,102.978,False,False,29.5,36.0,49.0,990.2,5.3,False,2022,19,United States Grand Prix
+ALO,Alpine,38.0,3.0,HARD,16.0,True,1,9.0,True,,102.975,False,False,29.3,35.9,49.0,990.2,5.4,False,2022,19,United States Grand Prix
+ALO,Alpine,39.0,3.0,HARD,17.0,True,1,9.0,True,,103.117,False,False,29.4,35.7,50.0,990.2,5.6,False,2022,19,United States Grand Prix
+ALO,Alpine,40.0,3.0,HARD,18.0,True,1,8.0,True,,102.635,False,False,29.6,36.6,49.0,990.0,7.0,False,2022,19,United States Grand Prix
+ALO,Alpine,41.0,3.0,HARD,19.0,True,1,8.0,True,,102.898,False,False,29.8,36.9,48.0,990.0,5.6,False,2022,19,United States Grand Prix
+ALO,Alpine,42.0,3.0,HARD,20.0,True,1,7.0,True,,102.637,False,False,30.4,37.5,46.0,990.2,4.6,False,2022,19,United States Grand Prix
+ALO,Alpine,43.0,3.0,HARD,21.0,True,1,7.0,True,,102.715,False,False,30.6,37.3,45.0,989.9,6.0,False,2022,19,United States Grand Prix
+ALO,Alpine,44.0,3.0,HARD,22.0,True,1,7.0,True,,102.732,False,False,30.3,37.5,45.0,990.0,8.5,False,2022,19,United States Grand Prix
+ALO,Alpine,45.0,3.0,HARD,23.0,True,1,7.0,True,,102.005,False,False,30.3,37.5,46.0,990.0,8.6,False,2022,19,United States Grand Prix
+ALO,Alpine,46.0,3.0,HARD,24.0,True,1,7.0,True,,102.22,False,False,30.5,37.5,46.0,990.0,5.4,False,2022,19,United States Grand Prix
+ALO,Alpine,47.0,3.0,HARD,25.0,True,1,7.0,True,,102.498,False,False,30.5,37.2,46.0,990.0,6.5,False,2022,19,United States Grand Prix
+ALO,Alpine,48.0,3.0,HARD,26.0,True,1,6.0,True,,102.029,False,False,30.5,36.9,47.0,990.0,4.6,False,2022,19,United States Grand Prix
+ALO,Alpine,49.0,3.0,HARD,27.0,True,1,6.0,True,,102.178,False,False,30.6,37.2,46.0,990.0,4.5,False,2022,19,United States Grand Prix
+ALO,Alpine,50.0,3.0,HARD,28.0,True,1,6.0,True,,102.152,False,False,30.5,36.7,46.0,989.9,4.3,False,2022,19,United States Grand Prix
+ALO,Alpine,51.0,3.0,HARD,29.0,True,1,6.0,True,,101.804,False,False,30.5,37.2,46.0,990.0,4.6,False,2022,19,United States Grand Prix
+ALO,Alpine,52.0,3.0,HARD,30.0,True,1,6.0,True,,102.192,False,False,30.6,37.7,46.0,990.2,5.5,False,2022,19,United States Grand Prix
+ALO,Alpine,53.0,3.0,HARD,31.0,True,1,6.0,True,,102.268,False,False,30.7,38.1,46.0,990.0,5.3,False,2022,19,United States Grand Prix
+ALO,Alpine,54.0,3.0,HARD,32.0,True,1,6.0,True,,102.467,False,False,30.5,38.1,46.0,990.0,5.1,False,2022,19,United States Grand Prix
+ALO,Alpine,55.0,3.0,HARD,33.0,True,1,7.0,True,,103.848,False,False,30.5,37.9,45.0,989.9,4.4,False,2022,19,United States Grand Prix
+ALO,Alpine,56.0,3.0,HARD,34.0,True,1,7.0,True,,102.406,False,False,30.2,37.8,45.0,989.7,5.0,False,2022,19,United States Grand Prix
+LEC,Ferrari,1.0,1.0,MEDIUM,1.0,True,12,10.0,False,,109.474,False,False,28.9,34.6,52.0,991.7,2.0,False,2022,19,United States Grand Prix
+LEC,Ferrari,2.0,1.0,MEDIUM,2.0,True,1,9.0,True,,104.138,False,False,28.9,34.6,51.0,991.5,4.1,False,2022,19,United States Grand Prix
+LEC,Ferrari,3.0,1.0,MEDIUM,3.0,True,1,9.0,True,,103.357,False,False,28.9,34.6,50.0,991.7,4.3,False,2022,19,United States Grand Prix
+LEC,Ferrari,4.0,1.0,MEDIUM,4.0,True,1,9.0,True,,104.133,False,False,29.0,34.8,50.0,991.4,4.0,False,2022,19,United States Grand Prix
+LEC,Ferrari,5.0,1.0,MEDIUM,5.0,True,1,7.0,True,,103.96,False,False,29.1,34.7,50.0,991.5,6.4,False,2022,19,United States Grand Prix
+LEC,Ferrari,6.0,1.0,MEDIUM,6.0,True,1,7.0,True,,103.016,False,False,29.0,34.6,50.0,991.5,7.0,False,2022,19,United States Grand Prix
+LEC,Ferrari,7.0,1.0,MEDIUM,7.0,True,1,7.0,True,,102.669,False,False,28.8,34.8,50.0,991.4,6.1,False,2022,19,United States Grand Prix
+LEC,Ferrari,8.0,1.0,MEDIUM,8.0,True,1,7.0,True,,103.914,False,False,28.9,35.2,50.0,991.5,5.3,False,2022,19,United States Grand Prix
+LEC,Ferrari,9.0,1.0,MEDIUM,9.0,True,1,7.0,True,,103.687,False,False,29.0,35.3,50.0,991.4,7.5,False,2022,19,United States Grand Prix
+LEC,Ferrari,10.0,1.0,MEDIUM,10.0,True,1,7.0,True,,103.466,False,False,29.1,35.4,50.0,991.2,6.8,False,2022,19,United States Grand Prix
+LEC,Ferrari,11.0,1.0,MEDIUM,11.0,True,1,7.0,True,,103.51,False,False,29.2,35.8,51.0,991.4,6.0,False,2022,19,United States Grand Prix
+LEC,Ferrari,12.0,1.0,MEDIUM,12.0,True,1,6.0,True,,103.168,False,False,29.2,36.0,50.0,991.2,3.2,False,2022,19,United States Grand Prix
+LEC,Ferrari,13.0,1.0,MEDIUM,13.0,True,1,5.0,True,,103.821,False,False,29.3,36.0,48.0,991.4,4.9,False,2022,19,United States Grand Prix
+LEC,Ferrari,14.0,1.0,MEDIUM,14.0,True,1,3.0,True,,103.247,False,False,29.5,36.4,49.0,991.0,4.4,False,2022,19,United States Grand Prix
+LEC,Ferrari,15.0,1.0,MEDIUM,15.0,True,1,2.0,True,,102.671,False,False,29.4,36.4,49.0,991.0,7.0,False,2022,19,United States Grand Prix
+LEC,Ferrari,16.0,1.0,MEDIUM,16.0,True,1,2.0,True,,102.546,False,False,29.6,36.2,50.0,991.2,5.5,False,2022,19,United States Grand Prix
+LEC,Ferrari,17.0,1.0,MEDIUM,17.0,True,1,2.0,True,,103.236,False,False,29.5,36.0,50.0,991.0,4.4,False,2022,19,United States Grand Prix
+LEC,Ferrari,18.0,1.0,MEDIUM,18.0,True,124,1.0,False,,115.589,True,False,29.5,35.4,49.0,991.0,4.5,False,2022,19,United States Grand Prix
+LEC,Ferrari,19.0,2.0,HARD,1.0,True,4,4.0,False,,172.392,False,True,29.4,35.7,48.0,991.0,7.1,False,2022,19,United States Grand Prix
+LEC,Ferrari,20.0,2.0,HARD,2.0,True,4,4.0,False,,153.311,False,False,29.6,35.5,49.0,991.0,5.5,False,2022,19,United States Grand Prix
+LEC,Ferrari,21.0,2.0,HARD,3.0,True,41,4.0,False,,158.707,False,False,29.7,36.1,49.0,990.7,5.5,False,2022,19,United States Grand Prix
+LEC,Ferrari,22.0,2.0,HARD,4.0,True,124,4.0,False,,123.674,False,False,29.9,36.3,48.0,990.7,5.5,False,2022,19,United States Grand Prix
+LEC,Ferrari,23.0,2.0,HARD,5.0,True,4,4.0,False,,173.2,False,False,29.9,36.3,47.0,990.7,6.4,False,2022,19,United States Grand Prix
+LEC,Ferrari,24.0,2.0,HARD,6.0,True,4,4.0,False,,171.423,False,False,29.7,35.9,48.0,990.9,6.0,False,2022,19,United States Grand Prix
+LEC,Ferrari,25.0,2.0,HARD,7.0,True,41,4.0,False,,155.638,False,False,29.7,36.5,48.0,990.5,5.0,False,2022,19,United States Grand Prix
+LEC,Ferrari,26.0,2.0,HARD,8.0,True,1,4.0,True,,102.72,False,False,29.8,36.2,49.0,990.7,6.3,False,2022,19,United States Grand Prix
+LEC,Ferrari,27.0,2.0,HARD,9.0,True,1,4.0,True,,102.067,False,False,29.7,35.8,50.0,990.5,7.5,False,2022,19,United States Grand Prix
+LEC,Ferrari,28.0,2.0,HARD,10.0,True,1,4.0,True,,101.568,False,False,29.6,35.9,48.0,990.5,6.5,False,2022,19,United States Grand Prix
+LEC,Ferrari,29.0,2.0,HARD,11.0,True,1,4.0,True,,102.279,False,False,29.8,35.8,49.0,990.5,5.3,False,2022,19,United States Grand Prix
+LEC,Ferrari,30.0,2.0,HARD,12.0,True,1,3.0,True,,101.579,False,False,29.8,36.3,48.0,990.4,6.1,False,2022,19,United States Grand Prix
+LEC,Ferrari,31.0,2.0,HARD,13.0,True,1,3.0,True,,102.023,False,False,29.8,36.3,48.0,990.2,5.0,False,2022,19,United States Grand Prix
+LEC,Ferrari,32.0,2.0,HARD,14.0,True,1,3.0,True,,101.641,False,False,29.9,35.7,49.0,990.2,6.3,False,2022,19,United States Grand Prix
+LEC,Ferrari,33.0,2.0,HARD,15.0,True,1,3.0,True,,102.191,False,False,29.6,35.6,49.0,990.5,4.6,False,2022,19,United States Grand Prix
+LEC,Ferrari,34.0,2.0,HARD,16.0,True,1,3.0,True,,101.596,False,False,29.6,36.2,47.0,990.2,5.8,False,2022,19,United States Grand Prix
+LEC,Ferrari,35.0,2.0,HARD,17.0,True,1,2.0,False,,102.179,True,False,29.4,36.8,48.0,990.2,6.6,False,2022,19,United States Grand Prix
+LEC,Ferrari,36.0,3.0,MEDIUM,1.0,True,1,5.0,False,,118.967,False,True,29.5,36.6,48.0,990.2,8.1,False,2022,19,United States Grand Prix
+LEC,Ferrari,37.0,3.0,MEDIUM,2.0,True,1,4.0,True,,99.731,False,False,29.6,36.5,49.0,990.2,6.3,False,2022,19,United States Grand Prix
+LEC,Ferrari,38.0,3.0,MEDIUM,3.0,True,1,4.0,True,,100.267,False,False,29.3,35.9,49.0,990.2,5.4,False,2022,19,United States Grand Prix
+LEC,Ferrari,39.0,3.0,MEDIUM,4.0,True,1,4.0,True,,101.498,False,False,29.4,35.7,50.0,990.2,5.6,False,2022,19,United States Grand Prix
+LEC,Ferrari,40.0,3.0,MEDIUM,5.0,True,1,4.0,True,,100.242,False,False,29.4,35.8,49.0,990.2,5.5,False,2022,19,United States Grand Prix
+LEC,Ferrari,41.0,3.0,MEDIUM,6.0,True,1,4.0,True,,100.226,False,False,29.8,36.9,48.0,990.0,5.6,False,2022,19,United States Grand Prix
+LEC,Ferrari,42.0,3.0,MEDIUM,7.0,True,1,3.0,True,,99.993,False,False,30.4,37.5,46.0,990.2,4.6,False,2022,19,United States Grand Prix
+LEC,Ferrari,43.0,3.0,MEDIUM,8.0,True,1,3.0,True,,99.838,False,False,30.4,37.5,46.0,990.2,2.2,False,2022,19,United States Grand Prix
+LEC,Ferrari,44.0,3.0,MEDIUM,9.0,True,1,3.0,True,,100.774,False,False,30.6,37.3,45.0,990.0,7.9,False,2022,19,United States Grand Prix
+LEC,Ferrari,45.0,3.0,MEDIUM,10.0,True,1,3.0,True,,101.057,False,False,30.3,37.5,46.0,990.0,8.6,False,2022,19,United States Grand Prix
+LEC,Ferrari,46.0,3.0,MEDIUM,11.0,True,1,3.0,True,,101.25,False,False,30.5,37.5,46.0,990.0,5.4,False,2022,19,United States Grand Prix
+LEC,Ferrari,47.0,3.0,MEDIUM,12.0,True,1,3.0,True,,100.49,False,False,30.5,37.5,46.0,990.2,3.7,False,2022,19,United States Grand Prix
+LEC,Ferrari,48.0,3.0,MEDIUM,13.0,True,1,3.0,True,,100.547,False,False,30.5,36.9,47.0,990.0,4.6,False,2022,19,United States Grand Prix
+LEC,Ferrari,49.0,3.0,MEDIUM,14.0,True,1,3.0,True,,100.702,False,False,30.6,37.2,46.0,990.0,4.5,False,2022,19,United States Grand Prix
+LEC,Ferrari,50.0,3.0,MEDIUM,15.0,True,1,3.0,True,,100.827,False,False,30.5,36.8,46.0,990.0,3.7,False,2022,19,United States Grand Prix
+LEC,Ferrari,51.0,3.0,MEDIUM,16.0,True,1,3.0,True,,100.566,False,False,30.4,36.8,46.0,990.0,5.8,False,2022,19,United States Grand Prix
+LEC,Ferrari,52.0,3.0,MEDIUM,17.0,True,1,3.0,True,,100.54,False,False,30.6,37.7,46.0,990.2,5.5,False,2022,19,United States Grand Prix
+LEC,Ferrari,53.0,3.0,MEDIUM,18.0,True,1,3.0,True,,100.459,False,False,30.6,38.1,46.0,990.0,4.8,False,2022,19,United States Grand Prix
+LEC,Ferrari,54.0,3.0,MEDIUM,19.0,True,1,3.0,True,,100.915,False,False,30.6,38.1,46.0,990.0,5.3,False,2022,19,United States Grand Prix
+LEC,Ferrari,55.0,3.0,MEDIUM,20.0,True,1,3.0,True,,101.062,False,False,30.5,37.9,45.0,989.9,4.4,False,2022,19,United States Grand Prix
+LEC,Ferrari,56.0,3.0,MEDIUM,21.0,True,1,3.0,True,,101.447,False,False,30.3,37.9,45.0,990.0,4.6,False,2022,19,United States Grand Prix
+STR,Aston Martin,1.0,1.0,MEDIUM,2.0,False,12,3.0,False,,104.253,False,False,28.9,34.6,52.0,991.7,2.0,False,2022,19,United States Grand Prix
+STR,Aston Martin,2.0,1.0,MEDIUM,3.0,False,1,3.0,True,,103.289,False,False,28.9,34.6,52.0,991.5,3.9,False,2022,19,United States Grand Prix
+STR,Aston Martin,3.0,1.0,MEDIUM,4.0,False,1,3.0,True,,103.08,False,False,28.9,34.6,50.0,991.7,4.3,False,2022,19,United States Grand Prix
+STR,Aston Martin,4.0,1.0,MEDIUM,5.0,False,1,3.0,True,,103.296,False,False,29.0,34.8,50.0,991.4,4.0,False,2022,19,United States Grand Prix
+STR,Aston Martin,5.0,1.0,MEDIUM,6.0,False,1,4.0,True,,105.282,False,False,29.1,34.7,50.0,991.5,6.4,False,2022,19,United States Grand Prix
+STR,Aston Martin,6.0,1.0,MEDIUM,7.0,False,1,5.0,True,,104.226,False,False,29.0,34.6,50.0,991.5,7.0,False,2022,19,United States Grand Prix
+STR,Aston Martin,7.0,1.0,MEDIUM,8.0,False,1,5.0,True,,103.607,False,False,28.8,34.8,50.0,991.4,6.1,False,2022,19,United States Grand Prix
+STR,Aston Martin,8.0,1.0,MEDIUM,9.0,False,1,5.0,True,,104.255,False,False,28.9,35.2,50.0,991.5,5.3,False,2022,19,United States Grand Prix
+STR,Aston Martin,9.0,1.0,MEDIUM,10.0,False,1,5.0,True,,103.871,False,False,29.0,35.3,50.0,991.4,7.5,False,2022,19,United States Grand Prix
+STR,Aston Martin,10.0,1.0,MEDIUM,11.0,False,1,5.0,True,,103.76,False,False,29.1,35.4,50.0,991.2,6.8,False,2022,19,United States Grand Prix
+STR,Aston Martin,11.0,1.0,MEDIUM,12.0,False,1,5.0,True,,103.649,False,False,29.2,35.8,51.0,991.4,6.0,False,2022,19,United States Grand Prix
+STR,Aston Martin,12.0,1.0,MEDIUM,13.0,False,1,5.0,True,,103.97,False,False,29.2,36.0,50.0,991.2,3.2,False,2022,19,United States Grand Prix
+STR,Aston Martin,13.0,1.0,MEDIUM,14.0,False,1,4.0,True,,104.495,False,False,29.3,36.0,48.0,991.4,4.9,False,2022,19,United States Grand Prix
+STR,Aston Martin,14.0,1.0,MEDIUM,15.0,False,1,4.0,True,,105.755,False,False,29.5,36.4,49.0,991.0,4.4,False,2022,19,United States Grand Prix
+STR,Aston Martin,15.0,1.0,MEDIUM,16.0,False,1,3.0,False,,103.976,True,False,29.4,36.4,49.0,991.0,7.0,False,2022,19,United States Grand Prix
+STR,Aston Martin,16.0,2.0,MEDIUM,2.0,False,1,8.0,False,,123.237,False,True,29.6,36.2,50.0,991.2,5.5,False,2022,19,United States Grand Prix
+STR,Aston Martin,17.0,2.0,MEDIUM,3.0,False,1,8.0,True,,103.67,False,False,29.4,35.6,49.0,991.0,5.6,False,2022,19,United States Grand Prix
+STR,Aston Martin,18.0,2.0,MEDIUM,4.0,False,124,8.0,False,,125.301,False,False,29.5,35.4,49.0,991.0,4.5,False,2022,19,United States Grand Prix
+STR,Aston Martin,19.0,2.0,MEDIUM,5.0,False,4,7.0,False,,147.182,False,False,29.5,35.5,48.0,990.7,6.8,False,2022,19,United States Grand Prix
+STR,Aston Martin,20.0,2.0,MEDIUM,6.0,False,4,7.0,False,,151.739,False,False,29.6,35.5,49.0,991.0,5.5,False,2022,19,United States Grand Prix
+STR,Aston Martin,21.0,2.0,MEDIUM,7.0,False,41,7.0,False,,153.238,False,False,29.8,36.2,48.0,990.9,4.3,False,2022,19,United States Grand Prix
+STR,Aston Martin,22.0,2.0,MEDIUM,8.0,False,124,,False,,,False,False,29.9,36.3,48.0,990.7,5.5,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,1.0,1.0,HARD,1.0,True,12,18.0,False,,113.674,False,False,28.9,34.6,52.0,991.7,2.0,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,2.0,1.0,HARD,2.0,True,1,18.0,True,,106.83,False,False,28.9,34.6,51.0,991.5,4.1,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,3.0,1.0,HARD,3.0,True,1,19.0,True,,106.123,False,False,28.9,34.6,50.0,991.7,4.3,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,4.0,1.0,HARD,4.0,True,1,19.0,True,,104.962,False,False,29.0,34.8,50.0,991.4,4.0,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,5.0,1.0,HARD,5.0,True,1,18.0,True,,105.241,False,False,29.1,34.7,50.0,991.5,6.4,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,6.0,1.0,HARD,6.0,True,1,18.0,True,,104.697,False,False,28.9,34.7,50.0,991.2,6.6,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,7.0,1.0,HARD,7.0,True,1,18.0,True,,104.73,False,False,28.8,34.8,50.0,991.4,6.1,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,8.0,1.0,HARD,8.0,True,1,18.0,True,,105.206,False,False,28.9,35.2,50.0,991.5,5.3,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,9.0,1.0,HARD,9.0,True,1,18.0,True,,104.804,False,False,29.0,35.3,50.0,991.4,7.5,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,10.0,1.0,HARD,10.0,True,1,16.0,True,,104.717,False,False,29.1,35.6,51.0,991.2,7.0,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,11.0,1.0,HARD,11.0,True,1,13.0,True,,104.557,False,False,29.2,35.8,51.0,991.4,6.0,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,12.0,1.0,HARD,12.0,True,1,12.0,True,,104.812,False,False,29.2,36.0,50.0,991.2,3.2,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,13.0,1.0,HARD,13.0,True,1,12.0,True,,105.585,False,False,29.3,36.4,48.0,991.4,5.3,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,14.0,1.0,HARD,14.0,True,1,12.0,True,,104.871,False,False,29.5,36.4,49.0,991.0,7.0,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,15.0,1.0,HARD,15.0,True,1,11.0,True,,104.501,False,False,29.4,36.4,49.0,991.0,7.0,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,16.0,1.0,HARD,16.0,True,1,11.0,True,,104.747,False,False,29.6,36.2,50.0,991.2,5.5,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,17.0,1.0,HARD,17.0,True,12,12.0,True,,105.624,False,False,29.4,35.6,49.0,991.0,5.6,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,18.0,1.0,HARD,18.0,True,24,12.0,False,,128.058,True,False,29.4,35.6,49.0,991.0,4.9,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,19.0,2.0,MEDIUM,1.0,True,4,15.0,False,,160.078,False,True,29.5,35.5,48.0,990.7,6.8,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,20.0,2.0,MEDIUM,2.0,True,4,15.0,False,,143.458,False,False,29.6,35.5,49.0,991.0,5.5,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,21.0,2.0,MEDIUM,3.0,True,41,15.0,False,,141.354,False,False,29.8,36.2,48.0,990.9,4.3,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,22.0,2.0,MEDIUM,4.0,True,124,12.0,False,,132.106,False,False,29.9,36.3,48.0,990.7,5.5,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,23.0,2.0,MEDIUM,5.0,True,4,13.0,False,,173.731,False,False,29.9,36.3,47.0,990.7,6.4,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,24.0,2.0,MEDIUM,6.0,True,4,12.0,False,,170.55,False,False,29.7,35.9,48.0,990.9,6.0,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,25.0,2.0,MEDIUM,7.0,True,41,12.0,False,,147.379,False,False,29.7,36.5,48.0,990.5,5.0,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,26.0,2.0,MEDIUM,8.0,True,1,11.0,True,,104.296,False,False,29.8,35.9,49.0,990.5,5.4,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,27.0,2.0,MEDIUM,9.0,True,1,11.0,True,,103.914,False,False,29.7,35.8,50.0,990.5,7.5,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,28.0,2.0,MEDIUM,10.0,True,1,11.0,True,,104.06,False,False,29.6,35.9,48.0,990.5,6.5,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,29.0,2.0,MEDIUM,11.0,True,1,11.0,True,,103.709,False,False,29.8,35.8,49.0,990.5,5.3,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,30.0,2.0,MEDIUM,12.0,True,1,11.0,True,,103.423,False,False,29.8,36.3,48.0,990.4,6.1,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,31.0,2.0,MEDIUM,13.0,True,1,11.0,True,,103.808,False,False,29.8,36.3,48.0,990.2,5.0,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,32.0,2.0,MEDIUM,14.0,True,1,11.0,True,,103.752,False,False,29.9,35.7,49.0,990.2,6.3,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,33.0,2.0,MEDIUM,15.0,True,1,10.0,True,,103.768,False,False,29.6,35.6,48.0,990.4,6.1,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,34.0,2.0,MEDIUM,16.0,True,1,8.0,True,,102.9,False,False,29.6,36.2,47.0,990.2,5.8,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,35.0,2.0,MEDIUM,17.0,True,1,7.0,True,,102.546,False,False,29.4,36.8,48.0,990.2,6.6,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,36.0,2.0,MEDIUM,18.0,True,1,7.0,True,,103.198,False,False,29.5,36.5,49.0,990.2,7.3,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,37.0,2.0,MEDIUM,19.0,True,1,7.0,True,,103.583,False,False,29.5,36.0,49.0,990.2,5.3,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,38.0,2.0,MEDIUM,20.0,True,1,7.0,True,,102.775,False,False,29.3,35.9,49.0,990.2,5.4,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,39.0,2.0,MEDIUM,21.0,True,1,7.0,True,,103.164,False,False,29.4,35.7,50.0,990.2,5.6,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,40.0,2.0,MEDIUM,22.0,True,1,7.0,True,,102.889,False,False,29.6,36.6,49.0,990.0,7.0,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,41.0,2.0,MEDIUM,23.0,True,1,7.0,True,,103.433,False,False,29.8,36.9,48.0,990.0,5.6,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,42.0,2.0,MEDIUM,24.0,True,1,6.0,True,,102.663,False,False,30.4,37.5,46.0,990.2,4.6,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,43.0,2.0,MEDIUM,25.0,True,1,6.0,True,,102.879,False,False,30.6,37.3,45.0,989.9,6.0,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,44.0,2.0,MEDIUM,26.0,True,1,6.0,True,,102.853,False,False,30.3,37.5,45.0,990.0,8.5,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,45.0,2.0,MEDIUM,27.0,True,1,6.0,True,,102.851,False,False,30.3,37.5,46.0,990.0,8.6,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,46.0,2.0,MEDIUM,28.0,True,1,6.0,True,,103.049,False,False,30.5,37.5,46.0,990.0,5.4,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,47.0,2.0,MEDIUM,29.0,True,1,6.0,True,,102.709,False,False,30.5,37.2,46.0,990.0,6.5,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,48.0,2.0,MEDIUM,30.0,True,1,7.0,True,,103.839,False,False,30.5,36.9,47.0,990.0,4.6,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,49.0,2.0,MEDIUM,31.0,True,1,8.0,True,,104.264,False,False,30.6,37.2,46.0,990.0,4.5,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,50.0,2.0,MEDIUM,32.0,True,1,8.0,True,,103.16,False,False,30.5,36.7,46.0,989.9,4.3,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,51.0,2.0,MEDIUM,33.0,True,1,8.0,True,,102.987,False,False,30.5,37.2,46.0,990.0,4.6,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,52.0,2.0,MEDIUM,34.0,True,1,8.0,True,,103.129,False,False,30.6,37.7,46.0,990.2,5.5,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,53.0,2.0,MEDIUM,35.0,True,1,8.0,True,,103.412,False,False,30.7,38.1,46.0,990.0,5.3,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,54.0,2.0,MEDIUM,36.0,True,1,8.0,True,,104.095,False,False,30.5,38.1,46.0,990.0,5.1,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,55.0,2.0,MEDIUM,37.0,True,1,8.0,True,,103.091,False,False,30.5,37.9,45.0,989.9,4.4,False,2022,19,United States Grand Prix
+MAG,Haas F1 Team,56.0,2.0,MEDIUM,38.0,True,1,9.0,True,,104.927,False,False,30.2,37.8,45.0,989.7,5.0,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,1.0,1.0,MEDIUM,1.0,True,12,14.0,False,,111.661,False,False,28.9,34.6,52.0,991.7,2.0,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,2.0,1.0,MEDIUM,2.0,True,1,14.0,True,,105.433,False,False,28.9,34.6,51.0,991.5,4.1,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,3.0,1.0,MEDIUM,3.0,True,1,14.0,True,,104.598,False,False,28.9,34.6,50.0,991.7,4.3,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,4.0,1.0,MEDIUM,4.0,True,1,14.0,True,,104.759,False,False,29.0,34.8,50.0,991.4,4.0,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,5.0,1.0,MEDIUM,5.0,True,1,13.0,True,,104.9,False,False,29.1,34.7,50.0,991.5,6.4,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,6.0,1.0,MEDIUM,6.0,True,1,13.0,True,,104.645,False,False,28.9,34.7,50.0,991.2,6.6,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,7.0,1.0,MEDIUM,7.0,True,1,13.0,True,,104.563,False,False,28.8,34.8,50.0,991.4,6.1,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,8.0,1.0,MEDIUM,8.0,True,1,13.0,True,,105.645,False,False,28.9,35.2,50.0,991.5,5.3,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,9.0,1.0,MEDIUM,9.0,True,1,13.0,True,,105.218,False,False,29.0,35.3,50.0,991.4,7.5,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,10.0,1.0,MEDIUM,10.0,True,1,12.0,False,,104.169,True,False,29.1,35.6,51.0,991.2,7.0,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,11.0,2.0,MEDIUM,1.0,True,1,16.0,False,,123.024,False,True,29.2,35.8,51.0,991.4,6.0,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,12.0,2.0,MEDIUM,2.0,True,1,16.0,True,,103.15,False,False,29.2,36.0,50.0,991.2,3.2,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,13.0,2.0,MEDIUM,3.0,True,1,16.0,True,,103.66,False,False,29.3,36.4,48.0,991.4,5.3,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,14.0,2.0,MEDIUM,4.0,True,1,16.0,True,,103.26,False,False,29.5,36.4,49.0,991.0,7.0,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,15.0,2.0,MEDIUM,5.0,True,1,16.0,True,,104.402,False,False,29.4,36.4,49.0,991.0,7.0,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,16.0,2.0,MEDIUM,6.0,True,1,15.0,True,,103.546,False,False,29.6,36.2,50.0,991.2,5.5,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,17.0,2.0,MEDIUM,7.0,True,12,14.0,True,,103.453,False,False,29.4,35.6,49.0,991.0,5.6,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,18.0,2.0,MEDIUM,8.0,True,24,14.0,False,,130.543,False,False,29.4,35.6,49.0,991.0,4.9,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,19.0,2.0,MEDIUM,9.0,True,4,11.0,False,,142.453,False,False,29.5,35.5,48.0,990.7,6.8,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,20.0,2.0,MEDIUM,10.0,True,4,11.0,False,,149.159,False,False,29.6,35.5,49.0,991.0,5.5,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,21.0,2.0,MEDIUM,11.0,True,41,11.0,False,,144.587,False,False,29.8,36.2,48.0,990.9,4.3,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,22.0,2.0,MEDIUM,12.0,True,124,8.0,False,,129.66,False,False,29.9,36.3,48.0,990.7,5.5,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,23.0,2.0,MEDIUM,13.0,True,4,8.0,False,,173.33,False,False,29.9,36.3,47.0,990.7,6.4,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,24.0,2.0,MEDIUM,14.0,True,4,8.0,False,,170.242,False,False,29.7,35.9,48.0,990.9,6.0,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,25.0,2.0,MEDIUM,15.0,True,41,8.0,False,,150.784,False,False,29.7,36.5,48.0,990.5,5.0,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,26.0,2.0,MEDIUM,16.0,True,1,8.0,True,,103.517,False,False,29.8,35.9,49.0,990.5,5.4,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,27.0,2.0,MEDIUM,17.0,True,1,8.0,True,,103.469,False,False,29.7,35.8,50.0,990.5,7.5,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,28.0,2.0,MEDIUM,18.0,True,1,8.0,True,,104.158,False,False,29.6,35.9,48.0,990.5,6.5,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,29.0,2.0,MEDIUM,19.0,True,1,8.0,True,,103.117,False,False,29.8,35.8,49.0,990.5,5.3,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,30.0,2.0,MEDIUM,20.0,True,1,8.0,True,,103.209,False,False,29.8,36.3,48.0,990.4,6.1,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,31.0,2.0,MEDIUM,21.0,True,1,8.0,True,,103.233,False,False,29.8,36.3,48.0,990.2,5.0,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,32.0,2.0,MEDIUM,22.0,True,1,8.0,True,,102.988,False,False,29.9,35.7,49.0,990.2,6.3,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,33.0,2.0,MEDIUM,23.0,True,1,7.0,False,,102.797,True,False,29.6,35.6,48.0,990.4,6.1,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,34.0,3.0,HARD,1.0,True,1,15.0,False,,122.251,False,True,29.6,36.2,47.0,990.2,5.8,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,35.0,3.0,HARD,2.0,True,1,14.0,True,,102.323,False,False,29.4,36.8,48.0,990.2,6.6,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,36.0,3.0,HARD,3.0,True,1,12.0,True,,102.206,False,False,29.5,36.5,49.0,990.2,7.3,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,37.0,3.0,HARD,4.0,True,1,12.0,True,,102.254,False,False,29.5,36.0,49.0,990.2,5.3,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,38.0,3.0,HARD,5.0,True,1,12.0,True,,102.555,False,False,29.3,35.9,49.0,990.2,5.4,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,39.0,3.0,HARD,6.0,True,1,12.0,True,,102.304,False,False,29.4,35.7,50.0,990.2,5.6,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,40.0,3.0,HARD,7.0,True,1,12.0,True,,102.582,False,False,29.6,36.6,49.0,990.0,7.0,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,41.0,3.0,HARD,8.0,True,1,12.0,True,,102.677,False,False,30.1,37.1,47.0,990.2,5.1,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,42.0,3.0,HARD,9.0,True,1,12.0,True,,103.471,False,False,30.4,37.5,46.0,990.2,4.6,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,43.0,3.0,HARD,10.0,True,1,12.0,True,,102.447,False,False,30.6,37.3,45.0,989.9,6.0,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,44.0,3.0,HARD,11.0,True,1,12.0,True,,103.441,False,False,30.3,37.5,45.0,990.0,8.5,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,45.0,3.0,HARD,12.0,True,1,12.0,True,,103.228,False,False,30.3,37.5,46.0,990.0,8.6,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,46.0,3.0,HARD,13.0,True,1,11.0,True,,102.646,False,False,30.5,37.5,46.0,990.0,5.4,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,47.0,3.0,HARD,14.0,True,1,11.0,True,,103.089,False,False,30.5,37.2,46.0,990.0,6.5,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,48.0,3.0,HARD,15.0,True,1,12.0,True,,103.336,False,False,30.6,37.2,47.0,990.0,4.1,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,49.0,3.0,HARD,16.0,True,1,12.0,True,,102.766,False,False,30.6,37.2,46.0,990.0,4.5,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,50.0,3.0,HARD,17.0,True,1,12.0,True,,102.832,False,False,30.5,36.7,46.0,989.9,4.3,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,51.0,3.0,HARD,18.0,True,1,11.0,True,,102.91,False,False,30.5,37.2,46.0,990.0,4.6,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,52.0,3.0,HARD,19.0,True,1,11.0,True,,103.601,False,False,30.6,37.7,46.0,990.2,5.5,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,53.0,3.0,HARD,20.0,True,1,11.0,True,,104.832,False,False,30.7,38.1,46.0,990.0,5.3,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,54.0,3.0,HARD,21.0,True,1,10.0,True,,102.472,False,False,30.5,38.1,46.0,990.0,5.1,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,55.0,3.0,HARD,22.0,True,1,10.0,True,,102.71,False,False,30.3,37.9,45.0,990.0,4.6,False,2022,19,United States Grand Prix
+TSU,AlphaTauri,56.0,3.0,HARD,23.0,True,1,10.0,True,,102.341,False,False,30.2,37.8,45.0,989.7,5.0,False,2022,19,United States Grand Prix
+ALB,Williams,1.0,1.0,MEDIUM,1.0,True,12,9.0,False,,109.136,False,False,28.9,34.6,52.0,991.7,2.0,False,2022,19,United States Grand Prix
+ALB,Williams,2.0,1.0,MEDIUM,2.0,True,1,10.0,True,,105.35,False,False,28.9,34.6,52.0,991.5,3.9,False,2022,19,United States Grand Prix
+ALB,Williams,3.0,1.0,MEDIUM,3.0,True,1,10.0,True,,104.781,False,False,28.9,34.6,50.0,991.7,4.3,False,2022,19,United States Grand Prix
+ALB,Williams,4.0,1.0,MEDIUM,4.0,True,1,11.0,True,,105.143,False,False,29.0,34.8,50.0,991.4,4.0,False,2022,19,United States Grand Prix
+ALB,Williams,5.0,1.0,MEDIUM,5.0,True,1,12.0,True,,106.242,False,False,29.1,34.7,50.0,991.5,6.4,False,2022,19,United States Grand Prix
+ALB,Williams,6.0,1.0,MEDIUM,6.0,True,1,12.0,True,,104.688,False,False,28.9,34.7,50.0,991.2,6.6,False,2022,19,United States Grand Prix
+ALB,Williams,7.0,1.0,MEDIUM,7.0,True,1,12.0,True,,104.585,False,False,28.8,34.8,50.0,991.4,6.1,False,2022,19,United States Grand Prix
+ALB,Williams,8.0,1.0,MEDIUM,8.0,True,1,12.0,True,,105.814,False,False,28.9,35.2,50.0,991.5,5.3,False,2022,19,United States Grand Prix
+ALB,Williams,9.0,1.0,MEDIUM,9.0,True,1,12.0,False,,105.035,True,False,29.0,35.3,50.0,991.4,7.5,False,2022,19,United States Grand Prix
+ALB,Williams,10.0,2.0,MEDIUM,1.0,True,1,17.0,False,,123.1,False,True,29.1,35.6,51.0,991.2,7.0,False,2022,19,United States Grand Prix
+ALB,Williams,11.0,2.0,MEDIUM,2.0,True,1,15.0,True,,103.014,False,False,29.1,35.9,51.0,991.4,4.5,False,2022,19,United States Grand Prix
+ALB,Williams,12.0,2.0,MEDIUM,3.0,True,1,15.0,True,,103.462,False,False,29.2,36.0,50.0,991.2,3.2,False,2022,19,United States Grand Prix
+ALB,Williams,13.0,2.0,MEDIUM,4.0,True,1,15.0,True,,103.969,False,False,29.3,36.4,48.0,991.4,5.3,False,2022,19,United States Grand Prix
+ALB,Williams,14.0,2.0,MEDIUM,5.0,True,1,15.0,True,,103.818,False,False,29.5,36.4,49.0,991.0,7.0,False,2022,19,United States Grand Prix
+ALB,Williams,15.0,2.0,MEDIUM,6.0,True,1,15.0,True,,104.384,False,False,29.4,36.4,49.0,991.0,7.0,False,2022,19,United States Grand Prix
+ALB,Williams,16.0,2.0,MEDIUM,7.0,True,1,16.0,True,,104.931,False,False,29.6,36.2,50.0,991.2,5.5,False,2022,19,United States Grand Prix
+ALB,Williams,17.0,2.0,MEDIUM,8.0,True,12,15.0,True,,104.197,False,False,29.4,35.6,49.0,991.0,5.6,False,2022,19,United States Grand Prix
+ALB,Williams,18.0,2.0,MEDIUM,9.0,True,24,15.0,False,,129.393,True,False,29.4,35.6,49.0,991.0,4.9,False,2022,19,United States Grand Prix
+ALB,Williams,19.0,3.0,HARD,1.0,True,4,17.0,False,,158.757,False,True,29.5,35.5,48.0,990.7,6.8,False,2022,19,United States Grand Prix
+ALB,Williams,20.0,3.0,HARD,2.0,True,4,17.0,False,,142.591,False,False,29.7,35.9,48.0,990.7,6.4,False,2022,19,United States Grand Prix
+ALB,Williams,21.0,3.0,HARD,3.0,True,41,17.0,False,,137.292,False,False,29.8,36.2,48.0,990.9,4.3,False,2022,19,United States Grand Prix
+ALB,Williams,22.0,3.0,HARD,4.0,True,124,16.0,False,,138.24,False,False,29.9,36.3,48.0,990.7,5.5,False,2022,19,United States Grand Prix
+ALB,Williams,23.0,3.0,HARD,5.0,True,4,15.0,False,,172.253,False,False,29.9,36.3,47.0,990.7,6.4,False,2022,19,United States Grand Prix
+ALB,Williams,24.0,3.0,HARD,6.0,True,4,14.0,False,,170.525,False,False,29.7,35.9,48.0,990.9,6.0,False,2022,19,United States Grand Prix
+ALB,Williams,25.0,3.0,HARD,7.0,True,41,14.0,False,,142.766,False,False,29.7,36.5,48.0,990.5,5.0,False,2022,19,United States Grand Prix
+ALB,Williams,26.0,3.0,HARD,8.0,True,1,14.0,True,,105.387,False,False,29.8,35.9,49.0,990.5,5.4,False,2022,19,United States Grand Prix
+ALB,Williams,27.0,3.0,HARD,9.0,True,1,14.0,True,,104.626,False,False,29.7,35.8,50.0,990.5,7.5,False,2022,19,United States Grand Prix
+ALB,Williams,28.0,3.0,HARD,10.0,True,1,14.0,True,,104.104,False,False,29.6,35.9,48.0,990.5,6.5,False,2022,19,United States Grand Prix
+ALB,Williams,29.0,3.0,HARD,11.0,True,1,14.0,True,,103.838,False,False,29.8,35.8,49.0,990.5,5.3,False,2022,19,United States Grand Prix
+ALB,Williams,30.0,3.0,HARD,12.0,True,1,13.0,True,,103.501,False,False,29.8,36.4,48.0,990.4,5.5,False,2022,19,United States Grand Prix
+ALB,Williams,31.0,3.0,HARD,13.0,True,1,13.0,True,,103.857,False,False,29.8,36.3,48.0,990.2,5.0,False,2022,19,United States Grand Prix
+ALB,Williams,32.0,3.0,HARD,14.0,True,1,13.0,True,,103.97,False,False,29.9,35.7,49.0,990.2,6.3,False,2022,19,United States Grand Prix
+ALB,Williams,33.0,3.0,HARD,15.0,True,1,13.0,True,,104.433,False,False,29.6,35.6,48.0,990.4,6.1,False,2022,19,United States Grand Prix
+ALB,Williams,34.0,3.0,HARD,16.0,True,1,11.0,True,,103.718,False,False,29.6,36.2,47.0,990.2,5.8,False,2022,19,United States Grand Prix
+ALB,Williams,35.0,3.0,HARD,17.0,True,1,10.0,True,,103.482,False,False,29.4,36.8,48.0,990.2,6.6,False,2022,19,United States Grand Prix
+ALB,Williams,36.0,3.0,HARD,18.0,True,1,10.0,True,,103.158,False,False,29.5,36.5,49.0,990.2,7.3,False,2022,19,United States Grand Prix
+ALB,Williams,37.0,3.0,HARD,19.0,True,1,10.0,True,,103.179,False,False,29.5,36.0,49.0,990.2,5.3,False,2022,19,United States Grand Prix
+ALB,Williams,38.0,3.0,HARD,20.0,True,1,10.0,True,,103.259,False,False,29.3,35.9,49.0,990.2,5.4,False,2022,19,United States Grand Prix
+ALB,Williams,39.0,3.0,HARD,21.0,True,1,10.0,True,,102.917,False,False,29.4,35.7,50.0,990.2,5.6,False,2022,19,United States Grand Prix
+ALB,Williams,40.0,3.0,HARD,22.0,True,1,10.0,True,,103.664,False,False,29.6,36.6,49.0,990.0,7.0,False,2022,19,United States Grand Prix
+ALB,Williams,41.0,3.0,HARD,23.0,True,1,10.0,True,,103.572,False,False,30.1,37.1,47.0,990.2,5.1,False,2022,19,United States Grand Prix
+ALB,Williams,42.0,3.0,HARD,24.0,True,1,9.0,True,,103.02,False,False,30.4,37.5,46.0,990.2,4.6,False,2022,19,United States Grand Prix
+ALB,Williams,43.0,3.0,HARD,25.0,True,1,9.0,True,,103.514,False,False,30.6,37.3,45.0,989.9,6.0,False,2022,19,United States Grand Prix
+ALB,Williams,44.0,3.0,HARD,26.0,True,1,10.0,True,,104.028,False,False,30.3,37.5,45.0,990.0,8.5,False,2022,19,United States Grand Prix
+ALB,Williams,45.0,3.0,HARD,27.0,True,1,10.0,True,,103.223,False,False,30.3,37.5,46.0,990.0,8.6,False,2022,19,United States Grand Prix
+ALB,Williams,46.0,3.0,HARD,28.0,True,1,9.0,True,,102.471,False,False,30.5,37.5,46.0,990.0,5.4,False,2022,19,United States Grand Prix
+ALB,Williams,47.0,3.0,HARD,29.0,True,1,9.0,True,,103.045,False,False,30.5,37.2,46.0,990.0,6.5,False,2022,19,United States Grand Prix
+ALB,Williams,48.0,3.0,HARD,30.0,True,1,9.0,True,,102.622,False,False,30.6,37.2,47.0,990.0,4.1,False,2022,19,United States Grand Prix
+ALB,Williams,49.0,3.0,HARD,31.0,True,1,9.0,True,,102.599,False,False,30.6,37.2,46.0,990.0,4.5,False,2022,19,United States Grand Prix
+ALB,Williams,50.0,3.0,HARD,32.0,True,1,9.0,True,,103.243,False,False,30.5,36.7,46.0,989.9,4.3,False,2022,19,United States Grand Prix
+ALB,Williams,51.0,3.0,HARD,33.0,True,1,10.0,True,,104.311,False,False,30.5,37.2,46.0,990.0,4.6,False,2022,19,United States Grand Prix
+ALB,Williams,52.0,3.0,HARD,34.0,True,1,10.0,True,,103.591,False,False,30.6,37.7,46.0,990.2,5.5,False,2022,19,United States Grand Prix
+ALB,Williams,53.0,3.0,HARD,35.0,True,1,10.0,True,,104.85,False,False,30.7,38.1,46.0,990.0,5.3,False,2022,19,United States Grand Prix
+ALB,Williams,54.0,3.0,HARD,36.0,True,1,11.0,True,,104.265,False,False,30.5,38.1,46.0,990.0,5.1,False,2022,19,United States Grand Prix
+ALB,Williams,55.0,3.0,HARD,37.0,True,1,12.0,True,,103.636,False,False,30.3,37.9,45.0,990.0,4.6,False,2022,19,United States Grand Prix
+ALB,Williams,56.0,3.0,HARD,38.0,True,1,13.0,True,,104.195,False,False,30.2,37.8,45.0,989.7,5.0,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,1.0,1.0,MEDIUM,1.0,True,12,17.0,False,,112.824,False,False,28.9,34.6,52.0,991.7,2.0,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,2.0,1.0,MEDIUM,2.0,True,1,16.0,True,,105.535,False,False,28.9,34.6,51.0,991.5,4.1,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,3.0,1.0,MEDIUM,3.0,True,1,16.0,True,,104.538,False,False,28.9,34.6,50.0,991.7,4.3,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,4.0,1.0,MEDIUM,4.0,True,1,16.0,True,,104.511,False,False,29.0,34.8,50.0,991.4,4.0,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,5.0,1.0,MEDIUM,5.0,True,1,15.0,True,,104.904,False,False,29.1,34.7,50.0,991.5,6.4,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,6.0,1.0,MEDIUM,6.0,True,1,14.0,True,,104.476,False,False,28.9,34.7,50.0,991.2,6.6,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,7.0,1.0,MEDIUM,7.0,True,1,14.0,True,,104.454,False,False,28.8,34.8,50.0,991.4,6.1,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,8.0,1.0,MEDIUM,8.0,True,1,14.0,True,,105.36,False,False,28.9,35.2,50.0,991.5,5.3,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,9.0,1.0,MEDIUM,9.0,True,1,14.0,False,,105.956,True,False,29.0,35.3,50.0,991.4,7.5,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,10.0,2.0,HARD,1.0,True,1,18.0,False,,127.583,False,True,29.1,35.6,51.0,991.2,7.0,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,11.0,2.0,HARD,2.0,True,1,17.0,True,,103.895,False,False,29.1,35.9,51.0,991.4,4.5,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,12.0,2.0,HARD,3.0,True,1,17.0,True,,104.152,False,False,29.2,36.0,50.0,991.2,3.2,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,13.0,2.0,HARD,4.0,True,1,17.0,True,,104.739,False,False,29.3,36.4,48.0,991.4,5.3,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,14.0,2.0,HARD,5.0,True,1,17.0,True,,103.824,False,False,29.5,36.4,49.0,991.0,7.0,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,15.0,2.0,HARD,6.0,True,1,17.0,True,,103.741,False,False,29.5,36.2,50.0,991.0,6.8,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,16.0,2.0,HARD,7.0,True,1,17.0,True,,104.03,False,False,29.6,36.2,50.0,991.2,5.5,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,17.0,2.0,HARD,8.0,True,12,16.0,True,,104.266,False,False,29.4,35.6,49.0,991.0,5.6,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,18.0,2.0,HARD,9.0,True,24,16.0,False,,134.425,False,False,29.4,35.6,49.0,991.0,4.9,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,19.0,2.0,HARD,10.0,True,4,14.0,False,,138.587,False,False,29.5,35.5,48.0,990.7,6.8,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,20.0,2.0,HARD,11.0,True,4,14.0,False,,144.384,False,False,29.6,35.5,49.0,991.0,5.5,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,21.0,2.0,HARD,12.0,True,41,14.0,False,,142.312,False,False,29.8,36.2,48.0,990.9,4.3,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,22.0,2.0,HARD,13.0,True,124,13.0,False,,133.593,False,False,29.9,36.3,48.0,990.7,5.5,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,23.0,2.0,HARD,14.0,True,4,9.0,False,,169.446,True,False,29.9,36.3,47.0,990.7,6.4,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,24.0,3.0,HARD,1.0,True,4,17.0,False,,184.224,False,True,29.7,35.9,48.0,990.9,6.0,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,25.0,3.0,HARD,2.0,True,41,17.0,False,,139.116,False,False,29.7,36.5,48.0,990.5,5.0,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,26.0,3.0,HARD,3.0,True,1,17.0,True,,105.555,False,False,29.8,35.9,49.0,990.5,5.4,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,27.0,3.0,HARD,4.0,True,1,17.0,True,,105.155,False,False,29.7,35.8,50.0,990.5,7.5,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,28.0,3.0,HARD,5.0,True,1,17.0,True,,103.988,False,False,29.6,35.9,48.0,990.5,6.5,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,29.0,3.0,HARD,6.0,True,1,17.0,True,,104.656,False,False,29.8,35.8,49.0,990.5,5.3,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,30.0,3.0,HARD,7.0,True,1,17.0,True,,104.776,False,False,29.8,36.4,48.0,990.4,5.5,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,31.0,3.0,HARD,8.0,True,1,17.0,True,,104.449,False,False,29.8,36.3,48.0,990.2,5.0,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,32.0,3.0,HARD,9.0,True,1,17.0,True,,105.053,False,False,29.9,35.7,49.0,990.2,6.3,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,33.0,3.0,HARD,10.0,True,1,15.0,True,,103.747,False,False,29.6,35.6,48.0,990.4,6.1,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,34.0,3.0,HARD,11.0,True,1,13.0,True,,103.604,False,False,29.7,36.7,48.0,990.2,6.9,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,35.0,3.0,HARD,12.0,True,1,12.0,True,,103.179,False,False,29.4,36.8,48.0,990.2,6.6,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,36.0,3.0,HARD,13.0,True,1,11.0,True,,103.212,False,False,29.5,36.5,49.0,990.2,7.3,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,37.0,3.0,HARD,14.0,True,1,11.0,True,,102.81,False,False,29.5,36.0,49.0,990.2,5.3,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,38.0,3.0,HARD,15.0,True,1,11.0,True,,102.526,False,False,29.3,35.9,49.0,990.2,5.4,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,39.0,3.0,HARD,16.0,True,1,11.0,True,,102.394,False,False,29.4,35.7,50.0,990.2,5.6,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,40.0,3.0,HARD,17.0,True,1,11.0,True,,103.121,False,False,29.6,36.6,49.0,990.0,7.0,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,41.0,3.0,HARD,18.0,True,1,11.0,True,,102.692,False,False,30.1,37.1,47.0,990.2,5.1,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,42.0,3.0,HARD,19.0,True,1,10.0,True,,102.513,False,False,30.4,37.5,46.0,990.2,4.6,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,43.0,3.0,HARD,20.0,True,1,11.0,True,,103.564,False,False,30.6,37.3,45.0,989.9,6.0,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,44.0,3.0,HARD,21.0,True,1,11.0,True,,103.602,False,False,30.3,37.5,45.0,990.0,8.5,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,45.0,3.0,HARD,22.0,True,1,11.0,True,,103.065,False,False,30.3,37.5,46.0,990.0,8.6,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,46.0,3.0,HARD,23.0,True,1,10.0,True,,102.71,False,False,30.5,37.5,46.0,990.0,5.4,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,47.0,3.0,HARD,24.0,True,1,10.0,True,,102.84,False,False,30.5,37.2,46.0,990.0,6.5,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,48.0,3.0,HARD,25.0,True,1,10.0,True,,102.635,False,False,30.6,37.2,47.0,990.0,4.1,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,49.0,3.0,HARD,26.0,True,1,11.0,True,,103.603,False,False,30.6,37.2,46.0,990.0,4.5,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,50.0,3.0,HARD,27.0,True,1,11.0,True,,102.831,False,False,30.5,36.7,46.0,989.9,4.3,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,51.0,3.0,HARD,28.0,True,1,12.0,True,,104.328,False,False,30.5,37.2,46.0,990.0,4.6,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,52.0,3.0,HARD,29.0,True,1,12.0,True,,103.373,False,False,30.6,37.7,46.0,990.2,5.5,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,53.0,3.0,HARD,30.0,True,1,13.0,True,,105.2,False,False,30.7,38.1,46.0,990.0,5.3,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,54.0,3.0,HARD,31.0,True,1,13.0,True,,104.102,False,False,30.5,38.1,46.0,990.0,5.1,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,55.0,3.0,HARD,32.0,True,1,14.0,True,,103.812,False,False,30.3,37.9,45.0,990.0,4.6,False,2022,19,United States Grand Prix
+ZHO,Alfa Romeo,56.0,3.0,HARD,33.0,True,1,14.0,True,,103.881,False,False,30.2,37.8,45.0,989.7,5.0,False,2022,19,United States Grand Prix
+RIC,McLaren,1.0,1.0,MEDIUM,1.0,True,12,13.0,False,,111.259,False,False,28.9,34.6,52.0,991.7,2.0,False,2022,19,United States Grand Prix
+RIC,McLaren,2.0,1.0,MEDIUM,2.0,True,1,13.0,True,,105.277,False,False,28.9,34.6,51.0,991.5,4.1,False,2022,19,United States Grand Prix
+RIC,McLaren,3.0,1.0,MEDIUM,3.0,True,1,13.0,True,,104.519,False,False,28.9,34.6,50.0,991.7,4.3,False,2022,19,United States Grand Prix
+RIC,McLaren,4.0,1.0,MEDIUM,4.0,True,1,13.0,True,,104.733,False,False,29.0,34.8,50.0,991.4,4.0,False,2022,19,United States Grand Prix
+RIC,McLaren,5.0,1.0,MEDIUM,5.0,True,1,14.0,True,,106.028,False,False,29.1,34.7,50.0,991.5,6.4,False,2022,19,United States Grand Prix
+RIC,McLaren,6.0,1.0,MEDIUM,6.0,True,1,15.0,True,,105.68,False,False,28.9,34.7,50.0,991.2,6.6,False,2022,19,United States Grand Prix
+RIC,McLaren,7.0,1.0,MEDIUM,7.0,True,1,15.0,True,,104.578,False,False,28.8,34.8,50.0,991.4,6.1,False,2022,19,United States Grand Prix
+RIC,McLaren,8.0,1.0,MEDIUM,8.0,True,1,15.0,True,,105.358,False,False,28.9,35.2,50.0,991.5,5.3,False,2022,19,United States Grand Prix
+RIC,McLaren,9.0,1.0,MEDIUM,9.0,True,1,15.0,True,,105.229,False,False,29.0,35.3,50.0,991.4,7.5,False,2022,19,United States Grand Prix
+RIC,McLaren,10.0,1.0,MEDIUM,10.0,True,1,13.0,False,,105.425,True,False,29.1,35.6,51.0,991.2,7.0,False,2022,19,United States Grand Prix
+RIC,McLaren,11.0,2.0,HARD,1.0,True,1,18.0,False,,127.379,False,True,29.2,35.8,51.0,991.4,6.0,False,2022,19,United States Grand Prix
+RIC,McLaren,12.0,2.0,HARD,2.0,True,1,18.0,True,,104.53,False,False,29.2,36.0,50.0,991.2,3.2,False,2022,19,United States Grand Prix
+RIC,McLaren,13.0,2.0,HARD,3.0,True,1,18.0,True,,104.771,False,False,29.3,36.4,48.0,991.4,5.3,False,2022,19,United States Grand Prix
+RIC,McLaren,14.0,2.0,HARD,4.0,True,1,18.0,True,,104.236,False,False,29.5,36.4,49.0,991.0,7.0,False,2022,19,United States Grand Prix
+RIC,McLaren,15.0,2.0,HARD,5.0,True,1,18.0,True,,104.248,False,False,29.5,36.2,50.0,991.0,6.8,False,2022,19,United States Grand Prix
+RIC,McLaren,16.0,2.0,HARD,6.0,True,1,18.0,True,,104.146,False,False,29.6,36.2,50.0,991.2,5.5,False,2022,19,United States Grand Prix
+RIC,McLaren,17.0,2.0,HARD,7.0,True,12,17.0,True,,104.802,False,False,29.4,35.6,49.0,991.0,5.6,False,2022,19,United States Grand Prix
+RIC,McLaren,18.0,2.0,HARD,8.0,True,24,17.0,False,,134.924,False,False,29.4,35.6,49.0,991.0,4.9,False,2022,19,United States Grand Prix
+RIC,McLaren,19.0,2.0,HARD,9.0,True,4,16.0,False,,141.438,False,False,29.5,35.5,48.0,990.7,6.8,False,2022,19,United States Grand Prix
+RIC,McLaren,20.0,2.0,HARD,10.0,True,4,16.0,False,,141.854,False,False,29.6,35.5,49.0,991.0,5.5,False,2022,19,United States Grand Prix
+RIC,McLaren,21.0,2.0,HARD,11.0,True,41,16.0,False,,138.867,False,False,29.8,36.2,48.0,990.9,4.3,False,2022,19,United States Grand Prix
+RIC,McLaren,22.0,2.0,HARD,12.0,True,124,15.0,False,,136.933,False,False,29.9,36.3,48.0,990.7,5.5,False,2022,19,United States Grand Prix
+RIC,McLaren,23.0,2.0,HARD,13.0,True,4,14.0,False,,171.739,False,False,29.9,36.3,47.0,990.7,6.4,False,2022,19,United States Grand Prix
+RIC,McLaren,24.0,2.0,HARD,14.0,True,4,13.0,False,,170.71,False,False,29.7,35.9,48.0,990.9,6.0,False,2022,19,United States Grand Prix
+RIC,McLaren,25.0,2.0,HARD,15.0,True,41,13.0,False,,144.438,False,False,29.7,36.5,48.0,990.5,5.0,False,2022,19,United States Grand Prix
+RIC,McLaren,26.0,2.0,HARD,16.0,True,1,13.0,True,,105.269,False,False,29.8,35.9,49.0,990.5,5.4,False,2022,19,United States Grand Prix
+RIC,McLaren,27.0,2.0,HARD,17.0,True,1,13.0,True,,104.378,False,False,29.7,35.8,50.0,990.5,7.5,False,2022,19,United States Grand Prix
+RIC,McLaren,28.0,2.0,HARD,18.0,True,1,13.0,True,,104.04,False,False,29.6,35.9,48.0,990.5,6.5,False,2022,19,United States Grand Prix
+RIC,McLaren,29.0,2.0,HARD,19.0,True,1,13.0,True,,103.93,False,False,29.8,35.8,49.0,990.5,5.3,False,2022,19,United States Grand Prix
+RIC,McLaren,30.0,2.0,HARD,20.0,True,1,14.0,True,,104.927,False,False,29.8,36.4,48.0,990.4,5.5,False,2022,19,United States Grand Prix
+RIC,McLaren,31.0,2.0,HARD,21.0,True,1,15.0,True,,104.75,False,False,29.8,36.3,48.0,990.2,5.0,False,2022,19,United States Grand Prix
+RIC,McLaren,32.0,2.0,HARD,22.0,True,1,15.0,True,,104.534,False,False,29.9,35.7,49.0,990.2,6.3,False,2022,19,United States Grand Prix
+RIC,McLaren,33.0,2.0,HARD,23.0,True,1,14.0,True,,104.857,False,False,29.6,35.6,48.0,990.4,6.1,False,2022,19,United States Grand Prix
+RIC,McLaren,34.0,2.0,HARD,24.0,True,1,12.0,True,,104.243,False,False,29.7,36.7,48.0,990.2,6.9,False,2022,19,United States Grand Prix
+RIC,McLaren,35.0,2.0,HARD,25.0,True,1,11.0,False,,103.706,True,False,29.4,36.8,48.0,990.2,6.6,False,2022,19,United States Grand Prix
+RIC,McLaren,36.0,3.0,HARD,1.0,True,1,17.0,False,,124.294,False,True,29.5,36.5,49.0,990.2,7.3,False,2022,19,United States Grand Prix
+RIC,McLaren,37.0,3.0,HARD,2.0,True,1,17.0,True,,102.884,False,False,29.5,36.0,49.0,990.2,5.3,False,2022,19,United States Grand Prix
+RIC,McLaren,38.0,3.0,HARD,3.0,True,1,17.0,True,,102.89,False,False,29.3,35.8,49.0,990.2,5.8,False,2022,19,United States Grand Prix
+RIC,McLaren,39.0,3.0,HARD,4.0,True,1,17.0,True,,102.777,False,False,29.4,35.7,50.0,990.2,5.6,False,2022,19,United States Grand Prix
+RIC,McLaren,40.0,3.0,HARD,5.0,True,1,17.0,True,,102.92,False,False,29.6,36.6,49.0,990.0,7.0,False,2022,19,United States Grand Prix
+RIC,McLaren,41.0,3.0,HARD,6.0,True,1,17.0,True,,103.136,False,False,30.1,37.1,47.0,990.2,5.1,False,2022,19,United States Grand Prix
+RIC,McLaren,42.0,3.0,HARD,7.0,True,1,17.0,True,,103.212,False,False,30.4,37.5,46.0,990.2,2.2,False,2022,19,United States Grand Prix
+RIC,McLaren,43.0,3.0,HARD,8.0,True,1,17.0,True,,102.793,False,False,30.6,37.3,45.0,989.9,6.0,False,2022,19,United States Grand Prix
+RIC,McLaren,44.0,3.0,HARD,9.0,True,1,17.0,True,,102.648,False,False,30.3,37.5,45.0,990.0,8.5,False,2022,19,United States Grand Prix
+RIC,McLaren,45.0,3.0,HARD,10.0,True,1,17.0,True,,102.972,False,False,30.4,37.5,46.0,990.0,6.6,False,2022,19,United States Grand Prix
+RIC,McLaren,46.0,3.0,HARD,11.0,True,1,17.0,True,,103.591,False,False,30.5,37.5,46.0,990.0,5.4,False,2022,19,United States Grand Prix
+RIC,McLaren,47.0,3.0,HARD,12.0,True,1,17.0,True,,102.799,False,False,30.5,37.2,46.0,990.0,6.5,False,2022,19,United States Grand Prix
+RIC,McLaren,48.0,3.0,HARD,13.0,True,1,17.0,True,,102.965,False,False,30.6,37.2,47.0,990.0,4.1,False,2022,19,United States Grand Prix
+RIC,McLaren,49.0,3.0,HARD,14.0,True,1,17.0,True,,103.176,False,False,30.5,36.8,46.0,990.0,3.7,False,2022,19,United States Grand Prix
+RIC,McLaren,50.0,3.0,HARD,15.0,True,1,17.0,True,,103.421,False,False,30.5,36.7,46.0,989.9,4.3,False,2022,19,United States Grand Prix
+RIC,McLaren,51.0,3.0,HARD,16.0,True,1,16.0,True,,104.525,False,False,30.5,37.2,46.0,990.0,4.6,False,2022,19,United States Grand Prix
+RIC,McLaren,52.0,3.0,HARD,17.0,True,1,16.0,True,,102.586,False,False,30.6,38.1,46.0,990.0,4.8,False,2022,19,United States Grand Prix
+RIC,McLaren,53.0,3.0,HARD,18.0,True,1,16.0,True,,102.915,False,False,30.6,38.1,46.0,990.0,5.3,False,2022,19,United States Grand Prix
+RIC,McLaren,54.0,3.0,HARD,19.0,True,1,16.0,True,,102.819,False,False,30.5,38.1,46.0,990.0,5.1,False,2022,19,United States Grand Prix
+RIC,McLaren,55.0,3.0,HARD,20.0,True,1,16.0,True,,102.42,False,False,30.3,37.9,45.0,990.0,4.6,False,2022,19,United States Grand Prix
+RIC,McLaren,56.0,3.0,HARD,21.0,True,1,16.0,True,,102.696,False,False,30.1,37.7,46.0,990.0,7.8,False,2022,19,United States Grand Prix
+OCO,Alpine,1.0,1.0,HARD,1.0,True,12,20.0,False,,115.666,False,True,28.9,34.6,52.0,991.7,2.0,False,2022,19,United States Grand Prix
+OCO,Alpine,2.0,1.0,HARD,2.0,True,1,19.0,True,,105.362,False,False,28.9,34.6,51.0,991.5,4.1,False,2022,19,United States Grand Prix
+OCO,Alpine,3.0,1.0,HARD,3.0,True,1,18.0,True,,104.58,False,False,28.9,34.6,50.0,991.7,4.3,False,2022,19,United States Grand Prix
+OCO,Alpine,4.0,1.0,HARD,4.0,True,1,18.0,True,,104.125,False,False,29.0,34.8,50.0,991.4,4.0,False,2022,19,United States Grand Prix
+OCO,Alpine,5.0,1.0,HARD,5.0,True,1,17.0,True,,104.723,False,False,29.1,34.7,50.0,991.5,6.4,False,2022,19,United States Grand Prix
+OCO,Alpine,6.0,1.0,HARD,6.0,True,1,17.0,True,,104.828,False,False,28.9,34.7,50.0,991.2,6.6,False,2022,19,United States Grand Prix
+OCO,Alpine,7.0,1.0,HARD,7.0,True,1,17.0,True,,104.505,False,False,28.8,34.8,50.0,991.4,6.1,False,2022,19,United States Grand Prix
+OCO,Alpine,8.0,1.0,HARD,8.0,True,1,17.0,True,,105.033,False,False,28.9,35.2,50.0,991.5,5.3,False,2022,19,United States Grand Prix
+OCO,Alpine,9.0,1.0,HARD,9.0,True,1,17.0,True,,105.225,False,False,29.0,35.3,50.0,991.4,7.5,False,2022,19,United States Grand Prix
+OCO,Alpine,10.0,1.0,HARD,10.0,True,1,14.0,True,,104.739,False,False,29.1,35.6,51.0,991.2,7.0,False,2022,19,United States Grand Prix
+OCO,Alpine,11.0,1.0,HARD,11.0,True,1,11.0,True,,103.915,False,False,29.2,35.8,51.0,991.4,6.0,False,2022,19,United States Grand Prix
+OCO,Alpine,12.0,1.0,HARD,12.0,True,1,10.0,True,,104.593,False,False,29.2,36.0,50.0,991.2,3.2,False,2022,19,United States Grand Prix
+OCO,Alpine,13.0,1.0,HARD,13.0,True,1,11.0,True,,106.178,False,False,29.3,36.4,48.0,991.4,5.3,False,2022,19,United States Grand Prix
+OCO,Alpine,14.0,1.0,HARD,14.0,True,1,11.0,True,,104.605,False,False,29.5,36.4,49.0,991.0,7.0,False,2022,19,United States Grand Prix
+OCO,Alpine,15.0,1.0,HARD,15.0,True,1,10.0,True,,104.168,False,False,29.4,36.4,49.0,991.0,7.0,False,2022,19,United States Grand Prix
+OCO,Alpine,16.0,1.0,HARD,16.0,True,1,9.0,True,,104.661,False,False,29.6,36.2,50.0,991.2,5.5,False,2022,19,United States Grand Prix
+OCO,Alpine,17.0,1.0,HARD,17.0,True,1,9.0,True,,104.509,False,False,29.4,35.6,49.0,991.0,5.6,False,2022,19,United States Grand Prix
+OCO,Alpine,18.0,1.0,HARD,18.0,True,124,9.0,False,,126.655,True,False,29.4,35.6,49.0,991.0,4.9,False,2022,19,United States Grand Prix
+OCO,Alpine,19.0,2.0,HARD,1.0,True,4,12.0,False,,155.636,False,True,29.5,35.5,48.0,990.7,6.8,False,2022,19,United States Grand Prix
+OCO,Alpine,20.0,2.0,HARD,2.0,True,4,12.0,False,,149.756,False,False,29.6,35.5,49.0,991.0,5.5,False,2022,19,United States Grand Prix
+OCO,Alpine,21.0,2.0,HARD,3.0,True,41,12.0,False,,143.952,False,False,29.8,36.2,48.0,990.9,4.3,False,2022,19,United States Grand Prix
+OCO,Alpine,22.0,2.0,HARD,4.0,True,124,11.0,False,,132.386,False,False,29.9,36.3,48.0,990.7,5.5,False,2022,19,United States Grand Prix
+OCO,Alpine,23.0,2.0,HARD,5.0,True,4,12.0,False,,173.754,False,False,29.9,36.3,47.0,990.7,6.4,False,2022,19,United States Grand Prix
+OCO,Alpine,24.0,2.0,HARD,6.0,True,4,11.0,False,,169.933,False,False,29.7,35.9,48.0,990.9,6.0,False,2022,19,United States Grand Prix
+OCO,Alpine,25.0,2.0,HARD,7.0,True,41,11.0,False,,148.781,False,False,29.7,36.5,48.0,990.5,5.0,False,2022,19,United States Grand Prix
+OCO,Alpine,26.0,2.0,HARD,8.0,True,1,12.0,True,,105.226,False,False,29.8,35.9,49.0,990.5,5.4,False,2022,19,United States Grand Prix
+OCO,Alpine,27.0,2.0,HARD,9.0,True,1,12.0,True,,104.238,False,False,29.7,35.8,50.0,990.5,7.5,False,2022,19,United States Grand Prix
+OCO,Alpine,28.0,2.0,HARD,10.0,True,1,12.0,True,,104.15,False,False,29.6,35.9,48.0,990.5,6.5,False,2022,19,United States Grand Prix
+OCO,Alpine,29.0,2.0,HARD,11.0,True,1,12.0,True,,103.733,False,False,29.8,35.8,49.0,990.5,5.3,False,2022,19,United States Grand Prix
+OCO,Alpine,30.0,2.0,HARD,12.0,True,1,12.0,True,,103.749,False,False,29.8,36.4,48.0,990.4,5.5,False,2022,19,United States Grand Prix
+OCO,Alpine,31.0,2.0,HARD,13.0,True,1,12.0,True,,104.045,False,False,29.8,36.3,48.0,990.2,5.0,False,2022,19,United States Grand Prix
+OCO,Alpine,32.0,2.0,HARD,14.0,True,1,12.0,True,,103.698,False,False,29.9,35.7,49.0,990.2,6.3,False,2022,19,United States Grand Prix
+OCO,Alpine,33.0,2.0,HARD,15.0,True,1,11.0,True,,103.878,False,False,29.6,35.6,48.0,990.4,6.1,False,2022,19,United States Grand Prix
+OCO,Alpine,34.0,2.0,HARD,16.0,True,1,9.0,True,,103.094,False,False,29.6,36.2,47.0,990.2,5.8,False,2022,19,United States Grand Prix
+OCO,Alpine,35.0,2.0,HARD,17.0,True,1,8.0,True,,103.232,False,False,29.4,36.8,48.0,990.2,6.6,False,2022,19,United States Grand Prix
+OCO,Alpine,36.0,2.0,HARD,18.0,True,1,8.0,True,,103.188,False,False,29.5,36.5,49.0,990.2,7.3,False,2022,19,United States Grand Prix
+OCO,Alpine,37.0,2.0,HARD,19.0,True,1,8.0,True,,103.143,False,False,29.5,36.0,49.0,990.2,5.3,False,2022,19,United States Grand Prix
+OCO,Alpine,38.0,2.0,HARD,20.0,True,1,8.0,True,,103.059,False,False,29.3,35.9,49.0,990.2,5.4,False,2022,19,United States Grand Prix
+OCO,Alpine,39.0,2.0,HARD,21.0,True,1,8.0,True,,103.152,False,False,29.4,35.7,50.0,990.2,5.6,False,2022,19,United States Grand Prix
+OCO,Alpine,40.0,2.0,HARD,22.0,True,1,9.0,True,,104.865,False,False,29.6,36.6,49.0,990.0,7.0,False,2022,19,United States Grand Prix
+OCO,Alpine,41.0,2.0,HARD,23.0,True,1,9.0,True,,103.379,False,False,29.8,36.9,48.0,990.0,5.6,False,2022,19,United States Grand Prix
+OCO,Alpine,42.0,2.0,HARD,24.0,True,1,8.0,True,,103.206,False,False,30.4,37.5,46.0,990.2,4.6,False,2022,19,United States Grand Prix
+OCO,Alpine,43.0,2.0,HARD,25.0,True,1,8.0,True,,103.306,False,False,30.6,37.3,45.0,989.9,6.0,False,2022,19,United States Grand Prix
+OCO,Alpine,44.0,2.0,HARD,26.0,True,1,8.0,True,,103.365,False,False,30.3,37.5,45.0,990.0,8.5,False,2022,19,United States Grand Prix
+OCO,Alpine,45.0,2.0,HARD,27.0,True,1,9.0,False,,104.56,True,False,30.3,37.5,46.0,990.0,8.6,False,2022,19,United States Grand Prix
+OCO,Alpine,46.0,3.0,MEDIUM,1.0,True,1,16.0,False,,122.01,False,True,30.5,37.5,46.0,990.0,5.4,False,2022,19,United States Grand Prix
+OCO,Alpine,47.0,3.0,MEDIUM,2.0,True,1,15.0,True,,101.434,False,False,30.5,37.2,46.0,990.0,6.5,False,2022,19,United States Grand Prix
+OCO,Alpine,48.0,3.0,MEDIUM,3.0,True,1,15.0,True,,101.31,False,False,30.6,37.2,47.0,990.0,4.1,False,2022,19,United States Grand Prix
+OCO,Alpine,49.0,3.0,MEDIUM,4.0,True,1,15.0,True,,101.243,False,False,30.5,36.8,46.0,990.0,3.7,False,2022,19,United States Grand Prix
+OCO,Alpine,50.0,3.0,MEDIUM,5.0,True,1,15.0,True,,101.366,False,False,30.5,36.7,46.0,989.9,4.3,False,2022,19,United States Grand Prix
+OCO,Alpine,51.0,3.0,MEDIUM,6.0,True,1,15.0,True,,101.395,False,False,30.5,37.2,46.0,990.0,4.6,False,2022,19,United States Grand Prix
+OCO,Alpine,52.0,3.0,MEDIUM,7.0,True,1,14.0,True,,101.575,False,False,30.6,38.1,46.0,990.0,4.8,False,2022,19,United States Grand Prix
+OCO,Alpine,53.0,3.0,MEDIUM,8.0,True,1,14.0,True,,101.555,False,False,30.7,38.1,46.0,990.0,5.3,False,2022,19,United States Grand Prix
+OCO,Alpine,54.0,3.0,MEDIUM,9.0,True,1,14.0,True,,102.359,False,False,30.5,38.1,46.0,990.0,5.1,False,2022,19,United States Grand Prix
+OCO,Alpine,55.0,3.0,MEDIUM,10.0,True,1,13.0,True,,102.129,False,False,30.3,37.9,45.0,990.0,4.6,False,2022,19,United States Grand Prix
+OCO,Alpine,56.0,3.0,MEDIUM,11.0,True,1,12.0,True,,101.652,False,False,30.2,37.8,45.0,989.7,5.0,False,2022,19,United States Grand Prix
+NOR,McLaren,1.0,1.0,MEDIUM,1.0,True,12,6.0,False,,107.107,False,False,28.9,34.6,52.0,991.7,2.0,False,2022,19,United States Grand Prix
+NOR,McLaren,2.0,1.0,MEDIUM,2.0,True,1,7.0,True,,104.959,False,False,28.9,34.6,52.0,991.5,3.9,False,2022,19,United States Grand Prix
+NOR,McLaren,3.0,1.0,MEDIUM,3.0,True,1,7.0,True,,103.762,False,False,28.9,34.6,50.0,991.7,4.3,False,2022,19,United States Grand Prix
+NOR,McLaren,4.0,1.0,MEDIUM,4.0,True,1,8.0,True,,104.808,False,False,29.0,34.8,50.0,991.4,4.0,False,2022,19,United States Grand Prix
+NOR,McLaren,5.0,1.0,MEDIUM,5.0,True,1,8.0,True,,105.329,False,False,29.1,34.7,50.0,991.5,6.4,False,2022,19,United States Grand Prix
+NOR,McLaren,6.0,1.0,MEDIUM,6.0,True,1,8.0,True,,104.235,False,False,29.0,34.6,50.0,991.5,7.0,False,2022,19,United States Grand Prix
+NOR,McLaren,7.0,1.0,MEDIUM,7.0,True,1,9.0,True,,104.974,False,False,28.8,34.8,50.0,991.4,6.1,False,2022,19,United States Grand Prix
+NOR,McLaren,8.0,1.0,MEDIUM,8.0,True,1,9.0,True,,104.528,False,False,28.9,35.2,50.0,991.5,5.3,False,2022,19,United States Grand Prix
+NOR,McLaren,9.0,1.0,MEDIUM,9.0,True,1,9.0,True,,105.051,False,False,29.0,35.3,50.0,991.4,7.5,False,2022,19,United States Grand Prix
+NOR,McLaren,10.0,1.0,MEDIUM,10.0,True,1,9.0,True,,104.31,False,False,29.1,35.4,50.0,991.2,6.8,False,2022,19,United States Grand Prix
+NOR,McLaren,11.0,1.0,MEDIUM,11.0,True,1,9.0,True,,104.614,False,False,29.2,35.8,51.0,991.4,6.0,False,2022,19,United States Grand Prix
+NOR,McLaren,12.0,1.0,MEDIUM,12.0,True,1,8.0,True,,103.983,False,False,29.2,36.0,50.0,991.2,3.2,False,2022,19,United States Grand Prix
+NOR,McLaren,13.0,1.0,MEDIUM,13.0,True,1,8.0,True,,104.788,False,False,29.3,36.4,48.0,991.4,5.3,False,2022,19,United States Grand Prix
+NOR,McLaren,14.0,1.0,MEDIUM,14.0,True,1,7.0,False,,103.971,True,False,29.5,36.4,49.0,991.0,4.4,False,2022,19,United States Grand Prix
+NOR,McLaren,15.0,2.0,HARD,1.0,True,1,14.0,False,,123.849,False,True,29.4,36.4,49.0,991.0,7.0,False,2022,19,United States Grand Prix
+NOR,McLaren,16.0,2.0,HARD,2.0,True,1,14.0,True,,103.834,False,False,29.6,36.2,50.0,991.2,5.5,False,2022,19,United States Grand Prix
+NOR,McLaren,17.0,2.0,HARD,3.0,True,12,13.0,True,,103.856,False,False,29.4,35.6,49.0,991.0,5.6,False,2022,19,United States Grand Prix
+NOR,McLaren,18.0,2.0,HARD,4.0,True,24,13.0,False,,129.373,False,False,29.4,35.6,49.0,991.0,4.9,False,2022,19,United States Grand Prix
+NOR,McLaren,19.0,2.0,HARD,5.0,True,4,10.0,False,,141.589,False,False,29.5,35.5,48.0,990.7,6.8,False,2022,19,United States Grand Prix
+NOR,McLaren,20.0,2.0,HARD,6.0,True,4,10.0,False,,151.162,False,False,29.6,35.5,49.0,991.0,5.5,False,2022,19,United States Grand Prix
+NOR,McLaren,21.0,2.0,HARD,7.0,True,41,10.0,False,,146.451,False,False,29.8,36.2,48.0,990.9,4.3,False,2022,19,United States Grand Prix
+NOR,McLaren,22.0,2.0,HARD,8.0,True,124,9.0,False,,131.144,False,False,29.9,36.3,48.0,990.7,5.5,False,2022,19,United States Grand Prix
+NOR,McLaren,23.0,2.0,HARD,9.0,True,4,10.0,False,,174.352,False,False,29.9,36.3,47.0,990.7,6.4,False,2022,19,United States Grand Prix
+NOR,McLaren,24.0,2.0,HARD,10.0,True,4,9.0,False,,169.754,False,False,29.7,35.9,48.0,990.9,6.0,False,2022,19,United States Grand Prix
+NOR,McLaren,25.0,2.0,HARD,11.0,True,41,9.0,False,,149.536,False,False,29.7,36.5,48.0,990.5,5.0,False,2022,19,United States Grand Prix
+NOR,McLaren,26.0,2.0,HARD,12.0,True,1,9.0,True,,103.684,False,False,29.8,35.9,49.0,990.5,5.4,False,2022,19,United States Grand Prix
+NOR,McLaren,27.0,2.0,HARD,13.0,True,1,9.0,True,,103.462,False,False,29.7,35.8,50.0,990.5,7.5,False,2022,19,United States Grand Prix
+NOR,McLaren,28.0,2.0,HARD,14.0,True,1,9.0,True,,103.87,False,False,29.6,35.9,48.0,990.5,6.5,False,2022,19,United States Grand Prix
+NOR,McLaren,29.0,2.0,HARD,15.0,True,1,9.0,True,,103.388,False,False,29.8,35.8,49.0,990.5,5.3,False,2022,19,United States Grand Prix
+NOR,McLaren,30.0,2.0,HARD,16.0,True,1,9.0,True,,103.149,False,False,29.8,36.3,48.0,990.4,6.1,False,2022,19,United States Grand Prix
+NOR,McLaren,31.0,2.0,HARD,17.0,True,1,9.0,True,,103.268,False,False,29.8,36.3,48.0,990.2,5.0,False,2022,19,United States Grand Prix
+NOR,McLaren,32.0,2.0,HARD,18.0,True,1,9.0,True,,103.076,False,False,29.9,35.7,49.0,990.2,6.3,False,2022,19,United States Grand Prix
+NOR,McLaren,33.0,2.0,HARD,19.0,True,1,8.0,True,,102.83,False,False,29.6,35.6,48.0,990.4,6.1,False,2022,19,United States Grand Prix
+NOR,McLaren,34.0,2.0,HARD,20.0,True,1,7.0,False,,102.61,True,False,29.6,36.2,47.0,990.2,5.8,False,2022,19,United States Grand Prix
+NOR,McLaren,35.0,3.0,HARD,1.0,True,1,15.0,False,,122.069,False,True,29.4,36.8,48.0,990.2,6.6,False,2022,19,United States Grand Prix
+NOR,McLaren,36.0,3.0,HARD,2.0,True,1,14.0,True,,103.173,False,False,29.5,36.5,49.0,990.2,7.3,False,2022,19,United States Grand Prix
+NOR,McLaren,37.0,3.0,HARD,3.0,True,1,13.0,True,,102.422,False,False,29.5,36.0,49.0,990.2,5.3,False,2022,19,United States Grand Prix
+NOR,McLaren,38.0,3.0,HARD,4.0,True,1,13.0,True,,102.155,False,False,29.3,35.9,49.0,990.2,5.4,False,2022,19,United States Grand Prix
+NOR,McLaren,39.0,3.0,HARD,5.0,True,1,13.0,True,,101.868,False,False,29.4,35.7,50.0,990.2,5.6,False,2022,19,United States Grand Prix
+NOR,McLaren,40.0,3.0,HARD,6.0,True,1,13.0,True,,101.965,False,False,29.6,36.6,49.0,990.0,7.0,False,2022,19,United States Grand Prix
+NOR,McLaren,41.0,3.0,HARD,7.0,True,1,13.0,True,,102.573,False,False,30.1,37.1,47.0,990.2,5.1,False,2022,19,United States Grand Prix
+NOR,McLaren,42.0,3.0,HARD,8.0,True,1,11.0,True,,101.991,False,False,30.4,37.5,46.0,990.2,4.6,False,2022,19,United States Grand Prix
+NOR,McLaren,43.0,3.0,HARD,9.0,True,1,10.0,True,,102.152,False,False,30.6,37.3,45.0,989.9,6.0,False,2022,19,United States Grand Prix
+NOR,McLaren,44.0,3.0,HARD,10.0,True,1,9.0,True,,101.849,False,False,30.3,37.5,45.0,990.0,8.5,False,2022,19,United States Grand Prix
+NOR,McLaren,45.0,3.0,HARD,11.0,True,1,8.0,True,,102.184,False,False,30.3,37.5,46.0,990.0,8.6,False,2022,19,United States Grand Prix
+NOR,McLaren,46.0,3.0,HARD,12.0,True,1,8.0,True,,101.827,False,False,30.5,37.5,46.0,990.0,5.4,False,2022,19,United States Grand Prix
+NOR,McLaren,47.0,3.0,HARD,13.0,True,1,8.0,True,,101.497,False,False,30.5,37.2,46.0,990.0,6.5,False,2022,19,United States Grand Prix
+NOR,McLaren,48.0,3.0,HARD,14.0,True,1,8.0,True,,101.598,False,False,30.5,36.9,47.0,990.0,4.6,False,2022,19,United States Grand Prix
+NOR,McLaren,49.0,3.0,HARD,15.0,True,1,7.0,True,,101.322,False,False,30.6,37.2,46.0,990.0,4.5,False,2022,19,United States Grand Prix
+NOR,McLaren,50.0,3.0,HARD,16.0,True,1,7.0,True,,101.776,False,False,30.5,36.7,46.0,989.9,4.3,False,2022,19,United States Grand Prix
+NOR,McLaren,51.0,3.0,HARD,17.0,True,1,7.0,True,,101.908,False,False,30.5,37.2,46.0,990.0,4.6,False,2022,19,United States Grand Prix
+NOR,McLaren,52.0,3.0,HARD,18.0,True,1,7.0,True,,101.603,False,False,30.6,37.7,46.0,990.2,5.5,False,2022,19,United States Grand Prix
+NOR,McLaren,53.0,3.0,HARD,19.0,True,1,7.0,True,,102.026,False,False,30.7,38.1,46.0,990.0,5.3,False,2022,19,United States Grand Prix
+NOR,McLaren,54.0,3.0,HARD,20.0,True,1,7.0,True,,102.596,False,False,30.5,38.1,46.0,990.0,5.1,False,2022,19,United States Grand Prix
+NOR,McLaren,55.0,3.0,HARD,21.0,True,1,6.0,True,,102.378,False,False,30.5,37.9,45.0,989.9,4.4,False,2022,19,United States Grand Prix
+NOR,McLaren,56.0,3.0,HARD,22.0,True,1,6.0,True,,101.884,False,False,30.2,37.8,45.0,989.7,5.0,False,2022,19,United States Grand Prix
+HAM,Mercedes,1.0,1.0,MEDIUM,1.0,True,12,2.0,False,,102.63,False,False,28.9,34.6,52.0,991.7,2.0,False,2022,19,United States Grand Prix
+HAM,Mercedes,2.0,1.0,MEDIUM,2.0,True,1,2.0,True,,102.325,False,False,28.9,34.6,52.0,991.5,3.9,False,2022,19,United States Grand Prix
+HAM,Mercedes,3.0,1.0,MEDIUM,3.0,True,1,2.0,True,,102.175,False,False,28.9,34.6,50.0,991.7,4.3,False,2022,19,United States Grand Prix
+HAM,Mercedes,4.0,1.0,MEDIUM,4.0,True,1,2.0,True,,102.798,False,False,29.0,34.8,50.0,991.4,4.0,False,2022,19,United States Grand Prix
+HAM,Mercedes,5.0,1.0,MEDIUM,5.0,True,1,2.0,True,,103.196,False,False,29.1,34.7,50.0,991.5,6.4,False,2022,19,United States Grand Prix
+HAM,Mercedes,6.0,1.0,MEDIUM,6.0,True,1,2.0,True,,102.576,False,False,29.0,34.6,50.0,991.5,7.0,False,2022,19,United States Grand Prix
+HAM,Mercedes,7.0,1.0,MEDIUM,7.0,True,1,2.0,True,,102.702,False,False,28.8,34.8,50.0,991.4,6.1,False,2022,19,United States Grand Prix
+HAM,Mercedes,8.0,1.0,MEDIUM,8.0,True,1,2.0,True,,103.212,False,False,28.9,35.2,50.0,991.5,5.3,False,2022,19,United States Grand Prix
+HAM,Mercedes,9.0,1.0,MEDIUM,9.0,True,1,2.0,True,,102.672,False,False,28.9,35.3,50.0,991.2,5.3,False,2022,19,United States Grand Prix
+HAM,Mercedes,10.0,1.0,MEDIUM,10.0,True,1,2.0,True,,102.719,False,False,29.1,35.4,50.0,991.2,6.8,False,2022,19,United States Grand Prix
+HAM,Mercedes,11.0,1.0,MEDIUM,11.0,True,1,2.0,True,,103.208,False,False,29.2,35.8,51.0,991.4,6.0,False,2022,19,United States Grand Prix
+HAM,Mercedes,12.0,1.0,MEDIUM,12.0,True,1,2.0,False,,103.817,True,False,29.2,36.0,50.0,991.2,3.2,False,2022,19,United States Grand Prix
+HAM,Mercedes,13.0,2.0,HARD,1.0,True,1,7.0,False,,122.611,False,True,29.3,36.0,48.0,991.4,4.9,False,2022,19,United States Grand Prix
+HAM,Mercedes,14.0,2.0,HARD,2.0,True,1,6.0,True,,102.69,False,False,29.5,36.4,49.0,991.0,4.4,False,2022,19,United States Grand Prix
+HAM,Mercedes,15.0,2.0,HARD,3.0,True,1,5.0,True,,102.891,False,False,29.4,36.4,49.0,991.0,7.0,False,2022,19,United States Grand Prix
+HAM,Mercedes,16.0,2.0,HARD,4.0,True,1,3.0,True,,102.061,False,False,29.6,36.2,50.0,991.2,5.5,False,2022,19,United States Grand Prix
+HAM,Mercedes,17.0,2.0,HARD,5.0,True,1,3.0,True,,102.511,False,False,29.5,36.0,50.0,991.0,4.4,False,2022,19,United States Grand Prix
+HAM,Mercedes,18.0,2.0,HARD,6.0,True,124,3.0,False,,118.436,False,False,29.5,35.4,49.0,991.0,4.5,False,2022,19,United States Grand Prix
+HAM,Mercedes,19.0,2.0,HARD,7.0,True,4,2.0,False,,160.143,False,False,29.4,35.7,48.0,991.0,7.1,False,2022,19,United States Grand Prix
+HAM,Mercedes,20.0,2.0,HARD,8.0,True,4,2.0,False,,156.411,False,False,29.6,35.5,49.0,991.0,5.5,False,2022,19,United States Grand Prix
+HAM,Mercedes,21.0,2.0,HARD,9.0,True,41,2.0,False,,161.098,False,False,29.7,36.1,49.0,990.7,5.5,False,2022,19,United States Grand Prix
+HAM,Mercedes,22.0,2.0,HARD,10.0,True,124,2.0,False,,122.702,False,False,29.9,36.3,48.0,990.7,5.5,False,2022,19,United States Grand Prix
+HAM,Mercedes,23.0,2.0,HARD,11.0,True,4,2.0,False,,171.553,False,False,29.9,36.3,47.0,990.7,6.4,False,2022,19,United States Grand Prix
+HAM,Mercedes,24.0,2.0,HARD,12.0,True,4,2.0,False,,172.764,False,False,29.7,35.9,48.0,990.9,6.0,False,2022,19,United States Grand Prix
+HAM,Mercedes,25.0,2.0,HARD,13.0,True,41,2.0,False,,156.888,False,False,29.7,36.5,48.0,990.5,5.0,False,2022,19,United States Grand Prix
+HAM,Mercedes,26.0,2.0,HARD,14.0,True,1,2.0,True,,101.933,False,False,29.8,36.2,49.0,990.7,6.3,False,2022,19,United States Grand Prix
+HAM,Mercedes,27.0,2.0,HARD,15.0,True,1,2.0,True,,101.842,False,False,29.7,35.8,50.0,990.5,7.5,False,2022,19,United States Grand Prix
+HAM,Mercedes,28.0,2.0,HARD,16.0,True,1,2.0,True,,101.523,False,False,29.6,35.9,48.0,990.5,6.5,False,2022,19,United States Grand Prix
+HAM,Mercedes,29.0,2.0,HARD,17.0,True,1,2.0,True,,101.304,False,False,29.8,35.8,49.0,990.5,5.3,False,2022,19,United States Grand Prix
+HAM,Mercedes,30.0,2.0,HARD,18.0,True,1,2.0,True,,101.31,False,False,29.8,36.3,48.0,990.4,6.1,False,2022,19,United States Grand Prix
+HAM,Mercedes,31.0,2.0,HARD,19.0,True,1,2.0,True,,101.567,False,False,29.8,36.3,48.0,990.2,5.0,False,2022,19,United States Grand Prix
+HAM,Mercedes,32.0,2.0,HARD,20.0,True,1,2.0,True,,101.183,False,False,29.9,35.7,49.0,990.2,6.3,False,2022,19,United States Grand Prix
+HAM,Mercedes,33.0,2.0,HARD,21.0,True,1,2.0,True,,101.358,False,False,29.6,35.6,49.0,990.5,4.6,False,2022,19,United States Grand Prix
+HAM,Mercedes,34.0,2.0,HARD,22.0,True,1,2.0,False,,101.838,True,False,29.6,36.2,47.0,990.2,5.8,False,2022,19,United States Grand Prix
+HAM,Mercedes,35.0,3.0,HARD,1.0,True,1,6.0,False,,120.074,False,True,29.4,36.8,48.0,990.2,6.6,False,2022,19,United States Grand Prix
+HAM,Mercedes,36.0,3.0,HARD,2.0,True,1,4.0,True,,100.395,False,False,29.5,36.5,49.0,990.2,7.3,False,2022,19,United States Grand Prix
+HAM,Mercedes,37.0,3.0,HARD,3.0,True,1,3.0,True,,100.763,False,False,29.6,36.5,49.0,990.2,6.3,False,2022,19,United States Grand Prix
+HAM,Mercedes,38.0,3.0,HARD,4.0,True,1,3.0,True,,100.519,False,False,29.3,35.9,49.0,990.2,5.4,False,2022,19,United States Grand Prix
+HAM,Mercedes,39.0,3.0,HARD,5.0,True,1,2.0,True,,100.629,False,False,29.4,35.7,50.0,990.2,5.6,False,2022,19,United States Grand Prix
+HAM,Mercedes,40.0,3.0,HARD,6.0,True,1,2.0,True,,101.104,False,False,29.4,35.8,49.0,990.2,5.5,False,2022,19,United States Grand Prix
+HAM,Mercedes,41.0,3.0,HARD,7.0,True,1,1.0,True,,100.232,False,False,29.8,36.9,48.0,990.0,5.6,False,2022,19,United States Grand Prix
+HAM,Mercedes,42.0,3.0,HARD,8.0,True,1,1.0,True,,100.123,False,False,30.4,37.5,46.0,990.2,4.6,False,2022,19,United States Grand Prix
+HAM,Mercedes,43.0,3.0,HARD,9.0,True,1,1.0,True,,100.309,False,False,30.4,37.5,46.0,990.2,2.2,False,2022,19,United States Grand Prix
+HAM,Mercedes,44.0,3.0,HARD,10.0,True,1,1.0,True,,100.845,False,False,30.6,37.3,45.0,990.0,7.9,False,2022,19,United States Grand Prix
+HAM,Mercedes,45.0,3.0,HARD,11.0,True,1,1.0,True,,99.83,False,False,30.3,37.5,46.0,990.0,8.6,False,2022,19,United States Grand Prix
+HAM,Mercedes,46.0,3.0,HARD,12.0,True,1,1.0,True,,100.386,False,False,30.4,37.5,46.0,990.0,6.6,False,2022,19,United States Grand Prix
+HAM,Mercedes,47.0,3.0,HARD,13.0,True,1,1.0,True,,100.595,False,False,30.5,37.5,46.0,990.2,3.7,False,2022,19,United States Grand Prix
+HAM,Mercedes,48.0,3.0,HARD,14.0,True,1,1.0,True,,100.372,False,False,30.5,36.9,47.0,990.0,4.6,False,2022,19,United States Grand Prix
+HAM,Mercedes,49.0,3.0,HARD,15.0,True,1,1.0,True,,100.817,False,False,30.6,37.2,47.0,990.0,4.1,False,2022,19,United States Grand Prix
+HAM,Mercedes,50.0,3.0,HARD,16.0,True,1,2.0,True,,102.27,False,False,30.5,36.8,46.0,990.0,3.7,False,2022,19,United States Grand Prix
+HAM,Mercedes,51.0,3.0,HARD,17.0,True,1,2.0,True,,100.443,False,False,30.4,36.8,46.0,990.0,5.8,False,2022,19,United States Grand Prix
+HAM,Mercedes,52.0,3.0,HARD,18.0,True,1,2.0,True,,100.422,False,False,30.6,37.7,46.0,990.2,5.5,False,2022,19,United States Grand Prix
+HAM,Mercedes,53.0,3.0,HARD,19.0,True,1,2.0,True,,100.555,False,False,30.6,38.1,46.0,990.0,4.8,False,2022,19,United States Grand Prix
+HAM,Mercedes,54.0,3.0,HARD,20.0,True,1,2.0,True,,101.271,False,False,30.6,38.1,46.0,990.0,5.3,False,2022,19,United States Grand Prix
+HAM,Mercedes,55.0,3.0,HARD,21.0,True,1,2.0,True,,101.935,False,False,30.5,37.9,45.0,989.9,4.4,False,2022,19,United States Grand Prix
+HAM,Mercedes,56.0,3.0,HARD,22.0,True,1,2.0,True,,102.174,False,False,30.3,37.9,45.0,990.0,4.6,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,1.0,1.0,HARD,1.0,True,12,15.0,False,,112.255,False,False,28.9,34.6,52.0,991.7,2.0,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,2.0,1.0,HARD,2.0,True,1,17.0,True,,106.655,False,False,28.9,34.6,51.0,991.5,4.1,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,3.0,1.0,HARD,3.0,True,1,17.0,True,,104.896,False,False,28.9,34.6,50.0,991.7,4.3,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,4.0,1.0,HARD,4.0,True,1,17.0,True,,104.344,False,False,29.0,34.8,50.0,991.4,4.0,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,5.0,1.0,HARD,5.0,True,1,16.0,True,,104.762,False,False,29.1,34.7,50.0,991.5,6.4,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,6.0,1.0,HARD,6.0,True,1,16.0,True,,105.129,False,False,28.9,34.7,50.0,991.2,6.6,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,7.0,1.0,HARD,7.0,True,1,16.0,True,,104.958,False,False,28.8,34.8,50.0,991.4,6.1,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,8.0,1.0,HARD,8.0,True,1,16.0,True,,105.108,False,False,28.9,35.2,50.0,991.5,5.3,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,9.0,1.0,HARD,9.0,True,1,16.0,True,,105.13,False,False,29.0,35.3,50.0,991.4,7.5,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,10.0,1.0,HARD,10.0,True,1,15.0,True,,105.9,False,False,29.1,35.6,51.0,991.2,7.0,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,11.0,1.0,HARD,11.0,True,1,12.0,True,,104.452,False,False,29.2,35.8,51.0,991.4,6.0,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,12.0,1.0,HARD,12.0,True,1,11.0,True,,104.356,False,False,29.2,36.0,50.0,991.2,3.2,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,13.0,1.0,HARD,13.0,True,1,10.0,True,,104.958,False,False,29.3,36.4,48.0,991.4,5.3,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,14.0,1.0,HARD,14.0,True,1,10.0,True,,104.091,False,False,29.5,36.4,49.0,991.0,7.0,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,15.0,1.0,HARD,15.0,True,1,9.0,True,,104.256,False,False,29.4,36.4,49.0,991.0,7.0,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,16.0,1.0,HARD,16.0,True,1,10.0,True,,106.247,False,False,29.6,36.2,50.0,991.2,5.5,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,17.0,1.0,HARD,17.0,True,1,10.0,True,,104.669,False,False,29.4,35.6,49.0,991.0,5.6,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,18.0,1.0,HARD,18.0,True,124,10.0,False,,126.524,True,False,29.4,35.6,49.0,991.0,4.9,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,19.0,2.0,MEDIUM,1.0,True,4,13.0,False,,156.657,False,True,29.5,35.5,48.0,990.7,6.8,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,20.0,2.0,MEDIUM,2.0,True,4,13.0,False,,149.148,False,False,29.6,35.5,49.0,991.0,5.5,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,21.0,2.0,MEDIUM,3.0,True,41,13.0,False,,143.171,False,False,29.8,36.2,48.0,990.9,4.3,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,22.0,2.0,MEDIUM,4.0,True,124,10.0,False,,131.116,False,False,29.9,36.3,48.0,990.7,5.5,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,23.0,2.0,MEDIUM,5.0,True,4,11.0,False,,174.018,False,False,29.9,36.3,47.0,990.7,6.4,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,24.0,2.0,MEDIUM,6.0,True,4,10.0,False,,169.993,False,False,29.7,35.9,48.0,990.9,6.0,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,25.0,2.0,MEDIUM,7.0,True,41,10.0,False,,148.906,False,False,29.7,36.5,48.0,990.5,5.0,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,26.0,2.0,MEDIUM,8.0,True,1,10.0,True,,103.679,False,False,29.8,35.9,49.0,990.5,5.4,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,27.0,2.0,MEDIUM,9.0,True,1,10.0,True,,103.676,False,False,29.7,35.8,50.0,990.5,7.5,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,28.0,2.0,MEDIUM,10.0,True,1,10.0,True,,103.711,False,False,29.6,35.9,48.0,990.5,6.5,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,29.0,2.0,MEDIUM,11.0,True,1,10.0,True,,103.436,False,False,29.8,35.8,49.0,990.5,5.3,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,30.0,2.0,MEDIUM,12.0,True,1,10.0,True,,103.184,False,False,29.8,36.3,48.0,990.4,6.1,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,31.0,2.0,MEDIUM,13.0,True,1,10.0,True,,103.418,False,False,29.8,36.3,48.0,990.2,5.0,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,32.0,2.0,MEDIUM,14.0,True,1,10.0,True,,103.164,False,False,29.9,35.7,49.0,990.2,6.3,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,33.0,2.0,MEDIUM,15.0,True,1,9.0,False,,103.314,True,False,29.6,35.6,48.0,990.4,6.1,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,34.0,3.0,HARD,1.0,True,1,16.0,False,,123.828,False,True,29.6,36.2,47.0,990.2,5.8,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,35.0,3.0,HARD,2.0,True,1,16.0,True,,102.461,False,False,29.4,36.8,48.0,990.2,6.6,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,36.0,3.0,HARD,3.0,True,1,15.0,True,,102.52,False,False,29.5,36.5,49.0,990.2,7.3,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,37.0,3.0,HARD,4.0,True,1,15.0,True,,103.096,False,False,29.5,36.0,49.0,990.2,5.3,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,38.0,3.0,HARD,5.0,True,1,14.0,True,,103.152,False,False,29.3,35.8,49.0,990.2,5.8,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,39.0,3.0,HARD,6.0,True,1,14.0,True,,102.899,False,False,29.4,35.7,50.0,990.2,5.6,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,40.0,3.0,HARD,7.0,True,1,15.0,True,,103.964,False,False,29.6,36.6,49.0,990.0,7.0,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,41.0,3.0,HARD,8.0,True,1,15.0,True,,103.042,False,False,30.1,37.1,47.0,990.2,5.1,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,42.0,3.0,HARD,9.0,True,1,15.0,True,,103.012,False,False,30.4,37.5,46.0,990.2,4.6,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,43.0,3.0,HARD,10.0,True,1,15.0,True,,102.966,False,False,30.6,37.3,45.0,989.9,6.0,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,44.0,3.0,HARD,11.0,True,1,15.0,True,,103.012,False,False,30.3,37.5,45.0,990.0,8.5,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,45.0,3.0,HARD,12.0,True,1,15.0,True,,103.285,False,False,30.4,37.5,46.0,990.0,6.6,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,46.0,3.0,HARD,13.0,True,1,14.0,True,,103.147,False,False,30.5,37.5,46.0,990.0,5.4,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,47.0,3.0,HARD,14.0,True,1,14.0,True,,102.882,False,False,30.5,37.2,46.0,990.0,6.5,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,48.0,3.0,HARD,15.0,True,1,14.0,True,,103.017,False,False,30.6,37.2,47.0,990.0,4.1,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,49.0,3.0,HARD,16.0,True,1,14.0,True,,103.093,False,False,30.6,37.2,46.0,990.0,4.5,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,50.0,3.0,HARD,17.0,True,1,14.0,True,,103.0,False,False,30.5,36.7,46.0,989.9,4.3,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,51.0,3.0,HARD,18.0,True,1,14.0,True,,102.627,False,False,30.5,37.2,46.0,990.0,4.6,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,52.0,3.0,HARD,19.0,True,1,15.0,True,,103.687,False,False,30.6,38.1,46.0,990.0,4.8,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,53.0,3.0,HARD,20.0,True,1,15.0,True,,103.321,False,False,30.7,38.1,46.0,990.0,5.3,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,54.0,3.0,HARD,21.0,True,1,15.0,True,,104.077,False,False,30.5,38.1,46.0,990.0,5.1,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,55.0,3.0,HARD,22.0,True,1,15.0,True,,102.32,False,False,30.3,37.9,45.0,990.0,4.6,False,2022,19,United States Grand Prix
+MSC,Haas F1 Team,56.0,3.0,HARD,23.0,True,1,15.0,True,,103.488,False,False,30.2,37.8,45.0,989.7,5.0,False,2022,19,United States Grand Prix
+VET,Aston Martin,1.0,1.0,MEDIUM,2.0,False,12,5.0,False,,106.02,False,False,28.9,34.6,52.0,991.7,2.0,False,2022,19,United States Grand Prix
+VET,Aston Martin,2.0,1.0,MEDIUM,3.0,False,1,5.0,True,,103.49,False,False,28.9,34.6,52.0,991.5,3.9,False,2022,19,United States Grand Prix
+VET,Aston Martin,3.0,1.0,MEDIUM,4.0,False,1,5.0,True,,103.031,False,False,28.9,34.6,50.0,991.7,4.3,False,2022,19,United States Grand Prix
+VET,Aston Martin,4.0,1.0,MEDIUM,5.0,False,1,6.0,True,,104.27,False,False,29.0,34.8,50.0,991.4,4.0,False,2022,19,United States Grand Prix
+VET,Aston Martin,5.0,1.0,MEDIUM,6.0,False,1,6.0,True,,104.329,False,False,29.1,34.7,50.0,991.5,6.4,False,2022,19,United States Grand Prix
+VET,Aston Martin,6.0,1.0,MEDIUM,7.0,False,1,6.0,True,,104.061,False,False,29.0,34.6,50.0,991.5,7.0,False,2022,19,United States Grand Prix
+VET,Aston Martin,7.0,1.0,MEDIUM,8.0,False,1,6.0,True,,103.645,False,False,28.8,34.8,50.0,991.4,6.1,False,2022,19,United States Grand Prix
+VET,Aston Martin,8.0,1.0,MEDIUM,9.0,False,1,6.0,True,,104.368,False,False,28.9,35.2,50.0,991.5,5.3,False,2022,19,United States Grand Prix
+VET,Aston Martin,9.0,1.0,MEDIUM,10.0,False,1,6.0,True,,104.044,False,False,29.0,35.3,50.0,991.4,7.5,False,2022,19,United States Grand Prix
+VET,Aston Martin,10.0,1.0,MEDIUM,11.0,False,1,6.0,True,,103.69,False,False,29.1,35.4,50.0,991.2,6.8,False,2022,19,United States Grand Prix
+VET,Aston Martin,11.0,1.0,MEDIUM,12.0,False,1,6.0,True,,103.66,False,False,29.2,35.8,51.0,991.4,6.0,False,2022,19,United States Grand Prix
+VET,Aston Martin,12.0,1.0,MEDIUM,13.0,False,1,7.0,True,,104.812,False,False,29.2,36.0,50.0,991.2,3.2,False,2022,19,United States Grand Prix
+VET,Aston Martin,13.0,1.0,MEDIUM,14.0,False,1,6.0,True,,104.317,False,False,29.3,36.4,48.0,991.4,5.3,False,2022,19,United States Grand Prix
+VET,Aston Martin,14.0,1.0,MEDIUM,15.0,False,1,5.0,True,,104.192,False,False,29.5,36.4,49.0,991.0,4.4,False,2022,19,United States Grand Prix
+VET,Aston Martin,15.0,1.0,MEDIUM,16.0,False,1,4.0,True,,103.746,False,False,29.4,36.4,49.0,991.0,7.0,False,2022,19,United States Grand Prix
+VET,Aston Martin,16.0,1.0,MEDIUM,17.0,False,1,4.0,True,,103.888,False,False,29.6,36.2,50.0,991.2,5.5,False,2022,19,United States Grand Prix
+VET,Aston Martin,17.0,1.0,MEDIUM,18.0,False,1,4.0,True,,103.499,False,False,29.5,36.0,50.0,991.0,4.4,False,2022,19,United States Grand Prix
+VET,Aston Martin,18.0,1.0,MEDIUM,19.0,False,124,4.0,False,,117.936,True,False,29.5,35.4,49.0,991.0,4.5,False,2022,19,United States Grand Prix
+VET,Aston Martin,19.0,2.0,MEDIUM,2.0,False,4,6.0,False,,170.926,False,True,29.4,35.7,48.0,991.0,7.1,False,2022,19,United States Grand Prix
+VET,Aston Martin,20.0,2.0,MEDIUM,3.0,False,4,6.0,False,,151.704,False,False,29.6,35.5,49.0,991.0,5.5,False,2022,19,United States Grand Prix
+VET,Aston Martin,21.0,2.0,MEDIUM,4.0,False,41,6.0,False,,155.222,False,False,29.8,36.2,48.0,990.9,4.3,False,2022,19,United States Grand Prix
+VET,Aston Martin,22.0,2.0,MEDIUM,5.0,False,124,6.0,False,,126.062,False,False,29.9,36.3,48.0,990.7,5.5,False,2022,19,United States Grand Prix
+VET,Aston Martin,23.0,2.0,MEDIUM,6.0,False,4,6.0,False,,172.896,False,False,29.9,36.3,47.0,990.7,6.4,False,2022,19,United States Grand Prix
+VET,Aston Martin,24.0,2.0,MEDIUM,7.0,False,4,6.0,False,,172.139,False,False,29.7,35.9,48.0,990.9,6.0,False,2022,19,United States Grand Prix
+VET,Aston Martin,25.0,2.0,MEDIUM,8.0,False,41,6.0,False,,152.739,False,False,29.7,36.5,48.0,990.5,5.0,False,2022,19,United States Grand Prix
+VET,Aston Martin,26.0,2.0,MEDIUM,9.0,False,1,6.0,True,,103.762,False,False,29.8,36.2,49.0,990.7,6.3,False,2022,19,United States Grand Prix
+VET,Aston Martin,27.0,2.0,MEDIUM,10.0,False,1,6.0,True,,102.701,False,False,29.7,35.8,50.0,990.5,7.5,False,2022,19,United States Grand Prix
+VET,Aston Martin,28.0,2.0,MEDIUM,11.0,False,1,6.0,True,,102.521,False,False,29.6,35.9,48.0,990.5,6.5,False,2022,19,United States Grand Prix
+VET,Aston Martin,29.0,2.0,MEDIUM,12.0,False,1,6.0,True,,102.48,False,False,29.8,35.8,49.0,990.5,5.3,False,2022,19,United States Grand Prix
+VET,Aston Martin,30.0,2.0,MEDIUM,13.0,False,1,6.0,True,,102.432,False,False,29.8,36.3,48.0,990.4,6.1,False,2022,19,United States Grand Prix
+VET,Aston Martin,31.0,2.0,MEDIUM,14.0,False,1,6.0,True,,102.166,False,False,29.8,36.3,48.0,990.2,5.0,False,2022,19,United States Grand Prix
+VET,Aston Martin,32.0,2.0,MEDIUM,15.0,False,1,6.0,True,,102.332,False,False,29.9,35.7,49.0,990.2,6.3,False,2022,19,United States Grand Prix
+VET,Aston Martin,33.0,2.0,MEDIUM,16.0,False,1,6.0,True,,102.457,False,False,29.6,35.6,49.0,990.5,4.6,False,2022,19,United States Grand Prix
+VET,Aston Martin,34.0,2.0,MEDIUM,17.0,False,1,6.0,True,,102.174,False,False,29.6,36.2,47.0,990.2,5.8,False,2022,19,United States Grand Prix
+VET,Aston Martin,35.0,2.0,MEDIUM,18.0,False,1,5.0,True,,101.884,False,False,29.4,36.8,48.0,990.2,6.6,False,2022,19,United States Grand Prix
+VET,Aston Martin,36.0,2.0,MEDIUM,19.0,False,1,3.0,True,,102.176,False,False,29.5,36.5,49.0,990.2,7.3,False,2022,19,United States Grand Prix
+VET,Aston Martin,37.0,2.0,MEDIUM,20.0,False,1,2.0,True,,102.032,False,False,29.6,36.5,49.0,990.2,6.3,False,2022,19,United States Grand Prix
+VET,Aston Martin,38.0,2.0,MEDIUM,21.0,False,1,2.0,True,,101.932,False,False,29.3,35.9,49.0,990.2,5.4,False,2022,19,United States Grand Prix
+VET,Aston Martin,39.0,2.0,MEDIUM,22.0,False,1,1.0,True,,101.538,False,False,29.4,35.7,50.0,990.2,5.6,False,2022,19,United States Grand Prix
+VET,Aston Martin,40.0,2.0,MEDIUM,23.0,False,1,1.0,True,,102.416,False,False,29.4,35.8,49.0,990.2,5.5,False,2022,19,United States Grand Prix
+VET,Aston Martin,41.0,2.0,MEDIUM,24.0,False,1,2.0,False,,103.535,True,False,29.8,36.9,48.0,990.0,5.6,False,2022,19,United States Grand Prix
+VET,Aston Martin,42.0,3.0,HARD,2.0,False,1,13.0,False,,136.679,False,True,30.4,37.5,46.0,990.2,4.6,False,2022,19,United States Grand Prix
+VET,Aston Martin,43.0,3.0,HARD,3.0,False,1,13.0,True,,101.861,False,False,30.6,37.3,45.0,989.9,6.0,False,2022,19,United States Grand Prix
+VET,Aston Martin,44.0,3.0,HARD,4.0,False,1,13.0,True,,102.073,False,False,30.3,37.5,45.0,990.0,8.5,False,2022,19,United States Grand Prix
+VET,Aston Martin,45.0,3.0,HARD,5.0,False,1,13.0,True,,102.141,False,False,30.3,37.5,46.0,990.0,8.6,False,2022,19,United States Grand Prix
+VET,Aston Martin,46.0,3.0,HARD,6.0,False,1,12.0,True,,102.151,False,False,30.5,37.5,46.0,990.0,5.4,False,2022,19,United States Grand Prix
+VET,Aston Martin,47.0,3.0,HARD,7.0,False,1,12.0,True,,103.139,False,False,30.5,37.2,46.0,990.0,6.5,False,2022,19,United States Grand Prix
+VET,Aston Martin,48.0,3.0,HARD,8.0,False,1,11.0,True,,102.157,False,False,30.6,37.2,47.0,990.0,4.1,False,2022,19,United States Grand Prix
+VET,Aston Martin,49.0,3.0,HARD,9.0,False,1,10.0,True,,102.37,False,False,30.6,37.2,46.0,990.0,4.5,False,2022,19,United States Grand Prix
+VET,Aston Martin,50.0,3.0,HARD,10.0,False,1,10.0,True,,102.492,False,False,30.5,36.7,46.0,989.9,4.3,False,2022,19,United States Grand Prix
+VET,Aston Martin,51.0,3.0,HARD,11.0,False,1,9.0,True,,103.352,False,False,30.5,37.2,46.0,990.0,4.6,False,2022,19,United States Grand Prix
+VET,Aston Martin,52.0,3.0,HARD,12.0,False,1,9.0,True,,102.032,False,False,30.6,37.7,46.0,990.2,5.5,False,2022,19,United States Grand Prix
+VET,Aston Martin,53.0,3.0,HARD,13.0,False,1,9.0,True,,102.035,False,False,30.7,38.1,46.0,990.0,5.3,False,2022,19,United States Grand Prix
+VET,Aston Martin,54.0,3.0,HARD,14.0,False,1,9.0,True,,101.924,False,False,30.5,38.1,46.0,990.0,5.1,False,2022,19,United States Grand Prix
+VET,Aston Martin,55.0,3.0,HARD,15.0,False,1,9.0,True,,101.822,False,False,30.3,37.9,45.0,990.0,4.6,False,2022,19,United States Grand Prix
+VET,Aston Martin,56.0,3.0,HARD,16.0,False,1,8.0,True,,103.589,False,False,30.2,37.8,45.0,989.7,5.0,False,2022,19,United States Grand Prix
+SAI,Ferrari,1.0,1.0,MEDIUM,1.0,True,12,19.0,False,,115.016,True,False,28.9,34.6,52.0,991.7,2.0,False,2022,19,United States Grand Prix
+LAT,Williams,1.0,1.0,MEDIUM,1.0,True,12,16.0,False,,112.557,False,False,28.9,34.6,52.0,991.7,2.0,False,2022,19,United States Grand Prix
+LAT,Williams,2.0,1.0,MEDIUM,2.0,True,1,15.0,True,,105.322,False,False,28.9,34.6,51.0,991.5,4.1,False,2022,19,United States Grand Prix
+LAT,Williams,3.0,1.0,MEDIUM,3.0,True,1,15.0,True,,104.579,False,False,28.9,34.6,50.0,991.7,4.3,False,2022,19,United States Grand Prix
+LAT,Williams,4.0,1.0,MEDIUM,4.0,True,1,15.0,True,,104.561,False,False,29.0,34.8,50.0,991.4,4.0,False,2022,19,United States Grand Prix
+LAT,Williams,5.0,1.0,MEDIUM,5.0,True,1,19.0,False,,116.012,True,False,29.1,34.7,50.0,991.5,6.4,False,2022,19,United States Grand Prix
+LAT,Williams,6.0,2.0,MEDIUM,1.0,True,1,19.0,False,,124.309,False,True,28.9,34.7,50.0,991.2,6.6,False,2022,19,United States Grand Prix
+LAT,Williams,7.0,2.0,MEDIUM,2.0,True,1,19.0,True,,103.731,False,False,28.8,35.1,51.0,991.4,6.0,False,2022,19,United States Grand Prix
+LAT,Williams,8.0,2.0,MEDIUM,3.0,True,1,19.0,True,,104.512,False,False,28.9,35.3,50.0,991.2,5.3,False,2022,19,United States Grand Prix
+LAT,Williams,9.0,2.0,MEDIUM,4.0,True,1,19.0,True,,104.625,False,False,29.0,35.3,50.0,991.4,7.5,False,2022,19,United States Grand Prix
+LAT,Williams,10.0,2.0,MEDIUM,5.0,True,1,19.0,True,,104.478,False,False,29.1,35.6,51.0,991.2,7.0,False,2022,19,United States Grand Prix
+LAT,Williams,11.0,2.0,MEDIUM,6.0,True,1,19.0,True,,104.714,False,False,29.1,35.9,51.0,991.4,4.5,False,2022,19,United States Grand Prix
+LAT,Williams,12.0,2.0,MEDIUM,7.0,True,1,19.0,True,,104.698,False,False,29.3,36.0,48.0,991.4,4.9,False,2022,19,United States Grand Prix
+LAT,Williams,13.0,2.0,MEDIUM,8.0,True,1,19.0,True,,105.308,False,False,29.3,36.4,48.0,991.4,5.3,False,2022,19,United States Grand Prix
+LAT,Williams,14.0,2.0,MEDIUM,9.0,True,1,19.0,True,,104.485,False,False,29.5,36.4,49.0,991.0,7.0,False,2022,19,United States Grand Prix
+LAT,Williams,15.0,2.0,MEDIUM,10.0,True,1,19.0,True,,104.565,False,False,29.5,36.2,50.0,991.0,6.8,False,2022,19,United States Grand Prix
+LAT,Williams,16.0,2.0,MEDIUM,11.0,True,1,19.0,True,,105.021,False,False,29.6,36.2,50.0,991.2,5.5,False,2022,19,United States Grand Prix
+LAT,Williams,17.0,2.0,MEDIUM,12.0,True,12,18.0,True,,105.323,False,False,29.4,35.6,49.0,991.0,5.6,False,2022,19,United States Grand Prix
+LAT,Williams,18.0,2.0,MEDIUM,13.0,True,24,18.0,False,,134.61,True,False,29.4,35.6,49.0,991.0,4.9,False,2022,19,United States Grand Prix
+LAT,Williams,19.0,3.0,HARD,1.0,True,4,18.0,False,,155.836,False,True,29.5,35.5,48.0,990.7,6.8,False,2022,19,United States Grand Prix
+LAT,Williams,20.0,3.0,HARD,2.0,True,4,18.0,False,,125.851,False,False,29.7,35.9,48.0,990.7,6.4,False,2022,19,United States Grand Prix
+LAT,Williams,21.0,3.0,HARD,3.0,True,41,18.0,False,,135.076,False,False,29.8,36.2,48.0,990.9,4.3,False,2022,19,United States Grand Prix
+LAT,Williams,22.0,3.0,HARD,4.0,True,124,17.0,False,,138.307,False,False,29.9,36.3,48.0,990.7,5.5,False,2022,19,United States Grand Prix
+LAT,Williams,23.0,3.0,HARD,5.0,True,4,16.0,False,,173.765,False,False,29.9,36.3,47.0,990.7,6.4,False,2022,19,United States Grand Prix
+LAT,Williams,24.0,3.0,HARD,6.0,True,4,15.0,False,,170.112,False,False,29.7,35.9,48.0,990.9,6.0,False,2022,19,United States Grand Prix
+LAT,Williams,25.0,3.0,HARD,7.0,True,41,15.0,False,,141.625,False,False,29.7,36.5,48.0,990.5,5.0,False,2022,19,United States Grand Prix
+LAT,Williams,26.0,3.0,HARD,8.0,True,1,15.0,True,,105.678,False,False,29.8,35.9,49.0,990.5,5.4,False,2022,19,United States Grand Prix
+LAT,Williams,27.0,3.0,HARD,9.0,True,1,15.0,True,,104.637,False,False,29.7,35.8,50.0,990.5,7.5,False,2022,19,United States Grand Prix
+LAT,Williams,28.0,3.0,HARD,10.0,True,1,16.0,True,,104.882,False,False,29.6,35.9,48.0,990.5,6.5,False,2022,19,United States Grand Prix
+LAT,Williams,29.0,3.0,HARD,11.0,True,1,16.0,True,,104.592,False,False,29.8,35.8,49.0,990.5,5.3,False,2022,19,United States Grand Prix
+LAT,Williams,30.0,3.0,HARD,12.0,True,1,16.0,True,,104.598,False,False,29.8,36.4,48.0,990.4,5.5,False,2022,19,United States Grand Prix
+LAT,Williams,31.0,3.0,HARD,13.0,True,1,16.0,True,,104.841,False,False,29.8,36.3,48.0,990.2,5.0,False,2022,19,United States Grand Prix
+LAT,Williams,32.0,3.0,HARD,14.0,True,1,16.0,True,,104.667,False,False,29.9,35.7,49.0,990.2,6.3,False,2022,19,United States Grand Prix
+LAT,Williams,33.0,3.0,HARD,15.0,True,1,16.0,True,,105.036,False,False,29.6,35.6,48.0,990.4,6.1,False,2022,19,United States Grand Prix
+LAT,Williams,34.0,3.0,HARD,16.0,True,1,14.0,True,,104.126,False,False,29.7,36.7,48.0,990.2,6.9,False,2022,19,United States Grand Prix
+LAT,Williams,35.0,3.0,HARD,17.0,True,1,13.0,True,,103.927,False,False,29.4,36.8,48.0,990.2,6.6,False,2022,19,United States Grand Prix
+LAT,Williams,36.0,3.0,HARD,18.0,True,1,13.0,True,,104.613,False,False,29.5,36.5,49.0,990.2,7.3,False,2022,19,United States Grand Prix
+LAT,Williams,37.0,3.0,HARD,19.0,True,1,14.0,True,,104.74,False,False,29.5,36.0,49.0,990.2,5.3,False,2022,19,United States Grand Prix
+LAT,Williams,38.0,3.0,HARD,20.0,True,1,16.0,True,,106.424,False,False,29.3,35.8,49.0,990.2,5.8,False,2022,19,United States Grand Prix
+LAT,Williams,39.0,3.0,HARD,21.0,True,1,16.0,True,,103.909,False,False,29.4,35.7,50.0,990.2,5.6,False,2022,19,United States Grand Prix
+LAT,Williams,40.0,3.0,HARD,22.0,True,1,16.0,True,,104.093,False,False,29.6,36.6,49.0,990.0,7.0,False,2022,19,United States Grand Prix
+LAT,Williams,41.0,3.0,HARD,23.0,True,1,16.0,True,,103.896,False,False,30.1,37.1,47.0,990.2,5.1,False,2022,19,United States Grand Prix
+LAT,Williams,42.0,3.0,HARD,24.0,True,1,16.0,True,,103.827,False,False,30.4,37.5,46.0,990.2,4.6,False,2022,19,United States Grand Prix
+LAT,Williams,43.0,3.0,HARD,25.0,True,1,16.0,True,,103.692,False,False,30.6,37.3,45.0,989.9,6.0,False,2022,19,United States Grand Prix
+LAT,Williams,44.0,3.0,HARD,26.0,True,1,16.0,True,,103.746,False,False,30.3,37.5,45.0,990.0,8.5,False,2022,19,United States Grand Prix
+LAT,Williams,45.0,3.0,HARD,27.0,True,1,16.0,True,,103.908,False,False,30.4,37.5,46.0,990.0,6.6,False,2022,19,United States Grand Prix
+LAT,Williams,46.0,3.0,HARD,28.0,True,1,15.0,True,,103.641,False,False,30.5,37.5,46.0,990.0,5.4,False,2022,19,United States Grand Prix
+LAT,Williams,47.0,3.0,HARD,29.0,True,1,16.0,True,,104.242,False,False,30.5,37.2,46.0,990.0,6.5,False,2022,19,United States Grand Prix
+LAT,Williams,48.0,3.0,HARD,30.0,True,1,16.0,True,,103.53,False,False,30.6,37.2,47.0,990.0,4.1,False,2022,19,United States Grand Prix
+LAT,Williams,49.0,3.0,HARD,31.0,True,1,16.0,True,,104.165,False,False,30.5,36.8,46.0,990.0,3.7,False,2022,19,United States Grand Prix
+LAT,Williams,50.0,3.0,HARD,32.0,True,1,16.0,True,,104.397,False,False,30.5,36.7,46.0,989.9,4.3,False,2022,19,United States Grand Prix
+LAT,Williams,51.0,3.0,HARD,33.0,True,1,17.0,True,,106.611,False,False,30.5,37.2,46.0,990.0,4.6,False,2022,19,United States Grand Prix
+LAT,Williams,52.0,3.0,HARD,34.0,True,1,17.0,True,,104.384,False,False,30.6,38.1,46.0,990.0,4.8,False,2022,19,United States Grand Prix
+LAT,Williams,53.0,3.0,HARD,35.0,True,1,17.0,True,,104.016,False,False,30.6,38.1,46.0,990.0,5.3,False,2022,19,United States Grand Prix
+LAT,Williams,54.0,3.0,HARD,36.0,True,1,17.0,True,,103.485,False,False,30.5,38.1,46.0,990.0,5.1,False,2022,19,United States Grand Prix
+LAT,Williams,55.0,3.0,HARD,37.0,True,1,17.0,True,,104.03,False,False,30.3,37.9,45.0,990.0,4.6,False,2022,19,United States Grand Prix
+LAT,Williams,56.0,3.0,HARD,38.0,True,1,17.0,True,,103.96,False,False,30.1,37.7,46.0,990.0,7.8,False,2022,19,United States Grand Prix
+RUS,Mercedes,1.0,1.0,MEDIUM,1.0,True,12,4.0,False,,105.339,False,False,28.9,34.6,52.0,991.7,2.0,False,2022,19,United States Grand Prix
+RUS,Mercedes,2.0,1.0,MEDIUM,2.0,True,1,4.0,True,,103.183,False,False,28.9,34.6,52.0,991.5,3.9,False,2022,19,United States Grand Prix
+RUS,Mercedes,3.0,1.0,MEDIUM,3.0,True,1,4.0,True,,102.912,False,False,28.9,34.6,50.0,991.7,4.3,False,2022,19,United States Grand Prix
+RUS,Mercedes,4.0,1.0,MEDIUM,4.0,True,1,4.0,True,,103.091,False,False,29.0,34.8,50.0,991.4,4.0,False,2022,19,United States Grand Prix
+RUS,Mercedes,5.0,1.0,MEDIUM,5.0,True,1,3.0,True,,103.669,False,False,29.1,34.7,50.0,991.5,6.4,False,2022,19,United States Grand Prix
+RUS,Mercedes,6.0,1.0,MEDIUM,6.0,True,1,3.0,True,,102.985,False,False,29.0,34.6,50.0,991.5,7.0,False,2022,19,United States Grand Prix
+RUS,Mercedes,7.0,1.0,MEDIUM,7.0,True,1,3.0,True,,102.776,False,False,28.8,34.8,50.0,991.4,6.1,False,2022,19,United States Grand Prix
+RUS,Mercedes,8.0,1.0,MEDIUM,8.0,True,1,3.0,True,,103.465,False,False,28.9,35.2,50.0,991.5,5.3,False,2022,19,United States Grand Prix
+RUS,Mercedes,9.0,1.0,MEDIUM,9.0,True,1,3.0,True,,103.163,False,False,28.9,35.3,50.0,991.2,5.3,False,2022,19,United States Grand Prix
+RUS,Mercedes,10.0,1.0,MEDIUM,10.0,True,1,3.0,True,,102.919,False,False,29.1,35.4,50.0,991.2,6.8,False,2022,19,United States Grand Prix
+RUS,Mercedes,11.0,1.0,MEDIUM,11.0,True,1,3.0,True,,103.313,False,False,29.2,35.8,51.0,991.4,6.0,False,2022,19,United States Grand Prix
+RUS,Mercedes,12.0,1.0,MEDIUM,12.0,True,1,3.0,True,,103.742,False,False,29.2,36.0,50.0,991.2,3.2,False,2022,19,United States Grand Prix
+RUS,Mercedes,13.0,1.0,MEDIUM,13.0,True,1,2.0,False,,103.509,True,False,29.3,36.0,48.0,991.4,4.9,False,2022,19,United States Grand Prix
+RUS,Mercedes,14.0,2.0,HARD,1.0,True,1,9.0,False,,128.26,False,True,29.5,36.4,49.0,991.0,4.4,False,2022,19,United States Grand Prix
+RUS,Mercedes,15.0,2.0,HARD,2.0,True,1,8.0,True,,102.836,False,False,29.4,36.4,49.0,991.0,7.0,False,2022,19,United States Grand Prix
+RUS,Mercedes,16.0,2.0,HARD,3.0,True,1,6.0,True,,102.424,False,False,29.6,36.2,50.0,991.2,5.5,False,2022,19,United States Grand Prix
+RUS,Mercedes,17.0,2.0,HARD,4.0,True,1,6.0,True,,102.695,False,False,29.4,35.6,49.0,991.0,5.6,False,2022,19,United States Grand Prix
+RUS,Mercedes,18.0,2.0,HARD,5.0,True,124,6.0,False,,122.709,False,False,29.5,35.4,49.0,991.0,4.5,False,2022,19,United States Grand Prix
+RUS,Mercedes,19.0,2.0,HARD,6.0,True,4,5.0,False,,152.225,False,False,29.4,35.7,48.0,991.0,7.1,False,2022,19,United States Grand Prix
+RUS,Mercedes,20.0,2.0,HARD,7.0,True,4,5.0,False,,152.955,False,False,29.6,35.5,49.0,991.0,5.5,False,2022,19,United States Grand Prix
+RUS,Mercedes,21.0,2.0,HARD,8.0,True,41,5.0,False,,156.384,False,False,29.7,36.1,49.0,990.7,5.5,False,2022,19,United States Grand Prix
+RUS,Mercedes,22.0,2.0,HARD,9.0,True,124,5.0,False,,125.242,False,False,29.9,36.3,48.0,990.7,5.5,False,2022,19,United States Grand Prix
+RUS,Mercedes,23.0,2.0,HARD,10.0,True,4,5.0,False,,172.809,False,False,29.9,36.3,47.0,990.7,6.4,False,2022,19,United States Grand Prix
+RUS,Mercedes,24.0,2.0,HARD,11.0,True,4,5.0,False,,171.777,False,False,29.7,35.9,48.0,990.9,6.0,False,2022,19,United States Grand Prix
+RUS,Mercedes,25.0,2.0,HARD,12.0,True,41,5.0,False,,153.976,False,False,29.7,36.5,48.0,990.5,5.0,False,2022,19,United States Grand Prix
+RUS,Mercedes,26.0,2.0,HARD,13.0,True,1,5.0,True,,103.302,False,False,29.8,36.2,49.0,990.7,6.3,False,2022,19,United States Grand Prix
+RUS,Mercedes,27.0,2.0,HARD,14.0,True,1,5.0,True,,102.239,False,False,29.7,35.8,50.0,990.5,7.5,False,2022,19,United States Grand Prix
+RUS,Mercedes,28.0,2.0,HARD,15.0,True,1,5.0,True,,101.924,False,False,29.6,35.9,48.0,990.5,6.5,False,2022,19,United States Grand Prix
+RUS,Mercedes,29.0,2.0,HARD,16.0,True,1,5.0,True,,102.139,False,False,29.8,35.8,49.0,990.5,5.3,False,2022,19,United States Grand Prix
+RUS,Mercedes,30.0,2.0,HARD,17.0,True,1,5.0,True,,102.196,False,False,29.8,36.3,48.0,990.4,6.1,False,2022,19,United States Grand Prix
+RUS,Mercedes,31.0,2.0,HARD,18.0,True,1,5.0,True,,101.764,False,False,29.8,36.3,48.0,990.2,5.0,False,2022,19,United States Grand Prix
+RUS,Mercedes,32.0,2.0,HARD,19.0,True,1,5.0,True,,101.987,False,False,29.9,35.7,49.0,990.2,6.3,False,2022,19,United States Grand Prix
+RUS,Mercedes,33.0,2.0,HARD,20.0,True,1,5.0,True,,102.152,False,False,29.6,35.6,49.0,990.5,4.6,False,2022,19,United States Grand Prix
+RUS,Mercedes,34.0,2.0,HARD,21.0,True,1,5.0,True,,101.62,False,False,29.6,36.2,47.0,990.2,5.8,False,2022,19,United States Grand Prix
+RUS,Mercedes,35.0,2.0,HARD,22.0,True,1,4.0,True,,101.827,False,False,29.4,36.8,48.0,990.2,6.6,False,2022,19,United States Grand Prix
+RUS,Mercedes,36.0,2.0,HARD,23.0,True,1,2.0,False,,102.125,True,False,29.5,36.6,48.0,990.2,8.1,False,2022,19,United States Grand Prix
+RUS,Mercedes,37.0,3.0,HARD,1.0,True,1,6.0,False,,121.991,False,True,29.6,36.5,49.0,990.2,6.3,False,2022,19,United States Grand Prix
+RUS,Mercedes,38.0,3.0,HARD,2.0,True,1,6.0,True,,100.6,False,False,29.3,35.9,49.0,990.2,5.4,False,2022,19,United States Grand Prix
+RUS,Mercedes,39.0,3.0,HARD,3.0,True,1,6.0,True,,102.396,False,False,29.4,35.7,50.0,990.2,5.6,False,2022,19,United States Grand Prix
+RUS,Mercedes,40.0,3.0,HARD,4.0,True,1,6.0,True,,100.763,False,False,29.6,36.6,49.0,990.0,7.0,False,2022,19,United States Grand Prix
+RUS,Mercedes,41.0,3.0,HARD,5.0,True,1,6.0,True,,100.928,False,False,29.8,36.9,48.0,990.0,5.6,False,2022,19,United States Grand Prix
+RUS,Mercedes,42.0,3.0,HARD,6.0,True,1,5.0,True,,100.8,False,False,30.4,37.5,46.0,990.2,4.6,False,2022,19,United States Grand Prix
+RUS,Mercedes,43.0,3.0,HARD,7.0,True,1,5.0,True,,100.478,False,False,30.6,37.3,45.0,989.9,6.0,False,2022,19,United States Grand Prix
+RUS,Mercedes,44.0,3.0,HARD,8.0,True,1,5.0,True,,100.984,False,False,30.6,37.3,45.0,990.0,7.9,False,2022,19,United States Grand Prix
+RUS,Mercedes,45.0,3.0,HARD,9.0,True,1,5.0,True,,100.739,False,False,30.3,37.5,46.0,990.0,8.6,False,2022,19,United States Grand Prix
+RUS,Mercedes,46.0,3.0,HARD,10.0,True,1,5.0,True,,101.472,False,False,30.5,37.5,46.0,990.0,5.4,False,2022,19,United States Grand Prix
+RUS,Mercedes,47.0,3.0,HARD,11.0,True,1,5.0,True,,101.053,False,False,30.5,37.5,46.0,990.2,3.7,False,2022,19,United States Grand Prix
+RUS,Mercedes,48.0,3.0,HARD,12.0,True,1,5.0,True,,101.201,False,False,30.5,36.9,47.0,990.0,4.6,False,2022,19,United States Grand Prix
+RUS,Mercedes,49.0,3.0,HARD,13.0,True,1,5.0,True,,101.253,False,False,30.6,37.2,46.0,990.0,4.5,False,2022,19,United States Grand Prix
+RUS,Mercedes,50.0,3.0,HARD,14.0,True,1,5.0,True,,101.153,False,False,30.5,36.8,46.0,990.0,3.7,False,2022,19,United States Grand Prix
+RUS,Mercedes,51.0,3.0,HARD,15.0,True,1,5.0,True,,100.881,False,False,30.4,36.8,46.0,990.0,5.8,False,2022,19,United States Grand Prix
+RUS,Mercedes,52.0,3.0,HARD,16.0,True,1,5.0,True,,101.573,False,False,30.6,37.7,46.0,990.2,5.5,False,2022,19,United States Grand Prix
+RUS,Mercedes,53.0,3.0,HARD,17.0,True,1,5.0,True,,101.911,False,False,30.7,38.1,46.0,990.0,5.3,False,2022,19,United States Grand Prix
+RUS,Mercedes,54.0,3.0,HARD,18.0,True,1,5.0,False,,101.888,True,False,30.6,38.1,46.0,990.0,5.3,False,2022,19,United States Grand Prix
+RUS,Mercedes,55.0,4.0,SOFT,4.0,False,1,5.0,False,,124.017,False,True,30.5,37.9,45.0,989.9,4.4,False,2022,19,United States Grand Prix
+RUS,Mercedes,56.0,4.0,SOFT,5.0,False,1,5.0,True,,98.788,False,False,30.2,37.8,45.0,989.7,5.0,False,2022,19,United States Grand Prix
+BOT,Alfa Romeo,1.0,1.0,MEDIUM,1.0,True,12,11.0,False,,110.031,False,False,28.9,34.6,52.0,991.7,2.0,False,2022,19,United States Grand Prix
+BOT,Alfa Romeo,2.0,1.0,MEDIUM,2.0,True,1,11.0,True,,104.805,False,False,28.9,34.6,51.0,991.5,4.1,False,2022,19,United States Grand Prix
+BOT,Alfa Romeo,3.0,1.0,MEDIUM,3.0,True,1,11.0,True,,104.713,False,False,28.9,34.6,50.0,991.7,4.3,False,2022,19,United States Grand Prix
+BOT,Alfa Romeo,4.0,1.0,MEDIUM,4.0,True,1,10.0,True,,103.391,False,False,29.0,34.8,50.0,991.4,4.0,False,2022,19,United States Grand Prix
+BOT,Alfa Romeo,5.0,1.0,MEDIUM,5.0,True,1,10.0,True,,104.711,False,False,29.1,34.7,50.0,991.5,6.4,False,2022,19,United States Grand Prix
+BOT,Alfa Romeo,6.0,1.0,MEDIUM,6.0,True,1,10.0,True,,104.037,False,False,29.0,34.6,50.0,991.5,7.0,False,2022,19,United States Grand Prix
+BOT,Alfa Romeo,7.0,1.0,MEDIUM,7.0,True,1,10.0,True,,104.13,False,False,28.8,34.8,50.0,991.4,6.1,False,2022,19,United States Grand Prix
+BOT,Alfa Romeo,8.0,1.0,MEDIUM,8.0,True,1,10.0,True,,104.607,False,False,28.9,35.2,50.0,991.5,5.3,False,2022,19,United States Grand Prix
+BOT,Alfa Romeo,9.0,1.0,MEDIUM,9.0,True,1,10.0,True,,104.905,False,False,29.0,35.3,50.0,991.4,7.5,False,2022,19,United States Grand Prix
+BOT,Alfa Romeo,10.0,1.0,MEDIUM,10.0,True,1,10.0,False,,104.431,True,False,29.1,35.4,50.0,991.2,6.8,False,2022,19,United States Grand Prix
+BOT,Alfa Romeo,11.0,2.0,HARD,1.0,True,1,14.0,False,,123.216,False,True,29.2,35.8,51.0,991.4,6.0,False,2022,19,United States Grand Prix
+BOT,Alfa Romeo,12.0,2.0,HARD,2.0,True,1,14.0,True,,103.48,False,False,29.2,36.0,50.0,991.2,3.2,False,2022,19,United States Grand Prix
+BOT,Alfa Romeo,13.0,2.0,HARD,3.0,True,1,14.0,True,,104.238,False,False,29.3,36.4,48.0,991.4,5.3,False,2022,19,United States Grand Prix
+BOT,Alfa Romeo,14.0,2.0,HARD,4.0,True,1,14.0,True,,103.921,False,False,29.5,36.4,49.0,991.0,7.0,False,2022,19,United States Grand Prix
+BOT,Alfa Romeo,15.0,2.0,HARD,5.0,True,1,13.0,True,,103.903,False,False,29.4,36.4,49.0,991.0,7.0,False,2022,19,United States Grand Prix
+BOT,Alfa Romeo,16.0,2.0,HARD,6.0,True,1,13.0,True,,103.784,False,False,29.6,36.2,50.0,991.2,5.5,False,2022,19,United States Grand Prix
+BOT,Alfa Romeo,17.0,2.0,HARD,7.0,True,124,,False,,,False,False,29.4,35.6,49.0,991.0,5.6,False,2022,19,United States Grand Prix

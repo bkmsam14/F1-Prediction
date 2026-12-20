@@ -1,0 +1,898 @@
+Driver,Team,LapNumber,Stint,Compound,TyreLife,FreshTyre,TrackStatus,Position,IsAccurate,Deleted,LapTimeSec,PitInLap,PitOutLap,AirTemp,TrackTemp,Humidity,Pressure,WindSpeed,Rainfall,Year,Round,EventName
+GAS,AlphaTauri,1.0,1.0,MEDIUM,1.0,True,1,11.0,False,,101.865,False,False,20.9,41.9,43.1,998.7,4.1,False,2020,4,British Grand Prix
+GAS,AlphaTauri,2.0,1.0,MEDIUM,2.0,True,124,11.0,False,,132.616,False,False,21.0,42.3,43.8,998.6,3.5,False,2020,4,British Grand Prix
+GAS,AlphaTauri,3.0,1.0,MEDIUM,3.0,True,4,11.0,False,,149.661,False,False,20.9,42.3,43.8,998.6,4.7,False,2020,4,British Grand Prix
+GAS,AlphaTauri,4.0,1.0,MEDIUM,4.0,True,4,11.0,False,,153.98,False,False,21.0,42.8,43.6,998.6,3.0,False,2020,4,British Grand Prix
+GAS,AlphaTauri,5.0,1.0,MEDIUM,5.0,True,41,11.0,False,,130.165,False,False,21.1,41.3,43.3,998.4,3.7,False,2020,4,British Grand Prix
+GAS,AlphaTauri,6.0,1.0,MEDIUM,6.0,True,1,11.0,True,,95.376,False,False,21.3,40.9,43.1,998.6,3.7,False,2020,4,British Grand Prix
+GAS,AlphaTauri,7.0,1.0,MEDIUM,7.0,True,1,11.0,True,,94.882,False,False,21.1,40.9,44.5,998.5,2.7,False,2020,4,British Grand Prix
+GAS,AlphaTauri,8.0,1.0,MEDIUM,8.0,True,1,11.0,True,,93.491,False,False,21.2,41.7,44.3,998.5,4.3,False,2020,4,British Grand Prix
+GAS,AlphaTauri,9.0,1.0,MEDIUM,9.0,True,1,11.0,True,,93.415,False,False,21.4,42.3,44.7,998.6,3.8,False,2020,4,British Grand Prix
+GAS,AlphaTauri,10.0,1.0,MEDIUM,10.0,True,1,11.0,True,,93.628,False,False,21.3,42.0,43.7,998.5,4.3,False,2020,4,British Grand Prix
+GAS,AlphaTauri,11.0,1.0,MEDIUM,11.0,True,1,11.0,True,,92.954,False,False,21.1,42.2,44.6,998.6,3.4,False,2020,4,British Grand Prix
+GAS,AlphaTauri,12.0,1.0,MEDIUM,12.0,True,124,11.0,False,,100.646,True,False,21.0,41.7,44.6,998.4,2.4,False,2020,4,British Grand Prix
+GAS,AlphaTauri,13.0,2.0,HARD,1.0,True,4,13.0,False,,147.726,False,True,21.5,41.8,43.6,998.4,3.8,False,2020,4,British Grand Prix
+GAS,AlphaTauri,14.0,2.0,HARD,2.0,True,4,13.0,False,,128.272,False,False,21.4,41.7,43.3,998.4,4.0,False,2020,4,British Grand Prix
+GAS,AlphaTauri,15.0,2.0,HARD,3.0,True,4,13.0,False,,151.573,False,False,21.4,42.0,43.0,998.3,3.4,False,2020,4,British Grand Prix
+GAS,AlphaTauri,16.0,2.0,HARD,4.0,True,4,13.0,False,,160.103,False,False,21.4,42.4,42.7,998.4,4.4,False,2020,4,British Grand Prix
+GAS,AlphaTauri,17.0,2.0,HARD,5.0,True,4,13.0,False,,153.039,False,False,21.1,39.8,44.3,998.3,3.6,False,2020,4,British Grand Prix
+GAS,AlphaTauri,18.0,2.0,HARD,6.0,True,41,13.0,False,,131.471,False,False,21.0,38.5,45.3,998.3,2.5,False,2020,4,British Grand Prix
+GAS,AlphaTauri,19.0,2.0,HARD,7.0,True,1,13.0,True,,95.992,False,False,21.3,41.0,45.0,998.3,3.1,False,2020,4,British Grand Prix
+GAS,AlphaTauri,20.0,2.0,HARD,8.0,True,1,13.0,True,,93.998,False,False,21.3,40.0,45.9,998.3,1.3,False,2020,4,British Grand Prix
+GAS,AlphaTauri,21.0,2.0,HARD,9.0,True,1,13.0,True,,92.775,False,False,21.3,40.0,45.8,998.2,1.1,False,2020,4,British Grand Prix
+GAS,AlphaTauri,22.0,2.0,HARD,10.0,True,1,13.0,True,,92.586,False,False,21.8,41.6,45.1,998.2,1.5,False,2020,4,British Grand Prix
+GAS,AlphaTauri,23.0,2.0,HARD,11.0,True,1,13.0,True,,92.296,False,False,21.9,41.6,44.7,998.2,1.8,False,2020,4,British Grand Prix
+GAS,AlphaTauri,24.0,2.0,HARD,12.0,True,1,13.0,True,,92.062,False,False,21.8,41.6,45.1,998.2,3.8,False,2020,4,British Grand Prix
+GAS,AlphaTauri,25.0,2.0,HARD,13.0,True,1,13.0,True,,92.206,False,False,21.3,39.5,45.6,998.2,3.2,False,2020,4,British Grand Prix
+GAS,AlphaTauri,26.0,2.0,HARD,14.0,True,1,13.0,True,,92.16,False,False,21.3,39.5,45.6,998.2,3.2,False,2020,4,British Grand Prix
+GAS,AlphaTauri,27.0,2.0,HARD,15.0,True,1,13.0,True,,92.397,False,False,21.1,38.7,44.8,998.2,3.6,False,2020,4,British Grand Prix
+GAS,AlphaTauri,28.0,2.0,HARD,16.0,True,1,13.0,True,,92.172,False,False,20.9,37.8,44.7,998.3,2.2,False,2020,4,British Grand Prix
+GAS,AlphaTauri,29.0,2.0,HARD,17.0,True,1,13.0,True,,92.051,False,False,21.0,39.1,45.2,998.3,2.5,False,2020,4,British Grand Prix
+GAS,AlphaTauri,30.0,2.0,HARD,18.0,True,1,12.0,True,,91.296,False,False,21.1,38.3,45.3,998.3,1.8,False,2020,4,British Grand Prix
+GAS,AlphaTauri,31.0,2.0,HARD,19.0,True,1,12.0,True,,91.946,False,False,21.3,39.1,45.0,998.2,1.9,False,2020,4,British Grand Prix
+GAS,AlphaTauri,32.0,2.0,HARD,20.0,True,1,12.0,True,,91.253,False,False,21.4,40.4,44.5,998.2,2.9,False,2020,4,British Grand Prix
+GAS,AlphaTauri,33.0,2.0,HARD,21.0,True,1,12.0,True,,91.451,False,False,21.4,40.5,44.2,998.2,3.2,False,2020,4,British Grand Prix
+GAS,AlphaTauri,34.0,2.0,HARD,22.0,True,1,12.0,True,,91.13,False,False,21.2,40.7,45.2,998.2,2.1,False,2020,4,British Grand Prix
+GAS,AlphaTauri,35.0,2.0,HARD,23.0,True,1,12.0,True,,91.736,False,False,21.3,41.3,44.1,998.2,3.5,False,2020,4,British Grand Prix
+GAS,AlphaTauri,36.0,2.0,HARD,24.0,True,1,12.0,True,,91.107,False,False,21.7,41.8,43.4,998.3,4.0,False,2020,4,British Grand Prix
+GAS,AlphaTauri,37.0,2.0,HARD,25.0,True,1,10.0,True,,91.084,False,False,21.8,41.0,42.6,998.2,4.5,False,2020,4,British Grand Prix
+GAS,AlphaTauri,38.0,2.0,HARD,26.0,True,1,10.0,True,,91.104,False,False,21.5,40.7,43.8,998.3,4.6,False,2020,4,British Grand Prix
+GAS,AlphaTauri,39.0,2.0,HARD,27.0,True,1,10.0,True,,90.805,False,False,21.3,40.2,44.1,998.3,4.3,False,2020,4,British Grand Prix
+GAS,AlphaTauri,40.0,2.0,HARD,28.0,True,1,10.0,True,,90.419,False,False,21.2,38.5,44.8,998.4,4.0,False,2020,4,British Grand Prix
+GAS,AlphaTauri,41.0,2.0,HARD,29.0,True,1,10.0,True,,90.319,False,False,20.9,38.8,44.4,998.2,2.7,False,2020,4,British Grand Prix
+GAS,AlphaTauri,42.0,2.0,HARD,30.0,True,1,10.0,True,,90.36,False,False,21.1,39.7,43.1,998.3,2.3,False,2020,4,British Grand Prix
+GAS,AlphaTauri,43.0,2.0,HARD,31.0,True,1,10.0,True,,90.435,False,False,21.6,40.2,42.7,998.3,3.3,False,2020,4,British Grand Prix
+GAS,AlphaTauri,44.0,2.0,HARD,32.0,True,1,10.0,True,,90.498,False,False,21.8,40.2,43.2,998.3,1.8,False,2020,4,British Grand Prix
+GAS,AlphaTauri,45.0,2.0,HARD,33.0,True,1,10.0,True,,90.605,False,False,21.8,39.1,43.3,998.2,2.9,False,2020,4,British Grand Prix
+GAS,AlphaTauri,46.0,2.0,HARD,34.0,True,1,10.0,True,,90.535,False,False,22.1,39.0,42.1,998.2,2.8,False,2020,4,British Grand Prix
+GAS,AlphaTauri,47.0,2.0,HARD,35.0,True,1,10.0,True,,90.189,False,False,22.1,38.7,43.3,998.1,2.7,False,2020,4,British Grand Prix
+GAS,AlphaTauri,48.0,2.0,HARD,36.0,True,12,10.0,True,,90.575,False,False,21.6,37.6,45.1,998.1,3.2,False,2020,4,British Grand Prix
+GAS,AlphaTauri,49.0,2.0,HARD,37.0,True,1,9.0,True,,90.324,False,False,21.6,37.6,44.9,998.2,1.9,False,2020,4,British Grand Prix
+GAS,AlphaTauri,50.0,2.0,HARD,38.0,True,1,9.0,True,,90.175,False,False,21.4,37.3,45.3,998.2,3.6,False,2020,4,British Grand Prix
+GAS,AlphaTauri,51.0,2.0,HARD,39.0,True,1,8.0,True,,89.964,False,False,21.4,37.3,45.3,998.1,2.8,False,2020,4,British Grand Prix
+GAS,AlphaTauri,52.0,2.0,HARD,40.0,True,1,7.0,True,,89.603,False,False,21.7,39.1,44.0,998.2,3.4,False,2020,4,British Grand Prix
+LEC,Ferrari,1.0,1.0,MEDIUM,4.0,False,1,4.0,False,,97.904,False,False,20.9,41.9,43.1,998.7,4.1,False,2020,4,British Grand Prix
+LEC,Ferrari,2.0,1.0,MEDIUM,5.0,False,124,4.0,False,,127.127,False,False,21.0,42.3,43.8,998.6,3.5,False,2020,4,British Grand Prix
+LEC,Ferrari,3.0,1.0,MEDIUM,6.0,False,4,4.0,False,,149.468,False,False,20.9,42.3,43.8,998.6,4.7,False,2020,4,British Grand Prix
+LEC,Ferrari,4.0,1.0,MEDIUM,7.0,False,4,4.0,False,,153.312,False,False,21.0,42.8,43.6,998.6,3.0,False,2020,4,British Grand Prix
+LEC,Ferrari,5.0,1.0,MEDIUM,8.0,False,41,4.0,False,,138.18,False,False,21.1,41.3,43.3,998.4,3.7,False,2020,4,British Grand Prix
+LEC,Ferrari,6.0,1.0,MEDIUM,9.0,False,1,4.0,True,,93.695,False,False,21.3,40.9,43.1,998.6,3.7,False,2020,4,British Grand Prix
+LEC,Ferrari,7.0,1.0,MEDIUM,10.0,False,1,4.0,True,,92.95,False,False,21.1,40.9,44.5,998.5,2.7,False,2020,4,British Grand Prix
+LEC,Ferrari,8.0,1.0,MEDIUM,11.0,False,1,4.0,True,,92.248,False,False,21.2,41.7,44.3,998.5,4.3,False,2020,4,British Grand Prix
+LEC,Ferrari,9.0,1.0,MEDIUM,12.0,False,1,4.0,True,,92.519,False,False,21.4,42.3,44.7,998.6,3.8,False,2020,4,British Grand Prix
+LEC,Ferrari,10.0,1.0,MEDIUM,13.0,False,1,4.0,True,,92.319,False,False,21.3,42.0,43.7,998.5,4.3,False,2020,4,British Grand Prix
+LEC,Ferrari,11.0,1.0,MEDIUM,14.0,False,1,4.0,True,,92.183,False,False,21.1,42.2,44.6,998.6,3.4,False,2020,4,British Grand Prix
+LEC,Ferrari,12.0,1.0,MEDIUM,15.0,False,124,4.0,False,,97.226,False,False,21.0,41.7,44.6,998.4,2.4,False,2020,4,British Grand Prix
+LEC,Ferrari,13.0,1.0,MEDIUM,16.0,False,4,4.0,False,,126.304,True,False,21.3,41.7,44.4,998.4,2.7,False,2020,4,British Grand Prix
+LEC,Ferrari,14.0,2.0,HARD,1.0,True,4,4.0,False,,151.564,False,True,21.4,41.7,43.3,998.4,4.0,False,2020,4,British Grand Prix
+LEC,Ferrari,15.0,2.0,HARD,2.0,True,4,4.0,False,,151.323,False,False,21.4,42.0,43.0,998.3,3.4,False,2020,4,British Grand Prix
+LEC,Ferrari,16.0,2.0,HARD,3.0,True,4,4.0,False,,157.849,False,False,21.4,42.4,42.7,998.4,4.4,False,2020,4,British Grand Prix
+LEC,Ferrari,17.0,2.0,HARD,4.0,True,4,4.0,False,,154.156,False,False,21.1,39.8,44.3,998.3,3.6,False,2020,4,British Grand Prix
+LEC,Ferrari,18.0,2.0,HARD,5.0,True,41,4.0,False,,141.492,False,False,21.0,38.5,45.3,998.3,2.5,False,2020,4,British Grand Prix
+LEC,Ferrari,19.0,2.0,HARD,6.0,True,1,4.0,True,,93.614,False,False,21.3,41.0,45.0,998.3,3.1,False,2020,4,British Grand Prix
+LEC,Ferrari,20.0,2.0,HARD,7.0,True,1,4.0,True,,92.336,False,False,21.3,40.0,45.9,998.3,1.3,False,2020,4,British Grand Prix
+LEC,Ferrari,21.0,2.0,HARD,8.0,True,1,4.0,True,,91.866,False,False,21.3,40.0,45.8,998.2,1.1,False,2020,4,British Grand Prix
+LEC,Ferrari,22.0,2.0,HARD,9.0,True,1,4.0,True,,91.418,False,False,21.8,41.6,45.1,998.2,1.5,False,2020,4,British Grand Prix
+LEC,Ferrari,23.0,2.0,HARD,10.0,True,1,4.0,True,,91.547,False,False,21.9,41.6,44.7,998.2,1.8,False,2020,4,British Grand Prix
+LEC,Ferrari,24.0,2.0,HARD,11.0,True,1,4.0,True,,91.897,False,False,21.8,41.6,45.1,998.2,3.8,False,2020,4,British Grand Prix
+LEC,Ferrari,25.0,2.0,HARD,12.0,True,1,4.0,True,,91.421,False,False,21.5,39.9,45.4,998.3,3.8,False,2020,4,British Grand Prix
+LEC,Ferrari,26.0,2.0,HARD,13.0,True,1,4.0,True,,91.463,False,False,21.3,39.5,45.6,998.2,3.2,False,2020,4,British Grand Prix
+LEC,Ferrari,27.0,2.0,HARD,14.0,True,1,4.0,True,,91.589,False,False,21.1,39.3,45.7,998.3,2.9,False,2020,4,British Grand Prix
+LEC,Ferrari,28.0,2.0,HARD,15.0,True,1,4.0,True,,91.378,False,False,20.9,37.8,44.7,998.3,2.2,False,2020,4,British Grand Prix
+LEC,Ferrari,29.0,2.0,HARD,16.0,True,1,4.0,True,,91.448,False,False,20.9,37.9,45.5,998.3,2.0,False,2020,4,British Grand Prix
+LEC,Ferrari,30.0,2.0,HARD,17.0,True,1,4.0,True,,91.322,False,False,21.1,38.3,45.3,998.3,1.8,False,2020,4,British Grand Prix
+LEC,Ferrari,31.0,2.0,HARD,18.0,True,1,4.0,True,,91.644,False,False,21.3,39.1,45.0,998.2,1.9,False,2020,4,British Grand Prix
+LEC,Ferrari,32.0,2.0,HARD,19.0,True,1,4.0,True,,91.249,False,False,21.4,40.4,44.5,998.2,2.9,False,2020,4,British Grand Prix
+LEC,Ferrari,33.0,2.0,HARD,20.0,True,1,4.0,True,,91.201,False,False,21.4,40.5,44.2,998.2,3.2,False,2020,4,British Grand Prix
+LEC,Ferrari,34.0,2.0,HARD,21.0,True,1,4.0,True,,91.007,False,False,21.2,40.7,45.2,998.2,2.1,False,2020,4,British Grand Prix
+LEC,Ferrari,35.0,2.0,HARD,22.0,True,1,4.0,True,,91.807,False,False,21.3,41.3,44.1,998.2,3.5,False,2020,4,British Grand Prix
+LEC,Ferrari,36.0,2.0,HARD,23.0,True,1,4.0,True,,91.194,False,False,21.7,41.8,43.4,998.3,4.0,False,2020,4,British Grand Prix
+LEC,Ferrari,37.0,2.0,HARD,24.0,True,1,4.0,True,,90.93,False,False,21.8,41.0,42.6,998.2,4.5,False,2020,4,British Grand Prix
+LEC,Ferrari,38.0,2.0,HARD,25.0,True,1,4.0,True,,90.79,False,False,21.5,40.7,43.8,998.3,4.6,False,2020,4,British Grand Prix
+LEC,Ferrari,39.0,2.0,HARD,26.0,True,1,4.0,True,,90.46,False,False,21.3,40.2,44.1,998.3,4.3,False,2020,4,British Grand Prix
+LEC,Ferrari,40.0,2.0,HARD,27.0,True,1,4.0,True,,90.596,False,False,21.2,38.5,44.8,998.4,4.0,False,2020,4,British Grand Prix
+LEC,Ferrari,41.0,2.0,HARD,28.0,True,1,4.0,True,,90.104,False,False,20.9,38.8,44.4,998.2,2.7,False,2020,4,British Grand Prix
+LEC,Ferrari,42.0,2.0,HARD,29.0,True,1,4.0,True,,90.219,False,False,21.1,39.7,43.1,998.3,2.3,False,2020,4,British Grand Prix
+LEC,Ferrari,43.0,2.0,HARD,30.0,True,1,4.0,True,,90.512,False,False,21.6,40.2,42.7,998.3,3.3,False,2020,4,British Grand Prix
+LEC,Ferrari,44.0,2.0,HARD,31.0,True,1,4.0,True,,90.312,False,False,21.8,40.2,43.2,998.3,1.8,False,2020,4,British Grand Prix
+LEC,Ferrari,45.0,2.0,HARD,32.0,True,1,4.0,True,,90.196,False,False,21.8,39.1,43.3,998.2,2.9,False,2020,4,British Grand Prix
+LEC,Ferrari,46.0,2.0,HARD,33.0,True,1,4.0,True,,89.981,False,False,22.0,39.4,41.4,998.3,3.2,False,2020,4,British Grand Prix
+LEC,Ferrari,47.0,2.0,HARD,34.0,True,1,4.0,True,,90.068,False,False,22.1,38.7,43.3,998.1,2.7,False,2020,4,British Grand Prix
+LEC,Ferrari,48.0,2.0,HARD,35.0,True,12,4.0,True,,90.84,False,False,21.9,37.9,44.3,998.2,3.3,False,2020,4,British Grand Prix
+LEC,Ferrari,49.0,2.0,HARD,36.0,True,1,4.0,True,,89.813,False,False,21.6,37.6,44.9,998.2,1.9,False,2020,4,British Grand Prix
+LEC,Ferrari,50.0,2.0,HARD,37.0,True,1,3.0,True,,90.763,False,False,21.6,37.6,44.7,998.2,3.0,False,2020,4,British Grand Prix
+LEC,Ferrari,51.0,2.0,HARD,38.0,True,1,3.0,True,,90.447,False,False,21.4,37.3,45.3,998.1,2.8,False,2020,4,British Grand Prix
+LEC,Ferrari,52.0,2.0,HARD,39.0,True,1,3.0,True,,92.506,False,False,21.4,38.6,45.8,998.1,2.1,False,2020,4,British Grand Prix
+STR,Racing Point,1.0,1.0,MEDIUM,4.0,False,1,8.0,False,,100.476,False,False,20.9,41.9,43.1,998.7,4.1,False,2020,4,British Grand Prix
+STR,Racing Point,2.0,1.0,MEDIUM,5.0,False,124,8.0,False,,130.286,False,False,21.0,42.3,43.8,998.6,3.5,False,2020,4,British Grand Prix
+STR,Racing Point,3.0,1.0,MEDIUM,6.0,False,4,8.0,False,,149.271,False,False,20.9,42.3,43.8,998.6,4.7,False,2020,4,British Grand Prix
+STR,Racing Point,4.0,1.0,MEDIUM,7.0,False,4,8.0,False,,,False,False,21.0,42.8,43.6,998.6,3.0,False,2020,4,British Grand Prix
+STR,Racing Point,5.0,1.0,MEDIUM,8.0,False,41,8.0,False,,132.315,False,False,21.1,41.3,43.3,998.4,3.7,False,2020,4,British Grand Prix
+STR,Racing Point,6.0,1.0,MEDIUM,9.0,False,1,8.0,True,,94.963,False,False,21.3,40.9,43.1,998.6,3.7,False,2020,4,British Grand Prix
+STR,Racing Point,7.0,1.0,MEDIUM,10.0,False,1,8.0,True,,94.261,False,False,21.1,40.9,44.5,998.5,2.7,False,2020,4,British Grand Prix
+STR,Racing Point,8.0,1.0,MEDIUM,11.0,False,1,8.0,True,,93.108,False,False,21.2,41.7,44.3,998.5,4.3,False,2020,4,British Grand Prix
+STR,Racing Point,9.0,1.0,MEDIUM,12.0,False,1,8.0,True,,93.399,False,False,21.4,42.3,44.7,998.6,3.8,False,2020,4,British Grand Prix
+STR,Racing Point,10.0,1.0,MEDIUM,13.0,False,1,8.0,True,,93.14,False,False,21.3,42.0,43.7,998.5,4.3,False,2020,4,British Grand Prix
+STR,Racing Point,11.0,1.0,MEDIUM,14.0,False,1,8.0,True,,92.8,False,False,21.1,42.2,44.6,998.6,3.4,False,2020,4,British Grand Prix
+STR,Racing Point,12.0,1.0,MEDIUM,15.0,False,124,8.0,False,,101.086,False,False,21.0,41.7,44.6,998.4,2.4,False,2020,4,British Grand Prix
+STR,Racing Point,13.0,1.0,MEDIUM,16.0,False,4,6.0,False,,125.779,True,False,21.5,41.8,43.6,998.4,3.8,False,2020,4,British Grand Prix
+STR,Racing Point,14.0,2.0,HARD,1.0,True,4,9.0,False,,148.537,False,True,21.4,41.7,43.3,998.4,4.0,False,2020,4,British Grand Prix
+STR,Racing Point,15.0,2.0,HARD,2.0,True,4,9.0,False,,150.98,False,False,21.4,42.0,43.0,998.3,3.4,False,2020,4,British Grand Prix
+STR,Racing Point,16.0,2.0,HARD,3.0,True,4,9.0,False,,160.385,False,False,21.4,42.4,42.7,998.4,4.4,False,2020,4,British Grand Prix
+STR,Racing Point,17.0,2.0,HARD,4.0,True,4,9.0,False,,152.934,False,False,21.1,39.8,44.3,998.3,3.6,False,2020,4,British Grand Prix
+STR,Racing Point,18.0,2.0,HARD,5.0,True,41,9.0,False,,134.818,False,False,21.0,38.5,45.3,998.3,2.5,False,2020,4,British Grand Prix
+STR,Racing Point,19.0,2.0,HARD,6.0,True,1,9.0,True,,95.085,False,False,21.3,41.0,45.0,998.3,3.1,False,2020,4,British Grand Prix
+STR,Racing Point,20.0,2.0,HARD,7.0,True,1,9.0,True,,93.55,False,False,21.3,40.0,45.9,998.3,1.3,False,2020,4,British Grand Prix
+STR,Racing Point,21.0,2.0,HARD,8.0,True,1,9.0,True,,92.586,False,False,21.3,40.0,45.8,998.2,1.1,False,2020,4,British Grand Prix
+STR,Racing Point,22.0,2.0,HARD,9.0,True,1,9.0,True,,92.206,False,False,21.8,41.6,45.1,998.2,1.5,False,2020,4,British Grand Prix
+STR,Racing Point,23.0,2.0,HARD,10.0,True,1,9.0,True,,92.298,False,False,21.9,41.6,44.7,998.2,1.8,False,2020,4,British Grand Prix
+STR,Racing Point,24.0,2.0,HARD,11.0,True,1,9.0,True,,92.32,False,False,21.8,41.6,45.1,998.2,3.8,False,2020,4,British Grand Prix
+STR,Racing Point,25.0,2.0,HARD,12.0,True,1,9.0,True,,92.566,False,False,21.3,39.5,45.6,998.2,3.2,False,2020,4,British Grand Prix
+STR,Racing Point,26.0,2.0,HARD,13.0,True,1,9.0,True,,92.733,False,False,21.3,39.5,45.6,998.2,3.2,False,2020,4,British Grand Prix
+STR,Racing Point,27.0,2.0,HARD,14.0,True,1,9.0,True,,91.764,False,False,21.1,38.7,44.8,998.2,3.6,False,2020,4,British Grand Prix
+STR,Racing Point,28.0,2.0,HARD,15.0,True,1,9.0,True,,91.816,False,False,20.9,37.8,44.7,998.3,2.2,False,2020,4,British Grand Prix
+STR,Racing Point,29.0,2.0,HARD,16.0,True,1,9.0,True,,91.692,False,False,21.0,39.1,45.2,998.3,2.5,False,2020,4,British Grand Prix
+STR,Racing Point,30.0,2.0,HARD,17.0,True,1,9.0,True,,91.441,False,False,21.1,38.3,45.3,998.3,1.8,False,2020,4,British Grand Prix
+STR,Racing Point,31.0,2.0,HARD,18.0,True,1,9.0,True,,91.418,False,False,21.3,39.1,45.0,998.2,1.9,False,2020,4,British Grand Prix
+STR,Racing Point,32.0,2.0,HARD,19.0,True,1,9.0,True,,91.391,False,False,21.4,40.4,44.5,998.2,2.9,False,2020,4,British Grand Prix
+STR,Racing Point,33.0,2.0,HARD,20.0,True,1,9.0,True,,91.205,False,False,21.4,40.5,44.2,998.2,3.2,False,2020,4,British Grand Prix
+STR,Racing Point,34.0,2.0,HARD,21.0,True,1,9.0,True,,91.142,False,False,21.2,40.7,45.2,998.2,2.1,False,2020,4,British Grand Prix
+STR,Racing Point,35.0,2.0,HARD,22.0,True,1,9.0,True,,91.462,False,False,21.3,41.3,44.1,998.2,3.5,False,2020,4,British Grand Prix
+STR,Racing Point,36.0,2.0,HARD,23.0,True,1,8.0,True,,91.224,False,False,21.7,41.8,43.4,998.3,4.0,False,2020,4,British Grand Prix
+STR,Racing Point,37.0,2.0,HARD,24.0,True,1,8.0,True,,91.872,False,False,21.8,41.0,42.6,998.2,4.5,False,2020,4,British Grand Prix
+STR,Racing Point,38.0,2.0,HARD,25.0,True,1,8.0,True,,90.642,False,False,21.5,40.7,43.8,998.3,4.6,False,2020,4,British Grand Prix
+STR,Racing Point,39.0,2.0,HARD,26.0,True,1,8.0,True,,90.742,False,False,21.3,40.2,44.1,998.3,4.3,False,2020,4,British Grand Prix
+STR,Racing Point,40.0,2.0,HARD,27.0,True,1,8.0,True,,90.808,False,False,21.2,38.5,44.8,998.4,4.0,False,2020,4,British Grand Prix
+STR,Racing Point,41.0,2.0,HARD,28.0,True,1,8.0,True,,90.728,False,False,20.9,38.8,44.4,998.2,2.7,False,2020,4,British Grand Prix
+STR,Racing Point,42.0,2.0,HARD,29.0,True,1,8.0,True,,90.722,False,False,21.1,39.7,43.1,998.3,2.3,False,2020,4,British Grand Prix
+STR,Racing Point,43.0,2.0,HARD,30.0,True,1,8.0,True,,90.765,False,False,21.6,40.2,42.7,998.3,3.3,False,2020,4,British Grand Prix
+STR,Racing Point,44.0,2.0,HARD,31.0,True,1,8.0,True,,90.475,False,False,21.8,40.2,43.2,998.3,1.8,False,2020,4,British Grand Prix
+STR,Racing Point,45.0,2.0,HARD,32.0,True,1,8.0,True,,90.639,False,False,21.8,39.1,43.3,998.2,2.9,False,2020,4,British Grand Prix
+STR,Racing Point,46.0,2.0,HARD,33.0,True,1,9.0,True,,91.405,False,False,22.0,39.4,41.4,998.3,3.2,False,2020,4,British Grand Prix
+STR,Racing Point,47.0,2.0,HARD,34.0,True,1,9.0,True,,90.834,False,False,22.1,38.7,43.3,998.1,2.7,False,2020,4,British Grand Prix
+STR,Racing Point,48.0,2.0,HARD,35.0,True,12,9.0,True,,91.329,False,False,21.9,37.9,44.3,998.2,3.3,False,2020,4,British Grand Prix
+STR,Racing Point,49.0,2.0,HARD,36.0,True,1,10.0,True,,92.153,False,False,21.6,37.6,44.9,998.2,1.9,False,2020,4,British Grand Prix
+STR,Racing Point,50.0,2.0,HARD,37.0,True,1,10.0,True,,90.772,False,False,21.4,37.3,45.3,998.2,3.6,False,2020,4,British Grand Prix
+STR,Racing Point,51.0,2.0,HARD,38.0,True,1,10.0,True,,91.68,False,False,21.4,37.3,45.3,998.1,2.8,False,2020,4,British Grand Prix
+STR,Racing Point,52.0,2.0,HARD,39.0,True,1,9.0,True,,91.742,False,False,21.7,39.1,44.0,998.2,3.4,False,2020,4,British Grand Prix
+MAG,Haas F1 Team,1.0,1.0,MEDIUM,1.0,True,1,15.0,False,,103.754,False,False,20.9,41.9,43.1,998.7,4.1,False,2020,4,British Grand Prix
+MAG,Haas F1 Team,2.0,1.0,MEDIUM,2.0,True,124,,False,,,False,False,21.0,42.3,43.8,998.6,3.5,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,1.0,1.0,MEDIUM,1.0,True,1,12.0,False,,103.077,False,False,20.9,41.9,43.1,998.7,4.1,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,2.0,1.0,MEDIUM,2.0,True,124,12.0,False,,132.634,False,False,21.0,42.3,43.8,998.6,3.5,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,3.0,1.0,MEDIUM,3.0,True,4,12.0,False,,150.069,False,False,20.9,42.3,43.8,998.6,4.7,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,4.0,1.0,MEDIUM,4.0,True,4,12.0,False,,154.515,False,False,21.0,42.8,43.6,998.6,3.0,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,5.0,1.0,MEDIUM,5.0,True,41,12.0,False,,128.78,False,False,21.1,41.3,43.3,998.4,3.7,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,6.0,1.0,MEDIUM,6.0,True,1,13.0,False,,95.837,True,False,21.3,40.9,43.1,998.6,3.7,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,7.0,2.0,HARD,1.0,True,1,18.0,False,,114.67,False,True,21.1,40.9,44.5,998.5,2.7,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,8.0,2.0,HARD,2.0,True,1,18.0,True,,91.828,False,False,21.2,41.7,44.3,998.5,4.3,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,9.0,2.0,HARD,3.0,True,1,18.0,True,,92.407,False,False,21.2,42.2,44.5,998.6,3.4,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,10.0,2.0,HARD,4.0,True,1,18.0,True,,92.208,False,False,21.3,42.0,43.7,998.5,4.3,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,11.0,2.0,HARD,5.0,True,1,18.0,True,,91.622,False,False,21.1,42.1,43.8,998.4,2.6,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,12.0,2.0,HARD,6.0,True,124,17.0,False,,108.43,False,False,21.0,41.7,44.6,998.4,2.4,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,13.0,2.0,HARD,7.0,True,4,14.0,False,,127.837,False,False,21.5,41.8,43.6,998.4,3.8,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,14.0,2.0,HARD,8.0,True,4,14.0,False,,125.744,False,False,21.4,41.7,43.3,998.4,4.0,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,15.0,2.0,HARD,9.0,True,4,14.0,False,,152.218,False,False,21.4,42.0,43.0,998.3,3.4,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,16.0,2.0,HARD,10.0,True,4,14.0,False,,159.745,False,False,21.4,42.4,42.7,998.4,4.4,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,17.0,2.0,HARD,11.0,True,4,14.0,False,,153.881,False,False,21.3,39.6,43.7,998.4,2.8,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,18.0,2.0,HARD,12.0,True,41,14.0,False,,129.712,False,False,21.0,38.5,45.3,998.3,2.5,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,19.0,2.0,HARD,13.0,True,1,14.0,True,,96.213,False,False,21.3,41.0,45.0,998.3,3.1,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,20.0,2.0,HARD,14.0,True,1,14.0,True,,93.979,False,False,21.3,40.0,45.9,998.3,1.3,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,21.0,2.0,HARD,15.0,True,1,14.0,True,,92.77,False,False,21.3,40.0,45.8,998.2,1.1,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,22.0,2.0,HARD,16.0,True,1,14.0,True,,92.673,False,False,21.8,41.6,45.1,998.2,1.5,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,23.0,2.0,HARD,17.0,True,1,14.0,True,,92.189,False,False,22.1,41.6,44.6,998.2,4.3,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,24.0,2.0,HARD,18.0,True,1,14.0,True,,92.107,False,False,21.8,41.6,45.1,998.2,3.8,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,25.0,2.0,HARD,19.0,True,1,14.0,True,,92.245,False,False,21.3,39.5,45.6,998.2,3.2,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,26.0,2.0,HARD,20.0,True,1,14.0,True,,92.149,False,False,21.3,39.5,45.6,998.2,3.2,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,27.0,2.0,HARD,21.0,True,1,14.0,True,,92.35,False,False,21.1,38.7,44.8,998.2,3.6,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,28.0,2.0,HARD,22.0,True,1,14.0,True,,92.175,False,False,20.9,37.8,44.7,998.3,2.2,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,29.0,2.0,HARD,23.0,True,1,14.0,True,,92.16,False,False,21.0,39.1,45.2,998.3,2.5,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,30.0,2.0,HARD,24.0,True,1,13.0,False,,91.204,True,False,21.1,38.3,45.3,998.3,1.8,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,31.0,3.0,MEDIUM,4.0,False,1,17.0,False,,117.525,False,True,21.3,39.1,45.0,998.2,1.9,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,32.0,3.0,MEDIUM,5.0,False,1,17.0,True,,90.132,False,False,21.5,40.5,44.7,998.1,2.6,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,33.0,3.0,MEDIUM,6.0,False,1,17.0,True,,89.637,False,False,21.4,40.5,44.2,998.2,3.2,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,34.0,3.0,MEDIUM,7.0,False,1,17.0,True,,89.426,False,False,21.1,41.1,44.0,998.2,2.5,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,35.0,3.0,MEDIUM,8.0,False,1,17.0,True,,89.993,False,False,21.3,41.3,44.1,998.2,3.5,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,36.0,3.0,MEDIUM,9.0,False,1,17.0,True,,89.565,False,False,21.9,41.8,43.5,998.3,4.0,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,37.0,3.0,MEDIUM,10.0,False,1,16.0,True,,89.487,False,False,21.8,41.0,42.6,998.2,4.5,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,38.0,3.0,MEDIUM,11.0,False,1,16.0,True,,90.254,False,False,21.3,40.2,44.1,998.3,4.3,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,39.0,3.0,MEDIUM,12.0,False,1,15.0,True,,90.426,False,False,21.3,40.2,44.1,998.3,4.3,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,40.0,3.0,MEDIUM,13.0,False,1,15.0,True,,89.261,False,False,21.2,38.5,44.8,998.4,4.0,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,41.0,3.0,MEDIUM,14.0,False,1,14.0,True,,89.281,False,False,20.9,38.8,44.4,998.2,2.7,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,42.0,3.0,MEDIUM,15.0,False,1,14.0,True,,89.485,False,False,21.3,39.9,43.8,998.3,4.0,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,43.0,3.0,MEDIUM,16.0,False,1,14.0,True,,89.368,False,False,21.6,40.2,42.7,998.3,3.3,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,44.0,3.0,MEDIUM,17.0,False,1,14.0,True,,90.032,False,False,21.7,39.2,42.6,998.1,2.4,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,45.0,3.0,MEDIUM,18.0,False,1,12.0,True,,89.685,False,False,21.8,39.1,43.3,998.2,2.9,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,46.0,3.0,MEDIUM,19.0,False,1,12.0,True,,88.874,False,False,22.1,39.0,42.1,998.2,2.8,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,47.0,3.0,MEDIUM,20.0,False,12,12.0,True,,88.79,False,False,22.1,38.7,43.3,998.1,2.7,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,48.0,3.0,MEDIUM,21.0,False,21,12.0,True,,89.075,False,False,21.6,37.6,45.1,998.1,3.2,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,49.0,3.0,MEDIUM,22.0,False,1,11.0,True,,89.256,False,False,21.6,37.6,44.9,998.2,1.9,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,50.0,3.0,MEDIUM,23.0,False,1,11.0,True,,89.122,False,False,21.4,37.3,45.3,998.2,3.6,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,51.0,3.0,MEDIUM,24.0,False,1,9.0,True,,89.162,False,False,21.4,37.3,45.3,998.1,2.8,False,2020,4,British Grand Prix
+ALB,Red Bull Racing,52.0,3.0,MEDIUM,25.0,False,1,8.0,True,,88.689,False,False,21.7,39.1,44.0,998.2,3.4,False,2020,4,British Grand Prix
+KVY,AlphaTauri,1.0,1.0,MEDIUM,1.0,True,1,14.0,False,,103.748,False,False,20.9,41.9,43.1,998.7,4.1,False,2020,4,British Grand Prix
+KVY,AlphaTauri,2.0,1.0,MEDIUM,2.0,True,124,14.0,False,,135.827,False,False,21.0,42.3,43.8,998.6,3.5,False,2020,4,British Grand Prix
+KVY,AlphaTauri,3.0,1.0,MEDIUM,3.0,True,4,14.0,False,,149.324,False,False,20.9,42.3,43.8,998.6,4.7,False,2020,4,British Grand Prix
+KVY,AlphaTauri,4.0,1.0,MEDIUM,4.0,True,4,14.0,False,,155.038,False,False,21.0,42.8,43.6,998.6,3.0,False,2020,4,British Grand Prix
+KVY,AlphaTauri,5.0,1.0,MEDIUM,5.0,True,41,14.0,False,,126.77,False,False,21.1,41.3,44.5,998.5,2.7,False,2020,4,British Grand Prix
+KVY,AlphaTauri,6.0,1.0,MEDIUM,6.0,True,1,14.0,True,,94.683,False,False,21.3,40.9,43.1,998.6,3.7,False,2020,4,British Grand Prix
+KVY,AlphaTauri,7.0,1.0,MEDIUM,7.0,True,1,13.0,True,,94.402,False,False,21.1,40.9,44.5,998.5,2.7,False,2020,4,British Grand Prix
+KVY,AlphaTauri,8.0,1.0,MEDIUM,8.0,True,1,13.0,True,,93.521,False,False,21.2,41.7,44.3,998.5,4.3,False,2020,4,British Grand Prix
+KVY,AlphaTauri,9.0,1.0,MEDIUM,9.0,True,1,13.0,True,,93.384,False,False,21.4,42.3,44.7,998.6,3.8,False,2020,4,British Grand Prix
+KVY,AlphaTauri,10.0,1.0,MEDIUM,10.0,True,1,13.0,True,,93.461,False,False,21.3,42.0,43.7,998.5,4.3,False,2020,4,British Grand Prix
+KVY,AlphaTauri,11.0,1.0,MEDIUM,11.0,True,1,12.0,True,,92.443,False,False,21.1,42.2,44.6,998.6,3.4,False,2020,4,British Grand Prix
+KVY,AlphaTauri,12.0,1.0,MEDIUM,12.0,True,124,,False,,,False,False,21.0,41.7,44.6,998.4,2.4,False,2020,4,British Grand Prix
+RIC,Renault,1.0,1.0,SOFT,4.0,False,1,6.0,False,,99.264,False,False,20.9,41.9,43.1,998.7,4.1,False,2020,4,British Grand Prix
+RIC,Renault,2.0,1.0,SOFT,5.0,False,124,6.0,False,,128.887,False,False,21.0,42.3,43.8,998.6,3.5,False,2020,4,British Grand Prix
+RIC,Renault,3.0,1.0,SOFT,6.0,False,4,6.0,False,,148.982,False,False,20.9,42.3,43.8,998.6,4.7,False,2020,4,British Grand Prix
+RIC,Renault,4.0,1.0,SOFT,7.0,False,4,6.0,False,,155.09,False,False,21.0,42.8,43.6,998.6,3.0,False,2020,4,British Grand Prix
+RIC,Renault,5.0,1.0,SOFT,8.0,False,41,6.0,False,,134.328,False,False,21.1,41.3,43.3,998.4,3.7,False,2020,4,British Grand Prix
+RIC,Renault,6.0,1.0,SOFT,9.0,False,1,6.0,True,,94.179,False,False,21.3,40.9,43.1,998.6,3.7,False,2020,4,British Grand Prix
+RIC,Renault,7.0,1.0,SOFT,10.0,False,1,6.0,True,,94.135,False,False,21.1,40.9,44.5,998.5,2.7,False,2020,4,British Grand Prix
+RIC,Renault,8.0,1.0,SOFT,11.0,False,1,6.0,True,,93.025,False,False,21.2,41.7,44.3,998.5,4.3,False,2020,4,British Grand Prix
+RIC,Renault,9.0,1.0,SOFT,12.0,False,1,6.0,True,,93.183,False,False,21.4,42.3,44.7,998.6,3.8,False,2020,4,British Grand Prix
+RIC,Renault,10.0,1.0,SOFT,13.0,False,1,6.0,True,,93.062,False,False,21.3,42.0,43.7,998.5,4.3,False,2020,4,British Grand Prix
+RIC,Renault,11.0,1.0,SOFT,14.0,False,1,6.0,True,,92.789,False,False,21.1,42.2,44.6,998.6,3.4,False,2020,4,British Grand Prix
+RIC,Renault,12.0,1.0,SOFT,15.0,False,124,5.0,False,,98.651,True,False,21.0,41.7,44.6,998.4,2.4,False,2020,4,British Grand Prix
+RIC,Renault,13.0,2.0,HARD,1.0,True,4,8.0,False,,146.815,False,True,21.5,41.8,43.6,998.4,3.8,False,2020,4,British Grand Prix
+RIC,Renault,14.0,2.0,HARD,2.0,True,4,7.0,False,,128.688,False,False,21.4,41.7,43.3,998.4,4.0,False,2020,4,British Grand Prix
+RIC,Renault,15.0,2.0,HARD,3.0,True,4,7.0,False,,151.761,False,False,21.4,42.0,43.0,998.3,3.4,False,2020,4,British Grand Prix
+RIC,Renault,16.0,2.0,HARD,4.0,True,4,7.0,False,,159.267,False,False,21.4,42.4,42.7,998.4,4.4,False,2020,4,British Grand Prix
+RIC,Renault,17.0,2.0,HARD,5.0,True,4,7.0,False,,152.813,False,False,21.1,39.8,44.3,998.3,3.6,False,2020,4,British Grand Prix
+RIC,Renault,18.0,2.0,HARD,6.0,True,41,7.0,False,,137.817,False,False,21.0,38.5,45.3,998.3,2.5,False,2020,4,British Grand Prix
+RIC,Renault,19.0,2.0,HARD,7.0,True,1,8.0,True,,95.36,False,False,21.3,41.0,45.0,998.3,3.1,False,2020,4,British Grand Prix
+RIC,Renault,20.0,2.0,HARD,8.0,True,1,8.0,True,,93.359,False,False,21.3,40.0,45.9,998.3,1.3,False,2020,4,British Grand Prix
+RIC,Renault,21.0,2.0,HARD,9.0,True,1,8.0,True,,92.56,False,False,21.3,40.0,45.8,998.2,1.1,False,2020,4,British Grand Prix
+RIC,Renault,22.0,2.0,HARD,10.0,True,1,8.0,True,,92.125,False,False,21.8,41.6,45.1,998.2,1.5,False,2020,4,British Grand Prix
+RIC,Renault,23.0,2.0,HARD,11.0,True,1,8.0,True,,92.44,False,False,21.9,41.6,44.7,998.2,1.8,False,2020,4,British Grand Prix
+RIC,Renault,24.0,2.0,HARD,12.0,True,1,8.0,True,,92.182,False,False,21.8,41.6,45.1,998.2,3.8,False,2020,4,British Grand Prix
+RIC,Renault,25.0,2.0,HARD,13.0,True,1,8.0,True,,92.618,False,False,21.5,39.9,45.4,998.3,3.8,False,2020,4,British Grand Prix
+RIC,Renault,26.0,2.0,HARD,14.0,True,1,8.0,True,,92.433,False,False,21.3,39.5,45.6,998.2,3.2,False,2020,4,British Grand Prix
+RIC,Renault,27.0,2.0,HARD,15.0,True,1,8.0,True,,91.952,False,False,21.1,38.7,44.8,998.2,3.6,False,2020,4,British Grand Prix
+RIC,Renault,28.0,2.0,HARD,16.0,True,1,8.0,True,,91.851,False,False,20.9,37.8,44.7,998.3,2.2,False,2020,4,British Grand Prix
+RIC,Renault,29.0,2.0,HARD,17.0,True,1,8.0,True,,91.681,False,False,21.0,39.1,45.2,998.3,2.5,False,2020,4,British Grand Prix
+RIC,Renault,30.0,2.0,HARD,18.0,True,1,8.0,True,,91.454,False,False,21.1,38.3,45.3,998.3,1.8,False,2020,4,British Grand Prix
+RIC,Renault,31.0,2.0,HARD,19.0,True,1,8.0,True,,91.31,False,False,21.3,39.1,45.0,998.2,1.9,False,2020,4,British Grand Prix
+RIC,Renault,32.0,2.0,HARD,20.0,True,1,8.0,True,,91.56,False,False,21.4,40.4,44.5,998.2,2.9,False,2020,4,British Grand Prix
+RIC,Renault,33.0,2.0,HARD,21.0,True,1,8.0,True,,91.035,False,False,21.4,40.5,44.2,998.2,3.2,False,2020,4,British Grand Prix
+RIC,Renault,34.0,2.0,HARD,22.0,True,1,8.0,True,,91.139,False,False,21.2,40.7,45.2,998.2,2.1,False,2020,4,British Grand Prix
+RIC,Renault,35.0,2.0,HARD,23.0,True,1,8.0,True,,91.473,False,False,21.3,41.3,44.1,998.2,3.5,False,2020,4,British Grand Prix
+RIC,Renault,36.0,2.0,HARD,24.0,True,1,7.0,True,,90.749,False,False,21.7,41.8,43.4,998.3,4.0,False,2020,4,British Grand Prix
+RIC,Renault,37.0,2.0,HARD,25.0,True,1,7.0,True,,90.603,False,False,21.8,41.0,42.6,998.2,4.5,False,2020,4,British Grand Prix
+RIC,Renault,38.0,2.0,HARD,26.0,True,1,7.0,True,,90.353,False,False,21.5,40.7,43.8,998.3,4.6,False,2020,4,British Grand Prix
+RIC,Renault,39.0,2.0,HARD,27.0,True,1,7.0,True,,90.179,False,False,21.3,40.2,44.1,998.3,4.3,False,2020,4,British Grand Prix
+RIC,Renault,40.0,2.0,HARD,28.0,True,1,7.0,True,,90.161,False,False,21.2,38.5,44.8,998.4,4.0,False,2020,4,British Grand Prix
+RIC,Renault,41.0,2.0,HARD,29.0,True,1,7.0,True,,89.95,False,False,20.9,38.8,44.4,998.2,2.7,False,2020,4,British Grand Prix
+RIC,Renault,42.0,2.0,HARD,30.0,True,1,7.0,True,,90.062,False,False,21.1,39.7,43.1,998.3,2.3,False,2020,4,British Grand Prix
+RIC,Renault,43.0,2.0,HARD,31.0,True,1,7.0,True,,90.53,False,False,21.6,40.2,42.7,998.3,3.3,False,2020,4,British Grand Prix
+RIC,Renault,44.0,2.0,HARD,32.0,True,1,7.0,True,,90.119,False,False,21.8,40.2,43.2,998.3,1.8,False,2020,4,British Grand Prix
+RIC,Renault,45.0,2.0,HARD,33.0,True,1,7.0,True,,89.973,False,False,21.8,39.1,43.3,998.2,2.9,False,2020,4,British Grand Prix
+RIC,Renault,46.0,2.0,HARD,34.0,True,1,7.0,True,,90.077,False,False,22.0,39.4,41.4,998.3,3.2,False,2020,4,British Grand Prix
+RIC,Renault,47.0,2.0,HARD,35.0,True,1,7.0,True,,90.015,False,False,22.1,38.7,43.3,998.1,2.7,False,2020,4,British Grand Prix
+RIC,Renault,48.0,2.0,HARD,36.0,True,12,7.0,True,,90.005,False,False,21.9,37.9,44.3,998.2,3.3,False,2020,4,British Grand Prix
+RIC,Renault,49.0,2.0,HARD,37.0,True,1,6.0,True,,89.482,False,False,21.6,37.6,44.9,998.2,1.9,False,2020,4,British Grand Prix
+RIC,Renault,50.0,2.0,HARD,38.0,True,1,6.0,True,,89.858,False,False,21.6,37.6,44.7,998.2,3.0,False,2020,4,British Grand Prix
+RIC,Renault,51.0,2.0,HARD,39.0,True,1,4.0,True,,89.783,False,False,21.4,37.3,45.3,998.1,2.8,False,2020,4,British Grand Prix
+RIC,Renault,52.0,2.0,HARD,40.0,True,1,4.0,True,,89.766,False,False,21.4,38.6,45.8,998.1,2.1,False,2020,4,British Grand Prix
+OCO,Renault,1.0,1.0,SOFT,4.0,False,1,9.0,False,,100.838,False,False,20.9,41.9,43.1,998.7,4.1,False,2020,4,British Grand Prix
+OCO,Renault,2.0,1.0,SOFT,5.0,False,124,9.0,False,,131.306,False,False,21.0,42.3,43.8,998.6,3.5,False,2020,4,British Grand Prix
+OCO,Renault,3.0,1.0,SOFT,6.0,False,4,9.0,False,,149.09,False,False,20.9,42.3,43.8,998.6,4.7,False,2020,4,British Grand Prix
+OCO,Renault,4.0,1.0,SOFT,7.0,False,4,9.0,False,,155.131,False,False,21.0,42.8,43.6,998.6,3.0,False,2020,4,British Grand Prix
+OCO,Renault,5.0,1.0,SOFT,8.0,False,41,9.0,False,,131.098,False,False,21.1,41.3,43.3,998.4,3.7,False,2020,4,British Grand Prix
+OCO,Renault,6.0,1.0,SOFT,9.0,False,1,9.0,True,,95.286,False,False,21.3,40.9,43.1,998.6,3.7,False,2020,4,British Grand Prix
+OCO,Renault,7.0,1.0,SOFT,10.0,False,1,9.0,True,,94.678,False,False,21.1,40.9,44.5,998.5,2.7,False,2020,4,British Grand Prix
+OCO,Renault,8.0,1.0,SOFT,11.0,False,1,9.0,True,,93.41,False,False,21.2,41.7,44.3,998.5,4.3,False,2020,4,British Grand Prix
+OCO,Renault,9.0,1.0,SOFT,12.0,False,1,9.0,True,,93.456,False,False,21.4,42.3,44.7,998.6,3.8,False,2020,4,British Grand Prix
+OCO,Renault,10.0,1.0,SOFT,13.0,False,1,9.0,True,,93.179,False,False,21.3,42.0,43.7,998.5,4.3,False,2020,4,British Grand Prix
+OCO,Renault,11.0,1.0,SOFT,14.0,False,1,9.0,True,,93.077,False,False,21.1,42.2,44.6,998.6,3.4,False,2020,4,British Grand Prix
+OCO,Renault,12.0,1.0,SOFT,15.0,False,124,9.0,False,,99.896,True,False,21.0,41.7,44.6,998.4,2.4,False,2020,4,British Grand Prix
+OCO,Renault,13.0,2.0,HARD,1.0,True,4,11.0,False,,146.626,False,True,21.5,41.8,43.6,998.4,3.8,False,2020,4,British Grand Prix
+OCO,Renault,14.0,2.0,HARD,2.0,True,4,11.0,False,,129.398,False,False,21.4,41.7,43.3,998.4,4.0,False,2020,4,British Grand Prix
+OCO,Renault,15.0,2.0,HARD,3.0,True,4,11.0,False,,151.233,False,False,21.4,42.0,43.0,998.3,3.4,False,2020,4,British Grand Prix
+OCO,Renault,16.0,2.0,HARD,4.0,True,4,11.0,False,,159.65,False,False,21.4,42.4,42.7,998.4,4.4,False,2020,4,British Grand Prix
+OCO,Renault,17.0,2.0,HARD,5.0,True,4,11.0,False,,,False,False,21.1,39.8,44.3,998.3,3.6,False,2020,4,British Grand Prix
+OCO,Renault,18.0,2.0,HARD,6.0,True,41,11.0,False,,133.141,False,False,21.0,38.5,45.3,998.3,2.5,False,2020,4,British Grand Prix
+OCO,Renault,19.0,2.0,HARD,7.0,True,1,10.0,True,,94.664,False,False,21.3,41.0,45.0,998.3,3.1,False,2020,4,British Grand Prix
+OCO,Renault,20.0,2.0,HARD,8.0,True,1,10.0,True,,93.728,False,False,21.3,40.0,45.9,998.3,1.3,False,2020,4,British Grand Prix
+OCO,Renault,21.0,2.0,HARD,9.0,True,1,10.0,True,,92.783,False,False,21.3,40.0,45.8,998.2,1.1,False,2020,4,British Grand Prix
+OCO,Renault,22.0,2.0,HARD,10.0,True,1,10.0,True,,92.445,False,False,21.8,41.6,45.1,998.2,1.5,False,2020,4,British Grand Prix
+OCO,Renault,23.0,2.0,HARD,11.0,True,1,10.0,True,,92.043,False,False,21.9,41.6,44.7,998.2,1.8,False,2020,4,British Grand Prix
+OCO,Renault,24.0,2.0,HARD,12.0,True,1,10.0,True,,92.379,False,False,21.8,41.6,45.1,998.2,3.8,False,2020,4,British Grand Prix
+OCO,Renault,25.0,2.0,HARD,13.0,True,1,10.0,True,,92.467,False,False,21.3,39.5,45.6,998.2,3.2,False,2020,4,British Grand Prix
+OCO,Renault,26.0,2.0,HARD,14.0,True,1,10.0,True,,92.588,False,False,21.3,39.5,45.6,998.2,3.2,False,2020,4,British Grand Prix
+OCO,Renault,27.0,2.0,HARD,15.0,True,1,10.0,True,,91.845,False,False,21.1,38.7,44.8,998.2,3.6,False,2020,4,British Grand Prix
+OCO,Renault,28.0,2.0,HARD,16.0,True,1,10.0,True,,91.796,False,False,20.9,37.8,44.7,998.3,2.2,False,2020,4,British Grand Prix
+OCO,Renault,29.0,2.0,HARD,17.0,True,1,10.0,True,,91.793,False,False,21.0,39.1,45.2,998.3,2.5,False,2020,4,British Grand Prix
+OCO,Renault,30.0,2.0,HARD,18.0,True,1,10.0,True,,91.88,False,False,21.1,38.3,45.3,998.3,1.8,False,2020,4,British Grand Prix
+OCO,Renault,31.0,2.0,HARD,19.0,True,1,10.0,True,,91.493,False,False,21.3,39.1,45.0,998.2,1.9,False,2020,4,British Grand Prix
+OCO,Renault,32.0,2.0,HARD,20.0,True,1,10.0,True,,91.159,False,False,21.4,40.4,44.5,998.2,2.9,False,2020,4,British Grand Prix
+OCO,Renault,33.0,2.0,HARD,21.0,True,1,10.0,True,,91.403,False,False,21.4,40.5,44.2,998.2,3.2,False,2020,4,British Grand Prix
+OCO,Renault,34.0,2.0,HARD,22.0,True,1,10.0,True,,91.284,False,False,21.2,40.7,45.2,998.2,2.1,False,2020,4,British Grand Prix
+OCO,Renault,35.0,2.0,HARD,23.0,True,1,10.0,True,,91.479,False,False,21.3,41.3,44.1,998.2,3.5,False,2020,4,British Grand Prix
+OCO,Renault,36.0,2.0,HARD,24.0,True,1,10.0,True,,91.359,False,False,21.7,41.8,43.4,998.3,4.0,False,2020,4,British Grand Prix
+OCO,Renault,37.0,2.0,HARD,25.0,True,1,9.0,True,,91.01,False,False,21.8,41.0,42.6,998.2,4.5,False,2020,4,British Grand Prix
+OCO,Renault,38.0,2.0,HARD,26.0,True,1,9.0,True,,90.831,False,False,21.5,40.7,43.8,998.3,4.6,False,2020,4,British Grand Prix
+OCO,Renault,39.0,2.0,HARD,27.0,True,1,9.0,True,,90.705,False,False,21.3,40.2,44.1,998.3,4.3,False,2020,4,British Grand Prix
+OCO,Renault,40.0,2.0,HARD,28.0,True,1,9.0,True,,90.627,False,False,21.2,38.5,44.8,998.4,4.0,False,2020,4,British Grand Prix
+OCO,Renault,41.0,2.0,HARD,29.0,True,1,9.0,True,,90.875,False,False,20.9,38.8,44.4,998.2,2.7,False,2020,4,British Grand Prix
+OCO,Renault,42.0,2.0,HARD,30.0,True,1,9.0,True,,90.633,False,False,21.1,39.7,43.1,998.3,2.3,False,2020,4,British Grand Prix
+OCO,Renault,43.0,2.0,HARD,31.0,True,1,9.0,True,,90.781,False,False,21.6,40.2,42.7,998.3,3.3,False,2020,4,British Grand Prix
+OCO,Renault,44.0,2.0,HARD,32.0,True,1,9.0,True,,90.532,False,False,21.8,40.2,43.2,998.3,1.8,False,2020,4,British Grand Prix
+OCO,Renault,45.0,2.0,HARD,33.0,True,1,9.0,True,,90.404,False,False,21.8,39.1,43.3,998.2,2.9,False,2020,4,British Grand Prix
+OCO,Renault,46.0,2.0,HARD,34.0,True,1,8.0,True,,89.848,False,False,22.0,39.4,41.4,998.3,3.2,False,2020,4,British Grand Prix
+OCO,Renault,47.0,2.0,HARD,35.0,True,1,8.0,True,,90.145,False,False,22.1,38.7,43.3,998.1,2.7,False,2020,4,British Grand Prix
+OCO,Renault,48.0,2.0,HARD,36.0,True,12,8.0,True,,90.463,False,False,21.9,37.9,44.3,998.2,3.3,False,2020,4,British Grand Prix
+OCO,Renault,49.0,2.0,HARD,37.0,True,1,8.0,True,,89.874,False,False,21.6,37.6,44.9,998.2,1.9,False,2020,4,British Grand Prix
+OCO,Renault,50.0,2.0,HARD,38.0,True,1,8.0,True,,89.491,False,False,21.6,37.6,44.7,998.2,3.0,False,2020,4,British Grand Prix
+OCO,Renault,51.0,2.0,HARD,39.0,True,1,7.0,True,,89.66,False,False,21.4,37.3,45.3,998.1,2.8,False,2020,4,British Grand Prix
+OCO,Renault,52.0,2.0,HARD,40.0,True,1,6.0,True,,89.515,False,False,21.4,38.6,45.8,998.1,2.1,False,2020,4,British Grand Prix
+VER,Red Bull Racing,1.0,1.0,MEDIUM,4.0,False,1,3.0,False,,96.913,False,False,20.9,41.9,43.1,998.7,4.1,False,2020,4,British Grand Prix
+VER,Red Bull Racing,2.0,1.0,MEDIUM,5.0,False,124,3.0,False,,126.326,False,False,21.0,42.3,43.8,998.6,3.5,False,2020,4,British Grand Prix
+VER,Red Bull Racing,3.0,1.0,MEDIUM,6.0,False,4,3.0,False,,150.222,False,False,20.9,42.3,43.8,998.6,4.7,False,2020,4,British Grand Prix
+VER,Red Bull Racing,4.0,1.0,MEDIUM,7.0,False,4,3.0,False,,152.997,False,False,21.0,42.8,43.6,998.6,3.0,False,2020,4,British Grand Prix
+VER,Red Bull Racing,5.0,1.0,MEDIUM,8.0,False,41,3.0,False,,138.752,False,False,21.1,41.3,43.3,998.4,3.7,False,2020,4,British Grand Prix
+VER,Red Bull Racing,6.0,1.0,MEDIUM,9.0,False,1,3.0,True,,91.959,False,False,21.3,40.9,43.1,998.6,3.7,False,2020,4,British Grand Prix
+VER,Red Bull Racing,7.0,1.0,MEDIUM,10.0,False,1,3.0,True,,92.018,False,False,21.1,40.9,44.5,998.5,2.7,False,2020,4,British Grand Prix
+VER,Red Bull Racing,8.0,1.0,MEDIUM,11.0,False,1,3.0,True,,91.374,False,False,21.2,41.7,44.3,998.5,4.3,False,2020,4,British Grand Prix
+VER,Red Bull Racing,9.0,1.0,MEDIUM,12.0,False,1,3.0,True,,91.46,False,False,21.4,42.3,44.7,998.6,3.8,False,2020,4,British Grand Prix
+VER,Red Bull Racing,10.0,1.0,MEDIUM,13.0,False,1,3.0,True,,91.143,False,False,21.3,42.0,43.7,998.5,4.3,False,2020,4,British Grand Prix
+VER,Red Bull Racing,11.0,1.0,MEDIUM,14.0,False,1,3.0,True,,91.204,False,False,21.1,42.2,44.6,998.6,3.4,False,2020,4,British Grand Prix
+VER,Red Bull Racing,12.0,1.0,MEDIUM,15.0,False,124,3.0,False,,91.181,False,False,21.0,41.7,44.6,998.4,2.4,False,2020,4,British Grand Prix
+VER,Red Bull Racing,13.0,1.0,MEDIUM,16.0,False,4,3.0,False,,128.84,True,False,21.3,41.7,44.4,998.4,2.7,False,2020,4,British Grand Prix
+VER,Red Bull Racing,14.0,2.0,HARD,1.0,True,4,3.0,False,,161.018,False,True,21.3,41.7,44.2,998.4,3.4,False,2020,4,British Grand Prix
+VER,Red Bull Racing,15.0,2.0,HARD,2.0,True,4,3.0,False,,151.865,False,False,21.4,42.0,43.0,998.3,3.4,False,2020,4,British Grand Prix
+VER,Red Bull Racing,16.0,2.0,HARD,3.0,True,4,3.0,False,,157.513,False,False,21.4,42.4,42.7,998.4,4.4,False,2020,4,British Grand Prix
+VER,Red Bull Racing,17.0,2.0,HARD,4.0,True,4,3.0,False,,154.095,False,False,21.1,39.8,44.3,998.3,3.6,False,2020,4,British Grand Prix
+VER,Red Bull Racing,18.0,2.0,HARD,5.0,True,41,3.0,False,,141.921,False,False,21.0,38.5,45.3,998.3,2.5,False,2020,4,British Grand Prix
+VER,Red Bull Racing,19.0,2.0,HARD,6.0,True,1,3.0,True,,92.334,False,False,21.3,41.0,45.0,998.3,3.1,False,2020,4,British Grand Prix
+VER,Red Bull Racing,20.0,2.0,HARD,7.0,True,1,3.0,True,,91.096,False,False,21.3,40.0,45.9,998.3,1.3,False,2020,4,British Grand Prix
+VER,Red Bull Racing,21.0,2.0,HARD,8.0,True,1,3.0,True,,90.83,False,False,21.3,40.0,45.8,998.2,1.1,False,2020,4,British Grand Prix
+VER,Red Bull Racing,22.0,2.0,HARD,9.0,True,1,3.0,True,,90.503,False,False,21.8,41.6,45.1,998.2,1.5,False,2020,4,British Grand Prix
+VER,Red Bull Racing,23.0,2.0,HARD,10.0,True,1,3.0,True,,90.746,False,False,21.9,41.6,44.7,998.2,1.8,False,2020,4,British Grand Prix
+VER,Red Bull Racing,24.0,2.0,HARD,11.0,True,1,3.0,True,,91.03,False,False,21.8,41.6,45.1,998.2,3.8,False,2020,4,British Grand Prix
+VER,Red Bull Racing,25.0,2.0,HARD,12.0,True,1,3.0,True,,90.376,False,False,21.5,39.9,45.4,998.3,3.8,False,2020,4,British Grand Prix
+VER,Red Bull Racing,26.0,2.0,HARD,13.0,True,1,3.0,True,,90.415,False,False,21.3,39.5,45.6,998.2,3.2,False,2020,4,British Grand Prix
+VER,Red Bull Racing,27.0,2.0,HARD,14.0,True,1,3.0,True,,90.617,False,False,21.1,39.3,45.7,998.3,2.9,False,2020,4,British Grand Prix
+VER,Red Bull Racing,28.0,2.0,HARD,15.0,True,1,3.0,True,,90.447,False,False,20.9,37.8,44.7,998.3,2.2,False,2020,4,British Grand Prix
+VER,Red Bull Racing,29.0,2.0,HARD,16.0,True,1,3.0,True,,90.633,False,False,20.9,37.9,45.5,998.3,2.0,False,2020,4,British Grand Prix
+VER,Red Bull Racing,30.0,2.0,HARD,17.0,True,1,3.0,True,,90.417,False,False,21.1,38.3,45.3,998.3,1.8,False,2020,4,British Grand Prix
+VER,Red Bull Racing,31.0,2.0,HARD,18.0,True,1,3.0,True,,89.986,False,False,21.2,38.3,44.8,998.2,2.6,False,2020,4,British Grand Prix
+VER,Red Bull Racing,32.0,2.0,HARD,19.0,True,1,3.0,True,,90.101,False,False,21.4,40.4,44.5,998.2,2.9,False,2020,4,British Grand Prix
+VER,Red Bull Racing,33.0,2.0,HARD,20.0,True,1,3.0,True,,89.801,False,False,21.5,40.5,44.7,998.1,2.6,False,2020,4,British Grand Prix
+VER,Red Bull Racing,34.0,2.0,HARD,21.0,True,1,3.0,True,,89.783,False,False,21.2,40.7,45.2,998.2,2.1,False,2020,4,British Grand Prix
+VER,Red Bull Racing,35.0,2.0,HARD,22.0,True,1,3.0,True,,90.18,False,False,21.1,41.1,44.0,998.2,2.5,False,2020,4,British Grand Prix
+VER,Red Bull Racing,36.0,2.0,HARD,23.0,True,1,3.0,True,,89.917,False,False,21.7,41.8,43.4,998.3,4.0,False,2020,4,British Grand Prix
+VER,Red Bull Racing,37.0,2.0,HARD,24.0,True,1,3.0,True,,90.065,False,False,21.9,41.8,43.5,998.3,4.0,False,2020,4,British Grand Prix
+VER,Red Bull Racing,38.0,2.0,HARD,25.0,True,1,3.0,True,,90.24,False,False,21.5,40.7,43.8,998.3,4.6,False,2020,4,British Grand Prix
+VER,Red Bull Racing,39.0,2.0,HARD,26.0,True,1,3.0,True,,90.005,False,False,21.3,40.2,44.1,998.3,4.3,False,2020,4,British Grand Prix
+VER,Red Bull Racing,40.0,2.0,HARD,27.0,True,1,3.0,True,,89.985,False,False,21.2,38.5,44.8,998.4,4.0,False,2020,4,British Grand Prix
+VER,Red Bull Racing,41.0,2.0,HARD,28.0,True,1,3.0,True,,89.07,False,False,21.2,38.5,44.8,998.4,4.0,False,2020,4,British Grand Prix
+VER,Red Bull Racing,42.0,2.0,HARD,29.0,True,1,3.0,True,,89.389,False,False,21.1,39.7,43.1,998.3,2.3,False,2020,4,British Grand Prix
+VER,Red Bull Racing,43.0,2.0,HARD,30.0,True,1,3.0,True,,89.819,False,False,21.3,39.9,43.8,998.3,4.0,False,2020,4,British Grand Prix
+VER,Red Bull Racing,44.0,2.0,HARD,31.0,True,1,3.0,True,,89.671,False,False,21.8,40.2,43.2,998.3,1.8,False,2020,4,British Grand Prix
+VER,Red Bull Racing,45.0,2.0,HARD,32.0,True,1,3.0,True,,89.355,False,False,21.7,39.2,42.6,998.1,2.4,False,2020,4,British Grand Prix
+VER,Red Bull Racing,46.0,2.0,HARD,33.0,True,1,3.0,True,,90.046,False,False,22.0,39.4,41.4,998.3,3.2,False,2020,4,British Grand Prix
+VER,Red Bull Racing,47.0,2.0,HARD,34.0,True,1,3.0,True,,89.728,False,False,22.1,39.0,42.1,998.2,2.8,False,2020,4,British Grand Prix
+VER,Red Bull Racing,48.0,2.0,HARD,35.0,True,12,3.0,True,,89.572,False,False,21.9,37.9,44.3,998.2,3.3,False,2020,4,British Grand Prix
+VER,Red Bull Racing,49.0,2.0,HARD,36.0,True,1,3.0,True,,89.675,False,False,21.6,37.6,45.1,998.1,3.2,False,2020,4,British Grand Prix
+VER,Red Bull Racing,50.0,2.0,HARD,37.0,True,1,2.0,False,,91.697,True,False,21.6,37.6,44.7,998.2,3.0,False,2020,4,British Grand Prix
+VER,Red Bull Racing,51.0,3.0,SOFT,4.0,False,1,2.0,False,,111.712,False,True,21.4,37.3,45.3,998.2,3.6,False,2020,4,British Grand Prix
+VER,Red Bull Racing,52.0,3.0,SOFT,5.0,False,1,2.0,True,,87.097,False,False,21.4,38.6,45.8,998.1,2.1,False,2020,4,British Grand Prix
+NOR,McLaren,1.0,1.0,SOFT,4.0,False,1,7.0,False,,99.921,False,False,20.9,41.9,43.1,998.7,4.1,False,2020,4,British Grand Prix
+NOR,McLaren,2.0,1.0,SOFT,5.0,False,124,7.0,False,,129.723,False,False,21.0,42.3,43.8,998.6,3.5,False,2020,4,British Grand Prix
+NOR,McLaren,3.0,1.0,SOFT,6.0,False,4,7.0,False,,149.223,False,False,20.9,42.3,43.8,998.6,4.7,False,2020,4,British Grand Prix
+NOR,McLaren,4.0,1.0,SOFT,7.0,False,4,7.0,False,,154.623,False,False,21.0,42.8,43.6,998.6,3.0,False,2020,4,British Grand Prix
+NOR,McLaren,5.0,1.0,SOFT,8.0,False,41,7.0,False,,133.298,False,False,21.1,41.3,43.3,998.4,3.7,False,2020,4,British Grand Prix
+NOR,McLaren,6.0,1.0,SOFT,9.0,False,1,7.0,True,,94.741,False,False,21.3,40.9,43.1,998.6,3.7,False,2020,4,British Grand Prix
+NOR,McLaren,7.0,1.0,SOFT,10.0,False,1,7.0,True,,94.278,False,False,21.1,40.9,44.5,998.5,2.7,False,2020,4,British Grand Prix
+NOR,McLaren,8.0,1.0,SOFT,11.0,False,1,7.0,True,,93.053,False,False,21.2,41.7,44.3,998.5,4.3,False,2020,4,British Grand Prix
+NOR,McLaren,9.0,1.0,SOFT,12.0,False,1,7.0,True,,93.414,False,False,21.4,42.3,44.7,998.6,3.8,False,2020,4,British Grand Prix
+NOR,McLaren,10.0,1.0,SOFT,13.0,False,1,7.0,True,,93.164,False,False,21.3,42.0,43.7,998.5,4.3,False,2020,4,British Grand Prix
+NOR,McLaren,11.0,1.0,SOFT,14.0,False,1,7.0,True,,92.759,False,False,21.1,42.2,44.6,998.6,3.4,False,2020,4,British Grand Prix
+NOR,McLaren,12.0,1.0,SOFT,15.0,False,124,7.0,False,,99.733,True,False,21.0,41.7,44.6,998.4,2.4,False,2020,4,British Grand Prix
+NOR,McLaren,13.0,2.0,HARD,1.0,True,4,9.0,False,,146.132,False,True,21.5,41.8,43.6,998.4,3.8,False,2020,4,British Grand Prix
+NOR,McLaren,14.0,2.0,HARD,2.0,True,4,8.0,False,,128.388,False,False,21.4,41.7,43.3,998.4,4.0,False,2020,4,British Grand Prix
+NOR,McLaren,15.0,2.0,HARD,3.0,True,4,8.0,False,,151.245,False,False,21.4,42.0,43.0,998.3,3.4,False,2020,4,British Grand Prix
+NOR,McLaren,16.0,2.0,HARD,4.0,True,4,8.0,False,,159.804,False,False,21.4,42.4,42.7,998.4,4.4,False,2020,4,British Grand Prix
+NOR,McLaren,17.0,2.0,HARD,5.0,True,4,8.0,False,,,False,False,21.1,39.8,44.3,998.3,3.6,False,2020,4,British Grand Prix
+NOR,McLaren,18.0,2.0,HARD,6.0,True,41,8.0,False,,136.924,False,False,21.0,38.5,45.3,998.3,2.5,False,2020,4,British Grand Prix
+NOR,McLaren,19.0,2.0,HARD,7.0,True,1,7.0,True,,94.515,False,False,21.3,41.0,45.0,998.3,3.1,False,2020,4,British Grand Prix
+NOR,McLaren,20.0,2.0,HARD,8.0,True,1,7.0,True,,93.129,False,False,21.3,40.0,45.9,998.3,1.3,False,2020,4,British Grand Prix
+NOR,McLaren,21.0,2.0,HARD,9.0,True,1,7.0,True,,92.513,False,False,21.3,40.0,45.8,998.2,1.1,False,2020,4,British Grand Prix
+NOR,McLaren,22.0,2.0,HARD,10.0,True,1,7.0,True,,92.152,False,False,21.8,41.6,45.1,998.2,1.5,False,2020,4,British Grand Prix
+NOR,McLaren,23.0,2.0,HARD,11.0,True,1,7.0,True,,92.597,False,False,21.9,41.6,44.7,998.2,1.8,False,2020,4,British Grand Prix
+NOR,McLaren,24.0,2.0,HARD,12.0,True,1,6.0,True,,92.042,False,False,21.8,41.6,45.1,998.2,3.8,False,2020,4,British Grand Prix
+NOR,McLaren,25.0,2.0,HARD,13.0,True,1,6.0,True,,92.065,False,False,21.5,39.9,45.4,998.3,3.8,False,2020,4,British Grand Prix
+NOR,McLaren,26.0,2.0,HARD,14.0,True,1,6.0,True,,92.075,False,False,21.3,39.5,45.6,998.2,3.2,False,2020,4,British Grand Prix
+NOR,McLaren,27.0,2.0,HARD,15.0,True,1,6.0,True,,92.107,False,False,21.1,38.7,44.8,998.2,3.6,False,2020,4,British Grand Prix
+NOR,McLaren,28.0,2.0,HARD,16.0,True,1,6.0,True,,91.646,False,False,20.9,37.8,44.7,998.3,2.2,False,2020,4,British Grand Prix
+NOR,McLaren,29.0,2.0,HARD,17.0,True,1,6.0,True,,91.481,False,False,21.0,39.1,45.2,998.3,2.5,False,2020,4,British Grand Prix
+NOR,McLaren,30.0,2.0,HARD,18.0,True,1,6.0,True,,91.648,False,False,21.1,38.3,45.3,998.3,1.8,False,2020,4,British Grand Prix
+NOR,McLaren,31.0,2.0,HARD,19.0,True,1,6.0,True,,91.436,False,False,21.3,39.1,45.0,998.2,1.9,False,2020,4,British Grand Prix
+NOR,McLaren,32.0,2.0,HARD,20.0,True,1,6.0,True,,91.343,False,False,21.4,40.4,44.5,998.2,2.9,False,2020,4,British Grand Prix
+NOR,McLaren,33.0,2.0,HARD,21.0,True,1,6.0,True,,91.262,False,False,21.4,40.5,44.2,998.2,3.2,False,2020,4,British Grand Prix
+NOR,McLaren,34.0,2.0,HARD,22.0,True,1,6.0,True,,90.975,False,False,21.2,40.7,45.2,998.2,2.1,False,2020,4,British Grand Prix
+NOR,McLaren,35.0,2.0,HARD,23.0,True,1,6.0,True,,91.281,False,False,21.3,41.3,44.1,998.2,3.5,False,2020,4,British Grand Prix
+NOR,McLaren,36.0,2.0,HARD,24.0,True,1,6.0,True,,90.854,False,False,21.7,41.8,43.4,998.3,4.0,False,2020,4,British Grand Prix
+NOR,McLaren,37.0,2.0,HARD,25.0,True,1,6.0,True,,90.6,False,False,21.8,41.0,42.6,998.2,4.5,False,2020,4,British Grand Prix
+NOR,McLaren,38.0,2.0,HARD,26.0,True,1,6.0,True,,90.427,False,False,21.5,40.7,43.8,998.3,4.6,False,2020,4,British Grand Prix
+NOR,McLaren,39.0,2.0,HARD,27.0,True,1,6.0,True,,90.347,False,False,21.3,40.2,44.1,998.3,4.3,False,2020,4,British Grand Prix
+NOR,McLaren,40.0,2.0,HARD,28.0,True,1,6.0,True,,90.516,False,False,21.2,38.5,44.8,998.4,4.0,False,2020,4,British Grand Prix
+NOR,McLaren,41.0,2.0,HARD,29.0,True,1,6.0,True,,90.058,False,False,20.9,38.8,44.4,998.2,2.7,False,2020,4,British Grand Prix
+NOR,McLaren,42.0,2.0,HARD,30.0,True,1,6.0,True,,90.177,False,False,21.1,39.7,43.1,998.3,2.3,False,2020,4,British Grand Prix
+NOR,McLaren,43.0,2.0,HARD,31.0,True,1,6.0,True,,90.209,False,False,21.6,40.2,42.7,998.3,3.3,False,2020,4,British Grand Prix
+NOR,McLaren,44.0,2.0,HARD,32.0,True,1,6.0,True,,90.244,False,False,21.8,40.2,43.2,998.3,1.8,False,2020,4,British Grand Prix
+NOR,McLaren,45.0,2.0,HARD,33.0,True,1,6.0,True,,90.096,False,False,21.8,39.1,43.3,998.2,2.9,False,2020,4,British Grand Prix
+NOR,McLaren,46.0,2.0,HARD,34.0,True,1,6.0,True,,90.291,False,False,22.0,39.4,41.4,998.3,3.2,False,2020,4,British Grand Prix
+NOR,McLaren,47.0,2.0,HARD,35.0,True,1,6.0,True,,90.166,False,False,22.1,38.7,43.3,998.1,2.7,False,2020,4,British Grand Prix
+NOR,McLaren,48.0,2.0,HARD,36.0,True,12,6.0,True,,90.058,False,False,21.9,37.9,44.3,998.2,3.3,False,2020,4,British Grand Prix
+NOR,McLaren,49.0,2.0,HARD,37.0,True,1,7.0,True,,91.173,False,False,21.6,37.6,44.9,998.2,1.9,False,2020,4,British Grand Prix
+NOR,McLaren,50.0,2.0,HARD,38.0,True,1,7.0,True,,90.578,False,False,21.6,37.6,44.7,998.2,3.0,False,2020,4,British Grand Prix
+NOR,McLaren,51.0,2.0,HARD,39.0,True,1,5.0,True,,90.379,False,False,21.4,37.3,45.3,998.1,2.8,False,2020,4,British Grand Prix
+NOR,McLaren,52.0,2.0,HARD,40.0,True,1,5.0,True,,90.142,False,False,21.4,38.6,45.8,998.1,2.1,False,2020,4,British Grand Prix
+HAM,Mercedes,1.0,1.0,MEDIUM,4.0,False,1,1.0,False,,94.01,False,False,20.9,41.9,43.1,998.7,4.1,False,2020,4,British Grand Prix
+HAM,Mercedes,2.0,1.0,MEDIUM,5.0,False,124,1.0,False,,126.445,False,False,21.0,42.3,43.8,998.6,3.5,False,2020,4,British Grand Prix
+HAM,Mercedes,3.0,1.0,MEDIUM,6.0,False,4,1.0,False,,151.201,False,False,20.9,42.3,43.8,998.6,4.7,False,2020,4,British Grand Prix
+HAM,Mercedes,4.0,1.0,MEDIUM,7.0,False,4,1.0,False,,152.874,False,False,21.0,42.8,43.6,998.6,3.0,False,2020,4,British Grand Prix
+HAM,Mercedes,5.0,1.0,MEDIUM,8.0,False,41,1.0,False,,138.933,False,False,21.1,41.3,43.3,998.4,3.7,False,2020,4,British Grand Prix
+HAM,Mercedes,6.0,1.0,MEDIUM,9.0,False,1,1.0,True,,90.533,False,False,21.3,40.9,43.1,998.6,3.7,False,2020,4,British Grand Prix
+HAM,Mercedes,7.0,1.0,MEDIUM,10.0,False,1,1.0,True,,91.143,False,False,21.1,40.9,44.5,998.5,2.7,False,2020,4,British Grand Prix
+HAM,Mercedes,8.0,1.0,MEDIUM,11.0,False,1,1.0,True,,90.943,False,False,21.2,41.7,44.3,998.5,4.3,False,2020,4,British Grand Prix
+HAM,Mercedes,9.0,1.0,MEDIUM,12.0,False,1,1.0,True,,90.868,False,False,21.4,42.3,44.7,998.6,3.8,False,2020,4,British Grand Prix
+HAM,Mercedes,10.0,1.0,MEDIUM,13.0,False,1,1.0,True,,90.838,False,False,21.3,42.0,43.7,998.5,4.3,False,2020,4,British Grand Prix
+HAM,Mercedes,11.0,1.0,MEDIUM,14.0,False,1,1.0,True,,90.903,False,False,21.1,42.2,44.6,998.6,3.4,False,2020,4,British Grand Prix
+HAM,Mercedes,12.0,1.0,MEDIUM,15.0,False,12,1.0,True,,90.705,False,False,21.0,41.7,44.6,998.4,2.4,False,2020,4,British Grand Prix
+HAM,Mercedes,13.0,1.0,MEDIUM,16.0,False,24,1.0,False,,125.834,True,False,21.3,41.7,44.4,998.4,2.7,False,2020,4,British Grand Prix
+HAM,Mercedes,14.0,2.0,HARD,1.0,True,4,1.0,False,,167.254,False,True,21.3,41.7,44.2,998.4,3.4,False,2020,4,British Grand Prix
+HAM,Mercedes,15.0,2.0,HARD,2.0,True,4,1.0,False,,151.637,False,False,21.4,42.0,43.0,998.3,3.4,False,2020,4,British Grand Prix
+HAM,Mercedes,16.0,2.0,HARD,3.0,True,4,1.0,False,,158.09,False,False,21.4,42.4,42.7,998.4,4.4,False,2020,4,British Grand Prix
+HAM,Mercedes,17.0,2.0,HARD,4.0,True,4,1.0,False,,154.082,False,False,21.1,39.8,44.3,998.3,3.6,False,2020,4,British Grand Prix
+HAM,Mercedes,18.0,2.0,HARD,5.0,True,41,1.0,False,,142.988,False,False,21.0,38.5,45.3,998.3,2.5,False,2020,4,British Grand Prix
+HAM,Mercedes,19.0,2.0,HARD,6.0,True,1,1.0,True,,90.534,False,False,21.3,41.0,45.0,998.3,3.1,False,2020,4,British Grand Prix
+HAM,Mercedes,20.0,2.0,HARD,7.0,True,1,1.0,True,,90.371,False,False,21.3,40.0,45.9,998.3,1.3,False,2020,4,British Grand Prix
+HAM,Mercedes,21.0,2.0,HARD,8.0,True,1,1.0,True,,90.188,False,False,21.3,40.0,45.8,998.2,1.1,False,2020,4,British Grand Prix
+HAM,Mercedes,22.0,2.0,HARD,9.0,True,1,1.0,True,,90.324,False,False,21.8,41.6,45.1,998.2,1.5,False,2020,4,British Grand Prix
+HAM,Mercedes,23.0,2.0,HARD,10.0,True,1,1.0,True,,89.812,False,False,21.9,41.6,44.7,998.2,1.8,False,2020,4,British Grand Prix
+HAM,Mercedes,24.0,2.0,HARD,11.0,True,1,1.0,True,,90.127,False,False,21.8,41.6,45.1,998.2,3.8,False,2020,4,British Grand Prix
+HAM,Mercedes,25.0,2.0,HARD,12.0,True,1,1.0,True,,89.944,False,False,21.5,39.9,45.4,998.3,3.8,False,2020,4,British Grand Prix
+HAM,Mercedes,26.0,2.0,HARD,13.0,True,1,1.0,True,,90.162,False,False,21.3,39.5,45.6,998.2,3.2,False,2020,4,British Grand Prix
+HAM,Mercedes,27.0,2.0,HARD,14.0,True,1,1.0,True,,90.312,False,False,21.1,39.3,45.7,998.3,2.9,False,2020,4,British Grand Prix
+HAM,Mercedes,28.0,2.0,HARD,15.0,True,1,1.0,True,,90.266,False,False,20.9,37.8,44.7,998.3,2.2,False,2020,4,British Grand Prix
+HAM,Mercedes,29.0,2.0,HARD,16.0,True,1,1.0,True,,90.079,False,False,20.9,37.9,45.5,998.3,2.0,False,2020,4,British Grand Prix
+HAM,Mercedes,30.0,2.0,HARD,17.0,True,1,1.0,True,,89.712,False,False,21.1,38.3,45.3,998.3,1.8,False,2020,4,British Grand Prix
+HAM,Mercedes,31.0,2.0,HARD,18.0,True,1,1.0,True,,89.66,False,False,21.2,38.3,44.8,998.2,2.6,False,2020,4,British Grand Prix
+HAM,Mercedes,32.0,2.0,HARD,19.0,True,1,1.0,True,,89.995,False,False,21.4,40.4,44.5,998.2,2.9,False,2020,4,British Grand Prix
+HAM,Mercedes,33.0,2.0,HARD,20.0,True,1,1.0,True,,89.326,False,False,21.5,40.5,44.7,998.1,2.6,False,2020,4,British Grand Prix
+HAM,Mercedes,34.0,2.0,HARD,21.0,True,1,1.0,True,,89.321,False,False,21.2,40.7,45.2,998.2,2.1,False,2020,4,British Grand Prix
+HAM,Mercedes,35.0,2.0,HARD,22.0,True,1,1.0,True,,89.693,False,False,21.1,41.1,44.0,998.2,2.5,False,2020,4,British Grand Prix
+HAM,Mercedes,36.0,2.0,HARD,23.0,True,1,1.0,True,,89.688,False,False,21.7,41.8,43.4,998.3,4.0,False,2020,4,British Grand Prix
+HAM,Mercedes,37.0,2.0,HARD,24.0,True,1,1.0,True,,89.663,False,False,21.9,41.8,43.5,998.3,4.0,False,2020,4,British Grand Prix
+HAM,Mercedes,38.0,2.0,HARD,25.0,True,1,1.0,True,,89.553,False,False,21.5,40.7,43.8,998.3,4.6,False,2020,4,British Grand Prix
+HAM,Mercedes,39.0,2.0,HARD,26.0,True,1,1.0,True,,89.762,False,False,21.3,40.2,44.1,998.3,4.3,False,2020,4,British Grand Prix
+HAM,Mercedes,40.0,2.0,HARD,27.0,True,1,1.0,True,,89.282,False,False,21.2,38.5,44.8,998.4,4.0,False,2020,4,British Grand Prix
+HAM,Mercedes,41.0,2.0,HARD,28.0,True,1,1.0,True,,89.254,False,False,21.2,38.5,44.8,998.4,4.0,False,2020,4,British Grand Prix
+HAM,Mercedes,42.0,2.0,HARD,29.0,True,1,1.0,True,,89.269,False,False,21.1,39.7,43.1,998.3,2.3,False,2020,4,British Grand Prix
+HAM,Mercedes,43.0,2.0,HARD,30.0,True,1,1.0,True,,89.525,False,False,21.3,39.9,43.8,998.3,4.0,False,2020,4,British Grand Prix
+HAM,Mercedes,44.0,2.0,HARD,31.0,True,1,1.0,True,,89.364,False,False,21.8,40.2,43.2,998.3,1.8,False,2020,4,British Grand Prix
+HAM,Mercedes,45.0,2.0,HARD,32.0,True,1,1.0,True,,89.238,False,False,21.7,39.2,42.6,998.1,2.4,False,2020,4,British Grand Prix
+HAM,Mercedes,46.0,2.0,HARD,33.0,True,1,1.0,True,,89.432,False,False,22.0,39.4,41.4,998.3,3.2,False,2020,4,British Grand Prix
+HAM,Mercedes,47.0,2.0,HARD,34.0,True,1,1.0,True,,89.455,False,False,22.1,39.0,42.1,998.2,2.8,False,2020,4,British Grand Prix
+HAM,Mercedes,48.0,2.0,HARD,35.0,True,12,1.0,True,,89.821,False,False,21.9,37.9,44.3,998.2,3.3,False,2020,4,British Grand Prix
+HAM,Mercedes,49.0,2.0,HARD,36.0,True,1,1.0,True,,90.12,False,False,21.6,37.6,45.1,998.1,3.2,False,2020,4,British Grand Prix
+HAM,Mercedes,50.0,2.0,HARD,37.0,True,1,1.0,True,,91.081,False,False,21.6,37.6,44.7,998.2,3.0,False,2020,4,British Grand Prix
+HAM,Mercedes,51.0,2.0,HARD,38.0,True,1,1.0,True,,92.185,False,False,21.4,37.3,45.3,998.2,3.6,False,2020,4,British Grand Prix
+HAM,Mercedes,52.0,2.0,HARD,39.0,True,1,1.0,True,,115.484,False,False,21.4,38.6,45.8,998.1,2.1,False,2020,4,British Grand Prix
+VET,Ferrari,1.0,1.0,SOFT,4.0,False,1,10.0,False,,101.375,False,False,20.9,41.9,43.1,998.7,4.1,False,2020,4,British Grand Prix
+VET,Ferrari,2.0,1.0,SOFT,5.0,False,124,10.0,False,,131.969,False,False,21.0,42.3,43.8,998.6,3.5,False,2020,4,British Grand Prix
+VET,Ferrari,3.0,1.0,SOFT,6.0,False,4,10.0,False,,148.6,False,False,20.9,42.3,43.8,998.6,4.7,False,2020,4,British Grand Prix
+VET,Ferrari,4.0,1.0,SOFT,7.0,False,4,10.0,False,,154.962,False,False,21.0,42.8,43.6,998.6,3.0,False,2020,4,British Grand Prix
+VET,Ferrari,5.0,1.0,SOFT,8.0,False,41,10.0,False,,131.085,False,False,21.1,41.3,43.3,998.4,3.7,False,2020,4,British Grand Prix
+VET,Ferrari,6.0,1.0,SOFT,9.0,False,1,10.0,True,,95.095,False,False,21.3,40.9,43.1,998.6,3.7,False,2020,4,British Grand Prix
+VET,Ferrari,7.0,1.0,SOFT,10.0,False,1,10.0,True,,94.927,False,False,21.1,40.9,44.5,998.5,2.7,False,2020,4,British Grand Prix
+VET,Ferrari,8.0,1.0,SOFT,11.0,False,1,10.0,True,,93.528,False,False,21.2,41.7,44.3,998.5,4.3,False,2020,4,British Grand Prix
+VET,Ferrari,9.0,1.0,SOFT,12.0,False,1,10.0,True,,93.461,False,False,21.4,42.3,44.7,998.6,3.8,False,2020,4,British Grand Prix
+VET,Ferrari,10.0,1.0,SOFT,13.0,False,1,10.0,True,,93.378,False,False,21.3,42.0,43.7,998.5,4.3,False,2020,4,British Grand Prix
+VET,Ferrari,11.0,1.0,SOFT,14.0,False,1,10.0,True,,93.086,False,False,21.1,42.2,44.6,998.6,3.4,False,2020,4,British Grand Prix
+VET,Ferrari,12.0,1.0,SOFT,15.0,False,124,10.0,False,,99.509,True,False,21.0,41.7,44.6,998.4,2.4,False,2020,4,British Grand Prix
+VET,Ferrari,13.0,2.0,HARD,1.0,True,4,10.0,False,,144.723,False,True,21.5,41.8,43.6,998.4,3.8,False,2020,4,British Grand Prix
+VET,Ferrari,14.0,2.0,HARD,2.0,True,4,10.0,False,,129.879,False,False,21.4,41.7,43.3,998.4,4.0,False,2020,4,British Grand Prix
+VET,Ferrari,15.0,2.0,HARD,3.0,True,4,10.0,False,,151.302,False,False,21.4,42.0,43.0,998.3,3.4,False,2020,4,British Grand Prix
+VET,Ferrari,16.0,2.0,HARD,4.0,True,4,10.0,False,,159.411,False,False,21.4,42.4,42.7,998.4,4.4,False,2020,4,British Grand Prix
+VET,Ferrari,17.0,2.0,HARD,5.0,True,4,10.0,False,,153.542,False,False,21.1,39.8,44.3,998.3,3.6,False,2020,4,British Grand Prix
+VET,Ferrari,18.0,2.0,HARD,6.0,True,41,10.0,False,,134.104,False,False,21.0,38.5,45.3,998.3,2.5,False,2020,4,British Grand Prix
+VET,Ferrari,19.0,2.0,HARD,7.0,True,1,11.0,True,,95.95,False,False,21.3,41.0,45.0,998.3,3.1,False,2020,4,British Grand Prix
+VET,Ferrari,20.0,2.0,HARD,8.0,True,1,11.0,True,,93.666,False,False,21.3,40.0,45.9,998.3,1.3,False,2020,4,British Grand Prix
+VET,Ferrari,21.0,2.0,HARD,9.0,True,1,11.0,True,,92.635,False,False,21.3,40.0,45.8,998.2,1.1,False,2020,4,British Grand Prix
+VET,Ferrari,22.0,2.0,HARD,10.0,True,1,11.0,True,,92.489,False,False,21.8,41.6,45.1,998.2,1.5,False,2020,4,British Grand Prix
+VET,Ferrari,23.0,2.0,HARD,11.0,True,1,11.0,True,,91.939,False,False,21.9,41.6,44.7,998.2,1.8,False,2020,4,British Grand Prix
+VET,Ferrari,24.0,2.0,HARD,12.0,True,1,11.0,True,,92.479,False,False,21.8,41.6,45.1,998.2,3.8,False,2020,4,British Grand Prix
+VET,Ferrari,25.0,2.0,HARD,13.0,True,1,11.0,True,,92.431,False,False,21.3,39.5,45.6,998.2,3.2,False,2020,4,British Grand Prix
+VET,Ferrari,26.0,2.0,HARD,14.0,True,1,11.0,True,,92.263,False,False,21.3,39.5,45.6,998.2,3.2,False,2020,4,British Grand Prix
+VET,Ferrari,27.0,2.0,HARD,15.0,True,1,11.0,True,,92.336,False,False,21.1,38.7,44.8,998.2,3.6,False,2020,4,British Grand Prix
+VET,Ferrari,28.0,2.0,HARD,16.0,True,1,11.0,True,,92.029,False,False,20.9,37.8,44.7,998.3,2.2,False,2020,4,British Grand Prix
+VET,Ferrari,29.0,2.0,HARD,17.0,True,1,11.0,True,,91.785,False,False,21.0,39.1,45.2,998.3,2.5,False,2020,4,British Grand Prix
+VET,Ferrari,30.0,2.0,HARD,18.0,True,1,11.0,True,,91.83,False,False,21.1,38.3,45.3,998.3,1.8,False,2020,4,British Grand Prix
+VET,Ferrari,31.0,2.0,HARD,19.0,True,1,11.0,True,,91.96,False,False,21.3,39.1,45.0,998.2,1.9,False,2020,4,British Grand Prix
+VET,Ferrari,32.0,2.0,HARD,20.0,True,1,11.0,True,,91.42,False,False,21.4,40.4,44.5,998.2,2.9,False,2020,4,British Grand Prix
+VET,Ferrari,33.0,2.0,HARD,21.0,True,1,11.0,True,,91.401,False,False,21.4,40.5,44.2,998.2,3.2,False,2020,4,British Grand Prix
+VET,Ferrari,34.0,2.0,HARD,22.0,True,1,11.0,True,,91.085,False,False,21.2,40.7,45.2,998.2,2.1,False,2020,4,British Grand Prix
+VET,Ferrari,35.0,2.0,HARD,23.0,True,1,11.0,True,,91.77,False,False,21.3,41.3,44.1,998.2,3.5,False,2020,4,British Grand Prix
+VET,Ferrari,36.0,2.0,HARD,24.0,True,1,11.0,True,,91.328,False,False,21.7,41.8,43.4,998.3,4.0,False,2020,4,British Grand Prix
+VET,Ferrari,37.0,2.0,HARD,25.0,True,1,11.0,True,,92.152,False,False,21.8,41.0,42.6,998.2,4.5,False,2020,4,British Grand Prix
+VET,Ferrari,38.0,2.0,HARD,26.0,True,1,11.0,True,,91.856,False,False,21.5,40.7,43.8,998.3,4.6,False,2020,4,British Grand Prix
+VET,Ferrari,39.0,2.0,HARD,27.0,True,1,11.0,True,,91.186,False,False,21.3,40.2,44.1,998.3,4.3,False,2020,4,British Grand Prix
+VET,Ferrari,40.0,2.0,HARD,28.0,True,1,11.0,True,,90.752,False,False,21.2,38.5,44.8,998.4,4.0,False,2020,4,British Grand Prix
+VET,Ferrari,41.0,2.0,HARD,29.0,True,1,11.0,True,,90.609,False,False,20.9,38.8,44.4,998.2,2.7,False,2020,4,British Grand Prix
+VET,Ferrari,42.0,2.0,HARD,30.0,True,1,11.0,True,,90.776,False,False,21.3,39.9,43.8,998.3,4.0,False,2020,4,British Grand Prix
+VET,Ferrari,43.0,2.0,HARD,31.0,True,1,11.0,True,,90.973,False,False,21.6,40.2,42.7,998.3,3.3,False,2020,4,British Grand Prix
+VET,Ferrari,44.0,2.0,HARD,32.0,True,1,11.0,True,,90.537,False,False,21.7,39.2,42.6,998.1,2.4,False,2020,4,British Grand Prix
+VET,Ferrari,45.0,2.0,HARD,33.0,True,1,11.0,True,,90.761,False,False,21.8,39.1,43.3,998.2,2.9,False,2020,4,British Grand Prix
+VET,Ferrari,46.0,2.0,HARD,34.0,True,1,11.0,True,,90.666,False,False,22.1,39.0,42.1,998.2,2.8,False,2020,4,British Grand Prix
+VET,Ferrari,47.0,2.0,HARD,35.0,True,12,11.0,True,,90.601,False,False,22.1,38.7,43.3,998.1,2.7,False,2020,4,British Grand Prix
+VET,Ferrari,48.0,2.0,HARD,36.0,True,21,11.0,True,,90.757,False,False,21.6,37.6,45.1,998.1,3.2,False,2020,4,British Grand Prix
+VET,Ferrari,49.0,2.0,HARD,37.0,True,1,12.0,True,,92.228,False,False,21.6,37.6,44.9,998.2,1.9,False,2020,4,British Grand Prix
+VET,Ferrari,50.0,2.0,HARD,38.0,True,1,12.0,True,,91.547,False,False,21.4,37.3,45.3,998.2,3.6,False,2020,4,British Grand Prix
+VET,Ferrari,51.0,2.0,HARD,39.0,True,1,11.0,True,,91.225,False,False,21.4,37.3,45.3,998.1,2.8,False,2020,4,British Grand Prix
+VET,Ferrari,52.0,2.0,HARD,40.0,True,1,10.0,True,,91.782,False,False,21.7,39.1,44.0,998.2,3.4,False,2020,4,British Grand Prix
+SAI,McLaren,1.0,1.0,SOFT,4.0,False,1,5.0,False,,98.652,False,False,20.9,41.9,43.1,998.7,4.1,False,2020,4,British Grand Prix
+SAI,McLaren,2.0,1.0,SOFT,5.0,False,124,5.0,False,,128.406,False,False,21.0,42.3,43.8,998.6,3.5,False,2020,4,British Grand Prix
+SAI,McLaren,3.0,1.0,SOFT,6.0,False,4,5.0,False,,148.577,False,False,20.9,42.3,43.8,998.6,4.7,False,2020,4,British Grand Prix
+SAI,McLaren,4.0,1.0,SOFT,7.0,False,4,5.0,False,,154.053,False,False,21.0,42.8,43.6,998.6,3.0,False,2020,4,British Grand Prix
+SAI,McLaren,5.0,1.0,SOFT,8.0,False,41,5.0,False,,136.516,False,False,21.1,41.3,43.3,998.4,3.7,False,2020,4,British Grand Prix
+SAI,McLaren,6.0,1.0,SOFT,9.0,False,1,5.0,True,,93.674,False,False,21.3,40.9,43.1,998.6,3.7,False,2020,4,British Grand Prix
+SAI,McLaren,7.0,1.0,SOFT,10.0,False,1,5.0,True,,93.699,False,False,21.1,40.9,44.5,998.5,2.7,False,2020,4,British Grand Prix
+SAI,McLaren,8.0,1.0,SOFT,11.0,False,1,5.0,True,,92.917,False,False,21.2,41.7,44.3,998.5,4.3,False,2020,4,British Grand Prix
+SAI,McLaren,9.0,1.0,SOFT,12.0,False,1,5.0,True,,93.016,False,False,21.4,42.3,44.7,998.6,3.8,False,2020,4,British Grand Prix
+SAI,McLaren,10.0,1.0,SOFT,13.0,False,1,5.0,True,,92.878,False,False,21.3,42.0,43.7,998.5,4.3,False,2020,4,British Grand Prix
+SAI,McLaren,11.0,1.0,SOFT,14.0,False,1,5.0,True,,92.626,False,False,21.1,42.2,44.6,998.6,3.4,False,2020,4,British Grand Prix
+SAI,McLaren,12.0,1.0,SOFT,15.0,False,124,6.0,False,,100.877,False,False,21.0,41.7,44.6,998.4,2.4,False,2020,4,British Grand Prix
+SAI,McLaren,13.0,1.0,SOFT,16.0,False,4,5.0,False,,124.935,True,False,21.5,41.8,43.6,998.4,3.8,False,2020,4,British Grand Prix
+SAI,McLaren,14.0,2.0,HARD,1.0,True,4,6.0,False,,148.662,False,True,21.4,41.7,43.3,998.4,4.0,False,2020,4,British Grand Prix
+SAI,McLaren,15.0,2.0,HARD,2.0,True,4,6.0,False,,152.401,False,False,21.4,42.0,43.0,998.3,3.4,False,2020,4,British Grand Prix
+SAI,McLaren,16.0,2.0,HARD,3.0,True,4,6.0,False,,158.851,False,False,21.4,42.4,42.7,998.4,4.4,False,2020,4,British Grand Prix
+SAI,McLaren,17.0,2.0,HARD,4.0,True,4,6.0,False,,153.173,False,False,21.1,39.8,44.3,998.3,3.6,False,2020,4,British Grand Prix
+SAI,McLaren,18.0,2.0,HARD,5.0,True,41,6.0,False,,138.326,False,False,21.0,38.5,45.3,998.3,2.5,False,2020,4,British Grand Prix
+SAI,McLaren,19.0,2.0,HARD,6.0,True,1,6.0,True,,94.463,False,False,21.3,41.0,45.0,998.3,3.1,False,2020,4,British Grand Prix
+SAI,McLaren,20.0,2.0,HARD,7.0,True,1,6.0,True,,92.682,False,False,21.3,40.0,45.9,998.3,1.3,False,2020,4,British Grand Prix
+SAI,McLaren,21.0,2.0,HARD,8.0,True,1,6.0,True,,92.49,False,False,21.3,40.0,45.8,998.2,1.1,False,2020,4,British Grand Prix
+SAI,McLaren,22.0,2.0,HARD,9.0,True,1,5.0,True,,91.859,False,False,21.8,41.6,45.1,998.2,1.5,False,2020,4,British Grand Prix
+SAI,McLaren,23.0,2.0,HARD,10.0,True,1,5.0,True,,92.458,False,False,21.9,41.6,44.7,998.2,1.8,False,2020,4,British Grand Prix
+SAI,McLaren,24.0,2.0,HARD,11.0,True,1,5.0,True,,91.967,False,False,21.8,41.6,45.1,998.2,3.8,False,2020,4,British Grand Prix
+SAI,McLaren,25.0,2.0,HARD,12.0,True,1,5.0,True,,91.898,False,False,21.5,39.9,45.4,998.3,3.8,False,2020,4,British Grand Prix
+SAI,McLaren,26.0,2.0,HARD,13.0,True,1,5.0,True,,91.934,False,False,21.3,39.5,45.6,998.2,3.2,False,2020,4,British Grand Prix
+SAI,McLaren,27.0,2.0,HARD,14.0,True,1,5.0,True,,91.616,False,False,21.1,38.7,44.8,998.2,3.6,False,2020,4,British Grand Prix
+SAI,McLaren,28.0,2.0,HARD,15.0,True,1,5.0,True,,91.838,False,False,20.9,37.8,44.7,998.3,2.2,False,2020,4,British Grand Prix
+SAI,McLaren,29.0,2.0,HARD,16.0,True,1,5.0,True,,91.563,False,False,21.0,39.1,45.2,998.3,2.5,False,2020,4,British Grand Prix
+SAI,McLaren,30.0,2.0,HARD,17.0,True,1,5.0,True,,91.495,False,False,21.1,38.3,45.3,998.3,1.8,False,2020,4,British Grand Prix
+SAI,McLaren,31.0,2.0,HARD,18.0,True,1,5.0,True,,91.392,False,False,21.3,39.1,45.0,998.2,1.9,False,2020,4,British Grand Prix
+SAI,McLaren,32.0,2.0,HARD,19.0,True,1,5.0,True,,91.174,False,False,21.4,40.4,44.5,998.2,2.9,False,2020,4,British Grand Prix
+SAI,McLaren,33.0,2.0,HARD,20.0,True,1,5.0,True,,91.177,False,False,21.4,40.5,44.2,998.2,3.2,False,2020,4,British Grand Prix
+SAI,McLaren,34.0,2.0,HARD,21.0,True,1,5.0,True,,91.149,False,False,21.2,40.7,45.2,998.2,2.1,False,2020,4,British Grand Prix
+SAI,McLaren,35.0,2.0,HARD,22.0,True,1,5.0,True,,91.317,False,False,21.3,41.3,44.1,998.2,3.5,False,2020,4,British Grand Prix
+SAI,McLaren,36.0,2.0,HARD,23.0,True,1,5.0,True,,90.994,False,False,21.7,41.8,43.4,998.3,4.0,False,2020,4,British Grand Prix
+SAI,McLaren,37.0,2.0,HARD,24.0,True,1,5.0,True,,90.784,False,False,21.8,41.0,42.6,998.2,4.5,False,2020,4,British Grand Prix
+SAI,McLaren,38.0,2.0,HARD,25.0,True,1,5.0,True,,90.531,False,False,21.5,40.7,43.8,998.3,4.6,False,2020,4,British Grand Prix
+SAI,McLaren,39.0,2.0,HARD,26.0,True,1,5.0,True,,90.577,False,False,21.3,40.2,44.1,998.3,4.3,False,2020,4,British Grand Prix
+SAI,McLaren,40.0,2.0,HARD,27.0,True,1,5.0,True,,90.38,False,False,21.2,38.5,44.8,998.4,4.0,False,2020,4,British Grand Prix
+SAI,McLaren,41.0,2.0,HARD,28.0,True,1,5.0,True,,90.185,False,False,20.9,38.8,44.4,998.2,2.7,False,2020,4,British Grand Prix
+SAI,McLaren,42.0,2.0,HARD,29.0,True,1,5.0,True,,90.236,False,False,21.1,39.7,43.1,998.3,2.3,False,2020,4,British Grand Prix
+SAI,McLaren,43.0,2.0,HARD,30.0,True,1,5.0,True,,90.619,False,False,21.6,40.2,42.7,998.3,3.3,False,2020,4,British Grand Prix
+SAI,McLaren,44.0,2.0,HARD,31.0,True,1,5.0,True,,90.4,False,False,21.8,40.2,43.2,998.3,1.8,False,2020,4,British Grand Prix
+SAI,McLaren,45.0,2.0,HARD,32.0,True,1,5.0,True,,90.012,False,False,21.8,39.1,43.3,998.2,2.9,False,2020,4,British Grand Prix
+SAI,McLaren,46.0,2.0,HARD,33.0,True,1,5.0,True,,90.363,False,False,22.0,39.4,41.4,998.3,3.2,False,2020,4,British Grand Prix
+SAI,McLaren,47.0,2.0,HARD,34.0,True,1,5.0,True,,89.948,False,False,22.1,38.7,43.3,998.1,2.7,False,2020,4,British Grand Prix
+SAI,McLaren,48.0,2.0,HARD,35.0,True,12,5.0,True,,90.098,False,False,21.9,37.9,44.3,998.2,3.3,False,2020,4,British Grand Prix
+SAI,McLaren,49.0,2.0,HARD,36.0,True,1,5.0,True,,90.045,False,False,21.6,37.6,44.9,998.2,1.9,False,2020,4,British Grand Prix
+SAI,McLaren,50.0,2.0,HARD,37.0,True,1,5.0,True,,90.287,False,False,21.6,37.6,44.7,998.2,3.0,False,2020,4,British Grand Prix
+SAI,McLaren,51.0,2.0,HARD,38.0,True,1,6.0,False,,97.06,True,False,21.4,37.3,45.3,998.1,2.8,False,2020,4,British Grand Prix
+SAI,McLaren,52.0,3.0,MEDIUM,1.0,True,1,14.0,False,,117.423,False,True,21.4,38.6,45.8,998.1,2.1,False,2020,4,British Grand Prix
+LAT,Williams,1.0,1.0,MEDIUM,1.0,True,12,19.0,False,,105.776,False,False,20.9,41.9,43.1,998.7,4.1,False,2020,4,British Grand Prix
+LAT,Williams,2.0,1.0,MEDIUM,2.0,True,24,18.0,False,,138.757,False,False,21.0,42.3,43.8,998.6,3.5,False,2020,4,British Grand Prix
+LAT,Williams,3.0,1.0,MEDIUM,3.0,True,4,18.0,False,,150.708,False,False,20.8,42.4,43.0,998.6,2.8,False,2020,4,British Grand Prix
+LAT,Williams,4.0,1.0,MEDIUM,4.0,True,4,18.0,False,,154.814,False,False,21.0,42.8,43.6,998.6,3.0,False,2020,4,British Grand Prix
+LAT,Williams,5.0,1.0,MEDIUM,5.0,True,41,18.0,False,,122.869,False,False,21.1,41.3,44.5,998.5,2.7,False,2020,4,British Grand Prix
+LAT,Williams,6.0,1.0,MEDIUM,6.0,True,1,18.0,True,,95.352,False,False,21.3,40.9,43.1,998.6,3.7,False,2020,4,British Grand Prix
+LAT,Williams,7.0,1.0,MEDIUM,7.0,True,1,17.0,True,,94.776,False,False,21.1,40.9,44.5,998.5,2.7,False,2020,4,British Grand Prix
+LAT,Williams,8.0,1.0,MEDIUM,8.0,True,1,17.0,True,,93.672,False,False,21.2,41.7,44.3,998.5,4.3,False,2020,4,British Grand Prix
+LAT,Williams,9.0,1.0,MEDIUM,9.0,True,1,17.0,True,,94.243,False,False,21.4,42.3,44.7,998.6,3.8,False,2020,4,British Grand Prix
+LAT,Williams,10.0,1.0,MEDIUM,10.0,True,1,17.0,True,,93.964,False,False,21.3,42.0,43.7,998.5,4.3,False,2020,4,British Grand Prix
+LAT,Williams,11.0,1.0,MEDIUM,11.0,True,1,17.0,True,,93.264,False,False,21.1,42.1,43.8,998.4,2.6,False,2020,4,British Grand Prix
+LAT,Williams,12.0,1.0,MEDIUM,12.0,True,124,16.0,False,,107.83,True,False,21.0,41.7,44.6,998.4,2.4,False,2020,4,British Grand Prix
+LAT,Williams,13.0,2.0,HARD,1.0,True,4,17.0,False,,148.133,False,True,21.5,41.8,43.6,998.4,3.8,False,2020,4,British Grand Prix
+LAT,Williams,14.0,2.0,HARD,2.0,True,4,17.0,False,,119.905,False,False,21.4,41.7,43.3,998.4,4.0,False,2020,4,British Grand Prix
+LAT,Williams,15.0,2.0,HARD,3.0,True,4,17.0,False,,151.968,False,False,21.4,42.0,43.0,998.3,3.4,False,2020,4,British Grand Prix
+LAT,Williams,16.0,2.0,HARD,4.0,True,4,17.0,False,,158.734,False,False,21.4,42.4,42.7,998.4,4.4,False,2020,4,British Grand Prix
+LAT,Williams,17.0,2.0,HARD,5.0,True,4,17.0,False,,154.151,False,False,21.3,39.6,43.7,998.4,2.8,False,2020,4,British Grand Prix
+LAT,Williams,18.0,2.0,HARD,6.0,True,41,17.0,False,,127.362,False,False,21.0,38.5,45.3,998.3,2.5,False,2020,4,British Grand Prix
+LAT,Williams,19.0,2.0,HARD,7.0,True,1,17.0,True,,97.147,False,False,21.3,41.0,45.0,998.3,3.1,False,2020,4,British Grand Prix
+LAT,Williams,20.0,2.0,HARD,8.0,True,1,17.0,True,,94.695,False,False,21.3,40.0,45.9,998.3,1.3,False,2020,4,British Grand Prix
+LAT,Williams,21.0,2.0,HARD,9.0,True,1,17.0,True,,93.51,False,False,21.3,40.0,45.8,998.2,1.1,False,2020,4,British Grand Prix
+LAT,Williams,22.0,2.0,HARD,10.0,True,1,17.0,True,,93.027,False,False,21.8,41.6,45.1,998.2,1.5,False,2020,4,British Grand Prix
+LAT,Williams,23.0,2.0,HARD,11.0,True,1,17.0,True,,92.937,False,False,22.1,41.6,44.6,998.2,4.3,False,2020,4,British Grand Prix
+LAT,Williams,24.0,2.0,HARD,12.0,True,1,17.0,True,,92.793,False,False,21.8,41.6,45.1,998.2,3.8,False,2020,4,British Grand Prix
+LAT,Williams,25.0,2.0,HARD,13.0,True,1,17.0,True,,92.345,False,False,21.3,39.5,45.6,998.2,3.2,False,2020,4,British Grand Prix
+LAT,Williams,26.0,2.0,HARD,14.0,True,1,17.0,True,,92.503,False,False,21.3,39.5,45.6,998.2,3.2,False,2020,4,British Grand Prix
+LAT,Williams,27.0,2.0,HARD,15.0,True,1,17.0,True,,92.676,False,False,21.1,38.7,44.8,998.2,3.6,False,2020,4,British Grand Prix
+LAT,Williams,28.0,2.0,HARD,16.0,True,1,17.0,True,,92.895,False,False,20.9,37.8,44.7,998.3,2.2,False,2020,4,British Grand Prix
+LAT,Williams,29.0,2.0,HARD,17.0,True,1,17.0,True,,92.37,False,False,21.0,39.1,45.2,998.3,2.5,False,2020,4,British Grand Prix
+LAT,Williams,30.0,2.0,HARD,18.0,True,1,17.0,True,,92.1,False,False,21.1,38.3,45.3,998.3,1.8,False,2020,4,British Grand Prix
+LAT,Williams,31.0,2.0,HARD,19.0,True,1,16.0,True,,92.153,False,False,21.3,39.1,45.0,998.2,1.9,False,2020,4,British Grand Prix
+LAT,Williams,32.0,2.0,HARD,20.0,True,1,15.0,True,,91.562,False,False,21.4,40.4,44.5,998.2,2.9,False,2020,4,British Grand Prix
+LAT,Williams,33.0,2.0,HARD,21.0,True,1,15.0,True,,91.96,False,False,21.4,40.5,44.2,998.2,3.2,False,2020,4,British Grand Prix
+LAT,Williams,34.0,2.0,HARD,22.0,True,1,15.0,True,,92.119,False,False,21.1,41.1,44.0,998.2,2.5,False,2020,4,British Grand Prix
+LAT,Williams,35.0,2.0,HARD,23.0,True,1,15.0,True,,91.858,False,False,21.3,41.3,44.1,998.2,3.5,False,2020,4,British Grand Prix
+LAT,Williams,36.0,2.0,HARD,24.0,True,1,15.0,True,,91.993,False,False,21.9,41.8,43.5,998.3,4.0,False,2020,4,British Grand Prix
+LAT,Williams,37.0,2.0,HARD,25.0,True,1,14.0,True,,91.298,False,False,21.8,41.0,42.6,998.2,4.5,False,2020,4,British Grand Prix
+LAT,Williams,38.0,2.0,HARD,26.0,True,1,14.0,True,,91.243,False,False,21.3,40.2,44.1,998.3,4.3,False,2020,4,British Grand Prix
+LAT,Williams,39.0,2.0,HARD,27.0,True,1,14.0,True,,91.345,False,False,21.3,40.2,44.1,998.3,4.3,False,2020,4,British Grand Prix
+LAT,Williams,40.0,2.0,HARD,28.0,True,1,14.0,True,,91.082,False,False,21.2,38.5,44.8,998.4,4.0,False,2020,4,British Grand Prix
+LAT,Williams,41.0,2.0,HARD,29.0,True,1,15.0,True,,91.617,False,False,20.9,38.8,44.4,998.2,2.7,False,2020,4,British Grand Prix
+LAT,Williams,42.0,2.0,HARD,30.0,True,1,15.0,True,,91.16,False,False,21.3,39.9,43.8,998.3,4.0,False,2020,4,British Grand Prix
+LAT,Williams,43.0,2.0,HARD,31.0,True,1,15.0,True,,91.09,False,False,21.6,40.2,42.7,998.3,3.3,False,2020,4,British Grand Prix
+LAT,Williams,44.0,2.0,HARD,32.0,True,1,15.0,True,,90.501,False,False,21.7,39.2,42.6,998.1,2.4,False,2020,4,British Grand Prix
+LAT,Williams,45.0,2.0,HARD,33.0,True,1,15.0,True,,91.27,False,False,21.8,39.1,43.3,998.2,2.9,False,2020,4,British Grand Prix
+LAT,Williams,46.0,2.0,HARD,34.0,True,1,15.0,True,,91.019,False,False,22.1,39.0,42.1,998.2,2.8,False,2020,4,British Grand Prix
+LAT,Williams,47.0,2.0,HARD,35.0,True,12,15.0,True,,91.008,False,False,22.1,38.7,43.3,998.1,2.7,False,2020,4,British Grand Prix
+LAT,Williams,48.0,2.0,HARD,36.0,True,1,15.0,True,,90.871,False,False,21.6,37.6,45.1,998.1,3.2,False,2020,4,British Grand Prix
+LAT,Williams,49.0,2.0,HARD,37.0,True,1,15.0,True,,90.915,False,False,21.6,37.6,44.9,998.2,1.9,False,2020,4,British Grand Prix
+LAT,Williams,50.0,2.0,HARD,38.0,True,1,15.0,True,,91.119,False,False,21.4,37.3,45.3,998.2,3.6,False,2020,4,British Grand Prix
+LAT,Williams,51.0,2.0,HARD,39.0,True,1,15.0,True,,91.227,False,False,21.4,37.3,45.3,998.1,2.8,False,2020,4,British Grand Prix
+LAT,Williams,52.0,2.0,HARD,40.0,True,1,15.0,True,,92.146,False,False,21.7,39.1,44.0,998.2,3.4,False,2020,4,British Grand Prix
+RUS,Williams,1.0,1.0,MEDIUM,1.0,True,12,18.0,False,,105.216,False,False,20.9,41.9,43.1,998.7,4.1,False,2020,4,British Grand Prix
+RUS,Williams,2.0,1.0,MEDIUM,2.0,True,24,17.0,False,,137.923,False,False,21.0,42.3,43.8,998.6,3.5,False,2020,4,British Grand Prix
+RUS,Williams,3.0,1.0,MEDIUM,3.0,True,4,17.0,False,,150.975,False,False,20.8,42.4,43.0,998.6,2.8,False,2020,4,British Grand Prix
+RUS,Williams,4.0,1.0,MEDIUM,4.0,True,4,17.0,False,,154.25,False,False,21.0,42.8,43.6,998.6,3.0,False,2020,4,British Grand Prix
+RUS,Williams,5.0,1.0,MEDIUM,5.0,True,41,17.0,False,,123.937,False,False,21.1,41.3,44.5,998.5,2.7,False,2020,4,British Grand Prix
+RUS,Williams,6.0,1.0,MEDIUM,6.0,True,1,17.0,True,,95.055,False,False,21.3,40.9,43.1,998.6,3.7,False,2020,4,British Grand Prix
+RUS,Williams,7.0,1.0,MEDIUM,7.0,True,1,16.0,True,,94.479,False,False,21.1,40.9,44.5,998.5,2.7,False,2020,4,British Grand Prix
+RUS,Williams,8.0,1.0,MEDIUM,8.0,True,1,16.0,True,,93.527,False,False,21.2,41.7,44.3,998.5,4.3,False,2020,4,British Grand Prix
+RUS,Williams,9.0,1.0,MEDIUM,9.0,True,1,16.0,True,,93.881,False,False,21.4,42.3,44.7,998.6,3.8,False,2020,4,British Grand Prix
+RUS,Williams,10.0,1.0,MEDIUM,10.0,True,1,16.0,True,,93.647,False,False,21.3,42.0,43.7,998.5,4.3,False,2020,4,British Grand Prix
+RUS,Williams,11.0,1.0,MEDIUM,11.0,True,1,16.0,True,,93.694,False,False,21.1,42.1,43.8,998.4,2.6,False,2020,4,British Grand Prix
+RUS,Williams,12.0,1.0,MEDIUM,12.0,True,124,15.0,False,,103.329,True,False,21.0,41.7,44.6,998.4,2.4,False,2020,4,British Grand Prix
+RUS,Williams,13.0,2.0,HARD,1.0,True,4,15.0,False,,144.811,False,True,21.5,41.8,43.6,998.4,3.8,False,2020,4,British Grand Prix
+RUS,Williams,14.0,2.0,HARD,2.0,True,4,15.0,False,,126.147,False,False,21.4,41.7,43.3,998.4,4.0,False,2020,4,British Grand Prix
+RUS,Williams,15.0,2.0,HARD,3.0,True,4,15.0,False,,151.723,False,False,21.4,42.0,43.0,998.3,3.4,False,2020,4,British Grand Prix
+RUS,Williams,16.0,2.0,HARD,4.0,True,4,15.0,False,,159.796,False,False,21.4,42.4,42.7,998.4,4.4,False,2020,4,British Grand Prix
+RUS,Williams,17.0,2.0,HARD,5.0,True,4,15.0,False,,154.181,False,False,21.3,39.6,43.7,998.4,2.8,False,2020,4,British Grand Prix
+RUS,Williams,18.0,2.0,HARD,6.0,True,41,15.0,False,,128.939,False,False,21.0,38.5,45.3,998.3,2.5,False,2020,4,British Grand Prix
+RUS,Williams,19.0,2.0,HARD,7.0,True,1,16.0,True,,97.267,False,False,21.3,41.0,45.0,998.3,3.1,False,2020,4,British Grand Prix
+RUS,Williams,20.0,2.0,HARD,8.0,True,1,16.0,True,,94.245,False,False,21.3,40.0,45.9,998.3,1.3,False,2020,4,British Grand Prix
+RUS,Williams,21.0,2.0,HARD,9.0,True,1,16.0,True,,93.088,False,False,21.3,40.0,45.8,998.2,1.1,False,2020,4,British Grand Prix
+RUS,Williams,22.0,2.0,HARD,10.0,True,1,16.0,True,,93.243,False,False,21.8,41.6,45.1,998.2,1.5,False,2020,4,British Grand Prix
+RUS,Williams,23.0,2.0,HARD,11.0,True,1,16.0,True,,93.019,False,False,22.1,41.6,44.6,998.2,4.3,False,2020,4,British Grand Prix
+RUS,Williams,24.0,2.0,HARD,12.0,True,1,16.0,True,,93.046,False,False,21.8,41.6,45.1,998.2,3.8,False,2020,4,British Grand Prix
+RUS,Williams,25.0,2.0,HARD,13.0,True,1,16.0,True,,92.565,False,False,21.3,39.5,45.6,998.2,3.2,False,2020,4,British Grand Prix
+RUS,Williams,26.0,2.0,HARD,14.0,True,1,16.0,True,,92.499,False,False,21.3,39.5,45.6,998.2,3.2,False,2020,4,British Grand Prix
+RUS,Williams,27.0,2.0,HARD,15.0,True,1,15.0,True,,91.94,False,False,21.1,38.7,44.8,998.2,3.6,False,2020,4,British Grand Prix
+RUS,Williams,28.0,2.0,HARD,16.0,True,1,15.0,True,,92.047,False,False,20.9,37.8,44.7,998.3,2.2,False,2020,4,British Grand Prix
+RUS,Williams,29.0,2.0,HARD,17.0,True,1,15.0,True,,91.721,False,False,21.0,39.1,45.2,998.3,2.5,False,2020,4,British Grand Prix
+RUS,Williams,30.0,2.0,HARD,18.0,True,1,15.0,True,,91.546,False,False,21.1,38.3,45.3,998.3,1.8,False,2020,4,British Grand Prix
+RUS,Williams,31.0,2.0,HARD,19.0,True,1,14.0,True,,91.957,False,False,21.3,39.1,45.0,998.2,1.9,False,2020,4,British Grand Prix
+RUS,Williams,32.0,2.0,HARD,20.0,True,1,14.0,True,,91.683,False,False,21.4,40.4,44.5,998.2,2.9,False,2020,4,British Grand Prix
+RUS,Williams,33.0,2.0,HARD,21.0,True,1,14.0,True,,91.423,False,False,21.4,40.5,44.2,998.2,3.2,False,2020,4,British Grand Prix
+RUS,Williams,34.0,2.0,HARD,22.0,True,1,14.0,True,,91.112,False,False,21.2,40.7,45.2,998.2,2.1,False,2020,4,British Grand Prix
+RUS,Williams,35.0,2.0,HARD,23.0,True,1,14.0,True,,91.707,False,False,21.3,41.3,44.1,998.2,3.5,False,2020,4,British Grand Prix
+RUS,Williams,36.0,2.0,HARD,24.0,True,1,14.0,True,,91.759,False,False,21.7,41.8,43.4,998.3,4.0,False,2020,4,British Grand Prix
+RUS,Williams,37.0,2.0,HARD,25.0,True,1,13.0,True,,91.343,False,False,21.8,41.0,42.6,998.2,4.5,False,2020,4,British Grand Prix
+RUS,Williams,38.0,2.0,HARD,26.0,True,1,13.0,True,,91.338,False,False,21.3,40.2,44.1,998.3,4.3,False,2020,4,British Grand Prix
+RUS,Williams,39.0,2.0,HARD,27.0,True,1,13.0,True,,91.095,False,False,21.3,40.2,44.1,998.3,4.3,False,2020,4,British Grand Prix
+RUS,Williams,40.0,2.0,HARD,28.0,True,1,13.0,True,,91.038,False,False,21.2,38.5,44.8,998.4,4.0,False,2020,4,British Grand Prix
+RUS,Williams,41.0,2.0,HARD,29.0,True,1,13.0,True,,90.862,False,False,20.9,38.8,44.4,998.2,2.7,False,2020,4,British Grand Prix
+RUS,Williams,42.0,2.0,HARD,30.0,True,1,13.0,True,,91.359,False,False,21.3,39.9,43.8,998.3,4.0,False,2020,4,British Grand Prix
+RUS,Williams,43.0,2.0,HARD,31.0,True,1,13.0,True,,91.309,False,False,21.6,40.2,42.7,998.3,3.3,False,2020,4,British Grand Prix
+RUS,Williams,44.0,2.0,HARD,32.0,True,1,13.0,True,,91.099,False,False,21.7,39.2,42.6,998.1,2.4,False,2020,4,British Grand Prix
+RUS,Williams,45.0,2.0,HARD,33.0,True,1,14.0,True,,92.419,False,False,21.8,39.1,43.3,998.2,2.9,False,2020,4,British Grand Prix
+RUS,Williams,46.0,2.0,HARD,34.0,True,1,14.0,True,,91.461,False,False,22.1,39.0,42.1,998.2,2.8,False,2020,4,British Grand Prix
+RUS,Williams,47.0,2.0,HARD,35.0,True,12,14.0,True,,90.88,False,False,22.1,38.7,43.3,998.1,2.7,False,2020,4,British Grand Prix
+RUS,Williams,48.0,2.0,HARD,36.0,True,1,14.0,True,,91.146,False,False,21.6,37.6,45.1,998.1,3.2,False,2020,4,British Grand Prix
+RUS,Williams,49.0,2.0,HARD,37.0,True,1,14.0,True,,90.862,False,False,21.6,37.6,44.9,998.2,1.9,False,2020,4,British Grand Prix
+RUS,Williams,50.0,2.0,HARD,38.0,True,1,14.0,True,,91.573,False,False,21.4,37.3,45.3,998.2,3.6,False,2020,4,British Grand Prix
+RUS,Williams,51.0,2.0,HARD,39.0,True,1,14.0,True,,91.858,False,False,21.4,37.3,45.3,998.1,2.8,False,2020,4,British Grand Prix
+RUS,Williams,52.0,2.0,HARD,40.0,True,1,13.0,True,,92.268,False,False,21.7,39.1,44.0,998.2,3.4,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,1.0,1.0,MEDIUM,1.0,True,12,17.0,False,,104.681,False,False,20.9,41.9,43.1,998.7,4.1,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,2.0,1.0,MEDIUM,2.0,True,24,16.0,False,,137.416,False,False,21.0,42.3,43.8,998.6,3.5,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,3.0,1.0,MEDIUM,3.0,True,4,16.0,False,,150.462,False,False,20.8,42.4,43.0,998.6,2.8,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,4.0,1.0,MEDIUM,4.0,True,4,16.0,False,,154.132,False,False,21.0,42.8,43.6,998.6,3.0,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,5.0,1.0,MEDIUM,5.0,True,41,16.0,False,,125.243,False,False,21.1,41.3,44.5,998.5,2.7,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,6.0,1.0,MEDIUM,6.0,True,1,16.0,True,,94.648,False,False,21.3,40.9,43.1,998.6,3.7,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,7.0,1.0,MEDIUM,7.0,True,1,15.0,True,,94.393,False,False,21.1,40.9,44.5,998.5,2.7,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,8.0,1.0,MEDIUM,8.0,True,1,15.0,True,,93.674,False,False,21.2,41.7,44.3,998.5,4.3,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,9.0,1.0,MEDIUM,9.0,True,1,15.0,True,,93.527,False,False,21.4,42.3,44.7,998.6,3.8,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,10.0,1.0,MEDIUM,10.0,True,1,15.0,True,,93.528,False,False,21.3,42.0,43.7,998.5,4.3,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,11.0,1.0,MEDIUM,11.0,True,1,15.0,True,,93.314,False,False,21.1,42.1,43.8,998.4,2.6,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,12.0,1.0,MEDIUM,12.0,True,124,13.0,False,,104.246,True,False,21.0,41.7,44.6,998.4,2.4,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,13.0,2.0,HARD,1.0,True,4,16.0,False,,151.039,False,True,21.5,41.8,43.6,998.4,3.8,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,14.0,2.0,HARD,2.0,True,4,16.0,False,,122.097,False,False,21.4,41.7,43.3,998.4,4.0,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,15.0,2.0,HARD,3.0,True,4,16.0,False,,151.24,False,False,21.4,42.0,43.0,998.3,3.4,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,16.0,2.0,HARD,4.0,True,4,16.0,False,,159.999,False,False,21.4,42.4,42.7,998.4,4.4,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,17.0,2.0,HARD,5.0,True,4,16.0,False,,154.087,False,False,21.3,39.6,43.7,998.4,2.8,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,18.0,2.0,HARD,6.0,True,41,16.0,False,,128.167,False,False,21.0,38.5,45.3,998.3,2.5,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,19.0,2.0,HARD,7.0,True,1,15.0,True,,95.995,False,False,21.3,41.0,45.0,998.3,3.1,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,20.0,2.0,HARD,8.0,True,1,15.0,True,,94.126,False,False,21.3,40.0,45.9,998.3,1.3,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,21.0,2.0,HARD,9.0,True,1,15.0,True,,93.056,False,False,21.3,40.0,45.8,998.2,1.1,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,22.0,2.0,HARD,10.0,True,1,15.0,True,,92.719,False,False,21.8,41.6,45.1,998.2,1.5,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,23.0,2.0,HARD,11.0,True,1,15.0,True,,93.912,False,False,22.1,41.6,44.6,998.2,4.3,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,24.0,2.0,HARD,12.0,True,1,15.0,True,,92.919,False,False,21.8,41.6,45.1,998.2,3.8,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,25.0,2.0,HARD,13.0,True,1,15.0,True,,92.637,False,False,21.3,39.5,45.6,998.2,3.2,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,26.0,2.0,HARD,14.0,True,1,15.0,True,,92.501,False,False,21.3,39.5,45.6,998.2,3.2,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,27.0,2.0,HARD,15.0,True,1,16.0,True,,93.448,False,False,21.1,38.7,44.8,998.2,3.6,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,28.0,2.0,HARD,16.0,True,1,16.0,True,,92.877,False,False,20.9,37.8,44.7,998.3,2.2,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,29.0,2.0,HARD,17.0,True,1,16.0,True,,92.104,False,False,21.0,39.1,45.2,998.3,2.5,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,30.0,2.0,HARD,18.0,True,1,16.0,True,,92.254,False,False,21.1,38.3,45.3,998.3,1.8,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,31.0,2.0,HARD,19.0,True,1,15.0,True,,92.259,False,False,21.3,39.1,45.0,998.2,1.9,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,32.0,2.0,HARD,20.0,True,1,16.0,True,,93.041,False,False,21.4,40.4,44.5,998.2,2.9,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,33.0,2.0,HARD,21.0,True,1,16.0,True,,92.315,False,False,21.4,40.5,44.2,998.2,3.2,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,34.0,2.0,HARD,22.0,True,1,16.0,True,,92.497,False,False,21.1,41.1,44.0,998.2,2.5,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,35.0,2.0,HARD,23.0,True,1,16.0,True,,92.691,False,False,21.3,41.3,44.1,998.2,3.5,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,36.0,2.0,HARD,24.0,True,1,16.0,True,,91.974,False,False,21.9,41.8,43.5,998.3,4.0,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,37.0,2.0,HARD,25.0,True,1,15.0,True,,91.675,False,False,21.8,41.0,42.6,998.2,4.5,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,38.0,2.0,HARD,26.0,True,1,15.0,True,,91.798,False,False,21.3,40.2,44.1,998.3,4.3,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,39.0,2.0,HARD,27.0,True,1,16.0,True,,92.524,False,False,21.3,40.2,44.1,998.3,4.3,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,40.0,2.0,HARD,28.0,True,1,16.0,True,,91.788,False,False,21.2,38.5,44.8,998.4,4.0,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,41.0,2.0,HARD,29.0,True,1,16.0,True,,91.718,False,False,20.9,38.8,44.4,998.2,2.7,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,42.0,2.0,HARD,30.0,True,1,16.0,True,,92.292,False,False,21.3,39.9,43.8,998.3,4.0,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,43.0,2.0,HARD,31.0,True,1,16.0,True,,91.7,False,False,21.6,40.2,42.7,998.3,3.3,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,44.0,2.0,HARD,32.0,True,1,17.0,True,,92.058,False,False,21.7,39.2,42.6,998.1,2.4,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,45.0,2.0,HARD,33.0,True,1,17.0,True,,91.859,False,False,21.8,39.1,43.3,998.2,2.9,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,46.0,2.0,HARD,34.0,True,1,17.0,True,,91.494,False,False,22.1,39.0,42.1,998.2,2.8,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,47.0,2.0,HARD,35.0,True,12,17.0,False,,114.836,True,False,22.1,38.7,43.3,998.1,2.7,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,48.0,3.0,SOFT,1.0,True,1,17.0,False,,128.309,False,True,21.6,37.6,45.1,998.1,3.2,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,49.0,3.0,SOFT,2.0,True,1,17.0,True,,89.973,False,False,21.4,37.3,45.3,998.2,3.6,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,50.0,3.0,SOFT,3.0,True,1,17.0,True,,92.679,False,False,21.4,37.3,45.3,998.1,2.8,False,2020,4,British Grand Prix
+RAI,Alfa Romeo Racing,51.0,3.0,SOFT,4.0,True,1,17.0,True,,96.344,False,False,21.7,39.1,44.0,998.2,3.4,False,2020,4,British Grand Prix
+BOT,Mercedes,1.0,1.0,MEDIUM,4.0,False,1,2.0,False,,95.364,False,False,20.9,41.9,43.1,998.7,4.1,False,2020,4,British Grand Prix
+BOT,Mercedes,2.0,1.0,MEDIUM,5.0,False,124,2.0,False,,126.276,False,False,21.0,42.3,43.8,998.6,3.5,False,2020,4,British Grand Prix
+BOT,Mercedes,3.0,1.0,MEDIUM,6.0,False,4,2.0,False,,150.518,False,False,20.9,42.3,43.8,998.6,4.7,False,2020,4,British Grand Prix
+BOT,Mercedes,4.0,1.0,MEDIUM,7.0,False,4,2.0,False,,153.304,False,False,21.0,42.8,43.6,998.6,3.0,False,2020,4,British Grand Prix
+BOT,Mercedes,5.0,1.0,MEDIUM,8.0,False,41,2.0,False,,138.71,False,False,21.1,41.3,43.3,998.4,3.7,False,2020,4,British Grand Prix
+BOT,Mercedes,6.0,1.0,MEDIUM,9.0,False,1,2.0,True,,90.858,False,False,21.3,40.9,43.1,998.6,3.7,False,2020,4,British Grand Prix
+BOT,Mercedes,7.0,1.0,MEDIUM,10.0,False,1,2.0,True,,91.622,False,False,21.1,40.9,44.5,998.5,2.7,False,2020,4,British Grand Prix
+BOT,Mercedes,8.0,1.0,MEDIUM,11.0,False,1,2.0,True,,90.961,False,False,21.2,41.7,44.3,998.5,4.3,False,2020,4,British Grand Prix
+BOT,Mercedes,9.0,1.0,MEDIUM,12.0,False,1,2.0,True,,91.039,False,False,21.4,42.3,44.7,998.6,3.8,False,2020,4,British Grand Prix
+BOT,Mercedes,10.0,1.0,MEDIUM,13.0,False,1,2.0,True,,90.883,False,False,21.3,42.0,43.7,998.5,4.3,False,2020,4,British Grand Prix
+BOT,Mercedes,11.0,1.0,MEDIUM,14.0,False,1,2.0,True,,90.518,False,False,21.1,42.2,44.6,998.6,3.4,False,2020,4,British Grand Prix
+BOT,Mercedes,12.0,1.0,MEDIUM,15.0,False,12,2.0,True,,90.968,False,False,21.0,41.7,44.6,998.4,2.4,False,2020,4,British Grand Prix
+BOT,Mercedes,13.0,1.0,MEDIUM,16.0,False,24,2.0,False,,128.489,True,False,21.3,41.7,44.4,998.4,2.7,False,2020,4,British Grand Prix
+BOT,Mercedes,14.0,2.0,HARD,1.0,True,4,2.0,False,,164.825,False,True,21.3,41.7,44.2,998.4,3.4,False,2020,4,British Grand Prix
+BOT,Mercedes,15.0,2.0,HARD,2.0,True,4,2.0,False,,152.049,False,False,21.4,42.0,43.0,998.3,3.4,False,2020,4,British Grand Prix
+BOT,Mercedes,16.0,2.0,HARD,3.0,True,4,2.0,False,,157.114,False,False,21.4,42.4,42.7,998.4,4.4,False,2020,4,British Grand Prix
+BOT,Mercedes,17.0,2.0,HARD,4.0,True,4,2.0,False,,154.13,False,False,21.1,39.8,44.3,998.3,3.6,False,2020,4,British Grand Prix
+BOT,Mercedes,18.0,2.0,HARD,5.0,True,41,2.0,False,,142.431,False,False,21.0,38.5,45.3,998.3,2.5,False,2020,4,British Grand Prix
+BOT,Mercedes,19.0,2.0,HARD,6.0,True,1,2.0,True,,90.959,False,False,21.3,41.0,45.0,998.3,3.1,False,2020,4,British Grand Prix
+BOT,Mercedes,20.0,2.0,HARD,7.0,True,1,2.0,True,,90.392,False,False,21.3,40.0,45.9,998.3,1.3,False,2020,4,British Grand Prix
+BOT,Mercedes,21.0,2.0,HARD,8.0,True,1,2.0,True,,90.415,False,False,21.3,40.0,45.8,998.2,1.1,False,2020,4,British Grand Prix
+BOT,Mercedes,22.0,2.0,HARD,9.0,True,1,2.0,True,,90.058,False,False,21.8,41.6,45.1,998.2,1.5,False,2020,4,British Grand Prix
+BOT,Mercedes,23.0,2.0,HARD,10.0,True,1,2.0,True,,89.988,False,False,21.9,41.6,44.7,998.2,1.8,False,2020,4,British Grand Prix
+BOT,Mercedes,24.0,2.0,HARD,11.0,True,1,2.0,True,,90.506,False,False,21.8,41.6,45.1,998.2,3.8,False,2020,4,British Grand Prix
+BOT,Mercedes,25.0,2.0,HARD,12.0,True,1,2.0,True,,90.232,False,False,21.5,39.9,45.4,998.3,3.8,False,2020,4,British Grand Prix
+BOT,Mercedes,26.0,2.0,HARD,13.0,True,1,2.0,True,,90.444,False,False,21.3,39.5,45.6,998.2,3.2,False,2020,4,British Grand Prix
+BOT,Mercedes,27.0,2.0,HARD,14.0,True,1,2.0,True,,90.164,False,False,21.1,39.3,45.7,998.3,2.9,False,2020,4,British Grand Prix
+BOT,Mercedes,28.0,2.0,HARD,15.0,True,1,2.0,True,,89.764,False,False,20.9,37.8,44.7,998.3,2.2,False,2020,4,British Grand Prix
+BOT,Mercedes,29.0,2.0,HARD,16.0,True,1,2.0,True,,89.944,False,False,20.9,37.9,45.5,998.3,2.0,False,2020,4,British Grand Prix
+BOT,Mercedes,30.0,2.0,HARD,17.0,True,1,2.0,True,,89.934,False,False,21.1,38.3,45.3,998.3,1.8,False,2020,4,British Grand Prix
+BOT,Mercedes,31.0,2.0,HARD,18.0,True,1,2.0,True,,89.719,False,False,21.2,38.3,44.8,998.2,2.6,False,2020,4,British Grand Prix
+BOT,Mercedes,32.0,2.0,HARD,19.0,True,1,2.0,True,,89.617,False,False,21.4,40.4,44.5,998.2,2.9,False,2020,4,British Grand Prix
+BOT,Mercedes,33.0,2.0,HARD,20.0,True,1,2.0,True,,89.579,False,False,21.5,40.5,44.7,998.1,2.6,False,2020,4,British Grand Prix
+BOT,Mercedes,34.0,2.0,HARD,21.0,True,1,2.0,True,,89.608,False,False,21.2,40.7,45.2,998.2,2.1,False,2020,4,British Grand Prix
+BOT,Mercedes,35.0,2.0,HARD,22.0,True,1,2.0,True,,89.463,False,False,21.1,41.1,44.0,998.2,2.5,False,2020,4,British Grand Prix
+BOT,Mercedes,36.0,2.0,HARD,23.0,True,1,2.0,True,,89.765,False,False,21.7,41.8,43.4,998.3,4.0,False,2020,4,British Grand Prix
+BOT,Mercedes,37.0,2.0,HARD,24.0,True,1,2.0,True,,89.881,False,False,21.9,41.8,43.5,998.3,4.0,False,2020,4,British Grand Prix
+BOT,Mercedes,38.0,2.0,HARD,25.0,True,1,2.0,True,,89.508,False,False,21.5,40.7,43.8,998.3,4.6,False,2020,4,British Grand Prix
+BOT,Mercedes,39.0,2.0,HARD,26.0,True,1,2.0,True,,89.907,False,False,21.3,40.2,44.1,998.3,4.3,False,2020,4,British Grand Prix
+BOT,Mercedes,40.0,2.0,HARD,27.0,True,1,2.0,True,,89.892,False,False,21.2,38.5,44.8,998.4,4.0,False,2020,4,British Grand Prix
+BOT,Mercedes,41.0,2.0,HARD,28.0,True,1,2.0,True,,89.265,False,False,21.2,38.5,44.8,998.4,4.0,False,2020,4,British Grand Prix
+BOT,Mercedes,42.0,2.0,HARD,29.0,True,1,2.0,True,,89.296,False,False,21.1,39.7,43.1,998.3,2.3,False,2020,4,British Grand Prix
+BOT,Mercedes,43.0,2.0,HARD,30.0,True,1,2.0,True,,89.723,False,False,21.3,39.9,43.8,998.3,4.0,False,2020,4,British Grand Prix
+BOT,Mercedes,44.0,2.0,HARD,31.0,True,1,2.0,True,,89.78,False,False,21.8,40.2,43.2,998.3,1.8,False,2020,4,British Grand Prix
+BOT,Mercedes,45.0,2.0,HARD,32.0,True,1,2.0,True,,89.739,False,False,21.7,39.2,42.6,998.1,2.4,False,2020,4,British Grand Prix
+BOT,Mercedes,46.0,2.0,HARD,33.0,True,1,2.0,True,,90.164,False,False,22.0,39.4,41.4,998.3,3.2,False,2020,4,British Grand Prix
+BOT,Mercedes,47.0,2.0,HARD,34.0,True,1,2.0,True,,90.271,False,False,22.1,39.0,42.1,998.2,2.8,False,2020,4,British Grand Prix
+BOT,Mercedes,48.0,2.0,HARD,35.0,True,12,2.0,True,,91.797,False,False,21.9,37.9,44.3,998.2,3.3,False,2020,4,British Grand Prix
+BOT,Mercedes,49.0,2.0,HARD,36.0,True,1,2.0,True,,91.051,False,False,21.6,37.6,45.1,998.1,3.2,False,2020,4,British Grand Prix
+BOT,Mercedes,50.0,2.0,HARD,37.0,True,1,4.0,False,,126.242,True,False,21.6,37.6,44.7,998.2,3.0,False,2020,4,British Grand Prix
+BOT,Mercedes,51.0,3.0,SOFT,4.0,False,1,12.0,False,,116.238,False,True,21.4,37.3,45.3,998.1,2.8,False,2020,4,British Grand Prix
+BOT,Mercedes,52.0,3.0,SOFT,5.0,False,1,11.0,True,,90.086,False,False,21.7,39.1,44.0,998.2,3.4,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,1.0,1.0,MEDIUM,1.0,True,1,16.0,False,,104.267,False,False,20.9,41.9,43.1,998.7,4.1,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,2.0,1.0,MEDIUM,2.0,True,124,15.0,False,,136.618,False,False,21.0,42.3,43.8,998.6,3.5,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,3.0,1.0,MEDIUM,3.0,True,4,15.0,False,,150.42,False,False,20.8,42.4,43.0,998.6,2.8,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,4.0,1.0,MEDIUM,4.0,True,4,15.0,False,,154.305,False,False,21.0,42.8,43.6,998.6,3.0,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,5.0,1.0,MEDIUM,5.0,True,41,15.0,False,,125.987,False,False,21.1,41.3,44.5,998.5,2.7,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,6.0,1.0,MEDIUM,6.0,True,1,15.0,True,,94.525,False,False,21.3,40.9,43.1,998.6,3.7,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,7.0,1.0,MEDIUM,7.0,True,1,14.0,True,,94.24,False,False,21.1,40.9,44.5,998.5,2.7,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,8.0,1.0,MEDIUM,8.0,True,1,14.0,True,,93.672,False,False,21.2,41.7,44.3,998.5,4.3,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,9.0,1.0,MEDIUM,9.0,True,1,14.0,True,,93.467,False,False,21.4,42.3,44.7,998.6,3.8,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,10.0,1.0,MEDIUM,10.0,True,1,14.0,True,,93.607,False,False,21.3,42.0,43.7,998.5,4.3,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,11.0,1.0,MEDIUM,11.0,True,1,14.0,True,,93.605,False,False,21.1,42.1,43.8,998.4,2.6,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,12.0,1.0,MEDIUM,12.0,True,124,14.0,False,,104.987,False,False,21.0,41.7,44.6,998.4,2.4,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,13.0,1.0,MEDIUM,13.0,True,4,7.0,False,,128.326,False,False,21.5,41.8,43.6,998.4,3.8,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,14.0,1.0,MEDIUM,14.0,True,4,5.0,False,,130.741,False,False,21.4,41.7,43.3,998.4,4.0,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,15.0,1.0,MEDIUM,15.0,True,4,5.0,False,,151.069,False,False,21.4,42.0,43.0,998.3,3.4,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,16.0,1.0,MEDIUM,16.0,True,4,5.0,False,,159.117,False,False,21.4,42.4,42.7,998.4,4.4,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,17.0,1.0,MEDIUM,17.0,True,4,5.0,False,,153.187,False,False,21.1,39.8,44.3,998.3,3.6,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,18.0,1.0,MEDIUM,18.0,True,41,5.0,False,,139.878,False,False,21.0,38.5,45.3,998.3,2.5,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,19.0,1.0,MEDIUM,19.0,True,1,5.0,True,,94.042,False,False,21.3,41.0,45.0,998.3,3.1,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,20.0,1.0,MEDIUM,20.0,True,1,5.0,True,,92.647,False,False,21.3,40.0,45.9,998.3,1.3,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,21.0,1.0,MEDIUM,21.0,True,1,5.0,True,,92.736,False,False,21.3,40.0,45.8,998.2,1.1,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,22.0,1.0,MEDIUM,22.0,True,1,6.0,True,,93.137,False,False,21.8,41.6,45.1,998.2,1.5,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,23.0,1.0,MEDIUM,23.0,True,1,6.0,True,,92.632,False,False,21.9,41.6,44.7,998.2,1.8,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,24.0,1.0,MEDIUM,24.0,True,1,7.0,True,,93.129,False,False,21.8,41.6,45.1,998.2,3.8,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,25.0,1.0,MEDIUM,25.0,True,1,7.0,True,,92.537,False,False,21.5,39.9,45.4,998.3,3.8,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,26.0,1.0,MEDIUM,26.0,True,1,7.0,True,,92.307,False,False,21.3,39.5,45.6,998.2,3.2,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,27.0,1.0,MEDIUM,27.0,True,1,7.0,True,,91.885,False,False,21.1,38.7,44.8,998.2,3.6,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,28.0,1.0,MEDIUM,28.0,True,1,7.0,True,,91.76,False,False,20.9,37.8,44.7,998.3,2.2,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,29.0,1.0,MEDIUM,29.0,True,1,7.0,True,,91.708,False,False,21.0,39.1,45.2,998.3,2.5,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,30.0,1.0,MEDIUM,30.0,True,1,7.0,True,,91.447,False,False,21.1,38.3,45.3,998.3,1.8,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,31.0,1.0,MEDIUM,31.0,True,1,7.0,True,,91.398,False,False,21.3,39.1,45.0,998.2,1.9,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,32.0,1.0,MEDIUM,32.0,True,1,7.0,True,,91.447,False,False,21.4,40.4,44.5,998.2,2.9,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,33.0,1.0,MEDIUM,33.0,True,1,7.0,True,,91.124,False,False,21.4,40.5,44.2,998.2,3.2,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,34.0,1.0,MEDIUM,34.0,True,1,7.0,True,,91.067,False,False,21.2,40.7,45.2,998.2,2.1,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,35.0,1.0,MEDIUM,35.0,True,1,7.0,True,,91.662,False,False,21.3,41.3,44.1,998.2,3.5,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,36.0,1.0,MEDIUM,36.0,True,1,9.0,False,,93.318,True,False,21.7,41.8,43.4,998.3,4.0,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,37.0,2.0,HARD,1.0,True,1,17.0,False,,118.576,False,True,21.8,41.0,42.6,998.2,4.5,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,38.0,2.0,HARD,2.0,True,1,17.0,True,,90.862,False,False,21.3,40.2,44.1,998.3,4.3,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,39.0,2.0,HARD,3.0,True,1,17.0,True,,90.365,False,False,21.3,40.2,44.1,998.3,4.3,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,40.0,2.0,HARD,4.0,True,1,17.0,True,,90.148,False,False,21.2,38.5,44.8,998.4,4.0,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,41.0,2.0,HARD,5.0,True,1,17.0,True,,89.919,False,False,20.9,38.8,44.4,998.2,2.7,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,42.0,2.0,HARD,6.0,True,1,17.0,True,,90.644,False,False,21.3,39.9,43.8,998.3,4.0,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,43.0,2.0,HARD,7.0,True,1,17.0,True,,90.84,False,False,21.6,40.2,42.7,998.3,3.3,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,44.0,2.0,HARD,8.0,True,1,16.0,True,,90.57,False,False,21.7,39.2,42.6,998.1,2.4,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,45.0,2.0,HARD,9.0,True,1,16.0,True,,90.321,False,False,21.8,39.1,43.3,998.2,2.9,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,46.0,2.0,HARD,10.0,True,1,16.0,True,,89.965,False,False,22.1,39.0,42.1,998.2,2.8,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,47.0,2.0,HARD,11.0,True,12,16.0,True,,90.261,False,False,22.1,38.7,43.3,998.1,2.7,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,48.0,2.0,HARD,12.0,True,1,16.0,True,,90.062,False,False,21.6,37.6,45.1,998.1,3.2,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,49.0,2.0,HARD,13.0,True,1,16.0,True,,89.782,False,False,21.6,37.6,44.9,998.2,1.9,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,50.0,2.0,HARD,14.0,True,1,16.0,True,,90.013,False,False,21.4,37.3,45.3,998.2,3.6,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,51.0,2.0,HARD,15.0,True,1,16.0,True,,90.318,False,False,21.4,37.3,45.3,998.1,2.8,False,2020,4,British Grand Prix
+GRO,Haas F1 Team,52.0,2.0,HARD,16.0,True,1,16.0,True,,91.686,False,False,21.7,39.1,44.0,998.2,3.4,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,1.0,1.0,MEDIUM,1.0,True,1,13.0,False,,103.369,False,False,20.9,41.9,43.1,998.7,4.1,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,2.0,1.0,MEDIUM,2.0,True,124,13.0,False,,134.228,False,False,21.0,42.3,43.8,998.6,3.5,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,3.0,1.0,MEDIUM,3.0,True,4,13.0,False,,149.7,False,False,20.9,42.3,43.8,998.6,4.7,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,4.0,1.0,MEDIUM,4.0,True,4,13.0,False,,154.31,False,False,21.0,42.8,43.6,998.6,3.0,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,5.0,1.0,MEDIUM,5.0,True,41,13.0,False,,128.087,False,False,21.1,41.3,44.5,998.5,2.7,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,6.0,1.0,MEDIUM,6.0,True,1,12.0,True,,95.001,False,False,21.3,40.9,43.1,998.6,3.7,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,7.0,1.0,MEDIUM,7.0,True,1,12.0,True,,94.52,False,False,21.1,40.9,44.5,998.5,2.7,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,8.0,1.0,MEDIUM,8.0,True,1,12.0,True,,93.506,False,False,21.2,41.7,44.3,998.5,4.3,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,9.0,1.0,MEDIUM,9.0,True,1,12.0,True,,93.445,False,False,21.4,42.3,44.7,998.6,3.8,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,10.0,1.0,MEDIUM,10.0,True,1,12.0,True,,93.621,False,False,21.3,42.0,43.7,998.5,4.3,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,11.0,1.0,MEDIUM,11.0,True,1,13.0,True,,93.955,False,False,21.1,42.2,44.6,998.6,3.4,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,12.0,1.0,MEDIUM,12.0,True,124,12.0,False,,99.88,True,False,21.0,41.7,44.6,998.4,2.4,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,13.0,2.0,HARD,1.0,True,4,12.0,False,,146.229,False,True,21.5,41.8,43.6,998.4,3.8,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,14.0,2.0,HARD,2.0,True,4,12.0,False,,127.745,False,False,21.4,41.7,43.3,998.4,4.0,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,15.0,2.0,HARD,3.0,True,4,12.0,False,,151.331,False,False,21.4,42.0,43.0,998.3,3.4,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,16.0,2.0,HARD,4.0,True,4,12.0,False,,159.985,False,False,21.4,42.4,42.7,998.4,4.4,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,17.0,2.0,HARD,5.0,True,4,12.0,False,,153.418,False,False,21.1,39.8,44.3,998.3,3.6,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,18.0,2.0,HARD,6.0,True,41,12.0,False,,132.137,False,False,21.0,38.5,45.3,998.3,2.5,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,19.0,2.0,HARD,7.0,True,1,12.0,True,,95.792,False,False,21.3,41.0,45.0,998.3,3.1,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,20.0,2.0,HARD,8.0,True,1,12.0,True,,94.027,False,False,21.3,40.0,45.9,998.3,1.3,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,21.0,2.0,HARD,9.0,True,1,12.0,True,,92.582,False,False,21.3,40.0,45.8,998.2,1.1,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,22.0,2.0,HARD,10.0,True,1,12.0,True,,92.693,False,False,21.8,41.6,45.1,998.2,1.5,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,23.0,2.0,HARD,11.0,True,1,12.0,True,,92.158,False,False,21.9,41.6,44.7,998.2,1.8,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,24.0,2.0,HARD,12.0,True,1,12.0,True,,92.206,False,False,21.8,41.6,45.1,998.2,3.8,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,25.0,2.0,HARD,13.0,True,1,12.0,True,,92.323,False,False,21.3,39.5,45.6,998.2,3.2,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,26.0,2.0,HARD,14.0,True,1,12.0,True,,92.258,False,False,21.3,39.5,45.6,998.2,3.2,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,27.0,2.0,HARD,15.0,True,1,12.0,True,,92.276,False,False,21.1,38.7,44.8,998.2,3.6,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,28.0,2.0,HARD,16.0,True,1,12.0,True,,92.249,False,False,20.9,37.8,44.7,998.3,2.2,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,29.0,2.0,HARD,17.0,True,1,12.0,True,,91.913,False,False,21.0,39.1,45.2,998.3,2.5,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,30.0,2.0,HARD,18.0,True,1,14.0,True,,92.614,False,False,21.1,38.3,45.3,998.3,1.8,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,31.0,2.0,HARD,19.0,True,1,13.0,True,,92.275,False,False,21.3,39.1,45.0,998.2,1.9,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,32.0,2.0,HARD,20.0,True,1,13.0,True,,91.808,False,False,21.4,40.4,44.5,998.2,2.9,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,33.0,2.0,HARD,21.0,True,1,13.0,True,,91.548,False,False,21.4,40.5,44.2,998.2,3.2,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,34.0,2.0,HARD,22.0,True,1,13.0,True,,91.633,False,False,21.2,40.7,45.2,998.2,2.1,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,35.0,2.0,HARD,23.0,True,1,13.0,True,,91.905,False,False,21.3,41.3,44.1,998.2,3.5,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,36.0,2.0,HARD,24.0,True,1,13.0,True,,91.718,False,False,21.7,41.8,43.4,998.3,4.0,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,37.0,2.0,HARD,25.0,True,1,12.0,True,,91.72,False,False,21.8,41.0,42.6,998.2,4.5,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,38.0,2.0,HARD,26.0,True,1,12.0,True,,91.401,False,False,21.5,40.7,43.8,998.3,4.6,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,39.0,2.0,HARD,27.0,True,1,12.0,True,,91.566,False,False,21.3,40.2,44.1,998.3,4.3,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,40.0,2.0,HARD,28.0,True,1,12.0,True,,91.701,False,False,21.2,38.5,44.8,998.4,4.0,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,41.0,2.0,HARD,29.0,True,1,12.0,True,,91.109,False,False,20.9,38.8,44.4,998.2,2.7,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,42.0,2.0,HARD,30.0,True,1,12.0,True,,91.547,False,False,21.3,39.9,43.8,998.3,4.0,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,43.0,2.0,HARD,31.0,True,1,12.0,True,,91.462,False,False,21.6,40.2,42.7,998.3,3.3,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,44.0,2.0,HARD,32.0,True,1,12.0,True,,91.177,False,False,21.7,39.2,42.6,998.1,2.4,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,45.0,2.0,HARD,33.0,True,1,13.0,True,,92.133,False,False,21.8,39.1,43.3,998.2,2.9,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,46.0,2.0,HARD,34.0,True,1,13.0,True,,91.417,False,False,22.1,39.0,42.1,998.2,2.8,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,47.0,2.0,HARD,35.0,True,12,13.0,True,,91.147,False,False,22.1,38.7,43.3,998.1,2.7,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,48.0,2.0,HARD,36.0,True,1,13.0,True,,91.014,False,False,21.6,37.6,45.1,998.1,3.2,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,49.0,2.0,HARD,37.0,True,1,13.0,True,,90.977,False,False,21.6,37.6,44.9,998.2,1.9,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,50.0,2.0,HARD,38.0,True,1,13.0,True,,91.082,False,False,21.4,37.3,45.3,998.2,3.6,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,51.0,2.0,HARD,39.0,True,1,13.0,True,,91.072,False,False,21.4,37.3,45.3,998.1,2.8,False,2020,4,British Grand Prix
+GIO,Alfa Romeo Racing,52.0,2.0,HARD,40.0,True,1,12.0,True,,91.518,False,False,21.7,39.1,44.0,998.2,3.4,False,2020,4,British Grand Prix

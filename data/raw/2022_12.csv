@@ -1,0 +1,959 @@
+Driver,Team,LapNumber,Stint,Compound,TyreLife,FreshTyre,TrackStatus,Position,IsAccurate,Deleted,LapTimeSec,PitInLap,PitOutLap,AirTemp,TrackTemp,Humidity,Pressure,WindSpeed,Rainfall,Year,Round,EventName
+VER,Red Bull Racing,1.0,1.0,MEDIUM,1.0,True,12,2.0,False,,104.415,False,False,30.3,51.1,44.0,968.0,1.2,False,2022,12,French Grand Prix
+VER,Red Bull Racing,2.0,1.0,MEDIUM,2.0,True,1,2.0,True,,98.33,False,False,30.5,52.3,44.0,968.0,1.3,False,2022,12,French Grand Prix
+VER,Red Bull Racing,3.0,1.0,MEDIUM,3.0,True,1,2.0,True,,98.117,False,False,30.3,52.2,47.0,968.0,2.7,False,2022,12,French Grand Prix
+VER,Red Bull Racing,4.0,1.0,MEDIUM,4.0,True,1,2.0,True,,98.39,False,False,30.3,52.2,47.0,968.0,3.0,False,2022,12,French Grand Prix
+VER,Red Bull Racing,5.0,1.0,MEDIUM,5.0,True,1,2.0,True,,98.72,False,False,30.3,52.2,46.0,968.0,1.8,False,2022,12,French Grand Prix
+VER,Red Bull Racing,6.0,1.0,MEDIUM,6.0,True,1,2.0,True,,98.634,False,False,30.4,54.1,47.0,968.0,2.7,False,2022,12,French Grand Prix
+VER,Red Bull Racing,7.0,1.0,MEDIUM,7.0,True,1,2.0,True,,99.219,False,False,30.4,54.4,45.0,968.0,2.4,False,2022,12,French Grand Prix
+VER,Red Bull Racing,8.0,1.0,MEDIUM,8.0,True,1,2.0,True,,99.159,False,False,30.3,54.0,46.0,968.0,2.2,False,2022,12,French Grand Prix
+VER,Red Bull Racing,9.0,1.0,MEDIUM,9.0,True,1,2.0,True,,99.13,False,False,30.6,54.1,46.0,967.9,2.2,False,2022,12,French Grand Prix
+VER,Red Bull Racing,10.0,1.0,MEDIUM,10.0,True,1,2.0,True,,99.043,False,False,30.6,54.1,46.0,968.0,4.0,False,2022,12,French Grand Prix
+VER,Red Bull Racing,11.0,1.0,MEDIUM,11.0,True,1,2.0,True,,99.285,False,False,30.5,53.8,47.0,968.0,2.5,False,2022,12,French Grand Prix
+VER,Red Bull Racing,12.0,1.0,MEDIUM,12.0,True,1,2.0,True,,99.109,False,False,30.3,54.6,47.0,968.0,2.0,False,2022,12,French Grand Prix
+VER,Red Bull Racing,13.0,1.0,MEDIUM,13.0,True,1,2.0,True,,99.026,False,False,30.3,55.5,46.0,968.0,2.7,False,2022,12,French Grand Prix
+VER,Red Bull Racing,14.0,1.0,MEDIUM,14.0,True,1,2.0,True,,99.276,False,False,30.1,54.8,47.0,968.0,2.2,False,2022,12,French Grand Prix
+VER,Red Bull Racing,15.0,1.0,MEDIUM,15.0,True,1,2.0,True,,99.102,False,False,30.2,55.0,47.0,968.0,2.0,False,2022,12,French Grand Prix
+VER,Red Bull Racing,16.0,1.0,MEDIUM,16.0,True,1,5.0,False,,117.773,True,False,30.3,55.1,47.0,968.0,2.5,False,2022,12,French Grand Prix
+VER,Red Bull Racing,17.0,2.0,HARD,1.0,True,1,6.0,False,,105.628,False,True,30.4,55.2,47.0,968.0,2.4,False,2022,12,French Grand Prix
+VER,Red Bull Racing,18.0,2.0,HARD,2.0,True,124,2.0,False,,112.41,False,False,30.3,54.9,48.0,968.0,3.5,False,2022,12,French Grand Prix
+VER,Red Bull Racing,19.0,2.0,HARD,3.0,True,4,1.0,False,,157.35,False,False,30.1,55.4,47.0,968.0,2.7,False,2022,12,French Grand Prix
+VER,Red Bull Racing,20.0,2.0,HARD,4.0,True,41,1.0,False,,151.527,False,False,30.2,55.5,48.0,967.9,3.5,False,2022,12,French Grand Prix
+VER,Red Bull Racing,21.0,2.0,HARD,5.0,True,1,1.0,True,,97.701,False,False,30.3,55.9,47.0,968.0,2.4,False,2022,12,French Grand Prix
+VER,Red Bull Racing,22.0,2.0,HARD,6.0,True,12,1.0,True,,97.774,False,False,30.5,55.9,48.0,968.0,1.8,False,2022,12,French Grand Prix
+VER,Red Bull Racing,23.0,2.0,HARD,7.0,True,21,1.0,True,,98.273,False,False,30.5,55.6,48.0,967.9,1.7,False,2022,12,French Grand Prix
+VER,Red Bull Racing,24.0,2.0,HARD,8.0,True,1,1.0,True,,98.009,False,False,30.4,55.6,47.0,967.7,1.7,False,2022,12,French Grand Prix
+VER,Red Bull Racing,25.0,2.0,HARD,9.0,True,1,1.0,True,,98.344,False,False,30.6,56.5,46.0,967.9,1.3,False,2022,12,French Grand Prix
+VER,Red Bull Racing,26.0,2.0,HARD,10.0,True,1,1.0,True,,97.95,False,False,30.4,56.2,47.0,967.9,1.7,False,2022,12,French Grand Prix
+VER,Red Bull Racing,27.0,2.0,HARD,11.0,True,1,1.0,True,,97.967,False,False,30.4,55.8,48.0,967.7,2.7,False,2022,12,French Grand Prix
+VER,Red Bull Racing,28.0,2.0,HARD,12.0,True,1,1.0,True,,97.696,False,False,30.2,55.6,48.0,967.7,2.7,False,2022,12,French Grand Prix
+VER,Red Bull Racing,29.0,2.0,HARD,13.0,True,1,1.0,True,,97.695,False,False,30.1,55.4,50.0,967.9,2.9,False,2022,12,French Grand Prix
+VER,Red Bull Racing,30.0,2.0,HARD,14.0,True,1,1.0,True,,97.491,False,False,29.9,55.8,51.0,967.7,2.9,False,2022,12,French Grand Prix
+VER,Red Bull Racing,31.0,2.0,HARD,15.0,True,1,1.0,True,,97.786,False,False,29.9,56.1,51.0,967.9,2.0,False,2022,12,French Grand Prix
+VER,Red Bull Racing,32.0,2.0,HARD,16.0,True,1,1.0,True,,97.804,False,False,29.9,57.1,51.0,967.9,1.8,False,2022,12,French Grand Prix
+VER,Red Bull Racing,33.0,2.0,HARD,17.0,True,1,1.0,True,,97.9,False,False,30.1,57.2,49.0,967.7,2.9,False,2022,12,French Grand Prix
+VER,Red Bull Racing,34.0,2.0,HARD,18.0,True,1,1.0,True,,97.911,False,False,30.1,56.3,49.0,967.9,1.8,False,2022,12,French Grand Prix
+VER,Red Bull Racing,35.0,2.0,HARD,19.0,True,1,1.0,True,,98.301,False,False,30.4,55.9,48.0,967.7,2.2,False,2022,12,French Grand Prix
+VER,Red Bull Racing,36.0,2.0,HARD,20.0,True,1,1.0,True,,98.053,False,False,30.4,56.3,49.0,967.7,1.6,False,2022,12,French Grand Prix
+VER,Red Bull Racing,37.0,2.0,HARD,21.0,True,1,1.0,True,,98.27,False,False,30.3,56.7,49.0,967.7,1.0,False,2022,12,French Grand Prix
+VER,Red Bull Racing,38.0,2.0,HARD,22.0,True,12,1.0,True,,97.683,False,False,30.2,56.2,48.0,967.7,2.2,False,2022,12,French Grand Prix
+VER,Red Bull Racing,39.0,2.0,HARD,23.0,True,1,1.0,True,,98.027,False,False,30.1,56.0,49.0,967.7,2.2,False,2022,12,French Grand Prix
+VER,Red Bull Racing,40.0,2.0,HARD,24.0,True,1,1.0,True,,97.838,False,False,30.0,55.2,49.0,967.7,2.0,False,2022,12,French Grand Prix
+VER,Red Bull Racing,41.0,2.0,HARD,25.0,True,1,1.0,True,,97.736,False,False,30.1,55.0,50.0,967.7,2.0,False,2022,12,French Grand Prix
+VER,Red Bull Racing,42.0,2.0,HARD,26.0,True,1,1.0,True,,97.836,False,False,30.0,55.0,51.0,967.7,3.2,False,2022,12,French Grand Prix
+VER,Red Bull Racing,43.0,2.0,HARD,27.0,True,1,1.0,True,,97.642,False,False,29.9,55.6,52.0,967.7,1.8,False,2022,12,French Grand Prix
+VER,Red Bull Racing,44.0,2.0,HARD,28.0,True,1,1.0,True,,98.019,False,False,29.9,55.6,52.0,967.7,2.0,False,2022,12,French Grand Prix
+VER,Red Bull Racing,45.0,2.0,HARD,29.0,True,1,1.0,True,,97.856,False,False,29.8,56.4,52.0,967.7,1.8,False,2022,12,French Grand Prix
+VER,Red Bull Racing,46.0,2.0,HARD,30.0,True,1,1.0,True,,98.242,False,False,29.6,56.1,52.0,967.7,2.5,False,2022,12,French Grand Prix
+VER,Red Bull Racing,47.0,2.0,HARD,31.0,True,1,1.0,True,,98.073,False,False,29.5,55.7,54.0,967.7,2.7,False,2022,12,French Grand Prix
+VER,Red Bull Racing,48.0,2.0,HARD,32.0,True,1,1.0,True,,97.945,False,False,29.9,55.6,55.0,967.7,1.8,False,2022,12,French Grand Prix
+VER,Red Bull Racing,49.0,2.0,HARD,33.0,True,12,1.0,True,,98.732,False,False,29.9,56.9,54.0,967.7,1.2,False,2022,12,French Grand Prix
+VER,Red Bull Racing,50.0,2.0,HARD,34.0,True,2671,1.0,False,,132.092,False,False,29.8,56.3,54.0,967.7,1.6,False,2022,12,French Grand Prix
+VER,Red Bull Racing,51.0,2.0,HARD,35.0,True,1,1.0,True,,99.093,False,False,29.7,55.9,54.0,967.7,0.8,False,2022,12,French Grand Prix
+VER,Red Bull Racing,52.0,2.0,HARD,36.0,True,1,1.0,True,,98.288,False,False,29.6,55.9,54.0,967.7,0.8,False,2022,12,French Grand Prix
+VER,Red Bull Racing,53.0,2.0,HARD,37.0,True,1,1.0,True,,98.442,False,False,29.5,55.2,54.0,967.5,2.2,False,2022,12,French Grand Prix
+GAS,AlphaTauri,1.0,1.0,HARD,1.0,True,12,15.0,False,,114.14,False,False,30.3,51.1,44.0,968.0,1.2,False,2022,12,French Grand Prix
+GAS,AlphaTauri,2.0,1.0,HARD,2.0,True,1,15.0,True,,102.174,False,False,30.5,52.3,44.0,968.0,1.3,False,2022,12,French Grand Prix
+GAS,AlphaTauri,3.0,1.0,HARD,3.0,True,1,16.0,True,,101.845,False,False,30.3,52.2,47.0,968.0,2.7,False,2022,12,French Grand Prix
+GAS,AlphaTauri,4.0,1.0,HARD,4.0,True,1,16.0,True,,100.767,False,False,30.3,52.2,47.0,968.0,1.7,False,2022,12,French Grand Prix
+GAS,AlphaTauri,5.0,1.0,HARD,5.0,True,1,16.0,True,,100.789,False,False,30.3,52.2,46.0,968.0,1.8,False,2022,12,French Grand Prix
+GAS,AlphaTauri,6.0,1.0,HARD,6.0,True,1,16.0,True,,100.801,False,False,30.4,54.1,47.0,968.0,2.7,False,2022,12,French Grand Prix
+GAS,AlphaTauri,7.0,1.0,HARD,7.0,True,1,16.0,True,,101.08,False,False,30.3,54.0,45.0,968.0,2.4,False,2022,12,French Grand Prix
+GAS,AlphaTauri,8.0,1.0,HARD,8.0,True,1,15.0,True,,100.618,False,False,30.3,54.0,46.0,968.0,2.2,False,2022,12,French Grand Prix
+GAS,AlphaTauri,9.0,1.0,HARD,9.0,True,1,14.0,True,,100.73,False,False,30.6,54.1,46.0,967.9,2.2,False,2022,12,French Grand Prix
+GAS,AlphaTauri,10.0,1.0,HARD,10.0,True,1,14.0,True,,101.208,False,False,30.6,54.1,47.0,968.0,2.5,False,2022,12,French Grand Prix
+GAS,AlphaTauri,11.0,1.0,HARD,11.0,True,1,14.0,True,,101.047,False,False,30.5,53.8,47.0,968.0,2.5,False,2022,12,French Grand Prix
+GAS,AlphaTauri,12.0,1.0,HARD,12.0,True,1,14.0,True,,100.82,False,False,30.3,54.6,47.0,968.0,2.0,False,2022,12,French Grand Prix
+GAS,AlphaTauri,13.0,1.0,HARD,13.0,True,1,14.0,True,,101.156,False,False,30.1,55.4,46.0,967.9,2.9,False,2022,12,French Grand Prix
+GAS,AlphaTauri,14.0,1.0,HARD,14.0,True,1,14.0,True,,101.254,False,False,30.1,54.8,47.0,968.0,2.2,False,2022,12,French Grand Prix
+GAS,AlphaTauri,15.0,1.0,HARD,15.0,True,1,14.0,True,,100.823,False,False,30.2,55.0,47.0,968.0,2.0,False,2022,12,French Grand Prix
+GAS,AlphaTauri,16.0,1.0,HARD,16.0,True,1,14.0,True,,100.825,False,False,30.4,55.3,46.0,967.9,3.5,False,2022,12,French Grand Prix
+GAS,AlphaTauri,17.0,1.0,HARD,17.0,True,1,14.0,True,,100.799,False,False,30.4,54.9,47.0,968.0,3.0,False,2022,12,French Grand Prix
+GAS,AlphaTauri,18.0,1.0,HARD,18.0,True,124,14.0,False,,135.607,True,False,30.3,54.9,48.0,968.0,3.5,False,2022,12,French Grand Prix
+GAS,AlphaTauri,19.0,2.0,MEDIUM,1.0,True,4,13.0,False,,141.175,False,True,30.1,55.4,47.0,968.0,2.7,False,2022,12,French Grand Prix
+GAS,AlphaTauri,20.0,2.0,MEDIUM,2.0,True,41,12.0,False,,133.091,False,False,30.2,55.5,48.0,967.9,2.9,False,2022,12,French Grand Prix
+GAS,AlphaTauri,21.0,2.0,MEDIUM,3.0,True,1,12.0,True,,100.786,False,False,30.3,55.9,47.0,968.0,2.4,False,2022,12,French Grand Prix
+GAS,AlphaTauri,22.0,2.0,MEDIUM,4.0,True,12,12.0,True,,101.251,False,False,30.5,55.9,48.0,968.0,1.8,False,2022,12,French Grand Prix
+GAS,AlphaTauri,23.0,2.0,MEDIUM,5.0,True,1,12.0,True,,100.304,False,False,30.5,55.6,48.0,967.9,1.7,False,2022,12,French Grand Prix
+GAS,AlphaTauri,24.0,2.0,MEDIUM,6.0,True,1,12.0,True,,99.951,False,False,30.4,55.6,47.0,967.7,1.7,False,2022,12,French Grand Prix
+GAS,AlphaTauri,25.0,2.0,MEDIUM,7.0,True,1,12.0,True,,99.719,False,False,30.6,56.2,46.0,967.9,2.0,False,2022,12,French Grand Prix
+GAS,AlphaTauri,26.0,2.0,MEDIUM,8.0,True,1,12.0,True,,99.877,False,False,30.4,56.2,47.0,967.9,1.7,False,2022,12,French Grand Prix
+GAS,AlphaTauri,27.0,2.0,MEDIUM,9.0,True,1,12.0,True,,99.801,False,False,30.4,55.8,48.0,967.7,2.7,False,2022,12,French Grand Prix
+GAS,AlphaTauri,28.0,2.0,MEDIUM,10.0,True,1,15.0,True,,102.426,False,False,30.1,55.4,49.0,967.9,3.7,False,2022,12,French Grand Prix
+GAS,AlphaTauri,29.0,2.0,MEDIUM,11.0,True,1,15.0,True,,99.806,False,False,30.1,55.4,50.0,967.9,2.9,False,2022,12,French Grand Prix
+GAS,AlphaTauri,30.0,2.0,MEDIUM,12.0,True,1,15.0,True,,100.05,False,False,29.9,55.8,51.0,967.7,2.9,False,2022,12,French Grand Prix
+GAS,AlphaTauri,31.0,2.0,MEDIUM,13.0,True,1,15.0,True,,100.149,False,False,29.9,56.7,51.0,967.9,2.2,False,2022,12,French Grand Prix
+GAS,AlphaTauri,32.0,2.0,MEDIUM,14.0,True,1,15.0,True,,99.989,False,False,29.9,57.1,51.0,967.9,1.8,False,2022,12,French Grand Prix
+GAS,AlphaTauri,33.0,2.0,MEDIUM,15.0,True,1,15.0,True,,100.157,False,False,30.1,57.2,49.0,967.7,2.9,False,2022,12,French Grand Prix
+GAS,AlphaTauri,34.0,2.0,MEDIUM,16.0,True,1,15.0,True,,100.181,False,False,30.2,55.9,48.0,967.7,1.5,False,2022,12,French Grand Prix
+GAS,AlphaTauri,35.0,2.0,MEDIUM,17.0,True,1,15.0,True,,100.289,False,False,30.4,55.9,48.0,967.7,2.2,False,2022,12,French Grand Prix
+GAS,AlphaTauri,36.0,2.0,MEDIUM,18.0,True,1,13.0,True,,100.173,False,False,30.3,56.1,49.0,967.7,2.0,False,2022,12,French Grand Prix
+GAS,AlphaTauri,37.0,2.0,MEDIUM,19.0,True,1,13.0,True,,99.425,False,False,30.1,56.2,48.0,967.9,1.0,False,2022,12,French Grand Prix
+GAS,AlphaTauri,38.0,2.0,MEDIUM,20.0,True,12,13.0,True,,99.234,False,False,30.2,56.2,48.0,967.7,2.2,False,2022,12,French Grand Prix
+GAS,AlphaTauri,39.0,2.0,MEDIUM,21.0,True,1,13.0,True,,99.446,False,False,30.0,56.0,49.0,967.7,2.0,False,2022,12,French Grand Prix
+GAS,AlphaTauri,40.0,2.0,MEDIUM,22.0,True,1,13.0,True,,99.573,False,False,30.0,55.1,50.0,967.7,1.7,False,2022,12,French Grand Prix
+GAS,AlphaTauri,41.0,2.0,MEDIUM,23.0,True,1,13.0,True,,99.663,False,False,30.1,55.0,50.0,967.7,2.0,False,2022,12,French Grand Prix
+GAS,AlphaTauri,42.0,2.0,MEDIUM,24.0,True,1,13.0,True,,100.041,False,False,29.9,55.1,51.0,967.7,2.2,False,2022,12,French Grand Prix
+GAS,AlphaTauri,43.0,2.0,MEDIUM,25.0,True,1,13.0,True,,99.558,False,False,29.9,55.6,52.0,967.7,2.0,False,2022,12,French Grand Prix
+GAS,AlphaTauri,44.0,2.0,MEDIUM,26.0,True,1,13.0,True,,99.541,False,False,29.8,56.4,51.0,967.7,2.9,False,2022,12,French Grand Prix
+GAS,AlphaTauri,45.0,2.0,MEDIUM,27.0,True,1,13.0,True,,99.586,False,False,29.7,56.4,52.0,967.7,2.5,False,2022,12,French Grand Prix
+GAS,AlphaTauri,46.0,2.0,MEDIUM,28.0,True,1,13.0,True,,99.561,False,False,29.5,55.7,54.0,967.7,2.7,False,2022,12,French Grand Prix
+GAS,AlphaTauri,47.0,2.0,MEDIUM,29.0,True,1,12.0,True,,99.981,False,False,29.6,55.6,55.0,967.5,2.0,False,2022,12,French Grand Prix
+GAS,AlphaTauri,48.0,2.0,MEDIUM,30.0,True,1,12.0,True,,99.117,False,False,29.9,56.8,54.0,967.7,2.0,False,2022,12,French Grand Prix
+GAS,AlphaTauri,49.0,2.0,MEDIUM,31.0,True,1267,12.0,False,,118.696,False,False,29.8,56.3,54.0,967.7,1.6,False,2022,12,French Grand Prix
+GAS,AlphaTauri,50.0,2.0,MEDIUM,32.0,True,71,12.0,False,,111.92,False,False,29.7,55.9,54.0,967.7,0.8,False,2022,12,French Grand Prix
+GAS,AlphaTauri,51.0,2.0,MEDIUM,33.0,True,1,12.0,True,,98.833,False,False,29.6,55.9,54.0,967.7,0.8,False,2022,12,French Grand Prix
+GAS,AlphaTauri,52.0,2.0,MEDIUM,34.0,True,1,12.0,True,,98.941,False,False,29.6,56.1,54.0,967.7,1.3,False,2022,12,French Grand Prix
+GAS,AlphaTauri,53.0,2.0,MEDIUM,35.0,True,1,12.0,True,,98.786,False,False,29.4,55.8,54.0,967.5,1.3,False,2022,12,French Grand Prix
+PER,Red Bull Racing,1.0,1.0,MEDIUM,1.0,True,12,4.0,False,,106.399,False,False,30.3,51.1,44.0,968.0,1.2,False,2022,12,French Grand Prix
+PER,Red Bull Racing,2.0,1.0,MEDIUM,2.0,True,1,4.0,True,,99.289,False,False,30.5,52.3,44.0,968.0,1.3,False,2022,12,French Grand Prix
+PER,Red Bull Racing,3.0,1.0,MEDIUM,3.0,True,1,4.0,True,,99.427,False,False,30.3,52.2,47.0,968.0,2.7,False,2022,12,French Grand Prix
+PER,Red Bull Racing,4.0,1.0,MEDIUM,4.0,True,1,4.0,True,,98.92,False,False,30.3,52.2,47.0,968.0,3.0,False,2022,12,French Grand Prix
+PER,Red Bull Racing,5.0,1.0,MEDIUM,5.0,True,1,4.0,True,,99.683,False,False,30.3,52.2,46.0,968.0,1.8,False,2022,12,French Grand Prix
+PER,Red Bull Racing,6.0,1.0,MEDIUM,6.0,True,1,4.0,True,,99.774,False,False,30.4,54.1,47.0,968.0,2.7,False,2022,12,French Grand Prix
+PER,Red Bull Racing,7.0,1.0,MEDIUM,7.0,True,1,4.0,True,,99.715,False,False,30.4,54.4,45.0,968.0,2.4,False,2022,12,French Grand Prix
+PER,Red Bull Racing,8.0,1.0,MEDIUM,8.0,True,1,4.0,True,,99.188,False,False,30.3,54.0,46.0,968.0,2.2,False,2022,12,French Grand Prix
+PER,Red Bull Racing,9.0,1.0,MEDIUM,9.0,True,1,4.0,True,,99.681,False,False,30.6,54.1,46.0,967.9,2.2,False,2022,12,French Grand Prix
+PER,Red Bull Racing,10.0,1.0,MEDIUM,10.0,True,1,4.0,True,,99.639,False,False,30.6,54.1,46.0,968.0,4.0,False,2022,12,French Grand Prix
+PER,Red Bull Racing,11.0,1.0,MEDIUM,11.0,True,1,4.0,True,,99.644,False,False,30.5,53.8,47.0,968.0,2.5,False,2022,12,French Grand Prix
+PER,Red Bull Racing,12.0,1.0,MEDIUM,12.0,True,1,4.0,True,,99.434,False,False,30.3,54.6,47.0,968.0,2.0,False,2022,12,French Grand Prix
+PER,Red Bull Racing,13.0,1.0,MEDIUM,13.0,True,1,4.0,True,,99.343,False,False,30.3,55.5,46.0,968.0,2.7,False,2022,12,French Grand Prix
+PER,Red Bull Racing,14.0,1.0,MEDIUM,14.0,True,1,4.0,True,,99.451,False,False,30.1,54.8,47.0,968.0,2.2,False,2022,12,French Grand Prix
+PER,Red Bull Racing,15.0,1.0,MEDIUM,15.0,True,1,4.0,True,,99.462,False,False,30.2,55.0,47.0,968.0,2.0,False,2022,12,French Grand Prix
+PER,Red Bull Racing,16.0,1.0,MEDIUM,16.0,True,1,3.0,True,,99.513,False,False,30.3,55.1,47.0,968.0,2.5,False,2022,12,French Grand Prix
+PER,Red Bull Racing,17.0,1.0,MEDIUM,17.0,True,1,3.0,True,,99.755,False,False,30.4,55.2,47.0,968.0,2.4,False,2022,12,French Grand Prix
+PER,Red Bull Racing,18.0,1.0,MEDIUM,18.0,True,124,3.0,False,,127.468,True,False,30.3,54.9,48.0,968.0,3.5,False,2022,12,French Grand Prix
+PER,Red Bull Racing,19.0,2.0,HARD,1.0,True,4,3.0,False,,160.844,False,True,30.1,55.4,47.0,968.0,2.7,False,2022,12,French Grand Prix
+PER,Red Bull Racing,20.0,2.0,HARD,2.0,True,41,3.0,False,,148.786,False,False,30.2,55.5,48.0,967.9,3.5,False,2022,12,French Grand Prix
+PER,Red Bull Racing,21.0,2.0,HARD,3.0,True,1,3.0,True,,98.575,False,False,30.3,55.9,47.0,968.0,2.4,False,2022,12,French Grand Prix
+PER,Red Bull Racing,22.0,2.0,HARD,4.0,True,12,3.0,True,,98.161,False,False,30.5,55.9,48.0,968.0,1.8,False,2022,12,French Grand Prix
+PER,Red Bull Racing,23.0,2.0,HARD,5.0,True,21,3.0,True,,98.793,False,False,30.5,55.6,48.0,967.9,1.7,False,2022,12,French Grand Prix
+PER,Red Bull Racing,24.0,2.0,HARD,6.0,True,1,3.0,True,,98.423,False,False,30.4,55.6,47.0,967.7,1.7,False,2022,12,French Grand Prix
+PER,Red Bull Racing,25.0,2.0,HARD,7.0,True,1,3.0,True,,98.605,False,False,30.6,56.2,46.0,967.9,2.0,False,2022,12,French Grand Prix
+PER,Red Bull Racing,26.0,2.0,HARD,8.0,True,1,3.0,True,,98.368,False,False,30.4,56.2,47.0,967.9,1.7,False,2022,12,French Grand Prix
+PER,Red Bull Racing,27.0,2.0,HARD,9.0,True,1,3.0,True,,98.175,False,False,30.4,55.8,48.0,967.7,2.7,False,2022,12,French Grand Prix
+PER,Red Bull Racing,28.0,2.0,HARD,10.0,True,1,3.0,True,,98.006,False,False,30.2,55.6,48.0,967.7,2.7,False,2022,12,French Grand Prix
+PER,Red Bull Racing,29.0,2.0,HARD,11.0,True,1,3.0,True,,98.117,False,False,30.1,55.4,50.0,967.9,2.9,False,2022,12,French Grand Prix
+PER,Red Bull Racing,30.0,2.0,HARD,12.0,True,1,3.0,True,,98.021,False,False,29.9,55.8,51.0,967.7,2.9,False,2022,12,French Grand Prix
+PER,Red Bull Racing,31.0,2.0,HARD,13.0,True,1,3.0,True,,98.24,False,False,29.9,56.1,51.0,967.9,2.0,False,2022,12,French Grand Prix
+PER,Red Bull Racing,32.0,2.0,HARD,14.0,True,1,3.0,True,,98.363,False,False,29.9,57.1,51.0,967.9,1.8,False,2022,12,French Grand Prix
+PER,Red Bull Racing,33.0,2.0,HARD,15.0,True,1,3.0,True,,98.284,False,False,30.1,57.2,49.0,967.7,2.9,False,2022,12,French Grand Prix
+PER,Red Bull Racing,34.0,2.0,HARD,16.0,True,1,3.0,True,,98.525,False,False,30.1,56.3,49.0,967.9,1.8,False,2022,12,French Grand Prix
+PER,Red Bull Racing,35.0,2.0,HARD,17.0,True,1,3.0,True,,98.671,False,False,30.4,55.9,48.0,967.7,2.2,False,2022,12,French Grand Prix
+PER,Red Bull Racing,36.0,2.0,HARD,18.0,True,1,3.0,True,,98.995,False,False,30.3,56.1,49.0,967.7,2.0,False,2022,12,French Grand Prix
+PER,Red Bull Racing,37.0,2.0,HARD,19.0,True,1,3.0,True,,98.446,False,False,30.3,56.7,49.0,967.7,1.0,False,2022,12,French Grand Prix
+PER,Red Bull Racing,38.0,2.0,HARD,20.0,True,12,3.0,True,,98.271,False,False,30.2,56.2,48.0,967.7,2.2,False,2022,12,French Grand Prix
+PER,Red Bull Racing,39.0,2.0,HARD,21.0,True,1,3.0,True,,98.663,False,False,30.1,56.0,49.0,967.7,2.2,False,2022,12,French Grand Prix
+PER,Red Bull Racing,40.0,2.0,HARD,22.0,True,1,3.0,True,,98.41,False,False,30.0,55.2,49.0,967.7,2.0,False,2022,12,French Grand Prix
+PER,Red Bull Racing,41.0,2.0,HARD,23.0,True,1,4.0,True,,99.672,False,False,30.1,55.0,50.0,967.7,2.0,False,2022,12,French Grand Prix
+PER,Red Bull Racing,42.0,2.0,HARD,24.0,True,1,3.0,True,,100.737,False,False,30.0,55.0,51.0,967.7,3.2,False,2022,12,French Grand Prix
+PER,Red Bull Racing,43.0,2.0,HARD,25.0,True,1,3.0,True,,98.448,False,False,29.9,55.6,52.0,967.7,1.8,False,2022,12,French Grand Prix
+PER,Red Bull Racing,44.0,2.0,HARD,26.0,True,1,3.0,True,,98.31,False,False,29.8,56.4,51.0,967.7,2.9,False,2022,12,French Grand Prix
+PER,Red Bull Racing,45.0,2.0,HARD,27.0,True,1,3.0,True,,97.78,False,False,29.8,56.4,52.0,967.7,1.8,False,2022,12,French Grand Prix
+PER,Red Bull Racing,46.0,2.0,HARD,28.0,True,1,3.0,True,,97.977,False,False,29.6,56.1,52.0,967.7,2.5,False,2022,12,French Grand Prix
+PER,Red Bull Racing,47.0,2.0,HARD,29.0,True,1,3.0,True,,98.067,False,False,29.6,55.6,55.0,967.5,2.0,False,2022,12,French Grand Prix
+PER,Red Bull Racing,48.0,2.0,HARD,30.0,True,1,3.0,True,,98.507,False,False,29.9,55.6,55.0,967.7,1.8,False,2022,12,French Grand Prix
+PER,Red Bull Racing,49.0,2.0,HARD,31.0,True,126,3.0,False,,98.791,False,False,29.9,56.9,54.0,967.7,1.2,False,2022,12,French Grand Prix
+PER,Red Bull Racing,50.0,2.0,HARD,32.0,True,671,4.0,False,,133.384,False,False,29.8,55.9,54.0,967.5,1.2,False,2022,12,French Grand Prix
+PER,Red Bull Racing,51.0,2.0,HARD,33.0,True,1,4.0,True,,97.964,False,False,29.7,55.9,54.0,967.7,1.6,False,2022,12,French Grand Prix
+PER,Red Bull Racing,52.0,2.0,HARD,34.0,True,1,4.0,True,,97.952,False,False,29.6,55.9,54.0,967.7,0.8,False,2022,12,French Grand Prix
+PER,Red Bull Racing,53.0,2.0,HARD,35.0,True,1,4.0,True,,98.306,False,False,29.5,55.2,54.0,967.5,2.2,False,2022,12,French Grand Prix
+ALO,Alpine,1.0,1.0,MEDIUM,1.0,True,12,5.0,False,,107.416,False,False,30.3,51.1,44.0,968.0,1.2,False,2022,12,French Grand Prix
+ALO,Alpine,2.0,1.0,MEDIUM,2.0,True,1,5.0,True,,99.9,False,False,30.5,52.3,44.0,968.0,1.3,False,2022,12,French Grand Prix
+ALO,Alpine,3.0,1.0,MEDIUM,3.0,True,1,6.0,True,,100.53,False,False,30.3,52.2,47.0,968.0,2.7,False,2022,12,French Grand Prix
+ALO,Alpine,4.0,1.0,MEDIUM,4.0,True,1,6.0,True,,99.156,False,False,30.3,52.2,47.0,968.0,3.0,False,2022,12,French Grand Prix
+ALO,Alpine,5.0,1.0,MEDIUM,5.0,True,1,6.0,True,,100.243,False,False,30.3,52.2,46.0,968.0,1.8,False,2022,12,French Grand Prix
+ALO,Alpine,6.0,1.0,MEDIUM,6.0,True,1,6.0,True,,100.069,False,False,30.4,54.1,47.0,968.0,2.7,False,2022,12,French Grand Prix
+ALO,Alpine,7.0,1.0,MEDIUM,7.0,True,1,6.0,True,,100.261,False,False,30.4,54.4,45.0,968.0,2.4,False,2022,12,French Grand Prix
+ALO,Alpine,8.0,1.0,MEDIUM,8.0,True,1,6.0,True,,100.034,False,False,30.3,54.0,46.0,968.0,2.2,False,2022,12,French Grand Prix
+ALO,Alpine,9.0,1.0,MEDIUM,9.0,True,1,6.0,True,,99.926,False,False,30.6,54.1,46.0,967.9,2.2,False,2022,12,French Grand Prix
+ALO,Alpine,10.0,1.0,MEDIUM,10.0,True,1,6.0,True,,100.067,False,False,30.6,54.1,46.0,968.0,4.0,False,2022,12,French Grand Prix
+ALO,Alpine,11.0,1.0,MEDIUM,11.0,True,1,6.0,True,,100.393,False,False,30.5,53.8,47.0,968.0,2.5,False,2022,12,French Grand Prix
+ALO,Alpine,12.0,1.0,MEDIUM,12.0,True,1,6.0,True,,100.206,False,False,30.3,54.6,47.0,968.0,2.0,False,2022,12,French Grand Prix
+ALO,Alpine,13.0,1.0,MEDIUM,13.0,True,1,6.0,True,,100.174,False,False,30.1,55.4,46.0,967.9,2.9,False,2022,12,French Grand Prix
+ALO,Alpine,14.0,1.0,MEDIUM,14.0,True,1,6.0,True,,100.067,False,False,30.1,54.8,47.0,968.0,2.2,False,2022,12,French Grand Prix
+ALO,Alpine,15.0,1.0,MEDIUM,15.0,True,1,6.0,True,,99.83,False,False,30.2,55.0,47.0,968.0,2.0,False,2022,12,French Grand Prix
+ALO,Alpine,16.0,1.0,MEDIUM,16.0,True,1,6.0,True,,100.212,False,False,30.4,55.3,46.0,967.9,3.5,False,2022,12,French Grand Prix
+ALO,Alpine,17.0,1.0,MEDIUM,17.0,True,1,5.0,True,,100.167,False,False,30.4,55.2,47.0,968.0,2.4,False,2022,12,French Grand Prix
+ALO,Alpine,18.0,1.0,MEDIUM,18.0,True,124,5.0,False,,128.758,True,False,30.3,54.9,48.0,968.0,3.5,False,2022,12,French Grand Prix
+ALO,Alpine,19.0,2.0,HARD,1.0,True,4,5.0,False,,153.726,False,True,30.1,55.4,47.0,968.0,2.7,False,2022,12,French Grand Prix
+ALO,Alpine,20.0,2.0,HARD,2.0,True,41,5.0,False,,145.921,False,False,30.2,55.5,48.0,967.9,2.9,False,2022,12,French Grand Prix
+ALO,Alpine,21.0,2.0,HARD,3.0,True,1,5.0,True,,99.971,False,False,30.3,55.9,47.0,968.0,2.4,False,2022,12,French Grand Prix
+ALO,Alpine,22.0,2.0,HARD,4.0,True,12,6.0,True,,100.452,False,False,30.5,55.9,48.0,968.0,1.8,False,2022,12,French Grand Prix
+ALO,Alpine,23.0,2.0,HARD,5.0,True,1,6.0,True,,99.78,False,False,30.5,55.6,48.0,967.9,1.7,False,2022,12,French Grand Prix
+ALO,Alpine,24.0,2.0,HARD,6.0,True,1,6.0,True,,99.396,False,False,30.4,55.6,47.0,967.7,1.7,False,2022,12,French Grand Prix
+ALO,Alpine,25.0,2.0,HARD,7.0,True,1,6.0,True,,99.294,False,False,30.6,56.2,46.0,967.9,2.0,False,2022,12,French Grand Prix
+ALO,Alpine,26.0,2.0,HARD,8.0,True,1,6.0,True,,99.531,False,False,30.4,56.2,47.0,967.9,1.7,False,2022,12,French Grand Prix
+ALO,Alpine,27.0,2.0,HARD,9.0,True,1,6.0,True,,99.326,False,False,30.4,55.8,48.0,967.7,2.7,False,2022,12,French Grand Prix
+ALO,Alpine,28.0,2.0,HARD,10.0,True,1,6.0,True,,98.948,False,False,30.1,55.4,49.0,967.9,3.7,False,2022,12,French Grand Prix
+ALO,Alpine,29.0,2.0,HARD,11.0,True,1,6.0,True,,98.957,False,False,30.1,55.4,50.0,967.9,2.9,False,2022,12,French Grand Prix
+ALO,Alpine,30.0,2.0,HARD,12.0,True,1,6.0,True,,99.551,False,False,29.9,55.8,51.0,967.7,2.9,False,2022,12,French Grand Prix
+ALO,Alpine,31.0,2.0,HARD,13.0,True,1,6.0,True,,99.323,False,False,29.9,56.7,51.0,967.9,2.2,False,2022,12,French Grand Prix
+ALO,Alpine,32.0,2.0,HARD,14.0,True,1,6.0,True,,99.307,False,False,29.9,57.1,51.0,967.9,1.8,False,2022,12,French Grand Prix
+ALO,Alpine,33.0,2.0,HARD,15.0,True,1,6.0,True,,99.313,False,False,30.1,57.2,49.0,967.7,2.9,False,2022,12,French Grand Prix
+ALO,Alpine,34.0,2.0,HARD,16.0,True,1,6.0,True,,99.742,False,False,30.2,55.9,48.0,967.7,1.5,False,2022,12,French Grand Prix
+ALO,Alpine,35.0,2.0,HARD,17.0,True,1,6.0,True,,99.887,False,False,30.4,55.9,48.0,967.7,2.2,False,2022,12,French Grand Prix
+ALO,Alpine,36.0,2.0,HARD,18.0,True,1,6.0,True,,99.674,False,False,30.3,56.1,49.0,967.7,2.0,False,2022,12,French Grand Prix
+ALO,Alpine,37.0,2.0,HARD,19.0,True,1,6.0,True,,99.555,False,False,30.1,56.2,48.0,967.9,1.0,False,2022,12,French Grand Prix
+ALO,Alpine,38.0,2.0,HARD,20.0,True,12,6.0,True,,99.958,False,False,30.2,56.2,48.0,967.7,2.2,False,2022,12,French Grand Prix
+ALO,Alpine,39.0,2.0,HARD,21.0,True,1,6.0,True,,99.306,False,False,30.0,56.0,49.0,967.7,2.0,False,2022,12,French Grand Prix
+ALO,Alpine,40.0,2.0,HARD,22.0,True,1,6.0,True,,98.95,False,False,30.0,55.1,50.0,967.7,1.7,False,2022,12,French Grand Prix
+ALO,Alpine,41.0,2.0,HARD,23.0,True,1,6.0,True,,98.752,False,False,30.1,55.0,50.0,967.7,2.0,False,2022,12,French Grand Prix
+ALO,Alpine,42.0,2.0,HARD,24.0,True,1,5.0,True,,98.917,False,False,29.9,55.1,51.0,967.7,2.2,False,2022,12,French Grand Prix
+ALO,Alpine,43.0,2.0,HARD,25.0,True,1,5.0,True,,98.851,False,False,29.9,55.6,52.0,967.7,1.8,False,2022,12,French Grand Prix
+ALO,Alpine,44.0,2.0,HARD,26.0,True,1,5.0,True,,98.774,False,False,29.8,56.4,51.0,967.7,2.9,False,2022,12,French Grand Prix
+ALO,Alpine,45.0,2.0,HARD,27.0,True,1,5.0,True,,98.715,False,False,29.7,56.4,52.0,967.7,2.5,False,2022,12,French Grand Prix
+ALO,Alpine,46.0,2.0,HARD,28.0,True,1,5.0,True,,98.289,False,False,29.6,56.1,52.0,967.7,2.5,False,2022,12,French Grand Prix
+ALO,Alpine,47.0,2.0,HARD,29.0,True,1,6.0,True,,99.492,False,False,29.6,55.6,55.0,967.5,2.0,False,2022,12,French Grand Prix
+ALO,Alpine,48.0,2.0,HARD,30.0,True,1,6.0,True,,98.931,False,False,29.9,56.8,54.0,967.7,2.0,False,2022,12,French Grand Prix
+ALO,Alpine,49.0,2.0,HARD,31.0,True,126,6.0,False,,112.086,False,False,29.9,56.9,54.0,967.7,1.2,False,2022,12,French Grand Prix
+ALO,Alpine,50.0,2.0,HARD,32.0,True,671,6.0,False,,119.741,False,False,29.8,55.9,54.0,967.5,1.2,False,2022,12,French Grand Prix
+ALO,Alpine,51.0,2.0,HARD,33.0,True,1,6.0,True,,98.37,False,False,29.7,55.9,54.0,967.7,1.6,False,2022,12,French Grand Prix
+ALO,Alpine,52.0,2.0,HARD,34.0,True,1,6.0,True,,98.636,False,False,29.6,56.1,54.0,967.7,1.3,False,2022,12,French Grand Prix
+ALO,Alpine,53.0,2.0,HARD,35.0,True,1,6.0,True,,98.16,False,False,29.5,55.2,54.0,967.5,2.2,False,2022,12,French Grand Prix
+LEC,Ferrari,1.0,1.0,MEDIUM,1.0,True,12,1.0,False,,103.351,False,False,30.3,51.1,44.0,968.0,1.2,False,2022,12,French Grand Prix
+LEC,Ferrari,2.0,1.0,MEDIUM,2.0,True,1,1.0,True,,98.127,False,False,30.5,52.3,44.0,968.0,1.3,False,2022,12,French Grand Prix
+LEC,Ferrari,3.0,1.0,MEDIUM,3.0,True,1,1.0,True,,98.699,False,False,30.3,52.2,47.0,968.0,2.7,False,2022,12,French Grand Prix
+LEC,Ferrari,4.0,1.0,MEDIUM,4.0,True,1,1.0,True,,98.088,False,False,30.3,52.2,47.0,968.0,3.0,False,2022,12,French Grand Prix
+LEC,Ferrari,5.0,1.0,MEDIUM,5.0,True,1,1.0,True,,99.097,False,False,30.3,52.2,46.0,968.0,1.8,False,2022,12,French Grand Prix
+LEC,Ferrari,6.0,1.0,MEDIUM,6.0,True,1,1.0,True,,98.61,False,False,30.4,54.1,47.0,968.0,2.7,False,2022,12,French Grand Prix
+LEC,Ferrari,7.0,1.0,MEDIUM,7.0,True,1,1.0,True,,99.288,False,False,30.4,54.4,45.0,968.0,2.4,False,2022,12,French Grand Prix
+LEC,Ferrari,8.0,1.0,MEDIUM,8.0,True,1,1.0,True,,98.964,False,False,30.3,54.0,46.0,968.0,2.2,False,2022,12,French Grand Prix
+LEC,Ferrari,9.0,1.0,MEDIUM,9.0,True,1,1.0,True,,99.141,False,False,30.6,54.1,46.0,967.9,2.2,False,2022,12,French Grand Prix
+LEC,Ferrari,10.0,1.0,MEDIUM,10.0,True,1,1.0,True,,98.855,False,False,30.6,54.1,46.0,968.0,4.0,False,2022,12,French Grand Prix
+LEC,Ferrari,11.0,1.0,MEDIUM,11.0,True,1,1.0,True,,99.344,False,False,30.5,53.8,47.0,968.0,2.5,False,2022,12,French Grand Prix
+LEC,Ferrari,12.0,1.0,MEDIUM,12.0,True,1,1.0,True,,99.046,False,False,30.3,54.6,47.0,968.0,2.0,False,2022,12,French Grand Prix
+LEC,Ferrari,13.0,1.0,MEDIUM,13.0,True,1,1.0,True,,98.658,False,False,30.3,55.5,46.0,968.0,2.7,False,2022,12,French Grand Prix
+LEC,Ferrari,14.0,1.0,MEDIUM,14.0,True,1,1.0,True,,99.012,False,False,30.1,54.8,47.0,968.0,2.2,False,2022,12,French Grand Prix
+LEC,Ferrari,15.0,1.0,MEDIUM,15.0,True,1,1.0,True,,98.844,False,False,30.2,55.0,47.0,968.0,2.0,False,2022,12,French Grand Prix
+LEC,Ferrari,16.0,1.0,MEDIUM,16.0,True,1,1.0,True,,98.855,False,False,30.3,55.1,47.0,968.0,2.5,False,2022,12,French Grand Prix
+LEC,Ferrari,17.0,1.0,MEDIUM,17.0,True,1,1.0,True,,98.963,False,False,30.4,55.2,47.0,968.0,2.4,False,2022,12,French Grand Prix
+LEC,Ferrari,18.0,1.0,MEDIUM,18.0,True,124,,False,,,False,False,30.4,54.9,47.0,968.0,3.0,False,2022,12,French Grand Prix
+STR,Aston Martin,1.0,1.0,MEDIUM,3.0,False,12,10.0,False,,111.666,False,False,30.3,51.1,44.0,968.0,1.2,False,2022,12,French Grand Prix
+STR,Aston Martin,2.0,1.0,MEDIUM,4.0,False,1,10.0,True,,100.753,False,False,30.5,52.3,44.0,968.0,1.3,False,2022,12,French Grand Prix
+STR,Aston Martin,3.0,1.0,MEDIUM,5.0,False,1,10.0,True,,100.451,False,False,30.3,52.2,47.0,968.0,2.7,False,2022,12,French Grand Prix
+STR,Aston Martin,4.0,1.0,MEDIUM,6.0,False,1,10.0,True,,100.102,False,False,30.3,52.2,47.0,968.0,1.7,False,2022,12,French Grand Prix
+STR,Aston Martin,5.0,1.0,MEDIUM,7.0,False,1,10.0,True,,100.139,False,False,30.3,52.2,46.0,968.0,1.8,False,2022,12,French Grand Prix
+STR,Aston Martin,6.0,1.0,MEDIUM,8.0,False,1,10.0,True,,100.43,False,False,30.4,54.1,47.0,968.0,2.7,False,2022,12,French Grand Prix
+STR,Aston Martin,7.0,1.0,MEDIUM,9.0,False,1,10.0,True,,100.753,False,False,30.3,54.0,45.0,968.0,2.4,False,2022,12,French Grand Prix
+STR,Aston Martin,8.0,1.0,MEDIUM,10.0,False,1,10.0,True,,100.691,False,False,30.3,54.0,46.0,968.0,2.2,False,2022,12,French Grand Prix
+STR,Aston Martin,9.0,1.0,MEDIUM,11.0,False,1,10.0,True,,100.599,False,False,30.6,54.1,46.0,967.9,2.2,False,2022,12,French Grand Prix
+STR,Aston Martin,10.0,1.0,MEDIUM,12.0,False,1,10.0,True,,100.772,False,False,30.6,54.1,47.0,968.0,2.5,False,2022,12,French Grand Prix
+STR,Aston Martin,11.0,1.0,MEDIUM,13.0,False,1,10.0,True,,100.739,False,False,30.5,53.8,47.0,968.0,2.5,False,2022,12,French Grand Prix
+STR,Aston Martin,12.0,1.0,MEDIUM,14.0,False,1,10.0,True,,100.789,False,False,30.3,54.6,47.0,968.0,2.0,False,2022,12,French Grand Prix
+STR,Aston Martin,13.0,1.0,MEDIUM,15.0,False,1,11.0,True,,102.019,False,False,30.1,55.4,46.0,967.9,2.9,False,2022,12,French Grand Prix
+STR,Aston Martin,14.0,1.0,MEDIUM,16.0,False,1,11.0,True,,100.823,False,False,30.1,54.8,47.0,968.0,2.2,False,2022,12,French Grand Prix
+STR,Aston Martin,15.0,1.0,MEDIUM,17.0,False,1,11.0,True,,100.593,False,False,30.2,55.0,47.0,968.0,2.0,False,2022,12,French Grand Prix
+STR,Aston Martin,16.0,1.0,MEDIUM,18.0,False,1,11.0,True,,100.675,False,False,30.4,55.3,46.0,967.9,3.5,False,2022,12,French Grand Prix
+STR,Aston Martin,17.0,1.0,MEDIUM,19.0,False,1,11.0,True,,100.736,False,False,30.4,55.2,47.0,968.0,2.4,False,2022,12,French Grand Prix
+STR,Aston Martin,18.0,1.0,MEDIUM,20.0,False,124,12.0,False,,138.213,True,False,30.3,54.9,48.0,968.0,3.5,False,2022,12,French Grand Prix
+STR,Aston Martin,19.0,2.0,HARD,2.0,False,4,10.0,False,,138.541,False,True,30.1,55.4,47.0,968.0,2.7,False,2022,12,French Grand Prix
+STR,Aston Martin,20.0,2.0,HARD,3.0,False,41,10.0,False,,140.153,False,False,30.2,55.5,48.0,967.9,2.9,False,2022,12,French Grand Prix
+STR,Aston Martin,21.0,2.0,HARD,4.0,False,1,10.0,True,,101.049,False,False,30.3,55.9,47.0,968.0,2.4,False,2022,12,French Grand Prix
+STR,Aston Martin,22.0,2.0,HARD,5.0,False,12,10.0,True,,100.435,False,False,30.5,55.9,48.0,968.0,1.8,False,2022,12,French Grand Prix
+STR,Aston Martin,23.0,2.0,HARD,6.0,False,1,10.0,True,,99.849,False,False,30.5,55.6,48.0,967.9,1.7,False,2022,12,French Grand Prix
+STR,Aston Martin,24.0,2.0,HARD,7.0,False,1,10.0,True,,99.759,False,False,30.4,55.6,47.0,967.7,1.7,False,2022,12,French Grand Prix
+STR,Aston Martin,25.0,2.0,HARD,8.0,False,1,10.0,True,,99.738,False,False,30.6,56.2,46.0,967.9,2.0,False,2022,12,French Grand Prix
+STR,Aston Martin,26.0,2.0,HARD,9.0,False,1,10.0,True,,99.647,False,False,30.4,56.2,47.0,967.9,1.7,False,2022,12,French Grand Prix
+STR,Aston Martin,27.0,2.0,HARD,10.0,False,1,10.0,True,,99.705,False,False,30.4,55.8,48.0,967.7,2.7,False,2022,12,French Grand Prix
+STR,Aston Martin,28.0,2.0,HARD,11.0,False,1,10.0,True,,99.511,False,False,30.1,55.4,49.0,967.9,3.7,False,2022,12,French Grand Prix
+STR,Aston Martin,29.0,2.0,HARD,12.0,False,1,10.0,True,,99.524,False,False,30.1,55.4,50.0,967.9,2.9,False,2022,12,French Grand Prix
+STR,Aston Martin,30.0,2.0,HARD,13.0,False,1,10.0,True,,99.77,False,False,29.9,55.8,51.0,967.7,2.9,False,2022,12,French Grand Prix
+STR,Aston Martin,31.0,2.0,HARD,14.0,False,1,10.0,True,,100.177,False,False,29.9,56.7,51.0,967.9,2.2,False,2022,12,French Grand Prix
+STR,Aston Martin,32.0,2.0,HARD,15.0,False,1,10.0,True,,99.695,False,False,29.9,57.1,51.0,967.9,1.8,False,2022,12,French Grand Prix
+STR,Aston Martin,33.0,2.0,HARD,16.0,False,1,10.0,True,,99.796,False,False,30.1,57.2,49.0,967.7,2.9,False,2022,12,French Grand Prix
+STR,Aston Martin,34.0,2.0,HARD,17.0,False,1,10.0,True,,99.905,False,False,30.2,55.9,48.0,967.7,1.5,False,2022,12,French Grand Prix
+STR,Aston Martin,35.0,2.0,HARD,18.0,False,1,10.0,True,,100.215,False,False,30.4,55.9,48.0,967.7,2.2,False,2022,12,French Grand Prix
+STR,Aston Martin,36.0,2.0,HARD,19.0,False,1,10.0,True,,99.978,False,False,30.3,56.1,49.0,967.7,2.0,False,2022,12,French Grand Prix
+STR,Aston Martin,37.0,2.0,HARD,20.0,False,1,10.0,True,,99.947,False,False,30.1,56.2,48.0,967.9,1.0,False,2022,12,French Grand Prix
+STR,Aston Martin,38.0,2.0,HARD,21.0,False,12,10.0,True,,100.066,False,False,30.2,56.2,48.0,967.7,2.2,False,2022,12,French Grand Prix
+STR,Aston Martin,39.0,2.0,HARD,22.0,False,1,10.0,True,,99.739,False,False,30.0,56.0,49.0,967.7,2.0,False,2022,12,French Grand Prix
+STR,Aston Martin,40.0,2.0,HARD,23.0,False,1,10.0,True,,99.556,False,False,30.0,55.1,50.0,967.7,1.7,False,2022,12,French Grand Prix
+STR,Aston Martin,41.0,2.0,HARD,24.0,False,1,10.0,True,,99.449,False,False,30.1,55.0,50.0,967.7,2.0,False,2022,12,French Grand Prix
+STR,Aston Martin,42.0,2.0,HARD,25.0,False,1,10.0,True,,99.375,False,False,29.9,55.1,51.0,967.7,2.2,False,2022,12,French Grand Prix
+STR,Aston Martin,43.0,2.0,HARD,26.0,False,1,10.0,True,,99.44,False,False,29.9,55.6,52.0,967.7,2.0,False,2022,12,French Grand Prix
+STR,Aston Martin,44.0,2.0,HARD,27.0,False,1,10.0,True,,99.566,False,False,29.8,56.4,51.0,967.7,2.9,False,2022,12,French Grand Prix
+STR,Aston Martin,45.0,2.0,HARD,28.0,False,1,10.0,True,,99.766,False,False,29.7,56.4,52.0,967.7,2.5,False,2022,12,French Grand Prix
+STR,Aston Martin,46.0,2.0,HARD,29.0,False,1,10.0,True,,99.358,False,False,29.5,55.7,54.0,967.7,2.7,False,2022,12,French Grand Prix
+STR,Aston Martin,47.0,2.0,HARD,30.0,False,1,10.0,True,,99.285,False,False,29.6,55.6,55.0,967.5,2.0,False,2022,12,French Grand Prix
+STR,Aston Martin,48.0,2.0,HARD,31.0,False,1,10.0,True,,99.467,False,False,29.9,56.8,54.0,967.7,2.0,False,2022,12,French Grand Prix
+STR,Aston Martin,49.0,2.0,HARD,32.0,False,1267,10.0,False,,118.265,False,False,29.8,56.3,54.0,967.7,1.6,False,2022,12,French Grand Prix
+STR,Aston Martin,50.0,2.0,HARD,33.0,False,71,10.0,False,,113.791,False,False,29.7,55.9,54.0,967.7,0.8,False,2022,12,French Grand Prix
+STR,Aston Martin,51.0,2.0,HARD,34.0,False,1,10.0,True,,99.411,False,False,29.7,55.9,54.0,967.7,1.6,False,2022,12,French Grand Prix
+STR,Aston Martin,52.0,2.0,HARD,35.0,False,1,10.0,True,,99.185,False,False,29.6,56.1,54.0,967.7,1.3,False,2022,12,French Grand Prix
+STR,Aston Martin,53.0,2.0,HARD,36.0,False,1,10.0,True,,100.605,False,False,29.4,55.8,54.0,967.5,1.3,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,1.0,1.0,MEDIUM,1.0,True,12,13.0,False,,113.204,False,False,30.3,51.1,44.0,968.0,1.2,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,2.0,1.0,MEDIUM,2.0,True,1,12.0,True,,101.11,False,False,30.5,52.3,44.0,968.0,1.3,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,3.0,1.0,MEDIUM,3.0,True,1,12.0,True,,100.01,False,False,30.3,52.2,47.0,968.0,2.7,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,4.0,1.0,MEDIUM,4.0,True,1,12.0,True,,100.145,False,False,30.3,52.2,47.0,968.0,1.7,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,5.0,1.0,MEDIUM,5.0,True,1,12.0,True,,100.336,False,False,30.3,52.2,46.0,968.0,1.8,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,6.0,1.0,MEDIUM,6.0,True,1,12.0,True,,100.326,False,False,30.4,54.1,47.0,968.0,2.7,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,7.0,1.0,MEDIUM,7.0,True,1,12.0,True,,100.799,False,False,30.3,54.0,45.0,968.0,2.4,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,8.0,1.0,MEDIUM,8.0,True,1,20.0,False,,121.961,True,False,30.3,54.0,46.0,968.0,2.2,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,9.0,2.0,HARD,1.0,True,1,19.0,False,,107.36,False,True,30.6,54.1,46.0,967.9,2.2,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,10.0,2.0,HARD,2.0,True,1,18.0,True,,100.029,False,False,30.6,54.1,47.0,968.0,2.5,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,11.0,2.0,HARD,3.0,True,1,17.0,True,,99.265,False,False,30.4,54.6,47.0,967.9,2.2,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,12.0,2.0,HARD,4.0,True,1,17.0,True,,99.581,False,False,30.3,54.6,47.0,968.0,2.0,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,13.0,2.0,HARD,5.0,True,1,17.0,True,,99.978,False,False,30.1,55.4,46.0,967.9,2.9,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,14.0,2.0,HARD,6.0,True,1,17.0,True,,100.156,False,False,30.1,55.0,47.0,967.9,2.0,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,15.0,2.0,HARD,7.0,True,1,17.0,True,,100.534,False,False,30.2,55.0,47.0,968.0,2.0,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,16.0,2.0,HARD,8.0,True,1,17.0,True,,100.459,False,False,30.4,55.3,46.0,967.9,3.5,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,17.0,2.0,HARD,9.0,True,1,17.0,True,,100.722,False,False,30.4,54.9,47.0,968.0,3.0,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,18.0,2.0,HARD,10.0,True,124,17.0,False,,141.666,True,False,30.3,54.9,48.0,968.0,3.5,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,19.0,3.0,HARD,1.0,True,4,17.0,False,,140.952,False,True,30.1,55.7,48.0,968.0,2.2,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,20.0,3.0,HARD,2.0,True,41,17.0,False,,115.315,False,False,30.2,55.5,48.0,967.9,2.9,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,21.0,3.0,HARD,3.0,True,1,17.0,True,,100.549,False,False,30.3,55.9,47.0,968.0,2.4,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,22.0,3.0,HARD,4.0,True,12,16.0,True,,100.355,False,False,30.5,55.9,48.0,968.0,1.8,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,23.0,3.0,HARD,5.0,True,1,15.0,True,,100.42,False,False,30.5,55.6,48.0,967.9,1.7,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,24.0,3.0,HARD,6.0,True,1,15.0,True,,99.671,False,False,30.4,55.6,47.0,967.7,1.7,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,25.0,3.0,HARD,7.0,True,1,15.0,True,,99.807,False,False,30.6,56.2,46.0,967.9,2.0,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,26.0,3.0,HARD,8.0,True,1,15.0,True,,99.79,False,False,30.4,56.2,47.0,967.9,1.7,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,27.0,3.0,HARD,9.0,True,1,15.0,True,,99.882,False,False,30.4,55.8,48.0,967.7,2.7,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,28.0,3.0,HARD,10.0,True,1,14.0,True,,99.99,False,False,30.1,55.4,49.0,967.9,3.7,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,29.0,3.0,HARD,11.0,True,1,14.0,True,,99.793,False,False,30.1,55.4,50.0,967.9,2.9,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,30.0,3.0,HARD,12.0,True,1,14.0,True,,100.098,False,False,29.9,55.8,51.0,967.7,2.9,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,31.0,3.0,HARD,13.0,True,1,14.0,True,,100.177,False,False,29.9,56.7,51.0,967.9,2.2,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,32.0,3.0,HARD,14.0,True,1,14.0,True,,99.781,False,False,29.9,57.1,51.0,967.9,1.8,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,33.0,3.0,HARD,15.0,True,1,14.0,True,,100.405,False,False,30.1,57.2,49.0,967.7,2.9,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,34.0,3.0,HARD,16.0,True,1,14.0,True,,100.029,False,False,30.2,55.9,48.0,967.7,1.5,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,35.0,3.0,HARD,17.0,True,1,14.0,True,,100.373,False,False,30.4,55.9,48.0,967.7,2.2,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,36.0,3.0,HARD,18.0,True,1,14.0,True,,101.523,False,False,30.3,56.1,49.0,967.7,2.0,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,37.0,3.0,HARD,19.0,True,1,14.0,True,,100.667,False,False,30.1,56.2,48.0,967.9,1.0,False,2022,12,French Grand Prix
+MAG,Haas F1 Team,38.0,3.0,HARD,20.0,True,12,14.0,False,,,True,False,30.2,56.2,48.0,967.7,2.2,False,2022,12,French Grand Prix
+TSU,AlphaTauri,1.0,1.0,MEDIUM,1.0,True,12,20.0,False,,122.423,False,False,30.3,51.1,44.0,968.0,1.2,False,2022,12,French Grand Prix
+TSU,AlphaTauri,2.0,1.0,MEDIUM,2.0,True,1,20.0,True,,100.24,False,False,30.5,52.3,44.0,968.0,1.3,False,2022,12,French Grand Prix
+TSU,AlphaTauri,3.0,1.0,MEDIUM,3.0,True,1,20.0,True,,100.619,False,False,30.3,52.2,47.0,968.0,2.7,False,2022,12,French Grand Prix
+TSU,AlphaTauri,4.0,1.0,MEDIUM,4.0,True,1,20.0,True,,100.216,False,False,30.3,52.2,47.0,968.0,1.7,False,2022,12,French Grand Prix
+TSU,AlphaTauri,5.0,1.0,MEDIUM,5.0,True,1,20.0,True,,100.672,False,False,30.3,52.2,46.0,968.0,1.8,False,2022,12,French Grand Prix
+TSU,AlphaTauri,6.0,1.0,MEDIUM,6.0,True,1,20.0,True,,100.944,False,False,30.4,54.1,47.0,968.0,2.7,False,2022,12,French Grand Prix
+TSU,AlphaTauri,7.0,1.0,MEDIUM,7.0,True,1,20.0,True,,101.138,False,False,30.3,54.0,45.0,968.0,2.4,False,2022,12,French Grand Prix
+TSU,AlphaTauri,8.0,1.0,MEDIUM,8.0,True,1,19.0,True,,100.735,False,False,30.3,54.0,46.0,968.0,2.2,False,2022,12,French Grand Prix
+TSU,AlphaTauri,9.0,1.0,MEDIUM,9.0,True,1,17.0,True,,101.117,False,False,30.6,54.1,46.0,967.9,2.2,False,2022,12,French Grand Prix
+TSU,AlphaTauri,10.0,1.0,MEDIUM,10.0,True,1,17.0,True,,102.007,False,False,30.6,54.1,47.0,968.0,2.5,False,2022,12,French Grand Prix
+TSU,AlphaTauri,11.0,1.0,MEDIUM,11.0,True,1,19.0,False,,124.195,True,False,30.4,54.6,47.0,967.9,2.2,False,2022,12,French Grand Prix
+TSU,AlphaTauri,12.0,2.0,HARD,1.0,True,1,20.0,False,,110.63,False,True,30.3,55.5,46.0,968.0,2.7,False,2022,12,French Grand Prix
+TSU,AlphaTauri,13.0,2.0,HARD,2.0,True,1,20.0,True,,101.601,False,False,30.1,55.4,46.0,967.9,2.9,False,2022,12,French Grand Prix
+TSU,AlphaTauri,14.0,2.0,HARD,3.0,True,1,20.0,True,,101.728,False,False,30.1,55.0,47.0,967.9,2.0,False,2022,12,French Grand Prix
+TSU,AlphaTauri,15.0,2.0,HARD,4.0,True,1,20.0,True,,101.886,False,False,30.3,55.1,47.0,968.0,2.5,False,2022,12,French Grand Prix
+TSU,AlphaTauri,16.0,2.0,HARD,5.0,True,1,20.0,True,,102.279,False,False,30.4,55.2,47.0,968.0,2.4,False,2022,12,French Grand Prix
+TSU,AlphaTauri,17.0,2.0,HARD,6.0,True,12,20.0,True,,102.297,False,False,30.4,54.9,47.0,968.0,3.0,False,2022,12,French Grand Prix
+TSU,AlphaTauri,18.0,2.0,HARD,7.0,True,24,18.0,False,,,True,False,30.2,54.9,47.0,967.9,2.2,False,2022,12,French Grand Prix
+ALB,Williams,1.0,1.0,MEDIUM,1.0,True,12,12.0,False,,112.802,False,False,30.3,51.1,44.0,968.0,1.2,False,2022,12,French Grand Prix
+ALB,Williams,2.0,1.0,MEDIUM,2.0,True,1,13.0,True,,102.001,False,False,30.5,52.3,44.0,968.0,1.3,False,2022,12,French Grand Prix
+ALB,Williams,3.0,1.0,MEDIUM,3.0,True,1,13.0,True,,100.395,False,False,30.3,52.2,47.0,968.0,2.7,False,2022,12,French Grand Prix
+ALB,Williams,4.0,1.0,MEDIUM,4.0,True,1,13.0,True,,100.423,False,False,30.3,52.2,47.0,968.0,1.7,False,2022,12,French Grand Prix
+ALB,Williams,5.0,1.0,MEDIUM,5.0,True,1,14.0,True,,101.576,False,False,30.3,52.2,46.0,968.0,1.8,False,2022,12,French Grand Prix
+ALB,Williams,6.0,1.0,MEDIUM,6.0,True,1,14.0,True,,100.279,False,False,30.4,54.1,47.0,968.0,2.7,False,2022,12,French Grand Prix
+ALB,Williams,7.0,1.0,MEDIUM,7.0,True,1,14.0,True,,100.884,False,False,30.3,54.0,45.0,968.0,2.4,False,2022,12,French Grand Prix
+ALB,Williams,8.0,1.0,MEDIUM,8.0,True,1,13.0,True,,100.379,False,False,30.3,54.0,46.0,968.0,2.2,False,2022,12,French Grand Prix
+ALB,Williams,9.0,1.0,MEDIUM,9.0,True,1,13.0,True,,100.265,False,False,30.6,54.1,46.0,967.9,2.2,False,2022,12,French Grand Prix
+ALB,Williams,10.0,1.0,MEDIUM,10.0,True,1,13.0,True,,100.865,False,False,30.6,54.1,47.0,968.0,2.5,False,2022,12,French Grand Prix
+ALB,Williams,11.0,1.0,MEDIUM,11.0,True,1,13.0,True,,101.072,False,False,30.5,53.8,47.0,968.0,2.5,False,2022,12,French Grand Prix
+ALB,Williams,12.0,1.0,MEDIUM,12.0,True,1,13.0,True,,100.702,False,False,30.3,54.6,47.0,968.0,2.0,False,2022,12,French Grand Prix
+ALB,Williams,13.0,1.0,MEDIUM,13.0,True,1,13.0,True,,101.235,False,False,30.1,55.4,46.0,967.9,2.9,False,2022,12,French Grand Prix
+ALB,Williams,14.0,1.0,MEDIUM,14.0,True,1,13.0,True,,101.371,False,False,30.1,54.8,47.0,968.0,2.2,False,2022,12,French Grand Prix
+ALB,Williams,15.0,1.0,MEDIUM,15.0,True,1,13.0,True,,100.944,False,False,30.2,55.0,47.0,968.0,2.0,False,2022,12,French Grand Prix
+ALB,Williams,16.0,1.0,MEDIUM,16.0,True,1,13.0,True,,101.056,False,False,30.4,55.3,46.0,967.9,3.5,False,2022,12,French Grand Prix
+ALB,Williams,17.0,1.0,MEDIUM,17.0,True,1,13.0,True,,101.107,False,False,30.4,55.2,47.0,968.0,2.4,False,2022,12,French Grand Prix
+ALB,Williams,18.0,1.0,MEDIUM,18.0,True,124,13.0,False,,136.977,True,False,30.3,54.9,48.0,968.0,3.5,False,2022,12,French Grand Prix
+ALB,Williams,19.0,2.0,HARD,1.0,True,4,11.0,False,,139.154,False,True,30.1,55.4,47.0,968.0,2.7,False,2022,12,French Grand Prix
+ALB,Williams,20.0,2.0,HARD,2.0,True,41,11.0,False,,136.812,False,False,30.2,55.5,48.0,967.9,2.9,False,2022,12,French Grand Prix
+ALB,Williams,21.0,2.0,HARD,3.0,True,1,11.0,True,,100.853,False,False,30.3,55.9,47.0,968.0,2.4,False,2022,12,French Grand Prix
+ALB,Williams,22.0,2.0,HARD,4.0,True,12,11.0,True,,101.067,False,False,30.5,55.9,48.0,968.0,1.8,False,2022,12,French Grand Prix
+ALB,Williams,23.0,2.0,HARD,5.0,True,1,11.0,True,,100.35,False,False,30.5,55.6,48.0,967.9,1.7,False,2022,12,French Grand Prix
+ALB,Williams,24.0,2.0,HARD,6.0,True,1,11.0,True,,99.92,False,False,30.4,55.6,47.0,967.7,1.7,False,2022,12,French Grand Prix
+ALB,Williams,25.0,2.0,HARD,7.0,True,1,11.0,True,,99.779,False,False,30.6,56.2,46.0,967.9,2.0,False,2022,12,French Grand Prix
+ALB,Williams,26.0,2.0,HARD,8.0,True,1,11.0,True,,99.804,False,False,30.4,56.2,47.0,967.9,1.7,False,2022,12,French Grand Prix
+ALB,Williams,27.0,2.0,HARD,9.0,True,1,11.0,True,,99.819,False,False,30.4,55.8,48.0,967.7,2.7,False,2022,12,French Grand Prix
+ALB,Williams,28.0,2.0,HARD,10.0,True,1,11.0,True,,100.117,False,False,30.1,55.4,49.0,967.9,3.7,False,2022,12,French Grand Prix
+ALB,Williams,29.0,2.0,HARD,11.0,True,1,11.0,True,,99.762,False,False,30.1,55.4,50.0,967.9,2.9,False,2022,12,French Grand Prix
+ALB,Williams,30.0,2.0,HARD,12.0,True,1,11.0,True,,99.656,False,False,29.9,55.8,51.0,967.7,2.9,False,2022,12,French Grand Prix
+ALB,Williams,31.0,2.0,HARD,13.0,True,1,11.0,True,,99.839,False,False,29.9,56.7,51.0,967.9,2.2,False,2022,12,French Grand Prix
+ALB,Williams,32.0,2.0,HARD,14.0,True,1,11.0,True,,99.551,False,False,29.9,57.1,51.0,967.9,1.8,False,2022,12,French Grand Prix
+ALB,Williams,33.0,2.0,HARD,15.0,True,1,11.0,True,,100.0,False,False,30.1,57.2,49.0,967.7,2.9,False,2022,12,French Grand Prix
+ALB,Williams,34.0,2.0,HARD,16.0,True,1,11.0,True,,99.729,False,False,30.2,55.9,48.0,967.7,1.5,False,2022,12,French Grand Prix
+ALB,Williams,35.0,2.0,HARD,17.0,True,1,11.0,True,,100.042,False,False,30.4,55.9,48.0,967.7,2.2,False,2022,12,French Grand Prix
+ALB,Williams,36.0,2.0,HARD,18.0,True,1,11.0,True,,100.095,False,False,30.3,56.1,49.0,967.7,2.0,False,2022,12,French Grand Prix
+ALB,Williams,37.0,2.0,HARD,19.0,True,1,11.0,True,,99.875,False,False,30.1,56.2,48.0,967.9,1.0,False,2022,12,French Grand Prix
+ALB,Williams,38.0,2.0,HARD,20.0,True,12,11.0,True,,100.713,False,False,30.2,56.2,48.0,967.7,2.2,False,2022,12,French Grand Prix
+ALB,Williams,39.0,2.0,HARD,21.0,True,1,12.0,True,,101.366,False,False,30.0,56.0,49.0,967.7,2.0,False,2022,12,French Grand Prix
+ALB,Williams,40.0,2.0,HARD,22.0,True,1,12.0,True,,100.09,False,False,30.0,55.1,50.0,967.7,1.7,False,2022,12,French Grand Prix
+ALB,Williams,41.0,2.0,HARD,23.0,True,1,12.0,True,,99.854,False,False,30.1,55.0,50.0,967.7,2.0,False,2022,12,French Grand Prix
+ALB,Williams,42.0,2.0,HARD,24.0,True,1,12.0,True,,99.853,False,False,29.9,55.1,51.0,967.7,2.2,False,2022,12,French Grand Prix
+ALB,Williams,43.0,2.0,HARD,25.0,True,1,12.0,True,,99.551,False,False,29.9,55.6,52.0,967.7,2.0,False,2022,12,French Grand Prix
+ALB,Williams,44.0,2.0,HARD,26.0,True,1,12.0,True,,99.638,False,False,29.8,56.4,51.0,967.7,2.9,False,2022,12,French Grand Prix
+ALB,Williams,45.0,2.0,HARD,27.0,True,1,12.0,True,,99.449,False,False,29.7,56.4,52.0,967.7,2.5,False,2022,12,French Grand Prix
+ALB,Williams,46.0,2.0,HARD,28.0,True,1,12.0,True,,99.857,False,False,29.5,55.7,54.0,967.7,2.7,False,2022,12,French Grand Prix
+ALB,Williams,47.0,2.0,HARD,29.0,True,1,13.0,True,,101.357,False,False,29.6,55.6,55.0,967.5,2.0,False,2022,12,French Grand Prix
+ALB,Williams,48.0,2.0,HARD,30.0,True,1,13.0,True,,99.495,False,False,29.9,56.8,54.0,967.7,2.0,False,2022,12,French Grand Prix
+ALB,Williams,49.0,2.0,HARD,31.0,True,1267,13.0,False,,119.985,False,False,29.8,56.3,54.0,967.7,1.6,False,2022,12,French Grand Prix
+ALB,Williams,50.0,2.0,HARD,32.0,True,71,13.0,False,,110.932,False,False,29.7,55.9,54.0,967.7,0.8,False,2022,12,French Grand Prix
+ALB,Williams,51.0,2.0,HARD,33.0,True,1,13.0,True,,99.475,False,False,29.6,55.9,54.0,967.7,0.8,False,2022,12,French Grand Prix
+ALB,Williams,52.0,2.0,HARD,34.0,True,1,13.0,True,,99.306,False,False,29.6,56.1,54.0,967.7,1.3,False,2022,12,French Grand Prix
+ALB,Williams,53.0,2.0,HARD,35.0,True,1,13.0,True,,99.199,False,False,29.4,55.8,54.0,967.5,1.3,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,1.0,1.0,MEDIUM,1.0,True,12,19.0,False,,115.29,False,False,30.3,51.1,44.0,968.0,1.2,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,2.0,1.0,MEDIUM,2.0,True,1,19.0,True,,103.13,False,False,30.5,52.3,44.0,968.0,1.3,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,3.0,1.0,MEDIUM,3.0,True,1,19.0,True,,101.256,False,False,30.3,52.2,47.0,968.0,2.7,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,4.0,1.0,MEDIUM,4.0,True,1,19.0,True,,101.111,False,False,30.3,52.2,47.0,968.0,1.7,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,5.0,1.0,MEDIUM,5.0,True,1,19.0,True,,100.779,False,False,30.3,52.2,46.0,968.0,1.8,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,6.0,1.0,MEDIUM,6.0,True,1,19.0,True,,100.816,False,False,30.4,54.1,47.0,968.0,2.7,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,7.0,1.0,MEDIUM,7.0,True,1,19.0,True,,101.176,False,False,30.3,54.0,45.0,968.0,2.4,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,8.0,1.0,MEDIUM,8.0,True,1,18.0,True,,100.806,False,False,30.3,54.0,46.0,968.0,2.2,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,9.0,1.0,MEDIUM,9.0,True,1,20.0,False,,121.165,True,False,30.6,54.1,46.0,967.9,2.2,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,10.0,2.0,HARD,1.0,True,1,20.0,False,,108.448,False,True,30.6,54.1,47.0,968.0,2.5,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,11.0,2.0,HARD,2.0,True,1,20.0,True,,100.822,False,False,30.4,54.6,47.0,967.9,2.2,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,12.0,2.0,HARD,3.0,True,1,19.0,True,,100.129,False,False,30.3,55.5,46.0,968.0,2.7,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,13.0,2.0,HARD,4.0,True,1,19.0,True,,100.408,False,False,30.1,55.4,46.0,967.9,2.9,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,14.0,2.0,HARD,5.0,True,1,19.0,True,,100.391,False,False,30.1,55.0,47.0,967.9,2.0,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,15.0,2.0,HARD,6.0,True,1,19.0,True,,100.232,False,False,30.3,55.1,47.0,968.0,2.5,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,16.0,2.0,HARD,7.0,True,1,19.0,True,,100.37,False,False,30.4,55.3,46.0,967.9,3.5,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,17.0,2.0,HARD,8.0,True,12,19.0,True,,100.327,False,False,30.4,54.9,47.0,968.0,3.0,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,18.0,2.0,HARD,9.0,True,24,16.0,False,,130.145,False,False,30.2,54.9,47.0,967.9,2.2,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,19.0,2.0,HARD,10.0,True,4,16.0,False,,132.365,False,False,30.1,55.7,48.0,968.0,2.2,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,20.0,2.0,HARD,11.0,True,41,16.0,False,,124.356,False,False,30.2,55.5,48.0,967.9,2.9,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,21.0,2.0,HARD,12.0,True,1,16.0,True,,100.864,False,False,30.3,55.9,47.0,968.0,2.4,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,22.0,2.0,HARD,13.0,True,12,18.0,False,,144.607,True,False,30.5,55.9,48.0,968.0,1.8,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,23.0,3.0,HARD,1.0,True,1,18.0,False,,108.747,False,True,30.5,55.6,48.0,967.9,2.5,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,24.0,3.0,HARD,2.0,True,1,18.0,True,,99.75,False,False,30.6,56.5,46.0,967.9,1.3,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,25.0,3.0,HARD,3.0,True,1,18.0,True,,99.368,False,False,30.4,56.2,47.0,967.9,1.7,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,26.0,3.0,HARD,4.0,True,1,18.0,True,,99.449,False,False,30.5,55.8,47.0,967.9,2.0,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,27.0,3.0,HARD,5.0,True,1,18.0,True,,99.833,False,False,30.2,55.6,48.0,967.7,2.7,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,28.0,3.0,HARD,6.0,True,1,18.0,True,,99.483,False,False,30.1,55.4,50.0,967.9,2.9,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,29.0,3.0,HARD,7.0,True,1,18.0,True,,99.369,False,False,30.0,55.7,50.0,967.9,2.9,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,30.0,3.0,HARD,8.0,True,1,18.0,True,,99.988,False,False,29.9,56.1,51.0,967.9,2.0,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,31.0,3.0,HARD,9.0,True,1,18.0,True,,99.868,False,False,29.9,57.1,51.0,967.9,1.8,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,32.0,3.0,HARD,10.0,True,1,18.0,True,,100.349,False,False,30.1,57.5,50.0,967.7,1.3,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,33.0,3.0,HARD,11.0,True,1,18.0,True,,99.877,False,False,30.1,56.3,49.0,967.9,1.8,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,34.0,3.0,HARD,12.0,True,1,18.0,True,,100.229,False,False,30.4,55.9,48.0,967.7,2.2,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,35.0,3.0,HARD,13.0,True,1,18.0,True,,100.235,False,False,30.4,56.3,49.0,967.7,1.6,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,36.0,3.0,HARD,14.0,True,1,18.0,True,,100.366,False,False,30.3,56.7,49.0,967.7,1.0,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,37.0,3.0,HARD,15.0,True,12,18.0,True,,102.069,False,False,30.2,56.2,48.0,967.7,2.2,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,38.0,3.0,HARD,16.0,True,1,18.0,True,,100.839,False,False,30.1,56.0,49.0,967.7,2.2,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,39.0,3.0,HARD,17.0,True,1,17.0,True,,100.223,False,False,30.0,55.2,49.0,967.7,2.0,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,40.0,3.0,HARD,18.0,True,1,17.0,True,,102.354,False,False,30.1,55.0,50.0,967.7,2.0,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,41.0,3.0,HARD,19.0,True,1,17.0,True,,105.418,False,False,30.0,55.0,51.0,967.7,3.2,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,42.0,3.0,HARD,20.0,True,1,16.0,True,,100.119,False,False,29.9,55.6,52.0,967.7,1.8,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,43.0,3.0,HARD,21.0,True,1,16.0,True,,99.877,False,False,29.8,56.4,51.0,967.7,2.9,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,44.0,3.0,HARD,22.0,True,1,16.0,True,,101.794,False,False,29.8,56.4,52.0,967.7,1.8,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,45.0,3.0,HARD,23.0,True,1,16.0,True,,100.046,False,False,29.6,56.1,52.0,967.7,2.5,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,46.0,3.0,HARD,24.0,True,1,16.0,True,,100.027,False,False,29.6,55.6,55.0,967.5,2.0,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,47.0,3.0,HARD,25.0,True,1,16.0,True,,102.395,False,False,29.9,56.8,54.0,967.7,2.0,False,2022,12,French Grand Prix
+ZHO,Alfa Romeo,48.0,3.0,HARD,26.0,True,1267,,False,,,False,False,29.9,56.9,54.0,967.7,1.2,False,2022,12,French Grand Prix
+RIC,McLaren,1.0,1.0,MEDIUM,1.0,True,12,8.0,False,,109.249,False,False,30.3,51.1,44.0,968.0,1.2,False,2022,12,French Grand Prix
+RIC,McLaren,2.0,1.0,MEDIUM,2.0,True,1,8.0,True,,100.948,False,False,30.5,52.3,44.0,968.0,1.3,False,2022,12,French Grand Prix
+RIC,McLaren,3.0,1.0,MEDIUM,3.0,True,1,8.0,True,,100.796,False,False,30.3,52.2,47.0,968.0,2.7,False,2022,12,French Grand Prix
+RIC,McLaren,4.0,1.0,MEDIUM,4.0,True,1,8.0,True,,100.293,False,False,30.3,52.2,47.0,968.0,1.7,False,2022,12,French Grand Prix
+RIC,McLaren,5.0,1.0,MEDIUM,5.0,True,1,8.0,True,,100.235,False,False,30.3,52.2,46.0,968.0,1.8,False,2022,12,French Grand Prix
+RIC,McLaren,6.0,1.0,MEDIUM,6.0,True,1,8.0,True,,100.36,False,False,30.4,54.1,47.0,968.0,2.7,False,2022,12,French Grand Prix
+RIC,McLaren,7.0,1.0,MEDIUM,7.0,True,1,9.0,True,,101.733,False,False,30.3,54.0,45.0,968.0,2.4,False,2022,12,French Grand Prix
+RIC,McLaren,8.0,1.0,MEDIUM,8.0,True,1,9.0,True,,100.842,False,False,30.3,54.0,46.0,968.0,2.2,False,2022,12,French Grand Prix
+RIC,McLaren,9.0,1.0,MEDIUM,9.0,True,1,9.0,True,,100.415,False,False,30.6,54.1,46.0,967.9,2.2,False,2022,12,French Grand Prix
+RIC,McLaren,10.0,1.0,MEDIUM,10.0,True,1,9.0,True,,100.627,False,False,30.6,54.1,47.0,968.0,2.5,False,2022,12,French Grand Prix
+RIC,McLaren,11.0,1.0,MEDIUM,11.0,True,1,9.0,True,,100.771,False,False,30.5,53.8,47.0,968.0,2.5,False,2022,12,French Grand Prix
+RIC,McLaren,12.0,1.0,MEDIUM,12.0,True,1,9.0,True,,100.474,False,False,30.3,54.6,47.0,968.0,2.0,False,2022,12,French Grand Prix
+RIC,McLaren,13.0,1.0,MEDIUM,13.0,True,1,9.0,True,,100.786,False,False,30.1,55.4,46.0,967.9,2.9,False,2022,12,French Grand Prix
+RIC,McLaren,14.0,1.0,MEDIUM,14.0,True,1,9.0,True,,100.905,False,False,30.1,54.8,47.0,968.0,2.2,False,2022,12,French Grand Prix
+RIC,McLaren,15.0,1.0,MEDIUM,15.0,True,1,9.0,True,,100.456,False,False,30.2,55.0,47.0,968.0,2.0,False,2022,12,French Grand Prix
+RIC,McLaren,16.0,1.0,MEDIUM,16.0,True,1,9.0,True,,100.747,False,False,30.4,55.3,46.0,967.9,3.5,False,2022,12,French Grand Prix
+RIC,McLaren,17.0,1.0,MEDIUM,17.0,True,1,10.0,True,,101.543,False,False,30.4,55.2,47.0,968.0,2.4,False,2022,12,French Grand Prix
+RIC,McLaren,18.0,1.0,MEDIUM,18.0,True,124,9.0,False,,134.243,True,False,30.3,54.9,48.0,968.0,3.5,False,2022,12,French Grand Prix
+RIC,McLaren,19.0,2.0,HARD,1.0,True,4,7.0,False,,139.588,False,True,30.1,55.4,47.0,968.0,2.7,False,2022,12,French Grand Prix
+RIC,McLaren,20.0,2.0,HARD,2.0,True,41,7.0,False,,143.386,False,False,30.2,55.5,48.0,967.9,2.9,False,2022,12,French Grand Prix
+RIC,McLaren,21.0,2.0,HARD,3.0,True,1,8.0,True,,100.922,False,False,30.3,55.9,47.0,968.0,2.4,False,2022,12,French Grand Prix
+RIC,McLaren,22.0,2.0,HARD,4.0,True,12,8.0,True,,99.796,False,False,30.5,55.9,48.0,968.0,1.8,False,2022,12,French Grand Prix
+RIC,McLaren,23.0,2.0,HARD,5.0,True,1,8.0,True,,99.815,False,False,30.5,55.6,48.0,967.9,1.7,False,2022,12,French Grand Prix
+RIC,McLaren,24.0,2.0,HARD,6.0,True,1,8.0,True,,99.694,False,False,30.4,55.6,47.0,967.7,1.7,False,2022,12,French Grand Prix
+RIC,McLaren,25.0,2.0,HARD,7.0,True,1,8.0,True,,99.427,False,False,30.6,56.2,46.0,967.9,2.0,False,2022,12,French Grand Prix
+RIC,McLaren,26.0,2.0,HARD,8.0,True,1,8.0,True,,99.506,False,False,30.4,56.2,47.0,967.9,1.7,False,2022,12,French Grand Prix
+RIC,McLaren,27.0,2.0,HARD,9.0,True,1,8.0,True,,99.133,False,False,30.4,55.8,48.0,967.7,2.7,False,2022,12,French Grand Prix
+RIC,McLaren,28.0,2.0,HARD,10.0,True,1,8.0,True,,99.462,False,False,30.1,55.4,49.0,967.9,3.7,False,2022,12,French Grand Prix
+RIC,McLaren,29.0,2.0,HARD,11.0,True,1,8.0,True,,99.791,False,False,30.1,55.4,50.0,967.9,2.9,False,2022,12,French Grand Prix
+RIC,McLaren,30.0,2.0,HARD,12.0,True,1,8.0,True,,99.724,False,False,29.9,55.8,51.0,967.7,2.9,False,2022,12,French Grand Prix
+RIC,McLaren,31.0,2.0,HARD,13.0,True,1,8.0,True,,99.675,False,False,29.9,56.7,51.0,967.9,2.2,False,2022,12,French Grand Prix
+RIC,McLaren,32.0,2.0,HARD,14.0,True,1,8.0,True,,99.368,False,False,29.9,57.1,51.0,967.9,1.8,False,2022,12,French Grand Prix
+RIC,McLaren,33.0,2.0,HARD,15.0,True,1,8.0,True,,99.943,False,False,30.1,57.2,49.0,967.7,2.9,False,2022,12,French Grand Prix
+RIC,McLaren,34.0,2.0,HARD,16.0,True,1,8.0,True,,99.863,False,False,30.2,55.9,48.0,967.7,1.5,False,2022,12,French Grand Prix
+RIC,McLaren,35.0,2.0,HARD,17.0,True,1,8.0,True,,100.27,False,False,30.4,55.9,48.0,967.7,2.2,False,2022,12,French Grand Prix
+RIC,McLaren,36.0,2.0,HARD,18.0,True,1,8.0,True,,99.806,False,False,30.3,56.1,49.0,967.7,2.0,False,2022,12,French Grand Prix
+RIC,McLaren,37.0,2.0,HARD,19.0,True,1,8.0,True,,99.808,False,False,30.1,56.2,48.0,967.9,1.0,False,2022,12,French Grand Prix
+RIC,McLaren,38.0,2.0,HARD,20.0,True,12,8.0,True,,99.767,False,False,30.2,56.2,48.0,967.7,2.2,False,2022,12,French Grand Prix
+RIC,McLaren,39.0,2.0,HARD,21.0,True,1,8.0,True,,99.675,False,False,30.0,56.0,49.0,967.7,2.0,False,2022,12,French Grand Prix
+RIC,McLaren,40.0,2.0,HARD,22.0,True,1,8.0,True,,99.584,False,False,30.0,55.1,50.0,967.7,1.7,False,2022,12,French Grand Prix
+RIC,McLaren,41.0,2.0,HARD,23.0,True,1,8.0,True,,99.928,False,False,30.1,55.0,50.0,967.7,2.0,False,2022,12,French Grand Prix
+RIC,McLaren,42.0,2.0,HARD,24.0,True,1,8.0,True,,99.675,False,False,29.9,55.1,51.0,967.7,2.2,False,2022,12,French Grand Prix
+RIC,McLaren,43.0,2.0,HARD,25.0,True,1,7.0,True,,99.708,False,False,29.9,55.6,52.0,967.7,2.0,False,2022,12,French Grand Prix
+RIC,McLaren,44.0,2.0,HARD,26.0,True,1,8.0,True,,100.312,False,False,29.8,56.4,51.0,967.7,2.9,False,2022,12,French Grand Prix
+RIC,McLaren,45.0,2.0,HARD,27.0,True,1,9.0,True,,101.069,False,False,29.7,56.4,52.0,967.7,2.5,False,2022,12,French Grand Prix
+RIC,McLaren,46.0,2.0,HARD,28.0,True,1,9.0,True,,99.739,False,False,29.5,55.7,54.0,967.7,2.7,False,2022,12,French Grand Prix
+RIC,McLaren,47.0,2.0,HARD,29.0,True,1,9.0,True,,99.339,False,False,29.6,55.6,55.0,967.5,2.0,False,2022,12,French Grand Prix
+RIC,McLaren,48.0,2.0,HARD,30.0,True,1,9.0,True,,99.389,False,False,29.9,56.8,54.0,967.7,2.0,False,2022,12,French Grand Prix
+RIC,McLaren,49.0,2.0,HARD,31.0,True,1267,9.0,False,,118.346,False,False,29.8,56.3,54.0,967.7,1.6,False,2022,12,French Grand Prix
+RIC,McLaren,50.0,2.0,HARD,32.0,True,71,9.0,False,,113.693,False,False,29.7,55.9,54.0,967.7,0.8,False,2022,12,French Grand Prix
+RIC,McLaren,51.0,2.0,HARD,33.0,True,1,9.0,True,,99.363,False,False,29.7,55.9,54.0,967.7,1.6,False,2022,12,French Grand Prix
+RIC,McLaren,52.0,2.0,HARD,34.0,True,1,9.0,True,,99.207,False,False,29.6,56.1,54.0,967.7,1.3,False,2022,12,French Grand Prix
+RIC,McLaren,53.0,2.0,HARD,35.0,True,1,9.0,True,,99.29,False,False,29.4,55.8,54.0,967.5,1.3,False,2022,12,French Grand Prix
+OCO,Alpine,1.0,1.0,MEDIUM,1.0,True,12,9.0,False,,110.622,False,False,30.3,51.1,44.0,968.0,1.2,False,2022,12,French Grand Prix
+OCO,Alpine,2.0,1.0,MEDIUM,2.0,True,1,9.0,True,,100.899,False,False,30.5,52.3,44.0,968.0,1.3,False,2022,12,French Grand Prix
+OCO,Alpine,3.0,1.0,MEDIUM,3.0,True,1,9.0,True,,100.621,False,False,30.3,52.2,47.0,968.0,2.7,False,2022,12,French Grand Prix
+OCO,Alpine,4.0,1.0,MEDIUM,4.0,True,1,9.0,True,,99.948,False,False,30.3,52.2,47.0,968.0,1.7,False,2022,12,French Grand Prix
+OCO,Alpine,5.0,1.0,MEDIUM,5.0,True,1,9.0,True,,100.066,False,False,30.3,52.2,46.0,968.0,1.8,False,2022,12,French Grand Prix
+OCO,Alpine,6.0,1.0,MEDIUM,6.0,True,1,9.0,True,,100.285,False,False,30.4,54.1,47.0,968.0,2.7,False,2022,12,French Grand Prix
+OCO,Alpine,7.0,1.0,MEDIUM,7.0,True,1,8.0,True,,100.327,False,False,30.3,54.0,45.0,968.0,2.4,False,2022,12,French Grand Prix
+OCO,Alpine,8.0,1.0,MEDIUM,8.0,True,1,8.0,True,,100.502,False,False,30.3,54.0,46.0,968.0,2.2,False,2022,12,French Grand Prix
+OCO,Alpine,9.0,1.0,MEDIUM,9.0,True,1,8.0,True,,100.671,False,False,30.6,54.1,46.0,967.9,2.2,False,2022,12,French Grand Prix
+OCO,Alpine,10.0,1.0,MEDIUM,10.0,True,1,8.0,True,,100.327,False,False,30.6,54.1,47.0,968.0,2.5,False,2022,12,French Grand Prix
+OCO,Alpine,11.0,1.0,MEDIUM,11.0,True,1,8.0,True,,100.641,False,False,30.5,53.8,47.0,968.0,2.5,False,2022,12,French Grand Prix
+OCO,Alpine,12.0,1.0,MEDIUM,12.0,True,1,8.0,True,,100.318,False,False,30.3,54.6,47.0,968.0,2.0,False,2022,12,French Grand Prix
+OCO,Alpine,13.0,1.0,MEDIUM,13.0,True,1,8.0,True,,100.528,False,False,30.1,55.4,46.0,967.9,2.9,False,2022,12,French Grand Prix
+OCO,Alpine,14.0,1.0,MEDIUM,14.0,True,1,8.0,True,,100.746,False,False,30.1,54.8,47.0,968.0,2.2,False,2022,12,French Grand Prix
+OCO,Alpine,15.0,1.0,MEDIUM,15.0,True,1,8.0,True,,100.252,False,False,30.2,55.0,47.0,968.0,2.0,False,2022,12,French Grand Prix
+OCO,Alpine,16.0,1.0,MEDIUM,16.0,True,1,8.0,True,,100.608,False,False,30.4,55.3,46.0,967.9,3.5,False,2022,12,French Grand Prix
+OCO,Alpine,17.0,1.0,MEDIUM,17.0,True,1,8.0,True,,100.527,False,False,30.4,55.2,47.0,968.0,2.4,False,2022,12,French Grand Prix
+OCO,Alpine,18.0,1.0,MEDIUM,18.0,True,124,11.0,False,,141.24,True,False,30.3,54.9,48.0,968.0,3.5,False,2022,12,French Grand Prix
+OCO,Alpine,19.0,2.0,HARD,1.0,True,4,9.0,False,,139.208,False,True,30.1,55.4,47.0,968.0,2.7,False,2022,12,French Grand Prix
+OCO,Alpine,20.0,2.0,HARD,2.0,True,41,9.0,False,,140.902,False,False,30.2,55.5,48.0,967.9,2.9,False,2022,12,French Grand Prix
+OCO,Alpine,21.0,2.0,HARD,3.0,True,1,9.0,True,,100.602,False,False,30.3,55.9,47.0,968.0,2.4,False,2022,12,French Grand Prix
+OCO,Alpine,22.0,2.0,HARD,4.0,True,12,9.0,True,,100.339,False,False,30.5,55.9,48.0,968.0,1.8,False,2022,12,French Grand Prix
+OCO,Alpine,23.0,2.0,HARD,5.0,True,1,9.0,True,,99.788,False,False,30.5,55.6,48.0,967.9,1.7,False,2022,12,French Grand Prix
+OCO,Alpine,24.0,2.0,HARD,6.0,True,1,9.0,True,,99.619,False,False,30.4,55.6,47.0,967.7,1.7,False,2022,12,French Grand Prix
+OCO,Alpine,25.0,2.0,HARD,7.0,True,1,9.0,True,,99.662,False,False,30.6,56.2,46.0,967.9,2.0,False,2022,12,French Grand Prix
+OCO,Alpine,26.0,2.0,HARD,8.0,True,1,9.0,True,,99.689,False,False,30.4,56.2,47.0,967.9,1.7,False,2022,12,French Grand Prix
+OCO,Alpine,27.0,2.0,HARD,9.0,True,1,9.0,True,,99.271,False,False,30.4,55.8,48.0,967.7,2.7,False,2022,12,French Grand Prix
+OCO,Alpine,28.0,2.0,HARD,10.0,True,1,9.0,True,,99.361,False,False,30.1,55.4,49.0,967.9,3.7,False,2022,12,French Grand Prix
+OCO,Alpine,29.0,2.0,HARD,11.0,True,1,9.0,True,,99.532,False,False,30.1,55.4,50.0,967.9,2.9,False,2022,12,French Grand Prix
+OCO,Alpine,30.0,2.0,HARD,12.0,True,1,9.0,True,,99.587,False,False,29.9,55.8,51.0,967.7,2.9,False,2022,12,French Grand Prix
+OCO,Alpine,31.0,2.0,HARD,13.0,True,1,9.0,True,,99.801,False,False,29.9,56.7,51.0,967.9,2.2,False,2022,12,French Grand Prix
+OCO,Alpine,32.0,2.0,HARD,14.0,True,1,9.0,True,,99.551,False,False,29.9,57.1,51.0,967.9,1.8,False,2022,12,French Grand Prix
+OCO,Alpine,33.0,2.0,HARD,15.0,True,1,9.0,True,,99.636,False,False,30.1,57.2,49.0,967.7,2.9,False,2022,12,French Grand Prix
+OCO,Alpine,34.0,2.0,HARD,16.0,True,1,9.0,True,,99.374,False,False,30.2,55.9,48.0,967.7,1.5,False,2022,12,French Grand Prix
+OCO,Alpine,35.0,2.0,HARD,17.0,True,1,9.0,True,,100.255,False,False,30.4,55.9,48.0,967.7,2.2,False,2022,12,French Grand Prix
+OCO,Alpine,36.0,2.0,HARD,18.0,True,1,9.0,True,,99.914,False,False,30.3,56.1,49.0,967.7,2.0,False,2022,12,French Grand Prix
+OCO,Alpine,37.0,2.0,HARD,19.0,True,1,9.0,True,,99.773,False,False,30.1,56.2,48.0,967.9,1.0,False,2022,12,French Grand Prix
+OCO,Alpine,38.0,2.0,HARD,20.0,True,12,9.0,True,,99.822,False,False,30.2,56.2,48.0,967.7,2.2,False,2022,12,French Grand Prix
+OCO,Alpine,39.0,2.0,HARD,21.0,True,1,9.0,True,,99.725,False,False,30.0,56.0,49.0,967.7,2.0,False,2022,12,French Grand Prix
+OCO,Alpine,40.0,2.0,HARD,22.0,True,1,9.0,True,,99.58,False,False,30.0,55.1,50.0,967.7,1.7,False,2022,12,French Grand Prix
+OCO,Alpine,41.0,2.0,HARD,23.0,True,1,9.0,True,,99.777,False,False,30.1,55.0,50.0,967.7,2.0,False,2022,12,French Grand Prix
+OCO,Alpine,42.0,2.0,HARD,24.0,True,1,9.0,True,,99.76,False,False,29.9,55.1,51.0,967.7,2.2,False,2022,12,French Grand Prix
+OCO,Alpine,43.0,2.0,HARD,25.0,True,1,9.0,True,,99.992,False,False,29.9,55.6,52.0,967.7,2.0,False,2022,12,French Grand Prix
+OCO,Alpine,44.0,2.0,HARD,26.0,True,1,9.0,True,,99.711,False,False,29.8,56.4,51.0,967.7,2.9,False,2022,12,French Grand Prix
+OCO,Alpine,45.0,2.0,HARD,27.0,True,1,8.0,True,,100.077,False,False,29.7,56.4,52.0,967.7,2.5,False,2022,12,French Grand Prix
+OCO,Alpine,46.0,2.0,HARD,28.0,True,1,8.0,True,,99.428,False,False,29.5,55.7,54.0,967.7,2.7,False,2022,12,French Grand Prix
+OCO,Alpine,47.0,2.0,HARD,29.0,True,1,8.0,True,,98.962,False,False,29.6,55.6,55.0,967.5,2.0,False,2022,12,French Grand Prix
+OCO,Alpine,48.0,2.0,HARD,30.0,True,1,8.0,True,,99.063,False,False,29.9,56.8,54.0,967.7,2.0,False,2022,12,French Grand Prix
+OCO,Alpine,49.0,2.0,HARD,31.0,True,1267,8.0,False,,117.115,False,False,29.8,56.3,54.0,967.7,1.6,False,2022,12,French Grand Prix
+OCO,Alpine,50.0,2.0,HARD,32.0,True,71,8.0,False,,114.785,False,False,29.8,55.9,54.0,967.5,1.2,False,2022,12,French Grand Prix
+OCO,Alpine,51.0,2.0,HARD,33.0,True,1,8.0,True,,98.801,False,False,29.7,55.9,54.0,967.7,1.6,False,2022,12,French Grand Prix
+OCO,Alpine,52.0,2.0,HARD,34.0,True,1,8.0,True,,98.797,False,False,29.6,56.1,54.0,967.7,1.3,False,2022,12,French Grand Prix
+OCO,Alpine,53.0,2.0,HARD,35.0,True,1,8.0,True,,98.684,False,False,29.4,55.8,54.0,967.5,1.3,False,2022,12,French Grand Prix
+NOR,McLaren,1.0,1.0,MEDIUM,1.0,True,12,7.0,False,,108.54,False,False,30.3,51.1,44.0,968.0,1.2,False,2022,12,French Grand Prix
+NOR,McLaren,2.0,1.0,MEDIUM,2.0,True,1,7.0,True,,100.479,False,False,30.5,52.3,44.0,968.0,1.3,False,2022,12,French Grand Prix
+NOR,McLaren,3.0,1.0,MEDIUM,3.0,True,1,7.0,True,,100.356,False,False,30.3,52.2,47.0,968.0,2.7,False,2022,12,French Grand Prix
+NOR,McLaren,4.0,1.0,MEDIUM,4.0,True,1,7.0,True,,100.078,False,False,30.3,52.2,47.0,968.0,1.7,False,2022,12,French Grand Prix
+NOR,McLaren,5.0,1.0,MEDIUM,5.0,True,1,7.0,True,,100.05,False,False,30.3,52.2,46.0,968.0,1.8,False,2022,12,French Grand Prix
+NOR,McLaren,6.0,1.0,MEDIUM,6.0,True,1,7.0,True,,100.496,False,False,30.4,54.1,47.0,968.0,2.7,False,2022,12,French Grand Prix
+NOR,McLaren,7.0,1.0,MEDIUM,7.0,True,1,7.0,True,,100.4,False,False,30.3,54.0,45.0,968.0,2.4,False,2022,12,French Grand Prix
+NOR,McLaren,8.0,1.0,MEDIUM,8.0,True,1,7.0,True,,100.212,False,False,30.3,54.0,46.0,968.0,2.2,False,2022,12,French Grand Prix
+NOR,McLaren,9.0,1.0,MEDIUM,9.0,True,1,7.0,True,,100.026,False,False,30.6,54.1,46.0,967.9,2.2,False,2022,12,French Grand Prix
+NOR,McLaren,10.0,1.0,MEDIUM,10.0,True,1,7.0,True,,100.143,False,False,30.6,54.1,47.0,968.0,2.5,False,2022,12,French Grand Prix
+NOR,McLaren,11.0,1.0,MEDIUM,11.0,True,1,7.0,True,,100.488,False,False,30.5,53.8,47.0,968.0,2.5,False,2022,12,French Grand Prix
+NOR,McLaren,12.0,1.0,MEDIUM,12.0,True,1,7.0,True,,100.035,False,False,30.3,54.6,47.0,968.0,2.0,False,2022,12,French Grand Prix
+NOR,McLaren,13.0,1.0,MEDIUM,13.0,True,1,7.0,True,,100.267,False,False,30.1,55.4,46.0,967.9,2.9,False,2022,12,French Grand Prix
+NOR,McLaren,14.0,1.0,MEDIUM,14.0,True,1,7.0,True,,100.369,False,False,30.1,54.8,47.0,968.0,2.2,False,2022,12,French Grand Prix
+NOR,McLaren,15.0,1.0,MEDIUM,15.0,True,1,7.0,True,,100.144,False,False,30.2,55.0,47.0,968.0,2.0,False,2022,12,French Grand Prix
+NOR,McLaren,16.0,1.0,MEDIUM,16.0,True,1,7.0,True,,100.411,False,False,30.4,55.3,46.0,967.9,3.5,False,2022,12,French Grand Prix
+NOR,McLaren,17.0,1.0,MEDIUM,17.0,True,1,7.0,True,,101.207,False,False,30.4,55.2,47.0,968.0,2.4,False,2022,12,French Grand Prix
+NOR,McLaren,18.0,1.0,MEDIUM,18.0,True,124,7.0,False,,133.216,True,False,30.3,54.9,48.0,968.0,3.5,False,2022,12,French Grand Prix
+NOR,McLaren,19.0,2.0,HARD,1.0,True,4,6.0,False,,146.803,False,True,30.1,55.4,47.0,968.0,2.7,False,2022,12,French Grand Prix
+NOR,McLaren,20.0,2.0,HARD,2.0,True,41,6.0,False,,144.189,False,False,30.2,55.5,48.0,967.9,2.9,False,2022,12,French Grand Prix
+NOR,McLaren,21.0,2.0,HARD,3.0,True,1,7.0,True,,100.661,False,False,30.3,55.9,47.0,968.0,2.4,False,2022,12,French Grand Prix
+NOR,McLaren,22.0,2.0,HARD,4.0,True,12,7.0,True,,99.708,False,False,30.5,55.9,48.0,968.0,1.8,False,2022,12,French Grand Prix
+NOR,McLaren,23.0,2.0,HARD,5.0,True,1,7.0,True,,99.75,False,False,30.5,55.6,48.0,967.9,1.7,False,2022,12,French Grand Prix
+NOR,McLaren,24.0,2.0,HARD,6.0,True,1,7.0,True,,99.56,False,False,30.4,55.6,47.0,967.7,1.7,False,2022,12,French Grand Prix
+NOR,McLaren,25.0,2.0,HARD,7.0,True,1,7.0,True,,99.618,False,False,30.6,56.2,46.0,967.9,2.0,False,2022,12,French Grand Prix
+NOR,McLaren,26.0,2.0,HARD,8.0,True,1,7.0,True,,99.354,False,False,30.4,56.2,47.0,967.9,1.7,False,2022,12,French Grand Prix
+NOR,McLaren,27.0,2.0,HARD,9.0,True,1,7.0,True,,99.082,False,False,30.4,55.8,48.0,967.7,2.7,False,2022,12,French Grand Prix
+NOR,McLaren,28.0,2.0,HARD,10.0,True,1,7.0,True,,98.985,False,False,30.1,55.4,49.0,967.9,3.7,False,2022,12,French Grand Prix
+NOR,McLaren,29.0,2.0,HARD,11.0,True,1,7.0,True,,99.536,False,False,30.1,55.4,50.0,967.9,2.9,False,2022,12,French Grand Prix
+NOR,McLaren,30.0,2.0,HARD,12.0,True,1,7.0,True,,99.489,False,False,29.9,55.8,51.0,967.7,2.9,False,2022,12,French Grand Prix
+NOR,McLaren,31.0,2.0,HARD,13.0,True,1,7.0,True,,99.695,False,False,29.9,56.7,51.0,967.9,2.2,False,2022,12,French Grand Prix
+NOR,McLaren,32.0,2.0,HARD,14.0,True,1,7.0,True,,99.519,False,False,29.9,57.1,51.0,967.9,1.8,False,2022,12,French Grand Prix
+NOR,McLaren,33.0,2.0,HARD,15.0,True,1,7.0,True,,99.636,False,False,30.1,57.2,49.0,967.7,2.9,False,2022,12,French Grand Prix
+NOR,McLaren,34.0,2.0,HARD,16.0,True,1,7.0,True,,100.323,False,False,30.2,55.9,48.0,967.7,1.5,False,2022,12,French Grand Prix
+NOR,McLaren,35.0,2.0,HARD,17.0,True,1,7.0,True,,99.814,False,False,30.4,55.9,48.0,967.7,2.2,False,2022,12,French Grand Prix
+NOR,McLaren,36.0,2.0,HARD,18.0,True,1,7.0,True,,99.597,False,False,30.3,56.1,49.0,967.7,2.0,False,2022,12,French Grand Prix
+NOR,McLaren,37.0,2.0,HARD,19.0,True,1,7.0,True,,99.493,False,False,30.1,56.2,48.0,967.9,1.0,False,2022,12,French Grand Prix
+NOR,McLaren,38.0,2.0,HARD,20.0,True,12,7.0,True,,99.47,False,False,30.2,56.2,48.0,967.7,2.2,False,2022,12,French Grand Prix
+NOR,McLaren,39.0,2.0,HARD,21.0,True,1,7.0,True,,99.409,False,False,30.0,56.0,49.0,967.7,2.0,False,2022,12,French Grand Prix
+NOR,McLaren,40.0,2.0,HARD,22.0,True,1,7.0,True,,99.131,False,False,30.0,55.1,50.0,967.7,1.7,False,2022,12,French Grand Prix
+NOR,McLaren,41.0,2.0,HARD,23.0,True,1,7.0,True,,99.125,False,False,30.1,55.0,50.0,967.7,2.0,False,2022,12,French Grand Prix
+NOR,McLaren,42.0,2.0,HARD,24.0,True,1,6.0,True,,99.389,False,False,29.9,55.1,51.0,967.7,2.2,False,2022,12,French Grand Prix
+NOR,McLaren,43.0,2.0,HARD,25.0,True,1,6.0,True,,99.037,False,False,29.9,55.6,52.0,967.7,2.0,False,2022,12,French Grand Prix
+NOR,McLaren,44.0,2.0,HARD,26.0,True,1,6.0,True,,99.296,False,False,29.8,56.4,51.0,967.7,2.9,False,2022,12,French Grand Prix
+NOR,McLaren,45.0,2.0,HARD,27.0,True,1,7.0,True,,99.897,False,False,29.7,56.4,52.0,967.7,2.5,False,2022,12,French Grand Prix
+NOR,McLaren,46.0,2.0,HARD,28.0,True,1,7.0,True,,99.321,False,False,29.6,56.1,52.0,967.7,2.5,False,2022,12,French Grand Prix
+NOR,McLaren,47.0,2.0,HARD,29.0,True,1,7.0,True,,99.161,False,False,29.6,55.6,55.0,967.5,2.0,False,2022,12,French Grand Prix
+NOR,McLaren,48.0,2.0,HARD,30.0,True,1,7.0,True,,99.038,False,False,29.9,56.8,54.0,967.7,2.0,False,2022,12,French Grand Prix
+NOR,McLaren,49.0,2.0,HARD,31.0,True,126,7.0,False,,115.189,False,False,29.9,56.9,54.0,967.7,1.2,False,2022,12,French Grand Prix
+NOR,McLaren,50.0,2.0,HARD,32.0,True,671,7.0,False,,115.83,False,False,29.8,55.9,54.0,967.5,1.2,False,2022,12,French Grand Prix
+NOR,McLaren,51.0,2.0,HARD,33.0,True,1,7.0,True,,99.475,False,False,29.7,55.9,54.0,967.7,1.6,False,2022,12,French Grand Prix
+NOR,McLaren,52.0,2.0,HARD,34.0,True,1,7.0,True,,99.509,False,False,29.6,56.1,54.0,967.7,1.3,False,2022,12,French Grand Prix
+NOR,McLaren,53.0,2.0,HARD,35.0,True,1,7.0,True,,100.132,False,False,29.4,55.8,54.0,967.5,1.3,False,2022,12,French Grand Prix
+HAM,Mercedes,1.0,1.0,MEDIUM,1.0,True,12,3.0,False,,105.421,False,False,30.3,51.1,44.0,968.0,1.2,False,2022,12,French Grand Prix
+HAM,Mercedes,2.0,1.0,MEDIUM,2.0,True,1,3.0,True,,99.316,False,False,30.5,52.3,44.0,968.0,1.3,False,2022,12,French Grand Prix
+HAM,Mercedes,3.0,1.0,MEDIUM,3.0,True,1,3.0,True,,99.62,False,False,30.3,52.2,47.0,968.0,2.7,False,2022,12,French Grand Prix
+HAM,Mercedes,4.0,1.0,MEDIUM,4.0,True,1,3.0,True,,99.066,False,False,30.3,52.2,47.0,968.0,3.0,False,2022,12,French Grand Prix
+HAM,Mercedes,5.0,1.0,MEDIUM,5.0,True,1,3.0,True,,99.608,False,False,30.3,52.2,46.0,968.0,1.8,False,2022,12,French Grand Prix
+HAM,Mercedes,6.0,1.0,MEDIUM,6.0,True,1,3.0,True,,99.779,False,False,30.4,54.1,47.0,968.0,2.7,False,2022,12,French Grand Prix
+HAM,Mercedes,7.0,1.0,MEDIUM,7.0,True,1,3.0,True,,99.135,False,False,30.4,54.4,45.0,968.0,2.4,False,2022,12,French Grand Prix
+HAM,Mercedes,8.0,1.0,MEDIUM,8.0,True,1,3.0,True,,98.9,False,False,30.3,54.0,46.0,968.0,2.2,False,2022,12,French Grand Prix
+HAM,Mercedes,9.0,1.0,MEDIUM,9.0,True,1,3.0,True,,99.031,False,False,30.6,54.1,46.0,967.9,2.2,False,2022,12,French Grand Prix
+HAM,Mercedes,10.0,1.0,MEDIUM,10.0,True,1,3.0,True,,99.201,False,False,30.6,54.1,46.0,968.0,4.0,False,2022,12,French Grand Prix
+HAM,Mercedes,11.0,1.0,MEDIUM,11.0,True,1,3.0,True,,99.499,False,False,30.5,53.8,47.0,968.0,2.5,False,2022,12,French Grand Prix
+HAM,Mercedes,12.0,1.0,MEDIUM,12.0,True,1,3.0,True,,99.246,False,False,30.3,54.6,47.0,968.0,2.0,False,2022,12,French Grand Prix
+HAM,Mercedes,13.0,1.0,MEDIUM,13.0,True,1,3.0,True,,99.373,False,False,30.3,55.5,46.0,968.0,2.7,False,2022,12,French Grand Prix
+HAM,Mercedes,14.0,1.0,MEDIUM,14.0,True,1,3.0,True,,99.469,False,False,30.1,54.8,47.0,968.0,2.2,False,2022,12,French Grand Prix
+HAM,Mercedes,15.0,1.0,MEDIUM,15.0,True,1,3.0,True,,99.335,False,False,30.2,55.0,47.0,968.0,2.0,False,2022,12,French Grand Prix
+HAM,Mercedes,16.0,1.0,MEDIUM,16.0,True,1,2.0,True,,99.428,False,False,30.3,55.1,47.0,968.0,2.5,False,2022,12,French Grand Prix
+HAM,Mercedes,17.0,1.0,MEDIUM,17.0,True,1,2.0,True,,99.772,False,False,30.4,55.2,47.0,968.0,2.4,False,2022,12,French Grand Prix
+HAM,Mercedes,18.0,1.0,MEDIUM,18.0,True,124,1.0,False,,124.746,True,False,30.3,54.9,48.0,968.0,3.5,False,2022,12,French Grand Prix
+HAM,Mercedes,19.0,2.0,HARD,1.0,True,4,2.0,False,,164.819,False,True,30.1,55.4,47.0,968.0,2.7,False,2022,12,French Grand Prix
+HAM,Mercedes,20.0,2.0,HARD,2.0,True,41,2.0,False,,149.797,False,False,30.2,55.5,48.0,967.9,3.5,False,2022,12,French Grand Prix
+HAM,Mercedes,21.0,2.0,HARD,3.0,True,1,2.0,True,,98.102,False,False,30.3,55.9,47.0,968.0,2.4,False,2022,12,French Grand Prix
+HAM,Mercedes,22.0,2.0,HARD,4.0,True,12,2.0,True,,98.431,False,False,30.5,55.9,48.0,968.0,1.8,False,2022,12,French Grand Prix
+HAM,Mercedes,23.0,2.0,HARD,5.0,True,21,2.0,True,,98.892,False,False,30.5,55.6,48.0,967.9,1.7,False,2022,12,French Grand Prix
+HAM,Mercedes,24.0,2.0,HARD,6.0,True,1,2.0,True,,98.487,False,False,30.4,55.6,47.0,967.7,1.7,False,2022,12,French Grand Prix
+HAM,Mercedes,25.0,2.0,HARD,7.0,True,1,2.0,True,,98.256,False,False,30.6,56.2,46.0,967.9,2.0,False,2022,12,French Grand Prix
+HAM,Mercedes,26.0,2.0,HARD,8.0,True,1,2.0,True,,98.37,False,False,30.4,56.2,47.0,967.9,1.7,False,2022,12,French Grand Prix
+HAM,Mercedes,27.0,2.0,HARD,9.0,True,1,2.0,True,,98.044,False,False,30.4,55.8,48.0,967.7,2.7,False,2022,12,French Grand Prix
+HAM,Mercedes,28.0,2.0,HARD,10.0,True,1,2.0,True,,97.81,False,False,30.2,55.6,48.0,967.7,2.7,False,2022,12,French Grand Prix
+HAM,Mercedes,29.0,2.0,HARD,11.0,True,1,2.0,True,,97.961,False,False,30.1,55.4,50.0,967.9,2.9,False,2022,12,French Grand Prix
+HAM,Mercedes,30.0,2.0,HARD,12.0,True,1,2.0,True,,97.668,False,False,29.9,55.8,51.0,967.7,2.9,False,2022,12,French Grand Prix
+HAM,Mercedes,31.0,2.0,HARD,13.0,True,1,2.0,True,,98.109,False,False,29.9,56.1,51.0,967.9,2.0,False,2022,12,French Grand Prix
+HAM,Mercedes,32.0,2.0,HARD,14.0,True,1,2.0,True,,99.196,False,False,29.9,57.1,51.0,967.9,1.8,False,2022,12,French Grand Prix
+HAM,Mercedes,33.0,2.0,HARD,15.0,True,1,2.0,True,,98.485,False,False,30.1,57.2,49.0,967.7,2.9,False,2022,12,French Grand Prix
+HAM,Mercedes,34.0,2.0,HARD,16.0,True,1,2.0,True,,98.145,False,False,30.1,56.3,49.0,967.9,1.8,False,2022,12,French Grand Prix
+HAM,Mercedes,35.0,2.0,HARD,17.0,True,1,2.0,True,,98.282,False,False,30.4,55.9,48.0,967.7,2.2,False,2022,12,French Grand Prix
+HAM,Mercedes,36.0,2.0,HARD,18.0,True,1,2.0,True,,98.689,False,False,30.3,56.1,49.0,967.7,2.0,False,2022,12,French Grand Prix
+HAM,Mercedes,37.0,2.0,HARD,19.0,True,1,2.0,True,,98.034,False,False,30.3,56.7,49.0,967.7,1.0,False,2022,12,French Grand Prix
+HAM,Mercedes,38.0,2.0,HARD,20.0,True,12,2.0,True,,98.235,False,False,30.2,56.2,48.0,967.7,2.2,False,2022,12,French Grand Prix
+HAM,Mercedes,39.0,2.0,HARD,21.0,True,1,2.0,True,,98.612,False,False,30.1,56.0,49.0,967.7,2.2,False,2022,12,French Grand Prix
+HAM,Mercedes,40.0,2.0,HARD,22.0,True,1,2.0,True,,98.126,False,False,30.0,55.2,49.0,967.7,2.0,False,2022,12,French Grand Prix
+HAM,Mercedes,41.0,2.0,HARD,23.0,True,1,2.0,True,,97.815,False,False,30.1,55.0,50.0,967.7,2.0,False,2022,12,French Grand Prix
+HAM,Mercedes,42.0,2.0,HARD,24.0,True,1,2.0,True,,98.279,False,False,30.0,55.0,51.0,967.7,3.2,False,2022,12,French Grand Prix
+HAM,Mercedes,43.0,2.0,HARD,25.0,True,1,2.0,True,,98.257,False,False,29.9,55.6,52.0,967.7,1.8,False,2022,12,French Grand Prix
+HAM,Mercedes,44.0,2.0,HARD,26.0,True,1,2.0,True,,98.123,False,False,29.8,56.4,51.0,967.7,2.9,False,2022,12,French Grand Prix
+HAM,Mercedes,45.0,2.0,HARD,27.0,True,1,2.0,True,,97.89,False,False,29.8,56.4,52.0,967.7,1.8,False,2022,12,French Grand Prix
+HAM,Mercedes,46.0,2.0,HARD,28.0,True,1,2.0,True,,98.248,False,False,29.6,56.1,52.0,967.7,2.5,False,2022,12,French Grand Prix
+HAM,Mercedes,47.0,2.0,HARD,29.0,True,1,2.0,True,,98.589,False,False,29.6,55.6,55.0,967.5,2.0,False,2022,12,French Grand Prix
+HAM,Mercedes,48.0,2.0,HARD,30.0,True,1,2.0,True,,98.31,False,False,29.9,55.6,55.0,967.7,1.8,False,2022,12,French Grand Prix
+HAM,Mercedes,49.0,2.0,HARD,31.0,True,12,2.0,True,,98.748,False,False,29.9,56.9,54.0,967.7,1.2,False,2022,12,French Grand Prix
+HAM,Mercedes,50.0,2.0,HARD,32.0,True,2671,2.0,False,,131.309,False,False,29.8,56.3,54.0,967.7,1.6,False,2022,12,French Grand Prix
+HAM,Mercedes,51.0,2.0,HARD,33.0,True,1,2.0,True,,98.712,False,False,29.7,55.9,54.0,967.7,1.6,False,2022,12,French Grand Prix
+HAM,Mercedes,52.0,2.0,HARD,34.0,True,1,2.0,True,,98.805,False,False,29.6,55.9,54.0,967.7,0.8,False,2022,12,French Grand Prix
+HAM,Mercedes,53.0,2.0,HARD,35.0,True,1,2.0,True,,99.119,False,False,29.5,55.2,54.0,967.5,2.2,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,1.0,1.0,MEDIUM,1.0,True,12,14.0,False,,113.429,False,False,30.3,51.1,44.0,968.0,1.2,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,2.0,1.0,MEDIUM,2.0,True,1,14.0,True,,101.579,False,False,30.5,52.3,44.0,968.0,1.3,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,3.0,1.0,MEDIUM,3.0,True,1,14.0,True,,100.774,False,False,30.3,52.2,47.0,968.0,2.7,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,4.0,1.0,MEDIUM,4.0,True,1,15.0,True,,101.312,False,False,30.3,52.2,47.0,968.0,1.7,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,5.0,1.0,MEDIUM,5.0,True,1,15.0,True,,100.644,False,False,30.3,52.2,46.0,968.0,1.8,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,6.0,1.0,MEDIUM,6.0,True,1,15.0,True,,100.224,False,False,30.4,54.1,47.0,968.0,2.7,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,7.0,1.0,MEDIUM,7.0,True,1,15.0,True,,101.206,False,False,30.3,54.0,45.0,968.0,2.4,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,8.0,1.0,MEDIUM,8.0,True,1,14.0,True,,100.519,False,False,30.3,54.0,46.0,968.0,2.2,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,9.0,1.0,MEDIUM,9.0,True,1,18.0,False,,120.834,True,False,30.6,54.1,46.0,967.9,2.2,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,10.0,2.0,HARD,1.0,True,1,19.0,False,,108.551,False,True,30.6,54.1,47.0,968.0,2.5,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,11.0,2.0,HARD,2.0,True,1,18.0,True,,99.986,False,False,30.4,54.6,47.0,967.9,2.2,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,12.0,2.0,HARD,3.0,True,1,18.0,True,,99.941,False,False,30.3,55.5,46.0,968.0,2.7,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,13.0,2.0,HARD,4.0,True,1,18.0,True,,100.407,False,False,30.1,55.4,46.0,967.9,2.9,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,14.0,2.0,HARD,5.0,True,1,18.0,True,,100.695,False,False,30.1,55.0,47.0,967.9,2.0,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,15.0,2.0,HARD,6.0,True,1,18.0,True,,100.351,False,False,30.3,55.1,47.0,968.0,2.5,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,16.0,2.0,HARD,7.0,True,1,18.0,True,,100.979,False,False,30.4,55.3,46.0,967.9,3.5,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,17.0,2.0,HARD,8.0,True,1,18.0,True,,100.962,False,False,30.4,54.9,47.0,968.0,3.0,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,18.0,2.0,HARD,9.0,True,124,19.0,False,,146.111,True,False,30.2,54.9,47.0,967.9,2.2,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,19.0,3.0,HARD,1.0,True,4,18.0,False,,138.311,False,True,30.1,55.7,48.0,968.0,2.2,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,20.0,3.0,HARD,2.0,True,41,18.0,False,,107.304,False,False,30.2,55.5,48.0,967.9,2.9,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,21.0,3.0,HARD,3.0,True,1,18.0,True,,101.63,False,False,30.3,55.9,47.0,968.0,2.4,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,22.0,3.0,HARD,4.0,True,12,17.0,True,,109.668,False,False,30.5,55.9,48.0,968.0,1.8,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,23.0,3.0,HARD,5.0,True,1,17.0,True,,100.02,False,False,30.5,55.6,48.0,967.9,2.5,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,24.0,3.0,HARD,6.0,True,1,17.0,True,,100.509,False,False,30.4,55.6,47.0,967.7,1.7,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,25.0,3.0,HARD,7.0,True,1,17.0,True,,100.046,False,False,30.6,56.2,46.0,967.9,2.0,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,26.0,3.0,HARD,8.0,True,1,17.0,True,,100.177,False,False,30.5,55.8,47.0,967.9,2.0,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,27.0,3.0,HARD,9.0,True,1,17.0,True,,99.592,False,False,30.4,55.8,48.0,967.7,2.7,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,28.0,3.0,HARD,10.0,True,1,17.0,True,,99.43,False,False,30.1,55.4,49.0,967.9,3.7,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,29.0,3.0,HARD,11.0,True,1,17.0,True,,100.105,False,False,30.0,55.7,50.0,967.9,2.9,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,30.0,3.0,HARD,12.0,True,1,17.0,True,,99.9,False,False,29.9,55.8,51.0,967.7,2.9,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,31.0,3.0,HARD,13.0,True,1,17.0,True,,99.69,False,False,29.9,56.7,51.0,967.9,2.2,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,32.0,3.0,HARD,14.0,True,1,17.0,True,,99.671,False,False,30.1,57.5,50.0,967.7,1.3,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,33.0,3.0,HARD,15.0,True,1,17.0,True,,100.692,False,False,30.1,57.2,49.0,967.7,2.9,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,34.0,3.0,HARD,16.0,True,1,17.0,True,,99.887,False,False,30.2,55.9,48.0,967.7,1.5,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,35.0,3.0,HARD,17.0,True,1,17.0,True,,100.185,False,False,30.4,56.3,49.0,967.7,1.6,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,36.0,3.0,HARD,18.0,True,1,16.0,True,,99.918,False,False,30.3,56.1,49.0,967.7,2.0,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,37.0,3.0,HARD,19.0,True,1,16.0,True,,99.702,False,False,30.1,56.2,48.0,967.9,1.0,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,38.0,3.0,HARD,20.0,True,12,15.0,True,,101.154,False,False,30.1,56.0,49.0,967.7,2.2,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,39.0,3.0,HARD,21.0,True,1,14.0,True,,99.648,False,False,30.0,56.0,49.0,967.7,2.0,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,40.0,3.0,HARD,22.0,True,1,14.0,True,,99.8,False,False,30.0,55.1,50.0,967.7,1.7,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,41.0,3.0,HARD,23.0,True,1,14.0,True,,99.519,False,False,30.0,55.0,51.0,967.7,3.2,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,42.0,3.0,HARD,24.0,True,1,14.0,True,,99.663,False,False,29.9,55.1,51.0,967.7,2.2,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,43.0,3.0,HARD,25.0,True,1,14.0,True,,99.318,False,False,29.9,55.6,52.0,967.7,2.0,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,44.0,3.0,HARD,26.0,True,1,14.0,True,,99.404,False,False,29.8,56.4,52.0,967.7,1.8,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,45.0,3.0,HARD,27.0,True,1,14.0,True,,99.42,False,False,29.7,56.4,52.0,967.7,2.5,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,46.0,3.0,HARD,28.0,True,1,14.0,True,,99.422,False,False,29.5,55.7,54.0,967.7,2.7,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,47.0,3.0,HARD,29.0,True,1,14.0,True,,99.327,False,False,29.9,55.6,55.0,967.7,1.8,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,48.0,3.0,HARD,30.0,True,12,14.0,True,,99.068,False,False,29.9,56.8,54.0,967.7,2.0,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,49.0,3.0,HARD,31.0,True,267,14.0,False,,123.921,False,False,29.8,56.3,54.0,967.7,1.6,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,50.0,3.0,HARD,32.0,True,71,14.0,False,,107.596,False,False,29.7,55.9,54.0,967.7,0.8,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,51.0,3.0,HARD,33.0,True,1,14.0,True,,100.135,False,False,29.6,55.9,54.0,967.7,0.8,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,52.0,3.0,HARD,34.0,True,1,15.0,True,,100.139,False,False,29.6,56.1,54.0,967.7,1.3,False,2022,12,French Grand Prix
+MSC,Haas F1 Team,53.0,3.0,HARD,35.0,True,1,15.0,True,,100.031,False,False,29.4,55.8,54.0,967.5,1.3,False,2022,12,French Grand Prix
+VET,Aston Martin,1.0,1.0,MEDIUM,3.0,False,12,11.0,False,,112.214,False,False,30.3,51.1,44.0,968.0,1.2,False,2022,12,French Grand Prix
+VET,Aston Martin,2.0,1.0,MEDIUM,4.0,False,1,11.0,True,,101.161,False,False,30.5,52.3,44.0,968.0,1.3,False,2022,12,French Grand Prix
+VET,Aston Martin,3.0,1.0,MEDIUM,5.0,False,1,11.0,True,,100.34,False,False,30.3,52.2,47.0,968.0,2.7,False,2022,12,French Grand Prix
+VET,Aston Martin,4.0,1.0,MEDIUM,6.0,False,1,11.0,True,,100.078,False,False,30.3,52.2,47.0,968.0,1.7,False,2022,12,French Grand Prix
+VET,Aston Martin,5.0,1.0,MEDIUM,7.0,False,1,11.0,True,,100.216,False,False,30.3,52.2,46.0,968.0,1.8,False,2022,12,French Grand Prix
+VET,Aston Martin,6.0,1.0,MEDIUM,8.0,False,1,11.0,True,,100.344,False,False,30.4,54.1,47.0,968.0,2.7,False,2022,12,French Grand Prix
+VET,Aston Martin,7.0,1.0,MEDIUM,9.0,False,1,11.0,True,,100.71,False,False,30.3,54.0,45.0,968.0,2.4,False,2022,12,French Grand Prix
+VET,Aston Martin,8.0,1.0,MEDIUM,10.0,False,1,11.0,True,,100.834,False,False,30.3,54.0,46.0,968.0,2.2,False,2022,12,French Grand Prix
+VET,Aston Martin,9.0,1.0,MEDIUM,11.0,False,1,11.0,True,,100.562,False,False,30.6,54.1,46.0,967.9,2.2,False,2022,12,French Grand Prix
+VET,Aston Martin,10.0,1.0,MEDIUM,12.0,False,1,11.0,True,,100.724,False,False,30.6,54.1,47.0,968.0,2.5,False,2022,12,French Grand Prix
+VET,Aston Martin,11.0,1.0,MEDIUM,13.0,False,1,11.0,True,,100.883,False,False,30.5,53.8,47.0,968.0,2.5,False,2022,12,French Grand Prix
+VET,Aston Martin,12.0,1.0,MEDIUM,14.0,False,1,12.0,True,,101.964,False,False,30.3,54.6,47.0,968.0,2.0,False,2022,12,French Grand Prix
+VET,Aston Martin,13.0,1.0,MEDIUM,15.0,False,1,12.0,True,,101.066,False,False,30.1,55.4,46.0,967.9,2.9,False,2022,12,French Grand Prix
+VET,Aston Martin,14.0,1.0,MEDIUM,16.0,False,1,12.0,True,,101.077,False,False,30.1,54.8,47.0,968.0,2.2,False,2022,12,French Grand Prix
+VET,Aston Martin,15.0,1.0,MEDIUM,17.0,False,1,12.0,True,,100.752,False,False,30.2,55.0,47.0,968.0,2.0,False,2022,12,French Grand Prix
+VET,Aston Martin,16.0,1.0,MEDIUM,18.0,False,1,12.0,True,,100.726,False,False,30.4,55.3,46.0,967.9,3.5,False,2022,12,French Grand Prix
+VET,Aston Martin,17.0,1.0,MEDIUM,19.0,False,1,12.0,True,,100.875,False,False,30.4,55.2,47.0,968.0,2.4,False,2022,12,French Grand Prix
+VET,Aston Martin,18.0,1.0,MEDIUM,20.0,False,124,6.0,False,,119.46,False,False,30.3,54.9,48.0,968.0,3.5,False,2022,12,French Grand Prix
+VET,Aston Martin,19.0,1.0,MEDIUM,21.0,False,4,12.0,False,,160.884,True,False,30.1,55.4,47.0,968.0,2.7,False,2022,12,French Grand Prix
+VET,Aston Martin,20.0,2.0,HARD,2.0,False,41,13.0,False,,136.561,False,True,30.2,55.5,48.0,967.9,2.9,False,2022,12,French Grand Prix
+VET,Aston Martin,21.0,2.0,HARD,3.0,False,1,13.0,True,,100.675,False,False,30.3,55.9,47.0,968.0,2.4,False,2022,12,French Grand Prix
+VET,Aston Martin,22.0,2.0,HARD,4.0,False,12,13.0,True,,101.011,False,False,30.5,55.9,48.0,968.0,1.8,False,2022,12,French Grand Prix
+VET,Aston Martin,23.0,2.0,HARD,5.0,False,1,13.0,True,,100.563,False,False,30.5,55.6,48.0,967.9,1.7,False,2022,12,French Grand Prix
+VET,Aston Martin,24.0,2.0,HARD,6.0,False,1,13.0,True,,100.06,False,False,30.4,55.6,47.0,967.7,1.7,False,2022,12,French Grand Prix
+VET,Aston Martin,25.0,2.0,HARD,7.0,False,1,13.0,True,,99.748,False,False,30.6,56.2,46.0,967.9,2.0,False,2022,12,French Grand Prix
+VET,Aston Martin,26.0,2.0,HARD,8.0,False,1,13.0,True,,99.736,False,False,30.4,56.2,47.0,967.9,1.7,False,2022,12,French Grand Prix
+VET,Aston Martin,27.0,2.0,HARD,9.0,False,1,13.0,True,,99.91,False,False,30.4,55.8,48.0,967.7,2.7,False,2022,12,French Grand Prix
+VET,Aston Martin,28.0,2.0,HARD,10.0,False,1,12.0,True,,99.586,False,False,30.1,55.4,49.0,967.9,3.7,False,2022,12,French Grand Prix
+VET,Aston Martin,29.0,2.0,HARD,11.0,False,1,12.0,True,,99.594,False,False,30.1,55.4,50.0,967.9,2.9,False,2022,12,French Grand Prix
+VET,Aston Martin,30.0,2.0,HARD,12.0,False,1,12.0,True,,99.718,False,False,29.9,55.8,51.0,967.7,2.9,False,2022,12,French Grand Prix
+VET,Aston Martin,31.0,2.0,HARD,13.0,False,1,12.0,True,,99.876,False,False,29.9,56.7,51.0,967.9,2.2,False,2022,12,French Grand Prix
+VET,Aston Martin,32.0,2.0,HARD,14.0,False,1,12.0,True,,99.767,False,False,29.9,57.1,51.0,967.9,1.8,False,2022,12,French Grand Prix
+VET,Aston Martin,33.0,2.0,HARD,15.0,False,1,12.0,True,,99.822,False,False,30.1,57.2,49.0,967.7,2.9,False,2022,12,French Grand Prix
+VET,Aston Martin,34.0,2.0,HARD,16.0,False,1,12.0,True,,99.788,False,False,30.2,55.9,48.0,967.7,1.5,False,2022,12,French Grand Prix
+VET,Aston Martin,35.0,2.0,HARD,17.0,False,1,12.0,True,,100.025,False,False,30.4,55.9,48.0,967.7,2.2,False,2022,12,French Grand Prix
+VET,Aston Martin,36.0,2.0,HARD,18.0,False,1,12.0,True,,99.917,False,False,30.3,56.1,49.0,967.7,2.0,False,2022,12,French Grand Prix
+VET,Aston Martin,37.0,2.0,HARD,19.0,False,1,12.0,True,,99.869,False,False,30.1,56.2,48.0,967.9,1.0,False,2022,12,French Grand Prix
+VET,Aston Martin,38.0,2.0,HARD,20.0,False,12,12.0,True,,100.554,False,False,30.2,56.2,48.0,967.7,2.2,False,2022,12,French Grand Prix
+VET,Aston Martin,39.0,2.0,HARD,21.0,False,1,11.0,True,,99.392,False,False,30.0,56.0,49.0,967.7,2.0,False,2022,12,French Grand Prix
+VET,Aston Martin,40.0,2.0,HARD,22.0,False,1,11.0,True,,99.507,False,False,30.0,55.1,50.0,967.7,1.7,False,2022,12,French Grand Prix
+VET,Aston Martin,41.0,2.0,HARD,23.0,False,1,11.0,True,,99.415,False,False,30.1,55.0,50.0,967.7,2.0,False,2022,12,French Grand Prix
+VET,Aston Martin,42.0,2.0,HARD,24.0,False,1,11.0,True,,99.124,False,False,29.9,55.1,51.0,967.7,2.2,False,2022,12,French Grand Prix
+VET,Aston Martin,43.0,2.0,HARD,25.0,False,1,11.0,True,,99.044,False,False,29.9,55.6,52.0,967.7,2.0,False,2022,12,French Grand Prix
+VET,Aston Martin,44.0,2.0,HARD,26.0,False,1,11.0,True,,99.259,False,False,29.8,56.4,51.0,967.7,2.9,False,2022,12,French Grand Prix
+VET,Aston Martin,45.0,2.0,HARD,27.0,False,1,11.0,True,,99.26,False,False,29.7,56.4,52.0,967.7,2.5,False,2022,12,French Grand Prix
+VET,Aston Martin,46.0,2.0,HARD,28.0,False,1,11.0,True,,99.239,False,False,29.5,55.7,54.0,967.7,2.7,False,2022,12,French Grand Prix
+VET,Aston Martin,47.0,2.0,HARD,29.0,False,1,11.0,True,,99.157,False,False,29.6,55.6,55.0,967.5,2.0,False,2022,12,French Grand Prix
+VET,Aston Martin,48.0,2.0,HARD,30.0,False,1,11.0,True,,99.083,False,False,29.9,56.8,54.0,967.7,2.0,False,2022,12,French Grand Prix
+VET,Aston Martin,49.0,2.0,HARD,31.0,False,1267,11.0,False,,118.515,False,False,29.8,56.3,54.0,967.7,1.6,False,2022,12,French Grand Prix
+VET,Aston Martin,50.0,2.0,HARD,32.0,False,71,11.0,False,,113.434,False,False,29.7,55.9,54.0,967.7,0.8,False,2022,12,French Grand Prix
+VET,Aston Martin,51.0,2.0,HARD,33.0,False,1,11.0,True,,99.437,False,False,29.7,55.9,54.0,967.7,1.6,False,2022,12,French Grand Prix
+VET,Aston Martin,52.0,2.0,HARD,34.0,False,1,11.0,True,,99.218,False,False,29.6,56.1,54.0,967.7,1.3,False,2022,12,French Grand Prix
+VET,Aston Martin,53.0,2.0,HARD,35.0,False,1,11.0,True,,101.872,False,False,29.4,55.8,54.0,967.5,1.3,False,2022,12,French Grand Prix
+SAI,Ferrari,1.0,1.0,HARD,1.0,True,12,18.0,False,,115.014,False,False,30.3,51.1,44.0,968.0,1.2,False,2022,12,French Grand Prix
+SAI,Ferrari,2.0,1.0,HARD,2.0,True,1,16.0,True,,101.355,False,False,30.5,52.3,44.0,968.0,1.3,False,2022,12,French Grand Prix
+SAI,Ferrari,3.0,1.0,HARD,3.0,True,1,15.0,True,,99.779,False,False,30.3,52.2,47.0,968.0,2.7,False,2022,12,French Grand Prix
+SAI,Ferrari,4.0,1.0,HARD,4.0,True,1,14.0,True,,100.095,False,False,30.3,52.2,47.0,968.0,1.7,False,2022,12,French Grand Prix
+SAI,Ferrari,5.0,1.0,HARD,5.0,True,1,13.0,True,,100.063,False,False,30.3,52.2,46.0,968.0,1.8,False,2022,12,French Grand Prix
+SAI,Ferrari,6.0,1.0,HARD,6.0,True,1,13.0,True,,99.942,False,False,30.4,54.1,47.0,968.0,2.7,False,2022,12,French Grand Prix
+SAI,Ferrari,7.0,1.0,HARD,7.0,True,1,13.0,True,,100.38,False,False,30.3,54.0,45.0,968.0,2.4,False,2022,12,French Grand Prix
+SAI,Ferrari,8.0,1.0,HARD,8.0,True,1,12.0,True,,100.042,False,False,30.3,54.0,46.0,968.0,2.2,False,2022,12,French Grand Prix
+SAI,Ferrari,9.0,1.0,HARD,9.0,True,1,12.0,True,,100.24,False,False,30.6,54.1,46.0,967.9,2.2,False,2022,12,French Grand Prix
+SAI,Ferrari,10.0,1.0,HARD,10.0,True,1,12.0,True,,100.712,False,False,30.6,54.1,47.0,968.0,2.5,False,2022,12,French Grand Prix
+SAI,Ferrari,11.0,1.0,HARD,11.0,True,1,12.0,True,,100.664,False,False,30.5,53.8,47.0,968.0,2.5,False,2022,12,French Grand Prix
+SAI,Ferrari,12.0,1.0,HARD,12.0,True,1,11.0,True,,100.397,False,False,30.3,54.6,47.0,968.0,2.0,False,2022,12,French Grand Prix
+SAI,Ferrari,13.0,1.0,HARD,13.0,True,1,10.0,True,,100.468,False,False,30.1,55.4,46.0,967.9,2.9,False,2022,12,French Grand Prix
+SAI,Ferrari,14.0,1.0,HARD,14.0,True,1,10.0,True,,100.435,False,False,30.1,54.8,47.0,968.0,2.2,False,2022,12,French Grand Prix
+SAI,Ferrari,15.0,1.0,HARD,15.0,True,1,10.0,True,,100.116,False,False,30.2,55.0,47.0,968.0,2.0,False,2022,12,French Grand Prix
+SAI,Ferrari,16.0,1.0,HARD,16.0,True,1,10.0,True,,100.359,False,False,30.4,55.3,46.0,967.9,3.5,False,2022,12,French Grand Prix
+SAI,Ferrari,17.0,1.0,HARD,17.0,True,1,9.0,True,,100.049,False,False,30.4,55.2,47.0,968.0,2.4,False,2022,12,French Grand Prix
+SAI,Ferrari,18.0,1.0,HARD,18.0,True,124,10.0,False,,137.57,True,False,30.3,54.9,48.0,968.0,3.5,False,2022,12,French Grand Prix
+SAI,Ferrari,19.0,2.0,MEDIUM,1.0,True,4,8.0,False,,140.344,False,True,30.1,55.4,47.0,968.0,2.7,False,2022,12,French Grand Prix
+SAI,Ferrari,20.0,2.0,MEDIUM,2.0,True,41,8.0,False,,140.535,False,False,30.2,55.5,48.0,967.9,2.9,False,2022,12,French Grand Prix
+SAI,Ferrari,21.0,2.0,MEDIUM,3.0,True,1,6.0,True,,98.725,False,False,30.3,55.9,47.0,968.0,2.4,False,2022,12,French Grand Prix
+SAI,Ferrari,22.0,2.0,MEDIUM,4.0,True,12,5.0,True,,98.744,False,False,30.5,55.9,48.0,968.0,1.8,False,2022,12,French Grand Prix
+SAI,Ferrari,23.0,2.0,MEDIUM,5.0,True,21,5.0,True,,98.393,False,False,30.5,55.6,48.0,967.9,1.7,False,2022,12,French Grand Prix
+SAI,Ferrari,24.0,2.0,MEDIUM,6.0,True,1,5.0,True,,97.941,False,False,30.4,55.6,47.0,967.7,1.7,False,2022,12,French Grand Prix
+SAI,Ferrari,25.0,2.0,MEDIUM,7.0,True,1,5.0,True,,98.128,False,False,30.6,56.2,46.0,967.9,2.0,False,2022,12,French Grand Prix
+SAI,Ferrari,26.0,2.0,MEDIUM,8.0,True,1,5.0,True,,97.889,False,False,30.4,56.2,47.0,967.9,1.7,False,2022,12,French Grand Prix
+SAI,Ferrari,27.0,2.0,MEDIUM,9.0,True,1,5.0,True,,98.043,False,False,30.4,55.8,48.0,967.7,2.7,False,2022,12,French Grand Prix
+SAI,Ferrari,28.0,2.0,MEDIUM,10.0,True,1,5.0,True,,98.32,False,False,30.2,55.6,48.0,967.7,2.7,False,2022,12,French Grand Prix
+SAI,Ferrari,29.0,2.0,MEDIUM,11.0,True,1,5.0,True,,98.257,False,False,30.1,55.4,50.0,967.9,2.9,False,2022,12,French Grand Prix
+SAI,Ferrari,30.0,2.0,MEDIUM,12.0,True,1,4.0,True,,98.211,False,False,29.9,55.8,51.0,967.7,2.9,False,2022,12,French Grand Prix
+SAI,Ferrari,31.0,2.0,MEDIUM,13.0,True,1,4.0,True,,98.513,False,False,29.9,56.1,51.0,967.9,2.0,False,2022,12,French Grand Prix
+SAI,Ferrari,32.0,2.0,MEDIUM,14.0,True,1,4.0,True,,97.963,False,False,29.9,57.1,51.0,967.9,1.8,False,2022,12,French Grand Prix
+SAI,Ferrari,33.0,2.0,MEDIUM,15.0,True,1,4.0,True,,97.975,False,False,30.1,57.2,49.0,967.7,2.9,False,2022,12,French Grand Prix
+SAI,Ferrari,34.0,2.0,MEDIUM,16.0,True,1,4.0,True,,98.081,False,False,30.1,56.3,49.0,967.9,1.8,False,2022,12,French Grand Prix
+SAI,Ferrari,35.0,2.0,MEDIUM,17.0,True,1,4.0,True,,98.172,False,False,30.4,55.9,48.0,967.7,2.2,False,2022,12,French Grand Prix
+SAI,Ferrari,36.0,2.0,MEDIUM,18.0,True,1,4.0,True,,98.599,False,False,30.3,56.1,49.0,967.7,2.0,False,2022,12,French Grand Prix
+SAI,Ferrari,37.0,2.0,MEDIUM,19.0,True,1,4.0,True,,98.416,False,False,30.3,56.7,49.0,967.7,1.0,False,2022,12,French Grand Prix
+SAI,Ferrari,38.0,2.0,MEDIUM,20.0,True,12,4.0,True,,98.31,False,False,30.2,56.2,48.0,967.7,2.2,False,2022,12,French Grand Prix
+SAI,Ferrari,39.0,2.0,MEDIUM,21.0,True,1,4.0,True,,98.703,False,False,30.1,56.0,49.0,967.7,2.2,False,2022,12,French Grand Prix
+SAI,Ferrari,40.0,2.0,MEDIUM,22.0,True,1,4.0,True,,98.348,False,False,30.0,55.2,49.0,967.7,2.0,False,2022,12,French Grand Prix
+SAI,Ferrari,41.0,2.0,MEDIUM,23.0,True,1,3.0,True,,98.857,False,False,30.1,55.0,50.0,967.7,2.0,False,2022,12,French Grand Prix
+SAI,Ferrari,42.0,2.0,MEDIUM,24.0,True,1,7.0,False,,125.219,True,False,30.0,55.0,51.0,967.7,3.2,False,2022,12,French Grand Prix
+SAI,Ferrari,43.0,3.0,MEDIUM,1.0,True,1,8.0,False,,104.372,False,True,29.9,55.6,52.0,967.7,2.0,False,2022,12,French Grand Prix
+SAI,Ferrari,44.0,3.0,MEDIUM,2.0,True,1,7.0,True,,96.242,False,False,29.8,56.4,51.0,967.7,2.9,False,2022,12,French Grand Prix
+SAI,Ferrari,45.0,3.0,MEDIUM,3.0,True,1,6.0,True,,96.208,False,False,29.7,56.4,52.0,967.7,2.5,False,2022,12,French Grand Prix
+SAI,Ferrari,46.0,3.0,MEDIUM,4.0,True,1,6.0,True,,96.243,False,False,29.6,56.1,52.0,967.7,2.5,False,2022,12,French Grand Prix
+SAI,Ferrari,47.0,3.0,MEDIUM,5.0,True,1,5.0,True,,95.852,False,False,29.6,55.6,55.0,967.5,2.0,False,2022,12,French Grand Prix
+SAI,Ferrari,48.0,3.0,MEDIUM,6.0,True,1,5.0,True,,96.611,False,False,29.9,56.8,54.0,967.7,2.0,False,2022,12,French Grand Prix
+SAI,Ferrari,49.0,3.0,MEDIUM,7.0,True,126,5.0,False,,107.636,False,False,29.9,56.9,54.0,967.7,1.2,False,2022,12,French Grand Prix
+SAI,Ferrari,50.0,3.0,MEDIUM,8.0,True,671,5.0,False,,120.875,False,False,29.8,55.9,54.0,967.5,1.2,False,2022,12,French Grand Prix
+SAI,Ferrari,51.0,3.0,MEDIUM,9.0,True,1,5.0,True,,95.781,False,False,29.7,55.9,54.0,967.7,1.6,False,2022,12,French Grand Prix
+SAI,Ferrari,52.0,3.0,MEDIUM,10.0,True,1,5.0,True,,96.352,False,False,29.6,56.1,54.0,967.7,1.3,False,2022,12,French Grand Prix
+SAI,Ferrari,53.0,3.0,MEDIUM,11.0,True,1,5.0,True,,96.446,False,False,29.5,55.2,54.0,967.5,2.2,False,2022,12,French Grand Prix
+LAT,Williams,1.0,1.0,MEDIUM,1.0,True,12,17.0,False,,114.94,False,False,30.3,51.1,44.0,968.0,1.2,False,2022,12,French Grand Prix
+LAT,Williams,2.0,1.0,MEDIUM,2.0,True,1,18.0,True,,102.934,False,False,30.5,52.3,44.0,968.0,1.3,False,2022,12,French Grand Prix
+LAT,Williams,3.0,1.0,MEDIUM,3.0,True,1,18.0,True,,101.281,False,False,30.3,52.2,47.0,968.0,2.7,False,2022,12,French Grand Prix
+LAT,Williams,4.0,1.0,MEDIUM,4.0,True,1,18.0,True,,101.089,False,False,30.3,52.2,47.0,968.0,1.7,False,2022,12,French Grand Prix
+LAT,Williams,5.0,1.0,MEDIUM,5.0,True,1,18.0,True,,100.706,False,False,30.3,52.2,46.0,968.0,1.8,False,2022,12,French Grand Prix
+LAT,Williams,6.0,1.0,MEDIUM,6.0,True,1,18.0,True,,100.983,False,False,30.4,54.1,47.0,968.0,2.7,False,2022,12,French Grand Prix
+LAT,Williams,7.0,1.0,MEDIUM,7.0,True,1,18.0,True,,101.028,False,False,30.3,54.0,45.0,968.0,2.4,False,2022,12,French Grand Prix
+LAT,Williams,8.0,1.0,MEDIUM,8.0,True,1,17.0,True,,100.612,False,False,30.3,54.0,46.0,968.0,2.2,False,2022,12,French Grand Prix
+LAT,Williams,9.0,1.0,MEDIUM,9.0,True,1,16.0,True,,100.936,False,False,30.6,54.1,46.0,967.9,2.2,False,2022,12,French Grand Prix
+LAT,Williams,10.0,1.0,MEDIUM,10.0,True,1,16.0,True,,101.188,False,False,30.6,54.1,47.0,968.0,2.5,False,2022,12,French Grand Prix
+LAT,Williams,11.0,1.0,MEDIUM,11.0,True,1,16.0,True,,101.054,False,False,30.5,53.8,47.0,968.0,2.5,False,2022,12,French Grand Prix
+LAT,Williams,12.0,1.0,MEDIUM,12.0,True,1,16.0,True,,100.856,False,False,30.3,54.6,47.0,968.0,2.0,False,2022,12,French Grand Prix
+LAT,Williams,13.0,1.0,MEDIUM,13.0,True,1,16.0,True,,101.145,False,False,30.1,55.4,46.0,967.9,2.9,False,2022,12,French Grand Prix
+LAT,Williams,14.0,1.0,MEDIUM,14.0,True,1,15.0,True,,101.857,False,False,30.1,55.0,47.0,967.9,2.0,False,2022,12,French Grand Prix
+LAT,Williams,15.0,1.0,MEDIUM,15.0,True,1,15.0,True,,101.032,False,False,30.2,55.0,47.0,968.0,2.0,False,2022,12,French Grand Prix
+LAT,Williams,16.0,1.0,MEDIUM,16.0,True,1,15.0,True,,100.754,False,False,30.4,55.3,46.0,967.9,3.5,False,2022,12,French Grand Prix
+LAT,Williams,17.0,1.0,MEDIUM,17.0,True,1,15.0,True,,101.068,False,False,30.4,54.9,47.0,968.0,3.0,False,2022,12,French Grand Prix
+LAT,Williams,18.0,1.0,MEDIUM,18.0,True,124,8.0,False,,121.742,False,False,30.3,54.9,48.0,968.0,3.5,False,2022,12,French Grand Prix
+LAT,Williams,19.0,1.0,MEDIUM,19.0,True,4,14.0,False,,154.586,True,False,30.1,55.4,47.0,968.0,2.7,False,2022,12,French Grand Prix
+LAT,Williams,20.0,2.0,HARD,1.0,True,41,15.0,False,,132.9,False,True,30.2,55.5,48.0,967.9,2.9,False,2022,12,French Grand Prix
+LAT,Williams,21.0,2.0,HARD,2.0,True,1,15.0,True,,100.946,False,False,30.3,55.9,47.0,968.0,2.4,False,2022,12,French Grand Prix
+LAT,Williams,22.0,2.0,HARD,3.0,True,12,15.0,True,,100.616,False,False,30.5,55.9,48.0,968.0,1.8,False,2022,12,French Grand Prix
+LAT,Williams,23.0,2.0,HARD,4.0,True,1,16.0,True,,101.341,False,False,30.5,55.6,48.0,967.9,1.7,False,2022,12,French Grand Prix
+LAT,Williams,24.0,2.0,HARD,5.0,True,1,16.0,True,,100.347,False,False,30.4,55.6,47.0,967.7,1.7,False,2022,12,French Grand Prix
+LAT,Williams,25.0,2.0,HARD,6.0,True,1,16.0,True,,100.336,False,False,30.6,56.2,46.0,967.9,2.0,False,2022,12,French Grand Prix
+LAT,Williams,26.0,2.0,HARD,7.0,True,1,16.0,True,,99.85,False,False,30.4,56.2,47.0,967.9,1.7,False,2022,12,French Grand Prix
+LAT,Williams,27.0,2.0,HARD,8.0,True,1,16.0,True,,99.82,False,False,30.4,55.8,48.0,967.7,2.7,False,2022,12,French Grand Prix
+LAT,Williams,28.0,2.0,HARD,9.0,True,1,16.0,True,,99.909,False,False,30.1,55.4,49.0,967.9,3.7,False,2022,12,French Grand Prix
+LAT,Williams,29.0,2.0,HARD,10.0,True,1,16.0,True,,99.904,False,False,30.1,55.4,50.0,967.9,2.9,False,2022,12,French Grand Prix
+LAT,Williams,30.0,2.0,HARD,11.0,True,1,16.0,True,,99.725,False,False,29.9,55.8,51.0,967.7,2.9,False,2022,12,French Grand Prix
+LAT,Williams,31.0,2.0,HARD,12.0,True,1,16.0,True,,100.163,False,False,29.9,56.7,51.0,967.9,2.2,False,2022,12,French Grand Prix
+LAT,Williams,32.0,2.0,HARD,13.0,True,1,16.0,True,,99.923,False,False,29.9,57.1,51.0,967.9,1.8,False,2022,12,French Grand Prix
+LAT,Williams,33.0,2.0,HARD,14.0,True,1,16.0,True,,100.008,False,False,30.1,57.2,49.0,967.7,2.9,False,2022,12,French Grand Prix
+LAT,Williams,34.0,2.0,HARD,15.0,True,1,16.0,True,,100.148,False,False,30.2,55.9,48.0,967.7,1.5,False,2022,12,French Grand Prix
+LAT,Williams,35.0,2.0,HARD,16.0,True,1,16.0,True,,100.502,False,False,30.4,55.9,48.0,967.7,2.2,False,2022,12,French Grand Prix
+LAT,Williams,36.0,2.0,HARD,17.0,True,1,15.0,True,,100.768,False,False,30.3,56.1,49.0,967.7,2.0,False,2022,12,French Grand Prix
+LAT,Williams,37.0,2.0,HARD,18.0,True,1,15.0,True,,100.621,False,False,30.1,56.2,48.0,967.9,1.0,False,2022,12,French Grand Prix
+LAT,Williams,38.0,2.0,HARD,19.0,True,12,17.0,False,,140.387,True,False,30.2,56.2,48.0,967.7,2.2,False,2022,12,French Grand Prix
+LAT,Williams,39.0,3.0,MEDIUM,1.0,True,1,16.0,False,,107.723,False,True,30.0,55.2,49.0,967.7,2.0,False,2022,12,French Grand Prix
+LAT,Williams,40.0,3.0,MEDIUM,2.0,True,1,16.0,True,,99.65,False,False,30.1,55.0,50.0,967.7,2.0,False,2022,12,French Grand Prix
+LAT,Williams,41.0,3.0,MEDIUM,3.0,True,1,16.0,False,,,True,False,30.0,55.0,51.0,967.7,3.2,False,2022,12,French Grand Prix
+RUS,Mercedes,1.0,1.0,MEDIUM,1.0,True,12,6.0,False,,107.996,False,False,30.3,51.1,44.0,968.0,1.2,False,2022,12,French Grand Prix
+RUS,Mercedes,2.0,1.0,MEDIUM,2.0,True,1,6.0,True,,99.807,False,False,30.5,52.3,44.0,968.0,1.3,False,2022,12,French Grand Prix
+RUS,Mercedes,3.0,1.0,MEDIUM,3.0,True,1,5.0,True,,99.389,False,False,30.3,52.2,47.0,968.0,2.7,False,2022,12,French Grand Prix
+RUS,Mercedes,4.0,1.0,MEDIUM,4.0,True,1,5.0,True,,98.837,False,False,30.3,52.2,47.0,968.0,3.0,False,2022,12,French Grand Prix
+RUS,Mercedes,5.0,1.0,MEDIUM,5.0,True,1,5.0,True,,99.6,False,False,30.3,52.2,46.0,968.0,1.8,False,2022,12,French Grand Prix
+RUS,Mercedes,6.0,1.0,MEDIUM,6.0,True,1,5.0,True,,99.927,False,False,30.4,54.1,47.0,968.0,2.7,False,2022,12,French Grand Prix
+RUS,Mercedes,7.0,1.0,MEDIUM,7.0,True,1,5.0,True,,99.79,False,False,30.4,54.4,45.0,968.0,2.4,False,2022,12,French Grand Prix
+RUS,Mercedes,8.0,1.0,MEDIUM,8.0,True,1,5.0,True,,99.014,False,False,30.3,54.0,46.0,968.0,2.2,False,2022,12,French Grand Prix
+RUS,Mercedes,9.0,1.0,MEDIUM,9.0,True,1,5.0,True,,99.212,False,False,30.6,54.1,46.0,967.9,2.2,False,2022,12,French Grand Prix
+RUS,Mercedes,10.0,1.0,MEDIUM,10.0,True,1,5.0,True,,99.527,False,False,30.6,54.1,46.0,968.0,4.0,False,2022,12,French Grand Prix
+RUS,Mercedes,11.0,1.0,MEDIUM,11.0,True,1,5.0,True,,99.588,False,False,30.5,53.8,47.0,968.0,2.5,False,2022,12,French Grand Prix
+RUS,Mercedes,12.0,1.0,MEDIUM,12.0,True,1,5.0,True,,99.353,False,False,30.3,54.6,47.0,968.0,2.0,False,2022,12,French Grand Prix
+RUS,Mercedes,13.0,1.0,MEDIUM,13.0,True,1,5.0,True,,99.273,False,False,30.3,55.5,46.0,968.0,2.7,False,2022,12,French Grand Prix
+RUS,Mercedes,14.0,1.0,MEDIUM,14.0,True,1,5.0,True,,99.807,False,False,30.1,54.8,47.0,968.0,2.2,False,2022,12,French Grand Prix
+RUS,Mercedes,15.0,1.0,MEDIUM,15.0,True,1,5.0,True,,99.543,False,False,30.2,55.0,47.0,968.0,2.0,False,2022,12,French Grand Prix
+RUS,Mercedes,16.0,1.0,MEDIUM,16.0,True,1,4.0,True,,99.345,False,False,30.3,55.1,47.0,968.0,2.5,False,2022,12,French Grand Prix
+RUS,Mercedes,17.0,1.0,MEDIUM,17.0,True,1,4.0,True,,99.733,False,False,30.4,55.2,47.0,968.0,2.4,False,2022,12,French Grand Prix
+RUS,Mercedes,18.0,1.0,MEDIUM,18.0,True,124,4.0,False,,127.168,True,False,30.3,54.9,48.0,968.0,3.5,False,2022,12,French Grand Prix
+RUS,Mercedes,19.0,2.0,HARD,2.0,False,4,4.0,False,,162.49,False,True,30.1,55.4,47.0,968.0,2.7,False,2022,12,French Grand Prix
+RUS,Mercedes,20.0,2.0,HARD,3.0,False,41,4.0,False,,146.413,False,False,30.2,55.5,48.0,967.9,2.9,False,2022,12,French Grand Prix
+RUS,Mercedes,21.0,2.0,HARD,4.0,False,1,4.0,True,,99.469,False,False,30.3,55.9,47.0,968.0,2.4,False,2022,12,French Grand Prix
+RUS,Mercedes,22.0,2.0,HARD,5.0,False,12,4.0,True,,98.344,False,False,30.5,55.9,48.0,968.0,1.8,False,2022,12,French Grand Prix
+RUS,Mercedes,23.0,2.0,HARD,6.0,False,21,4.0,True,,98.234,False,False,30.5,55.6,48.0,967.9,1.7,False,2022,12,French Grand Prix
+RUS,Mercedes,24.0,2.0,HARD,7.0,False,1,4.0,True,,98.502,False,False,30.4,55.6,47.0,967.7,1.7,False,2022,12,French Grand Prix
+RUS,Mercedes,25.0,2.0,HARD,8.0,False,1,4.0,True,,99.024,False,False,30.6,56.2,46.0,967.9,2.0,False,2022,12,French Grand Prix
+RUS,Mercedes,26.0,2.0,HARD,9.0,False,1,4.0,True,,98.476,False,False,30.4,56.2,47.0,967.9,1.7,False,2022,12,French Grand Prix
+RUS,Mercedes,27.0,2.0,HARD,10.0,False,1,4.0,True,,97.95,False,False,30.4,55.8,48.0,967.7,2.7,False,2022,12,French Grand Prix
+RUS,Mercedes,28.0,2.0,HARD,11.0,False,1,4.0,True,,98.185,False,False,30.2,55.6,48.0,967.7,2.7,False,2022,12,French Grand Prix
+RUS,Mercedes,29.0,2.0,HARD,12.0,False,1,4.0,True,,98.45,False,False,30.1,55.4,50.0,967.9,2.9,False,2022,12,French Grand Prix
+RUS,Mercedes,30.0,2.0,HARD,13.0,False,1,5.0,True,,100.105,False,False,29.9,55.8,51.0,967.7,2.9,False,2022,12,French Grand Prix
+RUS,Mercedes,31.0,2.0,HARD,14.0,False,1,5.0,True,,98.725,False,False,29.9,56.1,51.0,967.9,2.0,False,2022,12,French Grand Prix
+RUS,Mercedes,32.0,2.0,HARD,15.0,False,1,5.0,True,,98.591,False,False,29.9,57.1,51.0,967.9,1.8,False,2022,12,French Grand Prix
+RUS,Mercedes,33.0,2.0,HARD,16.0,False,1,5.0,True,,98.604,False,False,30.1,57.2,49.0,967.7,2.9,False,2022,12,French Grand Prix
+RUS,Mercedes,34.0,2.0,HARD,17.0,False,1,5.0,True,,98.326,False,False,30.1,56.3,49.0,967.9,1.8,False,2022,12,French Grand Prix
+RUS,Mercedes,35.0,2.0,HARD,18.0,False,1,5.0,True,,98.34,False,False,30.4,55.9,48.0,967.7,2.2,False,2022,12,French Grand Prix
+RUS,Mercedes,36.0,2.0,HARD,19.0,False,1,5.0,True,,98.746,False,False,30.3,56.1,49.0,967.7,2.0,False,2022,12,French Grand Prix
+RUS,Mercedes,37.0,2.0,HARD,20.0,False,1,5.0,True,,98.225,False,False,30.3,56.7,49.0,967.7,1.0,False,2022,12,French Grand Prix
+RUS,Mercedes,38.0,2.0,HARD,21.0,False,12,5.0,True,,98.289,False,False,30.2,56.2,48.0,967.7,2.2,False,2022,12,French Grand Prix
+RUS,Mercedes,39.0,2.0,HARD,22.0,False,1,5.0,True,,98.368,False,False,30.0,56.0,49.0,967.7,2.0,False,2022,12,French Grand Prix
+RUS,Mercedes,40.0,2.0,HARD,23.0,False,1,5.0,True,,98.025,False,False,30.0,55.2,49.0,967.7,2.0,False,2022,12,French Grand Prix
+RUS,Mercedes,41.0,2.0,HARD,24.0,False,1,5.0,True,,98.252,False,False,30.1,55.0,50.0,967.7,2.0,False,2022,12,French Grand Prix
+RUS,Mercedes,42.0,2.0,HARD,25.0,False,1,4.0,True,,99.349,False,False,30.0,55.0,51.0,967.7,3.2,False,2022,12,French Grand Prix
+RUS,Mercedes,43.0,2.0,HARD,26.0,False,1,4.0,True,,98.415,False,False,29.9,55.6,52.0,967.7,1.8,False,2022,12,French Grand Prix
+RUS,Mercedes,44.0,2.0,HARD,27.0,False,1,4.0,True,,98.438,False,False,29.8,56.4,51.0,967.7,2.9,False,2022,12,French Grand Prix
+RUS,Mercedes,45.0,2.0,HARD,28.0,False,1,4.0,True,,98.084,False,False,29.8,56.4,52.0,967.7,1.8,False,2022,12,French Grand Prix
+RUS,Mercedes,46.0,2.0,HARD,29.0,False,1,4.0,True,,97.627,False,False,29.6,56.1,52.0,967.7,2.5,False,2022,12,French Grand Prix
+RUS,Mercedes,47.0,2.0,HARD,30.0,False,1,4.0,True,,98.097,False,False,29.6,55.6,55.0,967.5,2.0,False,2022,12,French Grand Prix
+RUS,Mercedes,48.0,2.0,HARD,31.0,False,1,4.0,True,,98.49,False,False,29.9,55.6,55.0,967.7,1.8,False,2022,12,French Grand Prix
+RUS,Mercedes,49.0,2.0,HARD,32.0,False,126,4.0,False,,101.792,False,False,29.9,56.9,54.0,967.7,1.2,False,2022,12,French Grand Prix
+RUS,Mercedes,50.0,2.0,HARD,33.0,False,671,3.0,False,,129.363,False,False,29.8,55.9,54.0,967.5,1.2,False,2022,12,French Grand Prix
+RUS,Mercedes,51.0,2.0,HARD,34.0,False,1,3.0,True,,97.548,False,False,29.7,55.9,54.0,967.7,1.6,False,2022,12,French Grand Prix
+RUS,Mercedes,52.0,2.0,HARD,35.0,False,1,3.0,True,,98.349,False,False,29.6,55.9,54.0,967.7,0.8,False,2022,12,French Grand Prix
+RUS,Mercedes,53.0,2.0,HARD,36.0,False,1,3.0,True,,98.013,False,False,29.5,55.2,54.0,967.5,2.2,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,1.0,1.0,HARD,1.0,True,12,16.0,False,,114.308,False,False,30.3,51.1,44.0,968.0,1.2,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,2.0,1.0,HARD,2.0,True,1,17.0,True,,102.929,False,False,30.5,52.3,44.0,968.0,1.3,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,3.0,1.0,HARD,3.0,True,1,17.0,True,,101.529,False,False,30.3,52.2,47.0,968.0,2.7,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,4.0,1.0,HARD,4.0,True,1,17.0,True,,100.929,False,False,30.3,52.2,47.0,968.0,1.7,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,5.0,1.0,HARD,5.0,True,1,17.0,True,,100.601,False,False,30.3,52.2,46.0,968.0,1.8,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,6.0,1.0,HARD,6.0,True,1,17.0,True,,100.803,False,False,30.4,54.1,47.0,968.0,2.7,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,7.0,1.0,HARD,7.0,True,1,17.0,True,,101.332,False,False,30.3,54.0,45.0,968.0,2.4,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,8.0,1.0,HARD,8.0,True,1,16.0,True,,100.537,False,False,30.3,54.0,46.0,968.0,2.2,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,9.0,1.0,HARD,9.0,True,1,15.0,True,,100.952,False,False,30.6,54.1,46.0,967.9,2.2,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,10.0,1.0,HARD,10.0,True,1,15.0,True,,101.033,False,False,30.6,54.1,47.0,968.0,2.5,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,11.0,1.0,HARD,11.0,True,1,15.0,True,,101.085,False,False,30.5,53.8,47.0,968.0,2.5,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,12.0,1.0,HARD,12.0,True,1,15.0,True,,100.894,False,False,30.3,54.6,47.0,968.0,2.0,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,13.0,1.0,HARD,13.0,True,1,15.0,True,,101.512,False,False,30.1,55.4,46.0,967.9,2.9,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,14.0,1.0,HARD,14.0,True,1,16.0,True,,103.243,False,False,30.1,55.0,47.0,967.9,2.0,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,15.0,1.0,HARD,15.0,True,1,16.0,True,,101.408,False,False,30.2,55.0,47.0,968.0,2.0,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,16.0,1.0,HARD,16.0,True,1,16.0,True,,101.794,False,False,30.4,55.3,46.0,967.9,3.5,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,17.0,1.0,HARD,17.0,True,1,16.0,True,,101.699,False,False,30.4,54.9,47.0,968.0,3.0,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,18.0,1.0,HARD,18.0,True,124,15.0,False,,140.005,True,False,30.3,54.9,48.0,968.0,3.5,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,19.0,2.0,HARD,1.0,True,4,15.0,False,,137.767,False,True,30.1,55.7,48.0,968.0,2.2,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,20.0,2.0,HARD,2.0,True,41,14.0,False,,127.65,False,False,30.2,55.5,48.0,967.9,2.9,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,21.0,2.0,HARD,3.0,True,1,14.0,True,,100.735,False,False,30.3,55.9,47.0,968.0,2.4,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,22.0,2.0,HARD,4.0,True,12,14.0,True,,100.867,False,False,30.5,55.9,48.0,968.0,1.8,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,23.0,2.0,HARD,5.0,True,1,14.0,True,,100.795,False,False,30.5,55.6,48.0,967.9,1.7,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,24.0,2.0,HARD,6.0,True,1,14.0,True,,99.883,False,False,30.4,55.6,47.0,967.7,1.7,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,25.0,2.0,HARD,7.0,True,1,14.0,True,,99.738,False,False,30.6,56.2,46.0,967.9,2.0,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,26.0,2.0,HARD,8.0,True,1,14.0,True,,99.784,False,False,30.4,56.2,47.0,967.9,1.7,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,27.0,2.0,HARD,9.0,True,1,14.0,True,,99.976,False,False,30.4,55.8,48.0,967.7,2.7,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,28.0,2.0,HARD,10.0,True,1,13.0,True,,99.682,False,False,30.1,55.4,49.0,967.9,3.7,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,29.0,2.0,HARD,11.0,True,1,13.0,True,,99.826,False,False,30.1,55.4,50.0,967.9,2.9,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,30.0,2.0,HARD,12.0,True,1,13.0,True,,99.953,False,False,29.9,55.8,51.0,967.7,2.9,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,31.0,2.0,HARD,13.0,True,1,13.0,True,,100.014,False,False,29.9,56.7,51.0,967.9,2.2,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,32.0,2.0,HARD,14.0,True,1,13.0,True,,99.723,False,False,29.9,57.1,51.0,967.9,1.8,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,33.0,2.0,HARD,15.0,True,1,13.0,True,,99.928,False,False,30.1,57.2,49.0,967.7,2.9,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,34.0,2.0,HARD,16.0,True,1,13.0,True,,99.913,False,False,30.2,55.9,48.0,967.7,1.5,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,35.0,2.0,HARD,17.0,True,1,13.0,True,,100.283,False,False,30.4,55.9,48.0,967.7,2.2,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,36.0,2.0,HARD,18.0,True,1,17.0,False,,120.346,True,False,30.3,56.1,49.0,967.7,2.0,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,37.0,3.0,MEDIUM,1.0,True,12,17.0,False,,105.625,False,True,30.1,56.2,48.0,967.9,1.0,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,38.0,3.0,MEDIUM,2.0,True,1,16.0,True,,98.219,False,False,30.1,56.0,49.0,967.7,2.2,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,39.0,3.0,MEDIUM,3.0,True,1,15.0,True,,98.218,False,False,30.0,56.0,49.0,967.7,2.0,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,40.0,3.0,MEDIUM,4.0,True,1,15.0,True,,98.312,False,False,30.0,55.1,50.0,967.7,1.7,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,41.0,3.0,MEDIUM,5.0,True,1,15.0,True,,98.254,False,False,30.0,55.0,51.0,967.7,3.2,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,42.0,3.0,MEDIUM,6.0,True,1,15.0,True,,99.036,False,False,29.9,55.1,51.0,967.7,2.2,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,43.0,3.0,MEDIUM,7.0,True,1,15.0,True,,98.631,False,False,29.9,55.6,52.0,967.7,2.0,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,44.0,3.0,MEDIUM,8.0,True,1,15.0,True,,98.662,False,False,29.8,56.4,52.0,967.7,1.8,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,45.0,3.0,MEDIUM,9.0,True,1,15.0,True,,98.466,False,False,29.7,56.4,52.0,967.7,2.5,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,46.0,3.0,MEDIUM,10.0,True,1,15.0,True,,98.682,False,False,29.5,55.7,54.0,967.7,2.7,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,47.0,3.0,MEDIUM,11.0,True,1,15.0,True,,98.376,False,False,29.9,55.6,55.0,967.7,1.8,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,48.0,3.0,MEDIUM,12.0,True,12,15.0,True,,98.524,False,False,29.9,56.8,54.0,967.7,2.0,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,49.0,3.0,MEDIUM,13.0,True,267,15.0,False,,123.277,False,False,29.8,56.3,54.0,967.7,1.6,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,50.0,3.0,MEDIUM,14.0,True,71,15.0,False,,106.728,False,False,29.7,55.9,54.0,967.7,0.8,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,51.0,3.0,MEDIUM,15.0,True,1,15.0,True,,99.991,False,False,29.6,55.9,54.0,967.7,0.8,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,52.0,3.0,MEDIUM,16.0,True,1,14.0,True,,97.963,False,False,29.6,56.1,54.0,967.7,1.3,False,2022,12,French Grand Prix
+BOT,Alfa Romeo,53.0,3.0,MEDIUM,17.0,True,1,14.0,True,,98.358,False,False,29.4,55.8,54.0,967.5,1.3,False,2022,12,French Grand Prix

@@ -1,0 +1,1297 @@
+Driver,Team,LapNumber,Stint,Compound,TyreLife,FreshTyre,TrackStatus,Position,IsAccurate,Deleted,LapTimeSec,PitInLap,PitOutLap,AirTemp,TrackTemp,Humidity,Pressure,WindSpeed,Rainfall,Year,Round,EventName
+VER,Red Bull Racing,1.0,1.0,MEDIUM,6.0,False,12,1.0,False,,72.767,False,False,26.5,51.5,35.0,938.5,0.0,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,2.0,1.0,MEDIUM,7.0,False,1,1.0,True,,70.031,False,False,26.5,51.5,35.5,938.5,0.2,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,3.0,1.0,MEDIUM,8.0,False,1,1.0,True,,69.834,False,False,26.7,52.5,34.7,938.6,0.4,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,4.0,1.0,MEDIUM,9.0,False,1,1.0,True,,69.606,False,False,26.6,51.8,34.4,938.6,0.2,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,5.0,1.0,MEDIUM,10.0,False,1,1.0,True,,69.666,False,False,26.6,51.8,32.3,938.6,0.4,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,6.0,1.0,MEDIUM,11.0,False,1,1.0,True,,69.855,False,False,26.6,52.2,32.3,938.6,0.2,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,7.0,1.0,MEDIUM,12.0,False,1,1.0,True,,69.872,False,False,26.5,52.5,33.3,938.5,0.1,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,8.0,1.0,MEDIUM,13.0,False,1,1.0,True,,69.885,False,False,26.5,52.2,33.5,938.5,0.3,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,9.0,1.0,MEDIUM,14.0,False,1,1.0,True,,69.747,False,False,26.6,52.3,32.7,938.5,0.3,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,10.0,1.0,MEDIUM,15.0,False,1,1.0,True,,69.887,False,False,26.7,53.1,32.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,11.0,1.0,MEDIUM,16.0,False,1,1.0,True,,69.901,False,False,26.9,53.3,31.9,938.5,0.0,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,12.0,1.0,MEDIUM,17.0,False,1,1.0,True,,69.888,False,False,26.9,53.2,31.5,938.6,0.3,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,13.0,1.0,MEDIUM,18.0,False,1,1.0,True,,69.747,False,False,27.0,53.2,31.7,938.6,0.2,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,14.0,1.0,MEDIUM,19.0,False,1,1.0,True,,69.611,False,False,27.1,53.7,30.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,15.0,1.0,MEDIUM,20.0,False,1,1.0,True,,69.713,False,False,26.9,53.7,31.7,938.6,0.2,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,16.0,1.0,MEDIUM,21.0,False,1,1.0,True,,69.652,False,False,26.9,53.9,32.3,938.4,0.3,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,17.0,1.0,MEDIUM,22.0,False,1,1.0,True,,69.737,False,False,27.1,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,18.0,1.0,MEDIUM,23.0,False,1,1.0,True,,69.825,False,False,27.1,54.4,32.0,938.5,0.5,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,19.0,1.0,MEDIUM,24.0,False,1,1.0,True,,70.014,False,False,27.3,54.4,31.3,938.5,0.2,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,20.0,1.0,MEDIUM,25.0,False,1,1.0,True,,69.898,False,False,27.2,54.2,31.5,938.5,0.2,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,21.0,1.0,MEDIUM,26.0,False,1,1.0,True,,69.585,False,False,27.1,54.4,32.1,938.5,0.4,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,22.0,1.0,MEDIUM,27.0,False,1,1.0,True,,69.564,False,False,27.0,54.2,31.1,938.5,0.2,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,23.0,1.0,MEDIUM,28.0,False,1,1.0,True,,69.76,False,False,26.8,53.8,32.3,938.5,0.3,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,24.0,1.0,MEDIUM,29.0,False,1,1.0,True,,69.93,False,False,26.5,53.5,32.6,938.5,0.2,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,25.0,1.0,MEDIUM,30.0,False,1,1.0,True,,69.94,False,False,26.6,54.1,32.2,938.5,0.5,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,26.0,1.0,MEDIUM,31.0,False,1,1.0,True,,69.852,False,False,26.4,54.1,32.1,938.5,0.4,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,27.0,1.0,MEDIUM,32.0,False,1,1.0,True,,69.852,False,False,26.7,54.2,30.9,938.5,0.3,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,28.0,1.0,MEDIUM,33.0,False,1,1.0,True,,70.257,False,False,27.0,53.5,30.7,938.4,0.2,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,29.0,1.0,MEDIUM,34.0,False,1,1.0,False,,73.454,True,False,27.0,53.2,31.3,938.5,0.4,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,30.0,2.0,HARD,1.0,True,1,1.0,False,,85.881,False,True,27.1,53.2,32.0,938.6,0.2,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,31.0,2.0,HARD,2.0,True,1,1.0,True,,69.041,False,False,27.1,53.7,32.0,938.5,0.2,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,32.0,2.0,HARD,3.0,True,1,1.0,True,,69.166,False,False,27.2,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,33.0,2.0,HARD,4.0,True,1,1.0,True,,68.992,False,False,27.2,53.9,31.1,938.5,0.5,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,34.0,2.0,HARD,5.0,True,1,1.0,True,,68.782,False,False,27.2,53.1,31.0,938.5,0.5,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,35.0,2.0,HARD,6.0,True,1,1.0,True,,68.67,False,False,27.2,52.7,31.0,938.5,0.4,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,36.0,2.0,HARD,7.0,True,1,1.0,True,,68.731,False,False,26.9,52.0,31.9,938.5,0.3,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,37.0,2.0,HARD,8.0,True,1,1.0,True,,68.711,False,False,26.9,51.1,32.3,938.5,0.3,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,38.0,2.0,HARD,9.0,True,1,1.0,True,,68.669,False,False,26.9,50.5,32.4,938.3,0.1,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,39.0,2.0,HARD,10.0,True,1,1.0,True,,68.792,False,False,26.7,49.2,32.6,938.3,0.3,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,40.0,2.0,HARD,11.0,True,1,1.0,True,,68.541,False,False,26.6,48.7,33.3,938.5,0.2,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,41.0,2.0,HARD,12.0,True,1,1.0,True,,68.594,False,False,26.3,48.7,34.6,938.4,0.1,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,42.0,2.0,HARD,13.0,True,1,1.0,True,,68.445,False,False,26.3,48.1,33.9,938.4,0.3,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,43.0,2.0,HARD,14.0,True,1,1.0,True,,68.761,False,False,26.2,48.2,33.4,938.5,0.2,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,44.0,2.0,HARD,15.0,True,1,1.0,True,,68.399,False,False,26.2,48.1,33.4,938.3,0.4,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,45.0,2.0,HARD,16.0,True,1,1.0,True,,68.523,False,False,26.2,48.1,33.4,938.3,0.3,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,46.0,2.0,HARD,17.0,True,1,1.0,True,,68.591,False,False,26.4,48.2,33.0,938.4,0.5,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,47.0,2.0,HARD,18.0,True,1,1.0,True,,68.459,False,False,26.5,48.3,32.7,938.4,0.5,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,48.0,2.0,HARD,19.0,True,1,1.0,True,,68.71,False,False,26.8,48.5,32.9,938.4,0.6,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,49.0,2.0,HARD,20.0,True,1,1.0,True,,68.942,False,False,27.0,48.5,31.6,938.4,0.6,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,50.0,2.0,HARD,21.0,True,1,1.0,True,,68.536,False,False,27.1,49.7,31.6,938.4,0.5,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,51.0,2.0,HARD,22.0,True,1,1.0,True,,68.728,False,False,27.1,50.4,32.2,938.4,0.2,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,52.0,2.0,HARD,23.0,True,1,1.0,True,,68.726,False,False,27.2,51.2,32.2,938.4,0.5,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,53.0,2.0,HARD,24.0,True,1,1.0,True,,69.17,False,False,27.3,53.1,30.6,938.4,0.3,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,54.0,2.0,HARD,25.0,True,1,1.0,True,,68.825,False,False,27.3,53.0,30.0,938.4,0.3,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,55.0,2.0,HARD,26.0,True,1,1.0,True,,68.695,False,False,27.0,53.0,30.0,938.3,0.1,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,56.0,2.0,HARD,27.0,True,1,1.0,True,,68.849,False,False,26.9,53.4,30.6,938.2,0.5,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,57.0,2.0,HARD,28.0,True,1,1.0,True,,68.787,False,False,27.1,53.9,30.6,938.2,1.2,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,58.0,2.0,HARD,29.0,True,1,1.0,True,,68.609,False,False,27.1,53.9,30.8,938.3,0.4,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,59.0,2.0,HARD,30.0,True,1,1.0,True,,68.809,False,False,26.9,53.0,30.9,938.3,0.5,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,60.0,2.0,HARD,31.0,True,1,1.0,True,,68.753,False,False,27.1,52.9,31.2,938.4,0.8,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,61.0,2.0,HARD,32.0,True,1,1.0,True,,68.742,False,False,27.2,53.1,31.4,938.4,0.7,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,62.0,2.0,HARD,33.0,True,1,1.0,True,,69.148,False,False,27.1,52.9,30.6,938.4,0.8,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,63.0,2.0,HARD,34.0,True,1,1.0,True,,68.881,False,False,27.0,52.8,30.2,938.3,0.8,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,64.0,2.0,HARD,35.0,True,1,1.0,True,,68.978,False,False,26.9,52.4,31.5,938.3,0.5,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,65.0,2.0,HARD,36.0,True,1,1.0,True,,68.841,False,False,26.8,51.7,34.9,938.4,0.5,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,66.0,2.0,HARD,37.0,True,1,1.0,True,,68.772,False,False,26.7,50.6,36.4,938.3,0.8,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,67.0,2.0,HARD,38.0,True,1,1.0,True,,69.282,False,False,26.7,49.6,38.2,938.2,0.8,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,68.0,2.0,HARD,39.0,True,1,1.0,True,,68.017,False,False,26.5,49.6,38.8,938.3,0.8,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,69.0,2.0,HARD,40.0,True,1,1.0,True,,69.167,False,False,26.5,49.7,39.2,938.4,0.8,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,70.0,2.0,HARD,41.0,True,1,1.0,True,,69.301,False,False,26.4,50.6,39.5,938.3,0.8,False,2021,8,Styrian Grand Prix
+VER,Red Bull Racing,71.0,2.0,HARD,42.0,True,1,1.0,True,,70.579,False,False,26.3,51.1,40.8,938.2,0.8,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,1.0,1.0,MEDIUM,5.0,False,12,2.0,False,,73.718,False,False,26.5,51.5,35.0,938.5,0.0,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,2.0,1.0,MEDIUM,6.0,False,1,2.0,True,,70.511,False,False,26.5,51.5,35.5,938.5,0.2,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,3.0,1.0,MEDIUM,7.0,False,1,2.0,True,,70.045,False,False,26.7,52.5,34.7,938.6,0.4,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,4.0,1.0,MEDIUM,8.0,False,1,2.0,True,,69.945,False,False,26.6,51.8,34.4,938.6,0.2,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,5.0,1.0,MEDIUM,9.0,False,1,2.0,True,,69.865,False,False,26.6,51.8,32.3,938.6,0.4,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,6.0,1.0,MEDIUM,10.0,False,1,2.0,True,,70.428,False,False,26.6,52.2,32.3,938.6,0.2,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,7.0,1.0,MEDIUM,11.0,False,1,2.0,True,,69.846,False,False,26.5,52.5,33.3,938.5,0.1,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,8.0,1.0,MEDIUM,12.0,False,1,2.0,True,,69.921,False,False,26.5,52.2,33.5,938.5,0.3,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,9.0,1.0,MEDIUM,13.0,False,1,2.0,True,,69.923,False,False,26.6,52.3,32.7,938.5,0.3,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,10.0,1.0,MEDIUM,14.0,False,1,2.0,True,,69.752,False,False,26.7,53.1,32.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,11.0,1.0,MEDIUM,15.0,False,1,2.0,True,,70.079,False,False,26.9,53.3,31.9,938.5,0.0,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,12.0,1.0,MEDIUM,16.0,False,1,2.0,True,,69.795,False,False,26.9,53.2,31.5,938.6,0.3,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,13.0,1.0,MEDIUM,17.0,False,1,2.0,True,,69.695,False,False,27.0,53.2,31.7,938.6,0.2,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,14.0,1.0,MEDIUM,18.0,False,1,2.0,True,,69.693,False,False,27.1,53.7,30.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,15.0,1.0,MEDIUM,19.0,False,1,2.0,True,,70.079,False,False,26.9,53.7,31.7,938.6,0.2,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,16.0,1.0,MEDIUM,20.0,False,1,2.0,True,,69.938,False,False,26.9,53.9,32.3,938.4,0.3,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,17.0,1.0,MEDIUM,21.0,False,1,2.0,True,,69.892,False,False,27.1,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,18.0,1.0,MEDIUM,22.0,False,1,2.0,True,,70.212,False,False,27.1,54.4,32.0,938.5,0.5,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,19.0,1.0,MEDIUM,23.0,False,1,2.0,True,,70.267,False,False,27.3,54.4,31.3,938.5,0.2,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,20.0,1.0,MEDIUM,24.0,False,1,2.0,True,,69.866,False,False,27.2,54.2,31.5,938.5,0.2,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,21.0,1.0,MEDIUM,25.0,False,1,2.0,True,,69.613,False,False,27.1,54.4,32.1,938.5,0.4,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,22.0,1.0,MEDIUM,26.0,False,1,2.0,True,,69.877,False,False,27.0,54.2,31.1,938.5,0.2,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,23.0,1.0,MEDIUM,27.0,False,1,2.0,True,,69.767,False,False,26.8,53.8,32.3,938.5,0.3,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,24.0,1.0,MEDIUM,28.0,False,1,2.0,True,,69.904,False,False,26.5,53.5,32.6,938.5,0.2,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,25.0,1.0,MEDIUM,29.0,False,1,2.0,True,,70.594,False,False,26.6,54.1,32.2,938.5,0.5,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,26.0,1.0,MEDIUM,30.0,False,1,2.0,True,,69.635,False,False,26.4,54.1,32.1,938.5,0.4,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,27.0,1.0,MEDIUM,31.0,False,1,2.0,True,,70.234,False,False,26.7,54.2,30.9,938.5,0.3,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,28.0,1.0,MEDIUM,32.0,False,1,2.0,False,,73.529,True,False,27.0,53.5,30.7,938.4,0.2,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,29.0,2.0,HARD,1.0,True,1,2.0,False,,85.983,False,True,27.0,53.2,31.3,938.5,0.4,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,30.0,2.0,HARD,2.0,True,1,2.0,True,,69.066,False,False,27.1,53.2,32.0,938.6,0.2,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,31.0,2.0,HARD,3.0,True,1,2.0,True,,69.145,False,False,27.1,53.7,32.0,938.5,0.2,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,32.0,2.0,HARD,4.0,True,1,2.0,True,,69.287,False,False,27.2,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,33.0,2.0,HARD,5.0,True,1,2.0,True,,68.362,False,False,27.2,53.9,31.1,938.5,0.5,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,34.0,2.0,HARD,6.0,True,1,2.0,True,,69.132,False,False,27.2,53.1,31.0,938.5,0.5,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,35.0,2.0,HARD,7.0,True,1,2.0,True,,68.71,False,False,27.2,52.7,31.0,938.5,0.4,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,36.0,2.0,HARD,8.0,True,1,2.0,True,,68.477,False,False,26.9,52.0,31.9,938.5,0.3,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,37.0,2.0,HARD,9.0,True,1,2.0,True,,68.517,False,False,26.9,51.1,32.3,938.5,0.3,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,38.0,2.0,HARD,10.0,True,1,2.0,True,,68.764,False,False,26.9,50.5,32.4,938.3,0.1,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,39.0,2.0,HARD,11.0,True,1,2.0,True,,68.922,False,False,26.7,49.2,32.6,938.3,0.3,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,40.0,2.0,HARD,12.0,True,1,2.0,True,,68.792,False,False,26.6,48.7,33.3,938.5,0.2,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,41.0,2.0,HARD,13.0,True,1,2.0,True,,68.553,False,False,26.3,48.7,34.6,938.4,0.1,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,42.0,2.0,HARD,14.0,True,1,2.0,True,,68.482,False,False,26.3,48.1,33.9,938.4,0.3,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,43.0,2.0,HARD,15.0,True,1,2.0,True,,68.88,False,False,26.2,48.2,33.4,938.5,0.2,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,44.0,2.0,HARD,16.0,True,1,2.0,True,,68.633,False,False,26.2,48.1,33.4,938.3,0.4,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,45.0,2.0,HARD,17.0,True,1,2.0,True,,69.365,False,False,26.2,48.1,33.4,938.3,0.3,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,46.0,2.0,HARD,18.0,True,1,2.0,True,,68.764,False,False,26.4,48.2,33.0,938.4,0.5,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,47.0,2.0,HARD,19.0,True,1,2.0,True,,68.837,False,False,26.5,48.3,32.7,938.4,0.5,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,48.0,2.0,HARD,20.0,True,1,2.0,True,,68.888,False,False,26.8,48.5,32.9,938.4,0.6,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,49.0,2.0,HARD,21.0,True,1,2.0,True,,68.934,False,False,27.0,48.5,31.6,938.4,0.6,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,50.0,2.0,HARD,22.0,True,1,2.0,True,,68.701,False,False,27.1,49.7,31.6,938.4,0.5,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,51.0,2.0,HARD,23.0,True,1,2.0,True,,69.481,False,False,27.1,50.4,32.2,938.4,0.2,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,52.0,2.0,HARD,24.0,True,1,2.0,True,,68.992,False,False,27.2,51.5,32.3,938.4,0.4,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,53.0,2.0,HARD,25.0,True,1,2.0,True,,69.263,False,False,27.3,53.1,30.6,938.4,0.3,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,54.0,2.0,HARD,26.0,True,1,2.0,True,,69.18,False,False,27.3,53.0,30.0,938.4,0.3,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,55.0,2.0,HARD,27.0,True,1,2.0,True,,69.023,False,False,27.0,53.0,30.0,938.3,0.1,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,56.0,2.0,HARD,28.0,True,1,2.0,True,,68.969,False,False,26.9,53.4,30.6,938.2,0.5,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,57.0,2.0,HARD,29.0,True,1,2.0,True,,69.001,False,False,27.1,53.9,30.6,938.2,1.2,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,58.0,2.0,HARD,30.0,True,1,2.0,True,,69.424,False,False,27.1,53.9,30.8,938.3,0.4,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,59.0,2.0,HARD,31.0,True,1,2.0,True,,69.208,False,False,27.0,52.9,30.8,938.3,0.7,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,60.0,2.0,HARD,32.0,True,1,2.0,True,,69.394,False,False,27.1,52.9,31.2,938.4,0.8,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,61.0,2.0,HARD,33.0,True,1,2.0,True,,69.3,False,False,27.2,53.1,31.4,938.4,0.7,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,62.0,2.0,HARD,34.0,True,1,2.0,True,,69.587,False,False,27.1,52.9,30.6,938.4,0.8,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,63.0,2.0,HARD,35.0,True,1,2.0,True,,69.412,False,False,27.0,52.8,30.2,938.3,0.8,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,64.0,2.0,HARD,36.0,True,1,2.0,True,,69.383,False,False,26.9,52.4,31.5,938.3,0.5,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,65.0,2.0,HARD,37.0,True,1,2.0,True,,70.602,False,False,26.7,50.6,36.4,938.3,0.8,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,66.0,2.0,HARD,38.0,True,1,2.0,True,,69.787,False,False,26.7,50.3,36.7,938.3,0.7,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,67.0,2.0,HARD,39.0,True,1,2.0,True,,69.765,False,False,26.7,49.6,38.2,938.2,0.8,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,68.0,2.0,HARD,40.0,True,1,2.0,True,,69.454,False,False,26.5,49.6,38.8,938.3,0.8,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,69.0,2.0,HARD,41.0,True,1,2.0,False,,73.177,True,False,26.5,49.7,39.2,938.4,0.8,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,70.0,3.0,SOFT,4.0,False,1,2.0,False,,87.391,False,True,26.4,50.6,39.5,938.3,0.8,False,2021,8,Styrian Grand Prix
+HAM,Mercedes,71.0,3.0,SOFT,5.0,False,1,2.0,True,,67.058,False,False,26.2,51.2,42.3,938.3,0.7,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,1.0,1.0,MEDIUM,4.0,False,12,5.0,False,,76.145,False,False,26.5,51.5,35.0,938.5,0.0,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,2.0,1.0,MEDIUM,5.0,False,1,5.0,True,,71.634,False,False,26.5,51.5,35.5,938.5,0.2,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,3.0,1.0,MEDIUM,6.0,False,1,5.0,True,,71.394,False,False,26.6,52.3,34.4,938.6,0.4,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,4.0,1.0,MEDIUM,7.0,False,1,5.0,True,,70.555,False,False,26.6,51.8,34.4,938.6,0.2,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,5.0,1.0,MEDIUM,8.0,False,1,5.0,True,,70.541,False,False,26.6,51.8,32.3,938.6,0.4,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,6.0,1.0,MEDIUM,9.0,False,1,5.0,True,,70.935,False,False,26.6,52.2,32.3,938.6,0.2,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,7.0,1.0,MEDIUM,10.0,False,1,5.0,True,,71.229,False,False,26.5,52.5,33.3,938.5,0.1,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,8.0,1.0,MEDIUM,11.0,False,1,5.0,True,,70.883,False,False,26.5,52.2,33.5,938.5,0.3,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,9.0,1.0,MEDIUM,12.0,False,1,5.0,True,,70.981,False,False,26.7,52.3,33.6,938.6,0.3,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,10.0,1.0,MEDIUM,13.0,False,1,5.0,True,,71.425,False,False,26.7,53.1,32.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,11.0,1.0,MEDIUM,14.0,False,1,4.0,True,,71.214,False,False,26.9,53.3,31.9,938.5,0.0,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,12.0,1.0,MEDIUM,15.0,False,1,4.0,True,,70.924,False,False,26.9,53.2,31.5,938.6,0.3,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,13.0,1.0,MEDIUM,16.0,False,1,4.0,True,,70.632,False,False,27.0,53.2,31.7,938.6,0.2,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,14.0,1.0,MEDIUM,17.0,False,1,4.0,True,,70.122,False,False,26.9,53.7,31.7,938.6,0.2,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,15.0,1.0,MEDIUM,18.0,False,1,4.0,True,,70.066,False,False,26.8,53.4,32.6,938.5,0.7,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,16.0,1.0,MEDIUM,19.0,False,1,4.0,True,,70.163,False,False,26.9,53.9,32.3,938.4,0.3,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,17.0,1.0,MEDIUM,20.0,False,1,4.0,True,,70.371,False,False,27.1,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,18.0,1.0,MEDIUM,21.0,False,1,4.0,True,,70.319,False,False,27.1,54.4,32.0,938.5,0.5,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,19.0,1.0,MEDIUM,22.0,False,1,4.0,True,,70.372,False,False,27.3,54.4,31.3,938.5,0.2,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,20.0,1.0,MEDIUM,23.0,False,1,4.0,True,,70.192,False,False,27.1,54.4,32.1,938.5,0.4,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,21.0,1.0,MEDIUM,24.0,False,1,4.0,True,,69.921,False,False,27.0,54.3,31.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,22.0,1.0,MEDIUM,25.0,False,1,4.0,True,,69.846,False,False,27.0,54.2,31.1,938.5,0.2,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,23.0,1.0,MEDIUM,26.0,False,1,4.0,True,,70.362,False,False,26.8,53.8,32.3,938.5,0.3,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,24.0,1.0,MEDIUM,27.0,False,1,4.0,True,,70.27,False,False,26.5,53.5,32.6,938.5,0.2,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,25.0,1.0,MEDIUM,28.0,False,1,4.0,True,,70.199,False,False,26.6,54.1,32.2,938.5,0.5,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,26.0,1.0,MEDIUM,29.0,False,1,3.0,True,,70.561,False,False,26.7,54.2,30.9,938.5,0.3,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,27.0,1.0,MEDIUM,30.0,False,1,3.0,False,,72.657,True,False,26.8,54.2,30.5,938.6,0.5,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,28.0,2.0,HARD,1.0,True,1,4.0,False,,86.779,False,True,27.0,53.5,30.7,938.4,0.2,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,29.0,2.0,HARD,2.0,True,1,4.0,True,,69.071,False,False,27.0,53.2,31.3,938.5,0.4,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,30.0,2.0,HARD,3.0,True,1,4.0,True,,69.363,False,False,27.1,53.7,32.0,938.5,0.2,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,31.0,2.0,HARD,4.0,True,1,3.0,True,,69.237,False,False,27.2,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,32.0,2.0,HARD,5.0,True,1,3.0,True,,69.277,False,False,27.2,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,33.0,2.0,HARD,6.0,True,1,3.0,True,,68.782,False,False,27.2,53.9,31.1,938.5,0.5,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,34.0,2.0,HARD,7.0,True,1,3.0,True,,69.126,False,False,27.2,53.1,31.0,938.5,0.5,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,35.0,2.0,HARD,8.0,True,1,3.0,True,,69.592,False,False,27.2,52.7,31.0,938.5,0.4,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,36.0,2.0,HARD,9.0,True,1,3.0,True,,69.156,False,False,26.9,52.0,31.9,938.5,0.3,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,37.0,2.0,HARD,10.0,True,1,3.0,True,,69.345,False,False,26.9,50.5,32.4,938.3,0.1,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,38.0,2.0,HARD,11.0,True,1,3.0,True,,68.876,False,False,26.7,49.8,32.6,938.3,0.5,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,39.0,2.0,HARD,12.0,True,1,3.0,True,,68.799,False,False,26.7,49.2,32.6,938.3,0.3,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,40.0,2.0,HARD,13.0,True,1,3.0,True,,68.772,False,False,26.6,48.7,33.3,938.5,0.2,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,41.0,2.0,HARD,14.0,True,1,3.0,True,,68.904,False,False,26.3,48.7,34.6,938.4,0.1,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,42.0,2.0,HARD,15.0,True,1,3.0,True,,68.874,False,False,26.3,48.1,33.9,938.4,0.3,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,43.0,2.0,HARD,16.0,True,1,3.0,True,,68.619,False,False,26.2,48.1,33.4,938.3,0.4,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,44.0,2.0,HARD,17.0,True,1,3.0,True,,69.104,False,False,26.2,48.1,33.4,938.3,0.3,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,45.0,2.0,HARD,18.0,True,1,3.0,True,,69.46,False,False,26.3,48.1,33.2,938.4,0.4,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,46.0,2.0,HARD,19.0,True,1,3.0,True,,69.35,False,False,26.4,48.2,33.0,938.4,0.5,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,47.0,2.0,HARD,20.0,True,1,3.0,True,,69.603,False,False,26.5,48.3,32.7,938.4,0.5,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,48.0,2.0,HARD,21.0,True,1,3.0,True,,69.06,False,False,26.8,48.5,32.9,938.4,0.6,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,49.0,2.0,HARD,22.0,True,1,3.0,True,,69.104,False,False,27.0,48.5,31.6,938.4,0.6,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,50.0,2.0,HARD,23.0,True,1,3.0,True,,69.254,False,False,27.1,50.4,32.2,938.4,0.2,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,51.0,2.0,HARD,24.0,True,1,3.0,True,,69.35,False,False,27.2,51.2,32.2,938.4,0.5,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,52.0,2.0,HARD,25.0,True,1,3.0,True,,69.328,False,False,27.2,51.5,32.3,938.4,0.4,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,53.0,2.0,HARD,26.0,True,1,3.0,True,,69.605,False,False,27.3,53.1,30.6,938.4,0.3,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,54.0,2.0,HARD,27.0,True,1,3.0,True,,69.497,False,False,27.3,53.0,30.0,938.4,0.3,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,55.0,2.0,HARD,28.0,True,1,3.0,True,,69.612,False,False,27.0,53.0,30.0,938.3,0.1,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,56.0,2.0,HARD,29.0,True,1,3.0,True,,69.529,False,False,27.1,53.9,30.6,938.2,1.2,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,57.0,2.0,HARD,30.0,True,1,3.0,True,,70.553,False,False,27.1,53.9,30.8,938.3,0.4,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,58.0,2.0,HARD,31.0,True,1,3.0,True,,69.862,False,False,26.9,53.0,30.9,938.3,0.5,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,59.0,2.0,HARD,32.0,True,1,3.0,True,,69.628,False,False,27.0,52.9,30.8,938.3,0.7,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,60.0,2.0,HARD,33.0,True,1,3.0,True,,69.559,False,False,27.1,52.9,31.2,938.4,0.8,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,61.0,2.0,HARD,34.0,True,1,3.0,True,,69.717,False,False,27.2,53.1,31.4,938.4,0.7,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,62.0,2.0,HARD,35.0,True,1,3.0,True,,69.74,False,False,27.0,52.8,30.2,938.3,0.8,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,63.0,2.0,HARD,36.0,True,1,3.0,True,,69.524,False,False,26.9,52.4,31.5,938.3,0.5,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,64.0,2.0,HARD,37.0,True,1,3.0,True,,69.398,False,False,26.8,51.7,34.9,938.4,0.5,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,65.0,2.0,HARD,38.0,True,1,3.0,True,,69.824,False,False,26.7,50.6,36.4,938.3,0.8,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,66.0,2.0,HARD,39.0,True,1,3.0,True,,69.707,False,False,26.7,50.3,36.7,938.3,0.7,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,67.0,2.0,HARD,40.0,True,1,3.0,True,,69.851,False,False,26.7,49.6,38.2,938.2,0.8,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,68.0,2.0,HARD,41.0,True,1,3.0,True,,70.285,False,False,26.5,49.6,38.8,938.3,0.8,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,69.0,2.0,HARD,42.0,True,1,3.0,True,,70.236,False,False,26.4,50.6,39.5,938.3,0.8,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,70.0,2.0,HARD,43.0,True,1,3.0,True,,69.914,False,False,26.3,51.1,40.8,938.2,0.8,False,2021,8,Styrian Grand Prix
+BOT,Mercedes,71.0,2.0,HARD,44.0,True,1,3.0,True,,69.693,False,False,26.2,51.2,42.3,938.3,0.7,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,1.0,1.0,SOFT,4.0,False,12,4.0,False,,75.588,False,False,26.5,51.5,35.0,938.5,0.0,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,2.0,1.0,SOFT,5.0,False,1,4.0,True,,71.136,False,False,26.5,51.5,35.5,938.5,0.2,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,3.0,1.0,SOFT,6.0,False,1,4.0,True,,70.891,False,False,26.6,52.3,34.4,938.6,0.4,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,4.0,1.0,SOFT,7.0,False,1,4.0,True,,70.517,False,False,26.6,51.8,34.4,938.6,0.2,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,5.0,1.0,SOFT,8.0,False,1,4.0,True,,70.836,False,False,26.6,51.8,32.3,938.6,0.4,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,6.0,1.0,SOFT,9.0,False,1,4.0,True,,70.817,False,False,26.6,52.2,32.3,938.6,0.2,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,7.0,1.0,SOFT,10.0,False,1,4.0,True,,70.913,False,False,26.5,52.5,33.3,938.5,0.1,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,8.0,1.0,SOFT,11.0,False,1,4.0,True,,71.295,False,False,26.5,52.2,33.5,938.5,0.3,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,9.0,1.0,SOFT,12.0,False,1,4.0,True,,71.141,False,False,26.7,52.3,33.6,938.6,0.3,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,10.0,1.0,SOFT,13.0,False,1,3.0,True,,70.776,False,False,26.7,53.1,32.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,11.0,1.0,SOFT,14.0,False,1,3.0,True,,70.726,False,False,26.9,53.3,31.9,938.5,0.0,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,12.0,1.0,SOFT,15.0,False,1,3.0,True,,70.271,False,False,26.9,53.2,31.5,938.6,0.3,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,13.0,1.0,SOFT,16.0,False,1,3.0,True,,70.063,False,False,27.0,53.2,31.7,938.6,0.2,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,14.0,1.0,SOFT,17.0,False,1,3.0,True,,70.234,False,False,27.1,53.7,30.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,15.0,1.0,SOFT,18.0,False,1,3.0,True,,70.063,False,False,26.8,53.4,32.6,938.5,0.7,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,16.0,1.0,SOFT,19.0,False,1,3.0,True,,70.249,False,False,26.9,53.9,32.3,938.4,0.3,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,17.0,1.0,SOFT,20.0,False,1,3.0,True,,70.229,False,False,27.1,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,18.0,1.0,SOFT,21.0,False,1,3.0,True,,70.207,False,False,27.1,54.4,32.0,938.5,0.5,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,19.0,1.0,SOFT,22.0,False,1,3.0,True,,70.349,False,False,27.3,54.4,31.3,938.5,0.2,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,20.0,1.0,SOFT,23.0,False,1,3.0,True,,70.454,False,False,27.1,54.4,32.1,938.5,0.4,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,21.0,1.0,SOFT,24.0,False,1,3.0,True,,70.355,False,False,27.0,54.3,31.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,22.0,1.0,SOFT,25.0,False,1,3.0,True,,70.218,False,False,27.0,54.2,31.1,938.5,0.2,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,23.0,1.0,SOFT,26.0,False,1,3.0,True,,70.179,False,False,26.8,53.8,32.3,938.5,0.3,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,24.0,1.0,SOFT,27.0,False,1,3.0,True,,70.598,False,False,26.5,53.5,32.6,938.5,0.2,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,25.0,1.0,SOFT,28.0,False,1,3.0,True,,70.804,False,False,26.6,54.1,32.2,938.5,0.5,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,26.0,1.0,SOFT,29.0,False,1,4.0,False,,75.077,True,False,26.7,54.2,30.9,938.5,0.3,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,27.0,2.0,HARD,1.0,True,1,5.0,False,,88.279,False,True,26.8,54.2,30.5,938.6,0.5,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,28.0,2.0,HARD,2.0,True,1,5.0,True,,69.651,False,False,27.0,53.5,30.7,938.4,0.2,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,29.0,2.0,HARD,3.0,True,1,5.0,True,,69.602,False,False,27.0,53.2,31.3,938.5,0.4,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,30.0,2.0,HARD,4.0,True,1,5.0,True,,69.619,False,False,27.1,53.7,32.0,938.5,0.2,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,31.0,2.0,HARD,5.0,True,1,4.0,True,,69.667,False,False,27.2,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,32.0,2.0,HARD,6.0,True,1,4.0,True,,69.197,False,False,27.2,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,33.0,2.0,HARD,7.0,True,1,4.0,True,,69.593,False,False,27.2,53.9,31.1,938.5,0.5,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,34.0,2.0,HARD,8.0,True,1,4.0,True,,69.174,False,False,27.2,53.1,31.0,938.5,0.5,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,35.0,2.0,HARD,9.0,True,1,4.0,True,,69.284,False,False,27.2,52.7,31.0,938.5,0.4,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,36.0,2.0,HARD,10.0,True,1,4.0,True,,69.113,False,False,26.9,51.1,32.3,938.5,0.3,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,37.0,2.0,HARD,11.0,True,1,4.0,True,,69.029,False,False,26.9,50.5,32.4,938.3,0.1,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,38.0,2.0,HARD,12.0,True,1,4.0,True,,68.822,False,False,26.7,49.8,32.6,938.3,0.5,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,39.0,2.0,HARD,13.0,True,1,4.0,True,,69.009,False,False,26.7,49.2,32.6,938.3,0.3,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,40.0,2.0,HARD,14.0,True,1,4.0,True,,68.942,False,False,26.6,48.7,33.3,938.5,0.2,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,41.0,2.0,HARD,15.0,True,1,4.0,True,,68.866,False,False,26.3,48.7,34.6,938.4,0.1,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,42.0,2.0,HARD,16.0,True,1,4.0,True,,68.702,False,False,26.3,48.1,33.9,938.4,0.3,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,43.0,2.0,HARD,17.0,True,1,4.0,True,,68.812,False,False,26.2,48.1,33.4,938.3,0.4,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,44.0,2.0,HARD,18.0,True,1,4.0,True,,68.86,False,False,26.2,48.1,33.4,938.3,0.3,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,45.0,2.0,HARD,19.0,True,1,4.0,True,,68.926,False,False,26.3,48.1,33.2,938.4,0.4,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,46.0,2.0,HARD,20.0,True,1,4.0,True,,69.181,False,False,26.4,48.2,33.0,938.4,0.5,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,47.0,2.0,HARD,21.0,True,1,4.0,True,,69.168,False,False,26.5,48.3,32.7,938.4,0.5,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,48.0,2.0,HARD,22.0,True,1,4.0,True,,69.195,False,False,26.8,48.5,32.9,938.4,0.6,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,49.0,2.0,HARD,23.0,True,1,4.0,True,,69.081,False,False,27.0,48.5,31.6,938.4,0.6,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,50.0,2.0,HARD,24.0,True,1,4.0,True,,69.227,False,False,27.1,50.4,32.2,938.4,0.2,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,51.0,2.0,HARD,25.0,True,1,4.0,True,,69.394,False,False,27.2,51.2,32.2,938.4,0.5,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,52.0,2.0,HARD,26.0,True,1,4.0,True,,69.441,False,False,27.2,51.5,32.3,938.4,0.4,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,53.0,2.0,HARD,27.0,True,1,4.0,True,,69.565,False,False,27.3,53.1,30.6,938.4,0.3,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,54.0,2.0,HARD,28.0,True,1,4.0,False,,73.23,True,False,27.3,53.0,30.0,938.4,0.3,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,55.0,3.0,MEDIUM,1.0,True,1,4.0,False,,84.482,False,True,27.0,53.0,30.0,938.3,0.1,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,56.0,3.0,MEDIUM,2.0,True,1,4.0,True,,68.049,False,False,27.1,53.9,30.6,938.2,1.2,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,57.0,3.0,MEDIUM,3.0,True,1,4.0,True,,67.894,False,False,27.1,53.9,30.8,938.3,0.4,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,58.0,3.0,MEDIUM,4.0,True,1,4.0,True,,68.203,False,False,26.9,53.0,30.9,938.3,0.5,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,59.0,3.0,MEDIUM,5.0,True,1,4.0,True,,68.492,False,False,27.0,52.9,30.8,938.3,0.7,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,60.0,3.0,MEDIUM,6.0,True,1,4.0,True,,68.567,False,False,27.1,52.9,31.2,938.4,0.8,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,61.0,3.0,MEDIUM,7.0,True,1,4.0,True,,69.342,False,False,27.1,52.9,30.6,938.4,0.8,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,62.0,3.0,MEDIUM,8.0,True,1,4.0,True,,67.987,False,False,27.0,52.8,30.2,938.3,0.8,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,63.0,3.0,MEDIUM,9.0,True,1,4.0,True,,68.741,False,False,26.9,52.4,31.5,938.3,0.5,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,64.0,3.0,MEDIUM,10.0,True,1,4.0,True,,68.517,False,False,26.8,51.7,34.9,938.4,0.5,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,65.0,3.0,MEDIUM,11.0,True,1,4.0,True,,69.323,False,False,26.7,50.6,36.4,938.3,0.8,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,66.0,3.0,MEDIUM,12.0,True,1,4.0,True,,68.583,False,False,26.7,50.3,36.7,938.3,0.7,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,67.0,3.0,MEDIUM,13.0,True,1,4.0,True,,68.94,False,False,26.7,49.6,38.2,938.2,0.8,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,68.0,3.0,MEDIUM,14.0,True,1,4.0,True,,68.282,False,False,26.5,49.7,39.2,938.4,0.8,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,69.0,3.0,MEDIUM,15.0,True,1,4.0,True,,68.585,False,False,26.4,50.6,39.5,938.3,0.8,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,70.0,3.0,MEDIUM,16.0,True,1,4.0,True,,68.885,False,False,26.3,51.1,40.8,938.2,0.8,False,2021,8,Styrian Grand Prix
+PER,Red Bull Racing,71.0,3.0,MEDIUM,17.0,True,1,4.0,True,,68.872,False,False,26.2,51.2,42.3,938.3,0.7,False,2021,8,Styrian Grand Prix
+NOR,McLaren,1.0,1.0,SOFT,4.0,False,12,3.0,False,,74.772,False,False,26.5,51.5,35.0,938.5,0.0,False,2021,8,Styrian Grand Prix
+NOR,McLaren,2.0,1.0,SOFT,5.0,False,1,3.0,True,,71.113,False,False,26.5,51.5,35.5,938.5,0.2,False,2021,8,Styrian Grand Prix
+NOR,McLaren,3.0,1.0,SOFT,6.0,False,1,3.0,True,,70.768,False,False,26.7,52.5,34.7,938.6,0.4,False,2021,8,Styrian Grand Prix
+NOR,McLaren,4.0,1.0,SOFT,7.0,False,1,3.0,True,,70.731,False,False,26.6,51.8,34.4,938.6,0.2,False,2021,8,Styrian Grand Prix
+NOR,McLaren,5.0,1.0,SOFT,8.0,False,1,3.0,True,,70.642,False,False,26.6,51.8,32.3,938.6,0.4,False,2021,8,Styrian Grand Prix
+NOR,McLaren,6.0,1.0,SOFT,9.0,False,1,3.0,True,,70.971,False,False,26.6,52.2,32.3,938.6,0.2,False,2021,8,Styrian Grand Prix
+NOR,McLaren,7.0,1.0,SOFT,10.0,False,1,3.0,True,,70.987,False,False,26.5,52.5,33.3,938.5,0.1,False,2021,8,Styrian Grand Prix
+NOR,McLaren,8.0,1.0,SOFT,11.0,False,1,3.0,True,,71.203,False,False,26.5,52.2,33.5,938.5,0.3,False,2021,8,Styrian Grand Prix
+NOR,McLaren,9.0,1.0,SOFT,12.0,False,1,3.0,True,,71.146,False,False,26.7,52.3,33.6,938.6,0.3,False,2021,8,Styrian Grand Prix
+NOR,McLaren,10.0,1.0,SOFT,13.0,False,1,4.0,True,,72.782,False,False,26.7,53.1,32.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+NOR,McLaren,11.0,1.0,SOFT,14.0,False,1,5.0,True,,72.985,False,False,26.9,53.3,31.9,938.5,0.0,False,2021,8,Styrian Grand Prix
+NOR,McLaren,12.0,1.0,SOFT,15.0,False,1,5.0,True,,71.654,False,False,26.9,53.2,31.5,938.6,0.3,False,2021,8,Styrian Grand Prix
+NOR,McLaren,13.0,1.0,SOFT,16.0,False,1,5.0,True,,71.209,False,False,27.0,53.2,31.7,938.6,0.2,False,2021,8,Styrian Grand Prix
+NOR,McLaren,14.0,1.0,SOFT,17.0,False,1,5.0,True,,71.127,False,False,26.9,53.7,31.7,938.6,0.2,False,2021,8,Styrian Grand Prix
+NOR,McLaren,15.0,1.0,SOFT,18.0,False,1,5.0,True,,71.01,False,False,26.8,53.4,32.6,938.5,0.7,False,2021,8,Styrian Grand Prix
+NOR,McLaren,16.0,1.0,SOFT,19.0,False,1,5.0,True,,71.046,False,False,26.9,53.9,32.3,938.4,0.3,False,2021,8,Styrian Grand Prix
+NOR,McLaren,17.0,1.0,SOFT,20.0,False,1,5.0,True,,70.832,False,False,27.1,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+NOR,McLaren,18.0,1.0,SOFT,21.0,False,1,5.0,True,,70.917,False,False,27.1,54.4,32.0,938.5,0.5,False,2021,8,Styrian Grand Prix
+NOR,McLaren,19.0,1.0,SOFT,22.0,False,1,5.0,True,,70.733,False,False,27.3,54.4,31.3,938.5,0.2,False,2021,8,Styrian Grand Prix
+NOR,McLaren,20.0,1.0,SOFT,23.0,False,1,5.0,True,,70.914,False,False,27.1,54.4,32.1,938.5,0.4,False,2021,8,Styrian Grand Prix
+NOR,McLaren,21.0,1.0,SOFT,24.0,False,1,5.0,True,,70.858,False,False,27.0,54.3,31.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+NOR,McLaren,22.0,1.0,SOFT,25.0,False,1,5.0,True,,70.724,False,False,27.0,54.2,31.1,938.5,0.2,False,2021,8,Styrian Grand Prix
+NOR,McLaren,23.0,1.0,SOFT,26.0,False,1,5.0,True,,70.789,False,False,26.8,53.8,32.3,938.5,0.3,False,2021,8,Styrian Grand Prix
+NOR,McLaren,24.0,1.0,SOFT,27.0,False,1,5.0,True,,70.826,False,False,26.5,53.5,32.6,938.5,0.2,False,2021,8,Styrian Grand Prix
+NOR,McLaren,25.0,1.0,SOFT,28.0,False,1,5.0,True,,70.907,False,False,26.4,54.1,32.1,938.5,0.4,False,2021,8,Styrian Grand Prix
+NOR,McLaren,26.0,1.0,SOFT,29.0,False,1,5.0,True,,70.933,False,False,26.7,54.2,30.9,938.5,0.3,False,2021,8,Styrian Grand Prix
+NOR,McLaren,27.0,1.0,SOFT,30.0,False,1,4.0,True,,70.865,False,False,26.8,54.2,30.5,938.6,0.5,False,2021,8,Styrian Grand Prix
+NOR,McLaren,28.0,1.0,SOFT,31.0,False,1,3.0,True,,70.892,False,False,27.0,53.5,30.7,938.4,0.2,False,2021,8,Styrian Grand Prix
+NOR,McLaren,29.0,1.0,SOFT,32.0,False,1,3.0,True,,71.096,False,False,27.0,53.2,31.3,938.5,0.4,False,2021,8,Styrian Grand Prix
+NOR,McLaren,30.0,1.0,SOFT,33.0,False,1,3.0,True,,71.068,False,False,27.1,53.2,32.0,938.6,0.2,False,2021,8,Styrian Grand Prix
+NOR,McLaren,31.0,1.0,SOFT,34.0,False,1,5.0,False,,74.67,True,False,27.2,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+NOR,McLaren,32.0,2.0,HARD,1.0,True,1,6.0,False,,89.165,False,True,27.2,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+NOR,McLaren,33.0,2.0,HARD,2.0,True,1,6.0,True,,70.958,False,False,27.2,53.9,31.1,938.5,0.5,False,2021,8,Styrian Grand Prix
+NOR,McLaren,34.0,2.0,HARD,3.0,True,1,6.0,True,,70.016,False,False,27.2,52.7,31.0,938.5,0.4,False,2021,8,Styrian Grand Prix
+NOR,McLaren,35.0,2.0,HARD,4.0,True,1,6.0,True,,69.733,False,False,26.9,52.0,31.9,938.5,0.3,False,2021,8,Styrian Grand Prix
+NOR,McLaren,36.0,2.0,HARD,5.0,True,1,6.0,True,,69.75,False,False,26.9,51.1,32.3,938.5,0.3,False,2021,8,Styrian Grand Prix
+NOR,McLaren,37.0,2.0,HARD,6.0,True,1,6.0,True,,69.737,False,False,26.9,50.5,32.4,938.3,0.1,False,2021,8,Styrian Grand Prix
+NOR,McLaren,38.0,2.0,HARD,7.0,True,1,6.0,True,,69.758,False,False,26.7,49.8,32.6,938.3,0.5,False,2021,8,Styrian Grand Prix
+NOR,McLaren,39.0,2.0,HARD,8.0,True,1,6.0,True,,69.795,False,False,26.7,49.2,32.6,938.3,0.3,False,2021,8,Styrian Grand Prix
+NOR,McLaren,40.0,2.0,HARD,9.0,True,1,6.0,True,,69.742,False,False,26.3,48.7,34.6,938.4,0.1,False,2021,8,Styrian Grand Prix
+NOR,McLaren,41.0,2.0,HARD,10.0,True,1,6.0,True,,69.915,False,False,26.3,48.1,33.9,938.4,0.3,False,2021,8,Styrian Grand Prix
+NOR,McLaren,42.0,2.0,HARD,11.0,True,1,5.0,True,,70.024,False,False,26.2,48.2,33.4,938.5,0.2,False,2021,8,Styrian Grand Prix
+NOR,McLaren,43.0,2.0,HARD,12.0,True,1,5.0,True,,69.761,False,False,26.2,48.1,33.4,938.3,0.4,False,2021,8,Styrian Grand Prix
+NOR,McLaren,44.0,2.0,HARD,13.0,True,1,5.0,True,,70.028,False,False,26.2,48.1,33.4,938.3,0.3,False,2021,8,Styrian Grand Prix
+NOR,McLaren,45.0,2.0,HARD,14.0,True,1,5.0,True,,69.986,False,False,26.3,48.1,33.2,938.4,0.4,False,2021,8,Styrian Grand Prix
+NOR,McLaren,46.0,2.0,HARD,15.0,True,1,5.0,True,,69.859,False,False,26.5,48.3,32.7,938.4,0.5,False,2021,8,Styrian Grand Prix
+NOR,McLaren,47.0,2.0,HARD,16.0,True,1,5.0,True,,69.334,False,False,26.8,48.5,32.9,938.4,0.6,False,2021,8,Styrian Grand Prix
+NOR,McLaren,48.0,2.0,HARD,17.0,True,1,5.0,True,,69.493,False,False,27.0,48.5,31.6,938.4,0.6,False,2021,8,Styrian Grand Prix
+NOR,McLaren,49.0,2.0,HARD,18.0,True,1,5.0,True,,69.778,False,False,27.1,49.7,31.6,938.4,0.5,False,2021,8,Styrian Grand Prix
+NOR,McLaren,50.0,2.0,HARD,19.0,True,1,5.0,True,,69.359,False,False,27.1,50.4,32.2,938.4,0.2,False,2021,8,Styrian Grand Prix
+NOR,McLaren,51.0,2.0,HARD,20.0,True,1,5.0,True,,69.427,False,False,27.2,51.2,32.2,938.4,0.5,False,2021,8,Styrian Grand Prix
+NOR,McLaren,52.0,2.0,HARD,21.0,True,1,5.0,True,,69.561,False,False,27.3,53.1,30.6,938.4,0.3,False,2021,8,Styrian Grand Prix
+NOR,McLaren,53.0,2.0,HARD,22.0,True,1,5.0,True,,69.285,False,False,27.3,53.0,30.0,938.4,0.3,False,2021,8,Styrian Grand Prix
+NOR,McLaren,54.0,2.0,HARD,23.0,True,1,5.0,True,,71.193,False,False,27.0,53.0,30.0,938.3,0.1,False,2021,8,Styrian Grand Prix
+NOR,McLaren,55.0,2.0,HARD,24.0,True,1,5.0,True,,69.613,False,False,26.9,53.4,30.6,938.2,0.5,False,2021,8,Styrian Grand Prix
+NOR,McLaren,56.0,2.0,HARD,25.0,True,1,5.0,True,,69.207,False,False,27.1,53.9,30.6,938.2,1.2,False,2021,8,Styrian Grand Prix
+NOR,McLaren,57.0,2.0,HARD,26.0,True,1,5.0,True,,69.206,False,False,27.1,53.9,30.8,938.3,0.4,False,2021,8,Styrian Grand Prix
+NOR,McLaren,58.0,2.0,HARD,27.0,True,1,5.0,True,,69.171,False,False,26.9,53.0,30.9,938.3,0.5,False,2021,8,Styrian Grand Prix
+NOR,McLaren,59.0,2.0,HARD,28.0,True,1,5.0,True,,69.315,False,False,27.1,52.9,31.2,938.4,0.8,False,2021,8,Styrian Grand Prix
+NOR,McLaren,60.0,2.0,HARD,29.0,True,1,5.0,True,,69.224,False,False,27.2,53.1,31.4,938.4,0.7,False,2021,8,Styrian Grand Prix
+NOR,McLaren,61.0,2.0,HARD,30.0,True,1,5.0,True,,69.334,False,False,27.1,52.9,30.6,938.4,0.8,False,2021,8,Styrian Grand Prix
+NOR,McLaren,62.0,2.0,HARD,31.0,True,1,5.0,True,,69.161,False,False,27.0,52.8,30.2,938.3,0.8,False,2021,8,Styrian Grand Prix
+NOR,McLaren,63.0,2.0,HARD,32.0,True,1,5.0,True,,69.057,False,False,26.9,52.4,31.5,938.3,0.5,False,2021,8,Styrian Grand Prix
+NOR,McLaren,64.0,2.0,HARD,33.0,True,1,5.0,True,,69.132,False,False,26.8,51.7,34.9,938.4,0.5,False,2021,8,Styrian Grand Prix
+NOR,McLaren,65.0,2.0,HARD,34.0,True,1,5.0,True,,68.903,False,False,26.7,50.3,36.7,938.3,0.7,False,2021,8,Styrian Grand Prix
+NOR,McLaren,66.0,2.0,HARD,35.0,True,1,5.0,True,,69.045,False,False,26.7,49.6,38.2,938.2,0.8,False,2021,8,Styrian Grand Prix
+NOR,McLaren,67.0,2.0,HARD,36.0,True,1,5.0,True,,69.175,False,False,26.5,49.6,38.8,938.3,0.8,False,2021,8,Styrian Grand Prix
+NOR,McLaren,68.0,2.0,HARD,37.0,True,1,5.0,True,,69.511,False,False,26.5,49.7,39.2,938.4,0.8,False,2021,8,Styrian Grand Prix
+NOR,McLaren,69.0,2.0,HARD,38.0,True,1,5.0,True,,69.318,False,False,26.4,50.6,39.5,938.3,0.8,False,2021,8,Styrian Grand Prix
+NOR,McLaren,70.0,2.0,HARD,39.0,True,1,5.0,True,,69.082,False,False,26.3,51.1,40.8,938.2,0.8,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,1.0,1.0,MEDIUM,1.0,True,12,11.0,False,,79.536,False,False,26.5,51.5,35.0,938.5,0.0,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,2.0,1.0,MEDIUM,2.0,True,1,11.0,True,,73.64,False,False,26.5,51.5,35.5,938.5,0.2,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,3.0,1.0,MEDIUM,3.0,True,1,11.0,True,,72.358,False,False,26.6,52.3,34.4,938.6,0.4,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,4.0,1.0,MEDIUM,4.0,True,1,10.0,True,,71.914,False,False,26.6,51.8,34.4,938.6,0.2,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,5.0,1.0,MEDIUM,5.0,True,1,11.0,True,,71.698,False,False,26.6,51.8,32.3,938.6,0.4,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,6.0,1.0,MEDIUM,6.0,True,1,11.0,True,,71.498,False,False,26.6,52.2,32.3,938.6,0.2,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,7.0,1.0,MEDIUM,7.0,True,1,10.0,True,,72.116,False,False,26.5,52.5,33.3,938.5,0.1,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,8.0,1.0,MEDIUM,8.0,True,1,10.0,True,,71.252,False,False,26.6,52.3,32.7,938.5,0.3,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,9.0,1.0,MEDIUM,9.0,True,1,10.0,True,,71.558,False,False,26.7,52.3,33.6,938.6,0.3,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,10.0,1.0,MEDIUM,10.0,True,1,10.0,True,,71.416,False,False,26.7,53.1,32.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,11.0,1.0,MEDIUM,11.0,True,1,10.0,True,,71.406,False,False,26.9,53.3,31.9,938.5,0.0,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,12.0,1.0,MEDIUM,12.0,True,1,10.0,True,,71.571,False,False,26.9,53.2,31.5,938.6,0.3,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,13.0,1.0,MEDIUM,13.0,True,1,10.0,True,,71.756,False,False,27.1,53.7,30.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,14.0,1.0,MEDIUM,14.0,True,1,10.0,True,,71.448,False,False,26.9,53.7,31.7,938.6,0.2,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,15.0,1.0,MEDIUM,15.0,True,1,10.0,True,,71.868,False,False,26.8,53.4,32.6,938.5,0.7,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,16.0,1.0,MEDIUM,16.0,True,1,10.0,True,,71.523,False,False,26.9,53.9,32.3,938.4,0.3,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,17.0,1.0,MEDIUM,17.0,True,1,10.0,True,,71.869,False,False,27.1,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,18.0,1.0,MEDIUM,18.0,True,1,10.0,True,,71.551,False,False,27.3,54.4,31.3,938.5,0.2,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,19.0,1.0,MEDIUM,19.0,True,1,10.0,True,,71.828,False,False,27.2,54.2,31.5,938.5,0.2,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,20.0,1.0,MEDIUM,20.0,True,1,10.0,True,,71.518,False,False,27.1,54.4,32.1,938.5,0.4,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,21.0,1.0,MEDIUM,21.0,True,1,10.0,True,,71.277,False,False,27.0,54.3,31.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,22.0,1.0,MEDIUM,22.0,True,1,10.0,True,,71.138,False,False,27.0,54.2,31.1,938.5,0.2,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,23.0,1.0,MEDIUM,23.0,True,1,10.0,True,,71.21,False,False,26.8,53.8,32.3,938.5,0.3,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,24.0,1.0,MEDIUM,24.0,True,1,10.0,True,,71.182,False,False,26.6,54.1,32.2,938.5,0.5,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,25.0,1.0,MEDIUM,25.0,True,1,9.0,True,,71.581,False,False,26.4,54.1,32.1,938.5,0.4,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,26.0,1.0,MEDIUM,26.0,True,1,8.0,True,,71.78,False,False,26.7,54.2,30.9,938.5,0.3,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,27.0,1.0,MEDIUM,27.0,True,1,7.0,True,,70.371,False,False,26.8,54.2,30.5,938.6,0.5,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,28.0,1.0,MEDIUM,28.0,True,1,6.0,True,,70.609,False,False,27.0,53.5,30.7,938.4,0.2,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,29.0,1.0,MEDIUM,29.0,True,1,6.0,True,,70.08,False,False,27.1,53.2,32.0,938.6,0.2,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,30.0,1.0,MEDIUM,30.0,True,1,6.0,True,,69.977,False,False,27.1,53.7,32.0,938.5,0.2,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,31.0,1.0,MEDIUM,31.0,True,1,6.0,True,,69.948,False,False,27.2,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,32.0,1.0,MEDIUM,32.0,True,1,5.0,True,,69.716,False,False,27.2,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,33.0,1.0,MEDIUM,33.0,True,1,5.0,True,,69.911,False,False,27.2,53.9,31.1,938.5,0.5,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,34.0,1.0,MEDIUM,34.0,True,1,5.0,True,,69.83,False,False,27.2,53.1,31.0,938.5,0.5,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,35.0,1.0,MEDIUM,35.0,True,1,5.0,True,,70.02,False,False,26.9,52.0,31.9,938.5,0.3,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,36.0,1.0,MEDIUM,36.0,True,1,5.0,True,,69.996,False,False,26.9,51.1,32.3,938.5,0.3,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,37.0,1.0,MEDIUM,37.0,True,1,5.0,True,,70.107,False,False,26.9,50.5,32.4,938.3,0.1,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,38.0,1.0,MEDIUM,38.0,True,1,5.0,True,,70.073,False,False,26.7,49.8,32.6,938.3,0.5,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,39.0,1.0,MEDIUM,39.0,True,1,5.0,True,,70.109,False,False,26.7,49.2,32.6,938.3,0.3,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,40.0,1.0,MEDIUM,40.0,True,1,5.0,True,,70.256,False,False,26.6,48.7,33.3,938.5,0.2,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,41.0,1.0,MEDIUM,41.0,True,1,5.0,False,,74.124,True,False,26.3,48.1,33.9,938.4,0.3,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,42.0,2.0,HARD,1.0,True,1,7.0,False,,86.68,False,True,26.2,48.2,33.4,938.5,0.2,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,43.0,2.0,HARD,2.0,True,1,7.0,True,,69.583,False,False,26.2,48.1,33.4,938.3,0.4,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,44.0,2.0,HARD,3.0,True,1,6.0,True,,69.084,False,False,26.2,48.1,33.4,938.3,0.3,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,45.0,2.0,HARD,4.0,True,1,6.0,True,,71.303,False,False,26.4,48.2,33.0,938.4,0.5,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,46.0,2.0,HARD,5.0,True,1,6.0,True,,69.384,False,False,26.5,48.3,32.7,938.4,0.5,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,47.0,2.0,HARD,6.0,True,1,6.0,True,,69.365,False,False,26.8,48.5,32.9,938.4,0.6,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,48.0,2.0,HARD,7.0,True,1,6.0,True,,69.154,False,False,27.0,48.5,31.6,938.4,0.6,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,49.0,2.0,HARD,8.0,True,1,6.0,True,,69.091,False,False,27.1,49.7,31.6,938.4,0.5,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,50.0,2.0,HARD,9.0,True,1,6.0,True,,69.262,False,False,27.1,50.4,32.2,938.4,0.2,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,51.0,2.0,HARD,10.0,True,1,6.0,True,,69.311,False,False,27.2,51.5,32.3,938.4,0.4,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,52.0,2.0,HARD,11.0,True,1,6.0,True,,69.156,False,False,27.3,53.1,30.6,938.4,0.3,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,53.0,2.0,HARD,12.0,True,1,6.0,True,,68.636,False,False,27.3,53.0,30.0,938.4,0.3,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,54.0,2.0,HARD,13.0,True,1,6.0,True,,68.943,False,False,27.0,53.0,30.0,938.3,0.1,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,55.0,2.0,HARD,14.0,True,1,6.0,True,,69.113,False,False,26.9,53.4,30.6,938.2,0.5,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,56.0,2.0,HARD,15.0,True,1,6.0,True,,68.849,False,False,27.1,53.9,30.6,938.2,1.2,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,57.0,2.0,HARD,16.0,True,1,6.0,True,,68.945,False,False,27.1,53.9,30.8,938.3,0.4,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,58.0,2.0,HARD,17.0,True,1,6.0,True,,69.028,False,False,27.0,52.9,30.8,938.3,0.7,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,59.0,2.0,HARD,18.0,True,1,6.0,True,,69.427,False,False,27.1,52.9,31.2,938.4,0.8,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,60.0,2.0,HARD,19.0,True,1,6.0,True,,69.256,False,False,27.2,53.1,31.4,938.4,0.7,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,61.0,2.0,HARD,20.0,True,1,6.0,True,,69.255,False,False,27.1,52.9,30.6,938.4,0.8,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,62.0,2.0,HARD,21.0,True,1,6.0,True,,69.476,False,False,27.0,52.8,30.2,938.3,0.8,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,63.0,2.0,HARD,22.0,True,1,6.0,True,,69.181,False,False,26.9,52.4,31.5,938.3,0.5,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,64.0,2.0,HARD,23.0,True,1,6.0,True,,68.609,False,False,26.7,50.6,36.4,938.3,0.8,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,65.0,2.0,HARD,24.0,True,1,6.0,True,,69.184,False,False,26.7,50.3,36.7,938.3,0.7,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,66.0,2.0,HARD,25.0,True,1,6.0,True,,69.01,False,False,26.7,49.6,38.2,938.2,0.8,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,67.0,2.0,HARD,26.0,True,1,6.0,True,,69.102,False,False,26.5,49.6,38.8,938.3,0.8,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,68.0,2.0,HARD,27.0,True,1,6.0,True,,68.928,False,False,26.5,49.7,39.2,938.4,0.8,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,69.0,2.0,HARD,28.0,True,1,6.0,True,,68.956,False,False,26.4,50.6,39.5,938.3,0.8,False,2021,8,Styrian Grand Prix
+SAI,Ferrari,70.0,2.0,HARD,29.0,True,1,6.0,True,,69.353,False,False,26.3,51.1,40.8,938.2,0.8,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,1.0,1.0,SOFT,4.0,False,12,14.0,False,,80.376,True,False,26.5,51.5,35.0,938.5,0.0,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,2.0,2.0,HARD,1.0,True,1,18.0,False,,94.842,False,True,26.5,51.5,35.5,938.5,0.2,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,3.0,2.0,HARD,2.0,True,1,18.0,True,,70.361,False,False,26.6,52.3,34.4,938.6,0.4,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,4.0,2.0,HARD,3.0,True,1,17.0,True,,70.686,False,False,26.6,51.8,34.4,938.6,0.2,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,5.0,2.0,HARD,4.0,True,1,18.0,True,,70.429,False,False,26.6,51.8,32.3,938.6,0.4,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,6.0,2.0,HARD,5.0,True,1,18.0,True,,70.576,False,False,26.5,52.5,33.3,938.5,0.1,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,7.0,2.0,HARD,6.0,True,1,18.0,True,,70.567,False,False,26.5,52.2,33.5,938.5,0.3,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,8.0,2.0,HARD,7.0,True,1,18.0,True,,70.496,False,False,26.6,52.3,32.7,938.5,0.3,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,9.0,2.0,HARD,8.0,True,1,18.0,True,,70.584,False,False,26.7,52.3,33.6,938.6,0.3,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,10.0,2.0,HARD,9.0,True,1,18.0,True,,70.676,False,False,26.7,53.1,32.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,11.0,2.0,HARD,10.0,True,1,18.0,True,,70.626,False,False,26.9,53.3,31.9,938.5,0.0,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,12.0,2.0,HARD,11.0,True,1,18.0,True,,71.821,False,False,27.0,53.2,31.7,938.6,0.2,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,13.0,2.0,HARD,12.0,True,1,17.0,True,,71.135,False,False,27.1,53.7,30.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,14.0,2.0,HARD,13.0,True,1,16.0,True,,70.825,False,False,26.9,53.7,31.7,938.6,0.2,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,15.0,2.0,HARD,14.0,True,1,16.0,True,,70.789,False,False,26.8,53.4,32.6,938.5,0.7,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,16.0,2.0,HARD,15.0,True,1,16.0,True,,70.759,False,False,26.9,53.9,32.3,938.4,0.3,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,17.0,2.0,HARD,16.0,True,1,16.0,True,,70.952,False,False,27.1,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,18.0,2.0,HARD,17.0,True,1,16.0,True,,71.163,False,False,27.3,54.4,31.3,938.5,0.2,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,19.0,2.0,HARD,18.0,True,1,16.0,True,,70.9,False,False,27.2,54.2,31.5,938.5,0.2,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,20.0,2.0,HARD,19.0,True,1,16.0,True,,70.849,False,False,27.1,54.4,32.1,938.5,0.4,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,21.0,2.0,HARD,20.0,True,1,16.0,True,,71.216,False,False,27.0,54.3,31.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,22.0,2.0,HARD,21.0,True,1,15.0,True,,70.777,False,False,27.0,54.2,31.1,938.5,0.2,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,23.0,2.0,HARD,22.0,True,1,15.0,True,,70.88,False,False,26.5,53.5,32.6,938.5,0.2,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,24.0,2.0,HARD,23.0,True,1,14.0,True,,70.899,False,False,26.6,54.1,32.2,938.5,0.5,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,25.0,2.0,HARD,24.0,True,1,14.0,True,,71.015,False,False,26.4,54.1,32.1,938.5,0.4,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,26.0,2.0,HARD,25.0,True,1,13.0,True,,70.903,False,False,26.7,54.2,30.9,938.5,0.3,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,27.0,2.0,HARD,26.0,True,1,11.0,True,,70.916,False,False,26.8,54.2,30.5,938.6,0.5,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,28.0,2.0,HARD,27.0,True,1,10.0,True,,71.108,False,False,27.0,53.5,30.7,938.4,0.2,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,29.0,2.0,HARD,28.0,True,1,9.0,True,,70.968,False,False,27.1,53.2,32.0,938.6,0.2,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,30.0,2.0,HARD,29.0,True,1,9.0,True,,70.979,False,False,27.1,53.7,32.0,938.5,0.2,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,31.0,2.0,HARD,30.0,True,1,9.0,True,,70.946,False,False,27.2,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,32.0,2.0,HARD,31.0,True,1,9.0,True,,71.846,False,False,27.2,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,33.0,2.0,HARD,32.0,True,1,9.0,True,,71.664,False,False,27.2,53.9,31.1,938.5,0.5,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,34.0,2.0,HARD,33.0,True,1,9.0,True,,70.894,False,False,27.2,52.7,31.0,938.5,0.4,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,35.0,2.0,HARD,34.0,True,1,9.0,True,,70.985,False,False,26.9,52.0,31.9,938.5,0.3,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,36.0,2.0,HARD,35.0,True,1,8.0,True,,71.169,False,False,26.9,51.1,32.3,938.5,0.3,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,37.0,2.0,HARD,36.0,True,1,8.0,False,,73.991,True,False,26.9,50.5,32.4,938.3,0.1,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,38.0,3.0,MEDIUM,1.0,True,1,14.0,False,,86.5,False,True,26.7,49.8,32.6,938.3,0.5,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,39.0,3.0,MEDIUM,2.0,True,1,14.0,True,,69.344,False,False,26.6,48.7,33.3,938.5,0.2,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,40.0,3.0,MEDIUM,3.0,True,1,14.0,True,,69.263,False,False,26.3,48.7,34.6,938.4,0.1,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,41.0,3.0,MEDIUM,4.0,True,1,13.0,True,,68.833,False,False,26.3,48.1,33.9,938.4,0.3,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,42.0,3.0,MEDIUM,5.0,True,1,12.0,True,,69.368,False,False,26.2,48.2,33.4,938.5,0.2,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,43.0,3.0,MEDIUM,6.0,True,1,12.0,True,,69.196,False,False,26.2,48.1,33.4,938.3,0.4,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,44.0,3.0,MEDIUM,7.0,True,1,12.0,True,,69.561,False,False,26.3,48.1,33.2,938.4,0.4,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,45.0,3.0,MEDIUM,8.0,True,1,11.0,True,,69.047,False,False,26.4,48.2,33.0,938.4,0.5,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,46.0,3.0,MEDIUM,9.0,True,1,11.0,True,,69.299,False,False,26.5,48.3,32.7,938.4,0.5,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,47.0,3.0,MEDIUM,10.0,True,1,11.0,True,,69.457,False,False,26.8,48.5,32.9,938.4,0.6,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,48.0,3.0,MEDIUM,11.0,True,1,11.0,True,,69.518,False,False,27.0,48.5,31.6,938.4,0.6,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,49.0,3.0,MEDIUM,12.0,True,1,10.0,True,,69.411,False,False,27.1,49.7,31.6,938.4,0.5,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,50.0,3.0,MEDIUM,13.0,True,1,10.0,True,,69.844,False,False,27.2,51.2,32.2,938.4,0.5,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,51.0,3.0,MEDIUM,14.0,True,1,10.0,True,,69.968,False,False,27.2,51.5,32.3,938.4,0.4,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,52.0,3.0,MEDIUM,15.0,True,1,10.0,True,,70.244,False,False,27.3,53.1,30.6,938.4,0.3,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,53.0,3.0,MEDIUM,16.0,True,1,10.0,True,,70.368,False,False,27.3,53.0,30.0,938.4,0.3,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,54.0,3.0,MEDIUM,17.0,True,1,9.0,True,,69.486,False,False,27.0,53.0,30.0,938.3,0.1,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,55.0,3.0,MEDIUM,18.0,True,1,8.0,True,,68.874,False,False,26.9,53.4,30.6,938.2,0.5,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,56.0,3.0,MEDIUM,19.0,True,1,8.0,True,,69.42,False,False,27.1,53.9,30.8,938.3,0.4,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,57.0,3.0,MEDIUM,20.0,True,1,8.0,True,,69.13,False,False,26.9,53.0,30.9,938.3,0.5,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,58.0,3.0,MEDIUM,21.0,True,1,8.0,True,,69.816,False,False,27.0,52.9,30.8,938.3,0.7,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,59.0,3.0,MEDIUM,22.0,True,1,7.0,True,,69.089,False,False,27.1,52.9,31.2,938.4,0.8,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,60.0,3.0,MEDIUM,23.0,True,1,7.0,True,,68.954,False,False,27.2,53.1,31.4,938.4,0.7,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,61.0,3.0,MEDIUM,24.0,True,1,7.0,True,,69.01,False,False,27.1,52.9,30.6,938.4,0.8,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,62.0,3.0,MEDIUM,25.0,True,1,7.0,True,,68.925,False,False,27.0,52.8,30.2,938.3,0.8,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,63.0,3.0,MEDIUM,26.0,True,1,7.0,True,,68.871,False,False,26.8,51.7,34.9,938.4,0.5,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,64.0,3.0,MEDIUM,27.0,True,1,7.0,True,,68.738,False,False,26.7,50.6,36.4,938.3,0.8,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,65.0,3.0,MEDIUM,28.0,True,1,7.0,True,,68.88,False,False,26.7,50.3,36.7,938.3,0.7,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,66.0,3.0,MEDIUM,29.0,True,1,7.0,True,,68.847,False,False,26.7,49.6,38.2,938.2,0.8,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,67.0,3.0,MEDIUM,30.0,True,1,7.0,True,,68.969,False,False,26.5,49.6,38.8,938.3,0.8,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,68.0,3.0,MEDIUM,31.0,True,1,7.0,True,,68.792,False,False,26.5,49.7,39.2,938.4,0.8,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,69.0,3.0,MEDIUM,32.0,True,1,7.0,True,,69.356,False,False,26.4,50.6,39.5,938.3,0.8,False,2021,8,Styrian Grand Prix
+LEC,Ferrari,70.0,3.0,MEDIUM,33.0,True,1,7.0,True,,68.811,False,False,26.2,51.2,42.3,938.3,0.7,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,1.0,1.0,SOFT,4.0,False,12,6.0,False,,77.559,False,False,26.5,51.5,35.0,938.5,0.0,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,2.0,1.0,SOFT,5.0,False,1,6.0,True,,71.745,False,False,26.5,51.5,35.5,938.5,0.2,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,3.0,1.0,SOFT,6.0,False,1,6.0,True,,71.486,False,False,26.6,52.3,34.4,938.6,0.4,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,4.0,1.0,SOFT,7.0,False,1,19.0,True,,142.514,False,False,26.6,51.8,34.4,938.6,0.2,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,5.0,1.0,SOFT,8.0,False,1,6.0,False,,,False,False,26.6,51.8,32.3,938.6,0.4,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,6.0,1.0,SOFT,9.0,False,1,6.0,False,,71.251,False,False,26.6,52.2,32.3,938.6,0.2,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,7.0,1.0,SOFT,10.0,False,1,6.0,True,,71.65,False,False,26.5,52.5,33.3,938.5,0.1,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,8.0,1.0,SOFT,11.0,False,1,6.0,False,,71.553,False,False,26.5,52.2,33.5,938.5,0.3,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,9.0,1.0,SOFT,12.0,False,1,6.0,True,,71.46,False,False,26.7,52.3,33.6,938.6,0.3,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,10.0,1.0,SOFT,13.0,False,1,6.0,True,,71.384,False,False,26.7,53.1,32.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,11.0,1.0,SOFT,14.0,False,1,6.0,True,,71.903,False,False,26.9,53.3,31.9,938.5,0.0,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,12.0,1.0,SOFT,15.0,False,1,6.0,True,,72.322,False,False,26.9,53.2,31.5,938.6,0.3,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,13.0,1.0,SOFT,16.0,False,1,6.0,True,,71.908,False,False,27.0,53.2,31.7,938.6,0.2,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,14.0,1.0,SOFT,17.0,False,1,6.0,True,,71.806,False,False,26.9,53.7,31.7,938.6,0.2,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,15.0,1.0,SOFT,18.0,False,1,6.0,True,,71.643,False,False,26.8,53.4,32.6,938.5,0.7,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,16.0,1.0,SOFT,19.0,False,1,6.0,True,,71.567,False,False,26.9,53.9,32.3,938.4,0.3,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,17.0,1.0,SOFT,20.0,False,1,6.0,True,,71.614,False,False,27.1,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,18.0,1.0,SOFT,21.0,False,1,6.0,True,,71.649,False,False,27.1,54.4,32.0,938.5,0.5,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,19.0,1.0,SOFT,22.0,False,1,6.0,True,,71.636,False,False,27.2,54.2,31.5,938.5,0.2,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,20.0,1.0,SOFT,23.0,False,1,6.0,True,,71.45,False,False,27.1,54.4,32.1,938.5,0.4,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,21.0,1.0,SOFT,24.0,False,1,6.0,True,,71.568,False,False,27.0,54.3,31.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,22.0,1.0,SOFT,25.0,False,1,6.0,True,,71.401,False,False,27.0,54.2,31.1,938.5,0.2,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,23.0,1.0,SOFT,26.0,False,1,6.0,True,,71.322,False,False,26.8,53.8,32.3,938.5,0.3,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,24.0,1.0,SOFT,27.0,False,1,6.0,True,,71.247,False,False,26.6,54.1,32.2,938.5,0.5,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,25.0,1.0,SOFT,28.0,False,1,6.0,True,,71.355,False,False,26.4,54.1,32.1,938.5,0.4,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,26.0,1.0,SOFT,29.0,False,1,6.0,True,,71.669,False,False,26.7,54.2,30.9,938.5,0.3,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,27.0,1.0,SOFT,30.0,False,1,6.0,True,,71.505,False,False,26.8,54.2,30.5,938.6,0.5,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,28.0,1.0,SOFT,31.0,False,1,7.0,False,,74.631,True,False,27.0,53.5,30.7,938.4,0.2,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,29.0,2.0,HARD,1.0,True,1,11.0,False,,86.477,False,True,27.1,53.2,32.0,938.6,0.2,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,30.0,2.0,HARD,2.0,True,1,11.0,True,,70.409,False,False,27.1,53.7,32.0,938.5,0.2,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,31.0,2.0,HARD,3.0,True,1,11.0,True,,70.188,False,False,27.2,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,32.0,2.0,HARD,4.0,True,1,11.0,True,,69.787,False,False,27.2,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,33.0,2.0,HARD,5.0,True,1,11.0,False,,,False,False,27.2,53.1,31.0,938.5,0.5,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,34.0,2.0,HARD,6.0,True,1,11.0,False,,70.3,False,False,27.2,52.7,31.0,938.5,0.4,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,35.0,2.0,HARD,7.0,True,1,11.0,True,,70.51,False,False,26.9,52.0,31.9,938.5,0.3,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,36.0,2.0,HARD,8.0,True,1,10.0,True,,70.262,False,False,26.9,51.1,32.3,938.5,0.3,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,37.0,2.0,HARD,9.0,True,1,9.0,True,,69.881,False,False,26.9,50.5,32.4,938.3,0.1,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,38.0,2.0,HARD,10.0,True,1,8.0,True,,70.248,False,False,26.7,49.8,32.6,938.3,0.5,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,39.0,2.0,HARD,11.0,True,1,8.0,True,,69.966,False,False,26.6,48.7,33.3,938.5,0.2,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,40.0,2.0,HARD,12.0,True,1,8.0,True,,70.056,False,False,26.3,48.7,34.6,938.4,0.1,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,41.0,2.0,HARD,13.0,True,1,7.0,True,,70.065,False,False,26.3,48.1,33.9,938.4,0.3,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,42.0,2.0,HARD,14.0,True,1,6.0,True,,71.535,False,False,26.2,48.2,33.4,938.5,0.2,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,43.0,2.0,HARD,15.0,True,1,6.0,True,,69.811,False,False,26.2,48.1,33.4,938.3,0.4,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,44.0,2.0,HARD,16.0,True,1,7.0,True,,72.188,False,False,26.2,48.1,33.4,938.3,0.3,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,45.0,2.0,HARD,17.0,True,1,7.0,True,,70.361,False,False,26.4,48.2,33.0,938.4,0.5,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,46.0,2.0,HARD,18.0,True,1,7.0,True,,70.108,False,False,26.5,48.3,32.7,938.4,0.5,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,47.0,2.0,HARD,19.0,True,1,7.0,True,,70.107,False,False,26.8,48.5,32.9,938.4,0.6,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,48.0,2.0,HARD,20.0,True,1,7.0,True,,70.085,False,False,27.0,48.5,31.6,938.4,0.6,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,49.0,2.0,HARD,21.0,True,1,7.0,True,,70.391,False,False,27.1,49.7,31.6,938.4,0.5,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,50.0,2.0,HARD,22.0,True,1,7.0,True,,69.959,False,False,27.1,50.4,32.2,938.4,0.2,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,51.0,2.0,HARD,23.0,True,1,7.0,True,,70.126,False,False,27.2,51.5,32.3,938.4,0.4,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,52.0,2.0,HARD,24.0,True,1,7.0,True,,70.235,False,False,27.3,53.1,30.6,938.4,0.3,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,53.0,2.0,HARD,25.0,True,1,7.0,True,,70.05,False,False,27.3,53.0,30.0,938.4,0.3,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,54.0,2.0,HARD,26.0,True,1,7.0,True,,70.265,False,False,27.0,53.0,30.0,938.3,0.1,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,55.0,2.0,HARD,27.0,True,1,7.0,True,,69.911,False,False,26.9,53.4,30.6,938.2,0.5,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,56.0,2.0,HARD,28.0,True,1,7.0,True,,69.903,False,False,27.1,53.9,30.6,938.2,1.2,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,57.0,2.0,HARD,29.0,True,1,7.0,True,,69.877,False,False,26.9,53.0,30.9,938.3,0.5,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,58.0,2.0,HARD,30.0,True,1,7.0,True,,69.986,False,False,27.0,52.9,30.8,938.3,0.7,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,59.0,2.0,HARD,31.0,True,1,8.0,True,,71.09,False,False,27.1,52.9,31.2,938.4,0.8,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,60.0,2.0,HARD,32.0,True,1,8.0,True,,70.365,False,False,27.2,53.1,31.4,938.4,0.7,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,61.0,2.0,HARD,33.0,True,1,8.0,True,,69.907,False,False,27.1,52.9,30.6,938.4,0.8,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,62.0,2.0,HARD,34.0,True,1,8.0,True,,69.853,False,False,26.9,52.4,31.5,938.3,0.5,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,63.0,2.0,HARD,35.0,True,1,8.0,True,,69.942,False,False,26.8,51.7,34.9,938.4,0.5,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,64.0,2.0,HARD,36.0,True,1,8.0,True,,69.922,False,False,26.7,50.6,36.4,938.3,0.8,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,65.0,2.0,HARD,37.0,True,1,8.0,True,,69.952,False,False,26.7,50.3,36.7,938.3,0.7,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,66.0,2.0,HARD,38.0,True,1,8.0,True,,70.124,False,False,26.7,49.6,38.2,938.2,0.8,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,67.0,2.0,HARD,39.0,True,1,8.0,True,,70.08,False,False,26.5,49.6,38.8,938.3,0.8,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,68.0,2.0,HARD,40.0,True,1,8.0,True,,70.05,False,False,26.4,50.6,39.5,938.3,0.8,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,69.0,2.0,HARD,41.0,True,1,8.0,True,,71.845,False,False,26.3,51.1,40.8,938.2,0.8,False,2021,8,Styrian Grand Prix
+STR,Aston Martin,70.0,2.0,HARD,42.0,True,1,8.0,True,,69.993,False,False,26.2,51.2,42.3,938.3,0.7,False,2021,8,Styrian Grand Prix
+ALO,Alpine,1.0,1.0,SOFT,4.0,False,12,7.0,False,,78.154,False,False,26.5,51.5,35.0,938.5,0.0,False,2021,8,Styrian Grand Prix
+ALO,Alpine,2.0,1.0,SOFT,5.0,False,1,7.0,True,,72.211,False,False,26.5,51.5,35.5,938.5,0.2,False,2021,8,Styrian Grand Prix
+ALO,Alpine,3.0,1.0,SOFT,6.0,False,1,7.0,True,,72.052,False,False,26.6,52.3,34.4,938.6,0.4,False,2021,8,Styrian Grand Prix
+ALO,Alpine,4.0,1.0,SOFT,7.0,False,1,6.0,True,,71.424,False,False,26.6,51.8,34.4,938.6,0.2,False,2021,8,Styrian Grand Prix
+ALO,Alpine,5.0,1.0,SOFT,8.0,False,1,7.0,True,,71.403,False,False,26.6,51.8,32.3,938.6,0.4,False,2021,8,Styrian Grand Prix
+ALO,Alpine,6.0,1.0,SOFT,9.0,False,1,7.0,True,,71.379,False,False,26.6,52.2,32.3,938.6,0.2,False,2021,8,Styrian Grand Prix
+ALO,Alpine,7.0,1.0,SOFT,10.0,False,1,7.0,True,,71.555,False,False,26.5,52.5,33.3,938.5,0.1,False,2021,8,Styrian Grand Prix
+ALO,Alpine,8.0,1.0,SOFT,11.0,False,1,7.0,True,,71.643,False,False,26.6,52.3,32.7,938.5,0.3,False,2021,8,Styrian Grand Prix
+ALO,Alpine,9.0,1.0,SOFT,12.0,False,1,7.0,True,,71.645,False,False,26.7,52.3,33.6,938.6,0.3,False,2021,8,Styrian Grand Prix
+ALO,Alpine,10.0,1.0,SOFT,13.0,False,1,7.0,True,,71.736,False,False,26.7,53.1,32.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+ALO,Alpine,11.0,1.0,SOFT,14.0,False,1,7.0,True,,71.727,False,False,26.9,53.3,31.9,938.5,0.0,False,2021,8,Styrian Grand Prix
+ALO,Alpine,12.0,1.0,SOFT,15.0,False,1,7.0,True,,71.981,False,False,26.9,53.2,31.5,938.6,0.3,False,2021,8,Styrian Grand Prix
+ALO,Alpine,13.0,1.0,SOFT,16.0,False,1,7.0,True,,71.73,False,False,27.1,53.7,30.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+ALO,Alpine,14.0,1.0,SOFT,17.0,False,1,7.0,True,,71.865,False,False,26.9,53.7,31.7,938.6,0.2,False,2021,8,Styrian Grand Prix
+ALO,Alpine,15.0,1.0,SOFT,18.0,False,1,7.0,True,,71.808,False,False,26.8,53.4,32.6,938.5,0.7,False,2021,8,Styrian Grand Prix
+ALO,Alpine,16.0,1.0,SOFT,19.0,False,1,7.0,True,,71.62,False,False,26.9,53.9,32.3,938.4,0.3,False,2021,8,Styrian Grand Prix
+ALO,Alpine,17.0,1.0,SOFT,20.0,False,1,7.0,True,,71.55,False,False,27.1,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+ALO,Alpine,18.0,1.0,SOFT,21.0,False,1,7.0,True,,71.549,False,False,27.1,54.4,32.0,938.5,0.5,False,2021,8,Styrian Grand Prix
+ALO,Alpine,19.0,1.0,SOFT,22.0,False,1,7.0,True,,71.55,False,False,27.2,54.2,31.5,938.5,0.2,False,2021,8,Styrian Grand Prix
+ALO,Alpine,20.0,1.0,SOFT,23.0,False,1,7.0,True,,71.308,False,False,27.1,54.4,32.1,938.5,0.4,False,2021,8,Styrian Grand Prix
+ALO,Alpine,21.0,1.0,SOFT,24.0,False,1,7.0,True,,71.566,False,False,27.0,54.3,31.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+ALO,Alpine,22.0,1.0,SOFT,25.0,False,1,7.0,True,,71.387,False,False,27.0,54.2,31.1,938.5,0.2,False,2021,8,Styrian Grand Prix
+ALO,Alpine,23.0,1.0,SOFT,26.0,False,1,7.0,True,,71.274,False,False,26.8,53.8,32.3,938.5,0.3,False,2021,8,Styrian Grand Prix
+ALO,Alpine,24.0,1.0,SOFT,27.0,False,1,7.0,True,,70.998,False,False,26.6,54.1,32.2,938.5,0.5,False,2021,8,Styrian Grand Prix
+ALO,Alpine,25.0,1.0,SOFT,28.0,False,1,7.0,True,,71.441,False,False,26.4,54.1,32.1,938.5,0.4,False,2021,8,Styrian Grand Prix
+ALO,Alpine,26.0,1.0,SOFT,29.0,False,1,7.0,True,,71.373,False,False,26.7,54.2,30.9,938.5,0.3,False,2021,8,Styrian Grand Prix
+ALO,Alpine,27.0,1.0,SOFT,30.0,False,1,8.0,False,,75.012,True,False,26.8,54.2,30.5,938.6,0.5,False,2021,8,Styrian Grand Prix
+ALO,Alpine,28.0,2.0,HARD,1.0,True,1,12.0,False,,87.076,False,True,27.0,53.5,30.7,938.4,0.2,False,2021,8,Styrian Grand Prix
+ALO,Alpine,29.0,2.0,HARD,2.0,True,1,12.0,True,,70.717,False,False,27.1,53.2,32.0,938.6,0.2,False,2021,8,Styrian Grand Prix
+ALO,Alpine,30.0,2.0,HARD,3.0,True,1,12.0,True,,70.309,False,False,27.1,53.7,32.0,938.5,0.2,False,2021,8,Styrian Grand Prix
+ALO,Alpine,31.0,2.0,HARD,4.0,True,1,12.0,True,,69.788,False,False,27.2,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+ALO,Alpine,32.0,2.0,HARD,5.0,True,1,12.0,True,,69.911,False,False,27.2,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+ALO,Alpine,33.0,2.0,HARD,6.0,True,1,12.0,True,,70.449,False,False,27.2,53.1,31.0,938.5,0.5,False,2021,8,Styrian Grand Prix
+ALO,Alpine,34.0,2.0,HARD,7.0,True,1,12.0,True,,70.39,False,False,27.2,52.7,31.0,938.5,0.4,False,2021,8,Styrian Grand Prix
+ALO,Alpine,35.0,2.0,HARD,8.0,True,1,12.0,True,,70.461,False,False,26.9,52.0,31.9,938.5,0.3,False,2021,8,Styrian Grand Prix
+ALO,Alpine,36.0,2.0,HARD,9.0,True,1,12.0,True,,70.315,False,False,26.9,51.1,32.3,938.5,0.3,False,2021,8,Styrian Grand Prix
+ALO,Alpine,37.0,2.0,HARD,10.0,True,1,10.0,True,,70.042,False,False,26.9,50.5,32.4,938.3,0.1,False,2021,8,Styrian Grand Prix
+ALO,Alpine,38.0,2.0,HARD,11.0,True,1,9.0,True,,70.168,False,False,26.7,49.8,32.6,938.3,0.5,False,2021,8,Styrian Grand Prix
+ALO,Alpine,39.0,2.0,HARD,12.0,True,1,9.0,True,,70.088,False,False,26.6,48.7,33.3,938.5,0.2,False,2021,8,Styrian Grand Prix
+ALO,Alpine,40.0,2.0,HARD,13.0,True,1,9.0,True,,70.084,False,False,26.3,48.7,34.6,938.4,0.1,False,2021,8,Styrian Grand Prix
+ALO,Alpine,41.0,2.0,HARD,14.0,True,1,9.0,True,,71.059,False,False,26.3,48.1,33.9,938.4,0.3,False,2021,8,Styrian Grand Prix
+ALO,Alpine,42.0,2.0,HARD,15.0,True,1,8.0,True,,70.675,False,False,26.2,48.2,33.4,938.5,0.2,False,2021,8,Styrian Grand Prix
+ALO,Alpine,43.0,2.0,HARD,16.0,True,1,8.0,True,,71.511,False,False,26.2,48.1,33.4,938.3,0.4,False,2021,8,Styrian Grand Prix
+ALO,Alpine,44.0,2.0,HARD,17.0,True,1,8.0,True,,70.346,False,False,26.2,48.1,33.4,938.3,0.3,False,2021,8,Styrian Grand Prix
+ALO,Alpine,45.0,2.0,HARD,18.0,True,1,8.0,True,,70.237,False,False,26.4,48.2,33.0,938.4,0.5,False,2021,8,Styrian Grand Prix
+ALO,Alpine,46.0,2.0,HARD,19.0,True,1,8.0,True,,70.175,False,False,26.5,48.3,32.7,938.4,0.5,False,2021,8,Styrian Grand Prix
+ALO,Alpine,47.0,2.0,HARD,20.0,True,1,8.0,True,,70.278,False,False,26.8,48.5,32.9,938.4,0.6,False,2021,8,Styrian Grand Prix
+ALO,Alpine,48.0,2.0,HARD,21.0,True,1,8.0,True,,69.921,False,False,27.0,48.5,31.6,938.4,0.6,False,2021,8,Styrian Grand Prix
+ALO,Alpine,49.0,2.0,HARD,22.0,True,1,8.0,True,,70.031,False,False,27.1,49.7,31.6,938.4,0.5,False,2021,8,Styrian Grand Prix
+ALO,Alpine,50.0,2.0,HARD,23.0,True,1,8.0,True,,70.047,False,False,27.2,51.2,32.2,938.4,0.5,False,2021,8,Styrian Grand Prix
+ALO,Alpine,51.0,2.0,HARD,24.0,True,1,8.0,True,,70.097,False,False,27.2,51.5,32.3,938.4,0.4,False,2021,8,Styrian Grand Prix
+ALO,Alpine,52.0,2.0,HARD,25.0,True,1,8.0,True,,70.023,False,False,27.3,53.1,30.6,938.4,0.3,False,2021,8,Styrian Grand Prix
+ALO,Alpine,53.0,2.0,HARD,26.0,True,1,8.0,True,,70.531,False,False,27.3,53.0,30.0,938.4,0.3,False,2021,8,Styrian Grand Prix
+ALO,Alpine,54.0,2.0,HARD,27.0,True,1,8.0,True,,71.037,False,False,27.0,53.0,30.0,938.3,0.1,False,2021,8,Styrian Grand Prix
+ALO,Alpine,55.0,2.0,HARD,28.0,True,1,9.0,True,,70.604,False,False,26.9,53.4,30.6,938.2,0.5,False,2021,8,Styrian Grand Prix
+ALO,Alpine,56.0,2.0,HARD,29.0,True,1,9.0,True,,70.052,False,False,27.1,53.9,30.8,938.3,0.4,False,2021,8,Styrian Grand Prix
+ALO,Alpine,57.0,2.0,HARD,30.0,True,1,9.0,True,,69.762,False,False,26.9,53.0,30.9,938.3,0.5,False,2021,8,Styrian Grand Prix
+ALO,Alpine,58.0,2.0,HARD,31.0,True,1,9.0,True,,70.304,False,False,27.0,52.9,30.8,938.3,0.7,False,2021,8,Styrian Grand Prix
+ALO,Alpine,59.0,2.0,HARD,32.0,True,1,9.0,True,,69.837,False,False,27.1,52.9,31.2,938.4,0.8,False,2021,8,Styrian Grand Prix
+ALO,Alpine,60.0,2.0,HARD,33.0,True,1,9.0,True,,70.026,False,False,27.2,53.1,31.4,938.4,0.7,False,2021,8,Styrian Grand Prix
+ALO,Alpine,61.0,2.0,HARD,34.0,True,1,9.0,True,,69.749,False,False,27.1,52.9,30.6,938.4,0.8,False,2021,8,Styrian Grand Prix
+ALO,Alpine,62.0,2.0,HARD,35.0,True,1,9.0,True,,69.894,False,False,26.9,52.4,31.5,938.3,0.5,False,2021,8,Styrian Grand Prix
+ALO,Alpine,63.0,2.0,HARD,36.0,True,1,9.0,True,,69.801,False,False,26.8,51.7,34.9,938.4,0.5,False,2021,8,Styrian Grand Prix
+ALO,Alpine,64.0,2.0,HARD,37.0,True,1,9.0,True,,70.115,False,False,26.7,50.6,36.4,938.3,0.8,False,2021,8,Styrian Grand Prix
+ALO,Alpine,65.0,2.0,HARD,38.0,True,1,9.0,True,,69.903,False,False,26.7,50.3,36.7,938.3,0.7,False,2021,8,Styrian Grand Prix
+ALO,Alpine,66.0,2.0,HARD,39.0,True,1,9.0,True,,70.073,False,False,26.7,49.6,38.2,938.2,0.8,False,2021,8,Styrian Grand Prix
+ALO,Alpine,67.0,2.0,HARD,40.0,True,1,9.0,True,,70.003,False,False,26.5,49.6,38.8,938.3,0.8,False,2021,8,Styrian Grand Prix
+ALO,Alpine,68.0,2.0,HARD,41.0,True,1,9.0,True,,69.957,False,False,26.4,50.6,39.5,938.3,0.8,False,2021,8,Styrian Grand Prix
+ALO,Alpine,69.0,2.0,HARD,42.0,True,1,9.0,True,,70.678,False,False,26.3,51.1,40.8,938.2,0.8,False,2021,8,Styrian Grand Prix
+ALO,Alpine,70.0,2.0,HARD,43.0,True,1,9.0,True,,70.634,False,False,26.2,51.2,42.3,938.3,0.7,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,1.0,1.0,SOFT,4.0,False,12,10.0,False,,79.228,False,False,26.5,51.5,35.0,938.5,0.0,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,2.0,1.0,SOFT,5.0,False,1,10.0,True,,73.388,False,False,26.5,51.5,35.5,938.5,0.2,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,3.0,1.0,SOFT,6.0,False,1,10.0,True,,72.095,False,False,26.6,52.3,34.4,938.6,0.4,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,4.0,1.0,SOFT,7.0,False,1,9.0,True,,71.987,False,False,26.6,51.8,34.4,938.6,0.2,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,5.0,1.0,SOFT,8.0,False,1,10.0,True,,71.674,False,False,26.6,51.8,32.3,938.6,0.4,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,6.0,1.0,SOFT,9.0,False,1,10.0,True,,71.431,False,False,26.6,52.2,32.3,938.6,0.2,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,7.0,1.0,SOFT,10.0,False,1,9.0,True,,71.304,False,False,26.5,52.5,33.3,938.5,0.1,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,8.0,1.0,SOFT,11.0,False,1,9.0,True,,71.602,False,False,26.6,52.3,32.7,938.5,0.3,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,9.0,1.0,SOFT,12.0,False,1,9.0,True,,71.617,False,False,26.7,52.3,33.6,938.6,0.3,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,10.0,1.0,SOFT,13.0,False,1,9.0,True,,71.426,False,False,26.7,53.1,32.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,11.0,1.0,SOFT,14.0,False,1,9.0,True,,71.486,False,False,26.9,53.3,31.9,938.5,0.0,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,12.0,1.0,SOFT,15.0,False,1,9.0,True,,71.822,False,False,26.9,53.2,31.5,938.6,0.3,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,13.0,1.0,SOFT,16.0,False,1,9.0,True,,71.63,False,False,27.1,53.7,30.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,14.0,1.0,SOFT,17.0,False,1,9.0,True,,71.614,False,False,26.9,53.7,31.7,938.6,0.2,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,15.0,1.0,SOFT,18.0,False,1,9.0,True,,71.719,False,False,26.8,53.4,32.6,938.5,0.7,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,16.0,1.0,SOFT,19.0,False,1,9.0,True,,71.635,False,False,26.9,53.9,32.3,938.4,0.3,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,17.0,1.0,SOFT,20.0,False,1,9.0,True,,71.818,False,False,27.1,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,18.0,1.0,SOFT,21.0,False,1,9.0,True,,71.723,False,False,27.3,54.4,31.3,938.5,0.2,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,19.0,1.0,SOFT,22.0,False,1,9.0,True,,71.753,False,False,27.2,54.2,31.5,938.5,0.2,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,20.0,1.0,SOFT,23.0,False,1,9.0,True,,71.495,False,False,27.1,54.4,32.1,938.5,0.4,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,21.0,1.0,SOFT,24.0,False,1,9.0,True,,71.247,False,False,27.0,54.3,31.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,22.0,1.0,SOFT,25.0,False,1,9.0,True,,71.22,False,False,27.0,54.2,31.1,938.5,0.2,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,23.0,1.0,SOFT,26.0,False,1,9.0,True,,71.06,False,False,26.8,53.8,32.3,938.5,0.3,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,24.0,1.0,SOFT,27.0,False,1,9.0,True,,71.442,False,False,26.6,54.1,32.2,938.5,0.5,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,25.0,1.0,SOFT,28.0,False,1,8.0,True,,71.554,False,False,26.4,54.1,32.1,938.5,0.4,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,26.0,1.0,SOFT,29.0,False,1,11.0,False,,74.591,True,False,26.7,54.2,30.9,938.5,0.3,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,27.0,2.0,HARD,1.0,True,1,14.0,False,,86.992,False,True,26.8,54.2,30.5,938.6,0.5,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,28.0,2.0,HARD,2.0,True,1,13.0,True,,70.925,False,False,27.0,53.2,31.3,938.5,0.4,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,29.0,2.0,HARD,3.0,True,1,13.0,True,,70.719,False,False,27.1,53.2,32.0,938.6,0.2,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,30.0,2.0,HARD,4.0,True,1,13.0,True,,70.478,False,False,27.1,53.7,32.0,938.5,0.2,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,31.0,2.0,HARD,5.0,True,1,13.0,True,,70.192,False,False,27.2,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,32.0,2.0,HARD,6.0,True,1,13.0,True,,70.102,False,False,27.2,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,33.0,2.0,HARD,7.0,True,1,13.0,True,,70.306,False,False,27.2,53.1,31.0,938.5,0.5,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,34.0,2.0,HARD,8.0,True,1,13.0,True,,70.021,False,False,27.2,52.7,31.0,938.5,0.4,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,35.0,2.0,HARD,9.0,True,1,13.0,True,,69.948,False,False,26.9,52.0,31.9,938.5,0.3,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,36.0,2.0,HARD,10.0,True,1,13.0,True,,70.171,False,False,26.9,51.1,32.3,938.5,0.3,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,37.0,2.0,HARD,11.0,True,1,11.0,True,,70.258,False,False,26.9,50.5,32.4,938.3,0.1,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,38.0,2.0,HARD,12.0,True,1,10.0,True,,70.007,False,False,26.7,49.8,32.6,938.3,0.5,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,39.0,2.0,HARD,13.0,True,1,10.0,True,,70.015,False,False,26.6,48.7,33.3,938.5,0.2,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,40.0,2.0,HARD,14.0,True,1,10.0,True,,71.729,False,False,26.3,48.7,34.6,938.4,0.1,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,41.0,2.0,HARD,15.0,True,1,10.0,True,,69.65,False,False,26.3,48.1,33.9,938.4,0.3,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,42.0,2.0,HARD,16.0,True,1,9.0,True,,71.564,False,False,26.2,48.2,33.4,938.5,0.2,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,43.0,2.0,HARD,17.0,True,1,9.0,True,,70.268,False,False,26.2,48.1,33.4,938.3,0.4,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,44.0,2.0,HARD,18.0,True,1,9.0,True,,70.395,False,False,26.3,48.1,33.2,938.4,0.4,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,45.0,2.0,HARD,19.0,True,1,9.0,True,,70.029,False,False,26.4,48.2,33.0,938.4,0.5,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,46.0,2.0,HARD,20.0,True,1,9.0,True,,70.095,False,False,26.5,48.3,32.7,938.4,0.5,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,47.0,2.0,HARD,21.0,True,1,9.0,True,,70.636,False,False,26.8,48.5,32.9,938.4,0.6,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,48.0,2.0,HARD,22.0,True,1,9.0,True,,70.046,False,False,27.0,48.5,31.6,938.4,0.6,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,49.0,2.0,HARD,23.0,True,1,9.0,True,,70.144,False,False,27.1,49.7,31.6,938.4,0.5,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,50.0,2.0,HARD,24.0,True,1,9.0,True,,70.033,False,False,27.2,51.2,32.2,938.4,0.5,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,51.0,2.0,HARD,25.0,True,1,9.0,True,,70.161,False,False,27.2,51.5,32.3,938.4,0.4,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,52.0,2.0,HARD,26.0,True,1,9.0,True,,70.195,False,False,27.3,53.1,30.6,938.4,0.3,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,53.0,2.0,HARD,27.0,True,1,9.0,True,,70.42,False,False,27.3,53.0,30.0,938.4,0.3,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,54.0,2.0,HARD,28.0,True,1,10.0,True,,71.456,False,False,27.0,53.0,30.0,938.3,0.1,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,55.0,2.0,HARD,29.0,True,1,10.0,True,,70.333,False,False,26.9,53.4,30.6,938.2,0.5,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,56.0,2.0,HARD,30.0,True,1,10.0,True,,70.249,False,False,27.1,53.9,30.8,938.3,0.4,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,57.0,2.0,HARD,31.0,True,1,10.0,True,,69.873,False,False,26.9,53.0,30.9,938.3,0.5,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,58.0,2.0,HARD,32.0,True,1,10.0,True,,69.931,False,False,27.0,52.9,30.8,938.3,0.7,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,59.0,2.0,HARD,33.0,True,1,10.0,True,,69.901,False,False,27.1,52.9,31.2,938.4,0.8,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,60.0,2.0,HARD,34.0,True,1,10.0,True,,69.842,False,False,27.2,53.1,31.4,938.4,0.7,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,61.0,2.0,HARD,35.0,True,1,10.0,True,,69.877,False,False,27.1,52.9,30.6,938.4,0.8,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,62.0,2.0,HARD,36.0,True,1,10.0,True,,69.978,False,False,26.9,52.4,31.5,938.3,0.5,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,63.0,2.0,HARD,37.0,True,1,10.0,True,,69.968,False,False,26.8,51.7,34.9,938.4,0.5,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,64.0,2.0,HARD,38.0,True,1,10.0,True,,69.762,False,False,26.7,50.6,36.4,938.3,0.8,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,65.0,2.0,HARD,39.0,True,1,10.0,True,,69.806,False,False,26.7,50.3,36.7,938.3,0.7,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,66.0,2.0,HARD,40.0,True,1,10.0,True,,70.069,False,False,26.7,49.6,38.2,938.2,0.8,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,67.0,2.0,HARD,41.0,True,1,10.0,True,,69.791,False,False,26.5,49.6,38.8,938.3,0.8,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,68.0,2.0,HARD,42.0,True,1,10.0,True,,69.821,False,False,26.4,50.6,39.5,938.3,0.8,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,69.0,2.0,HARD,43.0,True,1,10.0,True,,70.426,False,False,26.3,51.1,40.8,938.2,0.8,False,2021,8,Styrian Grand Prix
+TSU,AlphaTauri,70.0,2.0,HARD,44.0,True,1,10.0,True,,70.631,False,False,26.2,51.2,42.3,938.3,0.7,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,1.0,1.0,HARD,1.0,True,12,13.0,False,,80.271,False,False,26.5,51.5,35.0,938.5,0.0,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,2.0,1.0,HARD,2.0,True,1,13.0,True,,73.895,False,False,26.5,51.5,35.5,938.5,0.2,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,3.0,1.0,HARD,3.0,True,1,13.0,True,,72.626,False,False,26.6,52.3,34.4,938.6,0.4,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,4.0,1.0,HARD,4.0,True,1,12.0,True,,71.665,False,False,26.6,51.8,34.4,938.6,0.2,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,5.0,1.0,HARD,5.0,True,1,13.0,True,,72.003,False,False,26.6,51.8,32.3,938.6,0.4,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,6.0,1.0,HARD,6.0,True,1,13.0,True,,71.79,False,False,26.6,52.2,32.3,938.6,0.2,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,7.0,1.0,HARD,7.0,True,1,12.0,True,,71.965,False,False,26.5,52.5,33.3,938.5,0.1,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,8.0,1.0,HARD,8.0,True,1,12.0,True,,71.785,False,False,26.6,52.3,32.7,938.5,0.3,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,9.0,1.0,HARD,9.0,True,1,12.0,True,,71.895,False,False,26.7,52.3,33.6,938.6,0.3,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,10.0,1.0,HARD,10.0,True,1,12.0,True,,71.345,False,False,26.7,53.1,32.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,11.0,1.0,HARD,11.0,True,1,12.0,True,,71.216,False,False,26.9,53.3,31.9,938.5,0.0,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,12.0,1.0,HARD,12.0,True,1,12.0,True,,71.59,False,False,26.9,53.2,31.5,938.6,0.3,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,13.0,1.0,HARD,13.0,True,1,12.0,True,,71.394,False,False,27.1,53.7,30.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,14.0,1.0,HARD,14.0,True,1,12.0,True,,71.456,False,False,26.9,53.7,31.7,938.6,0.2,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,15.0,1.0,HARD,15.0,True,1,12.0,True,,71.545,False,False,26.8,53.4,32.6,938.5,0.7,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,16.0,1.0,HARD,16.0,True,1,12.0,True,,71.857,False,False,26.9,53.9,32.3,938.4,0.3,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,17.0,1.0,HARD,17.0,True,1,12.0,True,,71.763,False,False,27.1,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,18.0,1.0,HARD,18.0,True,1,12.0,True,,71.66,False,False,27.3,54.4,31.3,938.5,0.2,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,19.0,1.0,HARD,19.0,True,1,12.0,True,,71.772,False,False,27.2,54.2,31.5,938.5,0.2,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,20.0,1.0,HARD,20.0,True,1,12.0,True,,71.467,False,False,27.1,54.4,32.1,938.5,0.4,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,21.0,1.0,HARD,21.0,True,1,12.0,True,,71.47,False,False,27.0,54.3,31.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,22.0,1.0,HARD,22.0,True,1,12.0,True,,71.349,False,False,27.0,54.2,31.1,938.5,0.2,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,23.0,1.0,HARD,23.0,True,1,12.0,True,,71.038,False,False,26.5,53.5,32.6,938.5,0.2,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,24.0,1.0,HARD,24.0,True,1,12.0,True,,71.394,False,False,26.6,54.1,32.2,938.5,0.5,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,25.0,1.0,HARD,25.0,True,1,12.0,True,,71.261,False,False,26.4,54.1,32.1,938.5,0.4,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,26.0,1.0,HARD,26.0,True,1,10.0,True,,71.559,False,False,26.7,54.2,30.9,938.5,0.3,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,27.0,1.0,HARD,27.0,True,1,9.0,True,,71.112,False,False,26.8,54.2,30.5,938.6,0.5,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,28.0,1.0,HARD,28.0,True,1,8.0,True,,71.173,False,False,27.0,53.5,30.7,938.4,0.2,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,29.0,1.0,HARD,29.0,True,1,7.0,True,,71.054,False,False,27.1,53.2,32.0,938.6,0.2,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,30.0,1.0,HARD,30.0,True,1,7.0,True,,71.206,False,False,27.1,53.7,32.0,938.5,0.2,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,31.0,1.0,HARD,31.0,True,1,7.0,True,,70.867,False,False,27.2,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,32.0,1.0,HARD,32.0,True,1,7.0,True,,72.44,False,False,27.2,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,33.0,1.0,HARD,33.0,True,1,7.0,True,,71.203,False,False,27.2,53.9,31.1,938.5,0.5,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,34.0,1.0,HARD,34.0,True,1,7.0,True,,70.703,False,False,27.2,52.7,31.0,938.5,0.4,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,35.0,1.0,HARD,35.0,True,1,7.0,True,,70.851,False,False,26.9,52.0,31.9,938.5,0.3,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,36.0,1.0,HARD,36.0,True,1,9.0,False,,74.571,True,False,26.9,51.1,32.3,938.5,0.3,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,37.0,2.0,MEDIUM,1.0,True,1,14.0,False,,87.223,False,True,26.9,50.5,32.4,938.3,0.1,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,38.0,2.0,MEDIUM,2.0,True,1,13.0,True,,70.489,False,False,26.7,49.2,32.6,938.3,0.3,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,39.0,2.0,MEDIUM,3.0,True,1,13.0,True,,69.826,False,False,26.6,48.7,33.3,938.5,0.2,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,40.0,2.0,MEDIUM,4.0,True,1,13.0,True,,69.496,False,False,26.3,48.7,34.6,938.4,0.1,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,41.0,2.0,MEDIUM,5.0,True,1,14.0,True,,70.745,False,False,26.3,48.1,33.9,938.4,0.3,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,42.0,2.0,MEDIUM,6.0,True,1,13.0,True,,70.342,False,False,26.2,48.2,33.4,938.5,0.2,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,43.0,2.0,MEDIUM,7.0,True,1,13.0,True,,70.054,False,False,26.2,48.1,33.4,938.3,0.3,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,44.0,2.0,MEDIUM,8.0,True,1,13.0,True,,69.921,False,False,26.3,48.1,33.2,938.4,0.4,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,45.0,2.0,MEDIUM,9.0,True,1,13.0,True,,69.811,False,False,26.4,48.2,33.0,938.4,0.5,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,46.0,2.0,MEDIUM,10.0,True,1,13.0,True,,70.047,False,False,26.5,48.3,32.7,938.4,0.5,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,47.0,2.0,MEDIUM,11.0,True,1,13.0,True,,70.049,False,False,26.8,48.5,32.9,938.4,0.6,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,48.0,2.0,MEDIUM,12.0,True,1,13.0,True,,70.051,False,False,27.0,48.5,31.6,938.4,0.6,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,49.0,2.0,MEDIUM,13.0,True,1,13.0,True,,69.923,False,False,27.1,49.7,31.6,938.4,0.5,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,50.0,2.0,MEDIUM,14.0,True,1,13.0,True,,70.008,False,False,27.2,51.2,32.2,938.4,0.5,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,51.0,2.0,MEDIUM,15.0,True,1,13.0,True,,69.724,False,False,27.2,51.5,32.3,938.4,0.4,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,52.0,2.0,MEDIUM,16.0,True,1,13.0,True,,69.934,False,False,27.3,53.1,30.6,938.4,0.3,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,53.0,2.0,MEDIUM,17.0,True,1,13.0,True,,69.976,False,False,27.3,53.0,30.0,938.4,0.3,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,54.0,2.0,MEDIUM,18.0,True,1,13.0,True,,70.01,False,False,27.0,53.0,30.0,938.3,0.1,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,55.0,2.0,MEDIUM,19.0,True,1,13.0,True,,70.121,False,False,26.9,53.4,30.6,938.2,0.5,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,56.0,2.0,MEDIUM,20.0,True,1,13.0,True,,69.872,False,False,27.1,53.9,30.8,938.3,0.4,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,57.0,2.0,MEDIUM,21.0,True,1,12.0,True,,69.128,False,False,26.9,53.0,30.9,938.3,0.5,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,58.0,2.0,MEDIUM,22.0,True,1,12.0,True,,69.604,False,False,27.0,52.9,30.8,938.3,0.7,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,59.0,2.0,MEDIUM,23.0,True,1,12.0,True,,69.987,False,False,27.1,52.9,31.2,938.4,0.8,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,60.0,2.0,MEDIUM,24.0,True,1,12.0,True,,70.083,False,False,27.2,53.1,31.4,938.4,0.7,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,61.0,2.0,MEDIUM,25.0,True,1,12.0,True,,70.054,False,False,27.1,52.9,30.6,938.4,0.8,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,62.0,2.0,MEDIUM,26.0,True,1,12.0,True,,69.93,False,False,26.9,52.4,31.5,938.3,0.5,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,63.0,2.0,MEDIUM,27.0,True,1,12.0,True,,69.552,False,False,26.8,51.7,34.9,938.4,0.5,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,64.0,2.0,MEDIUM,28.0,True,1,12.0,True,,69.813,False,False,26.7,50.6,36.4,938.3,0.8,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,65.0,2.0,MEDIUM,29.0,True,1,12.0,True,,70.153,False,False,26.7,50.3,36.7,938.3,0.7,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,66.0,2.0,MEDIUM,30.0,True,1,12.0,True,,70.365,False,False,26.7,49.6,38.2,938.2,0.8,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,67.0,2.0,MEDIUM,31.0,True,1,11.0,True,,69.25,False,False,26.5,49.6,38.8,938.3,0.8,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,68.0,2.0,MEDIUM,32.0,True,1,11.0,True,,69.984,False,False,26.4,50.6,39.5,938.3,0.8,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,69.0,2.0,MEDIUM,33.0,True,1,11.0,True,,69.956,False,False,26.3,51.1,40.8,938.2,0.8,False,2021,8,Styrian Grand Prix
+RAI,Alfa Romeo Racing,70.0,2.0,MEDIUM,34.0,True,1,11.0,True,,69.516,False,False,26.2,51.2,42.3,938.3,0.7,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,1.0,1.0,MEDIUM,1.0,True,12,12.0,False,,79.76,False,False,26.5,51.5,35.0,938.5,0.0,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,2.0,1.0,MEDIUM,2.0,True,1,12.0,True,,73.886,False,False,26.5,51.5,35.5,938.5,0.2,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,3.0,1.0,MEDIUM,3.0,True,1,12.0,True,,72.43,False,False,26.6,52.3,34.4,938.6,0.4,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,4.0,1.0,MEDIUM,4.0,True,1,11.0,True,,71.809,False,False,26.6,51.8,34.4,938.6,0.2,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,5.0,1.0,MEDIUM,5.0,True,1,12.0,True,,71.844,False,False,26.6,51.8,32.3,938.6,0.4,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,6.0,1.0,MEDIUM,6.0,True,1,12.0,True,,71.749,False,False,26.6,52.2,32.3,938.6,0.2,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,7.0,1.0,MEDIUM,7.0,True,1,11.0,True,,72.105,False,False,26.5,52.5,33.3,938.5,0.1,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,8.0,1.0,MEDIUM,8.0,True,1,11.0,True,,71.539,False,False,26.6,52.3,32.7,938.5,0.3,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,9.0,1.0,MEDIUM,9.0,True,1,11.0,True,,71.845,False,False,26.7,52.3,33.6,938.6,0.3,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,10.0,1.0,MEDIUM,10.0,True,1,11.0,True,,71.21,False,False,26.7,53.1,32.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,11.0,1.0,MEDIUM,11.0,True,1,11.0,True,,71.315,False,False,26.9,53.3,31.9,938.5,0.0,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,12.0,1.0,MEDIUM,12.0,True,1,11.0,True,,71.542,False,False,26.9,53.2,31.5,938.6,0.3,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,13.0,1.0,MEDIUM,13.0,True,1,11.0,True,,71.469,False,False,27.1,53.7,30.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,14.0,1.0,MEDIUM,14.0,True,1,11.0,True,,71.449,False,False,26.9,53.7,31.7,938.6,0.2,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,15.0,1.0,MEDIUM,15.0,True,1,11.0,True,,71.748,False,False,26.8,53.4,32.6,938.5,0.7,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,16.0,1.0,MEDIUM,16.0,True,1,11.0,True,,71.814,False,False,26.9,53.9,32.3,938.4,0.3,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,17.0,1.0,MEDIUM,17.0,True,1,11.0,True,,71.961,False,False,27.1,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,18.0,1.0,MEDIUM,18.0,True,1,11.0,True,,71.494,False,False,27.3,54.4,31.3,938.5,0.2,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,19.0,1.0,MEDIUM,19.0,True,1,11.0,True,,71.681,False,False,27.2,54.2,31.5,938.5,0.2,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,20.0,1.0,MEDIUM,20.0,True,1,11.0,True,,71.218,False,False,27.1,54.4,32.1,938.5,0.4,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,21.0,1.0,MEDIUM,21.0,True,1,11.0,True,,71.436,False,False,27.0,54.3,31.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,22.0,1.0,MEDIUM,22.0,True,1,11.0,True,,71.305,False,False,27.0,54.2,31.1,938.5,0.2,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,23.0,1.0,MEDIUM,23.0,True,1,11.0,True,,71.133,False,False,26.5,53.5,32.6,938.5,0.2,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,24.0,1.0,MEDIUM,24.0,True,1,11.0,True,,71.319,False,False,26.6,54.1,32.2,938.5,0.5,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,25.0,1.0,MEDIUM,25.0,True,1,10.0,True,,71.542,False,False,26.4,54.1,32.1,938.5,0.4,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,26.0,1.0,MEDIUM,26.0,True,1,9.0,True,,71.745,False,False,26.7,54.2,30.9,938.5,0.3,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,27.0,1.0,MEDIUM,27.0,True,1,12.0,False,,74.363,True,False,26.8,54.2,30.5,938.6,0.5,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,28.0,2.0,HARD,1.0,True,1,14.0,False,,86.773,False,True,27.0,53.2,31.3,938.5,0.4,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,29.0,2.0,HARD,2.0,True,1,14.0,True,,69.978,False,False,27.1,53.2,32.0,938.6,0.2,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,30.0,2.0,HARD,3.0,True,1,14.0,True,,70.233,False,False,27.1,53.7,32.0,938.5,0.2,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,31.0,2.0,HARD,4.0,True,1,14.0,True,,70.344,False,False,27.2,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,32.0,2.0,HARD,5.0,True,1,14.0,True,,70.48,False,False,27.2,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,33.0,2.0,HARD,6.0,True,1,14.0,True,,70.396,False,False,27.2,53.1,31.0,938.5,0.5,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,34.0,2.0,HARD,7.0,True,1,14.0,True,,70.064,False,False,27.2,52.7,31.0,938.5,0.4,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,35.0,2.0,HARD,8.0,True,1,14.0,True,,69.921,False,False,26.9,52.0,31.9,938.5,0.3,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,36.0,2.0,HARD,9.0,True,1,14.0,True,,70.299,False,False,26.9,51.1,32.3,938.5,0.3,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,37.0,2.0,HARD,10.0,True,1,12.0,True,,70.12,False,False,26.9,50.5,32.4,938.3,0.1,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,38.0,2.0,HARD,11.0,True,1,11.0,True,,70.173,False,False,26.7,49.8,32.6,938.3,0.5,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,39.0,2.0,HARD,12.0,True,1,11.0,True,,71.38,False,False,26.6,48.7,33.3,938.5,0.2,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,40.0,2.0,HARD,13.0,True,1,11.0,True,,70.113,False,False,26.3,48.7,34.6,938.4,0.1,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,41.0,2.0,HARD,14.0,True,1,11.0,True,,71.538,False,False,26.3,48.1,33.9,938.4,0.3,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,42.0,2.0,HARD,15.0,True,1,10.0,True,,70.205,False,False,26.2,48.2,33.4,938.5,0.2,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,43.0,2.0,HARD,16.0,True,1,10.0,True,,70.033,False,False,26.2,48.1,33.4,938.3,0.4,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,44.0,2.0,HARD,17.0,True,1,10.0,True,,70.202,False,False,26.3,48.1,33.2,938.4,0.4,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,45.0,2.0,HARD,18.0,True,1,10.0,True,,70.028,False,False,26.4,48.2,33.0,938.4,0.5,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,46.0,2.0,HARD,19.0,True,1,10.0,True,,70.083,False,False,26.5,48.3,32.7,938.4,0.5,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,47.0,2.0,HARD,20.0,True,1,10.0,True,,70.193,False,False,26.8,48.5,32.9,938.4,0.6,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,48.0,2.0,HARD,21.0,True,1,10.0,True,,70.121,False,False,27.0,48.5,31.6,938.4,0.6,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,49.0,2.0,HARD,22.0,True,1,11.0,True,,71.225,False,False,27.1,49.7,31.6,938.4,0.5,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,50.0,2.0,HARD,23.0,True,1,11.0,True,,70.648,False,False,27.2,51.2,32.2,938.4,0.5,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,51.0,2.0,HARD,24.0,True,1,11.0,True,,70.202,False,False,27.2,51.5,32.3,938.4,0.4,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,52.0,2.0,HARD,25.0,True,1,11.0,True,,70.053,False,False,27.3,53.1,30.6,938.4,0.3,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,53.0,2.0,HARD,26.0,True,1,11.0,True,,70.165,False,False,27.3,53.0,30.0,938.4,0.3,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,54.0,2.0,HARD,27.0,True,1,11.0,True,,70.158,False,False,27.0,53.0,30.0,938.3,0.1,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,55.0,2.0,HARD,28.0,True,1,11.0,True,,70.69,False,False,26.9,53.4,30.6,938.2,0.5,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,56.0,2.0,HARD,29.0,True,1,11.0,True,,70.344,False,False,27.1,53.9,30.8,938.3,0.4,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,57.0,2.0,HARD,30.0,True,1,11.0,True,,69.983,False,False,26.9,53.0,30.9,938.3,0.5,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,58.0,2.0,HARD,31.0,True,1,11.0,True,,69.936,False,False,27.0,52.9,30.8,938.3,0.7,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,59.0,2.0,HARD,32.0,True,1,11.0,True,,70.103,False,False,27.1,52.9,31.2,938.4,0.8,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,60.0,2.0,HARD,33.0,True,1,11.0,True,,70.199,False,False,27.2,53.1,31.4,938.4,0.7,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,61.0,2.0,HARD,34.0,True,1,11.0,True,,70.12,False,False,27.1,52.9,30.6,938.4,0.8,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,62.0,2.0,HARD,35.0,True,1,11.0,True,,70.307,False,False,26.9,52.4,31.5,938.3,0.5,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,63.0,2.0,HARD,36.0,True,1,11.0,True,,69.946,False,False,26.8,51.7,34.9,938.4,0.5,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,64.0,2.0,HARD,37.0,True,1,11.0,True,,69.821,False,False,26.7,50.6,36.4,938.3,0.8,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,65.0,2.0,HARD,38.0,True,1,11.0,True,,70.068,False,False,26.7,50.3,36.7,938.3,0.7,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,66.0,2.0,HARD,39.0,True,1,11.0,True,,70.273,False,False,26.7,49.6,38.2,938.2,0.8,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,67.0,2.0,HARD,40.0,True,1,12.0,True,,71.239,False,False,26.5,49.6,38.8,938.3,0.8,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,68.0,2.0,HARD,41.0,True,1,12.0,True,,70.913,False,False,26.4,50.6,39.5,938.3,0.8,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,69.0,2.0,HARD,42.0,True,1,12.0,True,,72.548,False,False,26.3,51.1,40.8,938.2,0.8,False,2021,8,Styrian Grand Prix
+VET,Aston Martin,70.0,2.0,HARD,43.0,True,1,12.0,True,,69.881,False,False,26.2,51.2,42.3,938.3,0.7,False,2021,8,Styrian Grand Prix
+RIC,McLaren,1.0,1.0,MEDIUM,1.0,True,12,9.0,False,,79.085,False,False,26.5,51.5,35.0,938.5,0.0,False,2021,8,Styrian Grand Prix
+RIC,McLaren,2.0,1.0,MEDIUM,2.0,True,1,9.0,True,,72.863,False,False,26.5,51.5,35.5,938.5,0.2,False,2021,8,Styrian Grand Prix
+RIC,McLaren,3.0,1.0,MEDIUM,3.0,True,1,9.0,True,,72.114,False,False,26.6,52.3,34.4,938.6,0.4,False,2021,8,Styrian Grand Prix
+RIC,McLaren,4.0,1.0,MEDIUM,4.0,True,1,8.0,True,,71.919,False,False,26.6,51.8,34.4,938.6,0.2,False,2021,8,Styrian Grand Prix
+RIC,McLaren,5.0,1.0,MEDIUM,5.0,True,1,9.0,True,,71.31,False,False,26.6,51.8,32.3,938.6,0.4,False,2021,8,Styrian Grand Prix
+RIC,McLaren,6.0,1.0,MEDIUM,6.0,True,1,9.0,True,,71.518,False,False,26.6,52.2,32.3,938.6,0.2,False,2021,8,Styrian Grand Prix
+RIC,McLaren,7.0,1.0,MEDIUM,7.0,True,1,13.0,True,,76.008,False,False,26.5,52.5,33.3,938.5,0.1,False,2021,8,Styrian Grand Prix
+RIC,McLaren,8.0,1.0,MEDIUM,8.0,True,1,13.0,True,,71.9,False,False,26.6,52.3,32.7,938.5,0.3,False,2021,8,Styrian Grand Prix
+RIC,McLaren,9.0,1.0,MEDIUM,9.0,True,1,13.0,True,,71.895,False,False,26.7,52.3,33.6,938.6,0.3,False,2021,8,Styrian Grand Prix
+RIC,McLaren,10.0,1.0,MEDIUM,10.0,True,1,13.0,True,,71.472,False,False,26.7,53.1,32.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+RIC,McLaren,11.0,1.0,MEDIUM,11.0,True,1,13.0,True,,71.282,False,False,26.9,53.3,31.9,938.5,0.0,False,2021,8,Styrian Grand Prix
+RIC,McLaren,12.0,1.0,MEDIUM,12.0,True,1,13.0,True,,71.782,False,False,26.9,53.2,31.5,938.6,0.3,False,2021,8,Styrian Grand Prix
+RIC,McLaren,13.0,1.0,MEDIUM,13.0,True,1,13.0,True,,71.456,False,False,27.1,53.7,30.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+RIC,McLaren,14.0,1.0,MEDIUM,14.0,True,1,13.0,True,,71.35,False,False,26.9,53.7,31.7,938.6,0.2,False,2021,8,Styrian Grand Prix
+RIC,McLaren,15.0,1.0,MEDIUM,15.0,True,1,13.0,True,,71.564,False,False,26.8,53.4,32.6,938.5,0.7,False,2021,8,Styrian Grand Prix
+RIC,McLaren,16.0,1.0,MEDIUM,16.0,True,1,13.0,True,,71.478,False,False,26.9,53.9,32.3,938.4,0.3,False,2021,8,Styrian Grand Prix
+RIC,McLaren,17.0,1.0,MEDIUM,17.0,True,1,13.0,True,,71.994,False,False,27.1,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+RIC,McLaren,18.0,1.0,MEDIUM,18.0,True,1,13.0,True,,71.761,False,False,27.3,54.4,31.3,938.5,0.2,False,2021,8,Styrian Grand Prix
+RIC,McLaren,19.0,1.0,MEDIUM,19.0,True,1,13.0,True,,71.825,False,False,27.2,54.2,31.5,938.5,0.2,False,2021,8,Styrian Grand Prix
+RIC,McLaren,20.0,1.0,MEDIUM,20.0,True,1,13.0,True,,71.348,False,False,27.1,54.4,32.1,938.5,0.4,False,2021,8,Styrian Grand Prix
+RIC,McLaren,21.0,1.0,MEDIUM,21.0,True,1,13.0,True,,71.478,False,False,27.0,54.3,31.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+RIC,McLaren,22.0,1.0,MEDIUM,22.0,True,1,13.0,True,,71.518,False,False,27.0,54.2,31.1,938.5,0.2,False,2021,8,Styrian Grand Prix
+RIC,McLaren,23.0,1.0,MEDIUM,23.0,True,1,13.0,True,,70.943,False,False,26.5,53.5,32.6,938.5,0.2,False,2021,8,Styrian Grand Prix
+RIC,McLaren,24.0,1.0,MEDIUM,24.0,True,1,13.0,True,,71.606,False,False,26.6,54.1,32.2,938.5,0.5,False,2021,8,Styrian Grand Prix
+RIC,McLaren,25.0,1.0,MEDIUM,25.0,True,1,13.0,True,,71.11,False,False,26.4,54.1,32.1,938.5,0.4,False,2021,8,Styrian Grand Prix
+RIC,McLaren,26.0,1.0,MEDIUM,26.0,True,1,12.0,True,,71.111,False,False,26.7,54.2,30.9,938.5,0.3,False,2021,8,Styrian Grand Prix
+RIC,McLaren,27.0,1.0,MEDIUM,27.0,True,1,10.0,True,,71.237,False,False,26.8,54.2,30.5,938.6,0.5,False,2021,8,Styrian Grand Prix
+RIC,McLaren,28.0,1.0,MEDIUM,28.0,True,1,9.0,True,,71.026,False,False,27.0,53.5,30.7,938.4,0.2,False,2021,8,Styrian Grand Prix
+RIC,McLaren,29.0,1.0,MEDIUM,29.0,True,1,8.0,True,,71.18,False,False,27.1,53.2,32.0,938.6,0.2,False,2021,8,Styrian Grand Prix
+RIC,McLaren,30.0,1.0,MEDIUM,30.0,True,1,8.0,True,,71.174,False,False,27.1,53.7,32.0,938.5,0.2,False,2021,8,Styrian Grand Prix
+RIC,McLaren,31.0,1.0,MEDIUM,31.0,True,1,8.0,True,,71.064,False,False,27.2,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+RIC,McLaren,32.0,1.0,MEDIUM,32.0,True,1,8.0,True,,71.911,False,False,27.2,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+RIC,McLaren,33.0,1.0,MEDIUM,33.0,True,1,8.0,True,,71.518,False,False,27.2,53.9,31.1,938.5,0.5,False,2021,8,Styrian Grand Prix
+RIC,McLaren,34.0,1.0,MEDIUM,34.0,True,1,8.0,True,,70.957,False,False,27.2,52.7,31.0,938.5,0.4,False,2021,8,Styrian Grand Prix
+RIC,McLaren,35.0,1.0,MEDIUM,35.0,True,1,8.0,True,,70.943,False,False,26.9,52.0,31.9,938.5,0.3,False,2021,8,Styrian Grand Prix
+RIC,McLaren,36.0,1.0,MEDIUM,36.0,True,1,7.0,True,,71.081,False,False,26.9,51.1,32.3,938.5,0.3,False,2021,8,Styrian Grand Prix
+RIC,McLaren,37.0,1.0,MEDIUM,37.0,True,1,7.0,True,,70.519,False,False,26.9,50.5,32.4,938.3,0.1,False,2021,8,Styrian Grand Prix
+RIC,McLaren,38.0,1.0,MEDIUM,38.0,True,1,7.0,True,,70.263,False,False,26.7,49.8,32.6,938.3,0.5,False,2021,8,Styrian Grand Prix
+RIC,McLaren,39.0,1.0,MEDIUM,39.0,True,1,7.0,True,,70.456,False,False,26.6,48.7,33.3,938.5,0.2,False,2021,8,Styrian Grand Prix
+RIC,McLaren,40.0,1.0,MEDIUM,40.0,True,1,7.0,True,,70.842,False,False,26.3,48.7,34.6,938.4,0.1,False,2021,8,Styrian Grand Prix
+RIC,McLaren,41.0,1.0,MEDIUM,41.0,True,1,8.0,False,,74.26,True,False,26.3,48.1,33.9,938.4,0.3,False,2021,8,Styrian Grand Prix
+RIC,McLaren,42.0,2.0,HARD,1.0,True,1,15.0,False,,88.262,False,True,26.2,48.2,33.4,938.5,0.2,False,2021,8,Styrian Grand Prix
+RIC,McLaren,43.0,2.0,HARD,2.0,True,1,15.0,True,,69.998,False,False,26.2,48.1,33.4,938.3,0.3,False,2021,8,Styrian Grand Prix
+RIC,McLaren,44.0,2.0,HARD,3.0,True,1,15.0,True,,69.721,False,False,26.3,48.1,33.2,938.4,0.4,False,2021,8,Styrian Grand Prix
+RIC,McLaren,45.0,2.0,HARD,4.0,True,1,15.0,True,,69.305,False,False,26.4,48.2,33.0,938.4,0.5,False,2021,8,Styrian Grand Prix
+RIC,McLaren,46.0,2.0,HARD,5.0,True,1,15.0,True,,69.6,False,False,26.5,48.3,32.7,938.4,0.5,False,2021,8,Styrian Grand Prix
+RIC,McLaren,47.0,2.0,HARD,6.0,True,1,15.0,True,,69.665,False,False,26.8,48.5,32.9,938.4,0.6,False,2021,8,Styrian Grand Prix
+RIC,McLaren,48.0,2.0,HARD,7.0,True,1,15.0,True,,69.505,False,False,27.0,48.5,31.6,938.4,0.6,False,2021,8,Styrian Grand Prix
+RIC,McLaren,49.0,2.0,HARD,8.0,True,1,15.0,True,,70.046,False,False,27.1,50.4,32.2,938.4,0.2,False,2021,8,Styrian Grand Prix
+RIC,McLaren,50.0,2.0,HARD,9.0,True,1,15.0,True,,69.846,False,False,27.2,51.2,32.2,938.4,0.5,False,2021,8,Styrian Grand Prix
+RIC,McLaren,51.0,2.0,HARD,10.0,True,1,15.0,True,,69.527,False,False,27.2,51.5,32.3,938.4,0.4,False,2021,8,Styrian Grand Prix
+RIC,McLaren,52.0,2.0,HARD,11.0,True,1,15.0,True,,69.95,False,False,27.3,53.1,30.6,938.4,0.3,False,2021,8,Styrian Grand Prix
+RIC,McLaren,53.0,2.0,HARD,12.0,True,1,14.0,True,,69.662,False,False,27.3,53.0,30.0,938.4,0.3,False,2021,8,Styrian Grand Prix
+RIC,McLaren,54.0,2.0,HARD,13.0,True,1,14.0,True,,70.057,False,False,27.0,53.0,30.0,938.3,0.1,False,2021,8,Styrian Grand Prix
+RIC,McLaren,55.0,2.0,HARD,14.0,True,1,14.0,True,,69.793,False,False,27.1,53.9,30.6,938.2,1.2,False,2021,8,Styrian Grand Prix
+RIC,McLaren,56.0,2.0,HARD,15.0,True,1,14.0,True,,69.804,False,False,27.1,53.9,30.8,938.3,0.4,False,2021,8,Styrian Grand Prix
+RIC,McLaren,57.0,2.0,HARD,16.0,True,1,14.0,True,,70.038,False,False,26.9,53.0,30.9,938.3,0.5,False,2021,8,Styrian Grand Prix
+RIC,McLaren,58.0,2.0,HARD,17.0,True,1,13.0,True,,69.305,False,False,27.0,52.9,30.8,938.3,0.7,False,2021,8,Styrian Grand Prix
+RIC,McLaren,59.0,2.0,HARD,18.0,True,1,13.0,True,,69.853,False,False,27.1,52.9,31.2,938.4,0.8,False,2021,8,Styrian Grand Prix
+RIC,McLaren,60.0,2.0,HARD,19.0,True,1,13.0,True,,70.241,False,False,27.2,53.1,31.4,938.4,0.7,False,2021,8,Styrian Grand Prix
+RIC,McLaren,61.0,2.0,HARD,20.0,True,1,13.0,True,,69.538,False,False,27.1,52.9,30.6,938.4,0.8,False,2021,8,Styrian Grand Prix
+RIC,McLaren,62.0,2.0,HARD,21.0,True,1,13.0,True,,69.62,False,False,26.9,52.4,31.5,938.3,0.5,False,2021,8,Styrian Grand Prix
+RIC,McLaren,63.0,2.0,HARD,22.0,True,1,13.0,True,,69.567,False,False,26.8,51.7,34.9,938.4,0.5,False,2021,8,Styrian Grand Prix
+RIC,McLaren,64.0,2.0,HARD,23.0,True,1,13.0,True,,69.751,False,False,26.7,50.6,36.4,938.3,0.8,False,2021,8,Styrian Grand Prix
+RIC,McLaren,65.0,2.0,HARD,24.0,True,1,13.0,True,,70.558,False,False,26.7,50.3,36.7,938.3,0.7,False,2021,8,Styrian Grand Prix
+RIC,McLaren,66.0,2.0,HARD,25.0,True,1,13.0,True,,71.289,False,False,26.7,49.6,38.2,938.2,0.8,False,2021,8,Styrian Grand Prix
+RIC,McLaren,67.0,2.0,HARD,26.0,True,1,13.0,True,,70.322,False,False,26.5,49.7,39.2,938.4,0.8,False,2021,8,Styrian Grand Prix
+RIC,McLaren,68.0,2.0,HARD,27.0,True,1,13.0,True,,70.173,False,False,26.4,50.6,39.5,938.3,0.8,False,2021,8,Styrian Grand Prix
+RIC,McLaren,69.0,2.0,HARD,28.0,True,1,13.0,True,,71.922,False,False,26.3,51.1,40.8,938.2,0.8,False,2021,8,Styrian Grand Prix
+RIC,McLaren,70.0,2.0,HARD,29.0,True,1,13.0,True,,70.467,False,False,26.2,51.2,42.3,938.3,0.7,False,2021,8,Styrian Grand Prix
+OCO,Alpine,1.0,1.0,MEDIUM,1.0,True,12,15.0,False,,80.716,False,False,26.5,51.5,35.0,938.5,0.0,False,2021,8,Styrian Grand Prix
+OCO,Alpine,2.0,1.0,MEDIUM,2.0,True,1,14.0,True,,74.03,False,False,26.5,51.5,35.5,938.5,0.2,False,2021,8,Styrian Grand Prix
+OCO,Alpine,3.0,1.0,MEDIUM,3.0,True,1,14.0,True,,72.752,False,False,26.6,52.3,34.4,938.6,0.4,False,2021,8,Styrian Grand Prix
+OCO,Alpine,4.0,1.0,MEDIUM,4.0,True,1,13.0,True,,71.742,False,False,26.6,51.8,34.4,938.6,0.2,False,2021,8,Styrian Grand Prix
+OCO,Alpine,5.0,1.0,MEDIUM,5.0,True,1,14.0,True,,71.803,False,False,26.6,51.8,32.3,938.6,0.4,False,2021,8,Styrian Grand Prix
+OCO,Alpine,6.0,1.0,MEDIUM,6.0,True,1,14.0,True,,71.972,False,False,26.6,52.2,32.3,938.6,0.2,False,2021,8,Styrian Grand Prix
+OCO,Alpine,7.0,1.0,MEDIUM,7.0,True,1,14.0,True,,72.313,False,False,26.5,52.5,33.3,938.5,0.1,False,2021,8,Styrian Grand Prix
+OCO,Alpine,8.0,1.0,MEDIUM,8.0,True,1,14.0,True,,72.055,False,False,26.6,52.3,32.7,938.5,0.3,False,2021,8,Styrian Grand Prix
+OCO,Alpine,9.0,1.0,MEDIUM,9.0,True,1,14.0,True,,72.11,False,False,26.7,52.3,33.6,938.6,0.3,False,2021,8,Styrian Grand Prix
+OCO,Alpine,10.0,1.0,MEDIUM,10.0,True,1,14.0,True,,71.414,False,False,26.7,53.1,32.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+OCO,Alpine,11.0,1.0,MEDIUM,11.0,True,1,14.0,True,,71.414,False,False,26.9,53.3,31.9,938.5,0.0,False,2021,8,Styrian Grand Prix
+OCO,Alpine,12.0,1.0,MEDIUM,12.0,True,1,14.0,True,,71.726,False,False,26.9,53.2,31.5,938.6,0.3,False,2021,8,Styrian Grand Prix
+OCO,Alpine,13.0,1.0,MEDIUM,13.0,True,1,14.0,True,,71.462,False,False,27.1,53.7,30.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+OCO,Alpine,14.0,1.0,MEDIUM,14.0,True,1,14.0,True,,71.541,False,False,26.9,53.7,31.7,938.6,0.2,False,2021,8,Styrian Grand Prix
+OCO,Alpine,15.0,1.0,MEDIUM,15.0,True,1,14.0,True,,71.775,False,False,26.8,53.4,32.6,938.5,0.7,False,2021,8,Styrian Grand Prix
+OCO,Alpine,16.0,1.0,MEDIUM,16.0,True,1,14.0,True,,71.719,False,False,26.9,53.9,32.3,938.4,0.3,False,2021,8,Styrian Grand Prix
+OCO,Alpine,17.0,1.0,MEDIUM,17.0,True,1,14.0,True,,71.808,False,False,27.1,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+OCO,Alpine,18.0,1.0,MEDIUM,18.0,True,1,14.0,True,,71.915,False,False,27.3,54.4,31.3,938.5,0.2,False,2021,8,Styrian Grand Prix
+OCO,Alpine,19.0,1.0,MEDIUM,19.0,True,1,14.0,True,,71.75,False,False,27.2,54.2,31.5,938.5,0.2,False,2021,8,Styrian Grand Prix
+OCO,Alpine,20.0,1.0,MEDIUM,20.0,True,1,14.0,True,,71.39,False,False,27.1,54.4,32.1,938.5,0.4,False,2021,8,Styrian Grand Prix
+OCO,Alpine,21.0,1.0,MEDIUM,21.0,True,1,14.0,True,,71.46,False,False,27.0,54.3,31.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+OCO,Alpine,22.0,1.0,MEDIUM,22.0,True,1,14.0,True,,71.428,False,False,27.0,54.2,31.1,938.5,0.2,False,2021,8,Styrian Grand Prix
+OCO,Alpine,23.0,1.0,MEDIUM,23.0,True,1,14.0,True,,71.343,False,False,26.5,53.5,32.6,938.5,0.2,False,2021,8,Styrian Grand Prix
+OCO,Alpine,24.0,1.0,MEDIUM,24.0,True,1,15.0,True,,72.535,False,False,26.6,54.1,32.2,938.5,0.5,False,2021,8,Styrian Grand Prix
+OCO,Alpine,25.0,1.0,MEDIUM,25.0,True,1,15.0,True,,71.288,False,False,26.4,54.1,32.1,938.5,0.4,False,2021,8,Styrian Grand Prix
+OCO,Alpine,26.0,1.0,MEDIUM,26.0,True,1,14.0,True,,71.499,False,False,26.7,54.2,30.9,938.5,0.3,False,2021,8,Styrian Grand Prix
+OCO,Alpine,27.0,1.0,MEDIUM,27.0,True,1,13.0,True,,71.312,False,False,26.8,54.2,30.5,938.6,0.5,False,2021,8,Styrian Grand Prix
+OCO,Alpine,28.0,1.0,MEDIUM,28.0,True,1,11.0,True,,72.407,False,False,27.0,53.2,31.3,938.5,0.4,False,2021,8,Styrian Grand Prix
+OCO,Alpine,29.0,1.0,MEDIUM,29.0,True,1,10.0,True,,71.156,False,False,27.1,53.2,32.0,938.6,0.2,False,2021,8,Styrian Grand Prix
+OCO,Alpine,30.0,1.0,MEDIUM,30.0,True,1,10.0,True,,70.967,False,False,27.1,53.7,32.0,938.5,0.2,False,2021,8,Styrian Grand Prix
+OCO,Alpine,31.0,1.0,MEDIUM,31.0,True,1,10.0,True,,70.919,False,False,27.2,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+OCO,Alpine,32.0,1.0,MEDIUM,32.0,True,1,10.0,True,,70.81,False,False,27.2,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+OCO,Alpine,33.0,1.0,MEDIUM,33.0,True,1,10.0,True,,71.091,False,False,27.2,53.9,31.1,938.5,0.5,False,2021,8,Styrian Grand Prix
+OCO,Alpine,34.0,1.0,MEDIUM,34.0,True,1,10.0,True,,71.153,False,False,27.2,52.7,31.0,938.5,0.4,False,2021,8,Styrian Grand Prix
+OCO,Alpine,35.0,1.0,MEDIUM,35.0,True,1,10.0,True,,71.096,False,False,26.9,52.0,31.9,938.5,0.3,False,2021,8,Styrian Grand Prix
+OCO,Alpine,36.0,1.0,MEDIUM,36.0,True,1,11.0,False,,74.26,True,False,26.9,51.1,32.3,938.5,0.3,False,2021,8,Styrian Grand Prix
+OCO,Alpine,37.0,2.0,HARD,1.0,True,1,15.0,False,,86.363,False,True,26.9,50.5,32.4,938.3,0.1,False,2021,8,Styrian Grand Prix
+OCO,Alpine,38.0,2.0,HARD,2.0,True,1,15.0,True,,69.756,False,False,26.7,49.2,32.6,938.3,0.3,False,2021,8,Styrian Grand Prix
+OCO,Alpine,39.0,2.0,HARD,3.0,True,1,15.0,True,,69.698,False,False,26.6,48.7,33.3,938.5,0.2,False,2021,8,Styrian Grand Prix
+OCO,Alpine,40.0,2.0,HARD,4.0,True,1,15.0,True,,69.787,False,False,26.3,48.7,34.6,938.4,0.1,False,2021,8,Styrian Grand Prix
+OCO,Alpine,41.0,2.0,HARD,5.0,True,1,15.0,True,,69.688,False,False,26.3,48.1,33.9,938.4,0.3,False,2021,8,Styrian Grand Prix
+OCO,Alpine,42.0,2.0,HARD,6.0,True,1,14.0,True,,70.079,False,False,26.2,48.2,33.4,938.5,0.2,False,2021,8,Styrian Grand Prix
+OCO,Alpine,43.0,2.0,HARD,7.0,True,1,14.0,True,,69.96,False,False,26.2,48.1,33.4,938.3,0.3,False,2021,8,Styrian Grand Prix
+OCO,Alpine,44.0,2.0,HARD,8.0,True,1,14.0,True,,69.84,False,False,26.3,48.1,33.2,938.4,0.4,False,2021,8,Styrian Grand Prix
+OCO,Alpine,45.0,2.0,HARD,9.0,True,1,14.0,True,,69.598,False,False,26.4,48.2,33.0,938.4,0.5,False,2021,8,Styrian Grand Prix
+OCO,Alpine,46.0,2.0,HARD,10.0,True,1,14.0,True,,70.177,False,False,26.5,48.3,32.7,938.4,0.5,False,2021,8,Styrian Grand Prix
+OCO,Alpine,47.0,2.0,HARD,11.0,True,1,14.0,True,,70.045,False,False,26.8,48.5,32.9,938.4,0.6,False,2021,8,Styrian Grand Prix
+OCO,Alpine,48.0,2.0,HARD,12.0,True,1,14.0,True,,69.99,False,False,27.0,48.5,31.6,938.4,0.6,False,2021,8,Styrian Grand Prix
+OCO,Alpine,49.0,2.0,HARD,13.0,True,1,14.0,True,,69.985,False,False,27.1,50.4,32.2,938.4,0.2,False,2021,8,Styrian Grand Prix
+OCO,Alpine,50.0,2.0,HARD,14.0,True,1,14.0,True,,69.947,False,False,27.2,51.2,32.2,938.4,0.5,False,2021,8,Styrian Grand Prix
+OCO,Alpine,51.0,2.0,HARD,15.0,True,1,14.0,True,,69.88,False,False,27.2,51.5,32.3,938.4,0.4,False,2021,8,Styrian Grand Prix
+OCO,Alpine,52.0,2.0,HARD,16.0,True,1,14.0,True,,70.085,False,False,27.3,53.1,30.6,938.4,0.3,False,2021,8,Styrian Grand Prix
+OCO,Alpine,53.0,2.0,HARD,17.0,True,1,15.0,True,,71.492,False,False,27.3,53.0,30.0,938.4,0.3,False,2021,8,Styrian Grand Prix
+OCO,Alpine,54.0,2.0,HARD,18.0,True,1,15.0,True,,71.675,False,False,27.0,53.0,30.0,938.3,0.1,False,2021,8,Styrian Grand Prix
+OCO,Alpine,55.0,2.0,HARD,19.0,True,1,15.0,True,,70.158,False,False,27.1,53.9,30.6,938.2,1.2,False,2021,8,Styrian Grand Prix
+OCO,Alpine,56.0,2.0,HARD,20.0,True,1,15.0,True,,70.359,False,False,27.1,53.9,30.8,938.3,0.4,False,2021,8,Styrian Grand Prix
+OCO,Alpine,57.0,2.0,HARD,21.0,True,1,15.0,True,,69.767,False,False,26.9,53.0,30.9,938.3,0.5,False,2021,8,Styrian Grand Prix
+OCO,Alpine,58.0,2.0,HARD,22.0,True,1,15.0,True,,69.922,False,False,27.0,52.9,30.8,938.3,0.7,False,2021,8,Styrian Grand Prix
+OCO,Alpine,59.0,2.0,HARD,23.0,True,1,15.0,True,,70.298,False,False,27.1,52.9,31.2,938.4,0.8,False,2021,8,Styrian Grand Prix
+OCO,Alpine,60.0,2.0,HARD,24.0,True,1,15.0,True,,70.399,False,False,27.2,53.1,31.4,938.4,0.7,False,2021,8,Styrian Grand Prix
+OCO,Alpine,61.0,2.0,HARD,25.0,True,1,15.0,True,,69.992,False,False,27.0,52.8,30.2,938.3,0.8,False,2021,8,Styrian Grand Prix
+OCO,Alpine,62.0,2.0,HARD,26.0,True,1,14.0,True,,70.107,False,False,26.9,52.4,31.5,938.3,0.5,False,2021,8,Styrian Grand Prix
+OCO,Alpine,63.0,2.0,HARD,27.0,True,1,14.0,True,,69.96,False,False,26.8,51.7,34.9,938.4,0.5,False,2021,8,Styrian Grand Prix
+OCO,Alpine,64.0,2.0,HARD,28.0,True,1,14.0,True,,69.805,False,False,26.7,50.6,36.4,938.3,0.8,False,2021,8,Styrian Grand Prix
+OCO,Alpine,65.0,2.0,HARD,29.0,True,1,14.0,True,,69.772,False,False,26.7,50.3,36.7,938.3,0.7,False,2021,8,Styrian Grand Prix
+OCO,Alpine,66.0,2.0,HARD,30.0,True,1,14.0,True,,70.001,False,False,26.7,49.6,38.2,938.2,0.8,False,2021,8,Styrian Grand Prix
+OCO,Alpine,67.0,2.0,HARD,31.0,True,1,14.0,True,,71.088,False,False,26.5,49.7,39.2,938.4,0.8,False,2021,8,Styrian Grand Prix
+OCO,Alpine,68.0,2.0,HARD,32.0,True,1,14.0,True,,69.832,False,False,26.4,50.6,39.5,938.3,0.8,False,2021,8,Styrian Grand Prix
+OCO,Alpine,69.0,2.0,HARD,33.0,True,1,14.0,True,,69.747,False,False,26.3,51.1,40.8,938.2,0.8,False,2021,8,Styrian Grand Prix
+OCO,Alpine,70.0,2.0,HARD,34.0,True,1,14.0,True,,69.576,False,False,26.2,51.2,42.3,938.3,0.7,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,1.0,1.0,MEDIUM,1.0,True,12,18.0,False,,83.17,False,False,26.5,51.5,35.0,938.5,0.0,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,2.0,1.0,MEDIUM,2.0,True,1,17.0,True,,73.034,False,False,26.5,51.5,35.5,938.5,0.2,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,3.0,1.0,MEDIUM,3.0,True,1,16.0,True,,73.004,False,False,26.6,52.3,34.4,938.6,0.4,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,4.0,1.0,MEDIUM,4.0,True,1,14.0,True,,71.342,False,False,26.6,51.8,34.4,938.6,0.2,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,5.0,1.0,MEDIUM,5.0,True,1,15.0,True,,71.994,False,False,26.6,51.8,32.3,938.6,0.4,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,6.0,1.0,MEDIUM,6.0,True,1,15.0,True,,71.709,False,False,26.6,52.2,32.3,938.6,0.2,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,7.0,1.0,MEDIUM,7.0,True,1,15.0,True,,71.6,False,False,26.5,52.5,33.3,938.5,0.1,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,8.0,1.0,MEDIUM,8.0,True,1,15.0,True,,72.059,False,False,26.6,52.3,32.7,938.5,0.3,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,9.0,1.0,MEDIUM,9.0,True,1,15.0,True,,72.268,False,False,26.7,52.3,33.6,938.6,0.3,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,10.0,1.0,MEDIUM,10.0,True,1,15.0,True,,71.804,False,False,26.7,53.1,32.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,11.0,1.0,MEDIUM,11.0,True,1,15.0,True,,71.377,False,False,26.9,53.3,31.9,938.5,0.0,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,12.0,1.0,MEDIUM,12.0,True,1,15.0,True,,71.495,False,False,26.9,53.2,31.5,938.6,0.3,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,13.0,1.0,MEDIUM,13.0,True,1,15.0,True,,71.689,False,False,27.1,53.7,30.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,14.0,1.0,MEDIUM,14.0,True,1,15.0,True,,71.9,False,False,26.9,53.7,31.7,938.6,0.2,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,15.0,1.0,MEDIUM,15.0,True,1,15.0,True,,71.7,False,False,26.8,53.4,32.6,938.5,0.7,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,16.0,1.0,MEDIUM,16.0,True,1,15.0,True,,71.577,False,False,26.9,53.9,32.3,938.4,0.3,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,17.0,1.0,MEDIUM,17.0,True,1,15.0,True,,71.371,False,False,27.1,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,18.0,1.0,MEDIUM,18.0,True,1,15.0,True,,72.07,False,False,27.3,54.4,31.3,938.5,0.2,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,19.0,1.0,MEDIUM,19.0,True,1,15.0,True,,71.711,False,False,27.2,54.2,31.5,938.5,0.2,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,20.0,1.0,MEDIUM,20.0,True,1,15.0,True,,71.669,False,False,27.1,54.4,32.1,938.5,0.4,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,21.0,1.0,MEDIUM,21.0,True,1,15.0,True,,71.644,False,False,27.0,54.3,31.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,22.0,1.0,MEDIUM,22.0,True,1,16.0,True,,72.527,False,False,27.0,54.2,31.1,938.5,0.2,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,23.0,1.0,MEDIUM,23.0,True,1,16.0,False,,75.053,True,False,26.5,53.5,32.6,938.5,0.2,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,24.0,2.0,HARD,1.0,True,1,17.0,False,,87.861,False,True,26.6,54.1,32.2,938.5,0.5,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,25.0,2.0,HARD,2.0,True,1,17.0,True,,71.172,False,False,26.4,54.1,32.1,938.5,0.4,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,26.0,2.0,HARD,3.0,True,1,15.0,True,,70.451,False,False,26.8,54.2,30.5,938.6,0.5,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,27.0,2.0,HARD,4.0,True,1,15.0,True,,70.374,False,False,27.0,53.5,30.7,938.4,0.2,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,28.0,2.0,HARD,5.0,True,1,15.0,True,,70.522,False,False,27.0,53.2,31.3,938.5,0.4,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,29.0,2.0,HARD,6.0,True,1,15.0,True,,70.295,False,False,27.1,53.2,32.0,938.6,0.2,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,30.0,2.0,HARD,7.0,True,1,15.0,True,,70.196,False,False,27.1,53.7,32.0,938.5,0.2,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,31.0,2.0,HARD,8.0,True,1,15.0,True,,70.306,False,False,27.2,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,32.0,2.0,HARD,9.0,True,1,15.0,True,,70.219,False,False,27.2,53.9,31.1,938.5,0.5,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,33.0,2.0,HARD,10.0,True,1,15.0,True,,70.133,False,False,27.2,53.1,31.0,938.5,0.5,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,34.0,2.0,HARD,11.0,True,1,15.0,True,,70.08,False,False,27.2,52.7,31.0,938.5,0.4,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,35.0,2.0,HARD,12.0,True,1,15.0,True,,70.25,False,False,26.9,52.0,31.9,938.5,0.3,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,36.0,2.0,HARD,13.0,True,1,15.0,True,,71.549,False,False,26.9,51.1,32.3,938.5,0.3,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,37.0,2.0,HARD,14.0,True,1,13.0,True,,70.04,False,False,26.9,50.5,32.4,938.3,0.1,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,38.0,2.0,HARD,15.0,True,1,12.0,True,,71.627,False,False,26.7,49.2,32.6,938.3,0.3,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,39.0,2.0,HARD,16.0,True,1,12.0,True,,69.723,False,False,26.6,48.7,33.3,938.5,0.2,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,40.0,2.0,HARD,17.0,True,1,12.0,True,,69.908,False,False,26.3,48.7,34.6,938.4,0.1,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,41.0,2.0,HARD,18.0,True,1,12.0,True,,69.866,False,False,26.3,48.1,33.9,938.4,0.3,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,42.0,2.0,HARD,19.0,True,1,11.0,True,,69.827,False,False,26.2,48.2,33.4,938.5,0.2,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,43.0,2.0,HARD,20.0,True,1,11.0,True,,69.922,False,False,26.2,48.1,33.4,938.3,0.4,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,44.0,2.0,HARD,21.0,True,1,11.0,True,,69.976,False,False,26.3,48.1,33.2,938.4,0.4,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,45.0,2.0,HARD,22.0,True,1,12.0,True,,71.26,False,False,26.4,48.2,33.0,938.4,0.5,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,46.0,2.0,HARD,23.0,True,1,12.0,True,,70.03,False,False,26.5,48.3,32.7,938.4,0.5,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,47.0,2.0,HARD,24.0,True,1,12.0,True,,70.171,False,False,26.8,48.5,32.9,938.4,0.6,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,48.0,2.0,HARD,25.0,True,1,12.0,True,,70.052,False,False,27.0,48.5,31.6,938.4,0.6,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,49.0,2.0,HARD,26.0,True,1,12.0,True,,70.044,False,False,27.1,49.7,31.6,938.4,0.5,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,50.0,2.0,HARD,27.0,True,1,12.0,True,,70.286,False,False,27.2,51.2,32.2,938.4,0.5,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,51.0,2.0,HARD,28.0,True,1,12.0,True,,70.069,False,False,27.2,51.5,32.3,938.4,0.4,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,52.0,2.0,HARD,29.0,True,1,12.0,True,,69.877,False,False,27.3,53.1,30.6,938.4,0.3,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,53.0,2.0,HARD,30.0,True,1,12.0,True,,70.037,False,False,27.3,53.0,30.0,938.4,0.3,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,54.0,2.0,HARD,31.0,True,1,12.0,True,,70.322,False,False,27.0,53.0,30.0,938.3,0.1,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,55.0,2.0,HARD,32.0,True,1,12.0,True,,70.718,False,False,26.9,53.4,30.6,938.2,0.5,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,56.0,2.0,HARD,33.0,True,1,12.0,True,,70.203,False,False,27.1,53.9,30.8,938.3,0.4,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,57.0,2.0,HARD,34.0,True,1,13.0,True,,71.176,False,False,26.9,53.0,30.9,938.3,0.5,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,58.0,2.0,HARD,35.0,True,1,14.0,True,,71.452,False,False,27.0,52.9,30.8,938.3,0.7,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,59.0,2.0,HARD,36.0,True,1,14.0,True,,71.769,False,False,27.1,52.9,31.2,938.4,0.8,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,60.0,2.0,HARD,37.0,True,1,14.0,True,,70.636,False,False,27.2,53.1,31.4,938.4,0.7,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,61.0,2.0,HARD,38.0,True,1,14.0,True,,70.305,False,False,27.0,52.8,30.2,938.3,0.8,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,62.0,2.0,HARD,39.0,True,1,15.0,True,,71.768,False,False,26.9,52.4,31.5,938.3,0.5,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,63.0,2.0,HARD,40.0,True,1,15.0,True,,70.508,False,False,26.8,51.7,34.9,938.4,0.5,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,64.0,2.0,HARD,41.0,True,1,15.0,True,,72.123,False,False,26.7,50.6,36.4,938.3,0.8,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,65.0,2.0,HARD,42.0,True,1,15.0,True,,70.256,False,False,26.7,50.3,36.7,938.3,0.7,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,66.0,2.0,HARD,43.0,True,1,15.0,True,,70.615,False,False,26.7,49.6,38.2,938.2,0.8,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,67.0,2.0,HARD,44.0,True,1,15.0,True,,70.514,False,False,26.5,49.7,39.2,938.4,0.8,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,68.0,2.0,HARD,45.0,True,1,15.0,True,,70.629,False,False,26.4,50.6,39.5,938.3,0.8,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,69.0,2.0,HARD,46.0,True,1,15.0,True,,70.427,False,False,26.3,51.1,40.8,938.2,0.8,False,2021,8,Styrian Grand Prix
+GIO,Alfa Romeo Racing,70.0,2.0,HARD,47.0,True,1,15.0,True,,70.636,False,False,26.2,51.2,42.3,938.3,0.7,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,1.0,1.0,MEDIUM,1.0,True,12,17.0,False,,81.602,False,False,26.5,51.5,35.0,938.5,0.0,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,2.0,1.0,MEDIUM,2.0,True,1,16.0,True,,74.258,False,False,26.5,51.5,35.5,938.5,0.2,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,3.0,1.0,MEDIUM,3.0,True,1,17.0,True,,74.098,False,False,26.6,52.3,34.4,938.6,0.4,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,4.0,1.0,MEDIUM,4.0,True,1,16.0,True,,72.273,False,False,26.6,51.8,34.4,938.6,0.2,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,5.0,1.0,MEDIUM,5.0,True,1,17.0,True,,72.183,False,False,26.6,51.8,32.3,938.6,0.4,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,6.0,1.0,MEDIUM,6.0,True,1,17.0,True,,72.279,False,False,26.6,52.2,32.3,938.6,0.2,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,7.0,1.0,MEDIUM,7.0,True,1,17.0,True,,72.253,False,False,26.5,52.2,33.5,938.5,0.3,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,8.0,1.0,MEDIUM,8.0,True,1,17.0,True,,72.493,False,False,26.6,52.3,32.7,938.5,0.3,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,9.0,1.0,MEDIUM,9.0,True,1,17.0,True,,72.49,False,False,26.7,52.3,33.6,938.6,0.3,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,10.0,1.0,MEDIUM,10.0,True,1,17.0,True,,72.627,False,False,26.7,53.1,32.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,11.0,1.0,MEDIUM,11.0,True,1,17.0,True,,72.566,False,False,26.9,53.3,31.9,938.5,0.0,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,12.0,1.0,MEDIUM,12.0,True,1,17.0,True,,72.518,False,False,27.0,53.2,31.7,938.6,0.2,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,13.0,1.0,MEDIUM,13.0,True,1,18.0,True,,73.21,False,False,27.1,53.7,30.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,14.0,1.0,MEDIUM,14.0,True,1,18.0,True,,72.524,False,False,26.9,53.7,31.7,938.6,0.2,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,15.0,1.0,MEDIUM,15.0,True,1,18.0,True,,72.412,False,False,26.8,53.4,32.6,938.5,0.7,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,16.0,1.0,MEDIUM,16.0,True,1,18.0,True,,72.431,False,False,26.9,53.9,32.3,938.4,0.3,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,17.0,1.0,MEDIUM,17.0,True,1,18.0,True,,72.513,False,False,27.1,54.4,32.0,938.5,0.5,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,18.0,1.0,MEDIUM,18.0,True,1,18.0,True,,72.272,False,False,27.3,54.4,31.3,938.5,0.2,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,19.0,1.0,MEDIUM,19.0,True,1,18.0,True,,73.229,False,False,27.2,54.2,31.5,938.5,0.2,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,20.0,1.0,MEDIUM,20.0,True,1,18.0,True,,72.366,False,False,27.1,54.4,32.1,938.5,0.4,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,21.0,1.0,MEDIUM,21.0,True,1,17.0,True,,72.694,False,False,27.0,54.3,31.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,22.0,1.0,MEDIUM,22.0,True,1,17.0,True,,71.455,False,False,26.8,53.8,32.3,938.5,0.3,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,23.0,1.0,MEDIUM,23.0,True,1,17.0,True,,73.658,False,False,26.5,53.5,32.6,938.5,0.2,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,24.0,1.0,MEDIUM,24.0,True,1,16.0,True,,71.861,False,False,26.6,54.1,32.2,938.5,0.5,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,25.0,1.0,MEDIUM,25.0,True,1,16.0,True,,74.178,False,False,26.4,54.1,32.1,938.5,0.4,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,26.0,1.0,MEDIUM,26.0,True,1,16.0,True,,72.83,False,False,26.8,54.2,30.5,938.6,0.5,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,27.0,1.0,MEDIUM,27.0,True,1,16.0,True,,71.819,False,False,27.0,53.5,30.7,938.4,0.2,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,28.0,1.0,MEDIUM,28.0,True,1,16.0,True,,71.673,False,False,27.0,53.2,31.3,938.5,0.4,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,29.0,1.0,MEDIUM,29.0,True,1,16.0,True,,71.831,False,False,27.1,53.2,32.0,938.6,0.2,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,30.0,1.0,MEDIUM,30.0,True,1,16.0,True,,72.755,False,False,27.1,53.7,32.0,938.5,0.2,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,31.0,1.0,MEDIUM,31.0,True,1,16.0,True,,71.826,False,False,27.2,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,32.0,1.0,MEDIUM,32.0,True,1,16.0,True,,72.703,False,False,27.2,53.9,31.1,938.5,0.5,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,33.0,1.0,MEDIUM,33.0,True,1,16.0,False,,74.883,True,False,27.2,53.1,31.0,938.5,0.5,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,34.0,2.0,HARD,1.0,True,1,17.0,False,,89.635,False,True,27.2,52.7,31.0,938.5,0.4,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,35.0,2.0,HARD,2.0,True,1,17.0,True,,70.371,False,False,26.9,51.1,32.3,938.5,0.3,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,36.0,2.0,HARD,3.0,True,1,17.0,True,,70.394,False,False,26.9,50.5,32.4,938.3,0.1,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,37.0,2.0,HARD,4.0,True,1,17.0,True,,70.553,False,False,26.7,49.8,32.6,938.3,0.5,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,38.0,2.0,HARD,5.0,True,1,17.0,True,,70.997,False,False,26.7,49.2,32.6,938.3,0.3,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,39.0,2.0,HARD,6.0,True,1,17.0,True,,70.67,False,False,26.6,48.7,33.3,938.5,0.2,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,40.0,2.0,HARD,7.0,True,1,17.0,True,,70.759,False,False,26.3,48.1,33.9,938.4,0.3,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,41.0,2.0,HARD,8.0,True,1,16.0,True,,70.928,False,False,26.2,48.2,33.4,938.5,0.2,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,42.0,2.0,HARD,9.0,True,1,16.0,True,,70.804,False,False,26.2,48.1,33.4,938.3,0.4,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,43.0,2.0,HARD,10.0,True,1,16.0,True,,70.845,False,False,26.2,48.1,33.4,938.3,0.3,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,44.0,2.0,HARD,11.0,True,1,16.0,True,,70.807,False,False,26.3,48.1,33.2,938.4,0.4,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,45.0,2.0,HARD,12.0,True,1,16.0,True,,71.04,False,False,26.4,48.2,33.0,938.4,0.5,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,46.0,2.0,HARD,13.0,True,1,16.0,True,,71.217,False,False,26.8,48.5,32.9,938.4,0.6,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,47.0,2.0,HARD,14.0,True,1,16.0,True,,71.135,False,False,27.0,48.5,31.6,938.4,0.6,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,48.0,2.0,HARD,15.0,True,1,16.0,True,,73.216,False,False,27.1,49.7,31.6,938.4,0.5,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,49.0,2.0,HARD,16.0,True,1,16.0,True,,72.573,False,False,27.1,50.4,32.2,938.4,0.2,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,50.0,2.0,HARD,17.0,True,1,16.0,True,,71.058,False,False,27.2,51.2,32.2,938.4,0.5,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,51.0,2.0,HARD,18.0,True,1,16.0,True,,72.923,False,False,27.3,53.1,30.6,938.4,0.3,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,52.0,2.0,HARD,19.0,True,1,16.0,True,,72.727,False,False,27.3,53.0,30.0,938.4,0.3,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,53.0,2.0,HARD,20.0,True,1,16.0,True,,70.691,False,False,27.0,53.0,30.0,938.3,0.1,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,54.0,2.0,HARD,21.0,True,1,16.0,True,,70.169,False,False,26.9,53.4,30.6,938.2,0.5,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,55.0,2.0,HARD,22.0,True,1,16.0,True,,70.145,False,False,27.1,53.9,30.6,938.2,1.2,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,56.0,2.0,HARD,23.0,True,1,16.0,True,,70.175,False,False,26.9,53.0,30.9,938.3,0.5,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,57.0,2.0,HARD,24.0,True,1,16.0,True,,70.005,False,False,27.0,52.9,30.8,938.3,0.7,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,58.0,2.0,HARD,25.0,True,1,16.0,True,,70.211,False,False,27.1,52.9,31.2,938.4,0.8,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,59.0,2.0,HARD,26.0,True,1,16.0,True,,70.256,False,False,27.2,53.1,31.4,938.4,0.7,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,60.0,2.0,HARD,27.0,True,1,16.0,True,,70.485,False,False,27.1,52.9,30.6,938.4,0.8,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,61.0,2.0,HARD,28.0,True,1,16.0,True,,72.079,False,False,27.0,52.8,30.2,938.3,0.8,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,62.0,2.0,HARD,29.0,True,1,16.0,True,,70.078,False,False,26.8,51.7,34.9,938.4,0.5,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,63.0,2.0,HARD,30.0,True,1,16.0,True,,70.541,False,False,26.7,50.6,36.4,938.3,0.8,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,64.0,2.0,HARD,31.0,True,1,16.0,True,,70.549,False,False,26.7,50.3,36.7,938.3,0.7,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,65.0,2.0,HARD,32.0,True,1,16.0,True,,70.629,False,False,26.7,49.6,38.2,938.2,0.8,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,66.0,2.0,HARD,33.0,True,1,16.0,True,,70.175,False,False,26.5,49.6,38.8,938.3,0.8,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,67.0,2.0,HARD,34.0,True,1,16.0,True,,70.184,False,False,26.5,49.7,39.2,938.4,0.8,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,68.0,2.0,HARD,35.0,True,1,16.0,True,,72.874,False,False,26.3,51.1,40.8,938.2,0.8,False,2021,8,Styrian Grand Prix
+MSC,Haas F1 Team,69.0,2.0,HARD,36.0,True,1,16.0,True,,73.2,False,False,26.2,51.2,42.3,938.3,0.7,False,2021,8,Styrian Grand Prix
+LAT,Williams,1.0,1.0,MEDIUM,1.0,True,12,19.0,False,,115.792,True,False,26.5,51.5,35.0,938.5,0.0,False,2021,8,Styrian Grand Prix
+LAT,Williams,2.0,2.0,SOFT,1.0,True,1,19.0,False,,93.471,False,True,26.7,52.5,34.7,938.6,0.4,False,2021,8,Styrian Grand Prix
+LAT,Williams,3.0,2.0,SOFT,2.0,True,1,19.0,True,,70.589,False,False,26.6,51.8,34.4,938.6,0.2,False,2021,8,Styrian Grand Prix
+LAT,Williams,4.0,2.0,SOFT,3.0,True,1,18.0,True,,70.789,False,False,26.6,51.8,32.3,938.6,0.4,False,2021,8,Styrian Grand Prix
+LAT,Williams,5.0,2.0,SOFT,4.0,True,1,19.0,True,,75.037,False,False,26.6,52.2,32.3,938.6,0.2,False,2021,8,Styrian Grand Prix
+LAT,Williams,6.0,2.0,SOFT,5.0,True,1,19.0,True,,71.681,False,False,26.5,52.5,33.3,938.5,0.1,False,2021,8,Styrian Grand Prix
+LAT,Williams,7.0,2.0,SOFT,6.0,True,1,19.0,True,,71.794,False,False,26.5,52.2,33.5,938.5,0.3,False,2021,8,Styrian Grand Prix
+LAT,Williams,8.0,2.0,SOFT,7.0,True,1,19.0,True,,71.802,False,False,26.7,52.3,33.6,938.6,0.3,False,2021,8,Styrian Grand Prix
+LAT,Williams,9.0,2.0,SOFT,8.0,True,1,19.0,True,,71.483,False,False,26.7,53.1,32.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+LAT,Williams,10.0,2.0,SOFT,9.0,True,1,19.0,True,,73.742,False,False,26.9,53.3,31.9,938.5,0.0,False,2021,8,Styrian Grand Prix
+LAT,Williams,11.0,2.0,SOFT,10.0,True,1,19.0,True,,75.167,False,False,26.9,53.2,31.5,938.6,0.3,False,2021,8,Styrian Grand Prix
+LAT,Williams,12.0,2.0,SOFT,11.0,True,1,19.0,True,,71.946,False,False,27.0,53.2,31.7,938.6,0.2,False,2021,8,Styrian Grand Prix
+LAT,Williams,13.0,2.0,SOFT,12.0,True,1,19.0,True,,71.941,False,False,26.9,53.7,31.7,938.6,0.2,False,2021,8,Styrian Grand Prix
+LAT,Williams,14.0,2.0,SOFT,13.0,True,1,19.0,True,,71.864,False,False,26.8,53.4,32.6,938.5,0.7,False,2021,8,Styrian Grand Prix
+LAT,Williams,15.0,2.0,SOFT,14.0,True,1,19.0,True,,71.565,False,False,26.9,53.9,32.3,938.4,0.3,False,2021,8,Styrian Grand Prix
+LAT,Williams,16.0,2.0,SOFT,15.0,True,1,19.0,True,,71.499,False,False,27.1,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+LAT,Williams,17.0,2.0,SOFT,16.0,True,1,19.0,True,,71.69,False,False,27.1,54.4,32.0,938.5,0.5,False,2021,8,Styrian Grand Prix
+LAT,Williams,18.0,2.0,SOFT,17.0,True,1,19.0,True,,71.705,False,False,27.2,54.2,31.5,938.5,0.2,False,2021,8,Styrian Grand Prix
+LAT,Williams,19.0,2.0,SOFT,18.0,True,1,19.0,True,,71.525,False,False,27.1,54.4,32.1,938.5,0.4,False,2021,8,Styrian Grand Prix
+LAT,Williams,20.0,2.0,SOFT,19.0,True,1,19.0,True,,71.304,False,False,27.0,54.3,31.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+LAT,Williams,21.0,2.0,SOFT,20.0,True,1,19.0,True,,71.363,False,False,27.0,54.2,31.1,938.5,0.2,False,2021,8,Styrian Grand Prix
+LAT,Williams,22.0,2.0,SOFT,21.0,True,1,19.0,True,,71.616,False,False,26.8,53.8,32.3,938.5,0.3,False,2021,8,Styrian Grand Prix
+LAT,Williams,23.0,2.0,SOFT,22.0,True,1,19.0,True,,71.808,False,False,26.6,54.1,32.2,938.5,0.5,False,2021,8,Styrian Grand Prix
+LAT,Williams,24.0,2.0,SOFT,23.0,True,1,19.0,True,,71.773,False,False,26.4,54.1,32.1,938.5,0.4,False,2021,8,Styrian Grand Prix
+LAT,Williams,25.0,2.0,SOFT,24.0,True,1,19.0,False,,75.151,True,False,26.7,54.2,30.9,938.5,0.3,False,2021,8,Styrian Grand Prix
+LAT,Williams,26.0,3.0,HARD,1.0,True,1,19.0,False,,88.392,False,True,26.8,54.2,30.5,938.6,0.5,False,2021,8,Styrian Grand Prix
+LAT,Williams,27.0,3.0,HARD,2.0,True,1,19.0,True,,74.562,False,False,27.0,53.2,31.3,938.5,0.4,False,2021,8,Styrian Grand Prix
+LAT,Williams,28.0,3.0,HARD,3.0,True,1,19.0,True,,74.987,False,False,27.1,53.2,32.0,938.6,0.2,False,2021,8,Styrian Grand Prix
+LAT,Williams,29.0,3.0,HARD,4.0,True,1,19.0,True,,70.534,False,False,27.1,53.7,32.0,938.5,0.2,False,2021,8,Styrian Grand Prix
+LAT,Williams,30.0,3.0,HARD,5.0,True,1,19.0,True,,70.233,False,False,27.2,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+LAT,Williams,31.0,3.0,HARD,6.0,True,1,19.0,True,,70.426,False,False,27.2,53.9,31.1,938.5,0.5,False,2021,8,Styrian Grand Prix
+LAT,Williams,32.0,3.0,HARD,7.0,True,1,19.0,True,,70.145,False,False,27.2,53.1,31.0,938.5,0.5,False,2021,8,Styrian Grand Prix
+LAT,Williams,33.0,3.0,HARD,8.0,True,1,19.0,True,,70.197,False,False,27.2,52.7,31.0,938.5,0.4,False,2021,8,Styrian Grand Prix
+LAT,Williams,34.0,3.0,HARD,9.0,True,1,19.0,True,,70.104,False,False,26.9,52.0,31.9,938.5,0.3,False,2021,8,Styrian Grand Prix
+LAT,Williams,35.0,3.0,HARD,10.0,True,1,19.0,True,,70.324,False,False,26.9,51.1,32.3,938.5,0.3,False,2021,8,Styrian Grand Prix
+LAT,Williams,36.0,3.0,HARD,11.0,True,1,19.0,True,,71.82,False,False,26.9,50.5,32.4,938.3,0.1,False,2021,8,Styrian Grand Prix
+LAT,Williams,37.0,3.0,HARD,12.0,True,1,18.0,True,,72.193,False,False,26.7,49.2,32.6,938.3,0.3,False,2021,8,Styrian Grand Prix
+LAT,Williams,38.0,3.0,HARD,13.0,True,1,18.0,True,,71.786,False,False,26.6,48.7,33.3,938.5,0.2,False,2021,8,Styrian Grand Prix
+LAT,Williams,39.0,3.0,HARD,14.0,True,1,18.0,True,,74.913,False,False,26.3,48.7,34.6,938.4,0.1,False,2021,8,Styrian Grand Prix
+LAT,Williams,40.0,3.0,HARD,15.0,True,1,18.0,True,,70.463,False,False,26.3,48.1,33.9,938.4,0.3,False,2021,8,Styrian Grand Prix
+LAT,Williams,41.0,3.0,HARD,16.0,True,1,18.0,True,,72.257,False,False,26.2,48.2,33.4,938.5,0.2,False,2021,8,Styrian Grand Prix
+LAT,Williams,42.0,3.0,HARD,17.0,True,1,18.0,True,,70.612,False,False,26.2,48.1,33.4,938.3,0.3,False,2021,8,Styrian Grand Prix
+LAT,Williams,43.0,3.0,HARD,18.0,True,1,18.0,True,,70.621,False,False,26.3,48.1,33.2,938.4,0.4,False,2021,8,Styrian Grand Prix
+LAT,Williams,44.0,3.0,HARD,19.0,True,1,18.0,True,,70.427,False,False,26.4,48.2,33.0,938.4,0.5,False,2021,8,Styrian Grand Prix
+LAT,Williams,45.0,3.0,HARD,20.0,True,1,18.0,True,,71.953,False,False,26.5,48.3,32.7,938.4,0.5,False,2021,8,Styrian Grand Prix
+LAT,Williams,46.0,3.0,HARD,21.0,True,1,18.0,True,,71.662,False,False,26.8,48.5,32.9,938.4,0.6,False,2021,8,Styrian Grand Prix
+LAT,Williams,47.0,3.0,HARD,22.0,True,1,18.0,True,,70.556,False,False,27.1,49.7,31.6,938.4,0.5,False,2021,8,Styrian Grand Prix
+LAT,Williams,48.0,3.0,HARD,23.0,True,1,18.0,True,,70.283,False,False,27.1,50.4,32.2,938.4,0.2,False,2021,8,Styrian Grand Prix
+LAT,Williams,49.0,3.0,HARD,24.0,True,1,18.0,True,,70.426,False,False,27.2,51.2,32.2,938.4,0.5,False,2021,8,Styrian Grand Prix
+LAT,Williams,50.0,3.0,HARD,25.0,True,1,18.0,True,,70.793,False,False,27.2,51.5,32.3,938.4,0.4,False,2021,8,Styrian Grand Prix
+LAT,Williams,51.0,3.0,HARD,26.0,True,1,18.0,True,,70.5,False,False,27.3,53.1,30.6,938.4,0.3,False,2021,8,Styrian Grand Prix
+LAT,Williams,52.0,3.0,HARD,27.0,True,1,18.0,True,,70.281,False,False,27.3,53.0,30.0,938.4,0.3,False,2021,8,Styrian Grand Prix
+LAT,Williams,53.0,3.0,HARD,28.0,True,1,18.0,True,,70.477,False,False,26.9,53.4,30.6,938.2,0.5,False,2021,8,Styrian Grand Prix
+LAT,Williams,54.0,3.0,HARD,29.0,True,1,18.0,True,,70.283,False,False,27.1,53.9,30.6,938.2,1.2,False,2021,8,Styrian Grand Prix
+LAT,Williams,55.0,3.0,HARD,30.0,True,1,18.0,True,,70.266,False,False,27.1,53.9,30.8,938.3,0.4,False,2021,8,Styrian Grand Prix
+LAT,Williams,56.0,3.0,HARD,31.0,True,1,18.0,True,,70.226,False,False,26.9,53.0,30.9,938.3,0.5,False,2021,8,Styrian Grand Prix
+LAT,Williams,57.0,3.0,HARD,32.0,True,1,18.0,True,,70.643,False,False,27.0,52.9,30.8,938.3,0.7,False,2021,8,Styrian Grand Prix
+LAT,Williams,58.0,3.0,HARD,33.0,True,1,18.0,True,,71.105,False,False,27.1,52.9,31.2,938.4,0.8,False,2021,8,Styrian Grand Prix
+LAT,Williams,59.0,3.0,HARD,34.0,True,1,18.0,True,,70.967,False,False,27.1,52.9,30.6,938.4,0.8,False,2021,8,Styrian Grand Prix
+LAT,Williams,60.0,3.0,HARD,35.0,True,1,18.0,True,,70.567,False,False,27.0,52.8,30.2,938.3,0.8,False,2021,8,Styrian Grand Prix
+LAT,Williams,61.0,3.0,HARD,36.0,True,1,18.0,True,,71.038,False,False,26.9,52.4,31.5,938.3,0.5,False,2021,8,Styrian Grand Prix
+LAT,Williams,62.0,3.0,HARD,37.0,True,1,18.0,True,,71.263,False,False,26.8,51.7,34.9,938.4,0.5,False,2021,8,Styrian Grand Prix
+LAT,Williams,63.0,3.0,HARD,38.0,True,1,17.0,True,,71.147,False,False,26.7,50.6,36.4,938.3,0.8,False,2021,8,Styrian Grand Prix
+LAT,Williams,64.0,3.0,HARD,39.0,True,1,17.0,True,,70.648,False,False,26.7,49.6,38.2,938.2,0.8,False,2021,8,Styrian Grand Prix
+LAT,Williams,65.0,3.0,HARD,40.0,True,1,17.0,True,,71.569,False,False,26.5,49.6,38.8,938.3,0.8,False,2021,8,Styrian Grand Prix
+LAT,Williams,66.0,3.0,HARD,41.0,True,1,17.0,True,,71.487,False,False,26.5,49.7,39.2,938.4,0.8,False,2021,8,Styrian Grand Prix
+LAT,Williams,67.0,3.0,HARD,42.0,True,1,17.0,True,,70.363,False,False,26.4,50.6,39.5,938.3,0.8,False,2021,8,Styrian Grand Prix
+LAT,Williams,68.0,3.0,HARD,43.0,True,1,17.0,True,,70.834,False,False,26.3,51.1,40.8,938.2,0.8,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,1.0,1.0,MEDIUM,1.0,True,12,16.0,False,,81.215,False,False,26.5,51.5,35.0,938.5,0.0,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,2.0,1.0,MEDIUM,2.0,True,1,15.0,True,,74.069,False,False,26.5,51.5,35.5,938.5,0.2,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,3.0,1.0,MEDIUM,3.0,True,1,15.0,True,,73.473,False,False,26.6,52.3,34.4,938.6,0.4,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,4.0,1.0,MEDIUM,4.0,True,1,15.0,True,,72.839,False,False,26.6,51.8,34.4,938.6,0.2,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,5.0,1.0,MEDIUM,5.0,True,1,16.0,True,,71.994,False,False,26.6,51.8,32.3,938.6,0.4,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,6.0,1.0,MEDIUM,6.0,True,1,16.0,True,,72.17,False,False,26.6,52.2,32.3,938.6,0.2,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,7.0,1.0,MEDIUM,7.0,True,1,16.0,True,,72.229,False,False,26.5,52.5,33.3,938.5,0.1,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,8.0,1.0,MEDIUM,8.0,True,1,16.0,True,,72.528,False,False,26.6,52.3,32.7,938.5,0.3,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,9.0,1.0,MEDIUM,9.0,True,1,16.0,True,,72.227,False,False,26.7,52.3,33.6,938.6,0.3,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,10.0,1.0,MEDIUM,10.0,True,1,16.0,True,,72.539,False,False,26.7,53.1,32.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,11.0,1.0,MEDIUM,11.0,True,1,16.0,True,,72.247,False,False,26.9,53.3,31.9,938.5,0.0,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,12.0,1.0,MEDIUM,12.0,True,1,16.0,True,,72.513,False,False,27.0,53.2,31.7,938.6,0.2,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,13.0,1.0,MEDIUM,13.0,True,1,16.0,True,,72.594,False,False,27.1,53.7,30.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,14.0,1.0,MEDIUM,14.0,True,1,17.0,True,,73.407,False,False,26.9,53.7,31.7,938.6,0.2,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,15.0,1.0,MEDIUM,15.0,True,1,17.0,True,,72.691,False,False,26.8,53.4,32.6,938.5,0.7,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,16.0,1.0,MEDIUM,16.0,True,1,17.0,True,,72.308,False,False,26.9,53.9,32.3,938.4,0.3,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,17.0,1.0,MEDIUM,17.0,True,1,17.0,True,,72.459,False,False,27.1,54.4,32.0,938.5,0.5,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,18.0,1.0,MEDIUM,18.0,True,1,17.0,True,,72.659,False,False,27.3,54.4,31.3,938.5,0.2,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,19.0,1.0,MEDIUM,19.0,True,1,17.0,True,,73.208,False,False,27.2,54.2,31.5,938.5,0.2,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,20.0,1.0,MEDIUM,20.0,True,1,17.0,True,,72.431,False,False,27.1,54.4,32.1,938.5,0.4,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,21.0,1.0,MEDIUM,21.0,True,1,18.0,False,,76.1,True,False,27.0,54.3,31.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,22.0,2.0,HARD,1.0,True,1,18.0,False,,91.879,False,True,26.8,53.8,32.3,938.5,0.3,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,23.0,2.0,HARD,2.0,True,1,18.0,True,,72.879,False,False,26.5,53.5,32.6,938.5,0.2,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,24.0,2.0,HARD,3.0,True,1,18.0,True,,72.036,False,False,26.6,54.1,32.2,938.5,0.5,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,25.0,2.0,HARD,4.0,True,1,18.0,True,,71.702,False,False,26.7,54.2,30.9,938.5,0.3,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,26.0,2.0,HARD,5.0,True,1,18.0,True,,71.943,False,False,26.8,54.2,30.5,938.6,0.5,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,27.0,2.0,HARD,6.0,True,1,17.0,True,,71.804,False,False,27.0,53.5,30.7,938.4,0.2,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,28.0,2.0,HARD,7.0,True,1,17.0,True,,71.708,False,False,27.0,53.2,31.3,938.5,0.4,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,29.0,2.0,HARD,8.0,True,1,17.0,True,,71.417,False,False,27.1,53.2,32.0,938.6,0.2,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,30.0,2.0,HARD,9.0,True,1,17.0,True,,71.611,False,False,27.2,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,31.0,2.0,HARD,10.0,True,1,17.0,True,,71.479,False,False,27.2,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,32.0,2.0,HARD,11.0,True,1,17.0,True,,72.583,False,False,27.2,53.9,31.1,938.5,0.5,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,33.0,2.0,HARD,12.0,True,1,17.0,True,,72.22,False,False,27.2,53.1,31.0,938.5,0.5,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,34.0,2.0,HARD,13.0,True,1,16.0,True,,71.297,False,False,27.2,52.7,31.0,938.5,0.4,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,35.0,2.0,HARD,14.0,True,1,16.0,True,,71.324,False,False,26.9,51.1,32.3,938.5,0.3,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,36.0,2.0,HARD,15.0,True,1,16.0,True,,71.258,False,False,26.9,50.5,32.4,938.3,0.1,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,37.0,2.0,HARD,16.0,True,1,16.0,True,,71.156,False,False,26.7,49.8,32.6,938.3,0.5,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,38.0,2.0,HARD,17.0,True,1,16.0,True,,71.172,False,False,26.7,49.2,32.6,938.3,0.3,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,39.0,2.0,HARD,18.0,True,1,16.0,True,,70.951,False,False,26.6,48.7,33.3,938.5,0.2,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,40.0,2.0,HARD,19.0,True,1,16.0,True,,71.075,False,False,26.3,48.1,33.9,938.4,0.3,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,41.0,2.0,HARD,20.0,True,1,17.0,True,,73.241,False,False,26.2,48.2,33.4,938.5,0.2,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,42.0,2.0,HARD,21.0,True,1,17.0,True,,71.812,False,False,26.2,48.1,33.4,938.3,0.4,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,43.0,2.0,HARD,22.0,True,1,17.0,True,,71.458,False,False,26.2,48.1,33.4,938.3,0.3,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,44.0,2.0,HARD,23.0,True,1,17.0,True,,71.283,False,False,26.3,48.1,33.2,938.4,0.4,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,45.0,2.0,HARD,24.0,True,1,17.0,True,,71.37,False,False,26.5,48.3,32.7,938.4,0.5,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,46.0,2.0,HARD,25.0,True,1,17.0,True,,72.175,False,False,26.8,48.5,32.9,938.4,0.6,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,47.0,2.0,HARD,26.0,True,1,17.0,True,,71.76,False,False,27.0,48.5,31.6,938.4,0.6,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,48.0,2.0,HARD,27.0,True,1,17.0,True,,72.311,False,False,27.1,49.7,31.6,938.4,0.5,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,49.0,2.0,HARD,28.0,True,1,17.0,True,,71.892,False,False,27.1,50.4,32.2,938.4,0.2,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,50.0,2.0,HARD,29.0,True,1,17.0,True,,73.478,False,False,27.2,51.5,32.3,938.4,0.4,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,51.0,2.0,HARD,30.0,True,1,17.0,True,,72.36,False,False,27.3,53.1,30.6,938.4,0.3,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,52.0,2.0,HARD,31.0,True,1,17.0,True,,71.949,False,False,27.3,53.0,30.0,938.4,0.3,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,53.0,2.0,HARD,32.0,True,1,17.0,True,,73.812,False,False,27.0,53.0,30.0,938.3,0.1,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,54.0,2.0,HARD,33.0,True,1,17.0,True,,76.211,False,False,26.9,53.4,30.6,938.2,0.5,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,55.0,2.0,HARD,34.0,True,1,17.0,True,,75.471,False,False,27.1,53.9,30.8,938.3,0.4,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,56.0,2.0,HARD,35.0,True,1,17.0,True,,72.978,False,False,26.9,53.0,30.9,938.3,0.5,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,57.0,2.0,HARD,36.0,True,1,17.0,True,,72.101,False,False,27.0,52.9,30.8,938.3,0.7,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,58.0,2.0,HARD,37.0,True,1,17.0,True,,72.055,False,False,27.1,52.9,31.2,938.4,0.8,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,59.0,2.0,HARD,38.0,True,1,17.0,True,,72.238,False,False,27.1,52.9,30.6,938.4,0.8,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,60.0,2.0,HARD,39.0,True,1,17.0,True,,72.698,False,False,27.0,52.8,30.2,938.3,0.8,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,61.0,2.0,HARD,40.0,True,1,17.0,True,,72.006,False,False,26.9,52.4,31.5,938.3,0.5,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,62.0,2.0,HARD,41.0,True,1,17.0,True,,71.943,False,False,26.8,51.7,34.9,938.4,0.5,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,63.0,2.0,HARD,42.0,True,1,18.0,True,,73.299,False,False,26.7,50.6,36.4,938.3,0.8,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,64.0,2.0,HARD,43.0,True,1,18.0,True,,72.136,False,False,26.7,49.6,38.2,938.2,0.8,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,65.0,2.0,HARD,44.0,True,1,18.0,True,,72.794,False,False,26.5,49.6,38.8,938.3,0.8,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,66.0,2.0,HARD,45.0,True,1,18.0,True,,73.097,False,False,26.5,49.7,39.2,938.4,0.8,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,67.0,2.0,HARD,46.0,True,1,18.0,True,,71.621,False,False,26.4,50.6,39.5,938.3,0.8,False,2021,8,Styrian Grand Prix
+MAZ,Haas F1 Team,68.0,2.0,HARD,47.0,True,1,18.0,True,,71.876,False,False,26.3,51.1,40.8,938.2,0.8,False,2021,8,Styrian Grand Prix
+RUS,Williams,1.0,1.0,MEDIUM,1.0,True,12,8.0,False,,78.529,False,False,26.5,51.5,35.0,938.5,0.0,False,2021,8,Styrian Grand Prix
+RUS,Williams,2.0,1.0,MEDIUM,2.0,True,1,8.0,True,,72.909,False,False,26.5,51.5,35.5,938.5,0.2,False,2021,8,Styrian Grand Prix
+RUS,Williams,3.0,1.0,MEDIUM,3.0,True,1,8.0,True,,72.054,False,False,26.6,52.3,34.4,938.6,0.4,False,2021,8,Styrian Grand Prix
+RUS,Williams,4.0,1.0,MEDIUM,4.0,True,1,7.0,True,,71.764,False,False,26.6,51.8,34.4,938.6,0.2,False,2021,8,Styrian Grand Prix
+RUS,Williams,5.0,1.0,MEDIUM,5.0,True,1,8.0,True,,71.423,False,False,26.6,51.8,32.3,938.6,0.4,False,2021,8,Styrian Grand Prix
+RUS,Williams,6.0,1.0,MEDIUM,6.0,True,1,8.0,True,,71.489,False,False,26.6,52.2,32.3,938.6,0.2,False,2021,8,Styrian Grand Prix
+RUS,Williams,7.0,1.0,MEDIUM,7.0,True,1,8.0,True,,71.805,False,False,26.5,52.5,33.3,938.5,0.1,False,2021,8,Styrian Grand Prix
+RUS,Williams,8.0,1.0,MEDIUM,8.0,True,1,8.0,True,,71.541,False,False,26.6,52.3,32.7,938.5,0.3,False,2021,8,Styrian Grand Prix
+RUS,Williams,9.0,1.0,MEDIUM,9.0,True,1,8.0,True,,71.669,False,False,26.7,52.3,33.6,938.6,0.3,False,2021,8,Styrian Grand Prix
+RUS,Williams,10.0,1.0,MEDIUM,10.0,True,1,8.0,True,,71.423,False,False,26.7,53.1,32.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+RUS,Williams,11.0,1.0,MEDIUM,11.0,True,1,8.0,True,,71.757,False,False,26.9,53.3,31.9,938.5,0.0,False,2021,8,Styrian Grand Prix
+RUS,Williams,12.0,1.0,MEDIUM,12.0,True,1,8.0,True,,71.89,False,False,26.9,53.2,31.5,938.6,0.3,False,2021,8,Styrian Grand Prix
+RUS,Williams,13.0,1.0,MEDIUM,13.0,True,1,8.0,True,,71.657,False,False,27.1,53.7,30.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+RUS,Williams,14.0,1.0,MEDIUM,14.0,True,1,8.0,True,,71.555,False,False,26.9,53.7,31.7,938.6,0.2,False,2021,8,Styrian Grand Prix
+RUS,Williams,15.0,1.0,MEDIUM,15.0,True,1,8.0,True,,71.614,False,False,26.8,53.4,32.6,938.5,0.7,False,2021,8,Styrian Grand Prix
+RUS,Williams,16.0,1.0,MEDIUM,16.0,True,1,8.0,True,,71.543,False,False,26.9,53.9,32.3,938.4,0.3,False,2021,8,Styrian Grand Prix
+RUS,Williams,17.0,1.0,MEDIUM,17.0,True,1,8.0,True,,72.0,False,False,27.1,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+RUS,Williams,18.0,1.0,MEDIUM,18.0,True,1,8.0,True,,71.821,False,False,27.3,54.4,31.3,938.5,0.2,False,2021,8,Styrian Grand Prix
+RUS,Williams,19.0,1.0,MEDIUM,19.0,True,1,8.0,True,,71.565,False,False,27.2,54.2,31.5,938.5,0.2,False,2021,8,Styrian Grand Prix
+RUS,Williams,20.0,1.0,MEDIUM,20.0,True,1,8.0,True,,71.471,False,False,27.1,54.4,32.1,938.5,0.4,False,2021,8,Styrian Grand Prix
+RUS,Williams,21.0,1.0,MEDIUM,21.0,True,1,8.0,True,,71.189,False,False,27.0,54.3,31.8,938.5,0.3,False,2021,8,Styrian Grand Prix
+RUS,Williams,22.0,1.0,MEDIUM,22.0,True,1,8.0,True,,71.204,False,False,27.0,54.2,31.1,938.5,0.2,False,2021,8,Styrian Grand Prix
+RUS,Williams,23.0,1.0,MEDIUM,23.0,True,1,8.0,True,,71.145,False,False,26.8,53.8,32.3,938.5,0.3,False,2021,8,Styrian Grand Prix
+RUS,Williams,24.0,1.0,MEDIUM,24.0,True,1,8.0,True,,71.228,False,False,26.6,54.1,32.2,938.5,0.5,False,2021,8,Styrian Grand Prix
+RUS,Williams,25.0,1.0,MEDIUM,25.0,True,1,11.0,False,,74.57,True,False,26.4,54.1,32.1,938.5,0.4,False,2021,8,Styrian Grand Prix
+RUS,Williams,26.0,2.0,HARD,1.0,True,1,17.0,False,,106.305,True,True,26.7,54.2,30.9,938.5,0.3,False,2021,8,Styrian Grand Prix
+RUS,Williams,27.0,3.0,HARD,2.0,False,1,18.0,False,,112.255,False,True,27.0,53.5,30.7,938.4,0.2,False,2021,8,Styrian Grand Prix
+RUS,Williams,28.0,3.0,HARD,3.0,False,1,18.0,True,,70.499,False,False,27.1,53.2,32.0,938.6,0.2,False,2021,8,Styrian Grand Prix
+RUS,Williams,29.0,3.0,HARD,4.0,False,1,18.0,True,,70.596,False,False,27.1,53.7,32.0,938.5,0.2,False,2021,8,Styrian Grand Prix
+RUS,Williams,30.0,3.0,HARD,5.0,False,1,18.0,True,,70.736,False,False,27.2,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+RUS,Williams,31.0,3.0,HARD,6.0,False,1,18.0,True,,71.425,False,False,27.2,53.9,32.0,938.5,0.3,False,2021,8,Styrian Grand Prix
+RUS,Williams,32.0,3.0,HARD,7.0,False,1,18.0,True,,71.512,False,False,27.2,53.9,31.1,938.5,0.5,False,2021,8,Styrian Grand Prix
+RUS,Williams,33.0,3.0,HARD,8.0,False,1,18.0,True,,71.009,False,False,27.2,52.7,31.0,938.5,0.4,False,2021,8,Styrian Grand Prix
+RUS,Williams,34.0,3.0,HARD,9.0,False,1,18.0,True,,70.878,False,False,26.9,52.0,31.9,938.5,0.3,False,2021,8,Styrian Grand Prix
+RUS,Williams,35.0,3.0,HARD,10.0,False,1,18.0,True,,71.073,False,False,26.9,51.1,32.3,938.5,0.3,False,2021,8,Styrian Grand Prix
+RUS,Williams,36.0,3.0,HARD,11.0,False,1,18.0,False,,78.351,True,False,26.9,50.5,32.4,938.3,0.1,False,2021,8,Styrian Grand Prix
+GAS,AlphaTauri,1.0,1.0,SOFT,4.0,False,12,20.0,False,,123.661,True,False,26.5,51.5,35.0,938.5,0.0,False,2021,8,Styrian Grand Prix

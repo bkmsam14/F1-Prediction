@@ -1,0 +1,1026 @@
+Driver,Team,LapNumber,Stint,Compound,TyreLife,FreshTyre,TrackStatus,Position,IsAccurate,Deleted,LapTimeSec,PitInLap,PitOutLap,AirTemp,TrackTemp,Humidity,Pressure,WindSpeed,Rainfall,Year,Round,EventName
+VER,Red Bull Racing,1.0,1.0,HARD,4.0,False,12,3.0,False,,95.298,False,False,24.2,42.9,61.2,1001.1,3.2,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,2.0,1.0,HARD,5.0,False,1,3.0,True,,91.968,False,False,24.5,42.6,61.2,1001.1,3.7,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,3.0,1.0,HARD,6.0,False,1,3.0,True,,91.972,False,False,24.9,42.8,59.9,1001.2,1.9,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,4.0,1.0,HARD,7.0,False,1,3.0,True,,92.125,False,False,24.9,43.1,59.4,1001.0,2.0,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,5.0,1.0,HARD,8.0,False,1,3.0,True,,92.251,False,False,24.9,43.0,59.8,1001.0,1.9,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,6.0,1.0,HARD,9.0,False,1,3.0,True,,92.045,False,False,25.1,43.3,58.7,1001.0,2.4,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,7.0,1.0,HARD,10.0,False,1,3.0,True,,92.159,False,False,25.1,43.1,58.3,1001.0,3.0,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,8.0,1.0,HARD,11.0,False,1,3.0,True,,92.17,False,False,25.1,43.1,58.4,1001.0,3.0,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,9.0,1.0,HARD,12.0,False,1,3.0,True,,92.449,False,False,25.4,43.4,57.8,1000.9,2.3,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,10.0,1.0,HARD,13.0,False,1,3.0,True,,92.36,False,False,25.5,43.8,58.3,1001.0,2.1,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,11.0,1.0,HARD,14.0,False,1,3.0,True,,92.56,False,False,25.5,44.0,58.5,1000.9,2.1,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,12.0,1.0,HARD,15.0,False,1,3.0,True,,92.942,False,False,25.7,44.0,57.3,1000.9,3.0,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,13.0,1.0,HARD,16.0,False,1,3.0,True,,92.588,False,False,25.7,43.5,56.8,1000.9,1.3,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,14.0,1.0,HARD,17.0,False,1,2.0,True,,92.234,False,False,25.5,42.9,57.4,1000.9,1.8,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,15.0,1.0,HARD,18.0,False,1,1.0,True,,92.096,False,False,25.5,43.3,58.3,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,16.0,1.0,HARD,19.0,False,1,1.0,True,,91.913,False,False,25.4,43.5,58.4,1000.9,2.3,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,17.0,1.0,HARD,20.0,False,1,1.0,True,,91.899,False,False,25.4,43.6,58.5,1000.8,2.1,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,18.0,1.0,HARD,21.0,False,1,1.0,True,,91.759,False,False,25.2,43.6,59.1,1001.0,2.4,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,19.0,1.0,HARD,22.0,False,1,1.0,True,,91.694,False,False,25.5,43.9,58.4,1000.9,1.8,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,20.0,1.0,HARD,23.0,False,1,1.0,True,,91.577,False,False,25.5,43.6,57.8,1000.9,2.5,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,21.0,1.0,HARD,24.0,False,1,1.0,True,,91.531,False,False,25.6,44.0,57.9,1000.8,2.3,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,22.0,1.0,HARD,25.0,False,1,1.0,True,,91.464,False,False,25.8,43.8,56.8,1001.0,2.1,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,23.0,1.0,HARD,26.0,False,1,1.0,True,,91.312,False,False,25.9,43.8,56.5,1000.9,1.0,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,24.0,1.0,HARD,27.0,False,1,1.0,True,,91.334,False,False,26.4,44.6,54.7,1000.9,1.0,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,25.0,1.0,HARD,28.0,False,1,1.0,True,,91.082,False,False,26.5,44.6,54.6,1000.9,1.8,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,26.0,1.0,HARD,29.0,False,1,1.0,False,,90.444,True,False,26.6,44.8,54.5,1000.9,1.4,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,27.0,2.0,MEDIUM,1.0,True,1,1.0,False,,111.114,False,True,26.7,44.4,55.0,1000.9,3.0,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,28.0,2.0,MEDIUM,2.0,True,1,1.0,True,,91.598,False,False,26.2,43.2,56.5,1000.8,3.3,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,29.0,2.0,MEDIUM,3.0,True,1,1.0,True,,91.294,False,False,25.9,43.6,56.8,1000.8,1.1,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,30.0,2.0,MEDIUM,4.0,True,1,1.0,True,,90.545,False,False,25.9,43.6,56.5,1000.9,1.5,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,31.0,2.0,MEDIUM,5.0,True,12,1.0,True,,90.361,False,False,25.8,43.6,57.1,1000.8,2.0,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,32.0,2.0,MEDIUM,6.0,True,1,1.0,False,,89.666,True,False,25.8,43.6,57.0,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,33.0,3.0,HARD,1.0,True,1,2.0,False,,111.315,False,True,25.6,43.2,58.2,1000.8,2.0,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,34.0,3.0,HARD,2.0,True,1,2.0,True,,90.892,False,False,25.6,43.2,57.7,1000.8,1.8,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,35.0,3.0,HARD,3.0,True,1,2.0,True,,90.809,False,False,26.0,43.7,56.8,1000.7,1.5,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,36.0,3.0,HARD,4.0,True,1,2.0,True,,90.985,False,False,26.5,45.1,54.8,1000.7,2.4,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,37.0,3.0,HARD,5.0,True,1,2.0,True,,90.791,False,False,26.8,44.3,54.5,1000.8,2.3,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,38.0,3.0,HARD,6.0,True,1,2.0,True,,90.471,False,False,26.6,44.0,54.9,1000.7,3.4,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,39.0,3.0,HARD,7.0,True,1,2.0,True,,90.682,False,False,26.4,43.7,55.3,1000.7,1.5,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,40.0,3.0,HARD,8.0,True,1,2.0,True,,90.174,False,False,26.2,43.6,56.2,1000.7,1.7,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,41.0,3.0,HARD,9.0,True,1,2.0,True,,90.153,False,False,26.3,43.7,55.7,1000.7,1.6,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,42.0,3.0,HARD,10.0,True,1,1.0,True,,90.102,False,False,26.4,43.7,56.1,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,43.0,3.0,HARD,11.0,True,1,1.0,True,,90.16,False,False,26.2,44.1,56.5,1000.7,2.4,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,44.0,3.0,HARD,12.0,True,1,1.0,True,,89.54,False,False,26.4,44.3,55.2,1000.7,2.0,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,45.0,3.0,HARD,13.0,True,1,1.0,True,,89.822,False,False,26.2,44.3,56.6,1000.8,1.4,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,46.0,3.0,HARD,14.0,True,1,1.0,True,,89.465,False,False,26.6,43.9,55.6,1000.7,1.4,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,47.0,3.0,HARD,15.0,True,1,1.0,True,,89.578,False,False,26.8,43.9,54.3,1000.7,3.0,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,48.0,3.0,HARD,16.0,True,1,1.0,True,,89.54,False,False,26.3,43.7,56.0,1000.6,3.1,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,49.0,3.0,HARD,17.0,True,1,1.0,True,,89.523,False,False,26.2,43.8,56.4,1000.8,2.5,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,50.0,3.0,HARD,18.0,True,1,1.0,True,,89.629,False,False,26.0,43.6,56.5,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,51.0,3.0,HARD,19.0,True,1,1.0,True,,90.013,False,False,25.9,43.2,57.4,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+VER,Red Bull Racing,52.0,3.0,HARD,20.0,True,1,1.0,True,,90.545,False,False,26.0,43.3,57.4,1000.8,1.5,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,1.0,1.0,MEDIUM,4.0,False,12,2.0,False,,93.847,False,False,24.2,42.9,61.2,1001.1,3.2,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,2.0,1.0,MEDIUM,5.0,False,1,2.0,True,,91.44,False,False,24.5,42.6,61.2,1001.1,3.7,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,3.0,1.0,MEDIUM,6.0,False,1,2.0,True,,91.448,False,False,24.9,42.8,59.9,1001.2,1.9,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,4.0,1.0,MEDIUM,7.0,False,1,2.0,True,,91.859,False,False,24.9,43.1,59.4,1001.0,2.0,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,5.0,1.0,MEDIUM,8.0,False,1,2.0,True,,92.698,False,False,24.9,43.0,59.8,1001.0,1.9,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,6.0,1.0,MEDIUM,9.0,False,1,2.0,True,,92.401,False,False,25.1,43.3,58.7,1001.0,2.4,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,7.0,1.0,MEDIUM,10.0,False,1,2.0,True,,92.352,False,False,25.1,43.1,58.3,1001.0,3.0,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,8.0,1.0,MEDIUM,11.0,False,1,2.0,True,,92.481,False,False,25.1,43.1,58.4,1001.0,3.0,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,9.0,1.0,MEDIUM,12.0,False,1,2.0,True,,92.685,False,False,25.4,43.4,57.8,1000.9,2.3,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,10.0,1.0,MEDIUM,13.0,False,1,2.0,True,,92.615,False,False,25.5,43.8,58.3,1001.0,2.1,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,11.0,1.0,MEDIUM,14.0,False,1,2.0,True,,92.752,False,False,25.5,44.0,58.5,1000.9,2.1,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,12.0,1.0,MEDIUM,15.0,False,1,2.0,True,,92.891,False,False,25.7,44.0,57.3,1000.9,3.0,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,13.0,1.0,MEDIUM,16.0,False,1,2.0,True,,92.782,False,False,25.7,43.5,56.8,1000.9,1.3,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,14.0,1.0,MEDIUM,17.0,False,1,1.0,False,,91.888,True,False,25.5,42.9,57.4,1000.9,1.8,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,15.0,2.0,HARD,1.0,True,1,5.0,False,,110.491,False,True,25.5,43.3,58.3,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,16.0,2.0,HARD,2.0,True,1,4.0,True,,91.423,False,False,25.4,43.6,57.8,1000.9,3.1,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,17.0,2.0,HARD,3.0,True,1,4.0,True,,91.441,False,False,25.4,43.6,58.5,1000.8,2.1,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,18.0,2.0,HARD,4.0,True,1,4.0,True,,91.595,False,False,25.4,44.0,58.3,1000.8,1.4,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,19.0,2.0,HARD,5.0,True,1,3.0,True,,91.602,False,False,25.5,43.9,58.4,1000.9,1.8,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,20.0,2.0,HARD,6.0,True,1,3.0,True,,92.118,False,False,25.5,43.6,57.8,1000.9,2.5,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,21.0,2.0,HARD,7.0,True,1,3.0,True,,92.435,False,False,25.6,44.0,57.9,1000.8,2.3,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,22.0,2.0,HARD,8.0,True,1,3.0,True,,92.213,False,False,25.8,43.8,56.8,1001.0,2.1,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,23.0,2.0,HARD,9.0,True,1,3.0,True,,92.175,False,False,25.9,43.8,56.5,1000.9,1.0,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,24.0,2.0,HARD,10.0,True,1,3.0,True,,93.531,False,False,26.4,44.6,54.7,1000.9,1.0,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,25.0,2.0,HARD,11.0,True,1,3.0,True,,92.658,False,False,26.6,44.6,54.3,1000.9,1.9,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,26.0,2.0,HARD,12.0,True,1,3.0,True,,92.333,False,False,26.6,44.8,54.5,1000.9,1.4,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,27.0,2.0,HARD,13.0,True,1,3.0,True,,92.341,False,False,26.4,43.7,55.4,1000.8,2.6,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,28.0,2.0,HARD,14.0,True,1,3.0,True,,91.643,False,False,26.2,43.2,56.5,1000.8,3.3,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,29.0,2.0,HARD,15.0,True,1,3.0,True,,91.702,False,False,25.9,43.6,56.8,1000.8,1.1,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,30.0,2.0,HARD,16.0,True,1,3.0,True,,91.217,False,False,25.9,43.6,56.5,1000.9,1.5,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,31.0,2.0,HARD,17.0,True,12,3.0,True,,91.325,False,False,25.8,43.6,57.1,1000.8,2.0,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,32.0,2.0,HARD,18.0,True,1,3.0,True,,90.688,False,False,25.8,43.6,57.0,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,33.0,2.0,HARD,19.0,True,1,1.0,True,,90.705,False,False,25.6,43.2,58.2,1000.8,2.0,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,34.0,2.0,HARD,20.0,True,1,1.0,True,,90.701,False,False,25.6,43.2,57.7,1000.8,1.8,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,35.0,2.0,HARD,21.0,True,1,1.0,True,,91.101,False,False,26.0,43.7,56.8,1000.7,1.5,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,36.0,2.0,HARD,22.0,True,1,1.0,True,,91.118,False,False,26.5,45.1,54.8,1000.7,2.4,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,37.0,2.0,HARD,23.0,True,1,1.0,True,,91.045,False,False,26.8,44.3,54.5,1000.8,2.3,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,38.0,2.0,HARD,24.0,True,1,1.0,True,,90.785,False,False,26.6,44.0,54.9,1000.7,3.4,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,39.0,2.0,HARD,25.0,True,1,1.0,True,,91.077,False,False,26.4,43.7,55.3,1000.7,1.5,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,40.0,2.0,HARD,26.0,True,1,1.0,True,,91.348,False,False,26.5,43.8,55.1,1000.6,2.6,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,41.0,2.0,HARD,27.0,True,1,1.0,False,,91.236,True,False,26.3,43.7,55.7,1000.7,1.6,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,42.0,3.0,HARD,1.0,True,1,4.0,False,,109.543,False,True,26.4,43.9,55.4,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,43.0,3.0,HARD,2.0,True,1,4.0,True,,88.451,False,False,26.2,44.1,56.5,1000.7,2.4,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,44.0,3.0,HARD,3.0,True,1,4.0,True,,89.625,False,False,26.4,44.3,55.2,1000.7,2.0,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,45.0,3.0,HARD,4.0,True,1,3.0,True,,89.997,False,False,26.2,44.3,56.6,1000.8,1.4,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,46.0,3.0,HARD,5.0,True,1,3.0,True,,88.599,False,False,26.6,43.9,55.6,1000.7,1.4,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,47.0,3.0,HARD,6.0,True,1,3.0,True,,89.363,False,False,26.8,43.9,54.3,1000.7,3.0,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,48.0,3.0,HARD,7.0,True,1,3.0,True,,88.882,False,False,26.1,43.7,57.0,1000.6,2.9,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,49.0,3.0,HARD,8.0,True,1,3.0,True,,89.887,False,False,26.2,43.8,56.4,1000.8,2.5,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,50.0,3.0,HARD,9.0,True,1,2.0,True,,89.795,False,False,26.0,43.2,56.5,1000.7,1.9,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,51.0,3.0,HARD,10.0,True,1,2.0,True,,90.613,False,False,25.9,43.2,57.4,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+HAM,Mercedes,52.0,3.0,HARD,11.0,True,1,2.0,True,,92.378,False,False,26.1,43.5,56.6,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,1.0,1.0,MEDIUM,4.0,False,12,1.0,False,,92.846,False,False,24.2,42.9,61.2,1001.1,3.2,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,2.0,1.0,MEDIUM,5.0,False,1,1.0,True,,91.384,False,False,24.5,42.6,61.2,1001.1,3.7,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,3.0,1.0,MEDIUM,6.0,False,1,1.0,True,,91.656,False,False,24.9,42.8,59.9,1001.2,1.9,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,4.0,1.0,MEDIUM,7.0,False,1,1.0,True,,91.562,False,False,24.9,43.1,59.4,1001.0,2.0,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,5.0,1.0,MEDIUM,8.0,False,1,1.0,True,,92.275,False,False,24.9,43.0,59.8,1001.0,1.9,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,6.0,1.0,MEDIUM,9.0,False,1,1.0,True,,92.752,False,False,25.1,43.3,58.7,1001.0,2.4,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,7.0,1.0,MEDIUM,10.0,False,1,1.0,True,,92.153,False,False,25.2,43.1,58.7,1001.0,3.5,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,8.0,1.0,MEDIUM,11.0,False,1,1.0,True,,92.574,False,False,25.1,43.1,58.4,1001.0,3.0,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,9.0,1.0,MEDIUM,12.0,False,1,1.0,True,,92.636,False,False,25.4,43.4,57.8,1000.9,2.3,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,10.0,1.0,MEDIUM,13.0,False,1,1.0,True,,92.583,False,False,25.5,43.8,58.3,1001.0,2.1,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,11.0,1.0,MEDIUM,14.0,False,1,1.0,True,,92.673,False,False,25.5,44.0,58.5,1000.9,2.1,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,12.0,1.0,MEDIUM,15.0,False,1,1.0,True,,92.503,False,False,25.7,44.0,57.3,1000.9,3.0,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,13.0,1.0,MEDIUM,16.0,False,1,1.0,False,,91.947,True,False,25.7,43.5,56.8,1000.9,1.3,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,14.0,2.0,HARD,1.0,True,1,6.0,False,,111.03,False,True,25.5,42.9,57.4,1000.9,1.8,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,15.0,2.0,HARD,2.0,True,1,4.0,True,,90.971,False,False,25.5,43.3,58.3,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,16.0,2.0,HARD,3.0,True,1,3.0,True,,90.85,False,False,25.4,43.6,57.8,1000.9,3.1,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,17.0,2.0,HARD,4.0,True,1,3.0,True,,91.761,False,False,25.4,43.6,58.5,1000.8,2.1,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,18.0,2.0,HARD,5.0,True,1,3.0,True,,91.558,False,False,25.4,44.0,58.3,1000.8,1.4,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,19.0,2.0,HARD,6.0,True,1,2.0,True,,92.038,False,False,25.5,43.9,58.4,1000.9,1.8,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,20.0,2.0,HARD,7.0,True,1,2.0,True,,91.909,False,False,25.5,43.6,57.8,1000.9,2.5,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,21.0,2.0,HARD,8.0,True,1,2.0,True,,92.938,False,False,25.6,44.0,57.9,1000.8,2.3,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,22.0,2.0,HARD,9.0,True,1,2.0,True,,92.544,False,False,25.8,43.8,56.8,1001.0,2.1,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,23.0,2.0,HARD,10.0,True,1,2.0,True,,92.075,False,False,25.9,43.8,56.5,1000.9,1.0,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,24.0,2.0,HARD,11.0,True,1,2.0,True,,91.832,False,False,26.4,44.6,54.7,1000.9,1.0,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,25.0,2.0,HARD,12.0,True,1,2.0,True,,92.044,False,False,26.5,44.6,54.6,1000.9,1.8,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,26.0,2.0,HARD,13.0,True,1,2.0,True,,92.192,False,False,26.6,44.8,54.5,1000.9,1.4,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,27.0,2.0,HARD,14.0,True,1,2.0,True,,92.697,False,False,26.4,43.7,55.4,1000.8,2.6,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,28.0,2.0,HARD,15.0,True,1,2.0,True,,92.31,False,False,26.2,43.2,56.5,1000.8,3.3,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,29.0,2.0,HARD,16.0,True,1,2.0,True,,90.976,False,False,25.9,43.6,56.8,1000.8,1.1,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,30.0,2.0,HARD,17.0,True,1,2.0,True,,90.544,False,False,25.9,43.6,56.5,1000.9,1.5,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,31.0,2.0,HARD,18.0,True,12,2.0,True,,90.437,False,False,25.8,43.6,57.1,1000.8,2.0,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,32.0,2.0,HARD,19.0,True,1,2.0,False,,90.071,True,False,25.8,43.6,57.0,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,33.0,3.0,HARD,1.0,True,1,3.0,False,,110.959,False,True,25.6,43.2,58.2,1000.8,2.0,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,34.0,3.0,HARD,2.0,True,1,3.0,True,,90.998,False,False,25.6,43.2,57.7,1000.8,1.8,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,35.0,3.0,HARD,3.0,True,1,3.0,True,,90.966,False,False,26.0,43.7,56.8,1000.7,1.5,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,36.0,3.0,HARD,4.0,True,1,3.0,True,,90.912,False,False,26.6,45.0,55.0,1000.8,1.7,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,37.0,3.0,HARD,5.0,True,1,3.0,True,,90.606,False,False,26.8,44.3,54.5,1000.8,2.3,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,38.0,3.0,HARD,6.0,True,1,3.0,True,,91.014,False,False,26.5,43.7,55.4,1000.7,3.0,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,39.0,3.0,HARD,7.0,True,1,3.0,True,,90.997,False,False,26.4,43.7,55.3,1000.7,1.5,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,40.0,3.0,HARD,8.0,True,1,3.0,True,,90.612,False,False,26.2,43.6,56.2,1000.7,1.7,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,41.0,3.0,HARD,9.0,True,1,3.0,True,,90.627,False,False,26.3,43.7,55.7,1000.7,1.6,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,42.0,3.0,HARD,10.0,True,1,2.0,True,,90.477,False,False,26.4,43.7,56.1,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,43.0,3.0,HARD,11.0,True,1,2.0,True,,90.672,False,False,26.2,44.1,56.5,1000.7,2.4,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,44.0,3.0,HARD,12.0,True,1,2.0,True,,89.765,False,False,26.4,44.3,55.2,1000.7,2.0,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,45.0,3.0,HARD,13.0,True,1,2.0,True,,89.814,False,False,26.2,44.3,56.6,1000.8,1.4,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,46.0,3.0,HARD,14.0,True,1,2.0,True,,89.944,False,False,26.6,43.9,55.6,1000.7,1.4,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,47.0,3.0,HARD,15.0,True,1,2.0,True,,90.929,False,False,26.8,43.9,54.3,1000.7,3.0,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,48.0,3.0,HARD,16.0,True,1,2.0,True,,90.026,False,False,26.1,43.7,57.0,1000.6,2.9,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,49.0,3.0,HARD,17.0,True,1,2.0,True,,90.554,False,False,26.2,43.8,56.4,1000.8,2.5,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,50.0,3.0,HARD,18.0,True,1,3.0,True,,92.282,False,False,26.0,43.2,56.5,1000.7,1.9,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,51.0,3.0,HARD,19.0,True,1,3.0,True,,93.333,False,False,25.9,43.2,57.4,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+BOT,Mercedes,52.0,3.0,HARD,20.0,True,1,3.0,True,,95.416,False,False,26.1,43.5,56.6,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,1.0,1.0,MEDIUM,4.0,False,12,10.0,False,,100.456,False,False,24.2,42.9,61.2,1001.1,3.2,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,2.0,1.0,MEDIUM,5.0,False,1,10.0,True,,94.324,False,False,24.5,42.6,61.2,1001.1,3.7,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,3.0,1.0,MEDIUM,6.0,False,1,10.0,True,,93.93,False,False,24.9,43.0,59.9,1001.1,1.9,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,4.0,1.0,MEDIUM,7.0,False,1,10.0,True,,93.672,False,False,24.9,43.1,59.4,1001.0,2.0,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,5.0,1.0,MEDIUM,8.0,False,1,10.0,True,,93.703,False,False,25.0,43.0,59.4,1001.0,3.3,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,6.0,1.0,MEDIUM,9.0,False,1,10.0,True,,93.392,False,False,25.1,43.3,58.7,1001.0,2.4,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,7.0,1.0,MEDIUM,10.0,False,1,9.0,True,,93.191,False,False,25.1,43.1,58.3,1001.0,3.0,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,8.0,1.0,MEDIUM,11.0,False,1,8.0,True,,93.057,False,False,25.1,43.1,58.4,1001.0,3.0,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,9.0,1.0,MEDIUM,12.0,False,1,8.0,True,,92.831,False,False,25.4,43.4,57.8,1000.9,2.3,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,10.0,1.0,MEDIUM,13.0,False,1,8.0,True,,93.132,False,False,25.5,43.8,58.3,1001.0,2.1,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,11.0,1.0,MEDIUM,14.0,False,1,8.0,True,,92.946,False,False,25.5,44.0,58.5,1000.9,2.1,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,12.0,1.0,MEDIUM,15.0,False,1,8.0,True,,92.915,False,False,25.7,44.0,57.2,1000.9,2.7,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,13.0,1.0,MEDIUM,16.0,False,1,7.0,True,,92.429,False,False,25.7,43.5,56.8,1000.9,1.3,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,14.0,1.0,MEDIUM,17.0,False,1,7.0,True,,92.68,False,False,25.4,42.9,57.9,1001.0,1.5,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,15.0,1.0,MEDIUM,18.0,False,1,6.0,True,,93.151,False,False,25.5,43.3,58.3,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,16.0,1.0,MEDIUM,19.0,False,1,5.0,True,,92.252,False,False,25.4,43.6,57.8,1000.9,3.1,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,17.0,1.0,MEDIUM,20.0,False,1,5.0,True,,92.711,False,False,25.4,43.6,58.5,1000.8,2.1,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,18.0,1.0,MEDIUM,21.0,False,1,5.0,False,,91.751,True,False,25.4,44.0,58.3,1000.8,1.4,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,19.0,2.0,HARD,1.0,True,1,12.0,False,,113.869,False,True,25.5,43.9,58.4,1000.9,1.8,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,20.0,2.0,HARD,2.0,True,1,10.0,True,,91.776,False,False,25.5,43.6,57.8,1000.9,2.5,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,21.0,2.0,HARD,3.0,True,1,10.0,True,,91.79,False,False,25.9,44.0,56.8,1000.9,2.5,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,22.0,2.0,HARD,4.0,True,1,10.0,True,,91.467,False,False,25.8,43.8,56.8,1001.0,2.1,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,23.0,2.0,HARD,5.0,True,1,7.0,True,,91.378,False,False,26.3,44.5,55.0,1000.9,1.7,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,24.0,2.0,HARD,6.0,True,1,7.0,True,,91.567,False,False,26.4,44.6,54.7,1000.9,1.0,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,25.0,2.0,HARD,7.0,True,1,7.0,True,,91.364,False,False,26.6,44.6,54.3,1000.9,1.9,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,26.0,2.0,HARD,8.0,True,1,7.0,True,,91.398,False,False,26.6,44.8,54.5,1000.9,1.4,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,27.0,2.0,HARD,9.0,True,1,6.0,True,,91.012,False,False,26.4,43.7,55.4,1000.8,2.6,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,28.0,2.0,HARD,10.0,True,1,6.0,True,,90.804,False,False,26.2,43.2,56.5,1000.8,3.3,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,29.0,2.0,HARD,11.0,True,1,6.0,True,,90.668,False,False,25.9,43.6,56.8,1000.8,1.1,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,30.0,2.0,HARD,12.0,True,1,6.0,True,,90.731,False,False,25.9,43.6,56.5,1000.9,1.5,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,31.0,2.0,HARD,13.0,True,12,5.0,True,,90.704,False,False,25.8,43.6,57.1,1000.8,2.0,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,32.0,2.0,HARD,14.0,True,1,4.0,True,,90.629,False,False,25.8,43.6,57.0,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,33.0,2.0,HARD,15.0,True,1,4.0,True,,91.415,False,False,25.6,43.2,58.2,1000.8,2.0,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,34.0,2.0,HARD,16.0,True,1,4.0,True,,91.201,False,False,25.7,43.5,57.6,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,35.0,2.0,HARD,17.0,True,1,4.0,True,,90.978,False,False,26.0,43.7,56.8,1000.7,1.5,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,36.0,2.0,HARD,18.0,True,1,4.0,True,,90.952,False,False,26.6,45.0,55.0,1000.8,1.7,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,37.0,2.0,HARD,19.0,True,1,4.0,True,,90.911,False,False,26.8,44.3,54.5,1000.8,2.3,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,38.0,2.0,HARD,20.0,True,1,4.0,True,,90.638,False,False,26.5,43.7,55.4,1000.7,3.0,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,39.0,2.0,HARD,21.0,True,1,4.0,True,,90.552,False,False,26.4,43.7,55.3,1000.7,1.5,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,40.0,2.0,HARD,22.0,True,1,4.0,True,,90.753,False,False,26.2,43.6,56.2,1000.7,1.7,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,41.0,2.0,HARD,23.0,True,1,4.0,True,,91.054,False,False,26.3,43.7,55.7,1000.7,1.6,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,42.0,2.0,HARD,24.0,True,1,3.0,True,,91.212,False,False,26.4,43.7,56.1,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,43.0,2.0,HARD,25.0,True,1,3.0,True,,91.122,False,False,26.2,44.1,56.5,1000.7,2.4,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,44.0,2.0,HARD,26.0,True,1,3.0,True,,90.832,False,False,26.4,44.3,55.2,1000.7,2.0,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,45.0,2.0,HARD,27.0,True,1,4.0,True,,91.719,False,False,26.2,44.3,56.6,1000.8,1.4,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,46.0,2.0,HARD,28.0,True,1,4.0,True,,91.513,False,False,26.6,43.9,55.6,1000.7,1.4,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,47.0,2.0,HARD,29.0,True,1,4.0,True,,91.373,False,False,26.8,43.9,54.3,1000.7,3.0,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,48.0,2.0,HARD,30.0,True,1,4.0,True,,91.602,False,False,26.1,43.7,57.0,1000.6,2.9,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,49.0,2.0,HARD,31.0,True,1,4.0,True,,92.063,False,False,26.2,43.8,56.4,1000.8,2.5,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,50.0,2.0,HARD,32.0,True,1,4.0,True,,94.054,False,False,26.0,43.2,56.5,1000.7,1.9,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,51.0,2.0,HARD,33.0,True,1,4.0,True,,93.817,False,False,25.9,43.2,57.4,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+LEC,Ferrari,52.0,2.0,HARD,34.0,True,1,4.0,True,,91.841,False,False,26.1,43.5,56.6,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,1.0,1.0,MEDIUM,4.0,False,12,9.0,False,,99.919,False,False,24.2,42.9,61.2,1001.1,3.2,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,2.0,1.0,MEDIUM,5.0,False,1,9.0,True,,94.083,False,False,24.5,42.6,61.2,1001.1,3.7,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,3.0,1.0,MEDIUM,6.0,False,1,9.0,True,,93.802,False,False,24.9,43.0,59.9,1001.1,1.9,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,4.0,1.0,MEDIUM,7.0,False,1,9.0,True,,93.617,False,False,24.9,43.1,59.4,1001.0,2.0,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,5.0,1.0,MEDIUM,8.0,False,1,9.0,True,,93.703,False,False,25.0,43.0,59.4,1001.0,3.3,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,6.0,1.0,MEDIUM,9.0,False,1,9.0,False,,93.049,True,False,25.1,43.3,58.7,1001.0,2.4,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,7.0,2.0,HARD,1.0,True,1,20.0,False,,112.422,False,True,25.1,43.1,58.3,1001.0,3.0,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,8.0,2.0,HARD,2.0,True,1,19.0,True,,91.989,False,False,25.3,43.6,58.2,1000.9,1.9,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,9.0,2.0,HARD,3.0,True,1,18.0,True,,93.411,False,False,25.4,43.4,57.8,1000.9,2.3,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,10.0,2.0,HARD,4.0,True,1,16.0,True,,94.107,False,False,25.4,43.8,58.1,1000.9,1.9,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,11.0,2.0,HARD,5.0,True,1,16.0,True,,93.877,False,False,25.5,44.0,58.5,1000.9,2.1,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,12.0,2.0,HARD,6.0,True,1,16.0,True,,94.029,False,False,25.7,44.0,57.2,1000.9,2.7,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,13.0,2.0,HARD,7.0,True,1,15.0,True,,94.436,False,False,25.7,43.5,56.8,1000.9,1.3,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,14.0,2.0,HARD,8.0,True,1,15.0,True,,92.244,False,False,25.4,42.9,57.9,1001.0,1.5,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,15.0,2.0,HARD,9.0,True,1,15.0,True,,92.269,False,False,25.4,43.5,58.4,1000.9,2.3,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,16.0,2.0,HARD,10.0,True,1,15.0,True,,92.74,False,False,25.4,43.6,57.8,1000.9,3.1,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,17.0,2.0,HARD,11.0,True,1,15.0,True,,93.676,False,False,25.2,43.6,59.1,1001.0,2.4,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,18.0,2.0,HARD,12.0,True,1,14.0,True,,93.557,False,False,25.4,44.0,58.3,1000.8,1.4,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,19.0,2.0,HARD,13.0,True,1,14.0,True,,94.195,False,False,25.4,43.6,58.9,1000.9,2.2,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,20.0,2.0,HARD,14.0,True,1,13.0,True,,93.35,False,False,25.5,43.6,57.8,1000.9,2.5,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,21.0,2.0,HARD,15.0,True,1,12.0,True,,92.358,False,False,25.9,44.0,56.8,1000.9,2.5,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,22.0,2.0,HARD,16.0,True,1,12.0,True,,91.785,False,False,25.8,43.8,56.8,1001.0,2.1,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,23.0,2.0,HARD,17.0,True,1,9.0,True,,91.376,False,False,26.3,44.5,55.0,1000.9,1.7,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,24.0,2.0,HARD,18.0,True,1,9.0,True,,91.742,False,False,26.4,44.6,54.7,1000.9,1.0,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,25.0,2.0,HARD,19.0,True,1,9.0,True,,91.685,False,False,26.6,44.6,54.3,1000.9,1.9,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,26.0,2.0,HARD,20.0,True,1,9.0,True,,91.728,False,False,26.7,44.4,55.0,1000.9,3.0,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,27.0,2.0,HARD,21.0,True,1,8.0,True,,92.17,False,False,26.4,43.7,55.4,1000.8,2.6,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,28.0,2.0,HARD,22.0,True,1,8.0,True,,91.826,False,False,26.0,43.4,56.4,1000.9,2.7,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,29.0,2.0,HARD,23.0,True,1,7.0,True,,91.133,False,False,25.9,43.6,56.8,1000.8,1.1,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,30.0,2.0,HARD,24.0,True,1,7.0,False,,90.44,True,False,25.7,43.6,57.2,1000.8,1.9,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,31.0,3.0,HARD,1.0,True,12,11.0,False,,111.242,False,True,25.8,43.6,57.1,1000.8,2.0,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,32.0,3.0,HARD,2.0,True,1,11.0,True,,91.045,False,False,25.5,43.6,57.8,1000.8,1.8,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,33.0,3.0,HARD,3.0,True,1,11.0,True,,91.852,False,False,25.6,43.2,58.2,1000.8,2.0,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,34.0,3.0,HARD,4.0,True,1,10.0,True,,91.993,False,False,25.7,43.5,57.6,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,35.0,3.0,HARD,5.0,True,1,8.0,True,,91.103,False,False,26.5,45.1,54.8,1000.7,2.4,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,36.0,3.0,HARD,6.0,True,1,7.0,True,,90.548,False,False,26.6,45.0,55.0,1000.8,1.7,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,37.0,3.0,HARD,7.0,True,1,7.0,True,,90.103,False,False,26.6,44.0,54.9,1000.7,3.4,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,38.0,3.0,HARD,8.0,True,1,7.0,True,,90.154,False,False,26.5,43.7,55.4,1000.7,3.0,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,39.0,3.0,HARD,9.0,True,1,7.0,True,,90.36,False,False,26.5,43.8,55.1,1000.6,2.6,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,40.0,3.0,HARD,10.0,True,1,7.0,True,,90.245,False,False,26.2,43.6,56.2,1000.7,1.7,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,41.0,3.0,HARD,11.0,True,1,7.0,True,,89.899,False,False,26.4,43.9,55.4,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,42.0,3.0,HARD,12.0,True,1,7.0,True,,89.986,False,False,26.4,43.7,56.1,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,43.0,3.0,HARD,13.0,True,1,7.0,True,,89.719,False,False,26.3,44.1,56.6,1000.6,0.7,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,44.0,3.0,HARD,14.0,True,1,7.0,True,,89.91,False,False,26.4,44.3,55.2,1000.7,2.0,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,45.0,3.0,HARD,15.0,True,1,6.0,True,,90.004,False,False,26.4,44.1,55.9,1000.7,1.4,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,46.0,3.0,HARD,16.0,True,1,6.0,True,,89.477,False,False,26.6,43.9,55.6,1000.7,1.4,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,47.0,3.0,HARD,17.0,True,1,6.0,True,,89.877,False,False,26.3,43.7,56.0,1000.6,3.1,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,48.0,3.0,HARD,18.0,True,1,6.0,True,,89.949,False,False,26.1,43.7,57.0,1000.6,2.9,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,49.0,3.0,HARD,19.0,True,1,6.0,True,,90.255,False,False,26.0,43.6,56.5,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,50.0,3.0,HARD,20.0,True,1,5.0,True,,90.184,False,False,26.0,43.2,56.5,1000.7,1.9,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,51.0,3.0,HARD,21.0,True,1,5.0,True,,89.832,False,False,26.0,43.3,57.4,1000.8,1.5,False,2020,5,70th Anniversary Grand Prix
+ALB,Red Bull Racing,52.0,3.0,HARD,22.0,True,1,5.0,True,,92.684,False,False,26.1,43.5,56.6,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,1.0,1.0,MEDIUM,4.0,False,12,5.0,False,,96.874,False,False,24.2,42.9,61.2,1001.1,3.2,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,2.0,1.0,MEDIUM,5.0,False,1,5.0,True,,93.22,False,False,24.5,42.6,61.2,1001.1,3.7,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,3.0,1.0,MEDIUM,6.0,False,1,5.0,True,,92.868,False,False,24.9,42.8,59.9,1001.2,1.9,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,4.0,1.0,MEDIUM,7.0,False,1,5.0,True,,93.207,False,False,24.9,43.1,59.4,1001.0,2.0,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,5.0,1.0,MEDIUM,8.0,False,1,5.0,True,,93.187,False,False,25.0,43.0,59.4,1001.0,3.3,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,6.0,1.0,MEDIUM,9.0,False,1,5.0,True,,93.881,False,False,25.1,43.3,58.7,1001.0,2.4,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,7.0,1.0,MEDIUM,10.0,False,1,5.0,True,,93.24,False,False,25.1,43.1,58.3,1001.0,3.0,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,8.0,1.0,MEDIUM,11.0,False,1,5.0,True,,93.161,False,False,25.1,43.1,58.4,1001.0,3.0,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,9.0,1.0,MEDIUM,12.0,False,1,5.0,True,,93.154,False,False,25.4,43.4,57.8,1000.9,2.3,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,10.0,1.0,MEDIUM,13.0,False,1,5.0,True,,92.657,False,False,25.5,43.8,58.3,1001.0,2.1,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,11.0,1.0,MEDIUM,14.0,False,1,5.0,True,,92.728,False,False,25.5,44.0,58.5,1000.9,2.1,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,12.0,1.0,MEDIUM,15.0,False,1,5.0,True,,92.949,False,False,25.7,44.0,57.3,1000.9,3.0,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,13.0,1.0,MEDIUM,16.0,False,1,5.0,True,,92.626,False,False,25.7,43.5,56.8,1000.9,1.3,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,14.0,1.0,MEDIUM,17.0,False,1,4.0,True,,92.457,False,False,25.4,42.9,57.9,1001.0,1.5,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,15.0,1.0,MEDIUM,18.0,False,1,3.0,True,,91.952,False,False,25.5,43.3,58.3,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,16.0,1.0,MEDIUM,19.0,False,1,2.0,True,,91.994,False,False,25.4,43.6,57.8,1000.9,3.1,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,17.0,1.0,MEDIUM,20.0,False,1,2.0,True,,92.263,False,False,25.4,43.6,58.5,1000.8,2.1,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,18.0,1.0,MEDIUM,21.0,False,1,2.0,False,,91.536,True,False,25.4,44.0,58.3,1000.8,1.4,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,19.0,2.0,HARD,1.0,True,1,6.0,False,,111.312,False,True,25.5,43.9,58.4,1000.9,1.8,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,20.0,2.0,HARD,2.0,True,1,6.0,True,,92.38,False,False,25.5,43.6,57.8,1000.9,2.5,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,21.0,2.0,HARD,3.0,True,1,6.0,True,,92.392,False,False,25.9,44.0,56.8,1000.9,2.5,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,22.0,2.0,HARD,4.0,True,1,6.0,True,,92.395,False,False,25.8,43.8,56.8,1001.0,2.1,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,23.0,2.0,HARD,5.0,True,1,5.0,True,,92.509,False,False,26.3,44.5,55.0,1000.9,1.7,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,24.0,2.0,HARD,6.0,True,1,5.0,True,,92.24,False,False,26.4,44.6,54.7,1000.9,1.0,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,25.0,2.0,HARD,7.0,True,1,5.0,True,,91.905,False,False,26.6,44.6,54.3,1000.9,1.9,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,26.0,2.0,HARD,8.0,True,1,5.0,True,,91.928,False,False,26.6,44.8,54.5,1000.9,1.4,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,27.0,2.0,HARD,9.0,True,1,5.0,True,,91.546,False,False,26.4,43.7,55.4,1000.8,2.6,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,28.0,2.0,HARD,10.0,True,1,5.0,True,,91.467,False,False,26.2,43.2,56.5,1000.8,3.3,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,29.0,2.0,HARD,11.0,True,1,5.0,True,,91.342,False,False,25.9,43.6,56.8,1000.8,1.1,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,30.0,2.0,HARD,12.0,True,1,5.0,True,,91.043,False,False,25.9,43.6,56.5,1000.9,1.5,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,31.0,2.0,HARD,13.0,True,12,4.0,False,,90.379,True,False,25.8,43.6,57.1,1000.8,2.0,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,32.0,3.0,HARD,1.0,True,1,6.0,False,,109.924,False,True,25.8,43.6,57.0,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,33.0,3.0,HARD,2.0,True,1,6.0,True,,91.249,False,False,25.6,43.2,58.2,1000.8,2.0,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,34.0,3.0,HARD,3.0,True,1,6.0,True,,90.881,False,False,25.7,43.5,57.6,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,35.0,3.0,HARD,4.0,True,1,6.0,True,,90.958,False,False,26.0,43.7,56.8,1000.7,1.5,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,36.0,3.0,HARD,5.0,True,1,6.0,True,,91.252,False,False,26.6,45.0,55.0,1000.8,1.7,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,37.0,3.0,HARD,6.0,True,1,6.0,True,,91.304,False,False,26.8,44.3,54.5,1000.8,2.3,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,38.0,3.0,HARD,7.0,True,1,6.0,True,,91.501,False,False,26.5,43.7,55.4,1000.7,3.0,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,39.0,3.0,HARD,8.0,True,1,6.0,True,,91.406,False,False,26.4,43.7,55.3,1000.7,1.5,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,40.0,3.0,HARD,9.0,True,1,6.0,True,,91.122,False,False,26.2,43.6,56.2,1000.7,1.7,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,41.0,3.0,HARD,10.0,True,1,6.0,True,,91.43,False,False,26.3,43.7,55.7,1000.7,1.6,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,42.0,3.0,HARD,11.0,True,1,6.0,True,,91.52,False,False,26.4,43.7,56.1,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,43.0,3.0,HARD,12.0,True,1,6.0,True,,91.686,False,False,26.2,44.1,56.5,1000.7,2.4,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,44.0,3.0,HARD,13.0,True,1,6.0,True,,91.67,False,False,26.4,44.3,55.2,1000.7,2.0,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,45.0,3.0,HARD,14.0,True,1,5.0,True,,90.877,False,False,26.2,44.3,56.6,1000.8,1.4,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,46.0,3.0,HARD,15.0,True,1,5.0,True,,90.948,False,False,26.6,43.9,55.6,1000.7,1.4,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,47.0,3.0,HARD,16.0,True,1,5.0,True,,90.962,False,False,26.3,43.7,56.0,1000.6,3.1,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,48.0,3.0,HARD,17.0,True,1,5.0,True,,91.128,False,False,26.1,43.7,57.0,1000.6,2.9,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,49.0,3.0,HARD,18.0,True,1,5.0,True,,91.094,False,False,26.0,43.6,56.5,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,50.0,3.0,HARD,19.0,True,1,6.0,True,,92.345,False,False,26.0,43.2,56.5,1000.7,1.9,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,51.0,3.0,HARD,20.0,True,1,6.0,True,,91.967,False,False,26.0,43.3,57.4,1000.8,1.5,False,2020,5,70th Anniversary Grand Prix
+STR,Racing Point,52.0,3.0,HARD,21.0,True,1,6.0,True,,92.515,False,False,26.1,43.5,56.6,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,1.0,1.0,MEDIUM,4.0,False,12,4.0,False,,96.138,False,False,24.2,42.9,61.2,1001.1,3.2,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,2.0,1.0,MEDIUM,5.0,False,1,4.0,True,,92.833,False,False,24.5,42.6,61.2,1001.1,3.7,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,3.0,1.0,MEDIUM,6.0,False,1,4.0,True,,92.482,False,False,24.9,42.8,59.9,1001.2,1.9,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,4.0,1.0,MEDIUM,7.0,False,1,4.0,True,,93.226,False,False,24.9,43.1,59.4,1001.0,2.0,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,5.0,1.0,MEDIUM,8.0,False,1,4.0,True,,92.868,False,False,25.0,43.0,59.4,1001.0,3.3,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,6.0,1.0,MEDIUM,9.0,False,1,4.0,True,,92.989,False,False,25.1,43.3,58.7,1001.0,2.4,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,7.0,1.0,MEDIUM,10.0,False,1,4.0,True,,93.492,False,False,25.1,43.1,58.3,1001.0,3.0,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,8.0,1.0,MEDIUM,11.0,False,1,4.0,True,,93.277,False,False,25.1,43.1,58.4,1001.0,3.0,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,9.0,1.0,MEDIUM,12.0,False,1,4.0,True,,93.05,False,False,25.4,43.4,57.8,1000.9,2.3,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,10.0,1.0,MEDIUM,13.0,False,1,4.0,True,,92.848,False,False,25.5,43.8,58.3,1001.0,2.1,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,11.0,1.0,MEDIUM,14.0,False,1,4.0,True,,92.493,False,False,25.5,44.0,58.5,1000.9,2.1,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,12.0,1.0,MEDIUM,15.0,False,1,4.0,True,,92.962,False,False,25.7,44.0,57.3,1000.9,3.0,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,13.0,1.0,MEDIUM,16.0,False,1,4.0,True,,92.548,False,False,25.7,43.5,56.8,1000.9,1.3,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,14.0,1.0,MEDIUM,17.0,False,1,3.0,True,,92.339,False,False,25.5,42.9,57.4,1000.9,1.8,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,15.0,1.0,MEDIUM,18.0,False,1,2.0,False,,91.718,True,False,25.5,43.3,58.3,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,16.0,2.0,HARD,1.0,True,1,7.0,False,,111.76,False,True,25.4,43.6,57.8,1000.9,3.1,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,17.0,2.0,HARD,2.0,True,1,7.0,True,,91.99,False,False,25.4,43.6,58.5,1000.8,2.1,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,18.0,2.0,HARD,3.0,True,1,7.0,True,,91.996,False,False,25.4,44.0,58.3,1000.8,1.4,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,19.0,2.0,HARD,4.0,True,1,5.0,True,,92.311,False,False,25.5,43.9,58.4,1000.9,1.8,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,20.0,2.0,HARD,5.0,True,1,5.0,True,,92.024,False,False,25.5,43.6,57.8,1000.9,2.5,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,21.0,2.0,HARD,6.0,True,1,5.0,True,,92.539,False,False,25.9,44.0,56.8,1000.9,2.5,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,22.0,2.0,HARD,7.0,True,1,5.0,True,,92.855,False,False,25.8,43.8,56.8,1001.0,2.1,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,23.0,2.0,HARD,8.0,True,1,4.0,True,,92.33,False,False,26.3,44.5,55.0,1000.9,1.7,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,24.0,2.0,HARD,9.0,True,1,4.0,True,,91.987,False,False,26.4,44.6,54.7,1000.9,1.0,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,25.0,2.0,HARD,10.0,True,1,4.0,True,,92.054,False,False,26.6,44.6,54.3,1000.9,1.9,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,26.0,2.0,HARD,11.0,True,1,4.0,True,,92.178,False,False,26.6,44.8,54.5,1000.9,1.4,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,27.0,2.0,HARD,12.0,True,1,4.0,True,,91.489,False,False,26.4,43.7,55.4,1000.8,2.6,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,28.0,2.0,HARD,13.0,True,1,4.0,True,,91.407,False,False,26.2,43.2,56.5,1000.8,3.3,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,29.0,2.0,HARD,14.0,True,1,4.0,True,,91.088,False,False,25.9,43.6,56.8,1000.8,1.1,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,30.0,2.0,HARD,15.0,True,1,4.0,False,,90.474,True,False,25.9,43.6,56.5,1000.9,1.5,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,31.0,3.0,HARD,1.0,True,12,6.0,False,,110.153,False,True,25.8,43.6,57.1,1000.8,2.0,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,32.0,3.0,HARD,2.0,True,1,5.0,True,,90.834,False,False,25.5,43.6,57.8,1000.8,1.8,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,33.0,3.0,HARD,3.0,True,1,5.0,True,,91.037,False,False,25.6,43.2,58.2,1000.8,2.0,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,34.0,3.0,HARD,4.0,True,1,5.0,True,,91.155,False,False,25.7,43.5,57.6,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,35.0,3.0,HARD,5.0,True,1,5.0,True,,90.788,False,False,26.0,43.7,56.8,1000.7,1.5,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,36.0,3.0,HARD,6.0,True,1,5.0,True,,91.189,False,False,26.6,45.0,55.0,1000.8,1.7,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,37.0,3.0,HARD,7.0,True,1,5.0,True,,91.643,False,False,26.8,44.3,54.5,1000.8,2.3,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,38.0,3.0,HARD,8.0,True,1,5.0,True,,91.492,False,False,26.5,43.7,55.4,1000.7,3.0,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,39.0,3.0,HARD,9.0,True,1,5.0,True,,91.179,False,False,26.4,43.7,55.3,1000.7,1.5,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,40.0,3.0,HARD,10.0,True,1,5.0,True,,90.939,False,False,26.2,43.6,56.2,1000.7,1.7,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,41.0,3.0,HARD,11.0,True,1,5.0,True,,91.485,False,False,26.3,43.7,55.7,1000.7,1.6,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,42.0,3.0,HARD,12.0,True,1,5.0,True,,91.889,False,False,26.4,43.7,56.1,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,43.0,3.0,HARD,13.0,True,1,5.0,True,,91.363,False,False,26.2,44.1,56.5,1000.7,2.4,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,44.0,3.0,HARD,14.0,True,1,5.0,False,,91.426,True,False,26.4,44.3,55.2,1000.7,2.0,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,45.0,4.0,SOFT,3.0,False,1,7.0,False,,110.849,False,True,26.2,44.3,56.6,1000.8,1.4,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,46.0,4.0,SOFT,4.0,False,1,7.0,True,,90.893,False,False,26.6,43.9,55.6,1000.7,1.4,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,47.0,4.0,SOFT,5.0,False,1,7.0,True,,91.083,False,False,26.3,43.7,56.0,1000.6,3.1,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,48.0,4.0,SOFT,6.0,False,1,7.0,True,,90.627,False,False,26.1,43.7,57.0,1000.6,2.9,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,49.0,4.0,SOFT,7.0,False,1,7.0,True,,90.785,False,False,26.0,43.6,56.5,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,50.0,4.0,SOFT,8.0,False,1,7.0,True,,90.547,False,False,26.0,43.2,56.5,1000.7,1.9,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,51.0,4.0,SOFT,9.0,False,1,7.0,True,,92.756,False,False,26.0,43.3,57.4,1000.8,1.5,False,2020,5,70th Anniversary Grand Prix
+HUL,Racing Point,52.0,4.0,SOFT,10.0,False,1,7.0,True,,90.087,False,False,26.1,43.5,56.6,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,1.0,1.0,MEDIUM,1.0,True,12,12.0,False,,101.495,False,False,24.2,42.9,61.2,1001.1,3.2,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,2.0,1.0,MEDIUM,2.0,True,1,12.0,True,,95.198,False,False,24.5,42.6,61.2,1001.1,3.7,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,3.0,1.0,MEDIUM,3.0,True,1,12.0,True,,94.245,False,False,24.9,43.0,59.9,1001.1,1.9,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,4.0,1.0,MEDIUM,4.0,True,1,12.0,True,,94.268,False,False,24.9,43.1,59.4,1001.0,2.0,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,5.0,1.0,MEDIUM,5.0,True,1,12.0,True,,94.234,False,False,25.0,43.0,59.4,1001.0,3.3,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,6.0,1.0,MEDIUM,6.0,True,1,12.0,True,,94.355,False,False,25.1,43.3,58.7,1001.0,2.4,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,7.0,1.0,MEDIUM,7.0,True,1,11.0,True,,94.129,False,False,25.1,43.1,58.3,1001.0,3.0,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,8.0,1.0,MEDIUM,8.0,True,1,10.0,True,,94.225,False,False,25.1,43.1,58.4,1001.0,3.0,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,9.0,1.0,MEDIUM,9.0,True,1,10.0,True,,94.0,False,False,25.4,43.4,57.8,1000.9,2.3,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,10.0,1.0,MEDIUM,10.0,True,1,10.0,True,,93.892,False,False,25.4,43.8,58.1,1000.9,1.9,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,11.0,1.0,MEDIUM,11.0,True,1,10.0,True,,93.853,False,False,25.5,44.0,58.5,1000.9,2.1,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,12.0,1.0,MEDIUM,12.0,True,1,10.0,True,,93.863,False,False,25.7,44.0,57.2,1000.9,2.7,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,13.0,1.0,MEDIUM,13.0,True,1,9.0,True,,93.297,False,False,25.7,43.5,56.8,1000.9,1.3,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,14.0,1.0,MEDIUM,14.0,True,1,9.0,True,,93.04,False,False,25.4,42.9,57.9,1001.0,1.5,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,15.0,1.0,MEDIUM,15.0,True,1,8.0,True,,93.04,False,False,25.5,43.3,58.3,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,16.0,1.0,MEDIUM,16.0,True,1,8.0,True,,93.086,False,False,25.4,43.6,57.8,1000.9,3.1,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,17.0,1.0,MEDIUM,17.0,True,1,8.0,True,,92.953,False,False,25.4,43.6,58.5,1000.8,2.1,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,18.0,1.0,MEDIUM,18.0,True,1,8.0,True,,92.832,False,False,25.4,44.0,58.3,1000.8,1.4,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,19.0,1.0,MEDIUM,19.0,True,1,7.0,True,,92.621,False,False,25.4,43.6,58.9,1000.9,2.2,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,20.0,1.0,MEDIUM,20.0,True,1,7.0,True,,92.607,False,False,25.5,43.6,57.8,1000.9,2.5,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,21.0,1.0,MEDIUM,21.0,True,1,7.0,True,,92.559,False,False,25.9,44.0,56.8,1000.9,2.5,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,22.0,1.0,MEDIUM,22.0,True,1,7.0,False,,91.772,True,False,25.8,43.8,56.8,1001.0,2.1,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,23.0,2.0,HARD,1.0,True,1,11.0,False,,111.722,False,True,26.3,44.5,55.0,1000.9,1.7,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,24.0,2.0,HARD,2.0,True,1,10.0,True,,92.275,False,False,26.5,44.6,54.6,1000.9,1.8,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,25.0,2.0,HARD,3.0,True,1,10.0,True,,92.154,False,False,26.6,44.6,54.3,1000.9,1.9,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,26.0,2.0,HARD,4.0,True,1,10.0,True,,92.607,False,False,26.7,44.4,55.0,1000.9,3.0,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,27.0,2.0,HARD,5.0,True,1,9.0,True,,91.835,False,False,26.4,43.7,55.4,1000.8,2.6,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,28.0,2.0,HARD,6.0,True,1,9.0,True,,92.702,False,False,26.0,43.4,56.4,1000.9,2.7,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,29.0,2.0,HARD,7.0,True,1,9.0,True,,92.747,False,False,25.9,43.6,56.8,1000.8,1.1,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,30.0,2.0,HARD,8.0,True,1,8.0,True,,93.049,False,False,25.7,43.6,57.2,1000.8,1.9,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,31.0,2.0,HARD,9.0,True,12,8.0,True,,93.957,False,False,25.8,43.6,57.1,1000.8,2.0,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,32.0,2.0,HARD,10.0,True,1,8.0,True,,92.285,False,False,25.5,43.6,57.8,1000.8,1.8,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,33.0,2.0,HARD,11.0,True,1,8.0,True,,92.265,False,False,25.6,43.2,58.2,1000.8,2.0,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,34.0,2.0,HARD,12.0,True,1,8.0,True,,92.313,False,False,25.7,43.5,57.6,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,35.0,2.0,HARD,13.0,True,1,9.0,True,,93.366,False,False,26.5,45.1,54.8,1000.7,2.4,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,36.0,2.0,HARD,14.0,True,1,8.0,True,,93.134,False,False,26.6,45.0,55.0,1000.8,1.7,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,37.0,2.0,HARD,15.0,True,1,8.0,True,,92.582,False,False,26.6,44.0,54.9,1000.7,3.4,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,38.0,2.0,HARD,16.0,True,1,8.0,True,,92.425,False,False,26.5,43.7,55.4,1000.7,3.0,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,39.0,2.0,HARD,17.0,True,1,8.0,True,,92.419,False,False,26.5,43.8,55.1,1000.6,2.6,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,40.0,2.0,HARD,18.0,True,1,8.0,True,,91.76,False,False,26.2,43.6,56.2,1000.7,1.7,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,41.0,2.0,HARD,19.0,True,1,8.0,True,,92.199,False,False,26.4,43.9,55.4,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,42.0,2.0,HARD,20.0,True,1,8.0,True,,91.609,False,False,26.4,43.7,56.1,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,43.0,2.0,HARD,21.0,True,1,8.0,True,,91.118,False,False,26.3,44.1,56.6,1000.6,0.7,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,44.0,2.0,HARD,22.0,True,1,8.0,True,,91.397,False,False,26.4,44.3,55.2,1000.7,2.0,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,45.0,2.0,HARD,23.0,True,1,8.0,True,,91.041,False,False,26.4,44.1,55.9,1000.7,1.4,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,46.0,2.0,HARD,24.0,True,1,8.0,True,,91.29,False,False,26.6,43.9,55.6,1000.7,1.4,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,47.0,2.0,HARD,25.0,True,1,8.0,True,,91.412,False,False,26.3,43.7,56.0,1000.6,3.1,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,48.0,2.0,HARD,26.0,True,1,8.0,True,,91.206,False,False,26.1,43.7,57.0,1000.6,2.9,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,49.0,2.0,HARD,27.0,True,1,8.0,True,,90.877,False,False,26.0,43.6,56.5,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,50.0,2.0,HARD,28.0,True,1,8.0,True,,90.575,False,False,25.9,43.2,57.4,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,51.0,2.0,HARD,29.0,True,1,8.0,True,,90.829,False,False,26.0,43.3,57.4,1000.8,1.5,False,2020,5,70th Anniversary Grand Prix
+OCO,Renault,52.0,2.0,HARD,30.0,True,1,8.0,True,,92.052,False,False,25.9,43.5,57.3,1000.6,1.5,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,1.0,1.0,MEDIUM,4.0,False,12,8.0,False,,99.451,False,False,24.2,42.9,61.2,1001.1,3.2,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,2.0,1.0,MEDIUM,5.0,False,1,8.0,True,,93.816,False,False,24.5,42.6,61.2,1001.1,3.7,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,3.0,1.0,MEDIUM,6.0,False,1,8.0,True,,93.862,False,False,24.9,42.8,59.9,1001.2,1.9,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,4.0,1.0,MEDIUM,7.0,False,1,8.0,True,,93.357,False,False,24.9,43.1,59.4,1001.0,2.0,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,5.0,1.0,MEDIUM,8.0,False,1,8.0,True,,93.901,False,False,25.0,43.0,59.4,1001.0,3.3,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,6.0,1.0,MEDIUM,9.0,False,1,8.0,True,,93.435,False,False,25.1,43.3,58.7,1001.0,2.4,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,7.0,1.0,MEDIUM,10.0,False,1,8.0,True,,93.758,False,False,25.1,43.1,58.3,1001.0,3.0,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,8.0,1.0,MEDIUM,11.0,False,1,7.0,True,,93.181,False,False,25.1,43.1,58.4,1001.0,3.0,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,9.0,1.0,MEDIUM,12.0,False,1,7.0,True,,92.752,False,False,25.4,43.4,57.8,1000.9,2.3,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,10.0,1.0,MEDIUM,13.0,False,1,7.0,True,,93.128,False,False,25.5,43.8,58.3,1001.0,2.1,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,11.0,1.0,MEDIUM,14.0,False,1,7.0,True,,92.827,False,False,25.5,44.0,58.5,1000.9,2.1,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,12.0,1.0,MEDIUM,15.0,False,1,7.0,False,,92.315,True,False,25.7,44.0,57.2,1000.9,2.7,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,13.0,2.0,HARD,1.0,True,1,13.0,False,,112.18,False,True,25.7,43.5,56.8,1000.9,1.3,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,14.0,2.0,HARD,2.0,True,1,13.0,True,,92.347,False,False,25.4,42.9,57.9,1001.0,1.5,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,15.0,2.0,HARD,3.0,True,1,13.0,True,,93.051,False,False,25.5,43.3,58.3,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,16.0,2.0,HARD,4.0,True,1,13.0,True,,93.572,False,False,25.4,43.6,57.8,1000.9,3.1,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,17.0,2.0,HARD,5.0,True,1,13.0,True,,93.245,False,False,25.2,43.6,59.1,1001.0,2.4,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,18.0,2.0,HARD,6.0,True,1,12.0,True,,92.43,False,False,25.4,44.0,58.3,1000.8,1.4,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,19.0,2.0,HARD,7.0,True,1,11.0,True,,93.188,False,False,25.4,43.6,58.9,1000.9,2.2,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,20.0,2.0,HARD,8.0,True,1,11.0,True,,93.661,False,False,25.5,43.6,57.8,1000.9,2.5,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,21.0,2.0,HARD,9.0,True,1,11.0,True,,93.209,False,False,25.9,44.0,56.8,1000.9,2.5,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,22.0,2.0,HARD,10.0,True,1,11.0,True,,92.553,False,False,25.8,43.8,56.8,1001.0,2.1,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,23.0,2.0,HARD,11.0,True,1,8.0,True,,92.284,False,False,26.3,44.5,55.0,1000.9,1.7,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,24.0,2.0,HARD,12.0,True,1,8.0,True,,92.27,False,False,26.4,44.6,54.7,1000.9,1.0,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,25.0,2.0,HARD,13.0,True,1,8.0,True,,92.365,False,False,26.6,44.6,54.3,1000.9,1.9,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,26.0,2.0,HARD,14.0,True,1,8.0,True,,92.111,False,False,26.6,44.8,54.5,1000.9,1.4,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,27.0,2.0,HARD,15.0,True,1,7.0,True,,92.327,False,False,26.4,43.7,55.4,1000.8,2.6,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,28.0,2.0,HARD,16.0,True,1,7.0,True,,91.796,False,False,26.0,43.4,56.4,1000.9,2.7,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,29.0,2.0,HARD,17.0,True,1,8.0,False,,92.554,True,False,25.9,43.6,56.8,1000.8,1.1,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,30.0,3.0,HARD,1.0,True,1,13.0,False,,114.466,False,True,25.7,43.6,57.2,1000.8,1.9,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,31.0,3.0,HARD,2.0,True,12,13.0,True,,93.318,False,False,25.8,43.6,57.0,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,32.0,3.0,HARD,3.0,True,1,13.0,True,,92.244,False,False,25.5,43.6,57.8,1000.8,1.8,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,33.0,3.0,HARD,4.0,True,1,13.0,True,,92.072,False,False,25.6,43.2,57.7,1000.8,1.8,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,34.0,3.0,HARD,5.0,True,1,12.0,True,,92.021,False,False,25.7,43.5,57.6,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,35.0,3.0,HARD,6.0,True,1,11.0,True,,91.72,False,False,26.5,45.1,54.8,1000.7,2.4,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,36.0,3.0,HARD,7.0,True,1,9.0,True,,91.523,False,False,26.6,45.0,55.0,1000.8,1.7,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,37.0,3.0,HARD,8.0,True,1,9.0,True,,91.315,False,False,26.6,44.0,54.9,1000.7,3.4,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,38.0,3.0,HARD,9.0,True,1,9.0,True,,91.396,False,False,26.5,43.7,55.4,1000.7,3.0,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,39.0,3.0,HARD,10.0,True,1,9.0,True,,90.991,False,False,26.5,43.8,55.1,1000.6,2.6,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,40.0,3.0,HARD,11.0,True,1,9.0,True,,91.017,False,False,26.2,43.6,56.2,1000.7,1.7,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,41.0,3.0,HARD,12.0,True,1,9.0,True,,91.546,False,False,26.4,43.9,55.4,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,42.0,3.0,HARD,13.0,True,1,9.0,True,,91.417,False,False,26.4,43.7,56.1,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,43.0,3.0,HARD,14.0,True,1,9.0,True,,90.976,False,False,26.3,44.1,56.6,1000.6,0.7,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,44.0,3.0,HARD,15.0,True,1,9.0,True,,91.269,False,False,26.4,44.3,55.2,1000.7,2.0,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,45.0,3.0,HARD,16.0,True,1,9.0,True,,91.392,False,False,26.4,44.1,55.9,1000.7,1.4,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,46.0,3.0,HARD,17.0,True,1,9.0,True,,91.663,False,False,26.6,43.9,55.6,1000.7,1.4,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,47.0,3.0,HARD,18.0,True,1,9.0,True,,91.562,False,False,26.3,43.7,56.0,1000.6,3.1,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,48.0,3.0,HARD,19.0,True,1,9.0,True,,91.075,False,False,26.1,43.7,57.0,1000.6,2.9,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,49.0,3.0,HARD,20.0,True,1,9.0,True,,90.698,False,False,26.0,43.6,56.5,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,50.0,3.0,HARD,21.0,True,1,9.0,True,,91.01,False,False,25.9,43.2,57.4,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,51.0,3.0,HARD,22.0,True,1,9.0,True,,91.044,False,False,26.0,43.3,57.4,1000.8,1.5,False,2020,5,70th Anniversary Grand Prix
+NOR,McLaren,52.0,3.0,HARD,23.0,True,1,9.0,True,,90.876,False,False,25.9,43.5,57.3,1000.6,1.5,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,1.0,1.0,HARD,1.0,True,12,14.0,False,,102.608,False,False,24.2,42.9,61.2,1001.1,3.2,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,2.0,1.0,HARD,2.0,True,1,14.0,True,,95.284,False,False,24.5,42.6,61.2,1001.1,3.7,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,3.0,1.0,HARD,3.0,True,1,13.0,True,,95.3,False,False,24.9,43.0,59.9,1001.1,1.9,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,4.0,1.0,HARD,4.0,True,1,13.0,True,,93.918,False,False,24.9,43.1,59.4,1001.0,2.0,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,5.0,1.0,HARD,5.0,True,1,13.0,True,,94.293,False,False,25.0,43.0,59.4,1001.0,3.3,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,6.0,1.0,HARD,6.0,True,1,13.0,True,,94.254,False,False,25.1,43.3,58.7,1001.0,2.4,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,7.0,1.0,HARD,7.0,True,1,12.0,True,,94.048,False,False,25.1,43.1,58.3,1001.0,3.0,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,8.0,1.0,HARD,8.0,True,1,11.0,True,,94.369,False,False,25.1,43.1,58.4,1001.0,3.0,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,9.0,1.0,HARD,9.0,True,1,11.0,True,,94.013,False,False,25.4,43.4,57.8,1000.9,2.3,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,10.0,1.0,HARD,10.0,True,1,11.0,True,,93.73,False,False,25.4,43.8,58.1,1000.9,1.9,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,11.0,1.0,HARD,11.0,True,1,11.0,True,,93.594,False,False,25.5,44.0,58.5,1000.9,2.1,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,12.0,1.0,HARD,12.0,True,1,11.0,True,,93.394,False,False,25.7,44.0,57.2,1000.9,2.7,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,13.0,1.0,HARD,13.0,True,1,10.0,True,,93.232,False,False,25.7,43.5,56.8,1000.9,1.3,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,14.0,1.0,HARD,14.0,True,1,10.0,True,,92.937,False,False,25.4,42.9,57.9,1001.0,1.5,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,15.0,1.0,HARD,15.0,True,1,9.0,True,,93.029,False,False,25.5,43.3,58.3,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,16.0,1.0,HARD,16.0,True,1,9.0,True,,93.222,False,False,25.4,43.6,57.8,1000.9,3.1,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,17.0,1.0,HARD,17.0,True,1,9.0,True,,92.977,False,False,25.4,43.6,58.5,1000.8,2.1,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,18.0,1.0,HARD,18.0,True,1,9.0,True,,92.86,False,False,25.4,44.0,58.3,1000.8,1.4,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,19.0,1.0,HARD,19.0,True,1,8.0,False,,92.191,True,False,25.4,43.6,58.9,1000.9,2.2,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,20.0,2.0,HARD,1.0,True,1,15.0,False,,112.535,False,True,25.5,43.6,57.8,1000.9,2.5,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,21.0,2.0,HARD,2.0,True,1,15.0,True,,92.264,False,False,25.9,44.0,56.8,1000.9,2.5,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,22.0,2.0,HARD,3.0,True,1,14.0,True,,91.915,False,False,25.9,43.8,56.5,1000.9,1.0,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,23.0,2.0,HARD,4.0,True,1,12.0,True,,92.43,False,False,26.3,44.5,55.0,1000.9,1.7,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,24.0,2.0,HARD,5.0,True,1,11.0,True,,91.956,False,False,26.5,44.6,54.6,1000.9,1.8,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,25.0,2.0,HARD,6.0,True,1,11.0,True,,92.275,False,False,26.6,44.6,54.3,1000.9,1.9,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,26.0,2.0,HARD,7.0,True,1,11.0,True,,92.468,False,False,26.7,44.4,55.0,1000.9,3.0,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,27.0,2.0,HARD,8.0,True,1,10.0,True,,92.148,False,False,26.4,43.7,55.4,1000.8,2.6,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,28.0,2.0,HARD,9.0,True,1,10.0,True,,92.417,False,False,26.0,43.4,56.4,1000.9,2.7,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,29.0,2.0,HARD,10.0,True,1,10.0,True,,92.647,False,False,25.9,43.6,56.8,1000.8,1.1,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,30.0,2.0,HARD,11.0,True,1,9.0,True,,92.858,False,False,25.7,43.6,57.2,1000.8,1.9,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,31.0,2.0,HARD,12.0,True,12,7.0,True,,91.837,False,False,25.8,43.6,57.1,1000.8,2.0,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,32.0,2.0,HARD,13.0,True,1,7.0,True,,91.944,False,False,25.5,43.6,57.8,1000.8,1.8,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,33.0,2.0,HARD,14.0,True,1,7.0,True,,91.727,False,False,25.6,43.2,58.2,1000.8,2.0,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,34.0,2.0,HARD,15.0,True,1,7.0,True,,91.575,False,False,25.7,43.5,57.6,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,35.0,2.0,HARD,16.0,True,1,7.0,False,,90.998,True,False,26.0,43.7,56.8,1000.7,1.5,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,36.0,3.0,MEDIUM,1.0,True,1,10.0,False,,111.685,False,True,26.6,45.0,55.0,1000.8,1.7,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,37.0,3.0,MEDIUM,2.0,True,1,10.0,True,,90.998,False,False,26.6,44.0,54.9,1000.7,3.4,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,38.0,3.0,MEDIUM,3.0,True,1,10.0,True,,91.318,False,False,26.5,43.7,55.4,1000.7,3.0,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,39.0,3.0,MEDIUM,4.0,True,1,10.0,True,,91.339,False,False,26.5,43.8,55.1,1000.6,2.6,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,40.0,3.0,MEDIUM,5.0,True,1,10.0,True,,91.096,False,False,26.2,43.6,56.2,1000.7,1.7,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,41.0,3.0,MEDIUM,6.0,True,1,10.0,True,,91.316,False,False,26.4,43.9,55.4,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,42.0,3.0,MEDIUM,7.0,True,1,10.0,True,,91.082,False,False,26.4,43.7,56.1,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,43.0,3.0,MEDIUM,8.0,True,1,10.0,True,,90.761,False,False,26.3,44.1,56.6,1000.6,0.7,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,44.0,3.0,MEDIUM,9.0,True,1,10.0,True,,90.799,False,False,26.4,44.3,55.2,1000.7,2.0,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,45.0,3.0,MEDIUM,10.0,True,1,10.0,True,,91.097,False,False,26.4,44.1,55.9,1000.7,1.4,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,46.0,3.0,MEDIUM,11.0,True,1,10.0,True,,90.987,False,False,26.8,43.9,54.3,1000.7,3.0,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,47.0,3.0,MEDIUM,12.0,True,1,10.0,True,,91.12,False,False,26.3,43.7,56.0,1000.6,3.1,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,48.0,3.0,MEDIUM,13.0,True,1,10.0,True,,90.852,False,False,26.2,43.8,56.4,1000.8,2.5,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,49.0,3.0,MEDIUM,14.0,True,1,10.0,True,,90.932,False,False,26.0,43.6,56.5,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,50.0,3.0,MEDIUM,15.0,True,1,10.0,True,,90.98,False,False,25.9,43.2,57.4,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,51.0,3.0,MEDIUM,16.0,True,1,10.0,True,,91.315,False,False,26.0,43.3,57.4,1000.8,1.5,False,2020,5,70th Anniversary Grand Prix
+KVY,AlphaTauri,52.0,3.0,MEDIUM,17.0,True,1,10.0,True,,90.738,False,False,25.9,43.5,57.3,1000.6,1.5,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,1.0,1.0,MEDIUM,4.0,False,12,7.0,False,,98.443,False,False,24.2,42.9,61.2,1001.1,3.2,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,2.0,1.0,MEDIUM,5.0,False,1,7.0,True,,93.873,False,False,24.5,42.6,61.2,1001.1,3.7,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,3.0,1.0,MEDIUM,6.0,False,1,7.0,True,,93.235,False,False,24.9,42.8,59.9,1001.2,1.9,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,4.0,1.0,MEDIUM,7.0,False,1,7.0,True,,93.557,False,False,24.9,43.1,59.4,1001.0,2.0,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,5.0,1.0,MEDIUM,8.0,False,1,7.0,True,,93.683,False,False,25.0,43.0,59.4,1001.0,3.3,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,6.0,1.0,MEDIUM,9.0,False,1,7.0,True,,93.544,False,False,25.1,43.3,58.7,1001.0,2.4,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,7.0,1.0,MEDIUM,10.0,False,1,7.0,False,,92.447,True,False,25.1,43.1,58.3,1001.0,3.0,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,8.0,2.0,HARD,1.0,True,1,18.0,False,,112.813,False,True,25.1,43.1,58.4,1001.0,3.0,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,9.0,2.0,HARD,2.0,True,1,17.0,True,,93.844,False,False,25.4,43.4,57.8,1000.9,2.3,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,10.0,2.0,HARD,3.0,True,1,14.0,True,,93.188,False,False,25.4,43.8,58.1,1000.9,1.9,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,11.0,2.0,HARD,4.0,True,1,14.0,True,,93.52,False,False,25.5,44.0,58.5,1000.9,2.1,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,12.0,2.0,HARD,5.0,True,1,14.0,True,,93.408,False,False,25.7,44.0,57.2,1000.9,2.7,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,13.0,2.0,HARD,6.0,True,1,14.0,True,,93.603,False,False,25.7,43.5,56.8,1000.9,1.3,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,14.0,2.0,HARD,7.0,True,1,14.0,True,,93.054,False,False,25.4,42.9,57.9,1001.0,1.5,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,15.0,2.0,HARD,8.0,True,1,14.0,True,,93.457,False,False,25.5,43.3,58.3,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,16.0,2.0,HARD,9.0,True,1,14.0,True,,93.246,False,False,25.4,43.6,57.8,1000.9,3.1,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,17.0,2.0,HARD,10.0,True,1,14.0,True,,93.758,False,False,25.2,43.6,59.1,1001.0,2.4,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,18.0,2.0,HARD,11.0,True,1,13.0,True,,93.612,False,False,25.4,44.0,58.3,1000.8,1.4,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,19.0,2.0,HARD,12.0,True,1,13.0,True,,94.128,False,False,25.4,43.6,58.9,1000.9,2.2,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,20.0,2.0,HARD,13.0,True,1,12.0,True,,93.375,False,False,25.5,43.6,57.8,1000.9,2.5,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,21.0,2.0,HARD,14.0,True,1,13.0,True,,94.653,False,False,25.9,44.0,56.8,1000.9,2.5,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,22.0,2.0,HARD,15.0,True,1,13.0,True,,93.627,False,False,25.8,43.8,56.8,1001.0,2.1,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,23.0,2.0,HARD,16.0,True,1,10.0,False,,92.386,True,False,26.3,44.5,55.0,1000.9,1.7,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,24.0,3.0,HARD,1.0,True,1,19.0,False,,114.397,False,True,26.5,44.6,54.6,1000.9,1.8,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,25.0,3.0,HARD,2.0,True,1,18.0,True,,93.364,False,False,26.6,44.6,54.3,1000.9,1.9,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,26.0,3.0,HARD,3.0,True,1,18.0,True,,92.152,False,False,26.7,44.4,55.0,1000.9,3.0,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,27.0,3.0,HARD,4.0,True,1,16.0,True,,92.567,False,False,26.2,43.2,56.5,1000.8,3.3,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,28.0,3.0,HARD,5.0,True,1,16.0,True,,92.236,False,False,26.0,43.4,56.4,1000.9,2.7,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,29.0,3.0,HARD,6.0,True,1,15.0,True,,91.882,False,False,25.9,43.6,56.5,1000.9,1.5,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,30.0,3.0,HARD,7.0,True,1,14.0,True,,92.498,False,False,25.7,43.6,57.2,1000.8,1.9,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,31.0,3.0,HARD,8.0,True,12,14.0,True,,92.548,False,False,25.8,43.6,57.0,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,32.0,3.0,HARD,9.0,True,1,14.0,True,,92.239,False,False,25.5,43.6,57.8,1000.8,1.8,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,33.0,3.0,HARD,10.0,True,1,14.0,True,,91.999,False,False,25.6,43.2,57.7,1000.8,1.8,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,34.0,3.0,HARD,11.0,True,1,13.0,True,,92.064,False,False,25.7,43.5,57.6,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,35.0,3.0,HARD,12.0,True,1,12.0,True,,92.106,False,False,26.5,45.1,54.8,1000.7,2.4,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,36.0,3.0,HARD,13.0,True,1,11.0,True,,91.951,False,False,26.6,45.0,55.0,1000.8,1.7,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,37.0,3.0,HARD,14.0,True,1,11.0,True,,91.907,False,False,26.6,44.0,54.9,1000.7,3.4,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,38.0,3.0,HARD,15.0,True,1,11.0,True,,91.547,False,False,26.5,43.7,55.4,1000.7,3.0,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,39.0,3.0,HARD,16.0,True,1,11.0,True,,91.685,False,False,26.5,43.8,55.1,1000.6,2.6,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,40.0,3.0,HARD,17.0,True,1,11.0,True,,91.324,False,False,26.2,43.6,56.2,1000.7,1.7,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,41.0,3.0,HARD,18.0,True,1,11.0,True,,91.29,False,False,26.4,43.9,55.4,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,42.0,3.0,HARD,19.0,True,1,11.0,True,,91.271,False,False,26.2,44.1,56.5,1000.7,2.4,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,43.0,3.0,HARD,20.0,True,1,11.0,True,,90.955,False,False,26.3,44.1,56.6,1000.6,0.7,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,44.0,3.0,HARD,21.0,True,1,11.0,True,,91.075,False,False,26.2,44.3,56.6,1000.8,1.4,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,45.0,3.0,HARD,22.0,True,1,11.0,True,,90.835,False,False,26.4,44.1,55.9,1000.7,1.4,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,46.0,3.0,HARD,23.0,True,1,11.0,True,,90.935,False,False,26.8,43.9,54.3,1000.7,3.0,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,47.0,3.0,HARD,24.0,True,1,11.0,True,,90.983,False,False,26.3,43.7,56.0,1000.6,3.1,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,48.0,3.0,HARD,25.0,True,1,11.0,True,,90.747,False,False,26.2,43.8,56.4,1000.8,2.5,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,49.0,3.0,HARD,26.0,True,1,11.0,True,,90.507,False,False,26.0,43.6,56.5,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,50.0,3.0,HARD,27.0,True,1,11.0,True,,90.68,False,False,25.9,43.2,57.4,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,51.0,3.0,HARD,28.0,True,1,11.0,True,,90.345,False,False,26.0,43.3,57.4,1000.8,1.5,False,2020,5,70th Anniversary Grand Prix
+GAS,AlphaTauri,52.0,3.0,HARD,29.0,True,1,11.0,True,,90.092,False,False,25.9,43.5,57.3,1000.6,1.5,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,1.0,1.0,HARD,2.0,False,12,20.0,False,,105.844,False,False,24.2,42.9,61.2,1001.1,3.2,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,2.0,1.0,HARD,3.0,False,1,19.0,True,,95.237,False,False,24.5,42.6,61.2,1001.1,3.7,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,3.0,1.0,HARD,4.0,False,1,19.0,True,,95.024,False,False,24.9,43.0,59.9,1001.1,1.9,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,4.0,1.0,HARD,5.0,False,1,18.0,True,,95.343,False,False,24.9,43.1,59.4,1001.0,2.0,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,5.0,1.0,HARD,6.0,False,1,18.0,True,,94.811,False,False,25.0,43.0,59.4,1001.0,3.3,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,6.0,1.0,HARD,7.0,False,1,18.0,True,,94.296,False,False,25.1,43.3,58.7,1001.0,2.4,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,7.0,1.0,HARD,8.0,False,1,17.0,True,,94.683,False,False,25.1,43.1,58.3,1001.0,3.0,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,8.0,1.0,HARD,9.0,False,1,15.0,True,,93.913,False,False,25.3,43.6,58.2,1000.9,1.9,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,9.0,1.0,HARD,10.0,False,1,14.0,True,,93.687,False,False,25.4,43.4,57.8,1000.9,2.3,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,10.0,1.0,HARD,11.0,False,1,13.0,True,,93.588,False,False,25.4,43.8,58.1,1000.9,1.9,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,11.0,1.0,HARD,12.0,False,1,13.0,True,,93.524,False,False,25.5,44.0,58.5,1000.9,2.1,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,12.0,1.0,HARD,13.0,False,1,13.0,True,,93.034,False,False,25.7,44.0,57.2,1000.9,2.7,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,13.0,1.0,HARD,14.0,False,1,12.0,True,,93.15,False,False,25.7,43.5,56.8,1000.9,1.3,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,14.0,1.0,HARD,15.0,False,1,12.0,True,,93.103,False,False,25.4,42.9,57.9,1001.0,1.5,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,15.0,1.0,HARD,16.0,False,1,12.0,True,,93.538,False,False,25.5,43.3,58.3,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,16.0,1.0,HARD,17.0,False,1,12.0,True,,93.321,False,False,25.4,43.6,57.8,1000.9,3.1,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,17.0,1.0,HARD,18.0,False,1,11.0,True,,92.591,False,False,25.2,43.6,59.1,1001.0,2.4,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,18.0,1.0,HARD,19.0,False,1,11.0,True,,92.595,False,False,25.4,44.0,58.3,1000.8,1.4,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,19.0,1.0,HARD,20.0,False,1,10.0,True,,92.565,False,False,25.4,43.6,58.9,1000.9,2.2,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,20.0,1.0,HARD,21.0,False,1,9.0,True,,92.195,False,False,25.5,43.6,57.8,1000.9,2.5,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,21.0,1.0,HARD,22.0,False,1,9.0,True,,92.312,False,False,25.9,44.0,56.8,1000.9,2.5,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,22.0,1.0,HARD,23.0,False,1,9.0,False,,91.51,True,False,25.8,43.8,56.8,1001.0,2.1,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,23.0,2.0,HARD,1.0,True,1,15.0,False,,112.078,False,True,26.3,44.5,55.0,1000.9,1.7,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,24.0,2.0,HARD,2.0,True,1,13.0,True,,92.197,False,False,26.5,44.6,54.6,1000.9,1.8,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,25.0,2.0,HARD,3.0,True,1,13.0,True,,91.817,False,False,26.6,44.6,54.3,1000.9,1.9,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,26.0,2.0,HARD,4.0,True,1,13.0,True,,91.77,False,False,26.7,44.4,55.0,1000.9,3.0,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,27.0,2.0,HARD,5.0,True,1,13.0,True,,91.89,False,False,26.4,43.7,55.4,1000.8,2.6,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,28.0,2.0,HARD,6.0,True,1,13.0,True,,92.305,False,False,26.0,43.4,56.4,1000.9,2.7,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,29.0,2.0,HARD,7.0,True,1,13.0,True,,92.465,False,False,25.9,43.6,56.8,1000.8,1.1,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,30.0,2.0,HARD,8.0,True,1,12.0,True,,92.36,False,False,25.7,43.6,57.2,1000.8,1.9,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,31.0,2.0,HARD,9.0,True,12,10.0,True,,93.172,False,False,25.8,43.6,57.1,1000.8,2.0,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,32.0,2.0,HARD,10.0,True,1,10.0,True,,92.528,False,False,25.5,43.6,57.8,1000.8,1.8,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,33.0,2.0,HARD,11.0,True,1,10.0,False,,91.585,True,False,25.6,43.2,58.2,1000.8,2.0,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,34.0,3.0,MEDIUM,4.0,False,1,14.0,False,,110.675,False,True,25.7,43.5,57.6,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,35.0,3.0,MEDIUM,5.0,False,1,13.0,True,,91.13,False,False,26.5,45.1,54.8,1000.7,2.4,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,36.0,3.0,MEDIUM,6.0,False,1,12.0,True,,91.494,False,False,26.6,45.0,55.0,1000.8,1.7,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,37.0,3.0,MEDIUM,7.0,False,1,12.0,True,,91.864,False,False,26.6,44.0,54.9,1000.7,3.4,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,38.0,3.0,MEDIUM,8.0,False,1,12.0,True,,91.726,False,False,26.5,43.7,55.4,1000.7,3.0,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,39.0,3.0,MEDIUM,9.0,False,1,12.0,True,,91.616,False,False,26.5,43.8,55.1,1000.6,2.6,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,40.0,3.0,MEDIUM,10.0,False,1,12.0,True,,91.473,False,False,26.2,43.6,56.2,1000.7,1.7,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,41.0,3.0,MEDIUM,11.0,False,1,12.0,True,,91.156,False,False,26.4,43.9,55.4,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,42.0,3.0,MEDIUM,12.0,False,1,12.0,True,,91.326,False,False,26.2,44.1,56.5,1000.7,2.4,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,43.0,3.0,MEDIUM,13.0,False,1,12.0,True,,90.95,False,False,26.3,44.1,56.6,1000.6,0.7,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,44.0,3.0,MEDIUM,14.0,False,1,12.0,True,,91.002,False,False,26.2,44.3,56.6,1000.8,1.4,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,45.0,3.0,MEDIUM,15.0,False,1,12.0,True,,91.029,False,False,26.4,44.1,55.9,1000.7,1.4,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,46.0,3.0,MEDIUM,16.0,False,1,12.0,True,,90.866,False,False,26.8,43.9,54.3,1000.7,3.0,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,47.0,3.0,MEDIUM,17.0,False,1,12.0,True,,90.872,False,False,26.3,43.7,56.0,1000.6,3.1,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,48.0,3.0,MEDIUM,18.0,False,1,12.0,True,,90.914,False,False,26.2,43.8,56.4,1000.8,2.5,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,49.0,3.0,MEDIUM,19.0,False,1,12.0,True,,90.785,False,False,26.0,43.6,56.5,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,50.0,3.0,MEDIUM,20.0,False,1,12.0,True,,90.82,False,False,25.9,43.2,57.4,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,51.0,3.0,MEDIUM,21.0,False,1,12.0,True,,90.802,False,False,26.0,43.3,57.4,1000.8,1.5,False,2020,5,70th Anniversary Grand Prix
+VET,Ferrari,52.0,3.0,MEDIUM,22.0,False,1,12.0,True,,90.832,False,False,25.9,43.5,57.3,1000.6,1.5,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,1.0,1.0,HARD,1.0,True,12,11.0,False,,100.996,False,False,24.2,42.9,61.2,1001.1,3.2,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,2.0,1.0,HARD,2.0,True,1,11.0,True,,94.759,False,False,24.5,42.6,61.2,1001.1,3.7,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,3.0,1.0,HARD,3.0,True,1,11.0,True,,94.115,False,False,24.9,43.0,59.9,1001.1,1.9,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,4.0,1.0,HARD,4.0,True,1,11.0,True,,94.083,False,False,24.9,43.1,59.4,1001.0,2.0,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,5.0,1.0,HARD,5.0,True,1,11.0,True,,94.135,False,False,25.0,43.0,59.4,1001.0,3.3,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,6.0,1.0,HARD,6.0,True,1,11.0,True,,93.699,False,False,25.1,43.3,58.7,1001.0,2.4,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,7.0,1.0,HARD,7.0,True,1,10.0,True,,94.015,False,False,25.1,43.1,58.3,1001.0,3.0,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,8.0,1.0,HARD,8.0,True,1,9.0,True,,93.367,False,False,25.1,43.1,58.4,1001.0,3.0,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,9.0,1.0,HARD,9.0,True,1,9.0,True,,93.154,False,False,25.4,43.4,57.8,1000.9,2.3,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,10.0,1.0,HARD,10.0,True,1,9.0,True,,93.163,False,False,25.5,43.8,58.3,1001.0,2.1,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,11.0,1.0,HARD,11.0,True,1,9.0,True,,93.097,False,False,25.5,44.0,58.5,1000.9,2.1,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,12.0,1.0,HARD,12.0,True,1,9.0,True,,93.182,False,False,25.7,44.0,57.2,1000.9,2.7,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,13.0,1.0,HARD,13.0,True,1,8.0,True,,93.204,False,False,25.7,43.5,56.8,1000.9,1.3,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,14.0,1.0,HARD,14.0,True,1,8.0,True,,92.968,False,False,25.4,42.9,57.9,1001.0,1.5,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,15.0,1.0,HARD,15.0,True,1,7.0,True,,92.979,False,False,25.5,43.3,58.3,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,16.0,1.0,HARD,16.0,True,1,6.0,True,,92.758,False,False,25.4,43.6,57.8,1000.9,3.1,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,17.0,1.0,HARD,17.0,True,1,6.0,True,,92.854,False,False,25.4,43.6,58.5,1000.8,2.1,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,18.0,1.0,HARD,18.0,True,1,6.0,True,,92.582,False,False,25.4,44.0,58.3,1000.8,1.4,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,19.0,1.0,HARD,19.0,True,1,4.0,True,,92.826,False,False,25.5,43.9,58.4,1000.9,1.8,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,20.0,1.0,HARD,20.0,True,1,4.0,True,,92.667,False,False,25.5,43.6,57.8,1000.9,2.5,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,21.0,1.0,HARD,21.0,True,1,4.0,True,,92.965,False,False,25.9,44.0,56.8,1000.9,2.5,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,22.0,1.0,HARD,22.0,True,1,4.0,False,,92.348,True,False,25.8,43.8,56.8,1001.0,2.1,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,23.0,2.0,MEDIUM,4.0,False,1,13.0,False,,119.345,False,True,26.3,44.5,55.0,1000.9,1.7,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,24.0,2.0,MEDIUM,5.0,False,1,12.0,True,,92.299,False,False,26.5,44.6,54.6,1000.9,1.8,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,25.0,2.0,MEDIUM,6.0,False,1,12.0,True,,92.515,False,False,26.6,44.6,54.3,1000.9,1.9,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,26.0,2.0,MEDIUM,7.0,False,1,12.0,True,,92.52,False,False,26.7,44.4,55.0,1000.9,3.0,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,27.0,2.0,MEDIUM,8.0,False,1,12.0,True,,92.087,False,False,26.4,43.7,55.4,1000.8,2.6,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,28.0,2.0,MEDIUM,9.0,False,1,12.0,True,,92.554,False,False,26.0,43.4,56.4,1000.9,2.7,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,29.0,2.0,MEDIUM,10.0,False,1,12.0,True,,92.541,False,False,25.9,43.6,56.8,1000.8,1.1,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,30.0,2.0,MEDIUM,11.0,False,1,11.0,True,,92.329,False,False,25.7,43.6,57.2,1000.8,1.9,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,31.0,2.0,MEDIUM,12.0,False,12,9.0,True,,93.227,False,False,25.8,43.6,57.1,1000.8,2.0,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,32.0,2.0,MEDIUM,13.0,False,1,9.0,True,,92.4,False,False,25.5,43.6,57.8,1000.8,1.8,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,33.0,2.0,MEDIUM,14.0,False,1,9.0,True,,92.204,False,False,25.6,43.2,58.2,1000.8,2.0,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,34.0,2.0,MEDIUM,15.0,False,1,9.0,False,,91.686,True,False,25.7,43.5,57.6,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,35.0,3.0,HARD,1.0,True,1,14.0,False,,110.968,False,True,26.5,45.1,54.8,1000.7,2.4,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,36.0,3.0,HARD,2.0,True,1,13.0,True,,91.287,False,False,26.6,45.0,55.0,1000.8,1.7,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,37.0,3.0,HARD,3.0,True,1,13.0,True,,91.86,False,False,26.6,44.0,54.9,1000.7,3.4,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,38.0,3.0,HARD,4.0,True,1,13.0,True,,91.778,False,False,26.5,43.7,55.4,1000.7,3.0,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,39.0,3.0,HARD,5.0,True,1,13.0,True,,91.739,False,False,26.5,43.8,55.1,1000.6,2.6,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,40.0,3.0,HARD,6.0,True,1,13.0,True,,91.939,False,False,26.3,43.7,55.7,1000.7,1.6,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,41.0,3.0,HARD,7.0,True,1,13.0,True,,91.474,False,False,26.4,43.9,55.4,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,42.0,3.0,HARD,8.0,True,1,13.0,True,,91.186,False,False,26.2,44.1,56.5,1000.7,2.4,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,43.0,3.0,HARD,9.0,True,1,13.0,True,,90.999,False,False,26.3,44.1,56.6,1000.6,0.7,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,44.0,3.0,HARD,10.0,True,1,13.0,True,,90.942,False,False,26.2,44.3,56.6,1000.8,1.4,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,45.0,3.0,HARD,11.0,True,1,13.0,True,,90.847,False,False,26.4,44.1,55.9,1000.7,1.4,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,46.0,3.0,HARD,12.0,True,1,13.0,True,,90.739,False,False,26.8,43.9,54.3,1000.7,3.0,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,47.0,3.0,HARD,13.0,True,1,13.0,True,,90.791,False,False,26.3,43.7,56.0,1000.6,3.1,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,48.0,3.0,HARD,14.0,True,1,13.0,True,,90.864,False,False,26.2,43.8,56.4,1000.8,2.5,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,49.0,3.0,HARD,15.0,True,1,13.0,True,,90.556,False,False,26.0,43.6,56.5,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,50.0,3.0,HARD,16.0,True,1,13.0,True,,91.031,False,False,25.9,43.2,57.4,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,51.0,3.0,HARD,17.0,True,1,13.0,True,,90.695,False,False,26.0,43.3,57.4,1000.8,1.5,False,2020,5,70th Anniversary Grand Prix
+SAI,McLaren,52.0,3.0,HARD,18.0,True,1,13.0,True,,90.745,False,False,25.9,43.5,57.3,1000.6,1.5,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,1.0,1.0,MEDIUM,4.0,False,12,6.0,False,,97.686,False,False,24.2,42.9,61.2,1001.1,3.2,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,2.0,1.0,MEDIUM,5.0,False,1,6.0,True,,93.776,False,False,24.5,42.6,61.2,1001.1,3.7,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,3.0,1.0,MEDIUM,6.0,False,1,6.0,True,,93.179,False,False,24.9,42.8,59.9,1001.2,1.9,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,4.0,1.0,MEDIUM,7.0,False,1,6.0,True,,93.44,False,False,24.9,43.1,59.4,1001.0,2.0,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,5.0,1.0,MEDIUM,8.0,False,1,6.0,True,,93.418,False,False,25.0,43.0,59.4,1001.0,3.3,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,6.0,1.0,MEDIUM,9.0,False,1,6.0,True,,93.29,False,False,25.1,43.3,58.7,1001.0,2.4,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,7.0,1.0,MEDIUM,10.0,False,1,6.0,True,,93.365,False,False,25.1,43.1,58.3,1001.0,3.0,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,8.0,1.0,MEDIUM,11.0,False,1,6.0,True,,93.413,False,False,25.1,43.1,58.4,1001.0,3.0,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,9.0,1.0,MEDIUM,12.0,False,1,6.0,True,,93.003,False,False,25.4,43.4,57.8,1000.9,2.3,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,10.0,1.0,MEDIUM,13.0,False,1,6.0,True,,92.744,False,False,25.5,43.8,58.3,1001.0,2.1,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,11.0,1.0,MEDIUM,14.0,False,1,6.0,True,,92.746,False,False,25.5,44.0,58.5,1000.9,2.1,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,12.0,1.0,MEDIUM,15.0,False,1,6.0,True,,92.955,False,False,25.7,44.0,57.3,1000.9,3.0,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,13.0,1.0,MEDIUM,16.0,False,1,6.0,True,,92.743,False,False,25.7,43.5,56.8,1000.9,1.3,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,14.0,1.0,MEDIUM,17.0,False,1,5.0,False,,91.966,True,False,25.4,42.9,57.9,1001.0,1.5,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,15.0,2.0,MEDIUM,4.0,False,1,10.0,False,,112.681,False,True,25.5,43.3,58.3,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,16.0,2.0,MEDIUM,5.0,False,1,10.0,True,,93.037,False,False,25.4,43.6,57.8,1000.9,3.1,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,17.0,2.0,MEDIUM,6.0,False,1,10.0,True,,92.725,False,False,25.2,43.6,59.1,1001.0,2.4,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,18.0,2.0,MEDIUM,7.0,False,1,10.0,True,,92.268,False,False,25.4,44.0,58.3,1000.8,1.4,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,19.0,2.0,MEDIUM,8.0,False,1,9.0,True,,92.454,False,False,25.4,43.6,58.9,1000.9,2.2,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,20.0,2.0,MEDIUM,9.0,False,1,8.0,True,,92.268,False,False,25.5,43.6,57.8,1000.9,2.5,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,21.0,2.0,MEDIUM,10.0,False,1,8.0,True,,92.191,False,False,25.9,44.0,56.8,1000.9,2.5,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,22.0,2.0,MEDIUM,11.0,False,1,8.0,True,,91.972,False,False,25.8,43.8,56.8,1001.0,2.1,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,23.0,2.0,MEDIUM,12.0,False,1,6.0,True,,91.823,False,False,26.3,44.5,55.0,1000.9,1.7,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,24.0,2.0,MEDIUM,13.0,False,1,6.0,True,,92.259,False,False,26.4,44.6,54.7,1000.9,1.0,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,25.0,2.0,MEDIUM,14.0,False,1,6.0,True,,92.207,False,False,26.6,44.6,54.3,1000.9,1.9,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,26.0,2.0,MEDIUM,15.0,False,1,6.0,False,,92.214,True,False,26.6,44.8,54.5,1000.9,1.4,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,27.0,3.0,HARD,1.0,True,1,11.0,False,,112.02,False,True,26.4,43.7,55.4,1000.8,2.6,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,28.0,3.0,HARD,2.0,True,1,11.0,True,,92.532,False,False,26.0,43.4,56.4,1000.9,2.7,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,29.0,3.0,HARD,3.0,True,1,11.0,True,,92.623,False,False,25.9,43.6,56.8,1000.8,1.1,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,30.0,3.0,HARD,4.0,True,1,10.0,True,,92.721,False,False,25.7,43.6,57.2,1000.8,1.9,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,31.0,3.0,HARD,5.0,True,12,12.0,True,,99.84,False,False,25.8,43.6,57.1,1000.8,2.0,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,32.0,3.0,HARD,6.0,True,1,12.0,True,,92.263,False,False,25.5,43.6,57.8,1000.8,1.8,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,33.0,3.0,HARD,7.0,True,1,12.0,True,,92.928,False,False,25.6,43.2,57.7,1000.8,1.8,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,34.0,3.0,HARD,8.0,True,1,11.0,True,,92.988,False,False,25.7,43.5,57.6,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,35.0,3.0,HARD,9.0,True,1,10.0,False,,92.93,True,False,26.5,45.1,54.8,1000.7,2.4,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,36.0,4.0,MEDIUM,3.0,False,1,16.0,False,,111.764,False,True,26.6,45.0,55.0,1000.8,1.7,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,37.0,4.0,MEDIUM,4.0,False,1,16.0,True,,92.028,False,False,26.6,44.0,54.9,1000.7,3.4,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,38.0,4.0,MEDIUM,5.0,False,1,16.0,True,,92.306,False,False,26.4,43.7,55.3,1000.7,1.5,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,39.0,4.0,MEDIUM,6.0,False,1,14.0,True,,91.168,False,False,26.5,43.8,55.1,1000.6,2.6,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,40.0,4.0,MEDIUM,7.0,False,1,14.0,True,,91.29,False,False,26.3,43.7,55.7,1000.7,1.6,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,41.0,4.0,MEDIUM,8.0,False,1,14.0,True,,91.91,False,False,26.4,43.9,55.4,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,42.0,4.0,MEDIUM,9.0,False,1,14.0,True,,91.817,False,False,26.2,44.1,56.5,1000.7,2.4,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,43.0,4.0,MEDIUM,10.0,False,1,14.0,True,,92.314,False,False,26.3,44.1,56.6,1000.6,0.7,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,44.0,4.0,MEDIUM,11.0,False,1,14.0,True,,91.725,False,False,26.2,44.3,56.6,1000.8,1.4,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,45.0,4.0,MEDIUM,12.0,False,1,14.0,True,,91.716,False,False,26.4,44.1,55.9,1000.7,1.4,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,46.0,4.0,MEDIUM,13.0,False,1,14.0,True,,91.63,False,False,26.8,43.9,54.3,1000.7,3.0,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,47.0,4.0,MEDIUM,14.0,False,1,14.0,True,,91.658,False,False,26.3,43.7,56.0,1000.6,3.1,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,48.0,4.0,MEDIUM,15.0,False,1,14.0,True,,91.517,False,False,26.2,43.8,56.4,1000.8,2.5,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,49.0,4.0,MEDIUM,16.0,False,1,14.0,True,,93.432,False,False,26.0,43.6,56.5,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,50.0,4.0,MEDIUM,17.0,False,1,14.0,True,,92.441,False,False,25.9,43.2,57.4,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+RIC,Renault,51.0,4.0,MEDIUM,18.0,False,1,14.0,True,,93.26,False,False,26.1,43.5,56.6,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,1.0,1.0,HARD,1.0,False,12,19.0,False,,105.241,False,False,24.2,42.9,61.2,1001.1,3.2,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,2.0,1.0,HARD,2.0,False,1,18.0,True,,95.215,False,False,24.5,42.6,61.2,1001.1,3.7,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,3.0,1.0,HARD,3.0,False,1,18.0,True,,95.089,False,False,24.9,43.0,59.9,1001.1,1.9,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,4.0,1.0,HARD,4.0,False,1,19.0,True,,96.911,False,False,24.9,43.1,59.4,1001.0,2.0,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,5.0,1.0,HARD,5.0,False,1,19.0,True,,94.655,False,False,25.0,43.0,59.4,1001.0,3.3,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,6.0,1.0,HARD,6.0,False,1,19.0,True,,94.12,False,False,25.1,43.3,58.7,1001.0,2.4,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,7.0,1.0,HARD,7.0,False,1,18.0,True,,94.692,False,False,25.1,43.1,58.3,1001.0,3.0,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,8.0,1.0,HARD,8.0,False,1,16.0,True,,94.112,False,False,25.3,43.6,58.2,1000.9,1.9,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,9.0,1.0,HARD,9.0,False,1,16.0,True,,94.153,False,False,25.4,43.4,57.8,1000.9,2.3,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,10.0,1.0,HARD,10.0,False,1,15.0,True,,94.758,False,False,25.4,43.8,58.1,1000.9,1.9,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,11.0,1.0,HARD,11.0,False,1,15.0,True,,94.428,False,False,25.5,44.0,58.5,1000.9,2.1,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,12.0,1.0,HARD,12.0,False,1,15.0,True,,94.118,False,False,25.7,44.0,57.2,1000.9,2.7,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,13.0,1.0,HARD,13.0,False,1,16.0,True,,95.941,False,False,25.7,43.5,56.8,1000.9,1.3,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,14.0,1.0,HARD,14.0,False,1,16.0,True,,94.187,False,False,25.4,42.9,57.9,1001.0,1.5,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,15.0,1.0,HARD,15.0,False,1,16.0,True,,93.886,False,False,25.4,43.5,58.4,1000.9,2.3,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,16.0,1.0,HARD,16.0,False,1,16.0,True,,93.576,False,False,25.4,43.6,57.8,1000.9,3.1,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,17.0,1.0,HARD,17.0,False,1,16.0,True,,93.688,False,False,25.2,43.6,59.1,1001.0,2.4,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,18.0,1.0,HARD,18.0,False,1,15.0,True,,93.519,False,False,25.4,44.0,58.3,1000.8,1.4,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,19.0,1.0,HARD,19.0,False,1,15.0,True,,93.65,False,False,25.4,43.6,58.9,1000.9,2.2,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,20.0,1.0,HARD,20.0,False,1,14.0,True,,93.7,False,False,25.5,43.6,57.8,1000.9,2.5,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,21.0,1.0,HARD,21.0,False,1,14.0,True,,93.656,False,False,25.9,44.0,56.8,1000.9,2.5,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,22.0,1.0,HARD,22.0,False,1,15.0,True,,94.141,False,False,25.9,43.8,56.5,1000.9,1.0,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,23.0,1.0,HARD,23.0,False,1,14.0,True,,93.389,False,False,26.3,44.5,55.0,1000.9,1.7,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,24.0,1.0,HARD,24.0,False,1,14.0,True,,94.345,False,False,26.5,44.6,54.6,1000.9,1.8,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,25.0,1.0,HARD,25.0,False,1,14.0,True,,93.785,False,False,26.6,44.6,54.3,1000.9,1.9,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,26.0,1.0,HARD,26.0,False,1,14.0,False,,92.973,True,False,26.7,44.4,55.0,1000.9,3.0,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,27.0,2.0,MEDIUM,1.0,True,1,17.0,False,,113.308,False,True,26.4,43.7,55.4,1000.8,2.6,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,28.0,2.0,MEDIUM,2.0,True,1,17.0,True,,93.142,False,False,26.0,43.4,56.4,1000.9,2.7,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,29.0,2.0,MEDIUM,3.0,True,1,17.0,True,,92.642,False,False,25.9,43.6,56.5,1000.9,1.5,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,30.0,2.0,MEDIUM,4.0,True,12,17.0,True,,91.756,False,False,25.7,43.6,57.2,1000.8,1.9,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,31.0,2.0,MEDIUM,5.0,True,1,17.0,True,,92.216,False,False,25.8,43.6,57.0,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,32.0,2.0,MEDIUM,6.0,True,1,17.0,True,,92.369,False,False,25.5,43.6,57.8,1000.8,1.8,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,33.0,2.0,MEDIUM,7.0,True,1,17.0,True,,92.588,False,False,25.6,43.2,57.7,1000.8,1.8,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,34.0,2.0,MEDIUM,8.0,True,1,16.0,True,,92.424,False,False,25.7,43.5,57.6,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,35.0,2.0,MEDIUM,9.0,True,1,16.0,True,,92.274,False,False,26.5,45.1,54.8,1000.7,2.4,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,36.0,2.0,MEDIUM,10.0,True,1,15.0,True,,92.724,False,False,26.8,44.3,54.5,1000.8,2.3,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,37.0,2.0,MEDIUM,11.0,True,1,15.0,True,,92.514,False,False,26.6,44.0,54.9,1000.7,3.4,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,38.0,2.0,MEDIUM,12.0,True,1,15.0,True,,92.655,False,False,26.4,43.7,55.3,1000.7,1.5,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,39.0,2.0,MEDIUM,13.0,True,1,15.0,True,,93.183,False,False,26.5,43.8,55.1,1000.6,2.6,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,40.0,2.0,MEDIUM,14.0,True,1,15.0,True,,93.598,False,False,26.3,43.7,55.7,1000.7,1.6,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,41.0,2.0,MEDIUM,15.0,True,1,15.0,True,,93.222,False,False,26.4,43.9,55.4,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,42.0,2.0,MEDIUM,16.0,True,1,15.0,True,,93.456,False,False,26.2,44.1,56.5,1000.7,2.4,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,43.0,2.0,MEDIUM,17.0,True,1,15.0,True,,93.128,False,False,26.3,44.1,56.6,1000.6,0.7,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,44.0,2.0,MEDIUM,18.0,True,1,15.0,True,,92.827,False,False,26.2,44.3,56.6,1000.8,1.4,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,45.0,2.0,MEDIUM,19.0,True,1,15.0,True,,93.76,False,False,26.4,44.1,55.9,1000.7,1.4,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,46.0,2.0,MEDIUM,20.0,True,1,15.0,True,,92.709,False,False,26.8,43.9,54.3,1000.7,3.0,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,47.0,2.0,MEDIUM,21.0,True,1,15.0,True,,95.129,False,False,26.1,43.7,57.0,1000.6,2.9,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,48.0,2.0,MEDIUM,22.0,True,1,15.0,True,,92.499,False,False,26.2,43.8,56.4,1000.8,2.5,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,49.0,2.0,MEDIUM,23.0,True,1,15.0,True,,92.424,False,False,26.0,43.2,56.5,1000.7,1.9,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,50.0,2.0,MEDIUM,24.0,True,1,15.0,True,,93.082,False,False,25.9,43.2,57.4,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+RAI,Alfa Romeo Racing,51.0,2.0,MEDIUM,25.0,True,1,15.0,True,,93.48,False,False,26.1,43.5,56.6,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,1.0,1.0,MEDIUM,4.0,False,12,16.0,False,,103.776,False,False,24.2,42.9,61.2,1001.1,3.2,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,2.0,1.0,MEDIUM,5.0,False,1,16.0,True,,95.593,False,False,24.5,42.6,61.2,1001.1,3.7,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,3.0,1.0,MEDIUM,6.0,False,1,16.0,True,,95.375,False,False,24.9,43.0,59.9,1001.1,1.9,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,4.0,1.0,MEDIUM,7.0,False,1,16.0,True,,95.218,False,False,24.9,43.1,59.4,1001.0,2.0,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,5.0,1.0,MEDIUM,8.0,False,1,16.0,True,,94.982,False,False,25.0,43.0,59.4,1001.0,3.3,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,6.0,1.0,MEDIUM,9.0,False,1,16.0,True,,94.547,False,False,25.1,43.3,58.7,1001.0,2.4,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,7.0,1.0,MEDIUM,10.0,False,1,15.0,True,,94.402,False,False,25.1,43.1,58.3,1001.0,3.0,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,8.0,1.0,MEDIUM,11.0,False,1,13.0,True,,93.97,False,False,25.3,43.6,58.2,1000.9,1.9,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,9.0,1.0,MEDIUM,12.0,False,1,13.0,True,,93.996,False,False,25.4,43.4,57.8,1000.9,2.3,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,10.0,1.0,MEDIUM,13.0,False,1,12.0,True,,93.802,False,False,25.4,43.8,58.1,1000.9,1.9,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,11.0,1.0,MEDIUM,14.0,False,1,12.0,True,,93.576,False,False,25.5,44.0,58.5,1000.9,2.1,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,12.0,1.0,MEDIUM,15.0,False,1,12.0,True,,92.947,False,False,25.7,44.0,57.2,1000.9,2.7,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,13.0,1.0,MEDIUM,16.0,False,1,11.0,True,,93.42,False,False,25.7,43.5,56.8,1000.9,1.3,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,14.0,1.0,MEDIUM,17.0,False,1,11.0,True,,93.107,False,False,25.4,42.9,57.9,1001.0,1.5,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,15.0,1.0,MEDIUM,18.0,False,1,11.0,True,,93.416,False,False,25.5,43.3,58.3,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,16.0,1.0,MEDIUM,19.0,False,1,11.0,True,,93.438,False,False,25.4,43.6,57.8,1000.9,3.1,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,17.0,1.0,MEDIUM,20.0,False,1,12.0,False,,94.198,True,False,25.2,43.6,59.1,1001.0,2.4,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,18.0,2.0,HARD,2.0,False,1,20.0,False,,114.044,False,True,25.4,44.0,58.3,1000.8,1.4,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,19.0,2.0,HARD,3.0,False,1,20.0,True,,93.584,False,False,25.4,43.6,58.9,1000.9,2.2,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,20.0,2.0,HARD,4.0,False,1,19.0,True,,94.435,False,False,25.6,44.0,57.9,1000.8,2.3,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,21.0,2.0,HARD,5.0,False,1,19.0,True,,92.879,False,False,25.9,44.0,56.8,1000.9,2.5,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,22.0,2.0,HARD,6.0,False,1,19.0,True,,93.439,False,False,25.9,43.8,56.5,1000.9,1.0,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,23.0,2.0,HARD,7.0,False,1,19.0,True,,93.058,False,False,26.3,44.5,55.0,1000.9,1.7,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,24.0,2.0,HARD,8.0,False,1,18.0,True,,93.338,False,False,26.5,44.6,54.6,1000.9,1.8,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,25.0,2.0,HARD,9.0,False,1,17.0,True,,93.506,False,False,26.6,44.6,54.3,1000.9,1.9,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,26.0,2.0,HARD,10.0,False,1,17.0,True,,93.548,False,False,26.7,44.4,55.0,1000.9,3.0,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,27.0,2.0,HARD,11.0,False,1,15.0,True,,93.258,False,False,26.4,43.7,55.4,1000.8,2.6,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,28.0,2.0,HARD,12.0,False,1,15.0,True,,92.988,False,False,26.0,43.4,56.4,1000.9,2.7,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,29.0,2.0,HARD,13.0,False,1,16.0,True,,94.258,False,False,25.9,43.6,56.5,1000.9,1.5,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,30.0,2.0,HARD,14.0,False,12,16.0,True,,93.22,False,False,25.7,43.6,57.2,1000.8,1.9,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,31.0,2.0,HARD,15.0,False,21,16.0,True,,94.165,False,False,25.8,43.6,57.0,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,32.0,2.0,HARD,16.0,False,1,16.0,True,,93.399,False,False,25.5,43.6,57.8,1000.8,1.8,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,33.0,2.0,HARD,17.0,False,1,16.0,True,,93.387,False,False,25.6,43.2,57.7,1000.8,1.8,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,34.0,2.0,HARD,18.0,False,1,15.0,True,,92.475,False,False,25.7,43.5,57.6,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,35.0,2.0,HARD,19.0,False,1,15.0,True,,92.938,False,False,26.5,45.1,54.8,1000.7,2.4,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,36.0,2.0,HARD,20.0,False,1,14.0,True,,92.449,False,False,26.6,45.0,55.0,1000.8,1.7,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,37.0,2.0,HARD,21.0,False,1,14.0,True,,92.593,False,False,26.6,44.0,54.9,1000.7,3.4,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,38.0,2.0,HARD,22.0,False,1,14.0,False,,92.097,True,False,26.4,43.7,55.3,1000.7,1.5,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,39.0,3.0,HARD,1.0,True,1,19.0,False,,116.257,False,True,26.5,43.8,55.1,1000.6,2.6,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,40.0,3.0,HARD,2.0,True,1,18.0,True,,91.217,False,False,26.3,43.7,55.7,1000.7,1.6,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,41.0,3.0,HARD,3.0,True,1,18.0,True,,93.192,False,False,26.4,43.7,56.1,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,42.0,3.0,HARD,4.0,True,1,18.0,True,,94.229,False,False,26.2,44.1,56.5,1000.7,2.4,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,43.0,3.0,HARD,5.0,True,1,18.0,True,,91.865,False,False,26.4,44.3,55.2,1000.7,2.0,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,44.0,3.0,HARD,6.0,True,1,18.0,True,,91.539,False,False,26.2,44.3,56.6,1000.8,1.4,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,45.0,3.0,HARD,7.0,True,1,18.0,True,,91.918,False,False,26.6,43.9,55.6,1000.7,1.4,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,46.0,3.0,HARD,8.0,True,1,17.0,True,,91.647,False,False,26.8,43.9,54.3,1000.7,3.0,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,47.0,3.0,HARD,9.0,True,1,16.0,True,,91.277,False,False,26.1,43.7,57.0,1000.6,2.9,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,48.0,3.0,HARD,10.0,True,1,16.0,True,,91.078,False,False,26.2,43.8,56.4,1000.8,2.5,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,49.0,3.0,HARD,11.0,True,1,16.0,True,,92.288,False,False,26.0,43.2,56.5,1000.7,1.9,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,50.0,3.0,HARD,12.0,True,1,16.0,True,,91.086,False,False,25.9,43.2,57.4,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+GRO,Haas F1 Team,51.0,3.0,HARD,13.0,True,1,16.0,True,,90.793,False,False,26.1,43.5,56.6,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,1.0,1.0,MEDIUM,1.0,True,12,15.0,False,,103.606,False,False,24.2,42.9,61.2,1001.1,3.2,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,2.0,1.0,MEDIUM,2.0,True,1,15.0,True,,95.129,False,False,24.5,42.6,61.2,1001.1,3.7,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,3.0,1.0,MEDIUM,3.0,True,1,15.0,True,,95.541,False,False,24.9,43.0,59.9,1001.1,1.9,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,4.0,1.0,MEDIUM,4.0,True,1,15.0,True,,95.236,False,False,24.9,43.1,59.4,1001.0,2.0,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,5.0,1.0,MEDIUM,5.0,True,1,15.0,True,,94.694,False,False,25.0,43.0,59.4,1001.0,3.3,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,6.0,1.0,MEDIUM,6.0,True,1,15.0,True,,94.612,False,False,25.1,43.3,58.7,1001.0,2.4,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,7.0,1.0,MEDIUM,7.0,True,1,14.0,False,,94.067,True,False,25.1,43.1,58.3,1001.0,3.0,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,8.0,2.0,HARD,1.0,True,1,20.0,False,,112.5,False,True,25.3,43.6,58.2,1000.9,1.9,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,9.0,2.0,HARD,2.0,True,1,19.0,True,,92.892,False,False,25.4,43.4,57.8,1000.9,2.3,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,10.0,2.0,HARD,3.0,True,1,17.0,True,,92.838,False,False,25.4,43.8,58.1,1000.9,1.9,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,11.0,2.0,HARD,4.0,True,1,17.0,True,,93.193,False,False,25.5,44.0,58.5,1000.9,2.1,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,12.0,2.0,HARD,5.0,True,1,17.0,True,,93.397,False,False,25.7,44.0,57.2,1000.9,2.7,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,13.0,2.0,HARD,6.0,True,1,17.0,True,,93.271,False,False,25.5,42.9,57.4,1000.9,1.8,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,14.0,2.0,HARD,7.0,True,1,17.0,True,,93.232,False,False,25.4,42.9,57.9,1001.0,1.5,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,15.0,2.0,HARD,8.0,True,1,17.0,True,,93.371,False,False,25.4,43.5,58.4,1000.9,2.3,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,16.0,2.0,HARD,9.0,True,1,17.0,True,,93.687,False,False,25.4,43.6,57.8,1000.9,3.1,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,17.0,2.0,HARD,10.0,True,1,17.0,True,,93.816,False,False,25.2,43.6,59.1,1001.0,2.4,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,18.0,2.0,HARD,11.0,True,1,16.0,True,,93.397,False,False,25.4,44.0,58.3,1000.8,1.4,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,19.0,2.0,HARD,12.0,True,1,16.0,True,,93.572,False,False,25.4,43.6,58.9,1000.9,2.2,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,20.0,2.0,HARD,13.0,True,1,16.0,True,,93.885,False,False,25.5,43.6,57.8,1000.9,2.5,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,21.0,2.0,HARD,14.0,True,1,16.0,True,,93.913,False,False,25.9,44.0,56.8,1000.9,2.5,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,22.0,2.0,HARD,15.0,True,1,16.0,True,,93.666,False,False,25.9,43.8,56.5,1000.9,1.0,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,23.0,2.0,HARD,16.0,True,1,16.0,True,,93.918,False,False,26.3,44.5,55.0,1000.9,1.7,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,24.0,2.0,HARD,17.0,True,1,16.0,True,,94.03,False,False,26.5,44.6,54.6,1000.9,1.8,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,25.0,2.0,HARD,18.0,True,1,15.0,True,,94.067,False,False,26.6,44.6,54.3,1000.9,1.9,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,26.0,2.0,HARD,19.0,True,1,16.0,True,,93.828,False,False,26.7,44.4,55.0,1000.9,3.0,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,27.0,2.0,HARD,20.0,True,1,14.0,True,,93.959,False,False,26.4,43.7,55.4,1000.8,2.6,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,28.0,2.0,HARD,21.0,True,1,14.0,True,,93.506,False,False,26.0,43.4,56.4,1000.9,2.7,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,29.0,2.0,HARD,22.0,True,1,14.0,True,,93.57,False,False,25.9,43.6,56.5,1000.9,1.5,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,30.0,2.0,HARD,23.0,True,12,15.0,True,,94.287,False,False,25.7,43.6,57.2,1000.8,1.9,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,31.0,2.0,HARD,24.0,True,21,15.0,True,,94.042,False,False,25.8,43.6,57.0,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,32.0,2.0,HARD,25.0,True,1,15.0,True,,93.483,False,False,25.5,43.6,57.8,1000.8,1.8,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,33.0,2.0,HARD,26.0,True,1,15.0,False,,93.517,True,False,25.6,43.2,57.7,1000.8,1.8,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,34.0,3.0,MEDIUM,1.0,False,1,19.0,False,,112.24,False,True,25.7,43.5,57.6,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,35.0,3.0,MEDIUM,2.0,False,1,19.0,True,,93.64,False,False,26.5,45.1,54.8,1000.7,2.4,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,36.0,3.0,MEDIUM,3.0,False,1,19.0,True,,92.26,False,False,26.8,44.3,54.5,1000.8,2.3,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,37.0,3.0,MEDIUM,4.0,False,1,19.0,True,,91.826,False,False,26.6,44.0,54.9,1000.7,3.4,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,38.0,3.0,MEDIUM,5.0,False,1,19.0,True,,92.203,False,False,26.4,43.7,55.3,1000.7,1.5,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,39.0,3.0,MEDIUM,6.0,False,1,18.0,True,,92.135,False,False,26.5,43.8,55.1,1000.6,2.6,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,40.0,3.0,MEDIUM,7.0,False,1,17.0,True,,92.15,False,False,26.3,43.7,55.7,1000.7,1.6,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,41.0,3.0,MEDIUM,8.0,False,1,17.0,True,,93.817,False,False,26.4,43.9,55.4,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,42.0,3.0,MEDIUM,9.0,False,1,17.0,True,,93.704,False,False,26.2,44.1,56.5,1000.7,2.4,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,43.0,3.0,MEDIUM,10.0,False,1,17.0,True,,92.134,False,False,26.4,44.3,55.2,1000.7,2.0,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,44.0,3.0,MEDIUM,11.0,False,1,17.0,True,,94.427,False,False,26.2,44.3,56.6,1000.8,1.4,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,45.0,3.0,MEDIUM,12.0,False,1,17.0,True,,92.108,False,False,26.6,43.9,55.6,1000.7,1.4,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,46.0,3.0,MEDIUM,13.0,False,1,18.0,True,,92.892,False,False,26.8,43.9,54.3,1000.7,3.0,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,47.0,3.0,MEDIUM,14.0,False,1,17.0,True,,92.758,False,False,26.1,43.7,57.0,1000.6,2.9,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,48.0,3.0,MEDIUM,15.0,False,1,17.0,True,,92.251,False,False,26.2,43.8,56.4,1000.8,2.5,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,49.0,3.0,MEDIUM,16.0,False,1,17.0,True,,92.207,False,False,26.0,43.2,56.5,1000.7,1.9,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,50.0,3.0,MEDIUM,17.0,False,1,17.0,True,,92.403,False,False,25.9,43.2,57.4,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+GIO,Alfa Romeo Racing,51.0,3.0,MEDIUM,18.0,False,1,17.0,True,,92.13,False,False,26.1,43.5,56.6,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,1.0,1.0,MEDIUM,1.0,True,12,17.0,False,,104.029,False,False,24.2,42.9,61.2,1001.1,3.2,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,2.0,1.0,MEDIUM,2.0,True,1,17.0,True,,95.891,False,False,24.5,42.6,61.2,1001.1,3.7,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,3.0,1.0,MEDIUM,3.0,True,1,17.0,True,,95.156,False,False,24.9,43.0,59.9,1001.1,1.9,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,4.0,1.0,MEDIUM,4.0,True,1,17.0,True,,95.938,False,False,24.9,43.1,59.4,1001.0,2.0,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,5.0,1.0,MEDIUM,5.0,True,1,17.0,True,,94.546,False,False,25.0,43.0,59.4,1001.0,3.3,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,6.0,1.0,MEDIUM,6.0,True,1,17.0,True,,94.665,False,False,25.1,43.3,58.7,1001.0,2.4,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,7.0,1.0,MEDIUM,7.0,True,1,16.0,True,,94.445,False,False,25.1,43.1,58.3,1001.0,3.0,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,8.0,1.0,MEDIUM,8.0,True,1,14.0,False,,93.267,True,False,25.3,43.6,58.2,1000.9,1.9,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,9.0,2.0,HARD,1.0,True,1,20.0,False,,111.729,False,True,25.4,43.4,57.8,1000.9,2.3,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,10.0,2.0,HARD,2.0,True,1,18.0,True,,92.534,False,False,25.4,43.8,58.1,1000.9,1.9,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,11.0,2.0,HARD,3.0,True,1,18.0,True,,92.876,False,False,25.5,44.0,58.5,1000.9,2.1,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,12.0,2.0,HARD,4.0,True,1,18.0,True,,93.409,False,False,25.7,44.0,57.2,1000.9,2.7,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,13.0,2.0,HARD,5.0,True,1,18.0,True,,93.296,False,False,25.5,42.9,57.4,1000.9,1.8,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,14.0,2.0,HARD,6.0,True,1,18.0,True,,93.238,False,False,25.4,42.9,57.9,1001.0,1.5,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,15.0,2.0,HARD,7.0,True,1,18.0,True,,93.543,False,False,25.4,43.5,58.4,1000.9,2.3,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,16.0,2.0,HARD,8.0,True,1,18.0,True,,93.888,False,False,25.4,43.6,57.8,1000.9,3.1,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,17.0,2.0,HARD,9.0,True,1,18.0,True,,93.569,False,False,25.2,43.6,59.1,1001.0,2.4,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,18.0,2.0,HARD,10.0,True,1,17.0,True,,93.183,False,False,25.4,44.0,58.3,1000.8,1.4,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,19.0,2.0,HARD,11.0,True,1,17.0,True,,93.529,False,False,25.4,43.6,58.9,1000.9,2.2,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,20.0,2.0,HARD,12.0,True,1,17.0,True,,93.898,False,False,25.5,43.6,57.8,1000.9,2.5,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,21.0,2.0,HARD,13.0,True,1,17.0,True,,94.285,False,False,25.9,44.0,56.8,1000.9,2.5,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,22.0,2.0,HARD,14.0,True,1,17.0,True,,93.88,False,False,25.9,43.8,56.5,1000.9,1.0,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,23.0,2.0,HARD,15.0,True,1,17.0,True,,93.439,False,False,26.3,44.5,55.0,1000.9,1.7,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,24.0,2.0,HARD,16.0,True,1,15.0,False,,92.492,True,False,26.5,44.6,54.6,1000.9,1.8,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,25.0,3.0,HARD,1.0,True,1,19.0,False,,111.343,False,True,26.6,44.6,54.3,1000.9,1.9,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,26.0,3.0,HARD,2.0,True,1,19.0,True,,91.957,False,False,26.7,44.4,55.0,1000.9,3.0,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,27.0,3.0,HARD,3.0,True,1,18.0,True,,92.707,False,False,26.2,43.2,56.5,1000.8,3.3,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,28.0,3.0,HARD,4.0,True,1,18.0,True,,92.88,False,False,26.0,43.4,56.4,1000.9,2.7,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,29.0,3.0,HARD,5.0,True,1,18.0,True,,92.321,False,False,25.9,43.6,56.5,1000.9,1.5,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,30.0,3.0,HARD,6.0,True,12,18.0,True,,91.706,False,False,25.7,43.6,57.2,1000.8,1.9,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,31.0,3.0,HARD,7.0,True,1,18.0,True,,92.375,False,False,25.8,43.6,57.0,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,32.0,3.0,HARD,8.0,True,1,18.0,True,,92.386,False,False,25.5,43.6,57.8,1000.8,1.8,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,33.0,3.0,HARD,9.0,True,1,18.0,True,,92.568,False,False,25.6,43.2,57.7,1000.8,1.8,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,34.0,3.0,HARD,10.0,True,1,17.0,True,,92.31,False,False,25.7,43.5,57.6,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,35.0,3.0,HARD,11.0,True,1,17.0,True,,92.456,False,False,26.5,45.1,54.8,1000.7,2.4,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,36.0,3.0,HARD,12.0,True,1,17.0,True,,93.994,False,False,26.8,44.3,54.5,1000.8,2.3,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,37.0,3.0,HARD,13.0,True,1,17.0,True,,92.499,False,False,26.6,44.0,54.9,1000.7,3.4,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,38.0,3.0,HARD,14.0,True,1,17.0,True,,93.077,False,False,26.4,43.7,55.3,1000.7,1.5,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,39.0,3.0,HARD,15.0,True,1,16.0,False,,93.123,True,False,26.5,43.8,55.1,1000.6,2.6,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,40.0,4.0,MEDIUM,6.0,False,1,19.0,False,,113.03,False,True,26.3,43.7,55.7,1000.7,1.6,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,41.0,4.0,MEDIUM,7.0,False,1,19.0,True,,91.837,False,False,26.4,43.7,56.1,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,42.0,4.0,MEDIUM,8.0,False,1,19.0,True,,92.817,False,False,26.2,44.1,56.5,1000.7,2.4,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,43.0,4.0,MEDIUM,9.0,False,1,19.0,True,,92.364,False,False,26.4,44.3,55.2,1000.7,2.0,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,44.0,4.0,MEDIUM,10.0,False,1,19.0,True,,91.891,False,False,26.2,44.3,56.6,1000.8,1.4,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,45.0,4.0,MEDIUM,11.0,False,1,19.0,True,,91.78,False,False,26.6,43.9,55.6,1000.7,1.4,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,46.0,4.0,MEDIUM,12.0,False,1,19.0,True,,91.934,False,False,26.8,43.9,54.3,1000.7,3.0,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,47.0,4.0,MEDIUM,13.0,False,1,18.0,True,,92.144,False,False,26.1,43.7,57.0,1000.6,2.9,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,48.0,4.0,MEDIUM,14.0,False,1,18.0,True,,92.526,False,False,26.2,43.8,56.4,1000.8,2.5,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,49.0,4.0,MEDIUM,15.0,False,1,18.0,True,,91.507,False,False,26.0,43.2,56.5,1000.7,1.9,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,50.0,4.0,MEDIUM,16.0,False,1,18.0,True,,91.408,False,False,25.9,43.2,57.4,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+RUS,Williams,51.0,4.0,MEDIUM,17.0,False,1,18.0,True,,92.224,False,False,26.1,43.5,56.6,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,1.0,1.0,MEDIUM,1.0,True,12,18.0,False,,104.999,False,False,24.2,42.9,61.2,1001.1,3.2,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,2.0,1.0,MEDIUM,2.0,True,1,20.0,True,,97.405,False,False,24.5,42.6,61.2,1001.1,3.7,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,3.0,1.0,MEDIUM,3.0,True,1,20.0,True,,94.869,False,False,24.9,43.0,59.9,1001.1,1.9,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,4.0,1.0,MEDIUM,4.0,True,1,20.0,True,,96.001,False,False,24.9,43.1,59.4,1001.0,2.0,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,5.0,1.0,MEDIUM,5.0,True,1,20.0,True,,94.864,False,False,25.0,43.0,59.4,1001.0,3.3,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,6.0,1.0,MEDIUM,6.0,True,1,20.0,True,,93.9,False,False,25.1,43.3,58.7,1001.0,2.4,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,7.0,1.0,MEDIUM,7.0,True,1,19.0,True,,94.722,False,False,25.1,43.1,58.3,1001.0,3.0,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,8.0,1.0,MEDIUM,8.0,True,1,17.0,True,,94.068,False,False,25.3,43.6,58.2,1000.9,1.9,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,9.0,1.0,MEDIUM,9.0,True,1,15.0,False,,93.133,True,False,25.4,43.4,57.8,1000.9,2.3,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,10.0,2.0,HARD,1.0,True,1,20.0,False,,112.534,False,True,25.4,43.8,58.1,1000.9,1.9,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,11.0,2.0,HARD,2.0,True,1,20.0,True,,92.79,False,False,25.7,44.0,57.3,1000.9,3.0,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,12.0,2.0,HARD,3.0,True,1,20.0,True,,92.526,False,False,25.7,44.0,57.2,1000.9,2.7,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,13.0,2.0,HARD,4.0,True,1,20.0,True,,93.288,False,False,25.5,42.9,57.4,1000.9,1.8,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,14.0,2.0,HARD,5.0,True,1,20.0,True,,92.638,False,False,25.4,42.9,57.9,1001.0,1.5,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,15.0,2.0,HARD,6.0,True,1,20.0,True,,93.23,False,False,25.4,43.5,58.4,1000.9,2.3,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,16.0,2.0,HARD,7.0,True,1,20.0,True,,93.686,False,False,25.4,43.6,57.8,1000.9,3.1,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,17.0,2.0,HARD,8.0,True,1,20.0,True,,93.733,False,False,25.2,43.6,59.1,1001.0,2.4,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,18.0,2.0,HARD,9.0,True,1,19.0,True,,94.067,False,False,25.4,44.0,58.3,1000.8,1.4,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,19.0,2.0,HARD,10.0,True,1,19.0,True,,94.316,False,False,25.4,43.6,58.9,1000.9,2.2,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,20.0,2.0,HARD,11.0,True,1,18.0,True,,93.809,False,False,25.6,44.0,57.9,1000.8,2.3,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,21.0,2.0,HARD,12.0,True,1,18.0,True,,92.823,False,False,25.9,44.0,56.8,1000.9,2.5,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,22.0,2.0,HARD,13.0,True,1,18.0,True,,93.069,False,False,25.9,43.8,56.5,1000.9,1.0,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,23.0,2.0,HARD,14.0,True,1,18.0,True,,93.007,False,False,26.3,44.5,55.0,1000.9,1.7,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,24.0,2.0,HARD,15.0,True,1,17.0,True,,93.823,False,False,26.5,44.6,54.6,1000.9,1.8,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,25.0,2.0,HARD,16.0,True,1,16.0,True,,93.162,False,False,26.6,44.6,54.3,1000.9,1.9,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,26.0,2.0,HARD,17.0,True,1,15.0,False,,92.436,True,False,26.7,44.4,55.0,1000.9,3.0,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,27.0,3.0,HARD,1.0,True,1,19.0,False,,110.648,False,True,26.4,43.7,55.4,1000.8,2.6,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,28.0,3.0,HARD,2.0,True,1,19.0,True,,91.114,False,False,26.0,43.4,56.4,1000.9,2.7,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,29.0,3.0,HARD,3.0,True,1,19.0,True,,92.214,False,False,25.9,43.6,56.5,1000.9,1.5,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,30.0,3.0,HARD,4.0,True,12,19.0,True,,91.924,False,False,25.7,43.6,57.2,1000.8,1.9,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,31.0,3.0,HARD,5.0,True,1,19.0,True,,91.986,False,False,25.8,43.6,57.0,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,32.0,3.0,HARD,6.0,True,1,19.0,True,,92.354,False,False,25.5,43.6,57.8,1000.8,1.8,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,33.0,3.0,HARD,7.0,True,1,19.0,True,,92.792,False,False,25.6,43.2,57.7,1000.8,1.8,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,34.0,3.0,HARD,8.0,True,1,18.0,True,,92.08,False,False,25.7,43.5,57.6,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,35.0,3.0,HARD,9.0,True,1,18.0,True,,92.474,False,False,26.5,45.1,54.8,1000.7,2.4,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,36.0,3.0,HARD,10.0,True,1,18.0,True,,93.815,False,False,26.8,44.3,54.5,1000.8,2.3,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,37.0,3.0,HARD,11.0,True,1,18.0,True,,92.714,False,False,26.6,44.0,54.9,1000.7,3.4,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,38.0,3.0,HARD,12.0,True,1,18.0,True,,93.18,False,False,26.4,43.7,55.3,1000.7,1.5,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,39.0,3.0,HARD,13.0,True,1,17.0,True,,93.804,False,False,26.5,43.8,55.1,1000.6,2.6,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,40.0,3.0,HARD,14.0,True,1,16.0,True,,92.722,False,False,26.3,43.7,55.7,1000.7,1.6,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,41.0,3.0,HARD,15.0,True,1,16.0,True,,92.964,False,False,26.4,43.9,55.4,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,42.0,3.0,HARD,16.0,True,1,16.0,True,,92.692,False,False,26.2,44.1,56.5,1000.7,2.4,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,43.0,3.0,HARD,17.0,True,1,16.0,True,,92.87,False,False,26.3,44.1,56.6,1000.6,0.7,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,44.0,3.0,HARD,18.0,True,1,16.0,True,,93.531,False,False,26.2,44.3,56.6,1000.8,1.4,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,45.0,3.0,HARD,19.0,True,1,16.0,True,,92.579,False,False,26.6,43.9,55.6,1000.7,1.4,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,46.0,3.0,HARD,20.0,True,1,16.0,False,,93.483,True,False,26.8,43.9,54.3,1000.7,3.0,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,47.0,4.0,MEDIUM,1.0,True,1,19.0,False,,110.327,False,True,26.1,43.7,57.0,1000.6,2.9,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,48.0,4.0,MEDIUM,2.0,True,1,19.0,True,,89.95,False,False,26.2,43.8,56.4,1000.8,2.5,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,49.0,4.0,MEDIUM,3.0,True,1,19.0,True,,90.055,False,False,26.0,43.2,56.5,1000.7,1.9,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,50.0,4.0,MEDIUM,4.0,True,1,19.0,True,,91.216,False,False,25.9,43.2,57.4,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+LAT,Williams,51.0,4.0,MEDIUM,5.0,True,1,19.0,True,,92.11,False,False,26.1,43.5,56.6,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,1.0,1.0,MEDIUM,1.0,True,12,13.0,False,,101.958,False,False,24.2,42.9,61.2,1001.1,3.2,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,2.0,1.0,MEDIUM,2.0,True,1,13.0,True,,95.587,False,False,24.5,42.6,61.2,1001.1,3.7,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,3.0,1.0,MEDIUM,3.0,True,1,14.0,True,,96.36,False,False,24.9,43.0,59.9,1001.1,1.9,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,4.0,1.0,MEDIUM,4.0,True,1,14.0,True,,94.897,False,False,24.9,43.1,59.4,1001.0,2.0,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,5.0,1.0,MEDIUM,5.0,True,1,14.0,True,,94.648,False,False,25.0,43.0,59.4,1001.0,3.3,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,6.0,1.0,MEDIUM,6.0,True,1,14.0,True,,94.64,False,False,25.1,43.3,58.7,1001.0,2.4,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,7.0,1.0,MEDIUM,7.0,True,1,13.0,True,,94.452,False,False,25.1,43.1,58.3,1001.0,3.0,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,8.0,1.0,MEDIUM,8.0,True,1,12.0,True,,94.36,False,False,25.1,43.1,58.4,1001.0,3.0,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,9.0,1.0,MEDIUM,9.0,True,1,12.0,False,,93.626,True,False,25.4,43.4,57.8,1000.9,2.3,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,10.0,2.0,HARD,2.0,False,1,19.0,False,,114.192,False,True,25.4,43.8,58.1,1000.9,1.9,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,11.0,2.0,HARD,3.0,False,1,19.0,True,,92.94,False,False,25.7,44.0,57.3,1000.9,3.0,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,12.0,2.0,HARD,4.0,False,1,19.0,True,,93.15,False,False,25.7,44.0,57.2,1000.9,2.7,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,13.0,2.0,HARD,5.0,False,1,19.0,True,,93.203,False,False,25.5,42.9,57.4,1000.9,1.8,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,14.0,2.0,HARD,6.0,False,1,19.0,True,,92.992,False,False,25.4,42.9,57.9,1001.0,1.5,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,15.0,2.0,HARD,7.0,False,1,19.0,True,,93.246,False,False,25.4,43.5,58.4,1000.9,2.3,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,16.0,2.0,HARD,8.0,False,1,19.0,True,,93.688,False,False,25.4,43.6,57.8,1000.9,3.1,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,17.0,2.0,HARD,9.0,False,1,19.0,True,,93.976,False,False,25.2,43.6,59.1,1001.0,2.4,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,18.0,2.0,HARD,10.0,False,1,18.0,True,,94.172,False,False,25.4,44.0,58.3,1000.8,1.4,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,19.0,2.0,HARD,11.0,False,1,18.0,True,,94.015,False,False,25.4,43.6,58.9,1000.9,2.2,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,20.0,2.0,HARD,12.0,False,1,20.0,False,,96.049,True,False,25.6,44.0,57.9,1000.8,2.3,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,21.0,3.0,HARD,1.0,True,1,20.0,False,,114.658,False,True,25.9,44.0,56.8,1000.9,2.5,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,22.0,3.0,HARD,2.0,True,1,20.0,True,,94.879,False,False,25.9,43.8,56.5,1000.9,1.0,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,23.0,3.0,HARD,3.0,True,1,20.0,True,,92.772,False,False,26.4,44.6,54.7,1000.9,1.0,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,24.0,3.0,HARD,4.0,True,1,20.0,True,,92.957,False,False,26.5,44.6,54.6,1000.9,1.8,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,25.0,3.0,HARD,5.0,True,1,20.0,True,,92.867,False,False,26.6,44.8,54.5,1000.9,1.4,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,26.0,3.0,HARD,6.0,True,1,20.0,True,,93.238,False,False,26.7,44.4,55.0,1000.9,3.0,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,27.0,3.0,HARD,7.0,True,1,20.0,True,,94.025,False,False,26.2,43.2,56.5,1000.8,3.3,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,28.0,3.0,HARD,8.0,True,1,20.0,True,,94.36,False,False,26.0,43.4,56.4,1000.9,2.7,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,29.0,3.0,HARD,9.0,True,1,20.0,True,,95.025,False,False,25.9,43.6,56.5,1000.9,1.5,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,30.0,3.0,HARD,10.0,True,12,20.0,True,,97.141,False,False,25.8,43.6,57.1,1000.8,2.0,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,31.0,3.0,HARD,11.0,True,1,20.0,True,,95.791,False,False,25.8,43.6,57.0,1000.7,2.2,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,32.0,3.0,HARD,12.0,True,1,20.0,True,,93.326,False,False,25.6,43.2,58.2,1000.8,2.0,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,33.0,3.0,HARD,13.0,True,1,20.0,True,,93.404,False,False,25.6,43.2,57.7,1000.8,1.8,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,34.0,3.0,HARD,14.0,True,1,20.0,True,,93.285,False,False,26.0,43.7,56.8,1000.7,1.5,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,35.0,3.0,HARD,15.0,True,1,20.0,True,,99.507,False,False,26.5,45.1,54.8,1000.7,2.4,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,36.0,3.0,HARD,16.0,True,1,20.0,True,,92.986,False,False,26.8,44.3,54.5,1000.8,2.3,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,37.0,3.0,HARD,17.0,True,1,20.0,True,,92.391,False,False,26.5,43.7,55.4,1000.7,3.0,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,38.0,3.0,HARD,18.0,True,1,20.0,True,,92.298,False,False,26.4,43.7,55.3,1000.7,1.5,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,39.0,3.0,HARD,19.0,True,1,20.0,True,,91.83,False,False,26.2,43.6,56.2,1000.7,1.7,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,40.0,3.0,HARD,20.0,True,1,20.0,True,,92.133,False,False,26.3,43.7,55.7,1000.7,1.6,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,41.0,3.0,HARD,21.0,True,1,20.0,True,,92.755,False,False,26.4,43.7,56.1,1000.7,1.8,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,42.0,3.0,HARD,22.0,True,1,20.0,True,,93.623,False,False,26.2,44.1,56.5,1000.7,2.4,False,2020,5,70th Anniversary Grand Prix
+MAG,Haas F1 Team,43.0,3.0,HARD,23.0,True,1,20.0,False,,97.962,True,False,26.4,44.3,55.2,1000.7,2.0,False,2020,5,70th Anniversary Grand Prix

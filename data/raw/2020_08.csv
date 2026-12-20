@@ -1,0 +1,927 @@
+Driver,Team,LapNumber,Stint,Compound,TyreLife,FreshTyre,TrackStatus,Position,IsAccurate,Deleted,LapTimeSec,PitInLap,PitOutLap,AirTemp,TrackTemp,Humidity,Pressure,WindSpeed,Rainfall,Year,Round,EventName
+GAS,AlphaTauri,1.0,1.0,SOFT,4.0,False,1,10.0,False,,92.608,False,False,27.7,44.5,40.2,991.2,0.9,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,2.0,1.0,SOFT,5.0,False,1,10.0,True,,87.139,False,False,27.6,43.9,41.6,991.1,0.8,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,3.0,1.0,SOFT,6.0,False,1,10.0,True,,86.536,False,False,27.8,44.0,39.7,991.2,0.6,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,4.0,1.0,SOFT,7.0,False,1,10.0,True,,86.255,False,False,28.2,44.2,40.1,991.2,1.2,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,5.0,1.0,SOFT,8.0,False,1,10.0,True,,86.196,False,False,28.3,45.0,39.7,991.1,1.8,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,6.0,1.0,SOFT,9.0,False,1,10.0,True,,86.364,False,False,27.9,44.4,40.6,991.2,1.0,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,7.0,1.0,SOFT,10.0,False,1,10.0,True,,86.16,False,False,28.1,44.3,40.5,991.0,2.1,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,8.0,1.0,SOFT,11.0,False,12,10.0,True,,86.485,False,False,28.1,43.8,40.8,991.0,2.2,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,9.0,1.0,SOFT,12.0,False,1,10.0,True,,86.229,False,False,28.3,43.6,40.3,991.0,1.4,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,10.0,1.0,SOFT,13.0,False,1,10.0,True,,86.157,False,False,28.2,43.7,41.0,991.0,2.7,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,11.0,1.0,SOFT,14.0,False,1,10.0,True,,86.2,False,False,28.5,43.7,39.4,990.9,3.1,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,12.0,1.0,SOFT,15.0,False,1,10.0,True,,86.047,False,False,27.9,43.7,40.8,990.9,1.6,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,13.0,1.0,SOFT,16.0,False,1,10.0,True,,86.432,False,False,27.9,43.8,40.7,990.9,1.2,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,14.0,1.0,SOFT,17.0,False,1,10.0,True,,86.308,False,False,28.2,44.2,40.3,990.9,1.1,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,15.0,1.0,SOFT,18.0,False,1,10.0,True,,86.35,False,False,28.3,43.8,40.4,990.8,2.6,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,16.0,1.0,SOFT,19.0,False,1,10.0,True,,86.266,False,False,27.9,43.5,40.6,990.8,1.5,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,17.0,1.0,SOFT,20.0,False,1,10.0,True,,86.281,False,False,27.8,43.6,41.3,990.7,2.1,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,18.0,1.0,SOFT,21.0,False,1,10.0,True,,86.519,False,False,27.8,44.2,41.2,990.7,2.3,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,19.0,1.0,SOFT,22.0,False,12,11.0,False,,90.727,True,False,28.0,43.9,40.9,990.7,2.4,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,20.0,2.0,HARD,1.0,True,24,15.0,False,,134.173,False,True,27.5,43.6,41.2,990.6,0.9,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,21.0,2.0,HARD,2.0,True,4,14.0,False,,116.545,False,False,27.9,43.6,40.7,990.6,2.2,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,22.0,2.0,HARD,3.0,True,4,9.0,False,,107.466,False,False,27.8,43.9,40.6,990.6,2.0,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,23.0,2.0,HARD,4.0,True,41,3.0,False,,117.108,False,False,27.7,43.9,41.4,990.6,1.0,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,24.0,2.0,HARD,5.0,True,1,3.0,True,,86.016,False,False,28.4,43.7,39.9,990.6,1.4,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,25.0,2.0,HARD,6.0,True,124,3.0,False,,117.481,False,False,28.5,43.9,40.2,990.6,1.3,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,26.0,2.0,HARD,7.0,True,45,3.0,False,,162.38,True,False,28.6,44.3,38.7,990.6,1.6,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,27.0,3.0,MEDIUM,1.0,True,1,3.0,False,,,False,True,28.0,37.4,40.7,990.5,1.9,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,28.0,3.0,MEDIUM,2.0,True,1,1.0,True,,139.007,False,False,28.1,37.3,39.4,990.6,1.2,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,29.0,3.0,MEDIUM,3.0,True,1,1.0,True,,84.607,False,False,28.1,36.9,39.5,990.6,0.7,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,30.0,3.0,MEDIUM,4.0,True,1,1.0,True,,84.707,False,False,28.1,36.1,39.7,990.5,1.3,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,31.0,3.0,MEDIUM,5.0,True,1,1.0,True,,84.642,False,False,28.4,36.2,40.1,990.4,1.8,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,32.0,3.0,MEDIUM,6.0,True,1,1.0,True,,84.257,False,False,28.3,35.7,39.7,990.4,0.9,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,33.0,3.0,MEDIUM,7.0,True,1,1.0,True,,84.044,False,False,28.5,36.2,39.7,990.4,1.5,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,34.0,3.0,MEDIUM,8.0,True,1,1.0,True,,84.037,False,False,28.5,36.2,39.5,990.4,1.4,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,35.0,3.0,MEDIUM,9.0,True,1,1.0,True,,84.245,False,False,28.9,36.0,38.8,990.4,2.5,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,36.0,3.0,MEDIUM,10.0,True,1,1.0,True,,84.555,False,False,28.9,36.0,39.2,990.4,3.1,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,37.0,3.0,MEDIUM,11.0,True,1,1.0,True,,84.39,False,False,28.5,36.2,38.9,990.4,2.0,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,38.0,3.0,MEDIUM,12.0,True,1,1.0,True,,84.341,False,False,28.2,35.7,39.3,990.4,1.3,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,39.0,3.0,MEDIUM,13.0,True,1,1.0,True,,84.083,False,False,28.3,35.6,39.8,990.4,2.3,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,40.0,3.0,MEDIUM,14.0,True,1,1.0,True,,84.134,False,False,28.3,35.8,39.4,990.4,2.0,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,41.0,3.0,MEDIUM,15.0,True,1,1.0,True,,84.312,False,False,28.2,35.8,39.5,990.4,1.8,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,42.0,3.0,MEDIUM,16.0,True,1,1.0,True,,84.325,False,False,28.6,36.0,38.8,990.5,2.6,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,43.0,3.0,MEDIUM,17.0,True,1,1.0,True,,84.491,False,False,28.7,35.9,38.0,990.4,1.3,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,44.0,3.0,MEDIUM,18.0,True,1,1.0,True,,84.539,False,False,28.7,36.5,38.1,990.4,1.5,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,45.0,3.0,MEDIUM,19.0,True,1,1.0,True,,84.576,False,False,28.6,36.3,38.7,990.5,2.0,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,46.0,3.0,MEDIUM,20.0,True,1,1.0,True,,84.404,False,False,28.3,36.9,39.4,990.4,1.6,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,47.0,3.0,MEDIUM,21.0,True,1,1.0,True,,84.274,False,False,28.4,36.9,39.2,990.4,1.8,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,48.0,3.0,MEDIUM,22.0,True,1,1.0,True,,84.467,False,False,28.5,37.6,39.9,990.4,1.7,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,49.0,3.0,MEDIUM,23.0,True,1,1.0,True,,84.35,False,False,28.6,37.7,39.1,990.4,1.7,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,50.0,3.0,MEDIUM,24.0,True,1,1.0,True,,84.367,False,False,28.1,37.5,40.8,990.4,1.2,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,51.0,3.0,MEDIUM,25.0,True,1,1.0,True,,84.754,False,False,27.9,37.3,41.6,990.4,1.9,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,52.0,3.0,MEDIUM,26.0,True,1,1.0,True,,85.111,False,False,27.8,36.2,41.9,990.4,1.4,False,2020,8,Italian Grand Prix
+GAS,AlphaTauri,53.0,3.0,MEDIUM,27.0,True,1,1.0,True,,85.783,False,False,27.8,36.2,41.9,990.3,2.0,False,2020,8,Italian Grand Prix
+SAI,McLaren,1.0,1.0,SOFT,4.0,False,1,2.0,False,,87.292,False,False,27.7,44.5,40.2,991.2,0.9,False,2020,8,Italian Grand Prix
+SAI,McLaren,2.0,1.0,SOFT,5.0,False,1,2.0,True,,85.769,False,False,27.6,43.9,41.6,991.1,0.8,False,2020,8,Italian Grand Prix
+SAI,McLaren,3.0,1.0,SOFT,6.0,False,1,2.0,True,,85.78,False,False,27.8,44.0,39.7,991.2,0.6,False,2020,8,Italian Grand Prix
+SAI,McLaren,4.0,1.0,SOFT,7.0,False,1,2.0,True,,85.822,False,False,28.2,44.2,40.1,991.2,1.2,False,2020,8,Italian Grand Prix
+SAI,McLaren,5.0,1.0,SOFT,8.0,False,1,2.0,True,,85.811,False,False,28.3,45.0,39.7,991.1,1.8,False,2020,8,Italian Grand Prix
+SAI,McLaren,6.0,1.0,SOFT,9.0,False,1,2.0,True,,85.806,False,False,27.9,44.4,40.6,991.2,1.0,False,2020,8,Italian Grand Prix
+SAI,McLaren,7.0,1.0,SOFT,10.0,False,1,2.0,True,,85.54,False,False,28.1,44.3,40.5,991.0,2.1,False,2020,8,Italian Grand Prix
+SAI,McLaren,8.0,1.0,SOFT,11.0,False,12,2.0,True,,85.712,False,False,28.2,43.9,39.9,991.1,2.0,False,2020,8,Italian Grand Prix
+SAI,McLaren,9.0,1.0,SOFT,12.0,False,21,2.0,True,,85.675,False,False,28.3,43.6,40.3,991.0,1.4,False,2020,8,Italian Grand Prix
+SAI,McLaren,10.0,1.0,SOFT,13.0,False,1,2.0,True,,85.755,False,False,28.2,43.7,41.0,991.0,2.7,False,2020,8,Italian Grand Prix
+SAI,McLaren,11.0,1.0,SOFT,14.0,False,1,2.0,True,,85.748,False,False,28.5,43.7,39.4,990.9,3.1,False,2020,8,Italian Grand Prix
+SAI,McLaren,12.0,1.0,SOFT,15.0,False,1,2.0,True,,85.718,False,False,27.9,43.7,40.8,990.9,1.6,False,2020,8,Italian Grand Prix
+SAI,McLaren,13.0,1.0,SOFT,16.0,False,1,2.0,True,,85.921,False,False,27.9,43.8,40.7,990.9,1.2,False,2020,8,Italian Grand Prix
+SAI,McLaren,14.0,1.0,SOFT,17.0,False,1,2.0,True,,85.7,False,False,28.2,44.2,40.3,990.9,1.1,False,2020,8,Italian Grand Prix
+SAI,McLaren,15.0,1.0,SOFT,18.0,False,1,2.0,True,,85.819,False,False,28.2,44.1,40.7,990.7,3.1,False,2020,8,Italian Grand Prix
+SAI,McLaren,16.0,1.0,SOFT,19.0,False,1,2.0,True,,85.73,False,False,27.9,43.5,40.6,990.8,1.5,False,2020,8,Italian Grand Prix
+SAI,McLaren,17.0,1.0,SOFT,20.0,False,1,2.0,True,,85.632,False,False,27.7,43.6,41.7,990.7,2.2,False,2020,8,Italian Grand Prix
+SAI,McLaren,18.0,1.0,SOFT,21.0,False,1,2.0,True,,85.646,False,False,27.8,44.2,41.2,990.7,2.3,False,2020,8,Italian Grand Prix
+SAI,McLaren,19.0,1.0,SOFT,22.0,False,12,2.0,True,,85.797,False,False,28.0,43.9,40.9,990.7,2.4,False,2020,8,Italian Grand Prix
+SAI,McLaren,20.0,1.0,SOFT,23.0,False,24,2.0,False,,99.799,False,False,27.5,43.6,41.2,990.6,0.9,False,2020,8,Italian Grand Prix
+SAI,McLaren,21.0,1.0,SOFT,24.0,False,4,1.0,False,,133.681,False,False,27.6,43.6,41.1,990.6,1.6,False,2020,8,Italian Grand Prix
+SAI,McLaren,22.0,1.0,SOFT,25.0,False,4,2.0,False,,132.419,True,False,27.9,44.1,40.1,990.7,1.5,False,2020,8,Italian Grand Prix
+SAI,McLaren,23.0,2.0,MEDIUM,1.0,True,41,8.0,False,,131.648,False,True,27.7,43.9,41.4,990.6,1.0,False,2020,8,Italian Grand Prix
+SAI,McLaren,24.0,2.0,MEDIUM,2.0,True,12,6.0,True,,87.151,False,False,28.4,43.7,39.9,990.6,1.4,False,2020,8,Italian Grand Prix
+SAI,McLaren,25.0,2.0,MEDIUM,3.0,True,24,6.0,False,,118.312,False,False,28.5,43.9,40.2,990.6,1.3,False,2020,8,Italian Grand Prix
+SAI,McLaren,26.0,2.0,MEDIUM,4.0,True,45,6.0,False,,164.615,True,False,28.6,44.3,38.7,990.6,1.6,False,2020,8,Italian Grand Prix
+SAI,McLaren,27.0,3.0,MEDIUM,5.0,False,1,6.0,False,,,False,True,28.0,37.4,40.7,990.5,1.9,False,2020,8,Italian Grand Prix
+SAI,McLaren,28.0,3.0,MEDIUM,6.0,False,1,6.0,True,,133.599,False,False,28.1,37.3,39.4,990.6,1.2,False,2020,8,Italian Grand Prix
+SAI,McLaren,29.0,3.0,MEDIUM,7.0,False,1,4.0,True,,85.111,False,False,28.1,36.9,39.5,990.6,0.7,False,2020,8,Italian Grand Prix
+SAI,McLaren,30.0,3.0,MEDIUM,8.0,False,1,3.0,True,,85.035,False,False,28.1,36.1,39.7,990.5,1.3,False,2020,8,Italian Grand Prix
+SAI,McLaren,31.0,3.0,MEDIUM,9.0,False,1,3.0,True,,84.242,False,False,28.4,36.2,40.1,990.4,1.8,False,2020,8,Italian Grand Prix
+SAI,McLaren,32.0,3.0,MEDIUM,10.0,False,1,3.0,True,,84.392,False,False,28.3,35.7,39.7,990.4,0.9,False,2020,8,Italian Grand Prix
+SAI,McLaren,33.0,3.0,MEDIUM,11.0,False,1,3.0,True,,84.461,False,False,28.5,36.2,39.7,990.4,1.5,False,2020,8,Italian Grand Prix
+SAI,McLaren,34.0,3.0,MEDIUM,12.0,False,1,2.0,True,,84.398,False,False,28.5,36.2,39.5,990.4,1.4,False,2020,8,Italian Grand Prix
+SAI,McLaren,35.0,3.0,MEDIUM,13.0,False,1,2.0,True,,84.152,False,False,28.9,36.0,38.8,990.4,2.5,False,2020,8,Italian Grand Prix
+SAI,McLaren,36.0,3.0,MEDIUM,14.0,False,1,2.0,True,,83.942,False,False,28.9,36.0,39.2,990.4,3.1,False,2020,8,Italian Grand Prix
+SAI,McLaren,37.0,3.0,MEDIUM,15.0,False,1,2.0,True,,84.278,False,False,28.5,36.2,38.9,990.4,2.0,False,2020,8,Italian Grand Prix
+SAI,McLaren,38.0,3.0,MEDIUM,16.0,False,1,2.0,True,,84.211,False,False,28.2,35.7,39.3,990.4,1.3,False,2020,8,Italian Grand Prix
+SAI,McLaren,39.0,3.0,MEDIUM,17.0,False,1,2.0,True,,83.987,False,False,28.3,35.6,39.8,990.4,2.3,False,2020,8,Italian Grand Prix
+SAI,McLaren,40.0,3.0,MEDIUM,18.0,False,1,2.0,True,,83.882,False,False,28.3,35.8,39.4,990.4,2.0,False,2020,8,Italian Grand Prix
+SAI,McLaren,41.0,3.0,MEDIUM,19.0,False,1,2.0,True,,84.071,False,False,28.2,35.8,39.5,990.4,1.8,False,2020,8,Italian Grand Prix
+SAI,McLaren,42.0,3.0,MEDIUM,20.0,False,1,2.0,True,,84.138,False,False,28.6,36.0,38.8,990.5,2.6,False,2020,8,Italian Grand Prix
+SAI,McLaren,43.0,3.0,MEDIUM,21.0,False,1,2.0,True,,84.474,False,False,28.7,35.9,38.0,990.4,1.3,False,2020,8,Italian Grand Prix
+SAI,McLaren,44.0,3.0,MEDIUM,22.0,False,1,2.0,True,,84.168,False,False,28.7,36.5,38.1,990.4,1.5,False,2020,8,Italian Grand Prix
+SAI,McLaren,45.0,3.0,MEDIUM,23.0,False,1,2.0,True,,84.219,False,False,28.6,36.3,38.7,990.5,2.0,False,2020,8,Italian Grand Prix
+SAI,McLaren,46.0,3.0,MEDIUM,24.0,False,1,2.0,True,,84.191,False,False,28.3,36.9,39.4,990.4,1.6,False,2020,8,Italian Grand Prix
+SAI,McLaren,47.0,3.0,MEDIUM,25.0,False,1,2.0,True,,84.168,False,False,28.4,36.9,39.2,990.4,1.8,False,2020,8,Italian Grand Prix
+SAI,McLaren,48.0,3.0,MEDIUM,26.0,False,1,2.0,True,,84.427,False,False,28.5,37.6,39.9,990.4,1.7,False,2020,8,Italian Grand Prix
+SAI,McLaren,49.0,3.0,MEDIUM,27.0,False,1,2.0,True,,84.286,False,False,28.6,37.7,39.1,990.4,1.7,False,2020,8,Italian Grand Prix
+SAI,McLaren,50.0,3.0,MEDIUM,28.0,False,1,2.0,True,,84.477,False,False,28.1,37.5,40.8,990.4,1.2,False,2020,8,Italian Grand Prix
+SAI,McLaren,51.0,3.0,MEDIUM,29.0,False,1,2.0,True,,84.699,False,False,27.9,37.3,41.6,990.4,1.9,False,2020,8,Italian Grand Prix
+SAI,McLaren,52.0,3.0,MEDIUM,30.0,False,1,2.0,True,,84.491,False,False,27.8,36.2,41.9,990.4,1.4,False,2020,8,Italian Grand Prix
+SAI,McLaren,53.0,3.0,MEDIUM,31.0,False,1,2.0,True,,85.311,False,False,27.8,36.2,41.9,990.3,2.0,False,2020,8,Italian Grand Prix
+STR,Racing Point,1.0,1.0,SOFT,4.0,False,1,8.0,False,,91.644,False,False,27.7,44.5,40.2,991.2,0.9,False,2020,8,Italian Grand Prix
+STR,Racing Point,2.0,1.0,SOFT,5.0,False,1,7.0,True,,86.152,False,False,27.6,43.9,41.6,991.1,0.8,False,2020,8,Italian Grand Prix
+STR,Racing Point,3.0,1.0,SOFT,6.0,False,1,8.0,True,,87.284,False,False,27.8,44.0,39.7,991.2,0.6,False,2020,8,Italian Grand Prix
+STR,Racing Point,4.0,1.0,SOFT,7.0,False,1,8.0,True,,85.988,False,False,28.2,44.2,40.1,991.2,1.2,False,2020,8,Italian Grand Prix
+STR,Racing Point,5.0,1.0,SOFT,8.0,False,1,8.0,True,,86.053,False,False,28.3,45.0,39.7,991.1,1.8,False,2020,8,Italian Grand Prix
+STR,Racing Point,6.0,1.0,SOFT,9.0,False,1,8.0,True,,86.215,False,False,27.9,44.4,40.6,991.2,1.0,False,2020,8,Italian Grand Prix
+STR,Racing Point,7.0,1.0,SOFT,10.0,False,1,8.0,True,,86.337,False,False,28.1,44.3,40.5,991.0,2.1,False,2020,8,Italian Grand Prix
+STR,Racing Point,8.0,1.0,SOFT,11.0,False,12,8.0,True,,86.225,False,False,28.1,43.8,40.8,991.0,2.2,False,2020,8,Italian Grand Prix
+STR,Racing Point,9.0,1.0,SOFT,12.0,False,1,8.0,True,,86.276,False,False,28.3,43.6,40.3,991.0,1.4,False,2020,8,Italian Grand Prix
+STR,Racing Point,10.0,1.0,SOFT,13.0,False,1,8.0,True,,85.912,False,False,28.2,43.7,41.0,991.0,2.7,False,2020,8,Italian Grand Prix
+STR,Racing Point,11.0,1.0,SOFT,14.0,False,1,8.0,True,,86.14,False,False,28.5,43.7,39.4,990.9,3.1,False,2020,8,Italian Grand Prix
+STR,Racing Point,12.0,1.0,SOFT,15.0,False,1,8.0,True,,85.856,False,False,27.9,43.7,40.8,990.9,1.6,False,2020,8,Italian Grand Prix
+STR,Racing Point,13.0,1.0,SOFT,16.0,False,1,8.0,True,,86.096,False,False,27.9,43.8,40.7,990.9,1.2,False,2020,8,Italian Grand Prix
+STR,Racing Point,14.0,1.0,SOFT,17.0,False,1,8.0,True,,86.071,False,False,28.2,44.2,40.3,990.9,1.1,False,2020,8,Italian Grand Prix
+STR,Racing Point,15.0,1.0,SOFT,18.0,False,1,8.0,True,,86.251,False,False,28.3,43.8,40.4,990.8,2.6,False,2020,8,Italian Grand Prix
+STR,Racing Point,16.0,1.0,SOFT,19.0,False,1,8.0,True,,85.977,False,False,27.9,43.5,40.6,990.8,1.5,False,2020,8,Italian Grand Prix
+STR,Racing Point,17.0,1.0,SOFT,20.0,False,1,8.0,True,,86.092,False,False,27.7,43.6,41.7,990.7,2.2,False,2020,8,Italian Grand Prix
+STR,Racing Point,18.0,1.0,SOFT,21.0,False,1,8.0,True,,85.913,False,False,27.8,44.2,41.2,990.7,2.3,False,2020,8,Italian Grand Prix
+STR,Racing Point,19.0,1.0,SOFT,22.0,False,12,8.0,True,,85.782,False,False,28.0,43.9,40.9,990.7,2.4,False,2020,8,Italian Grand Prix
+STR,Racing Point,20.0,1.0,SOFT,23.0,False,24,8.0,False,,103.654,False,False,27.5,43.6,41.2,990.6,0.9,False,2020,8,Italian Grand Prix
+STR,Racing Point,21.0,1.0,SOFT,24.0,False,4,8.0,False,,127.978,False,False,27.9,43.6,40.7,990.6,2.2,False,2020,8,Italian Grand Prix
+STR,Racing Point,22.0,1.0,SOFT,25.0,False,4,3.0,False,,129.19,False,False,27.8,43.9,40.6,990.6,2.0,False,2020,8,Italian Grand Prix
+STR,Racing Point,23.0,1.0,SOFT,26.0,False,41,2.0,False,,123.063,False,False,27.7,43.9,41.4,990.6,1.0,False,2020,8,Italian Grand Prix
+STR,Racing Point,24.0,1.0,SOFT,27.0,False,1,2.0,True,,85.553,False,False,28.4,43.7,39.9,990.6,1.4,False,2020,8,Italian Grand Prix
+STR,Racing Point,25.0,1.0,SOFT,28.0,False,124,2.0,False,,117.537,False,False,28.5,43.9,40.2,990.6,1.3,False,2020,8,Italian Grand Prix
+STR,Racing Point,26.0,1.0,SOFT,29.0,False,45,2.0,False,,161.282,True,False,28.6,44.3,38.7,990.6,1.6,False,2020,8,Italian Grand Prix
+STR,Racing Point,27.0,2.0,MEDIUM,1.0,True,1,2.0,False,,,False,True,28.0,37.4,40.7,990.5,1.9,False,2020,8,Italian Grand Prix
+STR,Racing Point,28.0,2.0,MEDIUM,2.0,True,1,5.0,True,,144.316,False,False,28.1,37.3,39.4,990.6,1.2,False,2020,8,Italian Grand Prix
+STR,Racing Point,29.0,2.0,MEDIUM,3.0,True,1,5.0,True,,86.247,False,False,28.1,36.9,39.5,990.6,0.7,False,2020,8,Italian Grand Prix
+STR,Racing Point,30.0,2.0,MEDIUM,4.0,True,1,4.0,True,,85.171,False,False,28.1,36.1,39.7,990.5,1.3,False,2020,8,Italian Grand Prix
+STR,Racing Point,31.0,2.0,MEDIUM,5.0,True,1,4.0,True,,84.372,False,False,28.4,36.2,40.1,990.4,1.8,False,2020,8,Italian Grand Prix
+STR,Racing Point,32.0,2.0,MEDIUM,6.0,True,1,4.0,True,,84.46,False,False,28.3,35.7,39.7,990.4,0.9,False,2020,8,Italian Grand Prix
+STR,Racing Point,33.0,2.0,MEDIUM,7.0,True,1,4.0,True,,84.505,False,False,28.5,36.2,39.7,990.4,1.5,False,2020,8,Italian Grand Prix
+STR,Racing Point,34.0,2.0,MEDIUM,8.0,True,1,4.0,True,,85.134,False,False,28.5,36.2,39.5,990.4,1.4,False,2020,8,Italian Grand Prix
+STR,Racing Point,35.0,2.0,MEDIUM,9.0,True,1,3.0,True,,84.743,False,False,28.9,36.0,38.8,990.4,2.5,False,2020,8,Italian Grand Prix
+STR,Racing Point,36.0,2.0,MEDIUM,10.0,True,1,3.0,True,,84.045,False,False,28.9,36.0,39.2,990.4,3.1,False,2020,8,Italian Grand Prix
+STR,Racing Point,37.0,2.0,MEDIUM,11.0,True,1,3.0,True,,84.154,False,False,28.5,36.2,38.9,990.4,2.0,False,2020,8,Italian Grand Prix
+STR,Racing Point,38.0,2.0,MEDIUM,12.0,True,1,3.0,True,,84.116,False,False,28.2,35.7,39.3,990.4,1.3,False,2020,8,Italian Grand Prix
+STR,Racing Point,39.0,2.0,MEDIUM,13.0,True,1,3.0,True,,84.211,False,False,28.3,35.6,39.8,990.4,2.3,False,2020,8,Italian Grand Prix
+STR,Racing Point,40.0,2.0,MEDIUM,14.0,True,1,3.0,True,,84.05,False,False,28.3,35.8,39.4,990.4,2.0,False,2020,8,Italian Grand Prix
+STR,Racing Point,41.0,2.0,MEDIUM,15.0,True,1,3.0,True,,84.309,False,False,28.2,35.8,39.5,990.4,1.8,False,2020,8,Italian Grand Prix
+STR,Racing Point,42.0,2.0,MEDIUM,16.0,True,1,3.0,True,,83.897,False,False,28.6,36.0,38.8,990.5,2.6,False,2020,8,Italian Grand Prix
+STR,Racing Point,43.0,2.0,MEDIUM,17.0,True,1,3.0,True,,84.179,False,False,28.7,35.9,38.0,990.4,1.3,False,2020,8,Italian Grand Prix
+STR,Racing Point,44.0,2.0,MEDIUM,18.0,True,1,3.0,True,,84.328,False,False,28.7,36.5,38.1,990.4,1.5,False,2020,8,Italian Grand Prix
+STR,Racing Point,45.0,2.0,MEDIUM,19.0,True,1,3.0,True,,84.346,False,False,28.6,36.3,38.7,990.5,2.0,False,2020,8,Italian Grand Prix
+STR,Racing Point,46.0,2.0,MEDIUM,20.0,True,1,3.0,True,,84.266,False,False,28.3,36.9,39.4,990.4,1.6,False,2020,8,Italian Grand Prix
+STR,Racing Point,47.0,2.0,MEDIUM,21.0,True,1,3.0,True,,84.259,False,False,28.4,36.9,39.2,990.4,1.8,False,2020,8,Italian Grand Prix
+STR,Racing Point,48.0,2.0,MEDIUM,22.0,True,1,3.0,True,,84.692,False,False,28.5,37.6,39.9,990.4,1.7,False,2020,8,Italian Grand Prix
+STR,Racing Point,49.0,2.0,MEDIUM,23.0,True,1,3.0,True,,84.349,False,False,28.3,37.6,40.2,990.4,1.9,False,2020,8,Italian Grand Prix
+STR,Racing Point,50.0,2.0,MEDIUM,24.0,True,1,3.0,True,,84.335,False,False,28.1,37.5,40.8,990.4,1.2,False,2020,8,Italian Grand Prix
+STR,Racing Point,51.0,2.0,MEDIUM,25.0,True,1,3.0,True,,84.511,False,False,27.9,37.3,41.6,990.4,1.9,False,2020,8,Italian Grand Prix
+STR,Racing Point,52.0,2.0,MEDIUM,26.0,True,1,3.0,True,,84.866,False,False,27.8,36.2,41.9,990.4,1.4,False,2020,8,Italian Grand Prix
+STR,Racing Point,53.0,2.0,MEDIUM,27.0,True,1,3.0,True,,84.97,False,False,27.8,36.2,41.9,990.3,2.0,False,2020,8,Italian Grand Prix
+NOR,McLaren,1.0,1.0,SOFT,4.0,False,1,3.0,False,,88.591,False,False,27.7,44.5,40.2,991.2,0.9,False,2020,8,Italian Grand Prix
+NOR,McLaren,2.0,1.0,SOFT,5.0,False,1,3.0,True,,86.0,False,False,27.6,43.9,41.6,991.1,0.8,False,2020,8,Italian Grand Prix
+NOR,McLaren,3.0,1.0,SOFT,6.0,False,1,3.0,True,,86.125,False,False,27.8,44.0,39.7,991.2,0.6,False,2020,8,Italian Grand Prix
+NOR,McLaren,4.0,1.0,SOFT,7.0,False,1,3.0,True,,85.854,False,False,28.2,44.2,40.1,991.2,1.2,False,2020,8,Italian Grand Prix
+NOR,McLaren,5.0,1.0,SOFT,8.0,False,1,3.0,True,,85.951,False,False,28.3,45.0,39.7,991.1,1.8,False,2020,8,Italian Grand Prix
+NOR,McLaren,6.0,1.0,SOFT,9.0,False,1,3.0,True,,86.204,False,False,27.9,44.4,40.6,991.2,1.0,False,2020,8,Italian Grand Prix
+NOR,McLaren,7.0,1.0,SOFT,10.0,False,1,3.0,True,,86.046,False,False,28.1,44.3,40.5,991.0,2.1,False,2020,8,Italian Grand Prix
+NOR,McLaren,8.0,1.0,SOFT,11.0,False,12,3.0,True,,86.049,False,False,28.2,43.9,39.9,991.1,2.0,False,2020,8,Italian Grand Prix
+NOR,McLaren,9.0,1.0,SOFT,12.0,False,21,3.0,True,,86.204,False,False,28.3,43.6,40.3,991.0,1.4,False,2020,8,Italian Grand Prix
+NOR,McLaren,10.0,1.0,SOFT,13.0,False,1,3.0,True,,85.703,False,False,28.2,43.7,41.0,991.0,2.7,False,2020,8,Italian Grand Prix
+NOR,McLaren,11.0,1.0,SOFT,14.0,False,1,3.0,True,,85.776,False,False,28.5,43.7,39.4,990.9,3.1,False,2020,8,Italian Grand Prix
+NOR,McLaren,12.0,1.0,SOFT,15.0,False,1,3.0,True,,85.942,False,False,27.9,43.7,40.8,990.9,1.6,False,2020,8,Italian Grand Prix
+NOR,McLaren,13.0,1.0,SOFT,16.0,False,1,3.0,True,,85.915,False,False,27.9,43.8,40.7,990.9,1.2,False,2020,8,Italian Grand Prix
+NOR,McLaren,14.0,1.0,SOFT,17.0,False,1,3.0,True,,85.913,False,False,28.2,44.2,40.3,990.9,1.1,False,2020,8,Italian Grand Prix
+NOR,McLaren,15.0,1.0,SOFT,18.0,False,1,3.0,True,,85.807,False,False,28.3,43.8,40.4,990.8,2.6,False,2020,8,Italian Grand Prix
+NOR,McLaren,16.0,1.0,SOFT,19.0,False,1,3.0,True,,85.847,False,False,27.9,43.5,40.6,990.8,1.5,False,2020,8,Italian Grand Prix
+NOR,McLaren,17.0,1.0,SOFT,20.0,False,1,3.0,True,,85.677,False,False,27.7,43.6,41.7,990.7,2.2,False,2020,8,Italian Grand Prix
+NOR,McLaren,18.0,1.0,SOFT,21.0,False,1,3.0,True,,85.724,False,False,27.8,44.2,41.2,990.7,2.3,False,2020,8,Italian Grand Prix
+NOR,McLaren,19.0,1.0,SOFT,22.0,False,12,3.0,True,,85.796,False,False,28.0,43.9,40.9,990.7,2.4,False,2020,8,Italian Grand Prix
+NOR,McLaren,20.0,1.0,SOFT,23.0,False,24,3.0,False,,101.652,False,False,27.5,43.6,41.2,990.6,0.9,False,2020,8,Italian Grand Prix
+NOR,McLaren,21.0,1.0,SOFT,24.0,False,4,3.0,False,,131.381,False,False,27.6,43.6,41.1,990.6,1.6,False,2020,8,Italian Grand Prix
+NOR,McLaren,22.0,1.0,SOFT,25.0,False,4,4.0,False,,135.263,True,False,27.8,43.9,40.6,990.6,2.0,False,2020,8,Italian Grand Prix
+NOR,McLaren,23.0,2.0,MEDIUM,1.0,True,41,9.0,False,,125.092,False,True,27.7,43.9,41.4,990.6,1.0,False,2020,8,Italian Grand Prix
+NOR,McLaren,24.0,2.0,MEDIUM,2.0,True,12,7.0,True,,87.636,False,False,28.4,43.7,39.9,990.6,1.4,False,2020,8,Italian Grand Prix
+NOR,McLaren,25.0,2.0,MEDIUM,3.0,True,24,7.0,False,,119.453,False,False,28.5,43.9,40.2,990.6,1.3,False,2020,8,Italian Grand Prix
+NOR,McLaren,26.0,2.0,MEDIUM,4.0,True,45,7.0,False,,167.109,True,False,28.6,44.3,38.7,990.6,1.6,False,2020,8,Italian Grand Prix
+NOR,McLaren,27.0,3.0,MEDIUM,5.0,False,1,7.0,False,,,False,True,28.0,37.4,40.7,990.5,1.9,False,2020,8,Italian Grand Prix
+NOR,McLaren,28.0,3.0,MEDIUM,6.0,False,1,7.0,True,,133.905,False,False,28.1,37.3,39.4,990.6,1.2,False,2020,8,Italian Grand Prix
+NOR,McLaren,29.0,3.0,MEDIUM,7.0,False,1,6.0,True,,85.769,False,False,28.1,36.9,39.5,990.6,0.7,False,2020,8,Italian Grand Prix
+NOR,McLaren,30.0,3.0,MEDIUM,8.0,False,1,5.0,True,,85.19,False,False,28.1,36.1,39.7,990.5,1.3,False,2020,8,Italian Grand Prix
+NOR,McLaren,31.0,3.0,MEDIUM,9.0,False,1,5.0,True,,84.675,False,False,28.4,36.2,40.1,990.4,1.8,False,2020,8,Italian Grand Prix
+NOR,McLaren,32.0,3.0,MEDIUM,10.0,False,1,5.0,True,,84.782,False,False,28.3,35.7,39.7,990.4,0.9,False,2020,8,Italian Grand Prix
+NOR,McLaren,33.0,3.0,MEDIUM,11.0,False,1,5.0,True,,84.633,False,False,28.5,36.2,39.7,990.4,1.5,False,2020,8,Italian Grand Prix
+NOR,McLaren,34.0,3.0,MEDIUM,12.0,False,1,5.0,True,,84.736,False,False,28.5,36.2,39.5,990.4,1.4,False,2020,8,Italian Grand Prix
+NOR,McLaren,35.0,3.0,MEDIUM,13.0,False,1,5.0,True,,85.549,False,False,28.9,36.0,38.8,990.4,2.5,False,2020,8,Italian Grand Prix
+NOR,McLaren,36.0,3.0,MEDIUM,14.0,False,1,4.0,True,,84.518,False,False,28.9,36.0,39.2,990.4,3.1,False,2020,8,Italian Grand Prix
+NOR,McLaren,37.0,3.0,MEDIUM,15.0,False,1,4.0,True,,84.769,False,False,28.5,36.2,38.9,990.4,2.0,False,2020,8,Italian Grand Prix
+NOR,McLaren,38.0,3.0,MEDIUM,16.0,False,1,4.0,True,,84.526,False,False,28.2,35.7,39.3,990.4,1.3,False,2020,8,Italian Grand Prix
+NOR,McLaren,39.0,3.0,MEDIUM,17.0,False,1,4.0,True,,84.249,False,False,28.6,35.7,38.8,990.4,1.8,False,2020,8,Italian Grand Prix
+NOR,McLaren,40.0,3.0,MEDIUM,18.0,False,1,4.0,True,,84.264,False,False,28.3,35.8,39.4,990.4,2.0,False,2020,8,Italian Grand Prix
+NOR,McLaren,41.0,3.0,MEDIUM,19.0,False,1,4.0,True,,84.24,False,False,28.2,35.8,39.5,990.4,1.8,False,2020,8,Italian Grand Prix
+NOR,McLaren,42.0,3.0,MEDIUM,20.0,False,1,4.0,True,,84.441,False,False,28.6,36.0,38.8,990.5,2.6,False,2020,8,Italian Grand Prix
+NOR,McLaren,43.0,3.0,MEDIUM,21.0,False,1,4.0,True,,84.53,False,False,28.7,35.9,38.0,990.4,1.3,False,2020,8,Italian Grand Prix
+NOR,McLaren,44.0,3.0,MEDIUM,22.0,False,1,4.0,True,,84.508,False,False,28.7,36.5,39.2,990.4,2.6,False,2020,8,Italian Grand Prix
+NOR,McLaren,45.0,3.0,MEDIUM,23.0,False,1,4.0,True,,84.511,False,False,28.6,36.3,38.7,990.5,2.0,False,2020,8,Italian Grand Prix
+NOR,McLaren,46.0,3.0,MEDIUM,24.0,False,1,4.0,True,,84.321,False,False,28.3,36.9,39.4,990.4,1.6,False,2020,8,Italian Grand Prix
+NOR,McLaren,47.0,3.0,MEDIUM,25.0,False,1,4.0,True,,84.312,False,False,28.4,36.9,39.2,990.4,1.8,False,2020,8,Italian Grand Prix
+NOR,McLaren,48.0,3.0,MEDIUM,26.0,False,1,4.0,True,,84.277,False,False,28.5,37.6,39.9,990.4,1.7,False,2020,8,Italian Grand Prix
+NOR,McLaren,49.0,3.0,MEDIUM,27.0,False,1,4.0,True,,84.329,False,False,28.3,37.6,40.2,990.4,1.9,False,2020,8,Italian Grand Prix
+NOR,McLaren,50.0,3.0,MEDIUM,28.0,False,1,4.0,True,,84.232,False,False,28.1,37.5,40.8,990.4,1.2,False,2020,8,Italian Grand Prix
+NOR,McLaren,51.0,3.0,MEDIUM,29.0,False,1,4.0,True,,84.253,False,False,27.9,37.3,41.6,990.4,1.9,False,2020,8,Italian Grand Prix
+NOR,McLaren,52.0,3.0,MEDIUM,30.0,False,1,4.0,True,,84.247,False,False,27.8,36.2,41.9,990.4,1.4,False,2020,8,Italian Grand Prix
+NOR,McLaren,53.0,3.0,MEDIUM,31.0,False,1,4.0,True,,84.31,False,False,27.8,36.2,41.9,990.3,2.0,False,2020,8,Italian Grand Prix
+BOT,Mercedes,1.0,1.0,SOFT,4.0,False,1,6.0,False,,90.934,False,False,27.7,44.5,40.2,991.2,0.9,False,2020,8,Italian Grand Prix
+BOT,Mercedes,2.0,1.0,SOFT,5.0,False,1,6.0,True,,86.027,False,False,27.6,43.9,41.6,991.1,0.8,False,2020,8,Italian Grand Prix
+BOT,Mercedes,3.0,1.0,SOFT,6.0,False,1,6.0,True,,85.971,False,False,27.8,44.0,39.7,991.2,0.6,False,2020,8,Italian Grand Prix
+BOT,Mercedes,4.0,1.0,SOFT,7.0,False,1,6.0,True,,86.052,False,False,28.2,44.2,40.1,991.2,1.2,False,2020,8,Italian Grand Prix
+BOT,Mercedes,5.0,1.0,SOFT,8.0,False,1,6.0,True,,86.119,False,False,28.3,45.0,39.7,991.1,1.8,False,2020,8,Italian Grand Prix
+BOT,Mercedes,6.0,1.0,SOFT,9.0,False,1,6.0,True,,86.552,False,False,27.9,44.4,40.6,991.2,1.0,False,2020,8,Italian Grand Prix
+BOT,Mercedes,7.0,1.0,SOFT,10.0,False,1,6.0,True,,86.075,False,False,28.1,44.3,40.5,991.0,2.1,False,2020,8,Italian Grand Prix
+BOT,Mercedes,8.0,1.0,SOFT,11.0,False,12,6.0,True,,86.101,False,False,28.1,43.8,40.8,991.0,2.2,False,2020,8,Italian Grand Prix
+BOT,Mercedes,9.0,1.0,SOFT,12.0,False,1,6.0,True,,86.13,False,False,28.3,43.6,40.3,991.0,1.4,False,2020,8,Italian Grand Prix
+BOT,Mercedes,10.0,1.0,SOFT,13.0,False,1,6.0,True,,85.347,False,False,28.2,43.7,41.0,991.0,2.7,False,2020,8,Italian Grand Prix
+BOT,Mercedes,11.0,1.0,SOFT,14.0,False,1,6.0,True,,86.311,False,False,28.5,43.7,39.4,990.9,3.1,False,2020,8,Italian Grand Prix
+BOT,Mercedes,12.0,1.0,SOFT,15.0,False,1,6.0,True,,85.845,False,False,27.9,43.7,40.8,990.9,1.6,False,2020,8,Italian Grand Prix
+BOT,Mercedes,13.0,1.0,SOFT,16.0,False,1,6.0,True,,86.377,False,False,27.9,43.8,40.7,990.9,1.2,False,2020,8,Italian Grand Prix
+BOT,Mercedes,14.0,1.0,SOFT,17.0,False,1,6.0,True,,86.07,False,False,28.2,44.2,40.3,990.9,1.1,False,2020,8,Italian Grand Prix
+BOT,Mercedes,15.0,1.0,SOFT,18.0,False,1,6.0,True,,86.388,False,False,28.3,43.8,40.4,990.8,2.6,False,2020,8,Italian Grand Prix
+BOT,Mercedes,16.0,1.0,SOFT,19.0,False,1,6.0,True,,85.792,False,False,27.9,43.5,40.6,990.8,1.5,False,2020,8,Italian Grand Prix
+BOT,Mercedes,17.0,1.0,SOFT,20.0,False,1,6.0,True,,86.018,False,False,27.7,43.6,41.7,990.7,2.2,False,2020,8,Italian Grand Prix
+BOT,Mercedes,18.0,1.0,SOFT,21.0,False,1,6.0,True,,85.789,False,False,27.8,44.2,41.2,990.7,2.3,False,2020,8,Italian Grand Prix
+BOT,Mercedes,19.0,1.0,SOFT,22.0,False,12,6.0,True,,85.739,False,False,28.0,43.9,40.9,990.7,2.4,False,2020,8,Italian Grand Prix
+BOT,Mercedes,20.0,1.0,SOFT,23.0,False,24,6.0,False,,102.462,False,False,27.5,43.6,41.2,990.6,0.9,False,2020,8,Italian Grand Prix
+BOT,Mercedes,21.0,1.0,SOFT,24.0,False,4,6.0,False,,129.652,False,False,27.6,43.6,41.1,990.6,1.6,False,2020,8,Italian Grand Prix
+BOT,Mercedes,22.0,1.0,SOFT,25.0,False,4,7.0,False,,133.491,True,False,27.8,43.9,40.6,990.6,2.0,False,2020,8,Italian Grand Prix
+BOT,Mercedes,23.0,2.0,MEDIUM,1.0,True,41,10.0,False,,123.911,False,True,27.7,43.9,41.4,990.6,1.0,False,2020,8,Italian Grand Prix
+BOT,Mercedes,24.0,2.0,MEDIUM,2.0,True,12,8.0,True,,87.662,False,False,28.4,43.7,39.9,990.6,1.4,False,2020,8,Italian Grand Prix
+BOT,Mercedes,25.0,2.0,MEDIUM,3.0,True,24,8.0,False,,119.515,False,False,28.5,43.9,40.2,990.6,1.3,False,2020,8,Italian Grand Prix
+BOT,Mercedes,26.0,2.0,MEDIUM,4.0,True,45,8.0,False,,168.691,True,False,28.6,44.3,38.7,990.6,1.6,False,2020,8,Italian Grand Prix
+BOT,Mercedes,27.0,3.0,MEDIUM,5.0,False,1,8.0,False,,,False,True,28.0,37.4,40.7,990.5,1.9,False,2020,8,Italian Grand Prix
+BOT,Mercedes,28.0,3.0,MEDIUM,6.0,False,1,8.0,True,,132.05,False,False,28.1,37.3,39.4,990.6,1.2,False,2020,8,Italian Grand Prix
+BOT,Mercedes,29.0,3.0,MEDIUM,7.0,False,1,7.0,True,,86.085,False,False,28.1,36.9,39.5,990.6,0.7,False,2020,8,Italian Grand Prix
+BOT,Mercedes,30.0,3.0,MEDIUM,8.0,False,1,6.0,True,,85.285,False,False,28.1,36.1,39.7,990.5,1.3,False,2020,8,Italian Grand Prix
+BOT,Mercedes,31.0,3.0,MEDIUM,9.0,False,1,6.0,True,,84.611,False,False,28.4,36.2,40.1,990.4,1.8,False,2020,8,Italian Grand Prix
+BOT,Mercedes,32.0,3.0,MEDIUM,10.0,False,1,6.0,True,,84.777,False,False,28.3,35.7,39.7,990.4,0.9,False,2020,8,Italian Grand Prix
+BOT,Mercedes,33.0,3.0,MEDIUM,11.0,False,1,6.0,True,,84.659,False,False,28.5,36.2,39.7,990.4,1.5,False,2020,8,Italian Grand Prix
+BOT,Mercedes,34.0,3.0,MEDIUM,12.0,False,1,6.0,True,,84.782,False,False,28.5,36.2,39.5,990.4,1.4,False,2020,8,Italian Grand Prix
+BOT,Mercedes,35.0,3.0,MEDIUM,13.0,False,1,6.0,True,,85.505,False,False,28.9,36.0,38.8,990.4,2.5,False,2020,8,Italian Grand Prix
+BOT,Mercedes,36.0,3.0,MEDIUM,14.0,False,1,6.0,True,,85.3,False,False,28.9,36.0,39.2,990.4,3.1,False,2020,8,Italian Grand Prix
+BOT,Mercedes,37.0,3.0,MEDIUM,15.0,False,1,5.0,True,,84.194,False,False,28.5,36.2,38.9,990.4,2.0,False,2020,8,Italian Grand Prix
+BOT,Mercedes,38.0,3.0,MEDIUM,16.0,False,1,5.0,True,,84.632,False,False,28.2,35.7,39.3,990.4,1.3,False,2020,8,Italian Grand Prix
+BOT,Mercedes,39.0,3.0,MEDIUM,17.0,False,1,5.0,True,,84.482,False,False,28.6,35.7,38.8,990.4,1.8,False,2020,8,Italian Grand Prix
+BOT,Mercedes,40.0,3.0,MEDIUM,18.0,False,1,5.0,True,,84.121,False,False,28.3,35.8,39.4,990.4,2.0,False,2020,8,Italian Grand Prix
+BOT,Mercedes,41.0,3.0,MEDIUM,19.0,False,1,5.0,True,,84.032,False,False,28.2,35.8,39.5,990.4,1.8,False,2020,8,Italian Grand Prix
+BOT,Mercedes,42.0,3.0,MEDIUM,20.0,False,1,5.0,True,,84.405,False,False,28.6,36.0,38.8,990.5,2.6,False,2020,8,Italian Grand Prix
+BOT,Mercedes,43.0,3.0,MEDIUM,21.0,False,1,5.0,True,,84.44,False,False,28.7,35.9,38.0,990.4,1.3,False,2020,8,Italian Grand Prix
+BOT,Mercedes,44.0,3.0,MEDIUM,22.0,False,1,5.0,True,,84.429,False,False,28.7,36.5,39.2,990.4,2.6,False,2020,8,Italian Grand Prix
+BOT,Mercedes,45.0,3.0,MEDIUM,23.0,False,1,5.0,True,,84.665,False,False,28.6,36.3,38.7,990.5,2.0,False,2020,8,Italian Grand Prix
+BOT,Mercedes,46.0,3.0,MEDIUM,24.0,False,1,5.0,True,,84.246,False,False,28.3,36.9,39.4,990.4,1.6,False,2020,8,Italian Grand Prix
+BOT,Mercedes,47.0,3.0,MEDIUM,25.0,False,1,5.0,True,,84.445,False,False,28.4,36.9,39.2,990.4,1.8,False,2020,8,Italian Grand Prix
+BOT,Mercedes,48.0,3.0,MEDIUM,26.0,False,1,5.0,True,,84.649,False,False,28.5,37.6,39.9,990.4,1.7,False,2020,8,Italian Grand Prix
+BOT,Mercedes,49.0,3.0,MEDIUM,27.0,False,1,5.0,True,,84.452,False,False,28.3,37.6,40.2,990.4,1.9,False,2020,8,Italian Grand Prix
+BOT,Mercedes,50.0,3.0,MEDIUM,28.0,False,1,5.0,True,,83.997,False,False,28.1,37.5,40.8,990.4,1.2,False,2020,8,Italian Grand Prix
+BOT,Mercedes,51.0,3.0,MEDIUM,29.0,False,1,5.0,True,,83.961,False,False,27.9,37.3,41.6,990.4,1.9,False,2020,8,Italian Grand Prix
+BOT,Mercedes,52.0,3.0,MEDIUM,30.0,False,1,5.0,True,,84.075,False,False,27.8,36.2,41.9,990.4,1.4,False,2020,8,Italian Grand Prix
+BOT,Mercedes,53.0,3.0,MEDIUM,31.0,False,1,5.0,True,,84.688,False,False,27.8,36.2,41.9,990.3,2.0,False,2020,8,Italian Grand Prix
+RIC,Renault,1.0,1.0,SOFT,4.0,False,1,5.0,False,,90.222,False,False,27.7,44.5,40.2,991.2,0.9,False,2020,8,Italian Grand Prix
+RIC,Renault,2.0,1.0,SOFT,5.0,False,1,5.0,True,,86.185,False,False,27.6,43.9,41.6,991.1,0.8,False,2020,8,Italian Grand Prix
+RIC,Renault,3.0,1.0,SOFT,6.0,False,1,5.0,True,,85.976,False,False,27.8,44.0,39.7,991.2,0.6,False,2020,8,Italian Grand Prix
+RIC,Renault,4.0,1.0,SOFT,7.0,False,1,5.0,True,,85.983,False,False,28.2,44.2,40.1,991.2,1.2,False,2020,8,Italian Grand Prix
+RIC,Renault,5.0,1.0,SOFT,8.0,False,1,5.0,True,,86.308,False,False,28.3,45.0,39.7,991.1,1.8,False,2020,8,Italian Grand Prix
+RIC,Renault,6.0,1.0,SOFT,9.0,False,1,5.0,True,,86.064,False,False,27.9,44.4,40.6,991.2,1.0,False,2020,8,Italian Grand Prix
+RIC,Renault,7.0,1.0,SOFT,10.0,False,1,5.0,True,,86.153,False,False,28.1,44.3,40.5,991.0,2.1,False,2020,8,Italian Grand Prix
+RIC,Renault,8.0,1.0,SOFT,11.0,False,12,5.0,True,,86.008,False,False,28.1,43.8,40.8,991.0,2.2,False,2020,8,Italian Grand Prix
+RIC,Renault,9.0,1.0,SOFT,12.0,False,21,5.0,True,,86.178,False,False,28.3,43.6,40.3,991.0,1.4,False,2020,8,Italian Grand Prix
+RIC,Renault,10.0,1.0,SOFT,13.0,False,1,5.0,True,,85.761,False,False,28.2,43.7,41.0,991.0,2.7,False,2020,8,Italian Grand Prix
+RIC,Renault,11.0,1.0,SOFT,14.0,False,1,5.0,True,,85.823,False,False,28.5,43.7,39.4,990.9,3.1,False,2020,8,Italian Grand Prix
+RIC,Renault,12.0,1.0,SOFT,15.0,False,1,5.0,True,,85.99,False,False,27.9,43.7,40.8,990.9,1.6,False,2020,8,Italian Grand Prix
+RIC,Renault,13.0,1.0,SOFT,16.0,False,1,5.0,True,,86.079,False,False,27.9,43.8,40.7,990.9,1.2,False,2020,8,Italian Grand Prix
+RIC,Renault,14.0,1.0,SOFT,17.0,False,1,5.0,True,,86.113,False,False,28.2,44.2,40.3,990.9,1.1,False,2020,8,Italian Grand Prix
+RIC,Renault,15.0,1.0,SOFT,18.0,False,1,5.0,True,,86.147,False,False,28.3,43.8,40.4,990.8,2.6,False,2020,8,Italian Grand Prix
+RIC,Renault,16.0,1.0,SOFT,19.0,False,1,5.0,True,,86.123,False,False,27.9,43.5,40.6,990.8,1.5,False,2020,8,Italian Grand Prix
+RIC,Renault,17.0,1.0,SOFT,20.0,False,1,5.0,True,,85.474,False,False,27.7,43.6,41.7,990.7,2.2,False,2020,8,Italian Grand Prix
+RIC,Renault,18.0,1.0,SOFT,21.0,False,1,5.0,True,,85.682,False,False,27.8,44.2,41.2,990.7,2.3,False,2020,8,Italian Grand Prix
+RIC,Renault,19.0,1.0,SOFT,22.0,False,12,5.0,True,,85.644,False,False,28.0,43.9,40.9,990.7,2.4,False,2020,8,Italian Grand Prix
+RIC,Renault,20.0,1.0,SOFT,23.0,False,24,5.0,False,,101.805,False,False,27.5,43.6,41.2,990.6,0.9,False,2020,8,Italian Grand Prix
+RIC,Renault,21.0,1.0,SOFT,24.0,False,4,5.0,False,,131.125,False,False,27.6,43.6,41.1,990.6,1.6,False,2020,8,Italian Grand Prix
+RIC,Renault,22.0,1.0,SOFT,25.0,False,4,6.0,False,,133.747,True,False,27.8,43.9,40.6,990.6,2.0,False,2020,8,Italian Grand Prix
+RIC,Renault,23.0,2.0,MEDIUM,1.0,True,41,11.0,False,,125.316,False,True,27.7,43.9,41.4,990.6,1.0,False,2020,8,Italian Grand Prix
+RIC,Renault,24.0,2.0,MEDIUM,2.0,True,12,10.0,True,,87.928,False,False,28.4,43.7,39.9,990.6,1.4,False,2020,8,Italian Grand Prix
+RIC,Renault,25.0,2.0,MEDIUM,3.0,True,24,10.0,False,,120.373,False,False,28.5,43.9,40.2,990.6,1.3,False,2020,8,Italian Grand Prix
+RIC,Renault,26.0,2.0,MEDIUM,4.0,True,45,10.0,False,,170.973,True,False,28.6,44.3,38.7,990.6,1.6,False,2020,8,Italian Grand Prix
+RIC,Renault,27.0,3.0,MEDIUM,5.0,False,1,10.0,False,,,False,True,28.0,37.4,40.7,990.5,1.9,False,2020,8,Italian Grand Prix
+RIC,Renault,28.0,3.0,MEDIUM,6.0,False,1,9.0,True,,128.417,False,False,28.1,37.3,39.4,990.6,1.2,False,2020,8,Italian Grand Prix
+RIC,Renault,29.0,3.0,MEDIUM,7.0,False,1,8.0,True,,86.084,False,False,28.1,36.9,39.5,990.6,0.7,False,2020,8,Italian Grand Prix
+RIC,Renault,30.0,3.0,MEDIUM,8.0,False,1,7.0,True,,85.244,False,False,28.1,36.1,39.7,990.5,1.3,False,2020,8,Italian Grand Prix
+RIC,Renault,31.0,3.0,MEDIUM,9.0,False,1,7.0,True,,85.034,False,False,28.4,36.2,40.1,990.4,1.8,False,2020,8,Italian Grand Prix
+RIC,Renault,32.0,3.0,MEDIUM,10.0,False,1,7.0,True,,84.686,False,False,28.3,35.7,39.7,990.4,0.9,False,2020,8,Italian Grand Prix
+RIC,Renault,33.0,3.0,MEDIUM,11.0,False,1,7.0,True,,84.575,False,False,28.5,36.2,39.7,990.4,1.5,False,2020,8,Italian Grand Prix
+RIC,Renault,34.0,3.0,MEDIUM,12.0,False,1,7.0,True,,84.679,False,False,28.5,36.2,39.5,990.4,1.4,False,2020,8,Italian Grand Prix
+RIC,Renault,35.0,3.0,MEDIUM,13.0,False,1,7.0,True,,85.394,False,False,28.9,36.0,38.8,990.4,2.5,False,2020,8,Italian Grand Prix
+RIC,Renault,36.0,3.0,MEDIUM,14.0,False,1,7.0,True,,85.512,False,False,28.9,36.0,39.2,990.4,3.1,False,2020,8,Italian Grand Prix
+RIC,Renault,37.0,3.0,MEDIUM,15.0,False,1,7.0,True,,85.252,False,False,28.5,36.2,38.9,990.4,2.0,False,2020,8,Italian Grand Prix
+RIC,Renault,38.0,3.0,MEDIUM,16.0,False,1,6.0,True,,83.898,False,False,28.2,35.7,39.3,990.4,1.3,False,2020,8,Italian Grand Prix
+RIC,Renault,39.0,3.0,MEDIUM,17.0,False,1,6.0,True,,84.403,False,False,28.6,35.7,38.8,990.4,1.8,False,2020,8,Italian Grand Prix
+RIC,Renault,40.0,3.0,MEDIUM,18.0,False,1,6.0,True,,84.167,False,False,28.3,35.8,39.4,990.4,2.0,False,2020,8,Italian Grand Prix
+RIC,Renault,41.0,3.0,MEDIUM,19.0,False,1,6.0,True,,84.129,False,False,28.2,35.8,39.5,990.4,1.8,False,2020,8,Italian Grand Prix
+RIC,Renault,42.0,3.0,MEDIUM,20.0,False,1,6.0,True,,85.232,False,False,28.6,36.0,38.8,990.5,2.6,False,2020,8,Italian Grand Prix
+RIC,Renault,43.0,3.0,MEDIUM,21.0,False,1,6.0,True,,84.407,False,False,28.7,35.9,38.0,990.4,1.3,False,2020,8,Italian Grand Prix
+RIC,Renault,44.0,3.0,MEDIUM,22.0,False,1,6.0,True,,84.1,False,False,28.7,36.5,39.2,990.4,2.6,False,2020,8,Italian Grand Prix
+RIC,Renault,45.0,3.0,MEDIUM,23.0,False,1,6.0,True,,84.922,False,False,28.6,36.3,38.7,990.5,2.0,False,2020,8,Italian Grand Prix
+RIC,Renault,46.0,3.0,MEDIUM,24.0,False,1,6.0,True,,83.929,False,False,28.3,36.9,39.4,990.4,1.6,False,2020,8,Italian Grand Prix
+RIC,Renault,47.0,3.0,MEDIUM,25.0,False,1,6.0,True,,84.245,False,False,28.4,36.9,39.2,990.4,1.8,False,2020,8,Italian Grand Prix
+RIC,Renault,48.0,3.0,MEDIUM,26.0,False,1,6.0,True,,84.237,False,False,28.5,37.6,39.9,990.4,1.7,False,2020,8,Italian Grand Prix
+RIC,Renault,49.0,3.0,MEDIUM,27.0,False,1,6.0,True,,84.257,False,False,28.3,37.6,40.2,990.4,1.9,False,2020,8,Italian Grand Prix
+RIC,Renault,50.0,3.0,MEDIUM,28.0,False,1,6.0,True,,84.297,False,False,28.1,37.5,40.8,990.4,1.2,False,2020,8,Italian Grand Prix
+RIC,Renault,51.0,3.0,MEDIUM,29.0,False,1,6.0,True,,83.963,False,False,27.9,37.3,41.6,990.4,1.9,False,2020,8,Italian Grand Prix
+RIC,Renault,52.0,3.0,MEDIUM,30.0,False,1,6.0,True,,84.392,False,False,27.8,36.2,41.9,990.4,1.4,False,2020,8,Italian Grand Prix
+RIC,Renault,53.0,3.0,MEDIUM,31.0,False,1,6.0,True,,84.571,False,False,27.8,36.2,41.9,990.3,2.0,False,2020,8,Italian Grand Prix
+HAM,Mercedes,1.0,1.0,SOFT,4.0,False,1,1.0,False,,85.914,False,False,27.7,44.5,40.2,991.2,0.9,False,2020,8,Italian Grand Prix
+HAM,Mercedes,2.0,1.0,SOFT,5.0,False,1,1.0,True,,85.265,False,False,27.6,43.9,41.6,991.1,0.8,False,2020,8,Italian Grand Prix
+HAM,Mercedes,3.0,1.0,SOFT,6.0,False,1,1.0,True,,85.539,False,False,27.8,44.0,39.7,991.2,0.6,False,2020,8,Italian Grand Prix
+HAM,Mercedes,4.0,1.0,SOFT,7.0,False,1,1.0,True,,85.372,False,False,28.2,44.2,40.1,991.2,1.2,False,2020,8,Italian Grand Prix
+HAM,Mercedes,5.0,1.0,SOFT,8.0,False,1,1.0,True,,85.541,False,False,28.3,45.0,39.7,991.1,1.8,False,2020,8,Italian Grand Prix
+HAM,Mercedes,6.0,1.0,SOFT,9.0,False,1,1.0,True,,84.89,False,False,27.9,44.4,40.6,991.2,1.0,False,2020,8,Italian Grand Prix
+HAM,Mercedes,7.0,1.0,SOFT,10.0,False,1,1.0,True,,85.074,False,False,28.1,44.3,40.5,991.0,2.1,False,2020,8,Italian Grand Prix
+HAM,Mercedes,8.0,1.0,SOFT,11.0,False,12,1.0,True,,85.006,False,False,28.2,43.9,39.9,991.1,2.0,False,2020,8,Italian Grand Prix
+HAM,Mercedes,9.0,1.0,SOFT,12.0,False,21,1.0,True,,85.47,False,False,28.3,43.6,40.3,991.0,1.4,False,2020,8,Italian Grand Prix
+HAM,Mercedes,10.0,1.0,SOFT,13.0,False,1,1.0,True,,84.928,False,False,28.2,43.7,41.0,991.0,2.7,False,2020,8,Italian Grand Prix
+HAM,Mercedes,11.0,1.0,SOFT,14.0,False,1,1.0,True,,84.852,False,False,28.5,43.7,39.4,990.9,3.1,False,2020,8,Italian Grand Prix
+HAM,Mercedes,12.0,1.0,SOFT,15.0,False,1,1.0,True,,85.225,False,False,27.9,43.7,40.8,990.9,1.6,False,2020,8,Italian Grand Prix
+HAM,Mercedes,13.0,1.0,SOFT,16.0,False,1,1.0,True,,85.077,False,False,27.7,43.8,41.2,991.0,1.7,False,2020,8,Italian Grand Prix
+HAM,Mercedes,14.0,1.0,SOFT,17.0,False,1,1.0,True,,84.995,False,False,28.2,44.2,40.3,990.9,1.1,False,2020,8,Italian Grand Prix
+HAM,Mercedes,15.0,1.0,SOFT,18.0,False,1,1.0,True,,84.915,False,False,28.2,44.1,40.7,990.7,3.1,False,2020,8,Italian Grand Prix
+HAM,Mercedes,16.0,1.0,SOFT,19.0,False,1,1.0,True,,84.626,False,False,27.9,43.5,40.6,990.8,1.5,False,2020,8,Italian Grand Prix
+HAM,Mercedes,17.0,1.0,SOFT,20.0,False,1,1.0,True,,84.894,False,False,27.7,43.6,41.7,990.7,2.2,False,2020,8,Italian Grand Prix
+HAM,Mercedes,18.0,1.0,SOFT,21.0,False,1,1.0,True,,84.768,False,False,27.8,44.2,41.2,990.7,2.3,False,2020,8,Italian Grand Prix
+HAM,Mercedes,19.0,1.0,SOFT,22.0,False,1,1.0,True,,84.795,False,False,28.0,43.9,40.9,990.7,2.4,False,2020,8,Italian Grand Prix
+HAM,Mercedes,20.0,1.0,SOFT,23.0,False,124,1.0,False,,96.982,True,False,27.5,43.8,40.6,990.7,2.3,False,2020,8,Italian Grand Prix
+HAM,Mercedes,21.0,2.0,MEDIUM,1.0,True,4,2.0,False,,151.856,False,True,27.6,43.6,41.1,990.6,1.6,False,2020,8,Italian Grand Prix
+HAM,Mercedes,22.0,2.0,MEDIUM,2.0,True,4,1.0,False,,129.96,False,False,27.8,43.9,40.6,990.6,2.0,False,2020,8,Italian Grand Prix
+HAM,Mercedes,23.0,2.0,MEDIUM,3.0,True,41,1.0,False,,129.173,False,False,27.7,43.9,41.4,990.6,1.0,False,2020,8,Italian Grand Prix
+HAM,Mercedes,24.0,2.0,MEDIUM,4.0,True,1,1.0,True,,83.504,False,False,28.4,43.7,39.9,990.6,1.4,False,2020,8,Italian Grand Prix
+HAM,Mercedes,25.0,2.0,MEDIUM,5.0,True,124,1.0,False,,119.828,False,False,28.5,43.9,40.2,990.6,1.3,False,2020,8,Italian Grand Prix
+HAM,Mercedes,26.0,2.0,MEDIUM,6.0,True,45,1.0,False,,160.309,True,False,28.6,44.3,38.7,990.6,1.6,False,2020,8,Italian Grand Prix
+HAM,Mercedes,27.0,3.0,HARD,1.0,True,1,1.0,False,,,False,True,28.0,37.4,40.7,990.5,1.9,False,2020,8,Italian Grand Prix
+HAM,Mercedes,28.0,3.0,HARD,2.0,True,1,4.0,False,,145.356,True,False,28.1,37.3,39.4,990.6,1.2,False,2020,8,Italian Grand Prix
+HAM,Mercedes,29.0,4.0,HARD,3.0,False,1,17.0,False,,112.23,False,True,28.1,36.9,39.5,990.6,0.7,False,2020,8,Italian Grand Prix
+HAM,Mercedes,30.0,4.0,HARD,4.0,False,1,17.0,True,,83.765,False,False,28.1,36.1,39.7,990.5,1.3,False,2020,8,Italian Grand Prix
+HAM,Mercedes,31.0,4.0,HARD,5.0,False,1,15.0,True,,83.464,False,False,28.4,36.1,39.2,990.4,1.4,False,2020,8,Italian Grand Prix
+HAM,Mercedes,32.0,4.0,HARD,6.0,False,1,15.0,True,,82.901,False,False,28.3,35.7,39.7,990.4,0.9,False,2020,8,Italian Grand Prix
+HAM,Mercedes,33.0,4.0,HARD,7.0,False,1,15.0,True,,82.955,False,False,28.5,36.2,39.7,990.4,1.5,False,2020,8,Italian Grand Prix
+HAM,Mercedes,34.0,4.0,HARD,8.0,False,1,15.0,True,,82.746,False,False,28.8,36.0,38.9,990.4,1.2,False,2020,8,Italian Grand Prix
+HAM,Mercedes,35.0,4.0,HARD,9.0,False,1,15.0,True,,83.549,False,False,28.9,36.0,38.8,990.4,2.5,False,2020,8,Italian Grand Prix
+HAM,Mercedes,36.0,4.0,HARD,10.0,False,1,15.0,True,,83.334,False,False,28.6,36.1,39.6,990.3,2.5,False,2020,8,Italian Grand Prix
+HAM,Mercedes,37.0,4.0,HARD,11.0,False,1,15.0,True,,84.384,False,False,28.5,36.2,38.9,990.4,2.0,False,2020,8,Italian Grand Prix
+HAM,Mercedes,38.0,4.0,HARD,12.0,False,1,15.0,True,,85.073,False,False,28.2,35.7,39.3,990.4,1.3,False,2020,8,Italian Grand Prix
+HAM,Mercedes,39.0,4.0,HARD,13.0,False,1,15.0,True,,84.85,False,False,28.6,35.7,38.8,990.4,1.8,False,2020,8,Italian Grand Prix
+HAM,Mercedes,40.0,4.0,HARD,14.0,False,1,14.0,True,,84.456,False,False,28.3,35.8,39.4,990.4,2.0,False,2020,8,Italian Grand Prix
+HAM,Mercedes,41.0,4.0,HARD,15.0,False,1,13.0,True,,84.844,False,False,28.4,36.0,39.1,990.4,2.1,False,2020,8,Italian Grand Prix
+HAM,Mercedes,42.0,4.0,HARD,16.0,False,1,12.0,True,,83.777,False,False,28.6,36.0,38.8,990.5,2.6,False,2020,8,Italian Grand Prix
+HAM,Mercedes,43.0,4.0,HARD,17.0,False,1,12.0,True,,83.374,False,False,28.7,35.9,38.0,990.4,1.3,False,2020,8,Italian Grand Prix
+HAM,Mercedes,44.0,4.0,HARD,18.0,False,1,12.0,True,,84.559,False,False,28.7,36.5,39.2,990.4,2.6,False,2020,8,Italian Grand Prix
+HAM,Mercedes,45.0,4.0,HARD,19.0,False,1,11.0,True,,84.384,False,False,28.6,36.3,38.7,990.5,2.0,False,2020,8,Italian Grand Prix
+HAM,Mercedes,46.0,4.0,HARD,20.0,False,1,10.0,True,,85.315,False,False,28.2,36.9,39.3,990.3,0.8,False,2020,8,Italian Grand Prix
+HAM,Mercedes,47.0,4.0,HARD,21.0,False,1,10.0,True,,84.11,False,False,28.4,36.9,39.2,990.4,1.8,False,2020,8,Italian Grand Prix
+HAM,Mercedes,48.0,4.0,HARD,22.0,False,1,10.0,True,,84.231,False,False,28.5,37.6,39.9,990.4,1.7,False,2020,8,Italian Grand Prix
+HAM,Mercedes,49.0,4.0,HARD,23.0,False,1,9.0,True,,82.908,False,False,28.3,37.6,40.2,990.4,1.9,False,2020,8,Italian Grand Prix
+HAM,Mercedes,50.0,4.0,HARD,24.0,False,1,9.0,True,,84.11,False,False,28.1,37.5,40.8,990.4,1.2,False,2020,8,Italian Grand Prix
+HAM,Mercedes,51.0,4.0,HARD,25.0,False,1,8.0,True,,83.743,False,False,27.8,36.4,41.5,990.4,1.5,False,2020,8,Italian Grand Prix
+HAM,Mercedes,52.0,4.0,HARD,26.0,False,1,8.0,True,,83.446,False,False,27.8,36.2,41.9,990.4,1.4,False,2020,8,Italian Grand Prix
+HAM,Mercedes,53.0,4.0,HARD,27.0,False,1,7.0,True,,84.182,False,False,27.8,36.2,41.9,990.3,2.0,False,2020,8,Italian Grand Prix
+OCO,Renault,1.0,1.0,SOFT,1.0,True,1,9.0,False,,92.119,False,False,27.7,44.5,40.2,991.2,0.9,False,2020,8,Italian Grand Prix
+OCO,Renault,2.0,1.0,SOFT,2.0,True,1,9.0,True,,87.003,False,False,27.6,43.9,41.6,991.1,0.8,False,2020,8,Italian Grand Prix
+OCO,Renault,3.0,1.0,SOFT,3.0,True,1,9.0,True,,86.564,False,False,27.8,44.0,39.7,991.2,0.6,False,2020,8,Italian Grand Prix
+OCO,Renault,4.0,1.0,SOFT,4.0,True,1,9.0,True,,86.116,False,False,28.2,44.2,40.1,991.2,1.2,False,2020,8,Italian Grand Prix
+OCO,Renault,5.0,1.0,SOFT,5.0,True,1,9.0,True,,86.217,False,False,28.3,45.0,39.7,991.1,1.8,False,2020,8,Italian Grand Prix
+OCO,Renault,6.0,1.0,SOFT,6.0,True,1,9.0,True,,86.124,False,False,27.9,44.4,40.6,991.2,1.0,False,2020,8,Italian Grand Prix
+OCO,Renault,7.0,1.0,SOFT,7.0,True,1,9.0,True,,86.276,False,False,28.1,44.3,40.5,991.0,2.1,False,2020,8,Italian Grand Prix
+OCO,Renault,8.0,1.0,SOFT,8.0,True,12,9.0,True,,86.374,False,False,28.1,43.8,40.8,991.0,2.2,False,2020,8,Italian Grand Prix
+OCO,Renault,9.0,1.0,SOFT,9.0,True,1,9.0,True,,86.364,False,False,28.3,43.6,40.3,991.0,1.4,False,2020,8,Italian Grand Prix
+OCO,Renault,10.0,1.0,SOFT,10.0,True,1,9.0,True,,86.042,False,False,28.2,43.7,41.0,991.0,2.7,False,2020,8,Italian Grand Prix
+OCO,Renault,11.0,1.0,SOFT,11.0,True,1,9.0,True,,86.082,False,False,28.5,43.7,39.4,990.9,3.1,False,2020,8,Italian Grand Prix
+OCO,Renault,12.0,1.0,SOFT,12.0,True,1,9.0,True,,85.992,False,False,27.9,43.7,40.8,990.9,1.6,False,2020,8,Italian Grand Prix
+OCO,Renault,13.0,1.0,SOFT,13.0,True,1,9.0,True,,86.033,False,False,27.9,43.8,40.7,990.9,1.2,False,2020,8,Italian Grand Prix
+OCO,Renault,14.0,1.0,SOFT,14.0,True,1,9.0,True,,86.177,False,False,28.2,44.2,40.3,990.9,1.1,False,2020,8,Italian Grand Prix
+OCO,Renault,15.0,1.0,SOFT,15.0,True,1,9.0,True,,86.325,False,False,28.3,43.8,40.4,990.8,2.6,False,2020,8,Italian Grand Prix
+OCO,Renault,16.0,1.0,SOFT,16.0,True,1,9.0,True,,86.123,False,False,27.9,43.5,40.6,990.8,1.5,False,2020,8,Italian Grand Prix
+OCO,Renault,17.0,1.0,SOFT,17.0,True,1,9.0,True,,86.062,False,False,27.8,43.6,41.3,990.7,2.1,False,2020,8,Italian Grand Prix
+OCO,Renault,18.0,1.0,SOFT,18.0,True,1,9.0,True,,86.049,False,False,27.8,44.2,41.2,990.7,2.3,False,2020,8,Italian Grand Prix
+OCO,Renault,19.0,1.0,SOFT,19.0,True,12,9.0,True,,86.323,False,False,28.0,43.9,40.9,990.7,2.4,False,2020,8,Italian Grand Prix
+OCO,Renault,20.0,1.0,SOFT,20.0,True,24,9.0,False,,105.791,False,False,27.5,43.6,41.2,990.6,0.9,False,2020,8,Italian Grand Prix
+OCO,Renault,21.0,1.0,SOFT,21.0,True,4,9.0,False,,124.86,False,False,27.9,43.6,40.7,990.6,2.2,False,2020,8,Italian Grand Prix
+OCO,Renault,22.0,1.0,SOFT,22.0,True,4,11.0,False,,135.968,True,False,27.8,43.9,40.6,990.6,2.0,False,2020,8,Italian Grand Prix
+OCO,Renault,23.0,2.0,MEDIUM,1.0,True,41,14.0,False,,120.155,False,True,27.7,43.9,41.4,990.6,1.0,False,2020,8,Italian Grand Prix
+OCO,Renault,24.0,2.0,MEDIUM,2.0,True,124,12.0,False,,87.649,False,False,28.4,43.7,39.9,990.6,1.4,False,2020,8,Italian Grand Prix
+OCO,Renault,25.0,2.0,MEDIUM,3.0,True,4,12.0,False,,122.384,False,False,28.5,43.9,40.2,990.6,1.3,False,2020,8,Italian Grand Prix
+OCO,Renault,26.0,2.0,MEDIUM,4.0,True,45,12.0,False,,171.846,True,False,28.6,44.3,38.7,990.6,1.6,False,2020,8,Italian Grand Prix
+OCO,Renault,27.0,3.0,SOFT,4.0,False,1,12.0,False,,,False,True,28.0,37.4,40.7,990.5,1.9,False,2020,8,Italian Grand Prix
+OCO,Renault,28.0,3.0,SOFT,5.0,False,1,10.0,True,,123.904,False,False,28.1,37.3,39.4,990.6,1.2,False,2020,8,Italian Grand Prix
+OCO,Renault,29.0,3.0,SOFT,6.0,False,1,9.0,True,,86.462,False,False,28.1,36.9,39.5,990.6,0.7,False,2020,8,Italian Grand Prix
+OCO,Renault,30.0,3.0,SOFT,7.0,False,1,8.0,True,,85.492,False,False,28.1,36.1,39.7,990.5,1.3,False,2020,8,Italian Grand Prix
+OCO,Renault,31.0,3.0,SOFT,8.0,False,1,8.0,True,,85.037,False,False,28.4,36.2,40.1,990.4,1.8,False,2020,8,Italian Grand Prix
+OCO,Renault,32.0,3.0,SOFT,9.0,False,1,8.0,True,,84.831,False,False,28.3,35.7,39.7,990.4,0.9,False,2020,8,Italian Grand Prix
+OCO,Renault,33.0,3.0,SOFT,10.0,False,1,8.0,True,,84.658,False,False,28.5,36.2,39.7,990.4,1.5,False,2020,8,Italian Grand Prix
+OCO,Renault,34.0,3.0,SOFT,11.0,False,1,8.0,True,,84.616,False,False,28.8,36.0,38.9,990.4,1.2,False,2020,8,Italian Grand Prix
+OCO,Renault,35.0,3.0,SOFT,12.0,False,1,8.0,True,,84.835,False,False,28.9,36.0,38.8,990.4,2.5,False,2020,8,Italian Grand Prix
+OCO,Renault,36.0,3.0,SOFT,13.0,False,1,8.0,True,,85.62,False,False,28.9,36.0,39.2,990.4,3.1,False,2020,8,Italian Grand Prix
+OCO,Renault,37.0,3.0,SOFT,14.0,False,1,8.0,True,,85.591,False,False,28.5,36.2,38.9,990.4,2.0,False,2020,8,Italian Grand Prix
+OCO,Renault,38.0,3.0,SOFT,15.0,False,1,8.0,True,,84.969,False,False,28.2,35.7,39.3,990.4,1.3,False,2020,8,Italian Grand Prix
+OCO,Renault,39.0,3.0,SOFT,16.0,False,1,8.0,True,,84.848,False,False,28.6,35.7,38.8,990.4,1.8,False,2020,8,Italian Grand Prix
+OCO,Renault,40.0,3.0,SOFT,17.0,False,1,8.0,True,,85.273,False,False,28.3,35.8,39.4,990.4,2.0,False,2020,8,Italian Grand Prix
+OCO,Renault,41.0,3.0,SOFT,18.0,False,1,8.0,True,,85.304,False,False,28.2,35.8,39.5,990.4,1.8,False,2020,8,Italian Grand Prix
+OCO,Renault,42.0,3.0,SOFT,19.0,False,1,8.0,True,,85.157,False,False,28.6,36.0,38.8,990.5,2.6,False,2020,8,Italian Grand Prix
+OCO,Renault,43.0,3.0,SOFT,20.0,False,1,7.0,True,,84.878,False,False,28.7,35.9,38.0,990.4,1.3,False,2020,8,Italian Grand Prix
+OCO,Renault,44.0,3.0,SOFT,21.0,False,1,7.0,True,,84.635,False,False,28.7,36.5,39.2,990.4,2.6,False,2020,8,Italian Grand Prix
+OCO,Renault,45.0,3.0,SOFT,22.0,False,1,7.0,True,,84.701,False,False,28.6,36.3,38.7,990.5,2.0,False,2020,8,Italian Grand Prix
+OCO,Renault,46.0,3.0,SOFT,23.0,False,1,7.0,True,,84.699,False,False,28.2,36.9,39.3,990.3,0.8,False,2020,8,Italian Grand Prix
+OCO,Renault,47.0,3.0,SOFT,24.0,False,1,7.0,True,,84.699,False,False,28.4,36.9,39.2,990.4,1.8,False,2020,8,Italian Grand Prix
+OCO,Renault,48.0,3.0,SOFT,25.0,False,1,7.0,True,,84.744,False,False,28.5,37.6,39.9,990.4,1.7,False,2020,8,Italian Grand Prix
+OCO,Renault,49.0,3.0,SOFT,26.0,False,1,7.0,True,,84.748,False,False,28.3,37.6,40.2,990.4,1.9,False,2020,8,Italian Grand Prix
+OCO,Renault,50.0,3.0,SOFT,27.0,False,1,7.0,True,,84.607,False,False,28.1,37.5,40.8,990.4,1.2,False,2020,8,Italian Grand Prix
+OCO,Renault,51.0,3.0,SOFT,28.0,False,1,7.0,True,,84.684,False,False,27.8,36.4,41.5,990.4,1.5,False,2020,8,Italian Grand Prix
+OCO,Renault,52.0,3.0,SOFT,29.0,False,1,7.0,True,,84.49,False,False,27.8,36.2,41.9,990.4,1.4,False,2020,8,Italian Grand Prix
+OCO,Renault,53.0,3.0,SOFT,30.0,False,1,8.0,True,,86.0,False,False,27.8,36.2,41.9,990.3,2.0,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,1.0,1.0,HARD,1.0,True,1,11.0,False,,93.274,False,False,27.7,44.5,40.2,991.2,0.9,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,2.0,1.0,HARD,2.0,True,1,11.0,True,,87.353,False,False,27.6,43.9,41.6,991.1,0.8,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,3.0,1.0,HARD,3.0,True,1,11.0,True,,86.602,False,False,27.8,44.0,39.7,991.2,0.6,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,4.0,1.0,HARD,4.0,True,1,11.0,True,,86.181,False,False,28.2,44.2,40.1,991.2,1.2,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,5.0,1.0,HARD,5.0,True,1,11.0,True,,86.08,False,False,28.3,45.0,39.7,991.1,1.8,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,6.0,1.0,HARD,6.0,True,1,11.0,True,,86.175,False,False,27.9,44.4,40.6,991.2,1.0,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,7.0,1.0,HARD,7.0,True,1,11.0,True,,86.202,False,False,28.1,44.3,40.5,991.0,2.1,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,8.0,1.0,HARD,8.0,True,12,11.0,True,,86.309,False,False,28.1,43.8,40.8,991.0,2.2,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,9.0,1.0,HARD,9.0,True,1,11.0,True,,86.685,False,False,28.3,43.6,40.3,991.0,1.4,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,10.0,1.0,HARD,10.0,True,1,11.0,True,,86.194,False,False,28.2,43.7,41.0,991.0,2.7,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,11.0,1.0,HARD,11.0,True,1,11.0,True,,86.183,False,False,28.5,43.7,39.4,990.9,3.1,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,12.0,1.0,HARD,12.0,True,1,11.0,True,,86.103,False,False,27.9,43.7,40.8,990.9,1.6,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,13.0,1.0,HARD,13.0,True,1,11.0,True,,86.209,False,False,27.9,43.8,40.7,990.9,1.2,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,14.0,1.0,HARD,14.0,True,1,11.0,True,,86.232,False,False,28.2,44.2,40.3,990.9,1.1,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,15.0,1.0,HARD,15.0,True,1,11.0,True,,86.448,False,False,28.3,43.8,40.4,990.8,2.6,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,16.0,1.0,HARD,16.0,True,1,11.0,True,,86.358,False,False,27.9,43.5,40.6,990.8,1.5,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,17.0,1.0,HARD,17.0,True,1,11.0,True,,86.183,False,False,27.8,43.6,41.3,990.7,2.1,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,18.0,1.0,HARD,18.0,True,1,11.0,True,,86.424,False,False,27.8,44.2,41.2,990.7,2.3,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,19.0,1.0,HARD,19.0,True,12,10.0,True,,86.894,False,False,28.0,43.9,40.9,990.7,2.4,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,20.0,1.0,HARD,20.0,True,24,10.0,False,,107.228,False,False,27.5,43.6,41.2,990.6,0.9,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,21.0,1.0,HARD,21.0,True,4,10.0,False,,121.971,False,False,27.9,43.6,40.7,990.6,2.2,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,22.0,1.0,HARD,22.0,True,4,13.0,False,,134.53,True,False,27.8,43.9,40.6,990.6,2.0,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,23.0,2.0,MEDIUM,1.0,True,41,15.0,False,,119.872,False,True,27.7,43.9,41.4,990.6,1.0,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,24.0,2.0,MEDIUM,2.0,True,124,13.0,False,,87.579,False,False,28.4,43.7,39.9,990.6,1.4,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,25.0,2.0,MEDIUM,3.0,True,4,13.0,False,,123.764,False,False,28.5,43.9,40.2,990.6,1.3,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,26.0,2.0,MEDIUM,4.0,True,45,13.0,False,,172.468,True,False,28.6,44.3,38.7,990.6,1.6,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,27.0,3.0,MEDIUM,5.0,False,1,13.0,False,,,False,True,28.0,37.4,40.7,990.5,1.9,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,28.0,3.0,MEDIUM,6.0,False,1,11.0,True,,122.677,False,False,28.1,37.3,39.4,990.6,1.2,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,29.0,3.0,MEDIUM,7.0,False,1,10.0,True,,86.469,False,False,28.1,36.9,39.5,990.6,0.7,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,30.0,3.0,MEDIUM,8.0,False,1,10.0,True,,85.48,False,False,28.1,36.1,39.7,990.5,1.3,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,31.0,3.0,MEDIUM,9.0,False,1,9.0,True,,85.052,False,False,28.4,36.2,40.1,990.4,1.8,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,32.0,3.0,MEDIUM,10.0,False,1,9.0,True,,84.816,False,False,28.3,35.7,39.7,990.4,0.9,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,33.0,3.0,MEDIUM,11.0,False,1,9.0,True,,84.601,False,False,28.5,36.2,39.7,990.4,1.5,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,34.0,3.0,MEDIUM,12.0,False,1,9.0,True,,84.783,False,False,28.8,36.0,38.9,990.4,1.2,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,35.0,3.0,MEDIUM,13.0,False,1,9.0,True,,84.953,False,False,28.9,36.0,38.8,990.4,2.5,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,36.0,3.0,MEDIUM,14.0,False,1,9.0,True,,85.371,False,False,28.9,36.0,39.2,990.4,3.1,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,37.0,3.0,MEDIUM,15.0,False,1,9.0,True,,85.62,False,False,28.5,36.2,38.9,990.4,2.0,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,38.0,3.0,MEDIUM,16.0,False,1,9.0,True,,85.154,False,False,28.2,35.7,39.3,990.4,1.3,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,39.0,3.0,MEDIUM,17.0,False,1,9.0,True,,84.929,False,False,28.6,35.7,38.8,990.4,1.8,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,40.0,3.0,MEDIUM,18.0,False,1,9.0,True,,85.075,False,False,28.3,35.8,39.4,990.4,2.0,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,41.0,3.0,MEDIUM,19.0,False,1,9.0,True,,85.395,False,False,28.2,35.8,39.5,990.4,1.8,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,42.0,3.0,MEDIUM,20.0,False,1,9.0,True,,85.286,False,False,28.6,36.0,38.8,990.5,2.6,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,43.0,3.0,MEDIUM,21.0,False,1,9.0,True,,86.108,False,False,28.7,35.9,38.0,990.4,1.3,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,44.0,3.0,MEDIUM,22.0,False,1,8.0,True,,84.479,False,False,28.7,36.5,39.2,990.4,2.6,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,45.0,3.0,MEDIUM,23.0,False,1,8.0,True,,84.654,False,False,28.6,36.3,38.7,990.5,2.0,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,46.0,3.0,MEDIUM,24.0,False,1,8.0,True,,84.632,False,False,28.2,36.9,39.3,990.3,0.8,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,47.0,3.0,MEDIUM,25.0,False,1,8.0,True,,84.566,False,False,28.4,36.9,39.2,990.4,1.8,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,48.0,3.0,MEDIUM,26.0,False,1,8.0,True,,84.703,False,False,28.5,37.6,39.9,990.4,1.7,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,49.0,3.0,MEDIUM,27.0,False,1,8.0,True,,84.78,False,False,28.3,37.6,40.2,990.4,1.9,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,50.0,3.0,MEDIUM,28.0,False,1,8.0,True,,84.749,False,False,28.1,37.5,40.8,990.4,1.2,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,51.0,3.0,MEDIUM,29.0,False,1,9.0,True,,86.357,False,False,27.8,36.4,41.5,990.4,1.5,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,52.0,3.0,MEDIUM,30.0,False,1,9.0,True,,85.034,False,False,27.8,36.2,41.9,990.4,1.4,False,2020,8,Italian Grand Prix
+KVY,AlphaTauri,53.0,3.0,MEDIUM,31.0,False,1,9.0,True,,85.452,False,False,27.8,36.2,41.9,990.3,2.0,False,2020,8,Italian Grand Prix
+PER,Racing Point,1.0,1.0,SOFT,4.0,False,1,4.0,False,,89.372,False,False,27.7,44.5,40.2,991.2,0.9,False,2020,8,Italian Grand Prix
+PER,Racing Point,2.0,1.0,SOFT,5.0,False,1,4.0,True,,86.136,False,False,27.6,43.9,41.6,991.1,0.8,False,2020,8,Italian Grand Prix
+PER,Racing Point,3.0,1.0,SOFT,6.0,False,1,4.0,True,,85.889,False,False,27.8,44.0,39.7,991.2,0.6,False,2020,8,Italian Grand Prix
+PER,Racing Point,4.0,1.0,SOFT,7.0,False,1,4.0,True,,86.019,False,False,28.2,44.2,40.1,991.2,1.2,False,2020,8,Italian Grand Prix
+PER,Racing Point,5.0,1.0,SOFT,8.0,False,1,4.0,True,,86.423,False,False,28.3,45.0,39.7,991.1,1.8,False,2020,8,Italian Grand Prix
+PER,Racing Point,6.0,1.0,SOFT,9.0,False,1,4.0,True,,86.025,False,False,27.9,44.4,40.6,991.2,1.0,False,2020,8,Italian Grand Prix
+PER,Racing Point,7.0,1.0,SOFT,10.0,False,1,4.0,True,,85.733,False,False,28.1,44.3,40.5,991.0,2.1,False,2020,8,Italian Grand Prix
+PER,Racing Point,8.0,1.0,SOFT,11.0,False,12,4.0,True,,85.821,False,False,28.1,43.8,40.8,991.0,2.2,False,2020,8,Italian Grand Prix
+PER,Racing Point,9.0,1.0,SOFT,12.0,False,21,4.0,True,,86.612,False,False,28.3,43.6,40.3,991.0,1.4,False,2020,8,Italian Grand Prix
+PER,Racing Point,10.0,1.0,SOFT,13.0,False,1,4.0,True,,85.715,False,False,28.2,43.7,41.0,991.0,2.7,False,2020,8,Italian Grand Prix
+PER,Racing Point,11.0,1.0,SOFT,14.0,False,1,4.0,True,,85.921,False,False,28.5,43.7,39.4,990.9,3.1,False,2020,8,Italian Grand Prix
+PER,Racing Point,12.0,1.0,SOFT,15.0,False,1,4.0,True,,86.134,False,False,27.9,43.7,40.8,990.9,1.6,False,2020,8,Italian Grand Prix
+PER,Racing Point,13.0,1.0,SOFT,16.0,False,1,4.0,True,,85.98,False,False,27.9,43.8,40.7,990.9,1.2,False,2020,8,Italian Grand Prix
+PER,Racing Point,14.0,1.0,SOFT,17.0,False,1,4.0,True,,86.043,False,False,28.2,44.2,40.3,990.9,1.1,False,2020,8,Italian Grand Prix
+PER,Racing Point,15.0,1.0,SOFT,18.0,False,1,4.0,True,,86.026,False,False,28.3,43.8,40.4,990.8,2.6,False,2020,8,Italian Grand Prix
+PER,Racing Point,16.0,1.0,SOFT,19.0,False,1,4.0,True,,85.869,False,False,27.9,43.5,40.6,990.8,1.5,False,2020,8,Italian Grand Prix
+PER,Racing Point,17.0,1.0,SOFT,20.0,False,1,4.0,True,,85.775,False,False,27.7,43.6,41.7,990.7,2.2,False,2020,8,Italian Grand Prix
+PER,Racing Point,18.0,1.0,SOFT,21.0,False,1,4.0,True,,85.47,False,False,27.8,44.2,41.2,990.7,2.3,False,2020,8,Italian Grand Prix
+PER,Racing Point,19.0,1.0,SOFT,22.0,False,12,4.0,True,,85.596,False,False,28.0,43.9,40.9,990.7,2.4,False,2020,8,Italian Grand Prix
+PER,Racing Point,20.0,1.0,SOFT,23.0,False,24,4.0,False,,101.203,False,False,27.5,43.6,41.2,990.6,0.9,False,2020,8,Italian Grand Prix
+PER,Racing Point,21.0,1.0,SOFT,24.0,False,4,4.0,False,,131.256,False,False,27.6,43.6,41.1,990.6,1.6,False,2020,8,Italian Grand Prix
+PER,Racing Point,22.0,1.0,SOFT,25.0,False,4,5.0,False,,134.803,True,False,27.8,43.9,40.6,990.6,2.0,False,2020,8,Italian Grand Prix
+PER,Racing Point,23.0,2.0,MEDIUM,1.0,True,41,12.0,False,,126.769,False,True,27.7,43.9,41.4,990.6,1.0,False,2020,8,Italian Grand Prix
+PER,Racing Point,24.0,2.0,MEDIUM,2.0,True,124,14.0,False,,89.775,False,False,28.4,43.7,39.9,990.6,1.4,False,2020,8,Italian Grand Prix
+PER,Racing Point,25.0,2.0,MEDIUM,3.0,True,4,14.0,False,,123.207,False,False,28.5,43.9,40.2,990.6,1.3,False,2020,8,Italian Grand Prix
+PER,Racing Point,26.0,2.0,MEDIUM,4.0,True,45,14.0,False,,173.657,True,False,28.6,44.3,38.7,990.6,1.6,False,2020,8,Italian Grand Prix
+PER,Racing Point,27.0,3.0,MEDIUM,5.0,False,1,14.0,False,,,False,True,28.0,37.4,40.7,990.5,1.9,False,2020,8,Italian Grand Prix
+PER,Racing Point,28.0,3.0,MEDIUM,6.0,False,1,13.0,True,,122.131,False,False,28.1,37.3,39.4,990.6,1.2,False,2020,8,Italian Grand Prix
+PER,Racing Point,29.0,3.0,MEDIUM,7.0,False,1,11.0,True,,86.391,False,False,28.1,36.9,39.5,990.6,0.7,False,2020,8,Italian Grand Prix
+PER,Racing Point,30.0,3.0,MEDIUM,8.0,False,1,11.0,True,,85.626,False,False,28.1,36.1,39.7,990.5,1.3,False,2020,8,Italian Grand Prix
+PER,Racing Point,31.0,3.0,MEDIUM,9.0,False,1,10.0,True,,84.839,False,False,28.4,36.2,40.1,990.4,1.8,False,2020,8,Italian Grand Prix
+PER,Racing Point,32.0,3.0,MEDIUM,10.0,False,1,10.0,True,,84.82,False,False,28.3,35.7,39.7,990.4,0.9,False,2020,8,Italian Grand Prix
+PER,Racing Point,33.0,3.0,MEDIUM,11.0,False,1,10.0,True,,84.836,False,False,28.5,36.2,39.7,990.4,1.5,False,2020,8,Italian Grand Prix
+PER,Racing Point,34.0,3.0,MEDIUM,12.0,False,1,10.0,True,,84.556,False,False,28.8,36.0,38.9,990.4,1.2,False,2020,8,Italian Grand Prix
+PER,Racing Point,35.0,3.0,MEDIUM,13.0,False,1,10.0,True,,85.058,False,False,28.9,36.0,38.8,990.4,2.5,False,2020,8,Italian Grand Prix
+PER,Racing Point,36.0,3.0,MEDIUM,14.0,False,1,10.0,True,,85.189,False,False,28.9,36.0,39.2,990.4,3.1,False,2020,8,Italian Grand Prix
+PER,Racing Point,37.0,3.0,MEDIUM,15.0,False,1,10.0,True,,85.312,False,False,28.5,36.2,38.9,990.4,2.0,False,2020,8,Italian Grand Prix
+PER,Racing Point,38.0,3.0,MEDIUM,16.0,False,1,10.0,True,,85.676,False,False,28.2,35.7,39.3,990.4,1.3,False,2020,8,Italian Grand Prix
+PER,Racing Point,39.0,3.0,MEDIUM,17.0,False,1,10.0,True,,84.728,False,False,28.6,35.7,38.8,990.4,1.8,False,2020,8,Italian Grand Prix
+PER,Racing Point,40.0,3.0,MEDIUM,18.0,False,1,10.0,True,,85.062,False,False,28.3,35.8,39.4,990.4,2.0,False,2020,8,Italian Grand Prix
+PER,Racing Point,41.0,3.0,MEDIUM,19.0,False,1,10.0,True,,85.315,False,False,28.2,35.8,39.5,990.4,1.8,False,2020,8,Italian Grand Prix
+PER,Racing Point,42.0,3.0,MEDIUM,20.0,False,1,10.0,True,,85.599,False,False,28.6,36.0,38.8,990.5,2.6,False,2020,8,Italian Grand Prix
+PER,Racing Point,43.0,3.0,MEDIUM,21.0,False,1,10.0,True,,85.962,False,False,28.7,35.9,38.0,990.4,1.3,False,2020,8,Italian Grand Prix
+PER,Racing Point,44.0,3.0,MEDIUM,22.0,False,1,10.0,True,,85.547,False,False,28.7,36.5,39.2,990.4,2.6,False,2020,8,Italian Grand Prix
+PER,Racing Point,45.0,3.0,MEDIUM,23.0,False,1,10.0,True,,85.523,False,False,28.6,36.3,38.7,990.5,2.0,False,2020,8,Italian Grand Prix
+PER,Racing Point,46.0,3.0,MEDIUM,24.0,False,1,9.0,True,,84.922,False,False,28.2,36.9,39.3,990.3,0.8,False,2020,8,Italian Grand Prix
+PER,Racing Point,47.0,3.0,MEDIUM,25.0,False,1,9.0,True,,84.464,False,False,28.4,36.9,39.2,990.4,1.8,False,2020,8,Italian Grand Prix
+PER,Racing Point,48.0,3.0,MEDIUM,26.0,False,1,9.0,True,,84.487,False,False,28.5,37.6,39.9,990.4,1.7,False,2020,8,Italian Grand Prix
+PER,Racing Point,49.0,3.0,MEDIUM,27.0,False,1,10.0,True,,85.49,False,False,28.3,37.6,40.2,990.4,1.9,False,2020,8,Italian Grand Prix
+PER,Racing Point,50.0,3.0,MEDIUM,28.0,False,1,10.0,True,,84.336,False,False,28.1,37.5,40.8,990.4,1.2,False,2020,8,Italian Grand Prix
+PER,Racing Point,51.0,3.0,MEDIUM,29.0,False,1,10.0,True,,84.821,False,False,27.8,36.4,41.5,990.4,1.5,False,2020,8,Italian Grand Prix
+PER,Racing Point,52.0,3.0,MEDIUM,30.0,False,1,10.0,True,,84.632,False,False,27.8,36.2,41.9,990.4,1.4,False,2020,8,Italian Grand Prix
+PER,Racing Point,53.0,3.0,MEDIUM,31.0,False,1,10.0,True,,85.416,False,False,27.8,36.2,41.9,990.3,2.0,False,2020,8,Italian Grand Prix
+LAT,Williams,1.0,1.0,MEDIUM,1.0,True,1,19.0,False,,97.259,False,False,27.7,44.5,40.2,991.2,0.9,False,2020,8,Italian Grand Prix
+LAT,Williams,2.0,1.0,MEDIUM,2.0,True,1,19.0,True,,89.052,False,False,27.6,43.9,41.6,991.1,0.8,False,2020,8,Italian Grand Prix
+LAT,Williams,3.0,1.0,MEDIUM,3.0,True,1,19.0,True,,88.069,False,False,27.9,44.2,39.9,991.2,1.1,False,2020,8,Italian Grand Prix
+LAT,Williams,4.0,1.0,MEDIUM,4.0,True,1,19.0,True,,87.537,False,False,28.2,44.2,40.1,991.2,1.2,False,2020,8,Italian Grand Prix
+LAT,Williams,5.0,1.0,MEDIUM,5.0,True,1,19.0,True,,87.599,False,False,28.3,45.0,39.7,991.1,1.8,False,2020,8,Italian Grand Prix
+LAT,Williams,6.0,1.0,MEDIUM,6.0,True,1,18.0,True,,87.485,False,False,27.9,44.4,40.6,991.2,1.0,False,2020,8,Italian Grand Prix
+LAT,Williams,7.0,1.0,MEDIUM,7.0,True,1,18.0,True,,87.335,False,False,28.1,44.3,40.5,991.0,2.1,False,2020,8,Italian Grand Prix
+LAT,Williams,8.0,1.0,MEDIUM,8.0,True,12,18.0,True,,87.001,False,False,28.1,43.8,40.8,991.0,2.2,False,2020,8,Italian Grand Prix
+LAT,Williams,9.0,1.0,MEDIUM,9.0,True,1,18.0,True,,87.178,False,False,28.3,43.6,40.3,991.0,1.4,False,2020,8,Italian Grand Prix
+LAT,Williams,10.0,1.0,MEDIUM,10.0,True,1,18.0,True,,86.433,False,False,28.4,43.7,40.1,990.9,2.6,False,2020,8,Italian Grand Prix
+LAT,Williams,11.0,1.0,MEDIUM,11.0,True,1,18.0,True,,86.487,False,False,28.5,43.7,39.4,990.9,3.1,False,2020,8,Italian Grand Prix
+LAT,Williams,12.0,1.0,MEDIUM,12.0,True,1,18.0,True,,86.515,False,False,27.7,43.8,41.2,991.0,1.7,False,2020,8,Italian Grand Prix
+LAT,Williams,13.0,1.0,MEDIUM,13.0,True,1,18.0,True,,86.551,False,False,27.9,43.8,40.7,990.9,1.2,False,2020,8,Italian Grand Prix
+LAT,Williams,14.0,1.0,MEDIUM,14.0,True,1,18.0,True,,86.833,False,False,28.2,44.2,40.3,990.9,1.1,False,2020,8,Italian Grand Prix
+LAT,Williams,15.0,1.0,MEDIUM,15.0,True,1,18.0,True,,86.52,False,False,28.3,43.8,40.4,990.8,2.6,False,2020,8,Italian Grand Prix
+LAT,Williams,16.0,1.0,MEDIUM,16.0,True,1,18.0,False,,90.872,True,False,27.9,43.5,40.6,990.8,1.5,False,2020,8,Italian Grand Prix
+LAT,Williams,17.0,2.0,HARD,1.0,True,1,19.0,False,,108.068,False,True,27.8,43.6,41.3,990.7,2.1,False,2020,8,Italian Grand Prix
+LAT,Williams,18.0,2.0,HARD,2.0,True,1,18.0,True,,86.132,False,False,28.0,43.9,40.9,990.7,2.4,False,2020,8,Italian Grand Prix
+LAT,Williams,19.0,2.0,HARD,3.0,True,124,18.0,False,,86.418,False,False,27.5,43.8,40.6,990.7,2.3,False,2020,8,Italian Grand Prix
+LAT,Williams,20.0,2.0,HARD,4.0,True,4,18.0,False,,119.685,False,False,27.6,43.6,41.1,990.6,1.6,False,2020,8,Italian Grand Prix
+LAT,Williams,21.0,2.0,HARD,5.0,True,4,18.0,False,,106.24,False,False,27.9,44.1,40.1,990.7,1.5,False,2020,8,Italian Grand Prix
+LAT,Williams,22.0,2.0,HARD,6.0,True,4,16.0,False,,97.594,False,False,27.8,43.9,40.6,990.6,2.0,False,2020,8,Italian Grand Prix
+LAT,Williams,23.0,2.0,HARD,7.0,True,41,7.0,False,,115.314,False,False,27.7,43.9,41.4,990.6,1.0,False,2020,8,Italian Grand Prix
+LAT,Williams,24.0,2.0,HARD,8.0,True,12,9.0,True,,89.279,False,False,28.4,43.7,39.9,990.6,1.4,False,2020,8,Italian Grand Prix
+LAT,Williams,25.0,2.0,HARD,9.0,True,24,9.0,False,,120.295,False,False,28.5,43.9,40.2,990.6,1.3,False,2020,8,Italian Grand Prix
+LAT,Williams,26.0,2.0,HARD,10.0,True,45,9.0,False,,169.016,True,False,28.6,44.3,38.7,990.6,1.6,False,2020,8,Italian Grand Prix
+LAT,Williams,27.0,3.0,MEDIUM,1.0,True,1,9.0,False,,,False,True,28.0,37.4,40.7,990.5,1.9,False,2020,8,Italian Grand Prix
+LAT,Williams,28.0,3.0,MEDIUM,2.0,True,1,12.0,True,,130.291,False,False,28.1,37.3,39.4,990.6,1.2,False,2020,8,Italian Grand Prix
+LAT,Williams,29.0,3.0,MEDIUM,3.0,True,1,12.0,True,,87.61,False,False,28.1,36.9,39.5,990.6,0.7,False,2020,8,Italian Grand Prix
+LAT,Williams,30.0,3.0,MEDIUM,4.0,True,1,12.0,True,,85.99,False,False,28.1,36.1,39.7,990.5,1.3,False,2020,8,Italian Grand Prix
+LAT,Williams,31.0,3.0,MEDIUM,5.0,True,1,11.0,True,,85.302,False,False,28.4,36.2,40.1,990.4,1.8,False,2020,8,Italian Grand Prix
+LAT,Williams,32.0,3.0,MEDIUM,6.0,True,1,11.0,True,,85.054,False,False,28.3,35.7,39.7,990.4,0.9,False,2020,8,Italian Grand Prix
+LAT,Williams,33.0,3.0,MEDIUM,7.0,True,1,11.0,True,,85.029,False,False,28.5,36.2,39.7,990.4,1.5,False,2020,8,Italian Grand Prix
+LAT,Williams,34.0,3.0,MEDIUM,8.0,True,1,11.0,True,,85.3,False,False,28.8,36.0,38.9,990.4,1.2,False,2020,8,Italian Grand Prix
+LAT,Williams,35.0,3.0,MEDIUM,9.0,True,1,11.0,True,,85.382,False,False,28.9,36.0,38.8,990.4,2.5,False,2020,8,Italian Grand Prix
+LAT,Williams,36.0,3.0,MEDIUM,10.0,True,1,11.0,True,,85.452,False,False,28.9,36.0,39.2,990.4,3.1,False,2020,8,Italian Grand Prix
+LAT,Williams,37.0,3.0,MEDIUM,11.0,True,1,11.0,True,,85.208,False,False,28.5,36.2,38.9,990.4,2.0,False,2020,8,Italian Grand Prix
+LAT,Williams,38.0,3.0,MEDIUM,12.0,True,1,11.0,True,,85.08,False,False,28.2,35.7,39.3,990.4,1.3,False,2020,8,Italian Grand Prix
+LAT,Williams,39.0,3.0,MEDIUM,13.0,True,1,11.0,True,,84.999,False,False,28.6,35.7,38.8,990.4,1.8,False,2020,8,Italian Grand Prix
+LAT,Williams,40.0,3.0,MEDIUM,14.0,True,1,11.0,True,,85.122,False,False,28.3,35.8,39.4,990.4,2.0,False,2020,8,Italian Grand Prix
+LAT,Williams,41.0,3.0,MEDIUM,15.0,True,1,11.0,True,,85.356,False,False,28.4,36.0,39.1,990.4,2.1,False,2020,8,Italian Grand Prix
+LAT,Williams,42.0,3.0,MEDIUM,16.0,True,1,11.0,True,,85.197,False,False,28.6,36.0,38.8,990.5,2.6,False,2020,8,Italian Grand Prix
+LAT,Williams,43.0,3.0,MEDIUM,17.0,True,1,11.0,True,,85.059,False,False,28.7,35.9,38.0,990.4,1.3,False,2020,8,Italian Grand Prix
+LAT,Williams,44.0,3.0,MEDIUM,18.0,True,1,11.0,True,,85.094,False,False,28.7,36.5,39.2,990.4,2.6,False,2020,8,Italian Grand Prix
+LAT,Williams,45.0,3.0,MEDIUM,19.0,True,1,12.0,True,,86.571,False,False,28.6,36.3,38.7,990.5,2.0,False,2020,8,Italian Grand Prix
+LAT,Williams,46.0,3.0,MEDIUM,20.0,True,1,12.0,True,,85.835,False,False,28.2,36.9,39.3,990.3,0.8,False,2020,8,Italian Grand Prix
+LAT,Williams,47.0,3.0,MEDIUM,21.0,True,1,12.0,True,,85.388,False,False,28.4,36.9,39.2,990.4,1.8,False,2020,8,Italian Grand Prix
+LAT,Williams,48.0,3.0,MEDIUM,22.0,True,1,12.0,True,,85.669,False,False,28.5,37.6,39.9,990.4,1.7,False,2020,8,Italian Grand Prix
+LAT,Williams,49.0,3.0,MEDIUM,23.0,True,1,12.0,True,,85.487,False,False,28.3,37.6,40.2,990.4,1.9,False,2020,8,Italian Grand Prix
+LAT,Williams,50.0,3.0,MEDIUM,24.0,True,1,12.0,True,,85.926,False,False,28.1,37.5,40.8,990.4,1.2,False,2020,8,Italian Grand Prix
+LAT,Williams,51.0,3.0,MEDIUM,25.0,True,1,12.0,True,,86.705,False,False,27.8,36.4,41.5,990.4,1.5,False,2020,8,Italian Grand Prix
+LAT,Williams,52.0,3.0,MEDIUM,26.0,True,1,11.0,True,,85.647,False,False,27.8,36.2,41.9,990.4,1.4,False,2020,8,Italian Grand Prix
+LAT,Williams,53.0,3.0,MEDIUM,27.0,True,1,11.0,True,,85.345,False,False,27.7,36.2,41.9,990.3,1.8,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,1.0,1.0,MEDIUM,1.0,True,1,16.0,False,,95.429,False,False,27.7,44.5,40.2,991.2,0.9,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,2.0,1.0,MEDIUM,2.0,True,1,16.0,True,,88.613,False,False,27.6,43.9,41.6,991.1,0.8,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,3.0,1.0,MEDIUM,3.0,True,1,16.0,True,,87.27,False,False,27.8,44.0,39.7,991.2,0.6,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,4.0,1.0,MEDIUM,4.0,True,1,16.0,True,,87.145,False,False,28.2,44.2,40.1,991.2,1.2,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,5.0,1.0,MEDIUM,5.0,True,1,16.0,True,,86.662,False,False,28.3,45.0,39.7,991.1,1.8,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,6.0,1.0,MEDIUM,6.0,True,1,16.0,True,,87.137,False,False,27.9,44.4,40.6,991.2,1.0,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,7.0,1.0,MEDIUM,7.0,True,1,16.0,True,,86.733,False,False,28.1,44.3,40.5,991.0,2.1,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,8.0,1.0,MEDIUM,8.0,True,12,16.0,True,,86.846,False,False,28.1,43.8,40.8,991.0,2.2,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,9.0,1.0,MEDIUM,9.0,True,1,16.0,True,,86.803,False,False,28.3,43.6,40.3,991.0,1.4,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,10.0,1.0,MEDIUM,10.0,True,1,16.0,True,,86.446,False,False,28.4,43.7,40.1,990.9,2.6,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,11.0,1.0,MEDIUM,11.0,True,1,16.0,True,,86.624,False,False,28.5,43.7,39.4,990.9,3.1,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,12.0,1.0,MEDIUM,12.0,True,1,16.0,True,,86.79,False,False,27.7,43.8,41.2,991.0,1.7,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,13.0,1.0,MEDIUM,13.0,True,1,16.0,True,,86.664,False,False,27.9,43.8,40.7,990.9,1.2,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,14.0,1.0,MEDIUM,14.0,True,1,16.0,True,,86.984,False,False,28.2,44.2,40.3,990.9,1.1,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,15.0,1.0,MEDIUM,15.0,True,1,16.0,True,,86.395,False,False,28.3,43.8,40.4,990.8,2.6,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,16.0,1.0,MEDIUM,16.0,True,1,16.0,True,,86.392,False,False,27.9,43.5,40.6,990.8,1.5,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,17.0,1.0,MEDIUM,17.0,True,1,15.0,True,,86.682,False,False,27.8,43.6,41.3,990.7,2.1,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,18.0,1.0,MEDIUM,18.0,True,1,15.0,True,,86.764,False,False,27.8,44.2,41.2,990.7,2.3,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,19.0,1.0,MEDIUM,19.0,True,12,14.0,True,,87.098,False,False,27.5,43.8,40.6,990.7,2.3,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,20.0,1.0,MEDIUM,20.0,True,24,12.0,False,,109.843,False,False,27.5,43.6,41.2,990.6,0.9,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,21.0,1.0,MEDIUM,21.0,True,4,12.0,False,,117.173,False,False,27.9,43.6,40.7,990.6,2.2,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,22.0,1.0,MEDIUM,22.0,True,4,17.0,False,,126.512,True,False,27.8,43.9,40.6,990.6,2.0,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,23.0,2.0,HARD,1.0,True,41,17.0,False,,119.923,False,True,27.7,43.9,41.4,990.6,1.0,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,24.0,2.0,HARD,2.0,True,124,17.0,False,,88.896,False,False,28.4,43.7,39.9,990.6,1.4,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,25.0,2.0,HARD,3.0,True,4,17.0,False,,125.217,False,False,28.5,43.9,40.2,990.6,1.3,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,26.0,2.0,HARD,4.0,True,45,17.0,False,,176.823,True,False,28.4,43.6,39.9,990.6,1.5,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,27.0,3.0,HARD,5.0,False,1,17.0,False,,,False,True,28.0,37.4,40.7,990.5,1.9,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,28.0,3.0,HARD,6.0,False,1,15.0,True,,116.96,False,False,28.1,37.3,39.4,990.6,1.2,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,29.0,3.0,HARD,7.0,False,1,13.0,True,,86.862,False,False,28.1,36.9,39.5,990.6,0.7,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,30.0,3.0,HARD,8.0,False,1,13.0,True,,86.154,False,False,28.1,36.1,39.7,990.5,1.3,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,31.0,3.0,HARD,9.0,False,1,12.0,True,,85.44,False,False,28.4,36.2,40.1,990.4,1.8,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,32.0,3.0,HARD,10.0,False,1,12.0,True,,85.491,False,False,28.3,35.7,39.7,990.4,0.9,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,33.0,3.0,HARD,11.0,False,1,12.0,True,,85.842,False,False,28.5,36.2,39.7,990.4,1.5,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,34.0,3.0,HARD,12.0,False,1,12.0,True,,86.004,False,False,28.8,36.0,38.9,990.4,1.2,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,35.0,3.0,HARD,13.0,False,1,12.0,True,,85.581,False,False,28.9,36.0,38.8,990.4,2.5,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,36.0,3.0,HARD,14.0,False,1,12.0,True,,85.206,False,False,28.9,36.0,39.2,990.4,3.1,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,37.0,3.0,HARD,15.0,False,1,12.0,True,,84.993,False,False,28.5,36.2,38.9,990.4,2.0,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,38.0,3.0,HARD,16.0,False,1,12.0,True,,85.071,False,False,28.2,35.7,39.3,990.4,1.3,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,39.0,3.0,HARD,17.0,False,1,12.0,True,,84.866,False,False,28.6,35.7,38.8,990.4,1.8,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,40.0,3.0,HARD,18.0,False,1,12.0,True,,85.968,False,False,28.3,35.8,39.4,990.4,2.0,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,41.0,3.0,HARD,19.0,False,1,12.0,True,,85.751,False,False,28.4,36.0,39.1,990.4,2.1,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,42.0,3.0,HARD,20.0,False,1,13.0,True,,86.478,False,False,28.6,36.0,38.8,990.5,2.6,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,43.0,3.0,HARD,21.0,False,1,13.0,True,,85.192,False,False,28.7,35.9,38.0,990.4,1.3,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,44.0,3.0,HARD,22.0,False,1,13.0,True,,85.226,False,False,28.7,36.5,39.2,990.4,2.6,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,45.0,3.0,HARD,23.0,False,1,13.0,True,,85.348,False,False,28.6,36.3,38.7,990.5,2.0,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,46.0,3.0,HARD,24.0,False,1,13.0,True,,85.079,False,False,28.2,36.9,39.3,990.3,0.8,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,47.0,3.0,HARD,25.0,False,1,13.0,True,,84.955,False,False,28.4,36.9,39.2,990.4,1.8,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,48.0,3.0,HARD,26.0,False,1,13.0,True,,84.785,False,False,28.6,37.7,39.1,990.4,1.7,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,49.0,3.0,HARD,27.0,False,1,13.0,True,,85.956,False,False,28.3,37.6,40.2,990.4,1.9,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,50.0,3.0,HARD,28.0,False,1,13.0,True,,85.344,False,False,28.1,37.5,40.8,990.4,1.2,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,51.0,3.0,HARD,29.0,False,1,13.0,True,,86.161,False,False,27.8,36.4,41.5,990.4,1.5,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,52.0,3.0,HARD,30.0,False,1,13.0,True,,86.18,False,False,27.8,36.2,41.9,990.4,1.4,False,2020,8,Italian Grand Prix
+GRO,Haas F1 Team,53.0,3.0,HARD,31.0,False,1,12.0,True,,85.462,False,False,27.7,36.2,41.9,990.3,1.8,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,1.0,1.0,MEDIUM,1.0,True,1,12.0,False,,93.635,False,False,27.7,44.5,40.2,991.2,0.9,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,2.0,1.0,MEDIUM,2.0,True,1,12.0,True,,87.629,False,False,27.6,43.9,41.6,991.1,0.8,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,3.0,1.0,MEDIUM,3.0,True,1,12.0,True,,86.82,False,False,27.8,44.0,39.7,991.2,0.6,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,4.0,1.0,MEDIUM,4.0,True,1,12.0,True,,86.318,False,False,28.2,44.2,40.1,991.2,1.2,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,5.0,1.0,MEDIUM,5.0,True,1,12.0,True,,86.468,False,False,28.3,45.0,39.7,991.1,1.8,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,6.0,1.0,MEDIUM,6.0,True,1,12.0,True,,86.218,False,False,27.9,44.4,40.6,991.2,1.0,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,7.0,1.0,MEDIUM,7.0,True,1,12.0,True,,86.331,False,False,28.1,44.3,40.5,991.0,2.1,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,8.0,1.0,MEDIUM,8.0,True,12,12.0,True,,86.453,False,False,28.1,43.8,40.8,991.0,2.2,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,9.0,1.0,MEDIUM,9.0,True,1,12.0,True,,86.418,False,False,28.3,43.6,40.3,991.0,1.4,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,10.0,1.0,MEDIUM,10.0,True,1,12.0,True,,86.11,False,False,28.4,43.7,40.1,990.9,2.6,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,11.0,1.0,MEDIUM,11.0,True,1,12.0,True,,86.404,False,False,28.5,43.7,39.4,990.9,3.1,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,12.0,1.0,MEDIUM,12.0,True,1,12.0,True,,86.215,False,False,27.9,43.7,40.8,990.9,1.6,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,13.0,1.0,MEDIUM,13.0,True,1,12.0,True,,86.387,False,False,27.9,43.8,40.7,990.9,1.2,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,14.0,1.0,MEDIUM,14.0,True,1,12.0,True,,86.189,False,False,28.2,44.2,40.3,990.9,1.1,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,15.0,1.0,MEDIUM,15.0,True,1,12.0,True,,86.291,False,False,28.3,43.8,40.4,990.8,2.6,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,16.0,1.0,MEDIUM,16.0,True,1,12.0,True,,86.492,False,False,27.9,43.5,40.6,990.8,1.5,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,17.0,1.0,MEDIUM,17.0,True,1,12.0,True,,86.341,False,False,27.8,43.6,41.3,990.7,2.1,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,18.0,1.0,MEDIUM,18.0,True,1,13.0,False,,90.683,True,False,27.8,44.2,41.2,990.7,2.3,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,19.0,2.0,HARD,1.0,True,12,16.0,False,,106.392,False,True,27.5,43.8,40.6,990.7,2.3,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,20.0,2.0,HARD,2.0,True,24,16.0,False,,114.667,False,False,27.5,43.6,41.2,990.6,0.9,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,21.0,2.0,HARD,3.0,True,4,16.0,False,,118.974,False,False,27.9,43.6,40.7,990.6,2.2,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,22.0,2.0,HARD,4.0,True,4,12.0,False,,104.371,False,False,27.8,43.9,40.6,990.6,2.0,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,23.0,2.0,HARD,5.0,True,41,5.0,False,,115.684,False,False,27.7,43.9,41.4,990.6,1.0,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,24.0,2.0,HARD,6.0,True,12,4.0,True,,87.134,False,False,28.4,43.7,39.9,990.6,1.4,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,25.0,2.0,HARD,7.0,True,24,4.0,False,,117.398,False,False,28.5,43.9,40.2,990.6,1.3,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,26.0,2.0,HARD,8.0,True,45,4.0,False,,162.943,True,False,28.6,44.3,38.7,990.6,1.6,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,27.0,3.0,SOFT,1.0,True,1,4.0,False,,,False,True,28.0,37.4,40.7,990.5,1.9,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,28.0,3.0,SOFT,2.0,True,1,2.0,True,,137.83,False,False,28.1,37.3,39.4,990.6,1.2,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,29.0,3.0,SOFT,3.0,True,1,2.0,True,,84.835,False,False,28.1,36.9,39.5,990.6,0.7,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,30.0,3.0,SOFT,4.0,True,1,2.0,True,,84.955,False,False,28.1,36.1,39.7,990.5,1.3,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,31.0,3.0,SOFT,5.0,True,1,2.0,True,,85.064,False,False,28.4,36.2,40.1,990.4,1.8,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,32.0,3.0,SOFT,6.0,True,1,2.0,True,,84.856,False,False,28.3,35.7,39.7,990.4,0.9,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,33.0,3.0,SOFT,7.0,True,1,2.0,True,,84.926,False,False,28.5,36.2,39.7,990.4,1.5,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,34.0,3.0,SOFT,8.0,True,1,3.0,True,,86.295,False,False,28.5,36.2,39.5,990.4,1.4,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,35.0,3.0,SOFT,9.0,True,1,4.0,True,,86.632,False,False,28.9,36.0,38.8,990.4,2.5,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,36.0,3.0,SOFT,10.0,True,1,5.0,True,,85.851,False,False,28.9,36.0,39.2,990.4,3.1,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,37.0,3.0,SOFT,11.0,True,1,6.0,True,,86.169,False,False,28.5,36.2,38.9,990.4,2.0,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,38.0,3.0,SOFT,12.0,True,1,7.0,True,,85.642,False,False,28.2,35.7,39.3,990.4,1.3,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,39.0,3.0,SOFT,13.0,True,1,7.0,True,,85.034,False,False,28.6,35.7,38.8,990.4,1.8,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,40.0,3.0,SOFT,14.0,True,1,7.0,True,,85.2,False,False,28.3,35.8,39.4,990.4,2.0,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,41.0,3.0,SOFT,15.0,True,1,7.0,True,,85.263,False,False,28.2,35.8,39.5,990.4,1.8,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,42.0,3.0,SOFT,16.0,True,1,7.0,True,,85.312,False,False,28.6,36.0,38.8,990.5,2.6,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,43.0,3.0,SOFT,17.0,True,1,8.0,True,,87.247,False,False,28.7,35.9,38.0,990.4,1.3,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,44.0,3.0,SOFT,18.0,True,1,9.0,True,,85.988,False,False,28.7,36.5,39.2,990.4,2.6,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,45.0,3.0,SOFT,19.0,True,1,9.0,True,,85.729,False,False,28.6,36.3,38.7,990.5,2.0,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,46.0,3.0,SOFT,20.0,True,1,11.0,True,,87.555,False,False,28.2,36.9,39.3,990.3,0.8,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,47.0,3.0,SOFT,21.0,True,1,11.0,True,,85.676,False,False,28.4,36.9,39.2,990.4,1.8,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,48.0,3.0,SOFT,22.0,True,1,11.0,True,,85.509,False,False,28.5,37.6,39.9,990.4,1.7,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,49.0,3.0,SOFT,23.0,True,1,11.0,True,,85.891,False,False,28.3,37.6,40.2,990.4,1.9,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,50.0,3.0,SOFT,24.0,True,1,11.0,True,,85.828,False,False,28.1,37.5,40.8,990.4,1.2,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,51.0,3.0,SOFT,25.0,True,1,11.0,True,,86.924,False,False,27.8,36.4,41.5,990.4,1.5,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,52.0,3.0,SOFT,26.0,True,1,12.0,True,,87.447,False,False,27.8,36.2,41.9,990.4,1.4,False,2020,8,Italian Grand Prix
+RAI,Alfa Romeo Racing,53.0,3.0,SOFT,27.0,True,1,13.0,True,,87.243,False,False,27.7,36.2,41.9,990.3,1.8,False,2020,8,Italian Grand Prix
+RUS,Williams,1.0,1.0,MEDIUM,1.0,True,1,17.0,False,,96.445,False,False,27.7,44.5,40.2,991.2,0.9,False,2020,8,Italian Grand Prix
+RUS,Williams,2.0,1.0,MEDIUM,2.0,True,1,18.0,True,,89.298,False,False,27.6,43.9,41.6,991.1,0.8,False,2020,8,Italian Grand Prix
+RUS,Williams,3.0,1.0,MEDIUM,3.0,True,1,18.0,True,,87.399,False,False,27.9,44.2,39.9,991.2,1.1,False,2020,8,Italian Grand Prix
+RUS,Williams,4.0,1.0,MEDIUM,4.0,True,1,18.0,True,,87.331,False,False,28.2,44.2,40.1,991.2,1.2,False,2020,8,Italian Grand Prix
+RUS,Williams,5.0,1.0,MEDIUM,5.0,True,1,18.0,True,,87.639,False,False,28.3,45.0,39.7,991.1,1.8,False,2020,8,Italian Grand Prix
+RUS,Williams,6.0,1.0,MEDIUM,6.0,True,1,17.0,True,,87.37,False,False,27.9,44.4,40.6,991.2,1.0,False,2020,8,Italian Grand Prix
+RUS,Williams,7.0,1.0,MEDIUM,7.0,True,1,17.0,True,,87.045,False,False,28.1,44.3,40.5,991.0,2.1,False,2020,8,Italian Grand Prix
+RUS,Williams,8.0,1.0,MEDIUM,8.0,True,12,17.0,True,,86.696,False,False,28.1,43.8,40.8,991.0,2.2,False,2020,8,Italian Grand Prix
+RUS,Williams,9.0,1.0,MEDIUM,9.0,True,1,17.0,True,,86.423,False,False,28.3,43.6,40.3,991.0,1.4,False,2020,8,Italian Grand Prix
+RUS,Williams,10.0,1.0,MEDIUM,10.0,True,1,17.0,True,,86.315,False,False,28.4,43.7,40.1,990.9,2.6,False,2020,8,Italian Grand Prix
+RUS,Williams,11.0,1.0,MEDIUM,11.0,True,1,17.0,True,,86.794,False,False,28.5,43.7,39.4,990.9,3.1,False,2020,8,Italian Grand Prix
+RUS,Williams,12.0,1.0,MEDIUM,12.0,True,1,17.0,True,,86.565,False,False,27.7,43.8,41.2,991.0,1.7,False,2020,8,Italian Grand Prix
+RUS,Williams,13.0,1.0,MEDIUM,13.0,True,1,17.0,True,,86.334,False,False,27.9,43.8,40.7,990.9,1.2,False,2020,8,Italian Grand Prix
+RUS,Williams,14.0,1.0,MEDIUM,14.0,True,1,17.0,True,,86.31,False,False,28.2,44.2,40.3,990.9,1.1,False,2020,8,Italian Grand Prix
+RUS,Williams,15.0,1.0,MEDIUM,15.0,True,1,17.0,True,,87.017,False,False,28.3,43.8,40.4,990.8,2.6,False,2020,8,Italian Grand Prix
+RUS,Williams,16.0,1.0,MEDIUM,16.0,True,1,17.0,True,,86.475,False,False,27.9,43.5,40.6,990.8,1.5,False,2020,8,Italian Grand Prix
+RUS,Williams,17.0,1.0,MEDIUM,17.0,True,1,17.0,True,,86.56,False,False,27.8,43.6,41.3,990.7,2.1,False,2020,8,Italian Grand Prix
+RUS,Williams,18.0,1.0,MEDIUM,18.0,True,1,16.0,True,,86.498,False,False,27.8,44.2,41.2,990.7,2.3,False,2020,8,Italian Grand Prix
+RUS,Williams,19.0,1.0,MEDIUM,19.0,True,12,15.0,True,,86.308,False,False,27.5,43.8,40.6,990.7,2.3,False,2020,8,Italian Grand Prix
+RUS,Williams,20.0,1.0,MEDIUM,20.0,True,24,14.0,False,,111.022,False,False,27.5,43.6,41.2,990.6,0.9,False,2020,8,Italian Grand Prix
+RUS,Williams,21.0,1.0,MEDIUM,21.0,True,4,13.0,False,,116.998,False,False,27.9,43.6,40.7,990.6,2.2,False,2020,8,Italian Grand Prix
+RUS,Williams,22.0,1.0,MEDIUM,22.0,True,4,18.0,False,,124.514,True,False,27.8,43.9,40.6,990.6,2.0,False,2020,8,Italian Grand Prix
+RUS,Williams,23.0,2.0,HARD,1.0,True,41,16.0,False,,118.97,False,True,27.7,43.9,41.4,990.6,1.0,False,2020,8,Italian Grand Prix
+RUS,Williams,24.0,2.0,HARD,2.0,True,124,15.0,False,,88.503,False,False,28.4,43.7,39.9,990.6,1.4,False,2020,8,Italian Grand Prix
+RUS,Williams,25.0,2.0,HARD,3.0,True,4,15.0,False,,124.397,False,False,28.5,43.9,40.2,990.6,1.3,False,2020,8,Italian Grand Prix
+RUS,Williams,26.0,2.0,HARD,4.0,True,45,15.0,False,,173.709,True,False,28.6,44.3,38.7,990.6,1.6,False,2020,8,Italian Grand Prix
+RUS,Williams,27.0,3.0,MEDIUM,1.0,True,1,15.0,False,,,False,True,28.0,37.4,40.7,990.5,1.9,False,2020,8,Italian Grand Prix
+RUS,Williams,28.0,3.0,MEDIUM,2.0,True,1,16.0,True,,120.963,False,False,28.1,37.3,39.4,990.6,1.2,False,2020,8,Italian Grand Prix
+RUS,Williams,29.0,3.0,MEDIUM,3.0,True,1,15.0,True,,87.271,False,False,28.1,36.9,39.5,990.6,0.7,False,2020,8,Italian Grand Prix
+RUS,Williams,30.0,3.0,MEDIUM,4.0,True,1,14.0,True,,86.607,False,False,28.1,36.1,39.7,990.5,1.3,False,2020,8,Italian Grand Prix
+RUS,Williams,31.0,3.0,MEDIUM,5.0,True,1,13.0,True,,84.861,False,False,28.4,36.2,40.1,990.4,1.8,False,2020,8,Italian Grand Prix
+RUS,Williams,32.0,3.0,MEDIUM,6.0,True,1,13.0,True,,85.098,False,False,28.3,35.7,39.7,990.4,0.9,False,2020,8,Italian Grand Prix
+RUS,Williams,33.0,3.0,MEDIUM,7.0,True,1,13.0,True,,85.808,False,False,28.5,36.2,39.7,990.4,1.5,False,2020,8,Italian Grand Prix
+RUS,Williams,34.0,3.0,MEDIUM,8.0,True,1,13.0,True,,86.14,False,False,28.8,36.0,38.9,990.4,1.2,False,2020,8,Italian Grand Prix
+RUS,Williams,35.0,3.0,MEDIUM,9.0,True,1,13.0,True,,85.658,False,False,28.9,36.0,38.8,990.4,2.5,False,2020,8,Italian Grand Prix
+RUS,Williams,36.0,3.0,MEDIUM,10.0,True,1,13.0,True,,85.347,False,False,28.9,36.0,39.2,990.4,3.1,False,2020,8,Italian Grand Prix
+RUS,Williams,37.0,3.0,MEDIUM,11.0,True,1,13.0,True,,85.124,False,False,28.5,36.2,38.9,990.4,2.0,False,2020,8,Italian Grand Prix
+RUS,Williams,38.0,3.0,MEDIUM,12.0,True,1,13.0,True,,85.032,False,False,28.2,35.7,39.3,990.4,1.3,False,2020,8,Italian Grand Prix
+RUS,Williams,39.0,3.0,MEDIUM,13.0,True,1,13.0,True,,84.421,False,False,28.6,35.7,38.8,990.4,1.8,False,2020,8,Italian Grand Prix
+RUS,Williams,40.0,3.0,MEDIUM,14.0,True,1,13.0,True,,86.342,False,False,28.3,35.8,39.4,990.4,2.0,False,2020,8,Italian Grand Prix
+RUS,Williams,41.0,3.0,MEDIUM,15.0,True,1,14.0,True,,86.287,False,False,28.4,36.0,39.1,990.4,2.1,False,2020,8,Italian Grand Prix
+RUS,Williams,42.0,3.0,MEDIUM,16.0,True,1,14.0,True,,85.864,False,False,28.6,36.0,38.8,990.5,2.6,False,2020,8,Italian Grand Prix
+RUS,Williams,43.0,3.0,MEDIUM,17.0,True,1,14.0,True,,85.492,False,False,28.7,35.9,38.0,990.4,1.3,False,2020,8,Italian Grand Prix
+RUS,Williams,44.0,3.0,MEDIUM,18.0,True,1,14.0,True,,85.36,False,False,28.7,36.5,39.2,990.4,2.6,False,2020,8,Italian Grand Prix
+RUS,Williams,45.0,3.0,MEDIUM,19.0,True,1,14.0,True,,85.181,False,False,28.6,36.3,38.7,990.5,2.0,False,2020,8,Italian Grand Prix
+RUS,Williams,46.0,3.0,MEDIUM,20.0,True,1,14.0,True,,85.164,False,False,28.2,36.9,39.3,990.3,0.8,False,2020,8,Italian Grand Prix
+RUS,Williams,47.0,3.0,MEDIUM,21.0,True,1,14.0,True,,85.192,False,False,28.4,36.9,39.2,990.4,1.8,False,2020,8,Italian Grand Prix
+RUS,Williams,48.0,3.0,MEDIUM,22.0,True,1,14.0,True,,84.962,False,False,28.6,37.7,39.1,990.4,1.7,False,2020,8,Italian Grand Prix
+RUS,Williams,49.0,3.0,MEDIUM,23.0,True,1,14.0,True,,85.112,False,False,28.3,37.6,40.2,990.4,1.9,False,2020,8,Italian Grand Prix
+RUS,Williams,50.0,3.0,MEDIUM,24.0,True,1,14.0,True,,85.184,False,False,28.1,37.5,40.8,990.4,1.2,False,2020,8,Italian Grand Prix
+RUS,Williams,51.0,3.0,MEDIUM,25.0,True,1,14.0,True,,86.584,False,False,27.8,36.4,41.5,990.4,1.5,False,2020,8,Italian Grand Prix
+RUS,Williams,52.0,3.0,MEDIUM,26.0,True,1,14.0,True,,86.098,False,False,27.8,36.2,41.9,990.4,1.4,False,2020,8,Italian Grand Prix
+RUS,Williams,53.0,3.0,MEDIUM,27.0,True,1,14.0,True,,86.137,False,False,27.7,36.2,41.9,990.3,1.8,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,1.0,1.0,SOFT,4.0,False,1,15.0,False,,94.938,False,False,27.7,44.5,40.2,991.2,0.9,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,2.0,1.0,SOFT,5.0,False,1,15.0,True,,88.308,False,False,27.6,43.9,41.6,991.1,0.8,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,3.0,1.0,SOFT,6.0,False,1,15.0,True,,86.964,False,False,27.8,44.0,39.7,991.2,0.6,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,4.0,1.0,SOFT,7.0,False,1,14.0,True,,86.472,False,False,28.2,44.2,40.1,991.2,1.2,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,5.0,1.0,SOFT,8.0,False,1,14.0,True,,86.159,False,False,28.3,45.0,39.7,991.1,1.8,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,6.0,1.0,SOFT,9.0,False,1,14.0,True,,86.59,False,False,27.9,44.4,40.6,991.2,1.0,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,7.0,1.0,SOFT,10.0,False,1,14.0,True,,86.732,False,False,28.1,44.3,40.5,991.0,2.1,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,8.0,1.0,SOFT,11.0,False,12,14.0,True,,86.376,False,False,28.1,43.8,40.8,991.0,2.2,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,9.0,1.0,SOFT,12.0,False,1,14.0,True,,86.798,False,False,28.3,43.6,40.3,991.0,1.4,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,10.0,1.0,SOFT,13.0,False,1,14.0,True,,86.697,False,False,28.4,43.7,40.1,990.9,2.6,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,11.0,1.0,SOFT,14.0,False,1,14.0,True,,86.745,False,False,28.5,43.7,39.4,990.9,3.1,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,12.0,1.0,SOFT,15.0,False,1,14.0,True,,86.273,False,False,27.9,43.7,40.8,990.9,1.6,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,13.0,1.0,SOFT,16.0,False,1,14.0,True,,86.382,False,False,27.9,43.8,40.7,990.9,1.2,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,14.0,1.0,SOFT,17.0,False,1,14.0,True,,86.53,False,False,28.2,44.2,40.3,990.9,1.1,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,15.0,1.0,SOFT,18.0,False,1,14.0,True,,86.51,False,False,28.3,43.8,40.4,990.8,2.6,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,16.0,1.0,SOFT,19.0,False,1,14.0,True,,86.407,False,False,27.9,43.5,40.6,990.8,1.5,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,17.0,1.0,SOFT,20.0,False,1,13.0,True,,86.535,False,False,27.8,43.6,41.3,990.7,2.1,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,18.0,1.0,SOFT,21.0,False,1,12.0,True,,85.826,False,False,27.8,44.2,41.2,990.7,2.3,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,19.0,1.0,SOFT,22.0,False,12,12.0,True,,86.167,False,False,27.5,43.8,40.6,990.7,2.3,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,20.0,1.0,SOFT,23.0,False,24,11.0,False,,108.383,False,False,27.5,43.6,41.2,990.6,0.9,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,21.0,1.0,SOFT,24.0,False,4,11.0,False,,118.471,False,False,27.9,43.6,40.7,990.6,2.2,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,22.0,1.0,SOFT,25.0,False,4,15.0,False,,132.273,True,False,27.8,43.9,40.6,990.6,2.0,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,23.0,2.0,MEDIUM,1.0,True,41,18.0,False,,120.478,False,True,27.7,43.9,41.4,990.6,1.0,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,24.0,2.0,MEDIUM,2.0,True,124,16.0,False,,88.148,False,False,28.4,43.7,39.9,990.6,1.4,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,25.0,2.0,MEDIUM,3.0,True,4,16.0,False,,125.099,False,False,28.5,43.9,40.2,990.6,1.3,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,26.0,2.0,MEDIUM,4.0,True,45,16.0,False,,174.57,True,False,28.4,43.6,39.9,990.6,1.5,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,27.0,3.0,HARD,1.0,True,1,16.0,False,,,False,True,28.0,37.4,40.7,990.5,1.9,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,28.0,3.0,HARD,2.0,True,1,17.0,True,,119.895,False,False,28.1,37.3,39.4,990.6,1.2,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,29.0,3.0,HARD,3.0,True,1,16.0,True,,87.314,False,False,28.1,36.9,39.5,990.6,0.7,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,30.0,3.0,HARD,4.0,True,1,15.0,True,,86.687,False,False,28.1,36.1,39.7,990.5,1.3,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,31.0,3.0,HARD,5.0,True,1,14.0,True,,85.012,False,False,28.4,36.2,40.1,990.4,1.8,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,32.0,3.0,HARD,6.0,True,1,14.0,True,,85.181,False,False,28.3,35.7,39.7,990.4,0.9,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,33.0,3.0,HARD,7.0,True,1,14.0,True,,85.699,False,False,28.5,36.2,39.7,990.4,1.5,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,34.0,3.0,HARD,8.0,True,1,14.0,True,,86.008,False,False,28.8,36.0,38.9,990.4,1.2,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,35.0,3.0,HARD,9.0,True,1,14.0,True,,85.607,False,False,28.9,36.0,38.8,990.4,2.5,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,36.0,3.0,HARD,10.0,True,1,14.0,True,,85.781,False,False,28.9,36.0,39.2,990.4,3.1,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,37.0,3.0,HARD,11.0,True,1,14.0,True,,85.142,False,False,28.5,36.2,38.9,990.4,2.0,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,38.0,3.0,HARD,12.0,True,1,14.0,True,,85.054,False,False,28.2,35.7,39.3,990.4,1.3,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,39.0,3.0,HARD,13.0,True,1,14.0,True,,84.888,False,False,28.6,35.7,38.8,990.4,1.8,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,40.0,3.0,HARD,14.0,True,1,15.0,True,,86.464,False,False,28.3,35.8,39.4,990.4,2.0,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,41.0,3.0,HARD,15.0,True,1,15.0,True,,85.441,False,False,28.4,36.0,39.1,990.4,2.1,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,42.0,3.0,HARD,16.0,True,1,15.0,True,,85.949,False,False,28.6,36.0,38.8,990.5,2.6,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,43.0,3.0,HARD,17.0,True,1,15.0,True,,85.523,False,False,28.7,35.9,38.0,990.4,1.3,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,44.0,3.0,HARD,18.0,True,1,15.0,True,,85.722,False,False,28.7,36.5,39.2,990.4,2.6,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,45.0,3.0,HARD,19.0,True,1,15.0,True,,85.433,False,False,28.6,36.3,38.7,990.5,2.0,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,46.0,3.0,HARD,20.0,True,1,15.0,True,,85.188,False,False,28.2,36.9,39.3,990.3,0.8,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,47.0,3.0,HARD,21.0,True,1,15.0,True,,85.049,False,False,28.4,36.9,39.2,990.4,1.8,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,48.0,3.0,HARD,22.0,True,1,15.0,True,,84.926,False,False,28.6,37.7,39.1,990.4,1.7,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,49.0,3.0,HARD,23.0,True,1,15.0,True,,85.002,False,False,28.3,37.6,40.2,990.4,1.9,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,50.0,3.0,HARD,24.0,True,1,15.0,True,,85.03,False,False,28.1,37.5,40.8,990.4,1.2,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,51.0,3.0,HARD,25.0,True,1,15.0,True,,86.631,False,False,27.8,36.4,41.5,990.4,1.5,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,52.0,3.0,HARD,26.0,True,1,15.0,True,,85.921,False,False,27.8,36.2,41.9,990.4,1.4,False,2020,8,Italian Grand Prix
+ALB,Red Bull Racing,53.0,3.0,HARD,27.0,True,1,15.0,True,,85.864,False,False,27.7,36.2,41.9,990.3,1.8,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,1.0,1.0,MEDIUM,1.0,True,1,14.0,False,,94.388,False,False,27.7,44.5,40.2,991.2,0.9,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,2.0,1.0,MEDIUM,2.0,True,1,14.0,True,,88.219,False,False,27.6,43.9,41.6,991.1,0.8,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,3.0,1.0,MEDIUM,3.0,True,1,14.0,True,,87.114,False,False,27.8,44.0,39.7,991.2,0.6,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,4.0,1.0,MEDIUM,4.0,True,1,15.0,True,,87.834,False,False,28.2,44.2,40.1,991.2,1.2,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,5.0,1.0,MEDIUM,5.0,True,1,15.0,True,,86.385,False,False,28.3,45.0,39.7,991.1,1.8,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,6.0,1.0,MEDIUM,6.0,True,1,15.0,True,,86.631,False,False,27.9,44.4,40.6,991.2,1.0,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,7.0,1.0,MEDIUM,7.0,True,1,15.0,True,,86.613,False,False,28.1,44.3,40.5,991.0,2.1,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,8.0,1.0,MEDIUM,8.0,True,12,15.0,True,,86.496,False,False,28.1,43.8,40.8,991.0,2.2,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,9.0,1.0,MEDIUM,9.0,True,1,15.0,True,,86.742,False,False,28.3,43.6,40.3,991.0,1.4,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,10.0,1.0,MEDIUM,10.0,True,1,15.0,True,,86.683,False,False,28.4,43.7,40.1,990.9,2.6,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,11.0,1.0,MEDIUM,11.0,True,1,15.0,True,,86.719,False,False,28.5,43.7,39.4,990.9,3.1,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,12.0,1.0,MEDIUM,12.0,True,1,15.0,True,,86.566,False,False,27.9,43.7,40.8,990.9,1.6,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,13.0,1.0,MEDIUM,13.0,True,1,15.0,True,,86.664,False,False,27.9,43.8,40.7,990.9,1.2,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,14.0,1.0,MEDIUM,14.0,True,1,15.0,True,,86.619,False,False,28.2,44.2,40.3,990.9,1.1,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,15.0,1.0,MEDIUM,15.0,True,1,15.0,True,,86.757,False,False,28.3,43.8,40.4,990.8,2.6,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,16.0,1.0,MEDIUM,16.0,True,1,15.0,True,,86.523,False,False,27.9,43.5,40.6,990.8,1.5,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,17.0,1.0,MEDIUM,17.0,True,1,14.0,True,,87.155,False,False,27.8,43.6,41.3,990.7,2.1,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,18.0,1.0,MEDIUM,18.0,True,1,14.0,True,,86.524,False,False,27.8,44.2,41.2,990.7,2.3,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,19.0,1.0,MEDIUM,19.0,True,12,13.0,True,,86.623,False,False,27.5,43.8,40.6,990.7,2.3,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,20.0,1.0,MEDIUM,20.0,True,24,13.0,False,,112.074,True,False,27.5,43.6,41.2,990.6,0.9,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,21.0,2.0,HARD,1.0,True,4,15.0,False,,134.369,False,True,27.9,43.6,40.7,990.6,2.2,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,22.0,2.0,HARD,2.0,True,4,10.0,False,,106.855,False,False,27.8,43.9,40.6,990.6,2.0,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,23.0,2.0,HARD,3.0,True,41,4.0,False,,116.623,False,False,27.7,43.9,41.4,990.6,1.0,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,24.0,2.0,HARD,4.0,True,12,5.0,True,,87.887,False,False,28.4,43.7,39.9,990.6,1.4,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,25.0,2.0,HARD,5.0,True,24,5.0,False,,117.955,False,False,28.5,43.9,40.2,990.6,1.3,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,26.0,2.0,HARD,6.0,True,45,5.0,False,,163.733,True,False,28.6,44.3,38.7,990.6,1.6,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,27.0,3.0,SOFT,1.0,True,1,5.0,False,,,False,True,28.0,37.4,40.7,990.5,1.9,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,28.0,3.0,SOFT,2.0,True,1,3.0,False,,136.861,False,False,28.1,37.3,39.4,990.6,1.2,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,29.0,3.0,SOFT,3.0,True,1,3.0,True,,85.496,False,False,28.1,36.9,39.5,990.6,0.7,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,30.0,3.0,SOFT,4.0,True,1,9.0,False,,89.629,True,False,28.1,36.1,39.7,990.5,1.3,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,31.0,4.0,SOFT,5.0,False,1,16.0,False,,112.567,False,True,28.4,36.2,40.1,990.4,1.8,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,32.0,4.0,SOFT,6.0,False,1,16.0,True,,85.338,False,False,28.3,35.7,39.7,990.4,0.9,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,33.0,4.0,SOFT,7.0,False,1,16.0,True,,85.252,False,False,28.5,36.2,39.5,990.4,1.4,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,34.0,4.0,SOFT,8.0,False,1,16.0,True,,85.101,False,False,28.8,36.0,38.9,990.4,1.2,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,35.0,4.0,SOFT,9.0,False,1,16.0,True,,85.59,False,False,28.9,36.0,38.8,990.4,2.5,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,36.0,4.0,SOFT,10.0,False,1,16.0,True,,85.729,False,False,28.6,36.1,39.6,990.3,2.5,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,37.0,4.0,SOFT,11.0,False,1,16.0,True,,85.773,False,False,28.5,36.2,38.9,990.4,2.0,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,38.0,4.0,SOFT,12.0,False,1,16.0,True,,85.518,False,False,28.3,35.6,39.8,990.4,2.3,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,39.0,4.0,SOFT,13.0,False,1,16.0,True,,85.322,False,False,28.6,35.7,38.8,990.4,1.8,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,40.0,4.0,SOFT,14.0,False,1,16.0,True,,85.005,False,False,28.2,35.8,39.5,990.4,1.8,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,41.0,4.0,SOFT,15.0,False,1,16.0,True,,85.494,False,False,28.4,36.0,39.1,990.4,2.1,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,42.0,4.0,SOFT,16.0,False,1,16.0,True,,85.086,False,False,28.6,36.0,38.8,990.5,2.6,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,43.0,4.0,SOFT,17.0,False,1,16.0,True,,84.856,False,False,28.7,36.5,38.1,990.4,1.5,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,44.0,4.0,SOFT,18.0,False,1,16.0,True,,85.04,False,False,28.7,36.5,39.2,990.4,2.6,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,45.0,4.0,SOFT,19.0,False,1,16.0,True,,85.191,False,False,28.3,36.9,39.4,990.4,1.6,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,46.0,4.0,SOFT,20.0,False,1,16.0,True,,84.937,False,False,28.2,36.9,39.3,990.3,0.8,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,47.0,4.0,SOFT,21.0,False,1,16.0,True,,85.116,False,False,28.4,36.9,39.2,990.4,1.8,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,48.0,4.0,SOFT,22.0,False,1,16.0,True,,85.203,False,False,28.6,37.7,39.1,990.4,1.7,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,49.0,4.0,SOFT,23.0,False,1,16.0,True,,85.088,False,False,28.3,37.6,40.2,990.4,1.9,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,50.0,4.0,SOFT,24.0,False,1,16.0,True,,85.509,False,False,27.9,37.3,41.6,990.4,1.9,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,51.0,4.0,SOFT,25.0,False,1,16.0,True,,85.489,False,False,27.8,36.4,41.5,990.4,1.5,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,52.0,4.0,SOFT,26.0,False,1,16.0,True,,85.814,False,False,27.8,36.2,41.9,990.3,2.0,False,2020,8,Italian Grand Prix
+GIO,Alfa Romeo Racing,53.0,4.0,SOFT,27.0,False,1,16.0,True,,86.004,False,False,27.7,36.2,41.9,990.3,1.8,False,2020,8,Italian Grand Prix
+VER,Red Bull Racing,1.0,1.0,SOFT,4.0,False,1,7.0,False,,91.365,False,False,27.7,44.5,40.2,991.2,0.9,False,2020,8,Italian Grand Prix
+VER,Red Bull Racing,2.0,1.0,SOFT,5.0,False,1,8.0,True,,86.762,False,False,27.6,43.9,41.6,991.1,0.8,False,2020,8,Italian Grand Prix
+VER,Red Bull Racing,3.0,1.0,SOFT,6.0,False,1,7.0,True,,85.744,False,False,27.8,44.0,39.7,991.2,0.6,False,2020,8,Italian Grand Prix
+VER,Red Bull Racing,4.0,1.0,SOFT,7.0,False,1,7.0,True,,85.862,False,False,28.2,44.2,40.1,991.2,1.2,False,2020,8,Italian Grand Prix
+VER,Red Bull Racing,5.0,1.0,SOFT,8.0,False,1,7.0,True,,85.962,False,False,28.3,45.0,39.7,991.1,1.8,False,2020,8,Italian Grand Prix
+VER,Red Bull Racing,6.0,1.0,SOFT,9.0,False,1,7.0,True,,86.589,False,False,27.9,44.4,40.6,991.2,1.0,False,2020,8,Italian Grand Prix
+VER,Red Bull Racing,7.0,1.0,SOFT,10.0,False,1,7.0,True,,86.095,False,False,28.1,44.3,40.5,991.0,2.1,False,2020,8,Italian Grand Prix
+VER,Red Bull Racing,8.0,1.0,SOFT,11.0,False,12,7.0,True,,86.269,False,False,28.1,43.8,40.8,991.0,2.2,False,2020,8,Italian Grand Prix
+VER,Red Bull Racing,9.0,1.0,SOFT,12.0,False,1,7.0,True,,86.208,False,False,28.3,43.6,40.3,991.0,1.4,False,2020,8,Italian Grand Prix
+VER,Red Bull Racing,10.0,1.0,SOFT,13.0,False,1,7.0,True,,85.539,False,False,28.2,43.7,41.0,991.0,2.7,False,2020,8,Italian Grand Prix
+VER,Red Bull Racing,11.0,1.0,SOFT,14.0,False,1,7.0,True,,85.77,False,False,28.5,43.7,39.4,990.9,3.1,False,2020,8,Italian Grand Prix
+VER,Red Bull Racing,12.0,1.0,SOFT,15.0,False,1,7.0,True,,85.902,False,False,27.9,43.7,40.8,990.9,1.6,False,2020,8,Italian Grand Prix
+VER,Red Bull Racing,13.0,1.0,SOFT,16.0,False,1,7.0,True,,86.537,False,False,27.9,43.8,40.7,990.9,1.2,False,2020,8,Italian Grand Prix
+VER,Red Bull Racing,14.0,1.0,SOFT,17.0,False,1,7.0,True,,85.933,False,False,28.2,44.2,40.3,990.9,1.1,False,2020,8,Italian Grand Prix
+VER,Red Bull Racing,15.0,1.0,SOFT,18.0,False,1,7.0,True,,86.279,False,False,28.3,43.8,40.4,990.8,2.6,False,2020,8,Italian Grand Prix
+VER,Red Bull Racing,16.0,1.0,SOFT,19.0,False,1,7.0,True,,85.983,False,False,27.9,43.5,40.6,990.8,1.5,False,2020,8,Italian Grand Prix
+VER,Red Bull Racing,17.0,1.0,SOFT,20.0,False,1,7.0,True,,85.955,False,False,27.7,43.6,41.7,990.7,2.2,False,2020,8,Italian Grand Prix
+VER,Red Bull Racing,18.0,1.0,SOFT,21.0,False,1,7.0,True,,85.851,False,False,27.8,44.2,41.2,990.7,2.3,False,2020,8,Italian Grand Prix
+VER,Red Bull Racing,19.0,1.0,SOFT,22.0,False,12,7.0,True,,86.285,False,False,28.0,43.9,40.9,990.7,2.4,False,2020,8,Italian Grand Prix
+VER,Red Bull Racing,20.0,1.0,SOFT,23.0,False,24,7.0,False,,102.806,False,False,27.5,43.6,41.2,990.6,0.9,False,2020,8,Italian Grand Prix
+VER,Red Bull Racing,21.0,1.0,SOFT,24.0,False,4,7.0,False,,128.928,False,False,27.6,43.6,41.1,990.6,1.6,False,2020,8,Italian Grand Prix
+VER,Red Bull Racing,22.0,1.0,SOFT,25.0,False,4,8.0,False,,133.034,True,False,27.8,43.9,40.6,990.6,2.0,False,2020,8,Italian Grand Prix
+VER,Red Bull Racing,23.0,2.0,MEDIUM,1.0,True,41,13.0,False,,125.006,False,True,27.7,43.9,41.4,990.6,1.0,False,2020,8,Italian Grand Prix
+VER,Red Bull Racing,24.0,2.0,MEDIUM,2.0,True,12,11.0,True,,87.525,False,False,28.4,43.7,39.9,990.6,1.4,False,2020,8,Italian Grand Prix
+VER,Red Bull Racing,25.0,2.0,MEDIUM,3.0,True,24,11.0,False,,120.818,False,False,28.5,43.9,40.2,990.6,1.3,False,2020,8,Italian Grand Prix
+VER,Red Bull Racing,26.0,2.0,MEDIUM,4.0,True,45,11.0,False,,172.315,True,False,28.6,44.3,38.7,990.6,1.6,False,2020,8,Italian Grand Prix
+VER,Red Bull Racing,27.0,3.0,MEDIUM,5.0,False,1,11.0,False,,,False,True,28.0,37.4,40.7,990.5,1.9,False,2020,8,Italian Grand Prix
+VER,Red Bull Racing,28.0,3.0,MEDIUM,6.0,False,1,14.0,True,,128.026,False,False,28.1,37.3,39.4,990.6,1.2,False,2020,8,Italian Grand Prix
+VER,Red Bull Racing,29.0,3.0,MEDIUM,7.0,False,1,14.0,True,,88.033,False,False,28.1,36.9,39.5,990.6,0.7,False,2020,8,Italian Grand Prix
+VER,Red Bull Racing,30.0,3.0,MEDIUM,8.0,False,1,16.0,False,,90.133,True,False,28.1,36.1,39.7,990.5,1.3,False,2020,8,Italian Grand Prix
+LEC,Ferrari,1.0,1.0,SOFT,1.0,True,1,13.0,False,,94.071,False,False,27.7,44.5,40.2,991.2,0.9,False,2020,8,Italian Grand Prix
+LEC,Ferrari,2.0,1.0,SOFT,2.0,True,1,13.0,True,,88.003,False,False,27.6,43.9,41.6,991.1,0.8,False,2020,8,Italian Grand Prix
+LEC,Ferrari,3.0,1.0,SOFT,3.0,True,1,13.0,True,,86.925,False,False,27.8,44.0,39.7,991.2,0.6,False,2020,8,Italian Grand Prix
+LEC,Ferrari,4.0,1.0,SOFT,4.0,True,1,13.0,True,,86.623,False,False,28.2,44.2,40.1,991.2,1.2,False,2020,8,Italian Grand Prix
+LEC,Ferrari,5.0,1.0,SOFT,5.0,True,1,13.0,True,,86.354,False,False,28.3,45.0,39.7,991.1,1.8,False,2020,8,Italian Grand Prix
+LEC,Ferrari,6.0,1.0,SOFT,6.0,True,1,13.0,True,,86.545,False,False,27.9,44.4,40.6,991.2,1.0,False,2020,8,Italian Grand Prix
+LEC,Ferrari,7.0,1.0,SOFT,7.0,True,1,13.0,True,,86.527,False,False,28.1,44.3,40.5,991.0,2.1,False,2020,8,Italian Grand Prix
+LEC,Ferrari,8.0,1.0,SOFT,8.0,True,12,13.0,True,,86.623,False,False,28.1,43.8,40.8,991.0,2.2,False,2020,8,Italian Grand Prix
+LEC,Ferrari,9.0,1.0,SOFT,9.0,True,1,13.0,True,,86.752,False,False,28.3,43.6,40.3,991.0,1.4,False,2020,8,Italian Grand Prix
+LEC,Ferrari,10.0,1.0,SOFT,10.0,True,1,13.0,True,,86.405,False,False,28.4,43.7,40.1,990.9,2.6,False,2020,8,Italian Grand Prix
+LEC,Ferrari,11.0,1.0,SOFT,11.0,True,1,13.0,True,,86.409,False,False,28.5,43.7,39.4,990.9,3.1,False,2020,8,Italian Grand Prix
+LEC,Ferrari,12.0,1.0,SOFT,12.0,True,1,13.0,True,,86.377,False,False,27.9,43.7,40.8,990.9,1.6,False,2020,8,Italian Grand Prix
+LEC,Ferrari,13.0,1.0,SOFT,13.0,True,1,13.0,True,,86.557,False,False,27.9,43.8,40.7,990.9,1.2,False,2020,8,Italian Grand Prix
+LEC,Ferrari,14.0,1.0,SOFT,14.0,True,1,13.0,True,,86.709,False,False,28.2,44.2,40.3,990.9,1.1,False,2020,8,Italian Grand Prix
+LEC,Ferrari,15.0,1.0,SOFT,15.0,True,1,13.0,True,,86.721,False,False,28.3,43.8,40.4,990.8,2.6,False,2020,8,Italian Grand Prix
+LEC,Ferrari,16.0,1.0,SOFT,16.0,True,1,13.0,True,,86.779,False,False,27.9,43.5,40.6,990.8,1.5,False,2020,8,Italian Grand Prix
+LEC,Ferrari,17.0,1.0,SOFT,17.0,True,1,16.0,False,,93.33,True,False,27.8,43.6,41.3,990.7,2.1,False,2020,8,Italian Grand Prix
+LEC,Ferrari,18.0,2.0,HARD,1.0,True,1,17.0,False,,107.411,False,True,27.8,44.2,41.2,990.7,2.3,False,2020,8,Italian Grand Prix
+LEC,Ferrari,19.0,2.0,HARD,2.0,True,12,17.0,True,,86.026,False,False,27.5,43.8,40.6,990.7,2.3,False,2020,8,Italian Grand Prix
+LEC,Ferrari,20.0,2.0,HARD,3.0,True,24,17.0,False,,115.933,False,False,27.5,43.6,41.2,990.6,0.9,False,2020,8,Italian Grand Prix
+LEC,Ferrari,21.0,2.0,HARD,4.0,True,4,17.0,False,,117.406,False,False,27.9,43.6,40.7,990.6,2.2,False,2020,8,Italian Grand Prix
+LEC,Ferrari,22.0,2.0,HARD,5.0,True,4,14.0,False,,97.614,False,False,27.8,43.9,40.6,990.6,2.0,False,2020,8,Italian Grand Prix
+LEC,Ferrari,23.0,2.0,HARD,6.0,True,41,6.0,False,,115.578,False,False,27.7,43.9,41.4,990.6,1.0,False,2020,8,Italian Grand Prix
+LEC,Ferrari,24.0,2.0,HARD,7.0,True,1245,18.0,False,,,True,True,28.4,43.7,39.9,990.6,1.4,False,2020,8,Italian Grand Prix
+MAG,Haas F1 Team,1.0,1.0,MEDIUM,1.0,True,1,20.0,False,,100.1,True,False,27.7,44.5,40.2,991.2,0.9,False,2020,8,Italian Grand Prix
+MAG,Haas F1 Team,2.0,2.0,HARD,1.0,True,1,20.0,False,,122.657,False,True,27.6,43.9,41.6,991.1,0.8,False,2020,8,Italian Grand Prix
+MAG,Haas F1 Team,3.0,2.0,HARD,2.0,True,1,20.0,True,,86.816,False,False,27.9,44.2,39.9,991.2,1.1,False,2020,8,Italian Grand Prix
+MAG,Haas F1 Team,4.0,2.0,HARD,3.0,True,1,20.0,True,,86.01,False,False,28.3,45.0,39.7,991.1,1.8,False,2020,8,Italian Grand Prix
+MAG,Haas F1 Team,5.0,2.0,HARD,4.0,True,1,20.0,True,,86.163,False,False,28.0,44.7,40.0,991.2,2.2,False,2020,8,Italian Grand Prix
+MAG,Haas F1 Team,6.0,2.0,HARD,5.0,True,1,19.0,True,,87.393,False,False,27.9,44.4,40.6,991.2,1.0,False,2020,8,Italian Grand Prix
+MAG,Haas F1 Team,7.0,2.0,HARD,6.0,True,1,19.0,True,,86.269,False,False,28.2,43.9,39.9,991.1,2.0,False,2020,8,Italian Grand Prix
+MAG,Haas F1 Team,8.0,2.0,HARD,7.0,True,12,19.0,True,,86.107,False,False,28.1,43.8,40.8,991.0,2.2,False,2020,8,Italian Grand Prix
+MAG,Haas F1 Team,9.0,2.0,HARD,8.0,True,1,19.0,True,,85.941,False,False,28.2,43.7,41.0,991.0,2.7,False,2020,8,Italian Grand Prix
+MAG,Haas F1 Team,10.0,2.0,HARD,9.0,True,1,19.0,True,,85.787,False,False,28.4,43.7,40.1,990.9,2.6,False,2020,8,Italian Grand Prix
+MAG,Haas F1 Team,11.0,2.0,HARD,10.0,True,1,19.0,True,,85.982,False,False,27.9,43.7,40.8,990.9,1.6,False,2020,8,Italian Grand Prix
+MAG,Haas F1 Team,12.0,2.0,HARD,11.0,True,1,19.0,True,,86.022,False,False,27.7,43.8,41.2,991.0,1.7,False,2020,8,Italian Grand Prix
+MAG,Haas F1 Team,13.0,2.0,HARD,12.0,True,1,19.0,True,,86.053,False,False,27.9,43.8,40.7,990.9,1.2,False,2020,8,Italian Grand Prix
+MAG,Haas F1 Team,14.0,2.0,HARD,13.0,True,1,19.0,True,,85.931,False,False,28.2,44.1,40.7,990.7,3.1,False,2020,8,Italian Grand Prix
+MAG,Haas F1 Team,15.0,2.0,HARD,14.0,True,1,19.0,True,,86.1,False,False,28.3,43.8,40.4,990.8,2.6,False,2020,8,Italian Grand Prix
+MAG,Haas F1 Team,16.0,2.0,HARD,15.0,True,1,19.0,True,,86.296,False,False,27.7,43.6,41.7,990.7,2.2,False,2020,8,Italian Grand Prix
+MAG,Haas F1 Team,17.0,2.0,HARD,16.0,True,1,18.0,True,,86.225,False,False,27.8,43.6,41.3,990.7,2.1,False,2020,8,Italian Grand Prix
+MAG,Haas F1 Team,18.0,2.0,HARD,17.0,True,124,19.0,False,,,True,False,28.0,43.9,40.9,990.7,2.4,False,2020,8,Italian Grand Prix
+VET,Ferrari,1.0,1.0,HARD,1.0,True,1,18.0,False,,97.087,False,False,27.7,44.5,40.2,991.2,0.9,False,2020,8,Italian Grand Prix
+VET,Ferrari,2.0,1.0,HARD,2.0,True,1,17.0,True,,87.933,False,False,27.6,43.9,41.6,991.1,0.8,False,2020,8,Italian Grand Prix
+VET,Ferrari,3.0,1.0,HARD,3.0,True,1,17.0,True,,87.646,False,False,27.8,44.0,39.7,991.2,0.6,False,2020,8,Italian Grand Prix
+VET,Ferrari,4.0,1.0,HARD,4.0,True,1,17.0,True,,87.107,False,False,28.2,44.2,40.1,991.2,1.2,False,2020,8,Italian Grand Prix
+VET,Ferrari,5.0,1.0,HARD,5.0,True,1,17.0,True,,88.32,False,False,28.3,45.0,39.7,991.1,1.8,False,2020,8,Italian Grand Prix
+VET,Ferrari,6.0,1.0,HARD,6.0,True,1,20.0,False,,140.757,True,False,27.9,44.4,40.6,991.2,1.0,False,2020,8,Italian Grand Prix

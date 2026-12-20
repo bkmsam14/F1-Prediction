@@ -1,0 +1,439 @@
+{
+  "races_loaded": {
+    "2020": 17,
+    "2021": 22,
+    "2022": 22,
+    "2023": 22,
+    "2024": 24,
+    "2025": 24
+  },
+  "races_scheduled": {
+    "2020": 17,
+    "2021": 22,
+    "2022": 22,
+    "2023": 22,
+    "2024": 24,
+    "2025": 24
+  },
+  "raw_laps_train": 116707,
+  "raw_laps_test": 26689,
+  "clean_laps_train": 92474,
+  "clean_laps_test": 21608,
+  "clean_races_train": 102,
+  "clean_races_test": 24,
+  "cleaning_log_train": {
+    "1. Missing lap time": 613,
+    "2. Lap 1 (standing start)": 2082,
+    "3. Pit in-lap or out-lap": 7220,
+    "4. Safety Car / VSC / red flag / unknown": 6097,
+    "5. Rain or wet-weather tyres": 7163,
+    "6. Missing tyre information": 506,
+    "7. Outlier laps (outside 0.93-1.07 x race median)": 552
+  },
+  "cleaning_log_test": {
+    "1. Missing lap time": 35,
+    "2. Lap 1 (standing start)": 465,
+    "3. Pit in-lap or out-lap": 1566,
+    "4. Safety Car / VSC / red flag / unknown": 1560,
+    "5. Rain or wet-weather tyres": 1018,
+    "6. Missing tyre information": 381,
+    "7. Outlier laps (outside 0.93-1.07 x race median)": 56
+  },
+  "missing_raw_pct": {
+    "Deleted": 100.0,
+    "TyreLife": 0.53,
+    "LapTimeSec": 0.53,
+    "Compound": 0.32,
+    "Position": 0.15,
+    "TrackStatus": 0.02
+  },
+  "tukey_fences": [
+    0.9601350381549956,
+    1.0402010739002814
+  ],
+  "lap_delta_summary": {
+    "mean": 0.052,
+    "median": 0.0,
+    "std": 1.344,
+    "IQR": 1.729,
+    "range": 13.66,
+    "skewness": 0.366,
+    "excess kurtosis": 0.824,
+    "min": -5.888,
+    "Q1": -0.847,
+    "Q3": 0.882,
+    "max": 7.772
+  },
+  "compound_share": {
+    "HARD": 0.4792,
+    "MEDIUM": 0.3805,
+    "SOFT": 0.1403
+  },
+  "ferrari_share": 0.10034171767199429,
+  "degradation": [
+    {
+      "Compound": "SOFT",
+      "count": 745,
+      "mean": 0.0086,
+      "median": 0.0008,
+      "std": 0.1027,
+      "net change over 20 laps (s)": 0.1725
+    },
+    {
+      "Compound": "MEDIUM",
+      "count": 1752,
+      "mean": -0.0079,
+      "median": -0.0051,
+      "std": 0.0951,
+      "net change over 20 laps (s)": -0.1587
+    },
+    {
+      "Compound": "HARD",
+      "count": 1726,
+      "mean": -0.0075,
+      "median": -0.0053,
+      "std": 0.0641,
+      "net change over 20 laps (s)": -0.1502
+    }
+  ],
+  "n_stints": 4223,
+  "curve_at_stintlap": {
+    "SOFT": {
+      "2": 0.262,
+      "3": -0.048,
+      "4": -0.189,
+      "5": -0.221,
+      "6": -0.186,
+      "7": -0.198,
+      "8": -0.158,
+      "9": -0.107,
+      "10": -0.091,
+      "11": -0.062,
+      "12": -0.102,
+      "13": -0.129,
+      "14": -0.163,
+      "15": -0.158,
+      "16": -0.215,
+      "17": -0.331,
+      "18": -0.287,
+      "19": -0.374,
+      "20": -0.442,
+      "21": -0.519,
+      "22": -0.584,
+      "23": -0.599,
+      "24": -0.687,
+      "25": -0.797
+    },
+    "MEDIUM": {
+      "2": 0.221,
+      "3": -0.037,
+      "4": -0.165,
+      "5": -0.239,
+      "6": -0.259,
+      "7": -0.276,
+      "8": -0.269,
+      "9": -0.253,
+      "10": -0.235,
+      "11": -0.266,
+      "12": -0.284,
+      "13": -0.289,
+      "14": -0.296,
+      "15": -0.328,
+      "16": -0.353,
+      "17": -0.366,
+      "18": -0.432,
+      "19": -0.519,
+      "20": -0.593,
+      "21": -0.671,
+      "22": -0.733,
+      "23": -0.815,
+      "24": -0.895,
+      "25": -0.994,
+      "26": -1.069,
+      "27": -1.092,
+      "28": -1.162,
+      "29": -1.251,
+      "30": -1.322
+    },
+    "HARD": {
+      "2": 0.078,
+      "3": 0.027,
+      "4": -0.097,
+      "5": -0.171,
+      "6": -0.17,
+      "7": -0.201,
+      "8": -0.173,
+      "9": -0.178,
+      "10": -0.173,
+      "11": -0.202,
+      "12": -0.217,
+      "13": -0.224,
+      "14": -0.241,
+      "15": -0.26,
+      "16": -0.302,
+      "17": -0.31,
+      "18": -0.363,
+      "19": -0.398,
+      "20": -0.444,
+      "21": -0.458,
+      "22": -0.489,
+      "23": -0.471,
+      "24": -0.482,
+      "25": -0.515,
+      "26": -0.613,
+      "27": -0.581,
+      "28": -0.705,
+      "29": -0.821,
+      "30": -0.883
+    }
+  },
+  "compound_pace_all": {
+    "HARD": -0.157,
+    "MEDIUM": 0.281,
+    "SOFT": 0.142
+  },
+  "correlations": {
+    "TyreLife-lap_delta": -0.13675051276771585,
+    "RaceProgress-lap_delta": -0.5474864676622435
+  },
+  "anova": {
+    "n": {
+      "SOFT": 745,
+      "MEDIUM": 1752,
+      "HARD": 1726
+    },
+    "means": {
+      "SOFT": 0.008626444444532222,
+      "MEDIUM": -0.007936324748193203,
+      "HARD": -0.007509392204448497
+    },
+    "F": 11.257928677206623,
+    "p": 1.3296606865562556e-05,
+    "eta2": 0.005307194624949237,
+    "levene_p": 1.7738531659156777e-34,
+    "kruskal_H": 20.494733655941673,
+    "kruskal_p": 3.545072591762474e-05,
+    "tukey_diff": {
+      "SOFT-MEDIUM": 0.016562769192725424,
+      "SOFT-HARD": 0.01613583664898072,
+      "MEDIUM-HARD": -0.00042693254374470604
+    },
+    "tukey_p": {
+      "SOFT-MEDIUM": 2.8186843350264112e-05,
+      "SOFT-HARD": 4.952869249819081e-05,
+      "MEDIUM-HARD": 0.9880909922617936
+    }
+  },
+  "ttest": {
+    "n_ferrari": 9279,
+    "n_rest": 83195,
+    "mean_ferrari": -0.4833052591874129,
+    "mean_rest": 0.11141832441853422,
+    "t": -45.08053000393245,
+    "df": 12097.692962625011,
+    "p": 0.0,
+    "ci": [
+      -0.6205829387874899,
+      -0.5688642284244043
+    ],
+    "d": -0.44658994635331795
+  },
+  "ferrari_by_year": [
+    {
+      "Year": 2020,
+      "Ferrari": 0.223,
+      "Rest of field": 0.039,
+      "difference (Ferrari - rest)": 0.184
+    },
+    {
+      "Year": 2021,
+      "Ferrari": -0.28,
+      "Rest of field": 0.189,
+      "difference (Ferrari - rest)": -0.469
+    },
+    {
+      "Year": 2022,
+      "Ferrari": -1.068,
+      "Rest of field": 0.108,
+      "difference (Ferrari - rest)": -1.176
+    },
+    {
+      "Year": 2023,
+      "Ferrari": -0.357,
+      "Rest of field": 0.1,
+      "difference (Ferrari - rest)": -0.457
+    },
+    {
+      "Year": 2024,
+      "Ferrari": -0.74,
+      "Rest of field": 0.105,
+      "difference (Ferrari - rest)": -0.845
+    }
+  ],
+  "pca_components_90": 7,
+  "pca_evr": [
+    0.24,
+    0.1968,
+    0.1514,
+    0.1162,
+    0.104,
+    0.0895,
+    0.0543,
+    0.0301,
+    0.0178
+  ],
+  "final_features": [
+    "TyreLife",
+    "WarmUpLap",
+    "Stint",
+    "FreshTyre",
+    "RaceProgress",
+    "TotalLaps",
+    "PostRegs2022",
+    "TrackTemp",
+    "AirTemp",
+    "Humidity",
+    "Pressure",
+    "WindSpeed",
+    "Compound_MEDIUM",
+    "Compound_SOFT",
+    "Team_Aston Martin",
+    "Team_Ferrari",
+    "Team_Haas",
+    "Team_McLaren",
+    "Team_Mercedes",
+    "Team_RB",
+    "Team_Red Bull Racing",
+    "Team_Sauber",
+    "Team_Williams",
+    "TyreLife_x_MEDIUM",
+    "TyreLife_x_SOFT"
+  ],
+  "relevance": [
+    {
+      "feature": "RaceProgress",
+      "F-test score": 13225.5252,
+      "mutual information": 0.2291
+    },
+    {
+      "feature": "Stint",
+      "F-test score": 4566.0241,
+      "mutual information": 0.1128
+    },
+    {
+      "feature": "AirTemp",
+      "F-test score": 7.1152,
+      "mutual information": 0.06
+    },
+    {
+      "feature": "TrackTemp",
+      "F-test score": 32.9845,
+      "mutual information": 0.0559
+    },
+    {
+      "feature": "Pressure",
+      "F-test score": 0.9778,
+      "mutual information": 0.0497
+    },
+    {
+      "feature": "Humidity",
+      "F-test score": 0.0033,
+      "mutual information": 0.046
+    },
+    {
+      "feature": "TyreLife",
+      "F-test score": 615.5877,
+      "mutual information": 0.0295
+    },
+    {
+      "feature": "Team_Red Bull Racing",
+      "F-test score": 1554.0373,
+      "mutual information": 0.0262
+    },
+    {
+      "feature": "TyreLife_x_MEDIUM",
+      "F-test score": 38.8762,
+      "mutual information": 0.0221
+    },
+    {
+      "feature": "Team_Mercedes",
+      "F-test score": 1251.683,
+      "mutual information": 0.0206
+    },
+    {
+      "feature": "Team_Williams",
+      "F-test score": 916.5309,
+      "mutual information": 0.0194
+    },
+    {
+      "feature": "TotalLaps",
+      "F-test score": 0.2931,
+      "mutual information": 0.0171
+    },
+    {
+      "feature": "Team_Haas",
+      "F-test score": 995.5189,
+      "mutual information": 0.0157
+    },
+    {
+      "feature": "Team_Sauber",
+      "F-test score": 558.0892,
+      "mutual information": 0.0148
+    },
+    {
+      "feature": "TyreLife_x_SOFT",
+      "F-test score": 5.1984,
+      "mutual information": 0.011
+    },
+    {
+      "feature": "Compound_MEDIUM",
+      "F-test score": 528.2175,
+      "mutual information": 0.01
+    },
+    {
+      "feature": "Team_Ferrari",
+      "F-test score": 612.9938,
+      "mutual information": 0.0093
+    },
+    {
+      "feature": "WindSpeed",
+      "F-test score": 14.5555,
+      "mutual information": 0.0083
+    },
+    {
+      "feature": "Team_RB",
+      "F-test score": 184.7202,
+      "mutual information": 0.0083
+    },
+    {
+      "feature": "Team_McLaren",
+      "F-test score": 82.1903,
+      "mutual information": 0.0065
+    },
+    {
+      "feature": "Compound_SOFT",
+      "F-test score": 23.5516,
+      "mutual information": 0.0065
+    },
+    {
+      "feature": "Team_Aston Martin",
+      "F-test score": 25.0746,
+      "mutual information": 0.0041
+    },
+    {
+      "feature": "WarmUpLap",
+      "F-test score": 76.5026,
+      "mutual information": 0.0039
+    },
+    {
+      "feature": "FreshTyre",
+      "F-test score": 0.026,
+      "mutual information": 0.003
+    },
+    {
+      "feature": "PostRegs2022",
+      "F-test score": 24.0364,
+      "mutual information": 0.0
+    }
+  ]
+}

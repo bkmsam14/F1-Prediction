@@ -1,0 +1,971 @@
+Driver,Team,LapNumber,Stint,Compound,TyreLife,FreshTyre,TrackStatus,Position,IsAccurate,Deleted,LapTimeSec,PitInLap,PitOutLap,AirTemp,TrackTemp,Humidity,Pressure,WindSpeed,Rainfall,Year,Round,EventName
+HAM,Mercedes,1.0,1.0,MEDIUM,2.0,False,124,2.0,False,,125.599,False,False,29.0,51.8,38.5,1007.4,0.6,False,2021,10,British Grand Prix
+HAM,Mercedes,2.0,1.0,MEDIUM,3.0,False,45,2.0,False,,158.142,True,False,29.0,51.6,38.5,1007.4,0.8,False,2021,10,British Grand Prix
+HAM,Mercedes,3.0,2.0,MEDIUM,1.0,False,1,2.0,False,,,False,True,29.8,51.4,34.6,1007.1,0.2,False,2021,10,British Grand Prix
+HAM,Mercedes,4.0,2.0,MEDIUM,2.0,False,12,2.0,True,,157.266,False,False,29.6,50.6,36.7,1007.1,0.3,False,2021,10,British Grand Prix
+HAM,Mercedes,5.0,2.0,MEDIUM,3.0,False,1,2.0,True,,93.049,False,False,29.3,50.6,37.1,1007.3,0.3,False,2021,10,British Grand Prix
+HAM,Mercedes,6.0,2.0,MEDIUM,4.0,False,1,2.0,True,,93.113,False,False,29.3,50.8,37.6,1007.2,0.0,False,2021,10,British Grand Prix
+HAM,Mercedes,7.0,2.0,MEDIUM,5.0,False,1,2.0,True,,92.738,False,False,29.6,50.9,36.8,1007.1,0.1,False,2021,10,British Grand Prix
+HAM,Mercedes,8.0,2.0,MEDIUM,6.0,False,1,2.0,True,,92.928,False,False,29.7,50.9,36.3,1007.1,0.3,False,2021,10,British Grand Prix
+HAM,Mercedes,9.0,2.0,MEDIUM,7.0,False,1,2.0,True,,93.013,False,False,29.8,50.8,37.0,1007.1,0.4,False,2021,10,British Grand Prix
+HAM,Mercedes,10.0,2.0,MEDIUM,8.0,False,1,2.0,True,,93.458,False,False,29.8,50.9,37.1,1007.1,0.2,False,2021,10,British Grand Prix
+HAM,Mercedes,11.0,2.0,MEDIUM,9.0,False,1,2.0,True,,92.95,False,False,29.8,51.3,35.4,1007.1,0.5,False,2021,10,British Grand Prix
+HAM,Mercedes,12.0,2.0,MEDIUM,10.0,False,1,2.0,True,,92.943,False,False,29.9,50.5,36.8,1007.1,0.6,False,2021,10,British Grand Prix
+HAM,Mercedes,13.0,2.0,MEDIUM,11.0,False,1,2.0,True,,93.158,False,False,29.8,50.4,36.8,1007.2,0.3,False,2021,10,British Grand Prix
+HAM,Mercedes,14.0,2.0,MEDIUM,12.0,False,1,2.0,True,,92.749,False,False,29.9,50.9,36.8,1007.2,0.4,False,2021,10,British Grand Prix
+HAM,Mercedes,15.0,2.0,MEDIUM,13.0,False,1,2.0,True,,92.713,False,False,29.9,50.9,36.0,1007.1,0.2,False,2021,10,British Grand Prix
+HAM,Mercedes,16.0,2.0,MEDIUM,14.0,False,1,2.0,True,,92.473,False,False,29.6,50.8,36.1,1007.0,0.1,False,2021,10,British Grand Prix
+HAM,Mercedes,17.0,2.0,MEDIUM,15.0,False,1,2.0,True,,92.291,False,False,29.8,50.8,36.4,1007.1,0.2,False,2021,10,British Grand Prix
+HAM,Mercedes,18.0,2.0,MEDIUM,16.0,False,1,2.0,True,,92.548,False,False,29.8,49.9,36.3,1007.1,0.3,False,2021,10,British Grand Prix
+HAM,Mercedes,19.0,2.0,MEDIUM,17.0,False,1,2.0,True,,92.597,False,False,29.8,50.6,35.9,1007.0,0.6,False,2021,10,British Grand Prix
+HAM,Mercedes,20.0,2.0,MEDIUM,18.0,False,1,2.0,True,,92.076,False,False,29.7,50.8,36.2,1007.0,0.8,False,2021,10,British Grand Prix
+HAM,Mercedes,21.0,2.0,MEDIUM,19.0,False,1,2.0,True,,92.297,False,False,29.7,50.5,36.2,1007.1,0.7,False,2021,10,British Grand Prix
+HAM,Mercedes,22.0,2.0,MEDIUM,20.0,False,1,2.0,True,,92.189,False,False,29.6,50.3,37.0,1007.1,0.2,False,2021,10,British Grand Prix
+HAM,Mercedes,23.0,2.0,MEDIUM,21.0,False,1,2.0,True,,92.311,False,False,29.6,50.4,36.9,1007.0,0.3,False,2021,10,British Grand Prix
+HAM,Mercedes,24.0,2.0,MEDIUM,22.0,False,1,2.0,True,,92.686,False,False,30.1,50.5,36.9,1007.0,0.2,False,2021,10,British Grand Prix
+HAM,Mercedes,25.0,2.0,MEDIUM,23.0,False,1,2.0,True,,92.115,False,False,29.9,49.8,36.5,1006.9,0.2,False,2021,10,British Grand Prix
+HAM,Mercedes,26.0,2.0,MEDIUM,24.0,False,1,2.0,True,,91.854,False,False,29.8,49.4,37.2,1007.0,0.1,False,2021,10,British Grand Prix
+HAM,Mercedes,27.0,2.0,MEDIUM,25.0,False,1,2.0,False,,92.852,True,False,29.8,49.6,37.1,1006.9,0.6,False,2021,10,British Grand Prix
+HAM,Mercedes,28.0,3.0,HARD,1.0,True,1,5.0,False,,123.392,False,True,29.8,49.8,37.4,1006.9,0.2,False,2021,10,British Grand Prix
+HAM,Mercedes,29.0,3.0,HARD,2.0,True,1,4.0,True,,90.762,False,False,29.8,49.7,37.0,1007.0,0.8,False,2021,10,British Grand Prix
+HAM,Mercedes,30.0,3.0,HARD,3.0,True,1,4.0,True,,91.113,False,False,29.8,49.6,37.3,1006.8,0.2,False,2021,10,British Grand Prix
+HAM,Mercedes,31.0,3.0,HARD,4.0,True,1,3.0,True,,91.257,False,False,29.8,49.9,38.1,1006.9,0.3,False,2021,10,British Grand Prix
+HAM,Mercedes,32.0,3.0,HARD,5.0,True,1,3.0,True,,92.488,False,False,29.7,50.1,38.4,1006.9,0.2,False,2021,10,British Grand Prix
+HAM,Mercedes,33.0,3.0,HARD,6.0,True,1,3.0,True,,92.038,False,False,29.7,49.9,37.9,1006.8,0.2,False,2021,10,British Grand Prix
+HAM,Mercedes,34.0,3.0,HARD,7.0,True,1,3.0,True,,91.219,False,False,29.7,49.8,37.4,1006.8,0.1,False,2021,10,British Grand Prix
+HAM,Mercedes,35.0,3.0,HARD,8.0,True,1,3.0,True,,90.817,False,False,29.8,49.6,37.3,1006.8,0.1,False,2021,10,British Grand Prix
+HAM,Mercedes,36.0,3.0,HARD,9.0,True,1,3.0,True,,91.025,False,False,30.1,49.4,37.5,1006.8,0.2,False,2021,10,British Grand Prix
+HAM,Mercedes,37.0,3.0,HARD,10.0,True,1,3.0,True,,90.807,False,False,30.1,49.4,37.5,1006.8,0.2,False,2021,10,British Grand Prix
+HAM,Mercedes,38.0,3.0,HARD,11.0,True,1,3.0,True,,90.594,False,False,30.0,49.2,37.5,1006.8,0.3,False,2021,10,British Grand Prix
+HAM,Mercedes,39.0,3.0,HARD,12.0,True,1,3.0,True,,90.859,False,False,29.7,49.2,38.1,1006.8,0.1,False,2021,10,British Grand Prix
+HAM,Mercedes,40.0,3.0,HARD,13.0,True,1,2.0,True,,90.443,False,False,29.8,49.2,38.3,1006.7,0.3,False,2021,10,British Grand Prix
+HAM,Mercedes,41.0,3.0,HARD,14.0,True,1,2.0,True,,90.468,False,False,29.7,49.7,37.7,1006.7,0.2,False,2021,10,British Grand Prix
+HAM,Mercedes,42.0,3.0,HARD,15.0,True,1,2.0,True,,90.16,False,False,29.9,49.6,37.4,1006.8,0.2,False,2021,10,British Grand Prix
+HAM,Mercedes,43.0,3.0,HARD,16.0,True,1,2.0,True,,90.258,False,False,29.8,49.6,37.7,1006.7,0.2,False,2021,10,British Grand Prix
+HAM,Mercedes,44.0,3.0,HARD,17.0,True,1,2.0,True,,89.801,False,False,30.0,49.3,37.2,1006.7,0.1,False,2021,10,British Grand Prix
+HAM,Mercedes,45.0,3.0,HARD,18.0,True,1,2.0,True,,89.699,False,False,30.0,49.3,36.7,1006.6,0.1,False,2021,10,British Grand Prix
+HAM,Mercedes,46.0,3.0,HARD,19.0,True,1,2.0,True,,89.701,False,False,29.8,49.2,37.4,1006.6,0.4,False,2021,10,British Grand Prix
+HAM,Mercedes,47.0,3.0,HARD,20.0,True,12,2.0,True,,90.52,False,False,29.7,49.2,36.3,1006.6,0.7,False,2021,10,British Grand Prix
+HAM,Mercedes,48.0,3.0,HARD,21.0,True,1,2.0,True,,90.503,False,False,29.8,49.2,36.1,1006.6,0.6,False,2021,10,British Grand Prix
+HAM,Mercedes,49.0,3.0,HARD,22.0,True,1,2.0,True,,90.525,False,False,29.8,49.0,35.9,1006.7,0.8,False,2021,10,British Grand Prix
+HAM,Mercedes,50.0,3.0,HARD,23.0,True,1,1.0,True,,90.9,False,False,29.7,48.6,36.3,1006.7,0.5,False,2021,10,British Grand Prix
+HAM,Mercedes,51.0,3.0,HARD,24.0,True,1,1.0,True,,91.037,False,False,29.5,48.6,36.3,1006.7,0.6,False,2021,10,British Grand Prix
+HAM,Mercedes,52.0,3.0,HARD,25.0,True,1,1.0,True,,91.635,False,False,29.9,48.6,36.4,1006.6,0.5,False,2021,10,British Grand Prix
+LEC,Ferrari,1.0,1.0,MEDIUM,1.0,True,124,1.0,False,,122.7,False,False,29.0,51.8,38.5,1007.4,0.6,False,2021,10,British Grand Prix
+LEC,Ferrari,2.0,1.0,MEDIUM,2.0,True,45,1.0,False,,159.045,True,False,29.0,51.6,38.5,1007.4,0.8,False,2021,10,British Grand Prix
+LEC,Ferrari,3.0,2.0,MEDIUM,1.0,True,1,1.0,False,,,False,True,29.8,51.4,34.6,1007.1,0.2,False,2021,10,British Grand Prix
+LEC,Ferrari,4.0,2.0,MEDIUM,2.0,True,12,1.0,True,,160.134,False,False,29.6,50.6,36.7,1007.1,0.3,False,2021,10,British Grand Prix
+LEC,Ferrari,5.0,2.0,MEDIUM,3.0,True,1,1.0,True,,92.805,False,False,29.3,50.6,37.1,1007.3,0.3,False,2021,10,British Grand Prix
+LEC,Ferrari,6.0,2.0,MEDIUM,4.0,True,1,1.0,True,,92.91,False,False,29.3,50.8,37.6,1007.2,0.0,False,2021,10,British Grand Prix
+LEC,Ferrari,7.0,2.0,MEDIUM,5.0,True,1,1.0,True,,93.003,False,False,29.6,50.9,36.8,1007.1,0.1,False,2021,10,British Grand Prix
+LEC,Ferrari,8.0,2.0,MEDIUM,6.0,True,1,1.0,True,,93.105,False,False,29.7,50.9,36.3,1007.1,0.3,False,2021,10,British Grand Prix
+LEC,Ferrari,9.0,2.0,MEDIUM,7.0,True,1,1.0,True,,92.97,False,False,29.8,50.8,37.0,1007.1,0.4,False,2021,10,British Grand Prix
+LEC,Ferrari,10.0,2.0,MEDIUM,8.0,True,1,1.0,True,,93.232,False,False,29.8,50.9,37.1,1007.1,0.2,False,2021,10,British Grand Prix
+LEC,Ferrari,11.0,2.0,MEDIUM,9.0,True,1,1.0,True,,92.841,False,False,29.8,51.3,35.4,1007.1,0.5,False,2021,10,British Grand Prix
+LEC,Ferrari,12.0,2.0,MEDIUM,10.0,True,1,1.0,True,,92.939,False,False,29.9,50.5,36.8,1007.1,0.6,False,2021,10,British Grand Prix
+LEC,Ferrari,13.0,2.0,MEDIUM,11.0,True,1,1.0,True,,92.969,False,False,29.8,50.4,36.8,1007.2,0.3,False,2021,10,British Grand Prix
+LEC,Ferrari,14.0,2.0,MEDIUM,12.0,True,1,1.0,True,,92.744,False,False,29.9,50.9,36.8,1007.2,0.4,False,2021,10,British Grand Prix
+LEC,Ferrari,15.0,2.0,MEDIUM,13.0,True,1,1.0,True,,93.282,False,False,29.9,50.9,36.0,1007.1,0.2,False,2021,10,British Grand Prix
+LEC,Ferrari,16.0,2.0,MEDIUM,14.0,True,1,1.0,True,,92.623,False,False,29.6,50.8,36.1,1007.0,0.1,False,2021,10,British Grand Prix
+LEC,Ferrari,17.0,2.0,MEDIUM,15.0,True,1,1.0,True,,92.475,False,False,29.8,50.8,36.4,1007.1,0.2,False,2021,10,British Grand Prix
+LEC,Ferrari,18.0,2.0,MEDIUM,16.0,True,1,1.0,True,,92.296,False,False,29.8,49.9,36.3,1007.1,0.3,False,2021,10,British Grand Prix
+LEC,Ferrari,19.0,2.0,MEDIUM,17.0,True,1,1.0,True,,91.985,False,False,29.8,50.6,35.9,1007.0,0.6,False,2021,10,British Grand Prix
+LEC,Ferrari,20.0,2.0,MEDIUM,18.0,True,1,1.0,True,,92.128,False,False,29.7,50.8,36.2,1007.0,0.8,False,2021,10,British Grand Prix
+LEC,Ferrari,21.0,2.0,MEDIUM,19.0,True,1,1.0,True,,91.974,False,False,29.7,50.5,36.2,1007.1,0.7,False,2021,10,British Grand Prix
+LEC,Ferrari,22.0,2.0,MEDIUM,20.0,True,1,1.0,True,,92.223,False,False,29.6,50.3,37.0,1007.1,0.2,False,2021,10,British Grand Prix
+LEC,Ferrari,23.0,2.0,MEDIUM,21.0,True,1,1.0,True,,92.259,False,False,29.6,50.4,36.9,1007.0,0.3,False,2021,10,British Grand Prix
+LEC,Ferrari,24.0,2.0,MEDIUM,22.0,True,1,1.0,True,,92.296,False,False,30.1,50.5,36.9,1007.0,0.2,False,2021,10,British Grand Prix
+LEC,Ferrari,25.0,2.0,MEDIUM,23.0,True,1,1.0,True,,92.048,False,False,29.9,50.4,36.0,1007.0,0.2,False,2021,10,British Grand Prix
+LEC,Ferrari,26.0,2.0,MEDIUM,24.0,True,1,1.0,True,,91.993,False,False,29.8,49.4,37.2,1007.0,0.1,False,2021,10,British Grand Prix
+LEC,Ferrari,27.0,2.0,MEDIUM,25.0,True,1,1.0,True,,92.082,False,False,29.8,49.6,37.1,1006.9,0.6,False,2021,10,British Grand Prix
+LEC,Ferrari,28.0,2.0,MEDIUM,26.0,True,1,1.0,True,,91.958,False,False,29.8,49.8,37.4,1006.9,0.2,False,2021,10,British Grand Prix
+LEC,Ferrari,29.0,2.0,MEDIUM,27.0,True,1,1.0,False,,91.847,True,False,29.8,49.7,37.0,1007.0,0.8,False,2021,10,British Grand Prix
+LEC,Ferrari,30.0,3.0,HARD,1.0,True,1,1.0,False,,111.72,False,True,29.8,49.9,37.1,1007.0,0.5,False,2021,10,British Grand Prix
+LEC,Ferrari,31.0,3.0,HARD,2.0,True,1,1.0,True,,91.552,False,False,29.8,49.9,38.1,1006.9,0.3,False,2021,10,British Grand Prix
+LEC,Ferrari,32.0,3.0,HARD,3.0,True,1,1.0,True,,91.541,False,False,29.7,50.1,38.4,1006.9,0.2,False,2021,10,British Grand Prix
+LEC,Ferrari,33.0,3.0,HARD,4.0,True,1,1.0,True,,91.716,False,False,29.7,49.9,37.9,1006.8,0.2,False,2021,10,British Grand Prix
+LEC,Ferrari,34.0,3.0,HARD,5.0,True,1,1.0,True,,91.978,False,False,29.7,49.8,37.4,1006.8,0.1,False,2021,10,British Grand Prix
+LEC,Ferrari,35.0,3.0,HARD,6.0,True,1,1.0,True,,91.448,False,False,29.8,49.6,37.3,1006.8,0.1,False,2021,10,British Grand Prix
+LEC,Ferrari,36.0,3.0,HARD,7.0,True,1,1.0,True,,91.384,False,False,30.1,49.4,37.5,1006.8,0.2,False,2021,10,British Grand Prix
+LEC,Ferrari,37.0,3.0,HARD,8.0,True,1,1.0,True,,91.5,False,False,30.1,49.4,37.5,1006.8,0.2,False,2021,10,British Grand Prix
+LEC,Ferrari,38.0,3.0,HARD,9.0,True,1,1.0,True,,91.542,False,False,30.0,49.2,37.5,1006.8,0.3,False,2021,10,British Grand Prix
+LEC,Ferrari,39.0,3.0,HARD,10.0,True,1,1.0,True,,91.599,False,False,29.7,49.2,38.1,1006.8,0.1,False,2021,10,British Grand Prix
+LEC,Ferrari,40.0,3.0,HARD,11.0,True,1,1.0,True,,91.425,False,False,29.8,49.2,38.3,1006.7,0.3,False,2021,10,British Grand Prix
+LEC,Ferrari,41.0,3.0,HARD,12.0,True,1,1.0,True,,91.539,False,False,29.7,49.7,37.7,1006.7,0.2,False,2021,10,British Grand Prix
+LEC,Ferrari,42.0,3.0,HARD,13.0,True,1,1.0,True,,91.271,False,False,29.9,49.6,37.4,1006.8,0.2,False,2021,10,British Grand Prix
+LEC,Ferrari,43.0,3.0,HARD,14.0,True,1,1.0,True,,90.917,False,False,29.8,49.6,37.7,1006.7,0.2,False,2021,10,British Grand Prix
+LEC,Ferrari,44.0,3.0,HARD,15.0,True,1,1.0,True,,90.846,False,False,30.0,49.3,37.2,1006.7,0.1,False,2021,10,British Grand Prix
+LEC,Ferrari,45.0,3.0,HARD,16.0,True,1,1.0,True,,90.569,False,False,30.0,49.3,36.7,1006.6,0.1,False,2021,10,British Grand Prix
+LEC,Ferrari,46.0,3.0,HARD,17.0,True,1,1.0,True,,90.724,False,False,29.8,49.2,37.4,1006.6,0.4,False,2021,10,British Grand Prix
+LEC,Ferrari,47.0,3.0,HARD,18.0,True,12,1.0,True,,91.228,False,False,29.7,49.2,36.3,1006.6,0.7,False,2021,10,British Grand Prix
+LEC,Ferrari,48.0,3.0,HARD,19.0,True,1,1.0,True,,91.291,False,False,29.8,49.2,36.1,1006.6,0.6,False,2021,10,British Grand Prix
+LEC,Ferrari,49.0,3.0,HARD,20.0,True,1,1.0,True,,91.149,False,False,29.8,49.0,35.9,1006.7,0.8,False,2021,10,British Grand Prix
+LEC,Ferrari,50.0,3.0,HARD,21.0,True,1,2.0,True,,92.956,False,False,29.7,48.6,36.3,1006.7,0.5,False,2021,10,British Grand Prix
+LEC,Ferrari,51.0,3.0,HARD,22.0,True,1,2.0,True,,92.454,False,False,29.5,48.6,36.3,1006.7,0.6,False,2021,10,British Grand Prix
+LEC,Ferrari,52.0,3.0,HARD,23.0,True,1,2.0,True,,92.857,False,False,29.9,48.6,36.4,1006.6,0.5,False,2021,10,British Grand Prix
+BOT,Mercedes,1.0,1.0,MEDIUM,2.0,False,124,3.0,False,,126.173,False,False,29.0,51.8,38.5,1007.4,0.6,False,2021,10,British Grand Prix
+BOT,Mercedes,2.0,1.0,MEDIUM,3.0,False,45,3.0,False,,159.641,True,False,29.0,51.6,38.5,1007.4,0.8,False,2021,10,British Grand Prix
+BOT,Mercedes,3.0,2.0,MEDIUM,1.0,True,1,3.0,False,,,False,True,29.8,51.4,34.6,1007.1,0.2,False,2021,10,British Grand Prix
+BOT,Mercedes,4.0,2.0,MEDIUM,2.0,True,12,4.0,True,,156.914,False,False,29.6,50.6,36.7,1007.1,0.3,False,2021,10,British Grand Prix
+BOT,Mercedes,5.0,2.0,MEDIUM,3.0,True,1,4.0,True,,93.727,False,False,29.3,50.6,37.1,1007.3,0.3,False,2021,10,British Grand Prix
+BOT,Mercedes,6.0,2.0,MEDIUM,4.0,True,1,4.0,True,,93.577,False,False,29.3,50.8,37.6,1007.2,0.0,False,2021,10,British Grand Prix
+BOT,Mercedes,7.0,2.0,MEDIUM,5.0,True,1,4.0,True,,93.543,False,False,29.6,50.9,36.8,1007.1,0.1,False,2021,10,British Grand Prix
+BOT,Mercedes,8.0,2.0,MEDIUM,6.0,True,1,4.0,True,,93.571,False,False,29.7,50.9,36.3,1007.1,0.3,False,2021,10,British Grand Prix
+BOT,Mercedes,9.0,2.0,MEDIUM,7.0,True,1,4.0,True,,93.096,False,False,29.8,50.8,37.0,1007.1,0.4,False,2021,10,British Grand Prix
+BOT,Mercedes,10.0,2.0,MEDIUM,8.0,True,1,4.0,True,,93.312,False,False,29.8,50.9,37.1,1007.1,0.2,False,2021,10,British Grand Prix
+BOT,Mercedes,11.0,2.0,MEDIUM,9.0,True,1,4.0,True,,93.397,False,False,29.8,51.3,35.4,1007.1,0.5,False,2021,10,British Grand Prix
+BOT,Mercedes,12.0,2.0,MEDIUM,10.0,True,1,4.0,True,,93.423,False,False,29.9,50.4,36.7,1007.1,0.1,False,2021,10,British Grand Prix
+BOT,Mercedes,13.0,2.0,MEDIUM,11.0,True,1,4.0,True,,93.38,False,False,29.8,50.4,36.8,1007.2,0.3,False,2021,10,British Grand Prix
+BOT,Mercedes,14.0,2.0,MEDIUM,12.0,True,1,4.0,True,,93.34,False,False,29.9,50.9,36.8,1007.2,0.4,False,2021,10,British Grand Prix
+BOT,Mercedes,15.0,2.0,MEDIUM,13.0,True,1,4.0,True,,92.694,False,False,29.9,50.9,36.0,1007.1,0.2,False,2021,10,British Grand Prix
+BOT,Mercedes,16.0,2.0,MEDIUM,14.0,True,1,4.0,True,,92.415,False,False,29.6,50.8,36.1,1007.0,0.1,False,2021,10,British Grand Prix
+BOT,Mercedes,17.0,2.0,MEDIUM,15.0,True,1,4.0,True,,92.454,False,False,29.8,50.8,36.4,1007.1,0.2,False,2021,10,British Grand Prix
+BOT,Mercedes,18.0,2.0,MEDIUM,16.0,True,1,4.0,True,,92.543,False,False,29.8,49.9,36.3,1007.1,0.3,False,2021,10,British Grand Prix
+BOT,Mercedes,19.0,2.0,MEDIUM,17.0,True,1,4.0,True,,92.639,False,False,29.8,50.6,35.9,1007.0,0.6,False,2021,10,British Grand Prix
+BOT,Mercedes,20.0,2.0,MEDIUM,18.0,True,1,4.0,True,,92.409,False,False,29.7,50.8,36.2,1007.0,0.8,False,2021,10,British Grand Prix
+BOT,Mercedes,21.0,2.0,MEDIUM,19.0,True,1,4.0,True,,92.488,False,False,29.7,50.5,36.2,1007.1,0.7,False,2021,10,British Grand Prix
+BOT,Mercedes,22.0,2.0,MEDIUM,20.0,True,1,3.0,False,,91.869,True,False,29.6,50.3,37.0,1007.1,0.2,False,2021,10,British Grand Prix
+BOT,Mercedes,23.0,3.0,HARD,1.0,True,1,4.0,False,,112.484,False,True,30.1,50.5,36.4,1007.0,0.2,False,2021,10,British Grand Prix
+BOT,Mercedes,24.0,3.0,HARD,2.0,True,1,4.0,True,,91.988,False,False,30.1,50.5,36.9,1007.0,0.2,False,2021,10,British Grand Prix
+BOT,Mercedes,25.0,3.0,HARD,3.0,True,1,4.0,True,,91.415,False,False,29.9,49.8,36.5,1006.9,0.2,False,2021,10,British Grand Prix
+BOT,Mercedes,26.0,3.0,HARD,4.0,True,1,4.0,True,,91.52,False,False,29.8,49.4,37.2,1007.0,0.1,False,2021,10,British Grand Prix
+BOT,Mercedes,27.0,3.0,HARD,5.0,True,1,4.0,True,,91.804,False,False,29.8,49.6,37.1,1006.9,0.6,False,2021,10,British Grand Prix
+BOT,Mercedes,28.0,3.0,HARD,6.0,True,1,3.0,True,,91.651,False,False,29.8,49.8,37.8,1006.8,0.6,False,2021,10,British Grand Prix
+BOT,Mercedes,29.0,3.0,HARD,7.0,True,1,2.0,True,,92.16,False,False,29.8,49.7,37.0,1007.0,0.8,False,2021,10,British Grand Prix
+BOT,Mercedes,30.0,3.0,HARD,8.0,True,1,2.0,True,,92.48,False,False,29.8,49.6,37.3,1006.8,0.2,False,2021,10,British Grand Prix
+BOT,Mercedes,31.0,3.0,HARD,9.0,True,1,2.0,True,,92.683,False,False,29.8,49.9,38.1,1006.9,0.3,False,2021,10,British Grand Prix
+BOT,Mercedes,32.0,3.0,HARD,10.0,True,1,2.0,True,,92.191,False,False,29.7,50.1,38.4,1006.9,0.2,False,2021,10,British Grand Prix
+BOT,Mercedes,33.0,3.0,HARD,11.0,True,1,2.0,True,,91.72,False,False,29.7,49.9,37.9,1006.8,0.2,False,2021,10,British Grand Prix
+BOT,Mercedes,34.0,3.0,HARD,12.0,True,1,2.0,True,,91.799,False,False,29.7,49.8,37.4,1006.8,0.1,False,2021,10,British Grand Prix
+BOT,Mercedes,35.0,3.0,HARD,13.0,True,1,2.0,True,,91.252,False,False,29.8,49.6,37.3,1006.8,0.1,False,2021,10,British Grand Prix
+BOT,Mercedes,36.0,3.0,HARD,14.0,True,1,2.0,True,,91.435,False,False,30.1,49.4,37.5,1006.8,0.2,False,2021,10,British Grand Prix
+BOT,Mercedes,37.0,3.0,HARD,15.0,True,1,2.0,True,,91.094,False,False,30.1,49.4,37.5,1006.8,0.2,False,2021,10,British Grand Prix
+BOT,Mercedes,38.0,3.0,HARD,16.0,True,1,2.0,True,,91.066,False,False,30.0,49.2,37.5,1006.8,0.3,False,2021,10,British Grand Prix
+BOT,Mercedes,39.0,3.0,HARD,17.0,True,1,2.0,True,,91.146,False,False,29.7,49.2,38.1,1006.8,0.1,False,2021,10,British Grand Prix
+BOT,Mercedes,40.0,3.0,HARD,18.0,True,1,3.0,True,,93.278,False,False,29.8,49.2,38.3,1006.7,0.3,False,2021,10,British Grand Prix
+BOT,Mercedes,41.0,3.0,HARD,19.0,True,1,3.0,True,,91.445,False,False,29.7,49.7,37.7,1006.7,0.2,False,2021,10,British Grand Prix
+BOT,Mercedes,42.0,3.0,HARD,20.0,True,1,3.0,True,,91.084,False,False,29.9,49.6,37.4,1006.8,0.2,False,2021,10,British Grand Prix
+BOT,Mercedes,43.0,3.0,HARD,21.0,True,1,3.0,True,,91.161,False,False,29.8,49.6,37.7,1006.7,0.2,False,2021,10,British Grand Prix
+BOT,Mercedes,44.0,3.0,HARD,22.0,True,1,3.0,True,,90.688,False,False,30.0,49.3,37.2,1006.7,0.1,False,2021,10,British Grand Prix
+BOT,Mercedes,45.0,3.0,HARD,23.0,True,1,3.0,True,,90.524,False,False,29.8,49.2,37.1,1006.6,0.2,False,2021,10,British Grand Prix
+BOT,Mercedes,46.0,3.0,HARD,24.0,True,1,3.0,True,,90.641,False,False,29.8,49.2,37.4,1006.6,0.4,False,2021,10,British Grand Prix
+BOT,Mercedes,47.0,3.0,HARD,25.0,True,12,3.0,True,,90.872,False,False,29.8,49.3,36.3,1006.7,0.6,False,2021,10,British Grand Prix
+BOT,Mercedes,48.0,3.0,HARD,26.0,True,1,3.0,True,,91.181,False,False,29.8,49.2,36.1,1006.6,0.6,False,2021,10,British Grand Prix
+BOT,Mercedes,49.0,3.0,HARD,27.0,True,1,3.0,True,,91.473,False,False,29.7,48.8,36.8,1006.6,0.6,False,2021,10,British Grand Prix
+BOT,Mercedes,50.0,3.0,HARD,28.0,True,1,3.0,True,,92.153,False,False,29.7,48.6,36.3,1006.7,0.5,False,2021,10,British Grand Prix
+BOT,Mercedes,51.0,3.0,HARD,29.0,True,1,3.0,True,,91.698,False,False,29.5,48.6,36.7,1006.6,0.5,False,2021,10,British Grand Prix
+BOT,Mercedes,52.0,3.0,HARD,30.0,True,1,3.0,True,,92.424,False,False,29.9,48.6,36.4,1006.6,0.5,False,2021,10,British Grand Prix
+NOR,McLaren,1.0,1.0,MEDIUM,1.0,True,124,4.0,False,,128.698,False,False,29.0,51.8,38.5,1007.4,0.6,False,2021,10,British Grand Prix
+NOR,McLaren,2.0,1.0,MEDIUM,2.0,True,45,4.0,False,,158.631,True,False,29.0,51.6,38.5,1007.4,0.8,False,2021,10,British Grand Prix
+NOR,McLaren,3.0,2.0,MEDIUM,3.0,False,1,4.0,False,,,False,True,29.8,51.4,34.6,1007.1,0.2,False,2021,10,British Grand Prix
+NOR,McLaren,4.0,2.0,MEDIUM,4.0,False,12,3.0,True,,152.439,False,False,29.6,50.6,36.7,1007.1,0.3,False,2021,10,British Grand Prix
+NOR,McLaren,5.0,2.0,MEDIUM,5.0,False,1,3.0,True,,93.318,False,False,29.3,50.6,37.1,1007.3,0.3,False,2021,10,British Grand Prix
+NOR,McLaren,6.0,2.0,MEDIUM,6.0,False,1,3.0,True,,93.428,False,False,29.3,50.8,37.6,1007.2,0.0,False,2021,10,British Grand Prix
+NOR,McLaren,7.0,2.0,MEDIUM,7.0,False,1,3.0,True,,93.556,False,False,29.6,50.9,36.8,1007.1,0.1,False,2021,10,British Grand Prix
+NOR,McLaren,8.0,2.0,MEDIUM,8.0,False,1,3.0,True,,93.402,False,False,29.7,50.9,36.3,1007.1,0.3,False,2021,10,British Grand Prix
+NOR,McLaren,9.0,2.0,MEDIUM,9.0,False,1,3.0,True,,93.373,False,False,29.8,50.8,37.0,1007.1,0.4,False,2021,10,British Grand Prix
+NOR,McLaren,10.0,2.0,MEDIUM,10.0,False,1,3.0,True,,93.011,False,False,29.8,50.9,37.1,1007.1,0.2,False,2021,10,British Grand Prix
+NOR,McLaren,11.0,2.0,MEDIUM,11.0,False,1,3.0,True,,93.286,False,False,29.8,51.3,35.4,1007.1,0.5,False,2021,10,British Grand Prix
+NOR,McLaren,12.0,2.0,MEDIUM,12.0,False,1,3.0,True,,93.295,False,False,29.9,50.4,36.7,1007.1,0.1,False,2021,10,British Grand Prix
+NOR,McLaren,13.0,2.0,MEDIUM,13.0,False,1,3.0,True,,93.193,False,False,29.8,50.4,36.8,1007.2,0.3,False,2021,10,British Grand Prix
+NOR,McLaren,14.0,2.0,MEDIUM,14.0,False,1,3.0,True,,93.165,False,False,29.9,50.9,36.8,1007.2,0.4,False,2021,10,British Grand Prix
+NOR,McLaren,15.0,2.0,MEDIUM,15.0,False,1,3.0,True,,92.827,False,False,29.9,50.9,36.0,1007.1,0.2,False,2021,10,British Grand Prix
+NOR,McLaren,16.0,2.0,MEDIUM,16.0,False,1,3.0,True,,92.778,False,False,29.6,50.8,36.1,1007.0,0.1,False,2021,10,British Grand Prix
+NOR,McLaren,17.0,2.0,MEDIUM,17.0,False,1,3.0,True,,92.586,False,False,29.8,50.8,36.4,1007.1,0.2,False,2021,10,British Grand Prix
+NOR,McLaren,18.0,2.0,MEDIUM,18.0,False,1,3.0,True,,92.52,False,False,29.8,49.9,36.3,1007.1,0.3,False,2021,10,British Grand Prix
+NOR,McLaren,19.0,2.0,MEDIUM,19.0,False,1,3.0,True,,92.586,False,False,29.8,50.6,35.9,1007.0,0.6,False,2021,10,British Grand Prix
+NOR,McLaren,20.0,2.0,MEDIUM,20.0,False,1,3.0,True,,92.293,False,False,29.7,50.8,36.2,1007.0,0.8,False,2021,10,British Grand Prix
+NOR,McLaren,21.0,2.0,MEDIUM,21.0,False,1,3.0,False,,91.418,True,False,29.7,50.5,36.2,1007.1,0.7,False,2021,10,British Grand Prix
+NOR,McLaren,22.0,3.0,HARD,1.0,True,1,6.0,False,,115.033,False,True,29.6,50.3,37.0,1007.1,0.2,False,2021,10,British Grand Prix
+NOR,McLaren,23.0,3.0,HARD,2.0,True,1,5.0,True,,93.509,False,False,30.1,50.5,36.4,1007.0,0.2,False,2021,10,British Grand Prix
+NOR,McLaren,24.0,3.0,HARD,3.0,True,1,5.0,True,,92.83,False,False,30.1,50.5,36.9,1007.0,0.2,False,2021,10,British Grand Prix
+NOR,McLaren,25.0,3.0,HARD,4.0,True,1,5.0,True,,92.274,False,False,29.9,49.8,36.5,1006.9,0.2,False,2021,10,British Grand Prix
+NOR,McLaren,26.0,3.0,HARD,5.0,True,1,5.0,True,,92.04,False,False,29.8,49.5,37.5,1006.9,0.3,False,2021,10,British Grand Prix
+NOR,McLaren,27.0,3.0,HARD,6.0,True,1,5.0,True,,92.047,False,False,29.8,49.6,37.1,1006.9,0.6,False,2021,10,British Grand Prix
+NOR,McLaren,28.0,3.0,HARD,7.0,True,1,4.0,True,,92.096,False,False,29.8,49.8,37.8,1006.8,0.6,False,2021,10,British Grand Prix
+NOR,McLaren,29.0,3.0,HARD,8.0,True,1,3.0,True,,92.217,False,False,29.8,49.7,37.0,1007.0,0.8,False,2021,10,British Grand Prix
+NOR,McLaren,30.0,3.0,HARD,9.0,True,1,3.0,True,,92.073,False,False,29.8,49.6,37.3,1006.8,0.2,False,2021,10,British Grand Prix
+NOR,McLaren,31.0,3.0,HARD,10.0,True,1,4.0,True,,93.668,False,False,29.8,49.9,38.1,1006.9,0.3,False,2021,10,British Grand Prix
+NOR,McLaren,32.0,3.0,HARD,11.0,True,1,4.0,True,,93.174,False,False,29.7,50.1,38.4,1006.9,0.2,False,2021,10,British Grand Prix
+NOR,McLaren,33.0,3.0,HARD,12.0,True,1,4.0,True,,92.41,False,False,29.7,49.9,37.9,1006.8,0.2,False,2021,10,British Grand Prix
+NOR,McLaren,34.0,3.0,HARD,13.0,True,1,4.0,True,,92.139,False,False,29.7,49.8,37.4,1006.8,0.1,False,2021,10,British Grand Prix
+NOR,McLaren,35.0,3.0,HARD,14.0,True,1,4.0,True,,91.94,False,False,29.8,49.6,37.3,1006.8,0.1,False,2021,10,British Grand Prix
+NOR,McLaren,36.0,3.0,HARD,15.0,True,1,4.0,True,,91.945,False,False,30.1,49.4,37.5,1006.8,0.2,False,2021,10,British Grand Prix
+NOR,McLaren,37.0,3.0,HARD,16.0,True,1,4.0,True,,91.848,False,False,30.1,49.4,37.5,1006.8,0.2,False,2021,10,British Grand Prix
+NOR,McLaren,38.0,3.0,HARD,17.0,True,1,4.0,True,,91.823,False,False,30.0,49.2,37.5,1006.8,0.3,False,2021,10,British Grand Prix
+NOR,McLaren,39.0,3.0,HARD,18.0,True,1,4.0,True,,92.061,False,False,29.7,49.2,37.5,1006.8,0.3,False,2021,10,British Grand Prix
+NOR,McLaren,40.0,3.0,HARD,19.0,True,1,4.0,True,,91.624,False,False,29.8,49.2,38.3,1006.7,0.3,False,2021,10,British Grand Prix
+NOR,McLaren,41.0,3.0,HARD,20.0,True,1,4.0,True,,91.8,False,False,29.9,49.7,37.3,1006.7,0.3,False,2021,10,British Grand Prix
+NOR,McLaren,42.0,3.0,HARD,21.0,True,1,4.0,True,,91.572,False,False,29.9,49.6,37.4,1006.8,0.2,False,2021,10,British Grand Prix
+NOR,McLaren,43.0,3.0,HARD,22.0,True,1,4.0,True,,91.762,False,False,29.8,49.1,38.4,1006.8,0.3,False,2021,10,British Grand Prix
+NOR,McLaren,44.0,3.0,HARD,23.0,True,1,4.0,True,,91.42,False,False,30.0,49.3,37.2,1006.7,0.1,False,2021,10,British Grand Prix
+NOR,McLaren,45.0,3.0,HARD,24.0,True,1,4.0,True,,91.666,False,False,29.8,49.2,37.1,1006.6,0.2,False,2021,10,British Grand Prix
+NOR,McLaren,46.0,3.0,HARD,25.0,True,1,4.0,True,,91.836,False,False,29.8,49.2,37.4,1006.6,0.4,False,2021,10,British Grand Prix
+NOR,McLaren,47.0,3.0,HARD,26.0,True,12,4.0,True,,91.9,False,False,29.8,49.3,36.3,1006.7,0.6,False,2021,10,British Grand Prix
+NOR,McLaren,48.0,3.0,HARD,27.0,True,1,4.0,True,,91.75,False,False,29.8,49.2,36.1,1006.6,0.6,False,2021,10,British Grand Prix
+NOR,McLaren,49.0,3.0,HARD,28.0,True,1,4.0,True,,92.868,False,False,29.7,48.8,36.8,1006.6,0.6,False,2021,10,British Grand Prix
+NOR,McLaren,50.0,3.0,HARD,29.0,True,1,4.0,True,,92.679,False,False,29.7,48.6,36.3,1006.7,0.5,False,2021,10,British Grand Prix
+NOR,McLaren,51.0,3.0,HARD,30.0,True,1,4.0,True,,92.208,False,False,29.5,48.6,36.7,1006.6,0.5,False,2021,10,British Grand Prix
+NOR,McLaren,52.0,3.0,HARD,31.0,True,1,4.0,True,,92.244,False,False,29.9,48.6,36.4,1006.6,0.5,False,2021,10,British Grand Prix
+RIC,McLaren,1.0,1.0,MEDIUM,1.0,True,124,5.0,False,,129.397,False,False,29.0,51.8,38.5,1007.4,0.6,False,2021,10,British Grand Prix
+RIC,McLaren,2.0,1.0,MEDIUM,2.0,True,45,5.0,False,,161.042,True,False,29.0,51.6,38.5,1007.4,0.8,False,2021,10,British Grand Prix
+RIC,McLaren,3.0,2.0,MEDIUM,3.0,False,1,5.0,False,,,False,True,29.8,51.4,34.6,1007.1,0.2,False,2021,10,British Grand Prix
+RIC,McLaren,4.0,2.0,MEDIUM,4.0,False,12,5.0,True,,150.939,False,False,29.6,50.6,36.7,1007.1,0.3,False,2021,10,British Grand Prix
+RIC,McLaren,5.0,2.0,MEDIUM,5.0,False,1,5.0,True,,94.142,False,False,29.3,50.6,37.1,1007.3,0.3,False,2021,10,British Grand Prix
+RIC,McLaren,6.0,2.0,MEDIUM,6.0,False,1,5.0,True,,94.023,False,False,29.3,50.8,37.6,1007.2,0.0,False,2021,10,British Grand Prix
+RIC,McLaren,7.0,2.0,MEDIUM,7.0,False,1,5.0,True,,93.82,False,False,29.6,50.9,36.8,1007.1,0.1,False,2021,10,British Grand Prix
+RIC,McLaren,8.0,2.0,MEDIUM,8.0,False,1,5.0,True,,93.89,False,False,29.7,50.9,36.3,1007.1,0.3,False,2021,10,British Grand Prix
+RIC,McLaren,9.0,2.0,MEDIUM,9.0,False,1,5.0,True,,93.71,False,False,29.8,50.8,37.0,1007.1,0.4,False,2021,10,British Grand Prix
+RIC,McLaren,10.0,2.0,MEDIUM,10.0,False,1,5.0,True,,93.638,False,False,29.8,51.1,37.0,1007.2,0.2,False,2021,10,British Grand Prix
+RIC,McLaren,11.0,2.0,MEDIUM,11.0,False,1,5.0,True,,93.842,False,False,29.8,51.3,35.4,1007.1,0.5,False,2021,10,British Grand Prix
+RIC,McLaren,12.0,2.0,MEDIUM,12.0,False,1,5.0,True,,93.817,False,False,29.9,50.4,36.7,1007.1,0.1,False,2021,10,British Grand Prix
+RIC,McLaren,13.0,2.0,MEDIUM,13.0,False,1,5.0,True,,93.956,False,False,29.8,50.4,36.8,1007.2,0.3,False,2021,10,British Grand Prix
+RIC,McLaren,14.0,2.0,MEDIUM,14.0,False,1,5.0,True,,93.903,False,False,29.9,50.9,36.8,1007.2,0.4,False,2021,10,British Grand Prix
+RIC,McLaren,15.0,2.0,MEDIUM,15.0,False,1,5.0,True,,93.757,False,False,29.9,50.9,36.0,1007.1,0.2,False,2021,10,British Grand Prix
+RIC,McLaren,16.0,2.0,MEDIUM,16.0,False,1,5.0,True,,93.497,False,False,29.6,50.8,36.1,1007.0,0.1,False,2021,10,British Grand Prix
+RIC,McLaren,17.0,2.0,MEDIUM,17.0,False,1,5.0,True,,93.603,False,False,29.8,50.8,36.4,1007.1,0.2,False,2021,10,British Grand Prix
+RIC,McLaren,18.0,2.0,MEDIUM,18.0,False,1,5.0,True,,93.627,False,False,29.8,49.9,36.3,1007.1,0.3,False,2021,10,British Grand Prix
+RIC,McLaren,19.0,2.0,MEDIUM,19.0,False,1,5.0,True,,93.389,False,False,29.7,50.8,35.9,1007.0,0.3,False,2021,10,British Grand Prix
+RIC,McLaren,20.0,2.0,MEDIUM,20.0,False,1,5.0,False,,92.164,True,False,29.7,50.8,36.2,1007.0,0.8,False,2021,10,British Grand Prix
+RIC,McLaren,21.0,3.0,HARD,1.0,True,1,9.0,False,,113.326,False,True,29.7,50.4,36.3,1007.1,0.4,False,2021,10,British Grand Prix
+RIC,McLaren,22.0,3.0,HARD,2.0,True,1,9.0,True,,92.711,False,False,29.6,50.4,36.9,1007.0,0.3,False,2021,10,British Grand Prix
+RIC,McLaren,23.0,3.0,HARD,3.0,True,1,9.0,True,,92.212,False,False,30.1,50.5,36.4,1007.0,0.2,False,2021,10,British Grand Prix
+RIC,McLaren,24.0,3.0,HARD,4.0,True,1,8.0,True,,92.67,False,False,29.9,50.4,36.0,1007.0,0.2,False,2021,10,British Grand Prix
+RIC,McLaren,25.0,3.0,HARD,5.0,True,1,7.0,True,,92.637,False,False,29.9,49.8,36.5,1006.9,0.2,False,2021,10,British Grand Prix
+RIC,McLaren,26.0,3.0,HARD,6.0,True,1,7.0,True,,92.569,False,False,29.8,49.5,37.5,1006.9,0.3,False,2021,10,British Grand Prix
+RIC,McLaren,27.0,3.0,HARD,7.0,True,1,7.0,True,,92.923,False,False,29.8,49.6,37.1,1006.9,0.6,False,2021,10,British Grand Prix
+RIC,McLaren,28.0,3.0,HARD,8.0,True,1,7.0,True,,93.434,False,False,29.8,49.8,37.8,1006.8,0.6,False,2021,10,British Grand Prix
+RIC,McLaren,29.0,3.0,HARD,9.0,True,1,5.0,True,,93.169,False,False,29.8,49.7,37.0,1007.0,0.8,False,2021,10,British Grand Prix
+RIC,McLaren,30.0,3.0,HARD,10.0,True,1,5.0,True,,92.955,False,False,29.8,49.6,37.3,1006.8,0.2,False,2021,10,British Grand Prix
+RIC,McLaren,31.0,3.0,HARD,11.0,True,1,5.0,True,,92.42,False,False,29.8,49.9,38.1,1006.9,0.3,False,2021,10,British Grand Prix
+RIC,McLaren,32.0,3.0,HARD,12.0,True,1,5.0,True,,92.569,False,False,29.7,50.1,38.4,1006.9,0.2,False,2021,10,British Grand Prix
+RIC,McLaren,33.0,3.0,HARD,13.0,True,1,5.0,True,,92.471,False,False,29.7,49.8,37.5,1006.9,0.1,False,2021,10,British Grand Prix
+RIC,McLaren,34.0,3.0,HARD,14.0,True,1,5.0,True,,92.557,False,False,29.7,49.8,37.4,1006.8,0.1,False,2021,10,British Grand Prix
+RIC,McLaren,35.0,3.0,HARD,15.0,True,1,5.0,True,,92.263,False,False,29.8,49.5,37.3,1006.9,0.2,False,2021,10,British Grand Prix
+RIC,McLaren,36.0,3.0,HARD,16.0,True,1,5.0,True,,92.57,False,False,30.1,49.4,37.5,1006.8,0.2,False,2021,10,British Grand Prix
+RIC,McLaren,37.0,3.0,HARD,17.0,True,1,5.0,True,,92.595,False,False,30.0,49.3,37.6,1006.8,0.3,False,2021,10,British Grand Prix
+RIC,McLaren,38.0,3.0,HARD,18.0,True,1,5.0,True,,92.748,False,False,30.0,49.2,37.5,1006.8,0.3,False,2021,10,British Grand Prix
+RIC,McLaren,39.0,3.0,HARD,19.0,True,1,5.0,True,,92.447,False,False,29.7,49.2,37.5,1006.8,0.3,False,2021,10,British Grand Prix
+RIC,McLaren,40.0,3.0,HARD,20.0,True,1,5.0,True,,92.151,False,False,29.8,49.2,38.3,1006.7,0.3,False,2021,10,British Grand Prix
+RIC,McLaren,41.0,3.0,HARD,21.0,True,1,5.0,True,,91.933,False,False,29.9,49.7,37.3,1006.7,0.3,False,2021,10,British Grand Prix
+RIC,McLaren,42.0,3.0,HARD,22.0,True,1,5.0,True,,91.879,False,False,29.9,49.6,37.4,1006.8,0.2,False,2021,10,British Grand Prix
+RIC,McLaren,43.0,3.0,HARD,23.0,True,1,5.0,True,,91.784,False,False,29.8,49.1,38.4,1006.8,0.3,False,2021,10,British Grand Prix
+RIC,McLaren,44.0,3.0,HARD,24.0,True,1,5.0,True,,91.825,False,False,30.0,49.3,37.2,1006.7,0.1,False,2021,10,British Grand Prix
+RIC,McLaren,45.0,3.0,HARD,25.0,True,1,5.0,True,,91.72,False,False,29.8,49.2,37.1,1006.6,0.2,False,2021,10,British Grand Prix
+RIC,McLaren,46.0,3.0,HARD,26.0,True,1,5.0,True,,91.703,False,False,29.7,49.2,36.3,1006.6,0.7,False,2021,10,British Grand Prix
+RIC,McLaren,47.0,3.0,HARD,27.0,True,12,5.0,True,,91.946,False,False,29.8,49.3,36.3,1006.7,0.6,False,2021,10,British Grand Prix
+RIC,McLaren,48.0,3.0,HARD,28.0,True,1,5.0,True,,91.819,False,False,29.8,49.0,35.9,1006.7,0.8,False,2021,10,British Grand Prix
+RIC,McLaren,49.0,3.0,HARD,29.0,True,1,5.0,True,,91.774,False,False,29.7,48.8,36.8,1006.6,0.6,False,2021,10,British Grand Prix
+RIC,McLaren,50.0,3.0,HARD,30.0,True,1,5.0,True,,91.642,False,False,29.5,48.6,36.3,1006.7,0.6,False,2021,10,British Grand Prix
+RIC,McLaren,51.0,3.0,HARD,31.0,True,1,5.0,True,,91.284,False,False,29.5,48.6,36.7,1006.6,0.5,False,2021,10,British Grand Prix
+RIC,McLaren,52.0,3.0,HARD,32.0,True,1,5.0,True,,91.323,False,False,29.9,48.3,36.7,1006.6,0.7,False,2021,10,British Grand Prix
+SAI,Ferrari,1.0,1.0,MEDIUM,1.0,True,124,8.0,False,,133.629,False,False,29.0,51.8,38.5,1007.4,0.6,False,2021,10,British Grand Prix
+SAI,Ferrari,2.0,1.0,MEDIUM,2.0,True,45,8.0,False,,165.213,True,False,29.0,51.6,38.5,1007.4,0.8,False,2021,10,British Grand Prix
+SAI,Ferrari,3.0,2.0,MEDIUM,1.0,True,1,8.0,False,,,False,True,29.8,51.4,34.6,1007.1,0.2,False,2021,10,British Grand Prix
+SAI,Ferrari,4.0,2.0,MEDIUM,2.0,True,12,7.0,True,,142.426,False,False,29.6,50.6,36.7,1007.1,0.3,False,2021,10,British Grand Prix
+SAI,Ferrari,5.0,2.0,MEDIUM,3.0,True,1,6.0,True,,93.782,False,False,29.3,50.6,37.1,1007.3,0.3,False,2021,10,British Grand Prix
+SAI,Ferrari,6.0,2.0,MEDIUM,4.0,True,1,6.0,True,,94.026,False,False,29.3,50.8,37.6,1007.2,0.0,False,2021,10,British Grand Prix
+SAI,Ferrari,7.0,2.0,MEDIUM,5.0,True,1,6.0,True,,93.807,False,False,29.6,50.9,36.8,1007.1,0.1,False,2021,10,British Grand Prix
+SAI,Ferrari,8.0,2.0,MEDIUM,6.0,True,1,6.0,True,,93.937,False,False,29.7,50.9,36.3,1007.1,0.3,False,2021,10,British Grand Prix
+SAI,Ferrari,9.0,2.0,MEDIUM,7.0,True,1,6.0,True,,93.915,False,False,29.8,50.8,37.0,1007.1,0.4,False,2021,10,British Grand Prix
+SAI,Ferrari,10.0,2.0,MEDIUM,8.0,True,1,6.0,True,,94.001,False,False,29.8,51.1,37.0,1007.2,0.2,False,2021,10,British Grand Prix
+SAI,Ferrari,11.0,2.0,MEDIUM,9.0,True,1,6.0,True,,93.886,False,False,29.8,51.3,35.4,1007.1,0.5,False,2021,10,British Grand Prix
+SAI,Ferrari,12.0,2.0,MEDIUM,10.0,True,1,6.0,True,,93.862,False,False,29.9,50.4,36.7,1007.1,0.1,False,2021,10,British Grand Prix
+SAI,Ferrari,13.0,2.0,MEDIUM,11.0,True,1,6.0,True,,94.135,False,False,29.8,50.4,36.8,1007.2,0.3,False,2021,10,British Grand Prix
+SAI,Ferrari,14.0,2.0,MEDIUM,12.0,True,1,6.0,True,,93.798,False,False,29.9,50.9,36.8,1007.2,0.4,False,2021,10,British Grand Prix
+SAI,Ferrari,15.0,2.0,MEDIUM,13.0,True,1,6.0,True,,93.598,False,False,29.9,50.9,36.0,1007.1,0.2,False,2021,10,British Grand Prix
+SAI,Ferrari,16.0,2.0,MEDIUM,14.0,True,1,6.0,True,,93.637,False,False,29.6,50.8,36.1,1007.0,0.1,False,2021,10,British Grand Prix
+SAI,Ferrari,17.0,2.0,MEDIUM,15.0,True,1,6.0,True,,93.202,False,False,29.8,50.8,36.4,1007.1,0.2,False,2021,10,British Grand Prix
+SAI,Ferrari,18.0,2.0,MEDIUM,16.0,True,1,6.0,True,,93.192,False,False,29.8,49.9,36.3,1007.1,0.3,False,2021,10,British Grand Prix
+SAI,Ferrari,19.0,2.0,MEDIUM,17.0,True,1,6.0,True,,93.344,False,False,29.7,50.8,35.9,1007.0,0.3,False,2021,10,British Grand Prix
+SAI,Ferrari,20.0,2.0,MEDIUM,18.0,True,1,6.0,True,,92.73,False,False,29.7,50.8,36.2,1007.0,0.8,False,2021,10,British Grand Prix
+SAI,Ferrari,21.0,2.0,MEDIUM,19.0,True,1,5.0,True,,92.457,False,False,29.7,50.4,36.3,1007.1,0.4,False,2021,10,British Grand Prix
+SAI,Ferrari,22.0,2.0,MEDIUM,20.0,True,1,4.0,True,,92.366,False,False,29.6,50.3,37.0,1007.1,0.2,False,2021,10,British Grand Prix
+SAI,Ferrari,23.0,2.0,MEDIUM,21.0,True,1,3.0,True,,92.064,False,False,30.1,50.5,36.4,1007.0,0.2,False,2021,10,British Grand Prix
+SAI,Ferrari,24.0,2.0,MEDIUM,22.0,True,1,3.0,True,,92.254,False,False,30.1,50.5,36.9,1007.0,0.2,False,2021,10,British Grand Prix
+SAI,Ferrari,25.0,2.0,MEDIUM,23.0,True,1,3.0,True,,91.885,False,False,29.9,49.8,36.5,1006.9,0.2,False,2021,10,British Grand Prix
+SAI,Ferrari,26.0,2.0,MEDIUM,24.0,True,1,3.0,True,,91.819,False,False,29.8,49.4,37.2,1007.0,0.1,False,2021,10,British Grand Prix
+SAI,Ferrari,27.0,2.0,MEDIUM,25.0,True,1,3.0,True,,92.26,False,False,29.8,49.6,37.1,1006.9,0.6,False,2021,10,British Grand Prix
+SAI,Ferrari,28.0,2.0,MEDIUM,26.0,True,1,2.0,False,,91.816,True,False,29.8,49.8,37.4,1006.9,0.2,False,2021,10,British Grand Prix
+SAI,Ferrari,29.0,3.0,HARD,1.0,True,1,6.0,False,,120.799,False,True,29.8,49.7,37.0,1007.0,0.8,False,2021,10,British Grand Prix
+SAI,Ferrari,30.0,3.0,HARD,2.0,True,1,6.0,True,,91.306,False,False,29.8,49.6,37.3,1006.8,0.2,False,2021,10,British Grand Prix
+SAI,Ferrari,31.0,3.0,HARD,3.0,True,1,6.0,True,,91.706,False,False,29.8,49.5,37.9,1006.9,0.2,False,2021,10,British Grand Prix
+SAI,Ferrari,32.0,3.0,HARD,4.0,True,1,6.0,True,,92.305,False,False,29.7,50.1,38.4,1006.9,0.2,False,2021,10,British Grand Prix
+SAI,Ferrari,33.0,3.0,HARD,5.0,True,1,6.0,True,,92.335,False,False,29.7,49.8,37.5,1006.9,0.1,False,2021,10,British Grand Prix
+SAI,Ferrari,34.0,3.0,HARD,6.0,True,1,6.0,True,,92.74,False,False,29.7,49.8,37.4,1006.8,0.1,False,2021,10,British Grand Prix
+SAI,Ferrari,35.0,3.0,HARD,7.0,True,1,6.0,True,,92.258,False,False,29.8,49.5,37.3,1006.9,0.2,False,2021,10,British Grand Prix
+SAI,Ferrari,36.0,3.0,HARD,8.0,True,1,6.0,True,,92.701,False,False,30.1,49.4,37.5,1006.8,0.2,False,2021,10,British Grand Prix
+SAI,Ferrari,37.0,3.0,HARD,9.0,True,1,6.0,True,,92.686,False,False,30.0,49.3,37.6,1006.8,0.3,False,2021,10,British Grand Prix
+SAI,Ferrari,38.0,3.0,HARD,10.0,True,1,6.0,True,,92.354,False,False,30.0,49.2,37.5,1006.8,0.3,False,2021,10,British Grand Prix
+SAI,Ferrari,39.0,3.0,HARD,11.0,True,1,6.0,True,,92.569,False,False,29.7,49.2,37.5,1006.8,0.3,False,2021,10,British Grand Prix
+SAI,Ferrari,40.0,3.0,HARD,12.0,True,1,6.0,True,,92.253,False,False,29.8,49.2,38.3,1006.7,0.3,False,2021,10,British Grand Prix
+SAI,Ferrari,41.0,3.0,HARD,13.0,True,1,6.0,True,,91.816,False,False,29.9,49.7,37.3,1006.7,0.3,False,2021,10,British Grand Prix
+SAI,Ferrari,42.0,3.0,HARD,14.0,True,1,6.0,True,,91.868,False,False,29.9,49.6,37.4,1006.8,0.2,False,2021,10,British Grand Prix
+SAI,Ferrari,43.0,3.0,HARD,15.0,True,1,6.0,True,,91.929,False,False,29.8,49.1,38.4,1006.8,0.3,False,2021,10,British Grand Prix
+SAI,Ferrari,44.0,3.0,HARD,16.0,True,1,6.0,True,,91.737,False,False,30.0,49.3,37.2,1006.7,0.1,False,2021,10,British Grand Prix
+SAI,Ferrari,45.0,3.0,HARD,17.0,True,1,6.0,True,,91.745,False,False,29.8,49.2,37.1,1006.6,0.2,False,2021,10,British Grand Prix
+SAI,Ferrari,46.0,3.0,HARD,18.0,True,1,6.0,True,,91.592,False,False,29.7,49.2,36.3,1006.6,0.7,False,2021,10,British Grand Prix
+SAI,Ferrari,47.0,3.0,HARD,19.0,True,12,6.0,True,,91.927,False,False,29.8,49.3,36.3,1006.7,0.6,False,2021,10,British Grand Prix
+SAI,Ferrari,48.0,3.0,HARD,20.0,True,1,6.0,True,,91.856,False,False,29.8,49.0,35.9,1006.7,0.8,False,2021,10,British Grand Prix
+SAI,Ferrari,49.0,3.0,HARD,21.0,True,1,6.0,True,,91.784,False,False,29.7,48.8,36.8,1006.6,0.6,False,2021,10,British Grand Prix
+SAI,Ferrari,50.0,3.0,HARD,22.0,True,1,6.0,True,,91.742,False,False,29.5,48.6,36.3,1006.7,0.6,False,2021,10,British Grand Prix
+SAI,Ferrari,51.0,3.0,HARD,23.0,True,1,6.0,True,,91.223,False,False,29.5,48.6,36.7,1006.6,0.5,False,2021,10,British Grand Prix
+SAI,Ferrari,52.0,3.0,HARD,24.0,True,1,6.0,True,,91.302,False,False,29.9,48.3,36.7,1006.6,0.7,False,2021,10,British Grand Prix
+ALO,Alpine,1.0,1.0,MEDIUM,1.0,True,124,7.0,False,,132.307,False,False,29.0,51.8,38.5,1007.4,0.6,False,2021,10,British Grand Prix
+ALO,Alpine,2.0,1.0,MEDIUM,2.0,True,45,7.0,False,,163.56,True,False,29.0,51.6,38.5,1007.4,0.8,False,2021,10,British Grand Prix
+ALO,Alpine,3.0,2.0,MEDIUM,2.0,False,1,7.0,False,,,False,True,29.8,51.4,34.6,1007.1,0.2,False,2021,10,British Grand Prix
+ALO,Alpine,4.0,2.0,MEDIUM,3.0,False,12,6.0,True,,144.593,False,False,29.6,50.6,36.7,1007.1,0.3,False,2021,10,British Grand Prix
+ALO,Alpine,5.0,2.0,MEDIUM,4.0,False,1,7.0,True,,95.626,False,False,29.3,50.6,37.1,1007.3,0.3,False,2021,10,British Grand Prix
+ALO,Alpine,6.0,2.0,MEDIUM,5.0,False,1,7.0,True,,94.496,False,False,29.3,50.8,37.6,1007.2,0.0,False,2021,10,British Grand Prix
+ALO,Alpine,7.0,2.0,MEDIUM,6.0,False,1,7.0,True,,94.993,False,False,29.6,50.9,36.8,1007.1,0.1,False,2021,10,British Grand Prix
+ALO,Alpine,8.0,2.0,MEDIUM,7.0,False,1,7.0,True,,94.889,False,False,29.7,50.9,36.3,1007.1,0.3,False,2021,10,British Grand Prix
+ALO,Alpine,9.0,2.0,MEDIUM,8.0,False,1,7.0,True,,94.701,False,False,29.8,50.8,37.0,1007.1,0.4,False,2021,10,British Grand Prix
+ALO,Alpine,10.0,2.0,MEDIUM,9.0,False,1,7.0,True,,94.211,False,False,29.8,51.1,37.0,1007.2,0.2,False,2021,10,British Grand Prix
+ALO,Alpine,11.0,2.0,MEDIUM,10.0,False,1,7.0,True,,94.43,False,False,29.8,51.3,35.4,1007.1,0.5,False,2021,10,British Grand Prix
+ALO,Alpine,12.0,2.0,MEDIUM,11.0,False,1,7.0,True,,94.577,False,False,29.9,50.4,36.7,1007.1,0.1,False,2021,10,British Grand Prix
+ALO,Alpine,13.0,2.0,MEDIUM,12.0,False,1,7.0,True,,93.869,False,False,29.8,50.4,36.8,1007.2,0.3,False,2021,10,British Grand Prix
+ALO,Alpine,14.0,2.0,MEDIUM,13.0,False,1,7.0,True,,93.677,False,False,29.9,50.9,36.8,1007.2,0.4,False,2021,10,British Grand Prix
+ALO,Alpine,15.0,2.0,MEDIUM,14.0,False,1,7.0,True,,93.553,False,False,29.9,50.9,36.0,1007.1,0.2,False,2021,10,British Grand Prix
+ALO,Alpine,16.0,2.0,MEDIUM,15.0,False,1,7.0,True,,93.434,False,False,29.6,50.8,36.1,1007.0,0.1,False,2021,10,British Grand Prix
+ALO,Alpine,17.0,2.0,MEDIUM,16.0,False,1,7.0,True,,93.261,False,False,29.8,49.9,35.8,1007.0,0.1,False,2021,10,British Grand Prix
+ALO,Alpine,18.0,2.0,MEDIUM,17.0,False,1,7.0,True,,93.396,False,False,29.8,49.9,36.3,1007.1,0.3,False,2021,10,British Grand Prix
+ALO,Alpine,19.0,2.0,MEDIUM,18.0,False,1,7.0,True,,93.18,False,False,29.7,50.8,35.9,1007.0,0.3,False,2021,10,British Grand Prix
+ALO,Alpine,20.0,2.0,MEDIUM,19.0,False,1,7.0,True,,93.097,False,False,29.7,50.8,36.2,1007.0,0.8,False,2021,10,British Grand Prix
+ALO,Alpine,21.0,2.0,MEDIUM,20.0,False,1,6.0,True,,92.95,False,False,29.7,50.4,36.3,1007.1,0.4,False,2021,10,British Grand Prix
+ALO,Alpine,22.0,2.0,MEDIUM,21.0,False,1,5.0,True,,93.179,False,False,29.6,50.3,37.0,1007.1,0.2,False,2021,10,British Grand Prix
+ALO,Alpine,23.0,2.0,MEDIUM,22.0,False,1,6.0,True,,95.154,False,False,30.1,50.5,36.4,1007.0,0.2,False,2021,10,British Grand Prix
+ALO,Alpine,24.0,2.0,MEDIUM,23.0,False,1,6.0,False,,93.49,True,False,30.1,50.5,36.9,1007.0,0.2,False,2021,10,British Grand Prix
+ALO,Alpine,25.0,3.0,HARD,1.0,True,1,9.0,False,,113.53,False,True,29.9,49.8,36.5,1006.9,0.2,False,2021,10,British Grand Prix
+ALO,Alpine,26.0,3.0,HARD,2.0,True,1,9.0,True,,93.077,False,False,29.8,49.5,37.5,1006.9,0.3,False,2021,10,British Grand Prix
+ALO,Alpine,27.0,3.0,HARD,3.0,True,1,9.0,True,,92.901,False,False,29.8,49.6,37.1,1006.9,0.6,False,2021,10,British Grand Prix
+ALO,Alpine,28.0,3.0,HARD,4.0,True,1,9.0,True,,93.621,False,False,29.8,49.8,37.8,1006.8,0.6,False,2021,10,British Grand Prix
+ALO,Alpine,29.0,3.0,HARD,5.0,True,1,8.0,True,,93.588,False,False,29.8,49.9,37.1,1007.0,0.5,False,2021,10,British Grand Prix
+ALO,Alpine,30.0,3.0,HARD,6.0,True,1,8.0,True,,93.502,False,False,29.8,49.6,37.3,1006.8,0.2,False,2021,10,British Grand Prix
+ALO,Alpine,31.0,3.0,HARD,7.0,True,1,7.0,True,,93.617,False,False,29.8,49.5,37.9,1006.9,0.2,False,2021,10,British Grand Prix
+ALO,Alpine,32.0,3.0,HARD,8.0,True,1,7.0,True,,93.367,False,False,29.7,50.1,38.4,1006.9,0.2,False,2021,10,British Grand Prix
+ALO,Alpine,33.0,3.0,HARD,9.0,True,1,7.0,True,,93.27,False,False,29.7,49.8,37.5,1006.9,0.1,False,2021,10,British Grand Prix
+ALO,Alpine,34.0,3.0,HARD,10.0,True,1,7.0,True,,93.356,False,False,29.7,49.8,37.4,1006.8,0.1,False,2021,10,British Grand Prix
+ALO,Alpine,35.0,3.0,HARD,11.0,True,1,7.0,True,,93.153,False,False,29.8,49.5,37.3,1006.9,0.2,False,2021,10,British Grand Prix
+ALO,Alpine,36.0,3.0,HARD,12.0,True,1,7.0,True,,93.208,False,False,30.1,49.4,37.5,1006.8,0.2,False,2021,10,British Grand Prix
+ALO,Alpine,37.0,3.0,HARD,13.0,True,1,7.0,True,,93.309,False,False,30.0,49.3,37.6,1006.8,0.3,False,2021,10,British Grand Prix
+ALO,Alpine,38.0,3.0,HARD,14.0,True,1,7.0,True,,93.07,False,False,29.7,49.2,38.1,1006.8,0.1,False,2021,10,British Grand Prix
+ALO,Alpine,39.0,3.0,HARD,15.0,True,1,7.0,True,,93.166,False,False,29.7,49.2,37.5,1006.8,0.3,False,2021,10,British Grand Prix
+ALO,Alpine,40.0,3.0,HARD,16.0,True,1,7.0,True,,92.763,False,False,29.7,49.7,37.7,1006.7,0.2,False,2021,10,British Grand Prix
+ALO,Alpine,41.0,3.0,HARD,17.0,True,1,7.0,True,,92.767,False,False,29.9,49.7,37.3,1006.7,0.3,False,2021,10,British Grand Prix
+ALO,Alpine,42.0,3.0,HARD,18.0,True,1,7.0,True,,92.708,False,False,29.8,49.6,37.7,1006.7,0.2,False,2021,10,British Grand Prix
+ALO,Alpine,43.0,3.0,HARD,19.0,True,1,7.0,True,,92.443,False,False,29.8,49.1,38.4,1006.8,0.3,False,2021,10,British Grand Prix
+ALO,Alpine,44.0,3.0,HARD,20.0,True,1,7.0,True,,92.225,False,False,30.0,49.3,36.7,1006.6,0.1,False,2021,10,British Grand Prix
+ALO,Alpine,45.0,3.0,HARD,21.0,True,1,7.0,True,,92.24,False,False,29.8,49.2,37.1,1006.6,0.2,False,2021,10,British Grand Prix
+ALO,Alpine,46.0,3.0,HARD,22.0,True,1,7.0,True,,92.476,False,False,29.7,49.2,36.3,1006.6,0.7,False,2021,10,British Grand Prix
+ALO,Alpine,47.0,3.0,HARD,23.0,True,12,7.0,True,,92.047,False,False,29.8,49.3,36.3,1006.7,0.6,False,2021,10,British Grand Prix
+ALO,Alpine,48.0,3.0,HARD,24.0,True,1,7.0,True,,91.698,False,False,29.8,49.0,35.9,1006.7,0.8,False,2021,10,British Grand Prix
+ALO,Alpine,49.0,3.0,HARD,25.0,True,1,7.0,True,,92.361,False,False,29.7,48.6,36.3,1006.7,0.5,False,2021,10,British Grand Prix
+ALO,Alpine,50.0,3.0,HARD,26.0,True,1,7.0,True,,92.194,False,False,29.5,48.6,36.3,1006.7,0.6,False,2021,10,British Grand Prix
+ALO,Alpine,51.0,3.0,HARD,27.0,True,1,7.0,True,,92.81,False,False,29.9,48.6,36.4,1006.6,0.5,False,2021,10,British Grand Prix
+ALO,Alpine,52.0,3.0,HARD,28.0,True,1,7.0,True,,92.821,False,False,29.9,48.3,36.7,1006.6,0.7,False,2021,10,British Grand Prix
+STR,Aston Martin,1.0,1.0,MEDIUM,4.0,False,124,11.0,False,,137.724,False,False,29.0,51.8,38.5,1007.4,0.6,False,2021,10,British Grand Prix
+STR,Aston Martin,2.0,1.0,MEDIUM,5.0,False,45,11.0,False,,,True,False,29.0,51.6,38.5,1007.4,0.8,False,2021,10,British Grand Prix
+STR,Aston Martin,3.0,2.0,MEDIUM,3.0,False,1,11.0,False,,,False,True,29.8,51.4,34.6,1007.1,0.2,False,2021,10,British Grand Prix
+STR,Aston Martin,4.0,2.0,MEDIUM,4.0,False,12,8.0,True,,132.54,False,False,29.6,50.6,36.4,1007.1,0.3,False,2021,10,British Grand Prix
+STR,Aston Martin,5.0,2.0,MEDIUM,5.0,False,1,8.0,True,,95.163,False,False,29.3,50.6,37.1,1007.3,0.3,False,2021,10,British Grand Prix
+STR,Aston Martin,6.0,2.0,MEDIUM,6.0,False,1,8.0,True,,94.664,False,False,29.3,50.8,37.6,1007.2,0.0,False,2021,10,British Grand Prix
+STR,Aston Martin,7.0,2.0,MEDIUM,7.0,False,1,8.0,True,,94.986,False,False,29.6,50.9,36.8,1007.1,0.1,False,2021,10,British Grand Prix
+STR,Aston Martin,8.0,2.0,MEDIUM,8.0,False,1,8.0,True,,94.921,False,False,29.7,50.9,36.3,1007.1,0.3,False,2021,10,British Grand Prix
+STR,Aston Martin,9.0,2.0,MEDIUM,9.0,False,1,8.0,True,,94.625,False,False,29.8,50.8,37.0,1007.1,0.4,False,2021,10,British Grand Prix
+STR,Aston Martin,10.0,2.0,MEDIUM,10.0,False,1,8.0,True,,94.338,False,False,29.8,51.1,37.0,1007.2,0.2,False,2021,10,British Grand Prix
+STR,Aston Martin,11.0,2.0,MEDIUM,11.0,False,1,8.0,True,,94.338,False,False,29.8,51.3,35.4,1007.1,0.5,False,2021,10,British Grand Prix
+STR,Aston Martin,12.0,2.0,MEDIUM,12.0,False,1,8.0,True,,94.473,False,False,29.9,50.4,36.7,1007.1,0.1,False,2021,10,British Grand Prix
+STR,Aston Martin,13.0,2.0,MEDIUM,13.0,False,1,8.0,True,,94.227,False,False,29.8,50.4,36.8,1007.2,0.3,False,2021,10,British Grand Prix
+STR,Aston Martin,14.0,2.0,MEDIUM,14.0,False,1,8.0,True,,94.191,False,False,29.9,50.9,36.8,1007.2,0.4,False,2021,10,British Grand Prix
+STR,Aston Martin,15.0,2.0,MEDIUM,15.0,False,1,8.0,True,,93.936,False,False,29.9,50.9,36.0,1007.1,0.2,False,2021,10,British Grand Prix
+STR,Aston Martin,16.0,2.0,MEDIUM,16.0,False,1,8.0,True,,93.779,False,False,29.6,50.8,36.1,1007.0,0.1,False,2021,10,British Grand Prix
+STR,Aston Martin,17.0,2.0,MEDIUM,17.0,False,1,8.0,True,,93.331,False,False,29.8,49.9,35.8,1007.0,0.1,False,2021,10,British Grand Prix
+STR,Aston Martin,18.0,2.0,MEDIUM,18.0,False,1,8.0,True,,93.453,False,False,29.8,49.9,36.3,1007.1,0.3,False,2021,10,British Grand Prix
+STR,Aston Martin,19.0,2.0,MEDIUM,19.0,False,1,8.0,True,,93.552,False,False,29.7,50.8,35.9,1007.0,0.3,False,2021,10,British Grand Prix
+STR,Aston Martin,20.0,2.0,MEDIUM,20.0,False,1,8.0,True,,93.337,False,False,29.7,50.8,36.2,1007.0,0.8,False,2021,10,British Grand Prix
+STR,Aston Martin,21.0,2.0,MEDIUM,21.0,False,1,7.0,True,,93.285,False,False,29.7,50.4,36.3,1007.1,0.4,False,2021,10,British Grand Prix
+STR,Aston Martin,22.0,2.0,MEDIUM,22.0,False,1,7.0,True,,93.817,False,False,29.6,50.3,37.0,1007.1,0.2,False,2021,10,British Grand Prix
+STR,Aston Martin,23.0,2.0,MEDIUM,23.0,False,1,7.0,False,,92.955,True,False,30.1,50.5,36.4,1007.0,0.2,False,2021,10,British Grand Prix
+STR,Aston Martin,24.0,3.0,HARD,3.0,False,1,10.0,False,,112.567,False,True,29.9,50.4,36.0,1007.0,0.2,False,2021,10,British Grand Prix
+STR,Aston Martin,25.0,3.0,HARD,4.0,False,1,10.0,True,,93.581,False,False,29.9,49.8,36.5,1006.9,0.2,False,2021,10,British Grand Prix
+STR,Aston Martin,26.0,3.0,HARD,5.0,False,1,10.0,True,,93.106,False,False,29.8,49.5,37.5,1006.9,0.3,False,2021,10,British Grand Prix
+STR,Aston Martin,27.0,3.0,HARD,6.0,False,1,10.0,True,,92.943,False,False,29.8,49.6,37.1,1006.9,0.6,False,2021,10,British Grand Prix
+STR,Aston Martin,28.0,3.0,HARD,7.0,False,1,10.0,True,,93.405,False,False,29.8,49.8,37.8,1006.8,0.6,False,2021,10,British Grand Prix
+STR,Aston Martin,29.0,3.0,HARD,8.0,False,1,9.0,True,,93.685,False,False,29.8,49.9,37.1,1007.0,0.5,False,2021,10,British Grand Prix
+STR,Aston Martin,30.0,3.0,HARD,9.0,False,1,9.0,True,,93.612,False,False,29.8,49.6,37.3,1006.8,0.2,False,2021,10,British Grand Prix
+STR,Aston Martin,31.0,3.0,HARD,10.0,False,1,8.0,True,,93.458,False,False,29.8,49.5,37.9,1006.9,0.2,False,2021,10,British Grand Prix
+STR,Aston Martin,32.0,3.0,HARD,11.0,False,1,8.0,True,,93.346,False,False,29.7,50.1,38.4,1006.9,0.2,False,2021,10,British Grand Prix
+STR,Aston Martin,33.0,3.0,HARD,12.0,False,1,8.0,True,,93.278,False,False,29.7,49.8,37.5,1006.9,0.1,False,2021,10,British Grand Prix
+STR,Aston Martin,34.0,3.0,HARD,13.0,False,1,8.0,True,,93.215,False,False,29.7,49.8,37.4,1006.8,0.1,False,2021,10,British Grand Prix
+STR,Aston Martin,35.0,3.0,HARD,14.0,False,1,8.0,True,,93.247,False,False,29.8,49.5,37.3,1006.9,0.2,False,2021,10,British Grand Prix
+STR,Aston Martin,36.0,3.0,HARD,15.0,False,1,8.0,True,,93.244,False,False,30.1,49.4,37.5,1006.8,0.2,False,2021,10,British Grand Prix
+STR,Aston Martin,37.0,3.0,HARD,16.0,False,1,8.0,True,,93.395,False,False,30.0,49.3,37.6,1006.8,0.3,False,2021,10,British Grand Prix
+STR,Aston Martin,38.0,3.0,HARD,17.0,False,1,9.0,True,,93.003,False,False,29.7,49.2,38.1,1006.8,0.1,False,2021,10,British Grand Prix
+STR,Aston Martin,39.0,3.0,HARD,18.0,False,1,8.0,True,,93.16,False,False,29.7,49.2,37.5,1006.8,0.3,False,2021,10,British Grand Prix
+STR,Aston Martin,40.0,3.0,HARD,19.0,False,1,8.0,True,,92.821,False,False,29.7,49.7,37.7,1006.7,0.2,False,2021,10,British Grand Prix
+STR,Aston Martin,41.0,3.0,HARD,20.0,False,1,8.0,True,,92.655,False,False,29.9,49.7,37.3,1006.7,0.3,False,2021,10,British Grand Prix
+STR,Aston Martin,42.0,3.0,HARD,21.0,False,1,8.0,True,,92.807,False,False,29.8,49.6,37.7,1006.7,0.2,False,2021,10,British Grand Prix
+STR,Aston Martin,43.0,3.0,HARD,22.0,False,1,8.0,True,,92.429,False,False,29.8,49.1,38.4,1006.8,0.3,False,2021,10,British Grand Prix
+STR,Aston Martin,44.0,3.0,HARD,23.0,False,1,8.0,True,,92.239,False,False,30.0,49.3,36.7,1006.6,0.1,False,2021,10,British Grand Prix
+STR,Aston Martin,45.0,3.0,HARD,24.0,False,1,8.0,True,,92.33,False,False,29.8,49.2,37.1,1006.6,0.2,False,2021,10,British Grand Prix
+STR,Aston Martin,46.0,3.0,HARD,25.0,False,1,8.0,True,,92.491,False,False,29.7,49.2,36.3,1006.6,0.7,False,2021,10,British Grand Prix
+STR,Aston Martin,47.0,3.0,HARD,26.0,False,12,8.0,True,,92.458,False,False,29.8,49.2,36.1,1006.6,0.6,False,2021,10,British Grand Prix
+STR,Aston Martin,48.0,3.0,HARD,27.0,False,1,8.0,True,,91.992,False,False,29.8,49.0,35.9,1006.7,0.8,False,2021,10,British Grand Prix
+STR,Aston Martin,49.0,3.0,HARD,28.0,False,1,8.0,True,,92.23,False,False,29.7,48.6,36.3,1006.7,0.5,False,2021,10,British Grand Prix
+STR,Aston Martin,50.0,3.0,HARD,29.0,False,1,8.0,True,,92.447,False,False,29.5,48.6,36.3,1006.7,0.6,False,2021,10,British Grand Prix
+STR,Aston Martin,51.0,3.0,HARD,30.0,False,1,8.0,True,,92.602,False,False,29.9,48.6,36.4,1006.6,0.5,False,2021,10,British Grand Prix
+STR,Aston Martin,52.0,3.0,HARD,31.0,False,1,8.0,True,,93.251,False,False,29.9,48.3,36.7,1006.6,0.7,False,2021,10,British Grand Prix
+OCO,Alpine,1.0,1.0,MEDIUM,1.0,True,124,10.0,False,,136.727,False,False,29.0,51.8,38.5,1007.4,0.6,False,2021,10,British Grand Prix
+OCO,Alpine,2.0,1.0,MEDIUM,2.0,True,45,10.0,False,,166.033,True,False,29.0,51.6,38.5,1007.4,0.8,False,2021,10,British Grand Prix
+OCO,Alpine,3.0,2.0,MEDIUM,1.0,True,1,10.0,False,,,False,True,29.8,51.4,34.6,1007.1,0.2,False,2021,10,British Grand Prix
+OCO,Alpine,4.0,2.0,MEDIUM,2.0,True,12,10.0,True,,136.604,False,False,29.6,50.6,36.7,1007.1,0.3,False,2021,10,British Grand Prix
+OCO,Alpine,5.0,2.0,MEDIUM,3.0,True,1,9.0,True,,95.13,False,False,29.3,50.6,37.1,1007.3,0.3,False,2021,10,British Grand Prix
+OCO,Alpine,6.0,2.0,MEDIUM,4.0,True,1,9.0,True,,94.832,False,False,29.3,50.8,37.6,1007.2,0.0,False,2021,10,British Grand Prix
+OCO,Alpine,7.0,2.0,MEDIUM,5.0,True,1,9.0,True,,94.982,False,False,29.6,50.9,36.8,1007.1,0.1,False,2021,10,British Grand Prix
+OCO,Alpine,8.0,2.0,MEDIUM,6.0,True,1,9.0,True,,95.072,False,False,29.7,50.9,36.3,1007.1,0.3,False,2021,10,British Grand Prix
+OCO,Alpine,9.0,2.0,MEDIUM,7.0,True,1,9.0,True,,94.762,False,False,29.8,50.8,37.0,1007.1,0.4,False,2021,10,British Grand Prix
+OCO,Alpine,10.0,2.0,MEDIUM,8.0,True,1,9.0,True,,94.548,False,False,29.8,51.1,37.0,1007.2,0.2,False,2021,10,British Grand Prix
+OCO,Alpine,11.0,2.0,MEDIUM,9.0,True,1,9.0,True,,94.639,False,False,29.8,51.3,35.4,1007.1,0.5,False,2021,10,British Grand Prix
+OCO,Alpine,12.0,2.0,MEDIUM,10.0,True,1,9.0,True,,94.593,False,False,29.9,50.4,36.7,1007.1,0.1,False,2021,10,British Grand Prix
+OCO,Alpine,13.0,2.0,MEDIUM,11.0,True,1,9.0,True,,94.781,False,False,29.8,50.4,36.8,1007.2,0.3,False,2021,10,British Grand Prix
+OCO,Alpine,14.0,2.0,MEDIUM,12.0,True,1,9.0,True,,94.389,False,False,29.9,50.9,36.8,1007.2,0.4,False,2021,10,British Grand Prix
+OCO,Alpine,15.0,2.0,MEDIUM,13.0,True,1,9.0,True,,94.09,False,False,29.6,50.9,36.5,1007.2,0.2,False,2021,10,British Grand Prix
+OCO,Alpine,16.0,2.0,MEDIUM,14.0,True,1,9.0,True,,94.152,False,False,29.6,50.8,36.1,1007.0,0.1,False,2021,10,British Grand Prix
+OCO,Alpine,17.0,2.0,MEDIUM,15.0,True,1,9.0,True,,93.975,False,False,29.8,49.9,35.8,1007.0,0.1,False,2021,10,British Grand Prix
+OCO,Alpine,18.0,2.0,MEDIUM,16.0,True,1,9.0,True,,94.037,False,False,29.8,49.9,36.3,1007.1,0.3,False,2021,10,British Grand Prix
+OCO,Alpine,19.0,2.0,MEDIUM,17.0,True,1,9.0,False,,93.472,True,False,29.7,50.8,35.9,1007.0,0.3,False,2021,10,British Grand Prix
+OCO,Alpine,20.0,3.0,HARD,1.0,True,1,12.0,False,,113.457,False,True,29.7,50.8,36.2,1007.0,0.8,False,2021,10,British Grand Prix
+OCO,Alpine,21.0,3.0,HARD,2.0,True,1,12.0,True,,92.946,False,False,29.7,50.4,36.3,1007.1,0.4,False,2021,10,British Grand Prix
+OCO,Alpine,22.0,3.0,HARD,3.0,True,1,13.0,True,,94.079,False,False,29.6,50.4,36.9,1007.0,0.3,False,2021,10,British Grand Prix
+OCO,Alpine,23.0,3.0,HARD,4.0,True,1,13.0,True,,93.186,False,False,30.1,50.5,36.4,1007.0,0.2,False,2021,10,British Grand Prix
+OCO,Alpine,24.0,3.0,HARD,5.0,True,1,12.0,True,,93.223,False,False,29.9,50.4,36.0,1007.0,0.2,False,2021,10,British Grand Prix
+OCO,Alpine,25.0,3.0,HARD,6.0,True,1,12.0,True,,92.939,False,False,29.9,49.8,36.5,1006.9,0.2,False,2021,10,British Grand Prix
+OCO,Alpine,26.0,3.0,HARD,7.0,True,1,12.0,True,,92.784,False,False,29.8,49.5,37.5,1006.9,0.3,False,2021,10,British Grand Prix
+OCO,Alpine,27.0,3.0,HARD,8.0,True,1,12.0,True,,92.882,False,False,29.8,49.8,37.4,1006.9,0.2,False,2021,10,British Grand Prix
+OCO,Alpine,28.0,3.0,HARD,9.0,True,1,12.0,True,,92.84,False,False,29.8,49.8,37.8,1006.8,0.6,False,2021,10,British Grand Prix
+OCO,Alpine,29.0,3.0,HARD,10.0,True,1,12.0,True,,94.35,False,False,29.8,49.9,37.1,1007.0,0.5,False,2021,10,British Grand Prix
+OCO,Alpine,30.0,3.0,HARD,11.0,True,1,12.0,True,,93.657,False,False,29.8,49.6,37.3,1006.8,0.2,False,2021,10,British Grand Prix
+OCO,Alpine,31.0,3.0,HARD,12.0,True,1,11.0,True,,93.252,False,False,29.8,49.5,37.9,1006.9,0.2,False,2021,10,British Grand Prix
+OCO,Alpine,32.0,3.0,HARD,13.0,True,1,11.0,True,,93.114,False,False,29.7,50.1,38.4,1006.9,0.2,False,2021,10,British Grand Prix
+OCO,Alpine,33.0,3.0,HARD,14.0,True,1,11.0,True,,93.022,False,False,29.7,49.8,37.5,1006.9,0.1,False,2021,10,British Grand Prix
+OCO,Alpine,34.0,3.0,HARD,15.0,True,1,11.0,True,,92.764,False,False,29.7,49.8,37.4,1006.8,0.1,False,2021,10,British Grand Prix
+OCO,Alpine,35.0,3.0,HARD,16.0,True,1,11.0,True,,92.963,False,False,29.8,49.5,37.3,1006.9,0.2,False,2021,10,British Grand Prix
+OCO,Alpine,36.0,3.0,HARD,17.0,True,1,11.0,True,,93.166,False,False,30.1,49.4,37.5,1006.8,0.2,False,2021,10,British Grand Prix
+OCO,Alpine,37.0,3.0,HARD,18.0,True,1,11.0,True,,93.051,False,False,30.0,49.3,37.6,1006.8,0.3,False,2021,10,British Grand Prix
+OCO,Alpine,38.0,3.0,HARD,19.0,True,1,11.0,True,,92.855,False,False,29.7,49.2,38.1,1006.8,0.1,False,2021,10,British Grand Prix
+OCO,Alpine,39.0,3.0,HARD,20.0,True,1,10.0,True,,92.845,False,False,29.7,49.2,37.5,1006.8,0.3,False,2021,10,British Grand Prix
+OCO,Alpine,40.0,3.0,HARD,21.0,True,1,10.0,True,,92.497,False,False,29.7,49.7,37.7,1006.7,0.2,False,2021,10,British Grand Prix
+OCO,Alpine,41.0,3.0,HARD,22.0,True,1,10.0,True,,92.622,False,False,29.9,49.7,37.3,1006.7,0.3,False,2021,10,British Grand Prix
+OCO,Alpine,42.0,3.0,HARD,23.0,True,1,10.0,True,,92.588,False,False,29.8,49.6,37.7,1006.7,0.2,False,2021,10,British Grand Prix
+OCO,Alpine,43.0,3.0,HARD,24.0,True,1,10.0,True,,92.492,False,False,29.8,49.1,38.4,1006.8,0.3,False,2021,10,British Grand Prix
+OCO,Alpine,44.0,3.0,HARD,25.0,True,1,10.0,True,,92.522,False,False,30.0,49.3,36.7,1006.6,0.1,False,2021,10,British Grand Prix
+OCO,Alpine,45.0,3.0,HARD,26.0,True,1,10.0,True,,92.236,False,False,29.8,49.2,37.1,1006.6,0.2,False,2021,10,British Grand Prix
+OCO,Alpine,46.0,3.0,HARD,27.0,True,1,10.0,True,,92.612,False,False,29.7,49.2,36.3,1006.6,0.7,False,2021,10,British Grand Prix
+OCO,Alpine,47.0,3.0,HARD,28.0,True,12,9.0,True,,92.4,False,False,29.8,49.2,36.1,1006.6,0.6,False,2021,10,British Grand Prix
+OCO,Alpine,48.0,3.0,HARD,29.0,True,1,9.0,True,,92.21,False,False,29.8,49.0,35.9,1006.7,0.8,False,2021,10,British Grand Prix
+OCO,Alpine,49.0,3.0,HARD,30.0,True,1,9.0,True,,92.349,False,False,29.7,48.6,36.3,1006.7,0.5,False,2021,10,British Grand Prix
+OCO,Alpine,50.0,3.0,HARD,31.0,True,1,9.0,True,,92.244,False,False,29.5,48.6,36.3,1006.7,0.6,False,2021,10,British Grand Prix
+OCO,Alpine,51.0,3.0,HARD,32.0,True,1,9.0,True,,92.738,False,False,29.9,48.6,36.4,1006.6,0.5,False,2021,10,British Grand Prix
+OCO,Alpine,52.0,3.0,HARD,33.0,True,1,9.0,True,,92.804,False,False,29.9,48.3,36.7,1006.6,0.7,False,2021,10,British Grand Prix
+TSU,AlphaTauri,1.0,1.0,MEDIUM,1.0,True,124,15.0,False,,144.225,False,False,29.0,51.8,38.5,1007.4,0.6,False,2021,10,British Grand Prix
+TSU,AlphaTauri,2.0,1.0,MEDIUM,2.0,True,45,15.0,False,,172.335,True,False,29.0,51.5,38.4,1007.6,0.5,False,2021,10,British Grand Prix
+TSU,AlphaTauri,3.0,2.0,MEDIUM,3.0,False,1,15.0,False,,,False,True,29.8,51.4,34.6,1007.1,0.2,False,2021,10,British Grand Prix
+TSU,AlphaTauri,4.0,2.0,MEDIUM,4.0,False,12,14.0,True,,120.737,False,False,29.6,50.6,36.4,1007.1,0.3,False,2021,10,British Grand Prix
+TSU,AlphaTauri,5.0,2.0,MEDIUM,5.0,False,1,15.0,True,,97.689,False,False,29.3,50.6,37.1,1007.3,0.3,False,2021,10,British Grand Prix
+TSU,AlphaTauri,6.0,2.0,MEDIUM,6.0,False,1,15.0,True,,95.655,False,False,29.3,50.8,37.6,1007.2,0.0,False,2021,10,British Grand Prix
+TSU,AlphaTauri,7.0,2.0,MEDIUM,7.0,False,1,15.0,True,,95.51,False,False,29.6,50.9,36.8,1007.1,0.1,False,2021,10,British Grand Prix
+TSU,AlphaTauri,8.0,2.0,MEDIUM,8.0,False,1,15.0,True,,95.609,False,False,29.7,50.9,36.3,1007.1,0.2,False,2021,10,British Grand Prix
+TSU,AlphaTauri,9.0,2.0,MEDIUM,9.0,False,1,15.0,True,,95.213,False,False,29.8,50.8,37.0,1007.1,0.4,False,2021,10,British Grand Prix
+TSU,AlphaTauri,10.0,2.0,MEDIUM,10.0,False,1,15.0,True,,94.806,False,False,29.8,51.1,37.0,1007.2,0.2,False,2021,10,British Grand Prix
+TSU,AlphaTauri,11.0,2.0,MEDIUM,11.0,False,1,15.0,True,,94.936,False,False,29.8,51.3,35.4,1007.1,0.5,False,2021,10,British Grand Prix
+TSU,AlphaTauri,12.0,2.0,MEDIUM,12.0,False,1,15.0,True,,94.687,False,False,29.9,50.4,36.7,1007.1,0.1,False,2021,10,British Grand Prix
+TSU,AlphaTauri,13.0,2.0,MEDIUM,13.0,False,1,15.0,True,,95.31,False,False,29.8,50.9,36.7,1007.1,0.3,False,2021,10,British Grand Prix
+TSU,AlphaTauri,14.0,2.0,MEDIUM,14.0,False,1,15.0,True,,94.639,False,False,29.9,50.9,36.8,1007.2,0.4,False,2021,10,British Grand Prix
+TSU,AlphaTauri,15.0,2.0,MEDIUM,15.0,False,1,15.0,True,,94.299,False,False,29.6,50.9,36.5,1007.2,0.2,False,2021,10,British Grand Prix
+TSU,AlphaTauri,16.0,2.0,MEDIUM,16.0,False,1,15.0,True,,94.542,False,False,29.6,50.8,36.1,1007.0,0.1,False,2021,10,British Grand Prix
+TSU,AlphaTauri,17.0,2.0,MEDIUM,17.0,False,1,15.0,True,,94.283,False,False,29.8,49.9,35.8,1007.0,0.1,False,2021,10,British Grand Prix
+TSU,AlphaTauri,18.0,2.0,MEDIUM,18.0,False,1,15.0,True,,94.152,False,False,29.8,49.9,36.3,1007.1,0.3,False,2021,10,British Grand Prix
+TSU,AlphaTauri,19.0,2.0,MEDIUM,19.0,False,1,12.0,True,,93.552,False,False,29.7,50.8,35.9,1007.0,0.3,False,2021,10,British Grand Prix
+TSU,AlphaTauri,20.0,2.0,MEDIUM,20.0,False,1,11.0,True,,93.125,False,False,29.7,50.5,36.2,1007.1,0.7,False,2021,10,British Grand Prix
+TSU,AlphaTauri,21.0,2.0,MEDIUM,21.0,False,1,11.0,True,,93.724,False,False,29.7,50.4,36.3,1007.1,0.4,False,2021,10,British Grand Prix
+TSU,AlphaTauri,22.0,2.0,MEDIUM,22.0,False,1,11.0,True,,93.485,False,False,29.6,50.4,36.9,1007.0,0.3,False,2021,10,British Grand Prix
+TSU,AlphaTauri,23.0,2.0,MEDIUM,23.0,False,1,11.0,True,,93.458,False,False,30.1,50.5,36.4,1007.0,0.2,False,2021,10,British Grand Prix
+TSU,AlphaTauri,24.0,2.0,MEDIUM,24.0,False,1,9.0,True,,92.873,False,False,29.9,50.4,36.0,1007.0,0.2,False,2021,10,British Grand Prix
+TSU,AlphaTauri,25.0,2.0,MEDIUM,25.0,False,1,8.0,True,,92.681,False,False,29.9,49.8,36.5,1006.9,0.2,False,2021,10,British Grand Prix
+TSU,AlphaTauri,26.0,2.0,MEDIUM,26.0,False,1,8.0,True,,92.578,False,False,29.8,49.5,37.5,1006.9,0.3,False,2021,10,British Grand Prix
+TSU,AlphaTauri,27.0,2.0,MEDIUM,27.0,False,1,8.0,True,,92.577,False,False,29.8,49.6,37.1,1006.9,0.6,False,2021,10,British Grand Prix
+TSU,AlphaTauri,28.0,2.0,MEDIUM,28.0,False,1,8.0,True,,92.671,False,False,29.8,49.8,37.8,1006.8,0.6,False,2021,10,British Grand Prix
+TSU,AlphaTauri,29.0,2.0,MEDIUM,29.0,False,1,7.0,True,,93.574,False,False,29.8,49.7,37.0,1007.0,0.8,False,2021,10,British Grand Prix
+TSU,AlphaTauri,30.0,2.0,MEDIUM,30.0,False,1,7.0,False,,92.682,True,False,29.8,49.6,37.3,1006.8,0.2,False,2021,10,British Grand Prix
+TSU,AlphaTauri,31.0,3.0,HARD,1.0,True,1,13.0,False,,113.783,False,True,29.8,49.5,37.9,1006.9,0.2,False,2021,10,British Grand Prix
+TSU,AlphaTauri,32.0,3.0,HARD,2.0,True,1,13.0,True,,92.942,False,False,29.7,50.1,38.4,1006.9,0.2,False,2021,10,British Grand Prix
+TSU,AlphaTauri,33.0,3.0,HARD,3.0,True,1,13.0,True,,93.635,False,False,29.7,49.8,37.5,1006.9,0.1,False,2021,10,British Grand Prix
+TSU,AlphaTauri,34.0,3.0,HARD,4.0,True,1,13.0,True,,93.398,False,False,29.8,49.6,37.3,1006.8,0.1,False,2021,10,British Grand Prix
+TSU,AlphaTauri,35.0,3.0,HARD,5.0,True,1,13.0,True,,93.255,False,False,29.8,49.5,37.3,1006.9,0.2,False,2021,10,British Grand Prix
+TSU,AlphaTauri,36.0,3.0,HARD,6.0,True,1,13.0,True,,93.414,False,False,30.1,49.4,37.5,1006.8,0.2,False,2021,10,British Grand Prix
+TSU,AlphaTauri,37.0,3.0,HARD,7.0,True,1,13.0,True,,93.452,False,False,30.0,49.3,37.6,1006.8,0.3,False,2021,10,British Grand Prix
+TSU,AlphaTauri,38.0,3.0,HARD,8.0,True,1,13.0,True,,93.313,False,False,29.7,49.2,38.1,1006.8,0.1,False,2021,10,British Grand Prix
+TSU,AlphaTauri,39.0,3.0,HARD,9.0,True,1,12.0,True,,93.572,False,False,29.7,49.2,37.5,1006.8,0.3,False,2021,10,British Grand Prix
+TSU,AlphaTauri,40.0,3.0,HARD,10.0,True,1,12.0,True,,92.919,False,False,29.7,49.7,37.7,1006.7,0.2,False,2021,10,British Grand Prix
+TSU,AlphaTauri,41.0,3.0,HARD,11.0,True,1,12.0,True,,93.062,False,False,29.9,49.7,37.3,1006.7,0.3,False,2021,10,British Grand Prix
+TSU,AlphaTauri,42.0,3.0,HARD,12.0,True,1,12.0,True,,93.071,False,False,29.8,49.6,37.7,1006.7,0.2,False,2021,10,British Grand Prix
+TSU,AlphaTauri,43.0,3.0,HARD,13.0,True,1,13.0,True,,93.949,False,False,30.0,49.3,37.2,1006.7,0.1,False,2021,10,British Grand Prix
+TSU,AlphaTauri,44.0,3.0,HARD,14.0,True,1,13.0,True,,92.359,False,False,30.0,49.3,36.7,1006.6,0.1,False,2021,10,British Grand Prix
+TSU,AlphaTauri,45.0,3.0,HARD,15.0,True,1,13.0,True,,92.667,False,False,29.8,49.2,37.4,1006.6,0.4,False,2021,10,British Grand Prix
+TSU,AlphaTauri,46.0,3.0,HARD,16.0,True,12,12.0,True,,92.319,False,False,29.7,49.2,36.3,1006.6,0.7,False,2021,10,British Grand Prix
+TSU,AlphaTauri,47.0,3.0,HARD,17.0,True,21,11.0,True,,92.253,False,False,29.8,49.2,36.1,1006.6,0.6,False,2021,10,British Grand Prix
+TSU,AlphaTauri,48.0,3.0,HARD,18.0,True,1,11.0,True,,91.559,False,False,29.8,49.0,35.9,1006.7,0.8,False,2021,10,British Grand Prix
+TSU,AlphaTauri,49.0,3.0,HARD,19.0,True,1,10.0,True,,91.209,False,False,29.7,48.6,36.3,1006.7,0.5,False,2021,10,British Grand Prix
+TSU,AlphaTauri,50.0,3.0,HARD,20.0,True,1,10.0,True,,90.886,False,False,29.5,48.6,36.3,1006.7,0.6,False,2021,10,British Grand Prix
+TSU,AlphaTauri,51.0,3.0,HARD,21.0,True,1,10.0,True,,90.826,False,False,29.9,48.6,36.4,1006.6,0.5,False,2021,10,British Grand Prix
+TSU,AlphaTauri,52.0,3.0,HARD,22.0,True,1,10.0,True,,91.101,False,False,29.9,48.3,36.7,1006.6,0.7,False,2021,10,British Grand Prix
+GAS,AlphaTauri,1.0,1.0,MEDIUM,1.0,True,124,12.0,False,,139.081,False,False,29.0,51.8,38.5,1007.4,0.6,False,2021,10,British Grand Prix
+GAS,AlphaTauri,2.0,1.0,MEDIUM,2.0,True,45,12.0,False,,168.344,True,False,29.0,51.6,38.5,1007.4,0.8,False,2021,10,British Grand Prix
+GAS,AlphaTauri,3.0,2.0,MEDIUM,3.0,False,1,12.0,False,,,False,True,29.8,51.4,34.6,1007.1,0.2,False,2021,10,British Grand Prix
+GAS,AlphaTauri,4.0,2.0,MEDIUM,4.0,False,12,12.0,True,,128.686,False,False,29.6,50.6,36.4,1007.1,0.3,False,2021,10,British Grand Prix
+GAS,AlphaTauri,5.0,2.0,MEDIUM,5.0,False,1,12.0,True,,96.555,False,False,29.3,50.6,37.1,1007.3,0.3,False,2021,10,British Grand Prix
+GAS,AlphaTauri,6.0,2.0,MEDIUM,6.0,False,1,11.0,True,,94.385,False,False,29.3,50.8,37.6,1007.2,0.0,False,2021,10,British Grand Prix
+GAS,AlphaTauri,7.0,2.0,MEDIUM,7.0,False,1,11.0,True,,95.21,False,False,29.6,50.9,36.8,1007.1,0.1,False,2021,10,British Grand Prix
+GAS,AlphaTauri,8.0,2.0,MEDIUM,8.0,False,1,11.0,True,,95.158,False,False,29.7,50.9,36.3,1007.1,0.2,False,2021,10,British Grand Prix
+GAS,AlphaTauri,9.0,2.0,MEDIUM,9.0,False,1,11.0,True,,94.927,False,False,29.8,50.8,37.0,1007.1,0.4,False,2021,10,British Grand Prix
+GAS,AlphaTauri,10.0,2.0,MEDIUM,10.0,False,1,11.0,True,,94.729,False,False,29.8,51.1,37.0,1007.2,0.2,False,2021,10,British Grand Prix
+GAS,AlphaTauri,11.0,2.0,MEDIUM,11.0,False,1,11.0,True,,94.537,False,False,29.8,51.3,35.4,1007.1,0.5,False,2021,10,British Grand Prix
+GAS,AlphaTauri,12.0,2.0,MEDIUM,12.0,False,1,11.0,True,,94.825,False,False,29.9,50.4,36.7,1007.1,0.1,False,2021,10,British Grand Prix
+GAS,AlphaTauri,13.0,2.0,MEDIUM,13.0,False,1,11.0,True,,94.958,False,False,29.8,50.4,36.8,1007.2,0.3,False,2021,10,British Grand Prix
+GAS,AlphaTauri,14.0,2.0,MEDIUM,14.0,False,1,11.0,True,,94.588,False,False,29.9,50.9,36.8,1007.2,0.4,False,2021,10,British Grand Prix
+GAS,AlphaTauri,15.0,2.0,MEDIUM,15.0,False,1,11.0,True,,94.227,False,False,29.6,50.9,36.5,1007.2,0.2,False,2021,10,British Grand Prix
+GAS,AlphaTauri,16.0,2.0,MEDIUM,16.0,False,1,11.0,True,,94.314,False,False,29.6,50.8,36.1,1007.0,0.1,False,2021,10,British Grand Prix
+GAS,AlphaTauri,17.0,2.0,MEDIUM,17.0,False,1,11.0,True,,94.135,False,False,29.8,49.9,35.8,1007.0,0.1,False,2021,10,British Grand Prix
+GAS,AlphaTauri,18.0,2.0,MEDIUM,18.0,False,1,12.0,True,,94.26,False,False,29.8,49.9,36.3,1007.1,0.3,False,2021,10,British Grand Prix
+GAS,AlphaTauri,19.0,2.0,MEDIUM,19.0,False,1,10.0,True,,92.96,False,False,29.7,50.8,35.9,1007.0,0.3,False,2021,10,British Grand Prix
+GAS,AlphaTauri,20.0,2.0,MEDIUM,20.0,False,1,9.0,True,,92.932,False,False,29.7,50.8,36.2,1007.0,0.8,False,2021,10,British Grand Prix
+GAS,AlphaTauri,21.0,2.0,MEDIUM,21.0,False,1,8.0,True,,92.788,False,False,29.7,50.4,36.3,1007.1,0.4,False,2021,10,British Grand Prix
+GAS,AlphaTauri,22.0,2.0,MEDIUM,22.0,False,1,8.0,True,,92.933,False,False,29.6,50.4,36.9,1007.0,0.3,False,2021,10,British Grand Prix
+GAS,AlphaTauri,23.0,2.0,MEDIUM,23.0,False,1,8.0,True,,92.925,False,False,30.1,50.5,36.4,1007.0,0.2,False,2021,10,British Grand Prix
+GAS,AlphaTauri,24.0,2.0,MEDIUM,24.0,False,1,7.0,True,,92.855,False,False,29.9,50.4,36.0,1007.0,0.2,False,2021,10,British Grand Prix
+GAS,AlphaTauri,25.0,2.0,MEDIUM,25.0,False,1,6.0,True,,92.784,False,False,29.9,49.8,36.5,1006.9,0.2,False,2021,10,British Grand Prix
+GAS,AlphaTauri,26.0,2.0,MEDIUM,26.0,False,1,6.0,True,,92.764,False,False,29.8,49.5,37.5,1006.9,0.3,False,2021,10,British Grand Prix
+GAS,AlphaTauri,27.0,2.0,MEDIUM,27.0,False,1,6.0,True,,93.201,False,False,29.8,49.6,37.1,1006.9,0.6,False,2021,10,British Grand Prix
+GAS,AlphaTauri,28.0,2.0,MEDIUM,28.0,False,1,6.0,False,,92.66,True,False,29.8,49.8,37.8,1006.8,0.6,False,2021,10,British Grand Prix
+GAS,AlphaTauri,29.0,3.0,HARD,1.0,True,1,11.0,False,,113.002,False,True,29.8,49.7,37.0,1007.0,0.8,False,2021,10,British Grand Prix
+GAS,AlphaTauri,30.0,3.0,HARD,2.0,True,1,11.0,True,,92.686,False,False,29.8,49.6,37.3,1006.8,0.2,False,2021,10,British Grand Prix
+GAS,AlphaTauri,31.0,3.0,HARD,3.0,True,1,10.0,True,,92.836,False,False,29.8,49.5,37.9,1006.9,0.2,False,2021,10,British Grand Prix
+GAS,AlphaTauri,32.0,3.0,HARD,4.0,True,1,10.0,True,,93.166,False,False,29.7,50.1,38.4,1006.9,0.2,False,2021,10,British Grand Prix
+GAS,AlphaTauri,33.0,3.0,HARD,5.0,True,1,10.0,True,,93.508,False,False,29.7,49.8,37.5,1006.9,0.1,False,2021,10,British Grand Prix
+GAS,AlphaTauri,34.0,3.0,HARD,6.0,True,1,10.0,True,,93.037,False,False,29.7,49.8,37.4,1006.8,0.1,False,2021,10,British Grand Prix
+GAS,AlphaTauri,35.0,3.0,HARD,7.0,True,1,10.0,True,,93.125,False,False,29.8,49.5,37.3,1006.9,0.2,False,2021,10,British Grand Prix
+GAS,AlphaTauri,36.0,3.0,HARD,8.0,True,1,10.0,True,,93.17,False,False,30.1,49.4,37.5,1006.8,0.2,False,2021,10,British Grand Prix
+GAS,AlphaTauri,37.0,3.0,HARD,9.0,True,1,10.0,True,,93.228,False,False,30.0,49.3,37.6,1006.8,0.3,False,2021,10,British Grand Prix
+GAS,AlphaTauri,38.0,3.0,HARD,10.0,True,1,10.0,True,,92.907,False,False,29.7,49.2,38.1,1006.8,0.1,False,2021,10,British Grand Prix
+GAS,AlphaTauri,39.0,3.0,HARD,11.0,True,1,9.0,True,,92.505,False,False,29.7,49.2,37.5,1006.8,0.3,False,2021,10,British Grand Prix
+GAS,AlphaTauri,40.0,3.0,HARD,12.0,True,1,9.0,True,,92.565,False,False,29.7,49.7,37.7,1006.7,0.2,False,2021,10,British Grand Prix
+GAS,AlphaTauri,41.0,3.0,HARD,13.0,True,1,9.0,True,,92.544,False,False,29.9,49.7,37.3,1006.7,0.3,False,2021,10,British Grand Prix
+GAS,AlphaTauri,42.0,3.0,HARD,14.0,True,1,9.0,True,,92.752,False,False,29.8,49.6,37.7,1006.7,0.2,False,2021,10,British Grand Prix
+GAS,AlphaTauri,43.0,3.0,HARD,15.0,True,1,9.0,True,,92.414,False,False,29.8,49.1,38.4,1006.8,0.3,False,2021,10,British Grand Prix
+GAS,AlphaTauri,44.0,3.0,HARD,16.0,True,1,9.0,True,,92.402,False,False,30.0,49.3,36.7,1006.6,0.1,False,2021,10,British Grand Prix
+GAS,AlphaTauri,45.0,3.0,HARD,17.0,True,1,9.0,True,,92.109,False,False,29.8,49.2,37.1,1006.6,0.2,False,2021,10,British Grand Prix
+GAS,AlphaTauri,46.0,3.0,HARD,18.0,True,1,9.0,False,,93.003,True,False,29.7,49.2,36.3,1006.6,0.7,False,2021,10,British Grand Prix
+GAS,AlphaTauri,47.0,4.0,SOFT,1.0,True,12,14.0,False,,110.418,False,True,29.8,49.2,36.1,1006.6,0.6,False,2021,10,British Grand Prix
+GAS,AlphaTauri,48.0,4.0,SOFT,2.0,True,1,13.0,True,,90.74,False,False,29.8,49.0,35.9,1006.7,0.8,False,2021,10,British Grand Prix
+GAS,AlphaTauri,49.0,4.0,SOFT,3.0,True,1,12.0,True,,92.093,False,False,29.7,48.6,36.3,1006.7,0.5,False,2021,10,British Grand Prix
+GAS,AlphaTauri,50.0,4.0,SOFT,4.0,True,1,11.0,True,,90.995,False,False,29.5,48.6,36.3,1006.7,0.6,False,2021,10,British Grand Prix
+GAS,AlphaTauri,51.0,4.0,SOFT,5.0,True,1,11.0,True,,90.494,False,False,29.9,48.6,36.4,1006.6,0.5,False,2021,10,British Grand Prix
+GAS,AlphaTauri,52.0,4.0,SOFT,6.0,True,1,11.0,True,,90.266,False,False,29.9,48.3,36.7,1006.6,0.7,False,2021,10,British Grand Prix
+RUS,Williams,1.0,1.0,MEDIUM,1.0,True,124,14.0,False,,142.688,False,False,29.0,51.8,38.5,1007.4,0.6,False,2021,10,British Grand Prix
+RUS,Williams,2.0,1.0,MEDIUM,2.0,True,45,14.0,False,,171.364,True,False,29.0,51.5,38.4,1007.6,0.5,False,2021,10,British Grand Prix
+RUS,Williams,3.0,2.0,MEDIUM,1.0,True,1,14.0,False,,,False,True,29.8,51.4,34.6,1007.1,0.2,False,2021,10,British Grand Prix
+RUS,Williams,4.0,2.0,MEDIUM,2.0,True,12,13.0,True,,122.552,False,False,29.6,50.6,36.4,1007.1,0.3,False,2021,10,British Grand Prix
+RUS,Williams,5.0,2.0,MEDIUM,3.0,True,1,13.0,True,,96.865,False,False,29.3,50.6,37.1,1007.3,0.3,False,2021,10,British Grand Prix
+RUS,Williams,6.0,2.0,MEDIUM,4.0,True,1,13.0,True,,95.26,False,False,29.3,50.8,37.6,1007.2,0.0,False,2021,10,British Grand Prix
+RUS,Williams,7.0,2.0,MEDIUM,5.0,True,1,14.0,True,,96.469,False,False,29.6,50.9,36.8,1007.1,0.1,False,2021,10,British Grand Prix
+RUS,Williams,8.0,2.0,MEDIUM,6.0,True,1,14.0,True,,95.577,False,False,29.7,50.9,36.3,1007.1,0.2,False,2021,10,British Grand Prix
+RUS,Williams,9.0,2.0,MEDIUM,7.0,True,1,14.0,True,,95.192,False,False,29.8,50.8,37.0,1007.1,0.4,False,2021,10,British Grand Prix
+RUS,Williams,10.0,2.0,MEDIUM,8.0,True,1,14.0,True,,94.723,False,False,29.8,51.1,37.0,1007.2,0.2,False,2021,10,British Grand Prix
+RUS,Williams,11.0,2.0,MEDIUM,9.0,True,1,14.0,True,,94.878,False,False,29.8,51.3,35.4,1007.1,0.5,False,2021,10,British Grand Prix
+RUS,Williams,12.0,2.0,MEDIUM,10.0,True,1,14.0,True,,94.754,False,False,29.9,50.4,36.7,1007.1,0.1,False,2021,10,British Grand Prix
+RUS,Williams,13.0,2.0,MEDIUM,11.0,True,1,14.0,True,,95.352,False,False,29.8,50.4,36.8,1007.2,0.3,False,2021,10,British Grand Prix
+RUS,Williams,14.0,2.0,MEDIUM,12.0,True,1,14.0,True,,94.693,False,False,29.9,50.9,36.8,1007.2,0.4,False,2021,10,British Grand Prix
+RUS,Williams,15.0,2.0,MEDIUM,13.0,True,1,14.0,True,,94.282,False,False,29.6,50.9,36.5,1007.2,0.2,False,2021,10,British Grand Prix
+RUS,Williams,16.0,2.0,MEDIUM,14.0,True,1,14.0,True,,94.385,False,False,29.6,50.8,36.1,1007.0,0.1,False,2021,10,British Grand Prix
+RUS,Williams,17.0,2.0,MEDIUM,15.0,True,1,14.0,True,,94.122,False,False,29.8,49.9,35.8,1007.0,0.1,False,2021,10,British Grand Prix
+RUS,Williams,18.0,2.0,MEDIUM,16.0,True,1,14.0,False,,92.972,True,False,29.8,49.9,36.3,1007.1,0.3,False,2021,10,British Grand Prix
+RUS,Williams,19.0,3.0,HARD,1.0,True,1,16.0,False,,111.666,False,True,29.7,50.8,35.9,1007.0,0.3,False,2021,10,British Grand Prix
+RUS,Williams,20.0,3.0,HARD,2.0,True,1,15.0,True,,93.23,False,False,29.7,50.5,36.2,1007.1,0.7,False,2021,10,British Grand Prix
+RUS,Williams,21.0,3.0,HARD,3.0,True,1,15.0,True,,93.563,False,False,29.7,50.4,36.3,1007.1,0.4,False,2021,10,British Grand Prix
+RUS,Williams,22.0,3.0,HARD,4.0,True,1,15.0,True,,93.716,False,False,29.6,50.4,36.9,1007.0,0.3,False,2021,10,British Grand Prix
+RUS,Williams,23.0,3.0,HARD,5.0,True,1,15.0,True,,93.883,False,False,30.1,50.5,36.4,1007.0,0.2,False,2021,10,British Grand Prix
+RUS,Williams,24.0,3.0,HARD,6.0,True,1,14.0,True,,93.831,False,False,29.9,50.4,36.0,1007.0,0.2,False,2021,10,British Grand Prix
+RUS,Williams,25.0,3.0,HARD,7.0,True,1,14.0,True,,93.295,False,False,29.8,49.4,37.2,1007.0,0.1,False,2021,10,British Grand Prix
+RUS,Williams,26.0,3.0,HARD,8.0,True,1,14.0,True,,93.467,False,False,29.8,49.5,37.5,1006.9,0.3,False,2021,10,British Grand Prix
+RUS,Williams,27.0,3.0,HARD,9.0,True,1,14.0,True,,93.292,False,False,29.8,49.8,37.4,1006.9,0.2,False,2021,10,British Grand Prix
+RUS,Williams,28.0,3.0,HARD,10.0,True,1,14.0,True,,93.256,False,False,29.8,49.8,37.8,1006.8,0.6,False,2021,10,British Grand Prix
+RUS,Williams,29.0,3.0,HARD,11.0,True,1,14.0,True,,94.063,False,False,29.8,49.9,37.1,1007.0,0.5,False,2021,10,British Grand Prix
+RUS,Williams,30.0,3.0,HARD,12.0,True,1,14.0,True,,93.578,False,False,29.8,49.6,37.3,1006.8,0.2,False,2021,10,British Grand Prix
+RUS,Williams,31.0,3.0,HARD,13.0,True,1,14.0,True,,93.855,False,False,29.8,49.5,37.9,1006.9,0.2,False,2021,10,British Grand Prix
+RUS,Williams,32.0,3.0,HARD,14.0,True,1,14.0,True,,93.566,False,False,29.7,50.1,38.4,1006.9,0.2,False,2021,10,British Grand Prix
+RUS,Williams,33.0,3.0,HARD,15.0,True,1,14.0,True,,93.176,False,False,29.7,49.8,37.5,1006.9,0.1,False,2021,10,British Grand Prix
+RUS,Williams,34.0,3.0,HARD,16.0,True,1,14.0,True,,93.165,False,False,29.8,49.6,37.3,1006.8,0.1,False,2021,10,British Grand Prix
+RUS,Williams,35.0,3.0,HARD,17.0,True,1,14.0,True,,93.269,False,False,29.8,49.5,37.3,1006.9,0.2,False,2021,10,British Grand Prix
+RUS,Williams,36.0,3.0,HARD,18.0,True,1,14.0,True,,93.4,False,False,30.1,49.4,37.5,1006.8,0.2,False,2021,10,British Grand Prix
+RUS,Williams,37.0,3.0,HARD,19.0,True,1,14.0,True,,93.302,False,False,30.0,49.3,37.6,1006.8,0.3,False,2021,10,British Grand Prix
+RUS,Williams,38.0,3.0,HARD,20.0,True,1,14.0,True,,93.2,False,False,29.7,49.2,38.1,1006.8,0.1,False,2021,10,British Grand Prix
+RUS,Williams,39.0,3.0,HARD,21.0,True,1,13.0,True,,93.388,False,False,29.7,49.2,37.5,1006.8,0.3,False,2021,10,British Grand Prix
+RUS,Williams,40.0,3.0,HARD,22.0,True,1,13.0,True,,93.1,False,False,29.7,49.7,37.7,1006.7,0.2,False,2021,10,British Grand Prix
+RUS,Williams,41.0,3.0,HARD,23.0,True,1,14.0,True,,93.72,False,False,29.9,49.7,37.3,1006.7,0.3,False,2021,10,British Grand Prix
+RUS,Williams,42.0,3.0,HARD,24.0,True,1,14.0,True,,93.238,False,False,29.8,49.6,37.7,1006.7,0.2,False,2021,10,British Grand Prix
+RUS,Williams,43.0,3.0,HARD,25.0,True,1,14.0,True,,92.936,False,False,30.0,49.3,37.2,1006.7,0.1,False,2021,10,British Grand Prix
+RUS,Williams,44.0,3.0,HARD,26.0,True,1,14.0,True,,92.629,False,False,30.0,49.3,36.7,1006.6,0.1,False,2021,10,British Grand Prix
+RUS,Williams,45.0,3.0,HARD,27.0,True,1,14.0,True,,92.597,False,False,29.8,49.2,37.4,1006.6,0.4,False,2021,10,British Grand Prix
+RUS,Williams,46.0,3.0,HARD,28.0,True,12,13.0,True,,92.675,False,False,29.7,49.2,36.3,1006.6,0.7,False,2021,10,British Grand Prix
+RUS,Williams,47.0,3.0,HARD,29.0,True,21,12.0,True,,92.617,False,False,29.8,49.2,36.1,1006.6,0.6,False,2021,10,British Grand Prix
+RUS,Williams,48.0,3.0,HARD,30.0,True,1,12.0,True,,92.424,False,False,29.8,49.0,35.9,1006.7,0.8,False,2021,10,British Grand Prix
+RUS,Williams,49.0,3.0,HARD,31.0,True,1,11.0,True,,92.049,False,False,29.7,48.6,36.3,1006.7,0.5,False,2021,10,British Grand Prix
+RUS,Williams,50.0,3.0,HARD,32.0,True,1,12.0,True,,92.861,False,False,29.5,48.6,36.3,1006.7,0.6,False,2021,10,British Grand Prix
+RUS,Williams,51.0,3.0,HARD,33.0,True,1,12.0,True,,94.423,False,False,29.9,48.6,36.4,1006.6,0.5,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,1.0,1.0,MEDIUM,1.0,True,124,13.0,False,,140.441,False,False,29.0,51.8,38.5,1007.4,0.6,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,2.0,1.0,MEDIUM,2.0,True,45,13.0,False,,169.294,True,False,29.0,51.6,38.5,1007.4,0.8,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,3.0,2.0,MEDIUM,1.0,True,1,13.0,False,,,False,True,29.8,51.4,34.6,1007.1,0.2,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,4.0,2.0,MEDIUM,2.0,True,12,11.0,True,,125.661,False,False,29.6,50.6,36.4,1007.1,0.3,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,5.0,2.0,MEDIUM,3.0,True,1,11.0,True,,96.308,False,False,29.3,50.6,37.1,1007.3,0.3,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,6.0,2.0,MEDIUM,4.0,True,1,12.0,True,,95.876,False,False,29.3,50.8,37.6,1007.2,0.0,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,7.0,2.0,MEDIUM,5.0,True,1,12.0,True,,95.379,False,False,29.6,50.9,36.8,1007.1,0.1,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,8.0,2.0,MEDIUM,6.0,True,1,12.0,True,,95.295,False,False,29.7,50.9,36.3,1007.1,0.2,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,9.0,2.0,MEDIUM,7.0,True,1,13.0,True,,96.091,False,False,29.8,50.8,37.0,1007.1,0.4,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,10.0,2.0,MEDIUM,8.0,True,1,13.0,True,,94.858,False,False,29.8,51.1,37.0,1007.2,0.2,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,11.0,2.0,MEDIUM,9.0,True,1,13.0,True,,94.635,False,False,29.8,51.3,35.4,1007.1,0.5,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,12.0,2.0,MEDIUM,10.0,True,1,13.0,True,,94.917,False,False,29.9,50.4,36.7,1007.1,0.1,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,13.0,2.0,MEDIUM,11.0,True,1,13.0,True,,94.743,False,False,29.8,50.4,36.8,1007.2,0.3,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,14.0,2.0,MEDIUM,12.0,True,1,13.0,True,,94.656,False,False,29.9,50.9,36.8,1007.2,0.4,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,15.0,2.0,MEDIUM,13.0,True,1,13.0,True,,94.571,False,False,29.6,50.9,36.5,1007.2,0.2,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,16.0,2.0,MEDIUM,14.0,True,1,13.0,True,,94.554,False,False,29.6,50.8,36.1,1007.0,0.1,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,17.0,2.0,MEDIUM,15.0,True,1,13.0,True,,94.051,False,False,29.8,49.9,35.8,1007.0,0.1,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,18.0,2.0,MEDIUM,16.0,True,1,13.0,True,,94.331,False,False,29.8,49.9,36.3,1007.1,0.3,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,19.0,2.0,MEDIUM,17.0,True,1,11.0,True,,94.034,False,False,29.7,50.8,35.9,1007.0,0.3,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,20.0,2.0,MEDIUM,18.0,True,1,10.0,True,,93.478,False,False,29.7,50.8,36.2,1007.0,0.8,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,21.0,2.0,MEDIUM,19.0,True,1,10.0,True,,93.765,False,False,29.7,50.4,36.3,1007.1,0.4,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,22.0,2.0,MEDIUM,20.0,True,1,10.0,True,,93.622,False,False,29.6,50.4,36.9,1007.0,0.3,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,23.0,2.0,MEDIUM,21.0,True,1,10.0,False,,93.119,True,False,30.1,50.5,36.4,1007.0,0.2,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,24.0,3.0,HARD,1.0,True,1,15.0,False,,113.252,False,True,29.9,50.4,36.0,1007.0,0.2,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,25.0,3.0,HARD,2.0,True,1,15.0,True,,93.247,False,False,29.8,49.4,37.2,1007.0,0.1,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,26.0,3.0,HARD,3.0,True,1,15.0,True,,93.205,False,False,29.8,49.5,37.5,1006.9,0.3,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,27.0,3.0,HARD,4.0,True,1,15.0,True,,93.431,False,False,29.8,49.8,37.4,1006.9,0.2,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,28.0,3.0,HARD,5.0,True,1,15.0,True,,93.59,False,False,29.8,49.8,37.8,1006.8,0.6,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,29.0,3.0,HARD,6.0,True,1,15.0,True,,93.867,False,False,29.8,49.9,37.1,1007.0,0.5,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,30.0,3.0,HARD,7.0,True,1,15.0,True,,93.726,False,False,29.8,49.6,37.3,1006.8,0.2,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,31.0,3.0,HARD,8.0,True,1,15.0,True,,93.565,False,False,29.8,49.5,37.9,1006.9,0.2,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,32.0,3.0,HARD,9.0,True,1,15.0,True,,93.729,False,False,29.7,49.9,37.9,1006.8,0.2,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,33.0,3.0,HARD,10.0,True,1,15.0,True,,93.29,False,False,29.7,49.8,37.5,1006.9,0.1,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,34.0,3.0,HARD,11.0,True,1,15.0,True,,93.2,False,False,29.8,49.6,37.3,1006.8,0.1,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,35.0,3.0,HARD,12.0,True,1,15.0,True,,93.257,False,False,29.8,49.5,37.3,1006.9,0.2,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,36.0,3.0,HARD,13.0,True,1,15.0,True,,93.495,False,False,30.1,49.4,37.5,1006.8,0.2,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,37.0,3.0,HARD,14.0,True,1,15.0,True,,93.226,False,False,30.0,49.3,37.6,1006.8,0.3,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,38.0,3.0,HARD,15.0,True,1,15.0,True,,93.08,False,False,29.7,49.2,38.1,1006.8,0.1,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,39.0,3.0,HARD,16.0,True,1,14.0,True,,93.135,False,False,29.7,49.2,37.5,1006.8,0.3,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,40.0,3.0,HARD,17.0,True,1,14.0,True,,92.925,False,False,29.7,49.7,37.7,1006.7,0.2,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,41.0,3.0,HARD,18.0,True,1,15.0,True,,93.924,False,False,29.9,49.7,37.3,1006.7,0.3,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,42.0,3.0,HARD,19.0,True,1,15.0,True,,93.584,False,False,29.8,49.6,37.7,1006.7,0.2,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,43.0,3.0,HARD,20.0,True,1,15.0,True,,92.621,False,False,30.0,49.3,37.2,1006.7,0.1,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,44.0,3.0,HARD,21.0,True,1,15.0,True,,92.817,False,False,30.0,49.3,36.7,1006.6,0.1,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,45.0,3.0,HARD,22.0,True,1,15.0,True,,92.873,False,False,29.8,49.2,37.4,1006.6,0.4,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,46.0,3.0,HARD,23.0,True,12,14.0,True,,92.705,False,False,29.7,49.2,36.3,1006.6,0.7,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,47.0,3.0,HARD,24.0,True,21,13.0,True,,92.668,False,False,29.8,49.2,36.1,1006.6,0.6,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,48.0,3.0,HARD,25.0,True,1,14.0,True,,93.27,False,False,29.8,49.0,35.9,1006.7,0.8,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,49.0,3.0,HARD,26.0,True,1,13.0,True,,92.346,False,False,29.7,48.6,36.3,1006.7,0.5,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,50.0,3.0,HARD,27.0,True,1,13.0,True,,94.269,False,False,29.5,48.6,36.3,1006.7,0.6,False,2021,10,British Grand Prix
+GIO,Alfa Romeo Racing,51.0,3.0,HARD,28.0,True,1,13.0,True,,94.792,False,False,29.9,48.6,36.4,1006.6,0.5,False,2021,10,British Grand Prix
+LAT,Williams,1.0,1.0,MEDIUM,1.0,True,124,17.0,False,,146.229,False,False,29.0,51.8,38.5,1007.4,0.6,False,2021,10,British Grand Prix
+LAT,Williams,2.0,1.0,MEDIUM,2.0,True,45,17.0,False,,174.392,True,False,29.0,51.5,38.4,1007.6,0.5,False,2021,10,British Grand Prix
+LAT,Williams,3.0,2.0,MEDIUM,1.0,True,1,17.0,False,,,False,True,29.8,51.4,34.6,1007.1,0.2,False,2021,10,British Grand Prix
+LAT,Williams,4.0,2.0,MEDIUM,2.0,True,12,17.0,True,,116.501,False,False,29.6,50.6,36.4,1007.1,0.3,False,2021,10,British Grand Prix
+LAT,Williams,5.0,2.0,MEDIUM,3.0,True,1,16.0,True,,97.107,False,False,29.3,50.6,37.1,1007.3,0.3,False,2021,10,British Grand Prix
+LAT,Williams,6.0,2.0,MEDIUM,4.0,True,1,16.0,True,,95.62,False,False,29.3,50.8,37.6,1007.2,0.0,False,2021,10,British Grand Prix
+LAT,Williams,7.0,2.0,MEDIUM,5.0,True,1,16.0,True,,95.773,False,False,29.6,50.9,36.8,1007.1,0.1,False,2021,10,British Grand Prix
+LAT,Williams,8.0,2.0,MEDIUM,6.0,True,1,16.0,True,,95.548,False,False,29.7,50.9,36.3,1007.1,0.2,False,2021,10,British Grand Prix
+LAT,Williams,9.0,2.0,MEDIUM,7.0,True,1,16.0,True,,95.35,False,False,29.8,50.8,37.0,1007.1,0.4,False,2021,10,British Grand Prix
+LAT,Williams,10.0,2.0,MEDIUM,8.0,True,1,16.0,True,,94.984,False,False,29.8,51.1,37.0,1007.2,0.2,False,2021,10,British Grand Prix
+LAT,Williams,11.0,2.0,MEDIUM,9.0,True,1,16.0,True,,94.706,False,False,29.8,51.3,35.4,1007.1,0.5,False,2021,10,British Grand Prix
+LAT,Williams,12.0,2.0,MEDIUM,10.0,True,1,16.0,True,,95.126,False,False,29.9,50.4,36.7,1007.1,0.1,False,2021,10,British Grand Prix
+LAT,Williams,13.0,2.0,MEDIUM,11.0,True,1,16.0,True,,94.897,False,False,29.8,50.9,36.7,1007.1,0.3,False,2021,10,British Grand Prix
+LAT,Williams,14.0,2.0,MEDIUM,12.0,True,1,16.0,True,,94.867,False,False,29.9,50.9,36.8,1007.2,0.4,False,2021,10,British Grand Prix
+LAT,Williams,15.0,2.0,MEDIUM,13.0,True,1,16.0,True,,94.273,False,False,29.6,50.9,36.5,1007.2,0.2,False,2021,10,British Grand Prix
+LAT,Williams,16.0,2.0,MEDIUM,14.0,True,1,16.0,True,,94.48,False,False,29.6,50.8,36.1,1007.0,0.1,False,2021,10,British Grand Prix
+LAT,Williams,17.0,2.0,MEDIUM,15.0,True,1,16.0,True,,94.387,False,False,29.8,49.9,35.8,1007.0,0.1,False,2021,10,British Grand Prix
+LAT,Williams,18.0,2.0,MEDIUM,16.0,True,1,16.0,True,,94.49,False,False,29.8,49.9,36.3,1007.1,0.3,False,2021,10,British Grand Prix
+LAT,Williams,19.0,2.0,MEDIUM,17.0,True,1,13.0,False,,93.034,True,False,29.7,50.8,35.9,1007.0,0.3,False,2021,10,British Grand Prix
+LAT,Williams,20.0,3.0,HARD,1.0,True,1,16.0,False,,112.614,False,True,29.7,50.5,36.2,1007.1,0.7,False,2021,10,British Grand Prix
+LAT,Williams,21.0,3.0,HARD,2.0,True,1,16.0,True,,93.566,False,False,29.7,50.4,36.3,1007.1,0.4,False,2021,10,British Grand Prix
+LAT,Williams,22.0,3.0,HARD,3.0,True,1,16.0,True,,93.515,False,False,29.6,50.4,36.9,1007.0,0.3,False,2021,10,British Grand Prix
+LAT,Williams,23.0,3.0,HARD,4.0,True,1,16.0,True,,93.497,False,False,30.1,50.5,36.9,1007.0,0.2,False,2021,10,British Grand Prix
+LAT,Williams,24.0,3.0,HARD,5.0,True,1,16.0,True,,93.803,False,False,29.9,50.4,36.0,1007.0,0.2,False,2021,10,British Grand Prix
+LAT,Williams,25.0,3.0,HARD,6.0,True,1,16.0,True,,93.6,False,False,29.8,49.4,37.2,1007.0,0.1,False,2021,10,British Grand Prix
+LAT,Williams,26.0,3.0,HARD,7.0,True,1,16.0,True,,93.169,False,False,29.8,49.5,37.5,1006.9,0.3,False,2021,10,British Grand Prix
+LAT,Williams,27.0,3.0,HARD,8.0,True,1,16.0,True,,93.241,False,False,29.8,49.8,37.4,1006.9,0.2,False,2021,10,British Grand Prix
+LAT,Williams,28.0,3.0,HARD,9.0,True,1,16.0,True,,93.452,False,False,29.8,49.8,37.8,1006.8,0.6,False,2021,10,British Grand Prix
+LAT,Williams,29.0,3.0,HARD,10.0,True,1,16.0,True,,93.78,False,False,29.8,49.9,37.1,1007.0,0.5,False,2021,10,British Grand Prix
+LAT,Williams,30.0,3.0,HARD,11.0,True,1,16.0,True,,93.484,False,False,29.8,49.6,37.3,1006.8,0.2,False,2021,10,British Grand Prix
+LAT,Williams,31.0,3.0,HARD,12.0,True,1,16.0,True,,93.654,False,False,29.8,49.5,37.9,1006.9,0.2,False,2021,10,British Grand Prix
+LAT,Williams,32.0,3.0,HARD,13.0,True,1,16.0,True,,93.574,False,False,29.7,49.9,37.9,1006.8,0.2,False,2021,10,British Grand Prix
+LAT,Williams,33.0,3.0,HARD,14.0,True,1,16.0,True,,93.253,False,False,29.7,49.8,37.5,1006.9,0.1,False,2021,10,British Grand Prix
+LAT,Williams,34.0,3.0,HARD,15.0,True,1,16.0,True,,93.339,False,False,29.8,49.6,37.3,1006.8,0.1,False,2021,10,British Grand Prix
+LAT,Williams,35.0,3.0,HARD,16.0,True,1,16.0,True,,93.146,False,False,29.8,49.5,37.3,1006.9,0.2,False,2021,10,British Grand Prix
+LAT,Williams,36.0,3.0,HARD,17.0,True,1,16.0,True,,92.932,False,False,30.1,49.4,37.5,1006.8,0.2,False,2021,10,British Grand Prix
+LAT,Williams,37.0,3.0,HARD,18.0,True,1,16.0,True,,93.255,False,False,30.0,49.3,37.6,1006.8,0.3,False,2021,10,British Grand Prix
+LAT,Williams,38.0,3.0,HARD,19.0,True,1,16.0,True,,92.994,False,False,29.7,49.2,38.1,1006.8,0.1,False,2021,10,British Grand Prix
+LAT,Williams,39.0,3.0,HARD,20.0,True,1,15.0,True,,92.807,False,False,29.7,49.2,37.5,1006.8,0.3,False,2021,10,British Grand Prix
+LAT,Williams,40.0,3.0,HARD,21.0,True,1,16.0,True,,93.468,False,False,29.7,49.7,37.7,1006.7,0.2,False,2021,10,British Grand Prix
+LAT,Williams,41.0,3.0,HARD,22.0,True,1,16.0,True,,92.787,False,False,29.9,49.6,37.4,1006.8,0.2,False,2021,10,British Grand Prix
+LAT,Williams,42.0,3.0,HARD,23.0,True,1,16.0,True,,93.104,False,False,29.8,49.6,37.7,1006.7,0.2,False,2021,10,British Grand Prix
+LAT,Williams,43.0,3.0,HARD,24.0,True,1,16.0,True,,92.765,False,False,30.0,49.3,37.2,1006.7,0.1,False,2021,10,British Grand Prix
+LAT,Williams,44.0,3.0,HARD,25.0,True,1,16.0,True,,92.982,False,False,30.0,49.3,36.7,1006.6,0.1,False,2021,10,British Grand Prix
+LAT,Williams,45.0,3.0,HARD,26.0,True,1,16.0,True,,93.203,False,False,29.8,49.2,37.4,1006.6,0.4,False,2021,10,British Grand Prix
+LAT,Williams,46.0,3.0,HARD,27.0,True,12,15.0,True,,93.142,False,False,29.7,49.2,36.3,1006.6,0.7,False,2021,10,British Grand Prix
+LAT,Williams,47.0,3.0,HARD,28.0,True,1,15.0,True,,93.571,False,False,29.8,49.2,36.1,1006.6,0.6,False,2021,10,British Grand Prix
+LAT,Williams,48.0,3.0,HARD,29.0,True,1,15.0,True,,95.201,False,False,29.8,49.0,35.9,1006.7,0.8,False,2021,10,British Grand Prix
+LAT,Williams,49.0,3.0,HARD,30.0,True,1,14.0,True,,93.043,False,False,29.7,48.6,36.3,1006.7,0.5,False,2021,10,British Grand Prix
+LAT,Williams,50.0,3.0,HARD,31.0,True,1,14.0,True,,92.718,False,False,29.5,48.6,36.7,1006.6,0.5,False,2021,10,British Grand Prix
+LAT,Williams,51.0,3.0,HARD,32.0,True,1,14.0,True,,92.477,False,False,29.9,48.6,36.4,1006.6,0.5,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,1.0,1.0,MEDIUM,1.0,True,124,9.0,False,,136.273,False,False,29.0,51.8,38.5,1007.4,0.6,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,2.0,1.0,MEDIUM,2.0,True,45,9.0,False,,165.159,True,False,29.0,51.6,38.5,1007.4,0.8,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,3.0,2.0,MEDIUM,1.0,True,1,9.0,False,,,False,True,29.8,51.4,34.6,1007.1,0.2,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,4.0,2.0,MEDIUM,2.0,True,12,9.0,True,,139.184,False,False,29.6,50.6,36.7,1007.1,0.3,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,5.0,2.0,MEDIUM,3.0,True,1,10.0,True,,96.398,False,False,29.3,50.6,37.1,1007.3,0.3,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,6.0,2.0,MEDIUM,4.0,True,1,10.0,True,,94.929,False,False,29.3,50.8,37.6,1007.2,0.0,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,7.0,2.0,MEDIUM,5.0,True,1,10.0,True,,95.251,False,False,29.6,50.9,36.8,1007.1,0.1,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,8.0,2.0,MEDIUM,6.0,True,1,10.0,True,,95.003,False,False,29.7,50.9,36.3,1007.1,0.2,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,9.0,2.0,MEDIUM,7.0,True,1,10.0,True,,94.988,False,False,29.8,50.8,37.0,1007.1,0.4,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,10.0,2.0,MEDIUM,8.0,True,1,10.0,True,,94.766,False,False,29.8,51.1,37.0,1007.2,0.2,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,11.0,2.0,MEDIUM,9.0,True,1,10.0,True,,94.554,False,False,29.8,51.3,35.4,1007.1,0.5,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,12.0,2.0,MEDIUM,10.0,True,1,10.0,True,,94.845,False,False,29.9,50.4,36.7,1007.1,0.1,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,13.0,2.0,MEDIUM,11.0,True,1,10.0,True,,94.788,False,False,29.8,50.4,36.8,1007.2,0.3,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,14.0,2.0,MEDIUM,12.0,True,1,10.0,True,,94.681,False,False,29.9,50.9,36.8,1007.2,0.4,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,15.0,2.0,MEDIUM,13.0,True,1,10.0,True,,94.264,False,False,29.6,50.9,36.5,1007.2,0.2,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,16.0,2.0,MEDIUM,14.0,True,1,10.0,True,,94.273,False,False,29.6,50.8,36.1,1007.0,0.1,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,17.0,2.0,MEDIUM,15.0,True,1,10.0,True,,94.142,False,False,29.8,49.9,35.8,1007.0,0.1,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,18.0,2.0,MEDIUM,16.0,True,1,10.0,False,,93.762,True,False,29.8,49.9,36.3,1007.1,0.3,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,19.0,3.0,HARD,1.0,True,1,14.0,False,,112.938,False,True,29.7,50.8,35.9,1007.0,0.3,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,20.0,3.0,HARD,2.0,True,1,14.0,True,,94.157,False,False,29.7,50.5,36.2,1007.1,0.7,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,21.0,3.0,HARD,3.0,True,1,14.0,True,,93.789,False,False,29.7,50.4,36.3,1007.1,0.4,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,22.0,3.0,HARD,4.0,True,1,14.0,True,,93.943,False,False,29.6,50.4,36.9,1007.0,0.3,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,23.0,3.0,HARD,5.0,True,1,14.0,True,,93.939,False,False,30.1,50.5,36.4,1007.0,0.2,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,24.0,3.0,HARD,6.0,True,1,13.0,True,,93.907,False,False,29.9,50.4,36.0,1007.0,0.2,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,25.0,3.0,HARD,7.0,True,1,13.0,True,,93.404,False,False,29.8,49.4,37.2,1007.0,0.1,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,26.0,3.0,HARD,8.0,True,1,13.0,True,,93.609,False,False,29.8,49.5,37.5,1006.9,0.3,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,27.0,3.0,HARD,9.0,True,1,13.0,True,,93.56,False,False,29.8,49.8,37.4,1006.9,0.2,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,28.0,3.0,HARD,10.0,True,1,13.0,True,,93.246,False,False,29.8,49.8,37.8,1006.8,0.6,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,29.0,3.0,HARD,11.0,True,1,13.0,True,,93.378,False,False,29.8,49.9,37.1,1007.0,0.5,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,30.0,3.0,HARD,12.0,True,1,13.0,True,,93.543,False,False,29.8,49.6,37.3,1006.8,0.2,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,31.0,3.0,HARD,13.0,True,1,12.0,True,,93.276,False,False,29.8,49.5,37.9,1006.9,0.2,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,32.0,3.0,HARD,14.0,True,1,12.0,True,,93.057,False,False,29.7,50.1,38.4,1006.9,0.2,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,33.0,3.0,HARD,15.0,True,1,12.0,True,,93.432,False,False,29.7,49.8,37.5,1006.9,0.1,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,34.0,3.0,HARD,16.0,True,1,12.0,True,,93.508,False,False,29.8,49.6,37.3,1006.8,0.1,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,35.0,3.0,HARD,17.0,True,1,12.0,True,,93.381,False,False,29.8,49.5,37.3,1006.9,0.2,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,36.0,3.0,HARD,18.0,True,1,12.0,True,,93.303,False,False,30.1,49.4,37.5,1006.8,0.2,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,37.0,3.0,HARD,19.0,True,1,12.0,True,,93.47,False,False,30.0,49.3,37.6,1006.8,0.3,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,38.0,3.0,HARD,20.0,True,1,12.0,True,,93.331,False,False,29.7,49.2,38.1,1006.8,0.1,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,39.0,3.0,HARD,21.0,True,1,11.0,True,,93.236,False,False,29.7,49.2,37.5,1006.8,0.3,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,40.0,3.0,HARD,22.0,True,1,11.0,True,,93.252,False,False,29.7,49.7,37.7,1006.7,0.2,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,41.0,3.0,HARD,23.0,True,1,11.0,True,,92.931,False,False,29.9,49.7,37.3,1006.7,0.3,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,42.0,3.0,HARD,24.0,True,1,11.0,True,,93.13,False,False,29.8,49.6,37.7,1006.7,0.2,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,43.0,3.0,HARD,25.0,True,1,11.0,True,,93.012,False,False,30.0,49.3,37.2,1006.7,0.1,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,44.0,3.0,HARD,26.0,True,1,11.0,True,,92.531,False,False,30.0,49.3,36.7,1006.6,0.1,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,45.0,3.0,HARD,27.0,True,1,11.0,True,,92.345,False,False,29.8,49.2,37.4,1006.6,0.4,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,46.0,3.0,HARD,28.0,True,12,16.0,True,,102.269,False,False,29.7,49.2,36.3,1006.6,0.7,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,47.0,3.0,HARD,29.0,True,1,16.0,True,,96.555,False,False,29.8,49.2,36.1,1006.6,0.6,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,48.0,3.0,HARD,30.0,True,1,16.0,True,,91.895,False,False,29.8,49.0,35.9,1006.7,0.8,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,49.0,3.0,HARD,31.0,True,1,15.0,True,,92.275,False,False,29.7,48.6,36.3,1006.7,0.5,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,50.0,3.0,HARD,32.0,True,1,15.0,True,,92.012,False,False,29.5,48.6,36.7,1006.6,0.5,False,2021,10,British Grand Prix
+RAI,Alfa Romeo Racing,51.0,3.0,HARD,33.0,True,1,15.0,True,,92.537,False,False,29.9,48.6,36.4,1006.6,0.5,False,2021,10,British Grand Prix
+PER,Red Bull Racing,1.0,1.0,HARD,1.0,True,124,19.0,False,,149.563,False,True,29.0,51.8,38.5,1007.4,0.6,False,2021,10,British Grand Prix
+PER,Red Bull Racing,2.0,1.0,HARD,2.0,True,45,19.0,False,,174.839,True,False,29.0,51.5,38.4,1007.6,0.5,False,2021,10,British Grand Prix
+PER,Red Bull Racing,3.0,2.0,HARD,3.0,False,1,19.0,False,,,False,True,29.8,51.4,34.6,1007.1,0.2,False,2021,10,British Grand Prix
+PER,Red Bull Racing,4.0,2.0,HARD,4.0,False,12,16.0,True,,102.651,False,False,29.6,50.6,36.4,1007.1,0.3,False,2021,10,British Grand Prix
+PER,Red Bull Racing,5.0,2.0,HARD,5.0,False,1,14.0,True,,95.983,False,False,29.3,50.6,37.1,1007.3,0.3,False,2021,10,British Grand Prix
+PER,Red Bull Racing,6.0,2.0,HARD,6.0,False,1,14.0,True,,95.256,False,False,29.3,50.8,37.6,1007.2,0.0,False,2021,10,British Grand Prix
+PER,Red Bull Racing,7.0,2.0,HARD,7.0,False,1,13.0,True,,94.763,False,False,29.6,50.9,36.8,1007.1,0.1,False,2021,10,British Grand Prix
+PER,Red Bull Racing,8.0,2.0,HARD,8.0,False,1,13.0,True,,94.882,False,False,29.7,50.9,36.3,1007.1,0.2,False,2021,10,British Grand Prix
+PER,Red Bull Racing,9.0,2.0,HARD,9.0,False,1,12.0,True,,94.058,False,False,29.8,50.8,37.0,1007.1,0.4,False,2021,10,British Grand Prix
+PER,Red Bull Racing,10.0,2.0,HARD,10.0,False,1,12.0,True,,94.621,False,False,29.8,51.1,37.0,1007.2,0.2,False,2021,10,British Grand Prix
+PER,Red Bull Racing,11.0,2.0,HARD,11.0,False,1,12.0,True,,94.535,False,False,29.8,51.3,35.4,1007.1,0.5,False,2021,10,British Grand Prix
+PER,Red Bull Racing,12.0,2.0,HARD,12.0,False,1,12.0,True,,94.822,False,False,29.9,50.4,36.7,1007.1,0.1,False,2021,10,British Grand Prix
+PER,Red Bull Racing,13.0,2.0,HARD,13.0,False,1,12.0,True,,94.837,False,False,29.8,50.4,36.8,1007.2,0.3,False,2021,10,British Grand Prix
+PER,Red Bull Racing,14.0,2.0,HARD,14.0,False,1,12.0,True,,94.57,False,False,29.9,50.9,36.8,1007.2,0.4,False,2021,10,British Grand Prix
+PER,Red Bull Racing,15.0,2.0,HARD,15.0,False,1,12.0,True,,94.353,False,False,29.6,50.9,36.5,1007.2,0.2,False,2021,10,British Grand Prix
+PER,Red Bull Racing,16.0,2.0,HARD,16.0,False,1,12.0,True,,94.182,False,False,29.6,50.8,36.1,1007.0,0.1,False,2021,10,British Grand Prix
+PER,Red Bull Racing,17.0,2.0,HARD,17.0,False,1,12.0,True,,94.081,False,False,29.8,49.9,35.8,1007.0,0.1,False,2021,10,British Grand Prix
+PER,Red Bull Racing,18.0,2.0,HARD,18.0,False,1,11.0,False,,93.404,True,False,29.8,49.9,36.3,1007.1,0.3,False,2021,10,British Grand Prix
+PER,Red Bull Racing,19.0,3.0,MEDIUM,1.0,True,1,15.0,False,,112.025,False,True,29.7,50.8,35.9,1007.0,0.3,False,2021,10,British Grand Prix
+PER,Red Bull Racing,20.0,3.0,MEDIUM,2.0,True,1,13.0,True,,92.816,False,False,29.7,50.5,36.2,1007.1,0.7,False,2021,10,British Grand Prix
+PER,Red Bull Racing,21.0,3.0,MEDIUM,3.0,True,1,13.0,True,,92.609,False,False,29.7,50.4,36.3,1007.1,0.4,False,2021,10,British Grand Prix
+PER,Red Bull Racing,22.0,3.0,MEDIUM,4.0,True,1,12.0,True,,92.062,False,False,29.6,50.4,36.9,1007.0,0.3,False,2021,10,British Grand Prix
+PER,Red Bull Racing,23.0,3.0,MEDIUM,5.0,True,1,12.0,True,,92.297,False,False,30.1,50.5,36.4,1007.0,0.2,False,2021,10,British Grand Prix
+PER,Red Bull Racing,24.0,3.0,MEDIUM,6.0,True,1,11.0,True,,92.159,False,False,29.9,50.4,36.0,1007.0,0.2,False,2021,10,British Grand Prix
+PER,Red Bull Racing,25.0,3.0,MEDIUM,7.0,True,1,11.0,True,,92.448,False,False,29.9,49.8,36.5,1006.9,0.2,False,2021,10,British Grand Prix
+PER,Red Bull Racing,26.0,3.0,MEDIUM,8.0,True,1,11.0,True,,92.835,False,False,29.8,49.5,37.5,1006.9,0.3,False,2021,10,British Grand Prix
+PER,Red Bull Racing,27.0,3.0,MEDIUM,9.0,True,1,11.0,True,,92.755,False,False,29.8,49.8,37.4,1006.9,0.2,False,2021,10,British Grand Prix
+PER,Red Bull Racing,28.0,3.0,MEDIUM,10.0,True,1,11.0,True,,93.276,False,False,29.8,49.8,37.8,1006.8,0.6,False,2021,10,British Grand Prix
+PER,Red Bull Racing,29.0,3.0,MEDIUM,11.0,True,1,10.0,True,,93.639,False,False,29.8,49.9,37.1,1007.0,0.5,False,2021,10,British Grand Prix
+PER,Red Bull Racing,30.0,3.0,MEDIUM,12.0,True,1,10.0,True,,93.373,False,False,29.8,49.6,37.3,1006.8,0.2,False,2021,10,British Grand Prix
+PER,Red Bull Racing,31.0,3.0,MEDIUM,13.0,True,1,9.0,True,,93.77,False,False,29.8,49.5,37.9,1006.9,0.2,False,2021,10,British Grand Prix
+PER,Red Bull Racing,32.0,3.0,MEDIUM,14.0,True,1,9.0,True,,93.306,False,False,29.7,50.1,38.4,1006.9,0.2,False,2021,10,British Grand Prix
+PER,Red Bull Racing,33.0,3.0,MEDIUM,15.0,True,1,9.0,True,,93.135,False,False,29.7,49.8,37.5,1006.9,0.1,False,2021,10,British Grand Prix
+PER,Red Bull Racing,34.0,3.0,MEDIUM,16.0,True,1,9.0,True,,93.207,False,False,29.7,49.8,37.4,1006.8,0.1,False,2021,10,British Grand Prix
+PER,Red Bull Racing,35.0,3.0,MEDIUM,17.0,True,1,9.0,True,,93.411,False,False,29.8,49.5,37.3,1006.9,0.2,False,2021,10,British Grand Prix
+PER,Red Bull Racing,36.0,3.0,MEDIUM,18.0,True,1,9.0,True,,93.045,False,False,30.1,49.4,37.5,1006.8,0.2,False,2021,10,British Grand Prix
+PER,Red Bull Racing,37.0,3.0,MEDIUM,19.0,True,1,9.0,True,,93.376,False,False,30.0,49.3,37.6,1006.8,0.3,False,2021,10,British Grand Prix
+PER,Red Bull Racing,38.0,3.0,MEDIUM,20.0,True,1,8.0,False,,91.9,True,False,29.7,49.2,38.1,1006.8,0.1,False,2021,10,British Grand Prix
+PER,Red Bull Racing,39.0,4.0,MEDIUM,1.0,True,1,16.0,False,,110.566,False,True,29.7,49.2,37.5,1006.8,0.3,False,2021,10,British Grand Prix
+PER,Red Bull Racing,40.0,4.0,MEDIUM,2.0,True,1,15.0,True,,91.07,False,False,29.7,49.7,37.7,1006.7,0.2,False,2021,10,British Grand Prix
+PER,Red Bull Racing,41.0,4.0,MEDIUM,3.0,True,1,13.0,True,,92.14,False,False,29.9,49.6,37.4,1006.8,0.2,False,2021,10,British Grand Prix
+PER,Red Bull Racing,42.0,4.0,MEDIUM,4.0,True,1,13.0,True,,91.953,False,False,29.8,49.6,37.7,1006.7,0.2,False,2021,10,British Grand Prix
+PER,Red Bull Racing,43.0,4.0,MEDIUM,5.0,True,1,12.0,True,,92.319,False,False,30.0,49.3,37.2,1006.7,0.1,False,2021,10,British Grand Prix
+PER,Red Bull Racing,44.0,4.0,MEDIUM,6.0,True,1,12.0,True,,92.617,False,False,30.0,49.3,36.7,1006.6,0.1,False,2021,10,British Grand Prix
+PER,Red Bull Racing,45.0,4.0,MEDIUM,7.0,True,1,12.0,True,,92.224,False,False,29.8,49.2,37.4,1006.6,0.4,False,2021,10,British Grand Prix
+PER,Red Bull Racing,46.0,4.0,MEDIUM,8.0,True,12,11.0,True,,92.502,False,False,29.7,49.2,36.3,1006.6,0.7,False,2021,10,British Grand Prix
+PER,Red Bull Racing,47.0,4.0,MEDIUM,9.0,True,21,10.0,True,,90.958,False,False,29.8,49.2,36.1,1006.6,0.6,False,2021,10,British Grand Prix
+PER,Red Bull Racing,48.0,4.0,MEDIUM,10.0,True,1,10.0,False,,90.0,True,False,29.8,49.0,35.9,1006.7,0.8,False,2021,10,British Grand Prix
+PER,Red Bull Racing,49.0,5.0,SOFT,4.0,False,1,16.0,False,,118.246,False,True,29.7,48.6,36.3,1006.7,0.5,False,2021,10,British Grand Prix
+PER,Red Bull Racing,50.0,5.0,SOFT,5.0,False,1,16.0,True,,88.617,False,False,29.5,48.6,36.7,1006.6,0.5,False,2021,10,British Grand Prix
+PER,Red Bull Racing,51.0,5.0,SOFT,6.0,False,1,16.0,True,,91.284,False,False,29.9,48.6,36.4,1006.6,0.5,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,1.0,1.0,MEDIUM,4.0,False,124,18.0,False,,148.985,False,False,29.0,51.8,38.5,1007.4,0.6,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,2.0,1.0,MEDIUM,5.0,False,45,18.0,False,,173.397,True,False,29.0,51.5,38.4,1007.6,0.5,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,3.0,2.0,MEDIUM,4.0,False,1,18.0,False,,,False,True,29.8,51.4,34.6,1007.1,0.2,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,4.0,2.0,MEDIUM,5.0,False,12,18.0,True,,104.503,False,False,29.6,50.6,36.4,1007.1,0.3,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,5.0,2.0,MEDIUM,6.0,False,1,18.0,True,,98.789,False,False,29.3,50.6,37.1,1007.3,0.3,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,6.0,2.0,MEDIUM,7.0,False,1,18.0,True,,97.188,False,False,29.3,50.8,37.6,1007.2,0.0,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,7.0,2.0,MEDIUM,8.0,False,1,19.0,True,,97.928,False,False,29.6,50.9,36.8,1007.1,0.1,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,8.0,2.0,MEDIUM,9.0,False,1,19.0,True,,97.033,False,False,29.7,50.9,36.3,1007.1,0.2,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,9.0,2.0,MEDIUM,10.0,False,1,19.0,True,,96.697,False,False,29.8,50.8,37.0,1007.1,0.4,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,10.0,2.0,MEDIUM,11.0,False,1,19.0,True,,96.408,False,False,29.8,51.1,37.0,1007.2,0.2,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,11.0,2.0,MEDIUM,12.0,False,1,19.0,True,,96.265,False,False,29.9,50.5,36.8,1007.1,0.6,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,12.0,2.0,MEDIUM,13.0,False,1,19.0,True,,96.732,False,False,29.9,50.4,36.7,1007.1,0.1,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,13.0,2.0,MEDIUM,14.0,False,1,19.0,True,,96.397,False,False,29.8,50.9,36.7,1007.1,0.3,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,14.0,2.0,MEDIUM,15.0,False,1,19.0,True,,96.363,False,False,29.9,50.9,36.8,1007.2,0.4,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,15.0,2.0,MEDIUM,16.0,False,1,19.0,True,,96.104,False,False,29.6,50.9,36.5,1007.2,0.2,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,16.0,2.0,MEDIUM,17.0,False,1,19.0,True,,96.152,False,False,29.8,50.8,36.4,1007.1,0.2,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,17.0,2.0,MEDIUM,18.0,False,1,19.0,True,,95.735,False,False,29.8,49.9,35.8,1007.0,0.1,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,18.0,2.0,MEDIUM,19.0,False,1,19.0,True,,95.376,False,False,29.8,50.6,35.9,1007.0,0.6,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,19.0,2.0,MEDIUM,20.0,False,1,19.0,True,,96.011,False,False,29.7,50.8,35.9,1007.0,0.3,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,20.0,2.0,MEDIUM,21.0,False,1,19.0,True,,95.879,False,False,29.7,50.5,36.2,1007.1,0.7,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,21.0,2.0,MEDIUM,22.0,False,1,19.0,True,,95.692,False,False,29.6,50.3,37.0,1007.1,0.2,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,22.0,2.0,MEDIUM,23.0,False,1,19.0,True,,95.822,False,False,29.6,50.4,36.9,1007.0,0.3,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,23.0,2.0,MEDIUM,24.0,False,1,19.0,True,,95.634,False,False,30.1,50.5,36.9,1007.0,0.2,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,24.0,2.0,MEDIUM,25.0,False,1,19.0,True,,94.736,False,False,29.9,50.4,36.0,1007.0,0.2,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,25.0,2.0,MEDIUM,26.0,False,1,18.0,False,,93.671,True,False,29.8,49.4,37.2,1007.0,0.1,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,26.0,3.0,HARD,1.0,True,1,19.0,False,,115.157,False,True,29.8,49.5,37.5,1006.9,0.3,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,27.0,3.0,HARD,2.0,True,1,18.0,True,,94.423,False,False,29.8,49.8,37.4,1006.9,0.2,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,28.0,3.0,HARD,3.0,True,1,18.0,True,,94.404,False,False,29.8,49.7,37.0,1007.0,0.8,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,29.0,3.0,HARD,4.0,True,1,18.0,True,,94.715,False,False,29.8,49.6,37.3,1006.8,0.2,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,30.0,3.0,HARD,5.0,True,1,18.0,True,,96.036,False,False,29.8,49.9,38.1,1006.9,0.3,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,31.0,3.0,HARD,6.0,True,1,18.0,True,,97.864,False,False,29.7,50.1,38.4,1006.9,0.2,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,32.0,3.0,HARD,7.0,True,1,18.0,True,,94.543,False,False,29.7,49.9,37.9,1006.8,0.2,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,33.0,3.0,HARD,8.0,True,1,18.0,True,,94.32,False,False,29.7,49.8,37.4,1006.8,0.1,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,34.0,3.0,HARD,9.0,True,1,18.0,True,,94.077,False,False,29.8,49.5,37.3,1006.9,0.2,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,35.0,3.0,HARD,10.0,True,1,18.0,True,,94.149,False,False,30.1,49.4,37.5,1006.8,0.2,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,36.0,3.0,HARD,11.0,True,1,18.0,True,,94.09,False,False,30.0,49.3,37.6,1006.8,0.3,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,37.0,3.0,HARD,12.0,True,1,18.0,True,,94.066,False,False,30.0,49.2,37.5,1006.8,0.3,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,38.0,3.0,HARD,13.0,True,1,18.0,True,,96.24,False,False,29.7,49.2,37.5,1006.8,0.3,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,39.0,3.0,HARD,14.0,True,1,18.0,True,,94.15,False,False,29.8,49.2,38.3,1006.7,0.3,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,40.0,3.0,HARD,15.0,True,1,18.0,True,,93.947,False,False,29.9,49.7,37.3,1006.7,0.3,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,41.0,3.0,HARD,16.0,True,1,17.0,True,,93.558,False,False,29.8,49.6,37.7,1006.7,0.2,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,42.0,3.0,HARD,17.0,True,1,17.0,True,,93.734,False,False,29.8,49.1,38.4,1006.8,0.3,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,43.0,3.0,HARD,18.0,True,1,17.0,True,,93.422,False,False,30.0,49.3,36.7,1006.6,0.1,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,44.0,3.0,HARD,19.0,True,1,17.0,True,,93.402,False,False,29.8,49.2,37.1,1006.6,0.2,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,45.0,3.0,HARD,20.0,True,1,17.0,True,,93.404,False,False,29.7,49.2,36.3,1006.6,0.7,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,46.0,3.0,HARD,21.0,True,12,17.0,True,,93.341,False,False,29.8,49.3,36.3,1006.7,0.6,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,47.0,3.0,HARD,22.0,True,1,17.0,True,,93.525,False,False,29.8,49.0,35.9,1006.7,0.8,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,48.0,3.0,HARD,23.0,True,1,17.0,True,,93.252,False,False,29.7,48.8,36.8,1006.6,0.6,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,49.0,3.0,HARD,24.0,True,1,17.0,True,,93.097,False,False,29.5,48.6,36.3,1006.7,0.6,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,50.0,3.0,HARD,25.0,True,1,17.0,True,,92.927,False,False,29.9,48.6,36.4,1006.6,0.5,False,2021,10,British Grand Prix
+MAZ,Haas F1 Team,51.0,3.0,HARD,26.0,True,1,17.0,True,,92.909,False,False,29.9,48.3,36.7,1006.6,0.7,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,1.0,1.0,MEDIUM,4.0,False,124,16.0,False,,145.57,False,False,29.0,51.8,38.5,1007.4,0.6,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,2.0,1.0,MEDIUM,5.0,False,45,16.0,False,,172.95,True,False,29.0,51.5,38.4,1007.6,0.5,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,3.0,2.0,MEDIUM,2.0,False,1,16.0,False,,,False,True,29.8,51.4,34.6,1007.1,0.2,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,4.0,2.0,MEDIUM,3.0,False,12,15.0,True,,119.887,False,False,29.6,50.6,36.4,1007.1,0.3,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,5.0,2.0,MEDIUM,4.0,False,1,17.0,True,,99.029,False,False,29.3,50.6,37.1,1007.3,0.3,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,6.0,2.0,MEDIUM,5.0,False,1,17.0,True,,97.141,False,False,29.3,50.8,37.6,1007.2,0.0,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,7.0,2.0,MEDIUM,6.0,False,1,17.0,True,,96.993,False,False,29.6,50.9,36.8,1007.1,0.1,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,8.0,2.0,MEDIUM,7.0,False,1,18.0,True,,97.531,False,False,29.7,50.9,36.3,1007.1,0.2,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,9.0,2.0,MEDIUM,8.0,False,1,18.0,True,,96.428,False,False,29.8,50.8,37.0,1007.1,0.4,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,10.0,2.0,MEDIUM,9.0,False,1,18.0,True,,96.098,False,False,29.8,51.1,37.0,1007.2,0.2,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,11.0,2.0,MEDIUM,10.0,False,1,18.0,True,,96.141,False,False,29.9,50.5,36.8,1007.1,0.6,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,12.0,2.0,MEDIUM,11.0,False,1,18.0,True,,96.616,False,False,29.9,50.4,36.7,1007.1,0.1,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,13.0,2.0,MEDIUM,12.0,False,1,18.0,True,,96.449,False,False,29.8,50.9,36.7,1007.1,0.3,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,14.0,2.0,MEDIUM,13.0,False,1,18.0,True,,96.074,False,False,29.9,50.9,36.8,1007.2,0.4,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,15.0,2.0,MEDIUM,14.0,False,1,18.0,True,,95.82,False,False,29.6,50.9,36.5,1007.2,0.2,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,16.0,2.0,MEDIUM,15.0,False,1,18.0,True,,95.631,False,False,29.8,50.8,36.4,1007.1,0.2,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,17.0,2.0,MEDIUM,16.0,False,1,18.0,True,,95.857,False,False,29.8,49.9,35.8,1007.0,0.1,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,18.0,2.0,MEDIUM,17.0,False,1,18.0,True,,95.94,False,False,29.8,50.6,35.9,1007.0,0.6,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,19.0,2.0,MEDIUM,18.0,False,1,18.0,True,,97.027,False,False,29.7,50.8,35.9,1007.0,0.3,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,20.0,2.0,MEDIUM,19.0,False,1,18.0,True,,95.63,False,False,29.7,50.5,36.2,1007.1,0.7,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,21.0,2.0,MEDIUM,20.0,False,1,18.0,True,,95.951,False,False,29.6,50.3,37.0,1007.1,0.2,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,22.0,2.0,MEDIUM,21.0,False,1,18.0,True,,95.452,False,False,29.6,50.4,36.9,1007.0,0.3,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,23.0,2.0,MEDIUM,22.0,False,1,18.0,True,,95.387,False,False,30.1,50.5,36.9,1007.0,0.2,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,24.0,2.0,MEDIUM,23.0,False,1,18.0,False,,93.93,True,False,29.9,50.4,36.0,1007.0,0.2,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,25.0,3.0,HARD,1.0,True,1,19.0,False,,117.006,False,True,29.8,49.4,37.2,1007.0,0.1,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,26.0,3.0,HARD,2.0,True,1,18.0,True,,94.381,False,False,29.8,49.6,37.1,1006.9,0.6,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,27.0,3.0,HARD,3.0,True,1,19.0,True,,95.266,False,False,29.8,49.8,37.4,1006.9,0.2,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,28.0,3.0,HARD,4.0,True,1,19.0,True,,95.721,False,False,29.8,49.7,37.0,1007.0,0.8,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,29.0,3.0,HARD,5.0,True,1,19.0,True,,96.468,False,False,29.8,49.6,37.3,1006.8,0.2,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,30.0,3.0,HARD,6.0,True,1,19.0,True,,97.139,False,False,29.8,49.9,38.1,1006.9,0.3,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,31.0,3.0,HARD,7.0,True,1,19.0,True,,95.172,False,False,29.7,50.1,38.4,1006.9,0.2,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,32.0,3.0,HARD,8.0,True,1,19.0,True,,94.412,False,False,29.7,49.9,37.9,1006.8,0.2,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,33.0,3.0,HARD,9.0,True,1,19.0,True,,94.158,False,False,29.7,49.8,37.4,1006.8,0.1,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,34.0,3.0,HARD,10.0,True,1,19.0,True,,94.08,False,False,29.8,49.5,37.3,1006.9,0.2,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,35.0,3.0,HARD,11.0,True,1,19.0,True,,93.972,False,False,30.1,49.4,37.5,1006.8,0.2,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,36.0,3.0,HARD,12.0,True,1,19.0,True,,93.959,False,False,30.0,49.3,37.6,1006.8,0.3,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,37.0,3.0,HARD,13.0,True,1,19.0,True,,94.097,False,False,30.0,49.2,37.5,1006.8,0.3,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,38.0,3.0,HARD,14.0,True,1,19.0,True,,96.633,False,False,29.7,49.2,37.5,1006.8,0.3,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,39.0,3.0,HARD,15.0,True,1,19.0,True,,94.579,False,False,29.8,49.2,38.3,1006.7,0.3,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,40.0,3.0,HARD,16.0,True,1,19.0,True,,93.895,False,False,29.9,49.7,37.3,1006.7,0.3,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,41.0,3.0,HARD,17.0,True,1,18.0,True,,93.536,False,False,29.8,49.6,37.7,1006.7,0.2,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,42.0,3.0,HARD,18.0,True,1,18.0,True,,93.481,False,False,29.8,49.1,38.4,1006.8,0.3,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,43.0,3.0,HARD,19.0,True,1,18.0,True,,92.997,False,False,30.0,49.3,36.7,1006.6,0.1,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,44.0,3.0,HARD,20.0,True,1,18.0,True,,93.292,False,False,29.8,49.2,37.1,1006.6,0.2,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,45.0,3.0,HARD,21.0,True,1,18.0,True,,93.654,False,False,29.7,49.2,36.3,1006.6,0.7,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,46.0,3.0,HARD,22.0,True,12,18.0,True,,93.767,False,False,29.8,49.3,36.3,1006.7,0.6,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,47.0,3.0,HARD,23.0,True,1,18.0,True,,93.371,False,False,29.8,49.0,35.9,1006.7,0.8,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,48.0,3.0,HARD,24.0,True,1,18.0,True,,93.091,False,False,29.7,48.8,36.8,1006.6,0.6,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,49.0,3.0,HARD,25.0,True,1,18.0,True,,93.179,False,False,29.5,48.6,36.3,1006.7,0.6,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,50.0,3.0,HARD,26.0,True,1,18.0,True,,92.862,False,False,29.9,48.6,36.4,1006.6,0.5,False,2021,10,British Grand Prix
+MSC,Haas F1 Team,51.0,3.0,HARD,27.0,True,1,18.0,True,,92.987,False,False,29.9,48.3,36.7,1006.6,0.7,False,2021,10,British Grand Prix
+VET,Aston Martin,1.0,1.0,MEDIUM,4.0,False,124,6.0,False,,130.61,False,False,29.0,51.8,38.5,1007.4,0.6,False,2021,10,British Grand Prix
+VET,Aston Martin,2.0,1.0,MEDIUM,5.0,False,45,6.0,False,,163.397,True,False,29.0,51.6,38.5,1007.4,0.8,False,2021,10,British Grand Prix
+VET,Aston Martin,3.0,2.0,MEDIUM,6.0,False,1,6.0,False,,,False,True,29.8,51.4,34.6,1007.1,0.2,False,2021,10,British Grand Prix
+VET,Aston Martin,4.0,2.0,MEDIUM,7.0,False,12,19.0,True,,162.978,False,False,29.6,50.6,36.7,1007.1,0.3,False,2021,10,British Grand Prix
+VET,Aston Martin,5.0,2.0,MEDIUM,8.0,False,1,19.0,True,,95.272,False,False,29.3,50.6,37.1,1007.3,0.3,False,2021,10,British Grand Prix
+VET,Aston Martin,6.0,2.0,MEDIUM,9.0,False,1,19.0,True,,94.602,False,False,29.6,50.9,37.1,1007.1,0.2,False,2021,10,British Grand Prix
+VET,Aston Martin,7.0,2.0,MEDIUM,10.0,False,1,18.0,True,,95.27,False,False,29.6,50.9,36.8,1007.1,0.1,False,2021,10,British Grand Prix
+VET,Aston Martin,8.0,2.0,MEDIUM,11.0,False,1,17.0,True,,94.986,False,False,29.7,50.9,36.3,1007.1,0.2,False,2021,10,British Grand Prix
+VET,Aston Martin,9.0,2.0,MEDIUM,12.0,False,1,17.0,True,,94.37,False,False,29.8,50.8,37.0,1007.1,0.4,False,2021,10,British Grand Prix
+VET,Aston Martin,10.0,2.0,MEDIUM,13.0,False,1,17.0,True,,94.437,False,False,29.8,51.1,37.0,1007.2,0.2,False,2021,10,British Grand Prix
+VET,Aston Martin,11.0,2.0,MEDIUM,14.0,False,1,17.0,True,,94.548,False,False,29.8,51.3,35.4,1007.1,0.5,False,2021,10,British Grand Prix
+VET,Aston Martin,12.0,2.0,MEDIUM,15.0,False,1,17.0,True,,94.505,False,False,29.9,50.4,36.7,1007.1,0.1,False,2021,10,British Grand Prix
+VET,Aston Martin,13.0,2.0,MEDIUM,16.0,False,1,17.0,True,,94.732,False,False,29.8,50.9,36.7,1007.1,0.3,False,2021,10,British Grand Prix
+VET,Aston Martin,14.0,2.0,MEDIUM,17.0,False,1,17.0,True,,94.351,False,False,29.9,50.9,36.8,1007.2,0.4,False,2021,10,British Grand Prix
+VET,Aston Martin,15.0,2.0,MEDIUM,18.0,False,1,17.0,True,,94.615,False,False,29.6,50.9,36.5,1007.2,0.2,False,2021,10,British Grand Prix
+VET,Aston Martin,16.0,2.0,MEDIUM,19.0,False,1,17.0,True,,94.685,False,False,29.6,50.8,36.1,1007.0,0.1,False,2021,10,British Grand Prix
+VET,Aston Martin,17.0,2.0,MEDIUM,20.0,False,1,17.0,True,,94.168,False,False,29.8,49.9,35.8,1007.0,0.1,False,2021,10,British Grand Prix
+VET,Aston Martin,18.0,2.0,MEDIUM,21.0,False,1,17.0,False,,93.837,True,False,29.8,49.9,36.3,1007.1,0.3,False,2021,10,British Grand Prix
+VET,Aston Martin,19.0,3.0,HARD,3.0,False,1,17.0,False,,113.237,False,True,29.7,50.8,35.9,1007.0,0.3,False,2021,10,British Grand Prix
+VET,Aston Martin,20.0,3.0,HARD,4.0,False,1,17.0,True,,93.442,False,False,29.7,50.5,36.2,1007.1,0.7,False,2021,10,British Grand Prix
+VET,Aston Martin,21.0,3.0,HARD,5.0,False,1,17.0,True,,93.436,False,False,29.7,50.4,36.3,1007.1,0.4,False,2021,10,British Grand Prix
+VET,Aston Martin,22.0,3.0,HARD,6.0,False,1,17.0,True,,93.203,False,False,29.6,50.4,36.9,1007.0,0.3,False,2021,10,British Grand Prix
+VET,Aston Martin,23.0,3.0,HARD,7.0,False,1,17.0,True,,93.325,False,False,30.1,50.5,36.9,1007.0,0.2,False,2021,10,British Grand Prix
+VET,Aston Martin,24.0,3.0,HARD,8.0,False,1,17.0,True,,93.749,False,False,29.9,50.4,36.0,1007.0,0.2,False,2021,10,British Grand Prix
+VET,Aston Martin,25.0,3.0,HARD,9.0,False,1,17.0,True,,93.43,False,False,29.8,49.4,37.2,1007.0,0.1,False,2021,10,British Grand Prix
+VET,Aston Martin,26.0,3.0,HARD,10.0,False,1,17.0,True,,93.454,False,False,29.8,49.5,37.5,1006.9,0.3,False,2021,10,British Grand Prix
+VET,Aston Martin,27.0,3.0,HARD,11.0,False,1,17.0,True,,93.158,False,False,29.8,49.8,37.4,1006.9,0.2,False,2021,10,British Grand Prix
+VET,Aston Martin,28.0,3.0,HARD,12.0,False,1,17.0,True,,93.407,False,False,29.8,49.8,37.8,1006.8,0.6,False,2021,10,British Grand Prix
+VET,Aston Martin,29.0,3.0,HARD,13.0,False,1,17.0,True,,93.709,False,False,29.8,49.9,37.1,1007.0,0.5,False,2021,10,British Grand Prix
+VET,Aston Martin,30.0,3.0,HARD,14.0,False,1,17.0,True,,93.713,False,False,29.8,49.6,37.3,1006.8,0.2,False,2021,10,British Grand Prix
+VET,Aston Martin,31.0,3.0,HARD,15.0,False,1,17.0,True,,93.59,False,False,29.8,49.5,37.9,1006.9,0.2,False,2021,10,British Grand Prix
+VET,Aston Martin,32.0,3.0,HARD,16.0,False,1,17.0,True,,93.502,False,False,29.7,49.9,37.9,1006.8,0.2,False,2021,10,British Grand Prix
+VET,Aston Martin,33.0,3.0,HARD,17.0,False,1,17.0,True,,93.084,False,False,29.7,49.8,37.5,1006.9,0.1,False,2021,10,British Grand Prix
+VET,Aston Martin,34.0,3.0,HARD,18.0,False,1,17.0,True,,93.509,False,False,29.8,49.6,37.3,1006.8,0.1,False,2021,10,British Grand Prix
+VET,Aston Martin,35.0,3.0,HARD,19.0,False,1,17.0,True,,93.059,False,False,29.8,49.5,37.3,1006.9,0.2,False,2021,10,British Grand Prix
+VET,Aston Martin,36.0,3.0,HARD,20.0,False,1,17.0,True,,93.545,False,False,30.1,49.4,37.5,1006.8,0.2,False,2021,10,British Grand Prix
+VET,Aston Martin,37.0,3.0,HARD,21.0,False,1,17.0,True,,93.561,False,False,30.0,49.3,37.6,1006.8,0.3,False,2021,10,British Grand Prix
+VET,Aston Martin,38.0,3.0,HARD,22.0,False,1,17.0,True,,93.064,False,False,29.7,49.2,38.1,1006.8,0.1,False,2021,10,British Grand Prix
+VET,Aston Martin,39.0,3.0,HARD,23.0,False,1,17.0,True,,93.721,False,False,29.7,49.2,37.5,1006.8,0.3,False,2021,10,British Grand Prix
+VET,Aston Martin,40.0,3.0,HARD,24.0,False,1,17.0,False,,101.335,True,False,29.7,49.7,37.7,1006.7,0.2,False,2021,10,British Grand Prix
+VER,Red Bull Racing,1.0,1.0,MEDIUM,1.0,True,124,,False,,,False,False,29.0,51.8,38.5,1007.4,0.6,False,2021,10,British Grand Prix

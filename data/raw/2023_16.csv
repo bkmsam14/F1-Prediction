@@ -1,0 +1,881 @@
+Driver,Team,LapNumber,Stint,Compound,TyreLife,FreshTyre,TrackStatus,Position,IsAccurate,Deleted,LapTimeSec,PitInLap,PitOutLap,AirTemp,TrackTemp,Humidity,Pressure,WindSpeed,Rainfall,Year,Round,EventName
+VER,Red Bull Racing,1.0,1.0,MEDIUM,1.0,True,124,1.0,False,,120.179,False,False,27.0,44.0,42.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,2.0,1.0,MEDIUM,2.0,True,4,1.0,False,,164.317,False,False,27.0,43.9,41.0,1013.0,1.7,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,3.0,1.0,MEDIUM,3.0,True,4,1.0,False,,165.364,False,False,27.1,43.5,42.0,1013.0,1.5,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,4.0,1.0,MEDIUM,4.0,True,41,1.0,False,,175.732,False,False,27.2,43.7,41.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,5.0,1.0,MEDIUM,5.0,True,1,1.0,True,,96.748,False,False,27.2,42.6,43.0,1013.0,2.0,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,6.0,1.0,MEDIUM,6.0,True,1,1.0,True,,97.837,False,False,27.2,43.0,42.0,1012.9,3.0,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,7.0,1.0,MEDIUM,7.0,True,1,1.0,True,,98.033,False,False,27.1,42.8,42.0,1013.0,1.3,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,8.0,1.0,MEDIUM,8.0,True,1,1.0,True,,98.148,False,False,27.2,43.1,41.0,1013.0,1.2,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,9.0,1.0,MEDIUM,9.0,True,1,1.0,True,,98.241,False,False,27.1,43.0,41.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,10.0,1.0,MEDIUM,10.0,True,1,1.0,True,,98.301,False,False,27.1,43.5,40.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,11.0,1.0,MEDIUM,11.0,True,1,1.0,True,,98.519,False,False,27.2,43.5,40.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,12.0,1.0,MEDIUM,12.0,True,12,1.0,True,,98.651,False,False,27.3,43.3,40.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,13.0,1.0,MEDIUM,13.0,True,1,1.0,True,,98.689,False,False,27.3,43.4,41.0,1012.9,1.2,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,14.0,1.0,MEDIUM,14.0,True,167,1.0,False,,119.754,False,False,27.4,43.1,41.0,1012.9,1.6,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,15.0,1.0,MEDIUM,15.0,True,1,1.0,True,,98.373,False,False,27.3,43.0,40.0,1012.7,0.8,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,16.0,1.0,MEDIUM,16.0,True,1,1.0,False,,101.172,True,False,27.2,43.1,40.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,17.0,2.0,MEDIUM,1.0,True,1,5.0,False,,118.025,False,True,27.3,43.0,40.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,18.0,2.0,MEDIUM,2.0,True,1,3.0,True,,97.399,False,False,27.3,42.8,42.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,19.0,2.0,MEDIUM,3.0,True,1,1.0,True,,97.769,False,False,27.2,42.6,42.0,1012.9,1.2,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,20.0,2.0,MEDIUM,4.0,True,1,1.0,True,,97.344,False,False,27.3,42.3,42.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,21.0,2.0,MEDIUM,5.0,True,1,1.0,True,,97.565,False,False,27.3,42.7,43.0,1013.0,1.3,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,22.0,2.0,MEDIUM,6.0,True,1,1.0,True,,97.592,False,False,27.3,40.8,43.0,1013.0,1.7,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,23.0,2.0,MEDIUM,7.0,True,1,1.0,True,,97.722,False,False,27.3,40.5,41.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,24.0,2.0,MEDIUM,8.0,True,1,1.0,True,,97.714,False,False,27.4,40.4,39.0,1012.9,1.3,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,25.0,2.0,MEDIUM,9.0,True,1,1.0,True,,97.946,False,False,27.5,39.6,39.0,1013.0,1.1,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,26.0,2.0,MEDIUM,10.0,True,1,1.0,True,,97.903,False,False,27.4,39.2,40.0,1013.0,0.5,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,27.0,2.0,MEDIUM,11.0,True,1,1.0,True,,97.865,False,False,27.4,39.1,40.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,28.0,2.0,MEDIUM,12.0,True,1,1.0,True,,97.558,False,False,27.3,38.7,42.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,29.0,2.0,MEDIUM,13.0,True,1,1.0,True,,97.424,False,False,27.4,38.2,42.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,30.0,2.0,MEDIUM,14.0,True,1,1.0,True,,97.599,False,False,27.3,38.4,41.0,1013.0,1.7,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,31.0,2.0,MEDIUM,15.0,True,1,1.0,True,,97.599,False,False,27.4,38.4,40.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,32.0,2.0,MEDIUM,16.0,True,1,1.0,True,,97.92,False,False,27.4,38.4,40.0,1012.9,0.5,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,33.0,2.0,MEDIUM,17.0,True,1,1.0,True,,97.655,False,False,27.4,38.1,41.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,34.0,2.0,MEDIUM,18.0,True,1,1.0,True,,97.733,False,False,27.3,37.8,41.0,1012.7,1.2,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,35.0,2.0,MEDIUM,19.0,True,1,1.0,True,,97.788,False,False,27.3,37.7,41.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,36.0,2.0,MEDIUM,20.0,True,1,1.0,True,,97.82,False,False,27.2,37.6,42.0,1012.7,1.0,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,37.0,2.0,MEDIUM,21.0,True,1,1.0,False,,100.264,True,False,27.3,37.4,42.0,1012.7,1.1,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,38.0,3.0,HARD,1.0,True,1,1.0,False,,116.078,False,True,27.3,37.4,41.0,1012.7,0.6,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,39.0,3.0,HARD,2.0,True,1,1.0,True,,94.183,False,False,27.3,38.0,42.0,1012.7,1.5,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,40.0,3.0,HARD,3.0,True,1,1.0,True,,95.914,False,False,27.3,37.0,45.0,1012.7,1.7,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,41.0,3.0,HARD,4.0,True,1,1.0,True,,95.433,False,False,27.3,37.3,45.0,1012.7,1.5,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,42.0,3.0,HARD,5.0,True,1,1.0,True,,95.248,False,False,27.3,37.2,45.0,1012.9,1.6,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,43.0,3.0,HARD,6.0,True,1,1.0,True,,95.969,False,False,27.4,37.4,44.0,1012.7,0.5,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,44.0,3.0,HARD,7.0,True,1,1.0,True,,95.462,False,False,27.3,37.4,45.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,45.0,3.0,HARD,8.0,True,1,1.0,True,,95.915,False,False,27.1,36.9,44.0,1012.7,1.8,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,46.0,3.0,HARD,9.0,True,1,1.0,True,,95.983,False,False,27.1,36.9,44.0,1012.7,2.4,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,47.0,3.0,HARD,10.0,True,1,1.0,True,,96.22,False,False,27.2,36.6,45.0,1012.7,1.7,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,48.0,3.0,HARD,11.0,True,1,1.0,True,,96.198,False,False,27.1,36.8,45.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,49.0,3.0,HARD,12.0,True,1,1.0,True,,96.689,False,False,27.1,36.6,46.0,1012.7,2.2,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,50.0,3.0,HARD,13.0,True,1,1.0,True,,96.877,False,False,27.2,36.6,47.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,51.0,3.0,HARD,14.0,True,1,1.0,True,,96.64,False,False,27.2,36.9,47.0,1012.7,1.1,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,52.0,3.0,HARD,15.0,True,1,1.0,True,,97.05,False,False,27.3,36.8,46.0,1012.9,0.6,False,2023,16,Japanese Grand Prix
+VER,Red Bull Racing,53.0,3.0,HARD,16.0,True,1,1.0,True,,96.3,False,False,27.1,36.5,47.0,1012.7,1.3,False,2023,16,Japanese Grand Prix
+NOR,McLaren,1.0,1.0,MEDIUM,1.0,True,124,2.0,False,,123.324,False,False,27.0,44.0,42.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+NOR,McLaren,2.0,1.0,MEDIUM,2.0,True,4,2.0,False,,163.423,False,False,27.0,43.9,41.0,1013.0,1.7,False,2023,16,Japanese Grand Prix
+NOR,McLaren,3.0,1.0,MEDIUM,3.0,True,4,2.0,False,,165.029,False,False,27.1,43.5,42.0,1013.0,1.5,False,2023,16,Japanese Grand Prix
+NOR,McLaren,4.0,1.0,MEDIUM,4.0,True,41,2.0,False,,174.571,False,False,27.2,43.7,41.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+NOR,McLaren,5.0,1.0,MEDIUM,5.0,True,1,2.0,True,,97.66,False,False,27.2,42.6,43.0,1013.0,2.0,False,2023,16,Japanese Grand Prix
+NOR,McLaren,6.0,1.0,MEDIUM,6.0,True,1,2.0,True,,98.158,False,False,27.2,43.0,42.0,1012.9,3.0,False,2023,16,Japanese Grand Prix
+NOR,McLaren,7.0,1.0,MEDIUM,7.0,True,1,2.0,True,,98.394,False,False,27.1,42.8,42.0,1013.0,1.3,False,2023,16,Japanese Grand Prix
+NOR,McLaren,8.0,1.0,MEDIUM,8.0,True,1,2.0,True,,98.506,False,False,27.2,43.1,41.0,1013.0,1.2,False,2023,16,Japanese Grand Prix
+NOR,McLaren,9.0,1.0,MEDIUM,9.0,True,1,2.0,True,,98.578,False,False,27.1,43.0,41.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+NOR,McLaren,10.0,1.0,MEDIUM,10.0,True,1,2.0,True,,99.012,False,False,27.1,43.5,40.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+NOR,McLaren,11.0,1.0,MEDIUM,11.0,True,1,2.0,True,,99.069,False,False,27.2,43.5,40.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+NOR,McLaren,12.0,1.0,MEDIUM,12.0,True,12,2.0,True,,99.213,False,False,27.3,43.3,40.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+NOR,McLaren,13.0,1.0,MEDIUM,13.0,True,1,2.0,True,,99.156,False,False,27.3,43.4,41.0,1012.9,1.2,False,2023,16,Japanese Grand Prix
+NOR,McLaren,14.0,1.0,MEDIUM,14.0,True,167,2.0,False,,123.597,False,False,27.4,43.1,41.0,1012.9,1.6,False,2023,16,Japanese Grand Prix
+NOR,McLaren,15.0,1.0,MEDIUM,15.0,True,1,2.0,True,,99.107,False,False,27.3,43.0,40.0,1012.7,0.8,False,2023,16,Japanese Grand Prix
+NOR,McLaren,16.0,1.0,MEDIUM,16.0,True,1,2.0,True,,99.226,False,False,27.2,43.1,40.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+NOR,McLaren,17.0,1.0,MEDIUM,17.0,True,1,1.0,False,,101.24,True,False,27.3,43.0,40.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+NOR,McLaren,18.0,2.0,HARD,1.0,True,1,5.0,False,,118.123,False,True,27.3,43.2,41.0,1012.9,2.0,False,2023,16,Japanese Grand Prix
+NOR,McLaren,19.0,2.0,HARD,2.0,True,1,4.0,True,,96.689,False,False,27.2,42.6,42.0,1012.9,1.2,False,2023,16,Japanese Grand Prix
+NOR,McLaren,20.0,2.0,HARD,3.0,True,1,4.0,True,,97.776,False,False,27.3,42.3,42.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+NOR,McLaren,21.0,2.0,HARD,4.0,True,1,4.0,True,,97.553,False,False,27.3,42.7,43.0,1013.0,1.3,False,2023,16,Japanese Grand Prix
+NOR,McLaren,22.0,2.0,HARD,5.0,True,1,4.0,True,,97.646,False,False,27.3,40.8,43.0,1013.0,1.7,False,2023,16,Japanese Grand Prix
+NOR,McLaren,23.0,2.0,HARD,6.0,True,1,4.0,True,,98.064,False,False,27.3,40.5,41.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+NOR,McLaren,24.0,2.0,HARD,7.0,True,1,3.0,True,,98.137,False,False,27.4,40.2,39.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+NOR,McLaren,25.0,2.0,HARD,8.0,True,1,3.0,True,,98.372,False,False,27.5,39.6,39.0,1013.0,1.1,False,2023,16,Japanese Grand Prix
+NOR,McLaren,26.0,2.0,HARD,9.0,True,1,3.0,True,,98.793,False,False,27.4,39.2,40.0,1013.0,0.5,False,2023,16,Japanese Grand Prix
+NOR,McLaren,27.0,2.0,HARD,10.0,True,1,2.0,True,,97.402,False,False,27.4,39.1,41.0,1013.0,2.2,False,2023,16,Japanese Grand Prix
+NOR,McLaren,28.0,2.0,HARD,11.0,True,1,2.0,True,,98.019,False,False,27.3,38.7,42.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+NOR,McLaren,29.0,2.0,HARD,12.0,True,1,2.0,True,,97.757,False,False,27.4,38.2,42.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+NOR,McLaren,30.0,2.0,HARD,13.0,True,1,2.0,True,,98.037,False,False,27.3,38.4,41.0,1013.0,1.7,False,2023,16,Japanese Grand Prix
+NOR,McLaren,31.0,2.0,HARD,14.0,True,1,2.0,True,,97.7,False,False,27.4,38.4,40.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+NOR,McLaren,32.0,2.0,HARD,15.0,True,1,2.0,True,,98.445,False,False,27.4,38.3,42.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+NOR,McLaren,33.0,2.0,HARD,16.0,True,1,2.0,True,,97.952,False,False,27.4,38.1,41.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+NOR,McLaren,34.0,2.0,HARD,17.0,True,1,2.0,True,,98.003,False,False,27.3,37.8,41.0,1012.7,1.2,False,2023,16,Japanese Grand Prix
+NOR,McLaren,35.0,2.0,HARD,18.0,True,1,2.0,True,,97.86,False,False,27.2,37.7,41.0,1012.7,1.5,False,2023,16,Japanese Grand Prix
+NOR,McLaren,36.0,2.0,HARD,19.0,True,1,2.0,False,,100.106,True,False,27.2,37.6,42.0,1012.7,1.0,False,2023,16,Japanese Grand Prix
+NOR,McLaren,37.0,3.0,HARD,1.0,True,1,4.0,False,,116.781,False,True,27.3,37.4,42.0,1012.7,1.1,False,2023,16,Japanese Grand Prix
+NOR,McLaren,38.0,3.0,HARD,2.0,True,1,3.0,True,,96.003,False,False,27.4,38.0,41.0,1012.7,0.8,False,2023,16,Japanese Grand Prix
+NOR,McLaren,39.0,3.0,HARD,3.0,True,1,2.0,True,,95.972,False,False,27.3,38.0,42.0,1012.7,1.5,False,2023,16,Japanese Grand Prix
+NOR,McLaren,40.0,3.0,HARD,4.0,True,1,2.0,True,,95.247,False,False,27.3,37.0,45.0,1012.7,1.7,False,2023,16,Japanese Grand Prix
+NOR,McLaren,41.0,3.0,HARD,5.0,True,1,2.0,True,,95.823,False,False,27.3,37.3,44.0,1012.7,1.0,False,2023,16,Japanese Grand Prix
+NOR,McLaren,42.0,3.0,HARD,6.0,True,1,2.0,True,,95.844,False,False,27.3,37.2,45.0,1012.9,1.6,False,2023,16,Japanese Grand Prix
+NOR,McLaren,43.0,3.0,HARD,7.0,True,1,2.0,True,,96.052,False,False,27.4,37.4,44.0,1012.7,0.5,False,2023,16,Japanese Grand Prix
+NOR,McLaren,44.0,3.0,HARD,8.0,True,1,2.0,True,,96.059,False,False,27.3,37.4,45.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+NOR,McLaren,45.0,3.0,HARD,9.0,True,1,2.0,True,,96.078,False,False,27.1,36.9,44.0,1012.7,1.8,False,2023,16,Japanese Grand Prix
+NOR,McLaren,46.0,3.0,HARD,10.0,True,1,2.0,True,,96.378,False,False,27.1,36.9,44.0,1012.9,2.7,False,2023,16,Japanese Grand Prix
+NOR,McLaren,47.0,3.0,HARD,11.0,True,1,2.0,True,,96.411,False,False,27.2,36.6,45.0,1012.7,1.7,False,2023,16,Japanese Grand Prix
+NOR,McLaren,48.0,3.0,HARD,12.0,True,1,2.0,True,,96.587,False,False,27.1,36.8,45.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+NOR,McLaren,49.0,3.0,HARD,13.0,True,1,2.0,True,,97.728,False,False,27.1,36.6,46.0,1012.7,2.2,False,2023,16,Japanese Grand Prix
+NOR,McLaren,50.0,3.0,HARD,14.0,True,1,2.0,True,,96.942,False,False,27.2,36.6,47.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+NOR,McLaren,51.0,3.0,HARD,15.0,True,1,2.0,True,,96.741,False,False,27.2,36.7,47.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+NOR,McLaren,52.0,3.0,HARD,16.0,True,1,2.0,True,,96.71,False,False,27.3,36.8,46.0,1012.9,0.6,False,2023,16,Japanese Grand Prix
+NOR,McLaren,53.0,3.0,HARD,17.0,True,1,2.0,True,,96.755,False,False,27.1,36.5,47.0,1012.7,1.3,False,2023,16,Japanese Grand Prix
+PIA,McLaren,1.0,1.0,MEDIUM,1.0,True,124,3.0,False,,124.94,False,False,27.0,44.0,42.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+PIA,McLaren,2.0,1.0,MEDIUM,2.0,True,4,3.0,False,,163.301,False,False,27.0,43.9,41.0,1013.0,1.7,False,2023,16,Japanese Grand Prix
+PIA,McLaren,3.0,1.0,MEDIUM,3.0,True,4,3.0,False,,165.532,False,False,27.1,43.5,42.0,1013.0,1.5,False,2023,16,Japanese Grand Prix
+PIA,McLaren,4.0,1.0,MEDIUM,4.0,True,41,3.0,False,,173.187,False,False,27.2,43.7,41.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+PIA,McLaren,5.0,1.0,MEDIUM,5.0,True,1,3.0,True,,98.676,False,False,27.2,42.6,43.0,1013.0,2.0,False,2023,16,Japanese Grand Prix
+PIA,McLaren,6.0,1.0,MEDIUM,6.0,True,1,3.0,True,,98.82,False,False,27.2,43.0,42.0,1012.9,3.0,False,2023,16,Japanese Grand Prix
+PIA,McLaren,7.0,1.0,MEDIUM,7.0,True,1,3.0,True,,98.787,False,False,27.1,42.8,42.0,1013.0,1.3,False,2023,16,Japanese Grand Prix
+PIA,McLaren,8.0,1.0,MEDIUM,8.0,True,1,3.0,True,,98.876,False,False,27.2,43.1,41.0,1013.0,1.2,False,2023,16,Japanese Grand Prix
+PIA,McLaren,9.0,1.0,MEDIUM,9.0,True,1,3.0,True,,99.15,False,False,27.1,43.0,41.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+PIA,McLaren,10.0,1.0,MEDIUM,10.0,True,1,3.0,True,,99.231,False,False,27.1,43.5,40.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+PIA,McLaren,11.0,1.0,MEDIUM,11.0,True,1,3.0,True,,99.333,False,False,27.2,43.3,41.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+PIA,McLaren,12.0,1.0,MEDIUM,12.0,True,12,3.0,True,,99.715,False,False,27.3,43.3,40.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+PIA,McLaren,13.0,1.0,MEDIUM,13.0,True,1,4.0,False,,101.4,True,False,27.3,43.4,41.0,1012.9,1.2,False,2023,16,Japanese Grand Prix
+PIA,McLaren,14.0,2.0,HARD,1.0,True,167,9.0,False,,133.847,False,True,27.3,43.2,41.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+PIA,McLaren,15.0,2.0,HARD,2.0,True,1,7.0,True,,98.405,False,False,27.2,43.0,40.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+PIA,McLaren,16.0,2.0,HARD,3.0,True,1,7.0,True,,98.44,False,False,27.2,43.1,40.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+PIA,McLaren,17.0,2.0,HARD,4.0,True,1,6.0,True,,98.669,False,False,27.3,43.0,40.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+PIA,McLaren,18.0,2.0,HARD,5.0,True,1,4.0,True,,98.622,False,False,27.3,42.8,42.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+PIA,McLaren,19.0,2.0,HARD,6.0,True,1,3.0,True,,98.574,False,False,27.2,42.6,42.0,1012.9,1.2,False,2023,16,Japanese Grand Prix
+PIA,McLaren,20.0,2.0,HARD,7.0,True,1,3.0,True,,98.706,False,False,27.3,42.3,42.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+PIA,McLaren,21.0,2.0,HARD,8.0,True,1,3.0,True,,98.263,False,False,27.3,42.7,43.0,1013.0,1.3,False,2023,16,Japanese Grand Prix
+PIA,McLaren,22.0,2.0,HARD,9.0,True,1,3.0,True,,98.265,False,False,27.3,40.8,43.0,1013.0,1.7,False,2023,16,Japanese Grand Prix
+PIA,McLaren,23.0,2.0,HARD,10.0,True,1,3.0,True,,98.732,False,False,27.3,40.5,41.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+PIA,McLaren,24.0,2.0,HARD,11.0,True,1,2.0,True,,99.112,False,False,27.4,40.2,39.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+PIA,McLaren,25.0,2.0,HARD,12.0,True,1,2.0,True,,98.541,False,False,27.5,39.6,39.0,1013.0,1.1,False,2023,16,Japanese Grand Prix
+PIA,McLaren,26.0,2.0,HARD,13.0,True,1,2.0,True,,98.935,False,False,27.4,39.2,40.0,1013.0,0.5,False,2023,16,Japanese Grand Prix
+PIA,McLaren,27.0,2.0,HARD,14.0,True,1,3.0,True,,99.779,False,False,27.4,39.1,40.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+PIA,McLaren,28.0,2.0,HARD,15.0,True,1,3.0,True,,98.697,False,False,27.3,38.7,42.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+PIA,McLaren,29.0,2.0,HARD,16.0,True,1,3.0,True,,98.698,False,False,27.4,38.2,42.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+PIA,McLaren,30.0,2.0,HARD,17.0,True,1,3.0,True,,98.557,False,False,27.3,38.4,41.0,1013.0,1.7,False,2023,16,Japanese Grand Prix
+PIA,McLaren,31.0,2.0,HARD,18.0,True,1,3.0,True,,98.621,False,False,27.4,38.4,40.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+PIA,McLaren,32.0,2.0,HARD,19.0,True,1,3.0,True,,98.458,False,False,27.4,38.3,42.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+PIA,McLaren,33.0,2.0,HARD,20.0,True,1,3.0,True,,98.506,False,False,27.4,38.1,41.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+PIA,McLaren,34.0,2.0,HARD,21.0,True,1,3.0,True,,98.117,False,False,27.3,37.8,41.0,1012.7,1.2,False,2023,16,Japanese Grand Prix
+PIA,McLaren,35.0,2.0,HARD,22.0,True,1,3.0,False,,100.575,True,False,27.2,37.7,41.0,1012.7,1.5,False,2023,16,Japanese Grand Prix
+PIA,McLaren,36.0,3.0,HARD,1.0,True,1,5.0,False,,117.096,False,True,27.2,37.6,42.0,1012.7,1.0,False,2023,16,Japanese Grand Prix
+PIA,McLaren,37.0,3.0,HARD,2.0,True,1,5.0,True,,96.632,False,False,27.3,37.4,42.0,1012.7,1.1,False,2023,16,Japanese Grand Prix
+PIA,McLaren,38.0,3.0,HARD,3.0,True,1,5.0,True,,96.328,False,False,27.4,38.0,41.0,1012.7,0.8,False,2023,16,Japanese Grand Prix
+PIA,McLaren,39.0,3.0,HARD,4.0,True,1,4.0,True,,96.597,False,False,27.3,38.0,42.0,1012.7,1.5,False,2023,16,Japanese Grand Prix
+PIA,McLaren,40.0,3.0,HARD,5.0,True,1,4.0,True,,96.741,False,False,27.3,37.0,45.0,1012.7,1.7,False,2023,16,Japanese Grand Prix
+PIA,McLaren,41.0,3.0,HARD,6.0,True,1,4.0,True,,97.882,False,False,27.3,37.3,44.0,1012.7,1.0,False,2023,16,Japanese Grand Prix
+PIA,McLaren,42.0,3.0,HARD,7.0,True,1,3.0,True,,96.848,False,False,27.3,37.2,45.0,1012.9,1.6,False,2023,16,Japanese Grand Prix
+PIA,McLaren,43.0,3.0,HARD,8.0,True,1,3.0,True,,97.251,False,False,27.4,37.4,44.0,1012.7,0.5,False,2023,16,Japanese Grand Prix
+PIA,McLaren,44.0,3.0,HARD,9.0,True,1,3.0,True,,97.843,False,False,27.1,37.1,46.0,1012.7,1.8,False,2023,16,Japanese Grand Prix
+PIA,McLaren,45.0,3.0,HARD,10.0,True,1,3.0,True,,97.296,False,False,27.1,36.9,44.0,1012.7,1.8,False,2023,16,Japanese Grand Prix
+PIA,McLaren,46.0,3.0,HARD,11.0,True,1,3.0,True,,96.459,False,False,27.1,36.9,44.0,1012.9,2.7,False,2023,16,Japanese Grand Prix
+PIA,McLaren,47.0,3.0,HARD,12.0,True,1,3.0,True,,96.704,False,False,27.2,36.6,45.0,1012.7,1.7,False,2023,16,Japanese Grand Prix
+PIA,McLaren,48.0,3.0,HARD,13.0,True,1,3.0,True,,96.88,False,False,27.1,36.8,45.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+PIA,McLaren,49.0,3.0,HARD,14.0,True,1,3.0,True,,97.117,False,False,27.2,36.6,47.0,1012.9,1.2,False,2023,16,Japanese Grand Prix
+PIA,McLaren,50.0,3.0,HARD,15.0,True,1,3.0,True,,97.131,False,False,27.2,36.6,47.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+PIA,McLaren,51.0,3.0,HARD,16.0,True,1,3.0,True,,97.231,False,False,27.2,36.7,47.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+PIA,McLaren,52.0,3.0,HARD,17.0,True,1,3.0,True,,97.795,False,False,27.2,36.8,46.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+PIA,McLaren,53.0,3.0,HARD,18.0,True,1,3.0,True,,97.017,False,False,27.1,36.5,47.0,1012.7,1.3,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,1.0,1.0,MEDIUM,1.0,True,124,4.0,False,,126.863,False,False,27.0,44.0,42.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,2.0,1.0,MEDIUM,2.0,True,4,4.0,False,,162.85,False,False,27.0,43.9,41.0,1013.0,1.7,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,3.0,1.0,MEDIUM,3.0,True,4,4.0,False,,166.326,False,False,27.1,43.5,42.0,1013.0,1.5,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,4.0,1.0,MEDIUM,4.0,True,41,4.0,False,,171.405,False,False,27.2,43.7,41.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,5.0,1.0,MEDIUM,5.0,True,1,4.0,True,,98.805,False,False,27.2,42.6,43.0,1013.0,2.0,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,6.0,1.0,MEDIUM,6.0,True,1,4.0,True,,98.924,False,False,27.2,43.0,42.0,1012.9,3.0,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,7.0,1.0,MEDIUM,7.0,True,1,4.0,True,,99.093,False,False,27.1,42.8,42.0,1013.0,1.3,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,8.0,1.0,MEDIUM,8.0,True,1,4.0,True,,99.086,False,False,27.2,43.1,41.0,1013.0,1.2,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,9.0,1.0,MEDIUM,9.0,True,1,4.0,True,,99.083,False,False,27.1,43.0,41.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,10.0,1.0,MEDIUM,10.0,True,1,4.0,True,,99.31,False,False,27.1,43.5,40.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,11.0,1.0,MEDIUM,11.0,True,1,4.0,True,,99.562,False,False,27.2,43.3,41.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,12.0,1.0,MEDIUM,12.0,True,12,4.0,True,,99.641,False,False,27.3,43.3,40.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,13.0,1.0,MEDIUM,13.0,True,1,3.0,True,,99.375,False,False,27.3,43.4,41.0,1012.9,1.2,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,14.0,1.0,MEDIUM,14.0,True,167,3.0,False,,118.712,False,False,27.3,43.2,41.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,15.0,1.0,MEDIUM,15.0,True,1,3.0,True,,99.479,False,False,27.2,43.0,40.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,16.0,1.0,MEDIUM,16.0,True,1,3.0,True,,99.648,False,False,27.2,43.1,40.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,17.0,1.0,MEDIUM,17.0,True,1,3.0,False,,101.825,True,False,27.3,43.0,40.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,18.0,2.0,MEDIUM,1.0,True,1,9.0,False,,117.256,False,True,27.3,42.8,42.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,19.0,2.0,MEDIUM,2.0,True,1,5.0,True,,98.574,False,False,27.2,42.6,42.0,1012.9,1.2,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,20.0,2.0,MEDIUM,3.0,True,1,5.0,True,,98.169,False,False,27.3,42.3,42.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,21.0,2.0,MEDIUM,4.0,True,1,5.0,True,,98.166,False,False,27.3,42.7,43.0,1013.0,1.3,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,22.0,2.0,MEDIUM,5.0,True,1,5.0,True,,97.945,False,False,27.3,40.8,43.0,1013.0,1.7,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,23.0,2.0,MEDIUM,6.0,True,1,5.0,True,,98.005,False,False,27.3,40.5,41.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,24.0,2.0,MEDIUM,7.0,True,1,5.0,True,,97.88,False,False,27.4,40.2,39.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,25.0,2.0,MEDIUM,8.0,True,1,4.0,True,,98.12,False,False,27.5,39.6,39.0,1013.0,1.1,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,26.0,2.0,MEDIUM,9.0,True,1,4.0,True,,98.385,False,False,27.4,39.2,40.0,1013.0,0.5,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,27.0,2.0,MEDIUM,10.0,True,1,4.0,True,,99.317,False,False,27.4,39.1,41.0,1013.0,2.2,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,28.0,2.0,MEDIUM,11.0,True,1,4.0,True,,98.586,False,False,27.3,38.7,42.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,29.0,2.0,MEDIUM,12.0,True,1,4.0,True,,98.523,False,False,27.4,38.2,42.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,30.0,2.0,MEDIUM,13.0,True,1,4.0,True,,98.476,False,False,27.4,38.4,40.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,31.0,2.0,MEDIUM,14.0,True,1,4.0,True,,98.889,False,False,27.4,38.4,40.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,32.0,2.0,MEDIUM,15.0,True,1,4.0,True,,98.661,False,False,27.4,38.3,42.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,33.0,2.0,MEDIUM,16.0,True,1,4.0,True,,98.703,False,False,27.4,38.1,41.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,34.0,2.0,MEDIUM,17.0,True,1,5.0,False,,101.129,True,False,27.3,37.8,41.0,1012.7,1.2,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,35.0,3.0,HARD,1.0,True,1,6.0,False,,115.831,False,True,27.2,37.7,41.0,1012.7,1.5,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,36.0,3.0,HARD,2.0,True,1,6.0,True,,96.781,False,False,27.3,37.4,42.0,1012.7,1.0,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,37.0,3.0,HARD,3.0,True,1,6.0,True,,96.891,False,False,27.3,37.4,42.0,1012.7,1.1,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,38.0,3.0,HARD,4.0,True,1,6.0,True,,96.493,False,False,27.4,38.0,41.0,1012.7,0.8,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,39.0,3.0,HARD,5.0,True,1,5.0,True,,96.672,False,False,27.3,37.4,44.0,1012.7,2.2,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,40.0,3.0,HARD,6.0,True,1,5.0,True,,96.362,False,False,27.3,37.0,45.0,1012.7,1.7,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,41.0,3.0,HARD,7.0,True,1,5.0,True,,96.921,False,False,27.3,37.3,44.0,1012.7,1.0,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,42.0,3.0,HARD,8.0,True,1,5.0,True,,97.355,False,False,27.3,37.2,45.0,1012.9,1.6,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,43.0,3.0,HARD,9.0,True,1,5.0,True,,98.056,False,False,27.4,37.4,44.0,1012.7,0.5,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,44.0,3.0,HARD,10.0,True,1,5.0,True,,98.401,False,False,27.1,37.1,46.0,1012.7,1.8,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,45.0,3.0,HARD,11.0,True,1,4.0,True,,97.234,False,False,27.1,36.9,44.0,1012.7,1.8,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,46.0,3.0,HARD,12.0,True,1,4.0,True,,97.196,False,False,27.1,36.9,44.0,1012.9,2.7,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,47.0,3.0,HARD,13.0,True,1,4.0,True,,97.34,False,False,27.2,36.7,45.0,1012.9,1.3,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,48.0,3.0,HARD,14.0,True,1,4.0,True,,97.518,False,False,27.1,36.8,45.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,49.0,3.0,HARD,15.0,True,1,4.0,True,,97.608,False,False,27.2,36.6,47.0,1012.9,1.2,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,50.0,3.0,HARD,16.0,True,1,4.0,True,,97.604,False,False,27.2,36.6,47.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,51.0,3.0,HARD,17.0,True,1,4.0,True,,97.563,False,False,27.2,36.7,47.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,52.0,3.0,HARD,18.0,True,1,4.0,True,,97.773,False,False,27.2,36.8,46.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+LEC,Ferrari,53.0,3.0,HARD,19.0,True,1,4.0,True,,98.049,False,False,27.1,36.5,47.0,1012.7,1.3,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,1.0,1.0,MEDIUM,1.0,True,124,8.0,False,,131.543,False,False,27.0,44.0,42.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,2.0,1.0,MEDIUM,2.0,True,4,8.0,False,,161.424,False,False,27.0,43.9,41.0,1013.0,1.7,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,3.0,1.0,MEDIUM,3.0,True,4,7.0,False,,168.338,False,False,27.1,43.5,42.0,1013.0,1.5,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,4.0,1.0,MEDIUM,4.0,True,41,7.0,False,,167.596,False,False,27.2,43.7,41.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,5.0,1.0,MEDIUM,5.0,True,1,8.0,True,,100.176,False,False,27.2,42.6,43.0,1013.0,2.0,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,6.0,1.0,MEDIUM,6.0,True,1,7.0,True,,98.786,False,False,27.2,43.0,42.0,1012.9,3.0,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,7.0,1.0,MEDIUM,7.0,True,1,7.0,True,,99.274,False,False,27.1,42.8,42.0,1013.0,1.3,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,8.0,1.0,MEDIUM,8.0,True,1,7.0,True,,99.077,False,False,27.2,43.1,41.0,1013.0,1.2,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,9.0,1.0,MEDIUM,9.0,True,1,7.0,True,,99.706,False,False,27.1,43.0,41.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,10.0,1.0,MEDIUM,10.0,True,1,7.0,True,,99.952,False,False,27.1,43.5,40.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,11.0,1.0,MEDIUM,11.0,True,1,6.0,True,,99.65,False,False,27.2,43.3,41.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,12.0,1.0,MEDIUM,12.0,True,12,6.0,True,,99.129,False,False,27.3,43.3,40.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,13.0,1.0,MEDIUM,13.0,True,1,6.0,True,,99.532,False,False,27.3,43.4,41.0,1012.9,1.2,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,14.0,1.0,MEDIUM,14.0,True,167,5.0,False,,118.763,False,False,27.3,43.2,41.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,15.0,1.0,MEDIUM,15.0,True,1,5.0,True,,99.055,False,False,27.2,43.0,40.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,16.0,1.0,MEDIUM,16.0,True,1,6.0,False,,103.793,True,False,27.2,43.1,40.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,17.0,2.0,HARD,1.0,True,1,10.0,False,,119.054,False,True,27.3,43.0,40.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,18.0,2.0,HARD,2.0,True,1,10.0,True,,97.489,False,False,27.3,42.8,42.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,19.0,2.0,HARD,3.0,True,1,9.0,True,,97.878,False,False,27.3,42.5,43.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,20.0,2.0,HARD,4.0,True,1,9.0,True,,98.519,False,False,27.3,42.3,42.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,21.0,2.0,HARD,5.0,True,1,8.0,True,,99.752,False,False,27.3,42.7,43.0,1013.0,1.3,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,22.0,2.0,HARD,6.0,True,1,7.0,True,,98.12,False,False,27.3,40.7,42.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,23.0,2.0,HARD,7.0,True,1,7.0,True,,98.568,False,False,27.3,40.5,41.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,24.0,2.0,HARD,8.0,True,1,7.0,True,,98.225,False,False,27.4,40.2,39.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,25.0,2.0,HARD,9.0,True,1,6.0,True,,97.905,False,False,27.5,39.6,39.0,1013.0,1.1,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,26.0,2.0,HARD,10.0,True,1,6.0,True,,98.296,False,False,27.4,39.2,40.0,1013.0,0.5,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,27.0,2.0,HARD,11.0,True,1,6.0,True,,98.337,False,False,27.4,39.1,41.0,1013.0,2.2,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,28.0,2.0,HARD,12.0,True,1,6.0,True,,98.665,False,False,27.3,38.7,42.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,29.0,2.0,HARD,13.0,True,1,6.0,True,,98.542,False,False,27.4,38.2,42.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,30.0,2.0,HARD,14.0,True,1,6.0,True,,98.333,False,False,27.4,38.4,40.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,31.0,2.0,HARD,15.0,True,1,6.0,True,,98.866,False,False,27.4,38.4,40.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,32.0,2.0,HARD,16.0,True,1,6.0,True,,98.605,False,False,27.4,38.3,42.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,33.0,2.0,HARD,17.0,True,1,6.0,True,,98.377,False,False,27.4,37.9,41.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,34.0,2.0,HARD,18.0,True,1,6.0,False,,100.853,True,False,27.3,37.8,41.0,1012.7,1.2,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,35.0,3.0,HARD,1.0,True,1,7.0,False,,115.716,False,True,27.2,37.7,41.0,1012.7,1.5,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,36.0,3.0,HARD,2.0,True,1,7.0,True,,95.611,False,False,27.3,37.4,42.0,1012.7,1.0,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,37.0,3.0,HARD,3.0,True,1,7.0,True,,96.182,False,False,27.3,37.4,42.0,1012.7,1.1,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,38.0,3.0,HARD,4.0,True,1,7.0,True,,96.736,False,False,27.4,38.0,41.0,1012.7,0.8,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,39.0,3.0,HARD,5.0,True,1,6.0,True,,96.509,False,False,27.3,37.4,44.0,1012.7,2.2,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,40.0,3.0,HARD,6.0,True,1,6.0,True,,97.118,False,False,27.3,37.0,45.0,1012.7,1.7,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,41.0,3.0,HARD,7.0,True,1,6.0,True,,97.243,False,False,27.3,37.3,44.0,1012.7,1.0,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,42.0,3.0,HARD,8.0,True,1,6.0,True,,97.47,False,False,27.3,37.2,45.0,1012.9,1.6,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,43.0,3.0,HARD,9.0,True,1,6.0,True,,97.293,False,False,27.4,37.4,44.0,1012.7,0.5,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,44.0,3.0,HARD,10.0,True,1,6.0,True,,97.265,False,False,27.1,37.1,46.0,1012.7,1.8,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,45.0,3.0,HARD,11.0,True,1,6.0,True,,97.217,False,False,27.1,36.9,44.0,1012.7,1.8,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,46.0,3.0,HARD,12.0,True,1,6.0,True,,97.999,False,False,27.1,36.9,44.0,1012.9,2.7,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,47.0,3.0,HARD,13.0,True,1,6.0,True,,98.451,False,False,27.2,36.7,45.0,1012.9,1.3,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,48.0,3.0,HARD,14.0,True,1,6.0,True,,98.416,False,False,27.1,36.8,45.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,49.0,3.0,HARD,15.0,True,1,5.0,True,,98.74,False,False,27.2,36.6,47.0,1012.9,1.2,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,50.0,3.0,HARD,16.0,True,1,5.0,True,,97.417,False,False,27.2,36.6,47.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,51.0,3.0,HARD,17.0,True,1,5.0,True,,97.531,False,False,27.2,36.7,47.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,52.0,3.0,HARD,18.0,True,1,5.0,True,,97.352,False,False,27.2,36.8,46.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+HAM,Mercedes,53.0,3.0,HARD,19.0,True,1,5.0,True,,97.353,False,False,27.1,36.5,47.0,1012.7,1.3,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,1.0,1.0,MEDIUM,1.0,True,124,5.0,False,,127.963,False,False,27.0,44.0,42.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,2.0,1.0,MEDIUM,2.0,True,4,5.0,False,,163.193,False,False,27.0,43.9,41.0,1013.0,1.7,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,3.0,1.0,MEDIUM,3.0,True,4,5.0,False,,166.44,False,False,27.1,43.5,42.0,1013.0,1.5,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,4.0,1.0,MEDIUM,4.0,True,41,5.0,False,,170.286,False,False,27.2,43.7,41.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,5.0,1.0,MEDIUM,5.0,True,1,5.0,True,,98.962,False,False,27.2,42.6,43.0,1013.0,2.0,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,6.0,1.0,MEDIUM,6.0,True,1,5.0,True,,99.17,False,False,27.2,43.0,42.0,1012.9,3.0,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,7.0,1.0,MEDIUM,7.0,True,1,5.0,True,,99.189,False,False,27.1,42.8,42.0,1013.0,1.3,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,8.0,1.0,MEDIUM,8.0,True,1,5.0,True,,99.108,False,False,27.2,43.1,41.0,1013.0,1.2,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,9.0,1.0,MEDIUM,9.0,True,1,5.0,True,,99.168,False,False,27.1,43.0,41.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,10.0,1.0,MEDIUM,10.0,True,1,5.0,True,,99.441,False,False,27.1,43.5,40.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,11.0,1.0,MEDIUM,11.0,True,1,5.0,True,,99.677,False,False,27.2,43.3,41.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,12.0,1.0,MEDIUM,12.0,True,12,5.0,True,,99.614,False,False,27.3,43.3,40.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,13.0,1.0,MEDIUM,13.0,True,1,5.0,True,,99.579,False,False,27.3,43.4,41.0,1012.9,1.2,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,14.0,1.0,MEDIUM,14.0,True,167,4.0,False,,118.683,False,False,27.3,43.2,41.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,15.0,1.0,MEDIUM,15.0,True,1,4.0,True,,99.398,False,False,27.2,43.0,40.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,16.0,1.0,MEDIUM,16.0,True,1,4.0,True,,99.513,False,False,27.2,43.1,40.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,17.0,1.0,MEDIUM,17.0,True,1,2.0,True,,99.548,False,False,27.3,43.0,40.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,18.0,1.0,MEDIUM,18.0,True,1,1.0,False,,101.804,True,False,27.3,42.8,42.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,19.0,2.0,MEDIUM,1.0,True,1,8.0,False,,117.366,False,True,27.2,42.6,42.0,1012.9,1.2,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,20.0,2.0,MEDIUM,2.0,True,1,7.0,True,,99.188,False,False,27.3,42.3,42.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,21.0,2.0,MEDIUM,3.0,True,1,6.0,True,,97.987,False,False,27.3,42.7,43.0,1013.0,1.3,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,22.0,2.0,MEDIUM,4.0,True,1,6.0,True,,97.879,False,False,27.3,40.8,43.0,1013.0,1.7,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,23.0,2.0,MEDIUM,5.0,True,1,6.0,True,,97.859,False,False,27.3,40.5,41.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,24.0,2.0,MEDIUM,6.0,True,1,6.0,True,,97.889,False,False,27.4,40.2,39.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,25.0,2.0,MEDIUM,7.0,True,1,5.0,True,,97.753,False,False,27.5,39.6,39.0,1013.0,1.1,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,26.0,2.0,MEDIUM,8.0,True,1,5.0,True,,98.177,False,False,27.4,39.2,40.0,1013.0,0.5,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,27.0,2.0,MEDIUM,9.0,True,1,5.0,True,,98.819,False,False,27.4,39.1,41.0,1013.0,2.2,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,28.0,2.0,MEDIUM,10.0,True,1,5.0,True,,98.681,False,False,27.3,38.7,42.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,29.0,2.0,MEDIUM,11.0,True,1,5.0,True,,98.537,False,False,27.4,38.2,42.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,30.0,2.0,MEDIUM,12.0,True,1,5.0,True,,98.715,False,False,27.4,38.4,40.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,31.0,2.0,MEDIUM,13.0,True,1,5.0,True,,98.716,False,False,27.4,38.4,40.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,32.0,2.0,MEDIUM,14.0,True,1,5.0,True,,98.726,False,False,27.4,38.3,42.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,33.0,2.0,MEDIUM,15.0,True,1,5.0,True,,98.634,False,False,27.4,38.1,41.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,34.0,2.0,MEDIUM,16.0,True,1,4.0,True,,98.588,False,False,27.3,37.8,41.0,1012.7,1.2,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,35.0,2.0,MEDIUM,17.0,True,1,4.0,True,,98.702,False,False,27.2,37.7,41.0,1012.7,1.5,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,36.0,2.0,MEDIUM,18.0,True,1,3.0,True,,98.452,False,False,27.2,37.6,42.0,1012.7,1.0,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,37.0,2.0,MEDIUM,19.0,True,1,2.0,True,,99.098,False,False,27.3,37.4,42.0,1012.7,1.1,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,38.0,2.0,MEDIUM,20.0,True,1,2.0,False,,101.42,True,False,27.4,38.0,41.0,1012.7,0.8,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,39.0,3.0,HARD,1.0,True,1,7.0,False,,116.164,False,True,27.3,38.0,42.0,1012.7,1.5,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,40.0,3.0,HARD,2.0,True,1,7.0,True,,96.187,False,False,27.3,37.0,45.0,1012.7,1.7,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,41.0,3.0,HARD,3.0,True,1,7.0,True,,96.364,False,False,27.3,37.3,44.0,1012.7,1.0,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,42.0,3.0,HARD,4.0,True,1,7.0,True,,96.378,False,False,27.4,37.2,44.0,1012.7,1.2,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,43.0,3.0,HARD,5.0,True,1,7.0,True,,96.677,False,False,27.4,37.4,44.0,1012.7,0.5,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,44.0,3.0,HARD,6.0,True,1,7.0,True,,96.724,False,False,27.1,37.1,46.0,1012.7,1.8,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,45.0,3.0,HARD,7.0,True,1,7.0,True,,96.798,False,False,27.1,36.9,44.0,1012.7,1.8,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,46.0,3.0,HARD,8.0,True,1,7.0,True,,96.783,False,False,27.1,36.9,44.0,1012.9,2.7,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,47.0,3.0,HARD,9.0,True,1,7.0,True,,97.516,False,False,27.2,36.7,45.0,1012.9,1.3,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,48.0,3.0,HARD,10.0,True,1,7.0,True,,98.346,False,False,27.1,36.8,45.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,49.0,3.0,HARD,11.0,True,1,7.0,True,,99.668,False,False,27.2,36.6,47.0,1012.9,1.2,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,50.0,3.0,HARD,12.0,True,1,6.0,True,,97.349,False,False,27.2,36.9,47.0,1012.7,1.1,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,51.0,3.0,HARD,13.0,True,1,6.0,True,,97.118,False,False,27.2,36.7,47.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,52.0,3.0,HARD,14.0,True,1,6.0,True,,97.389,False,False,27.2,36.8,46.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+SAI,Ferrari,53.0,3.0,HARD,15.0,True,1,6.0,True,,97.259,False,False,27.1,36.5,47.0,1012.7,1.3,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,1.0,1.0,MEDIUM,1.0,True,124,9.0,False,,134.167,False,False,27.0,44.0,42.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,2.0,1.0,MEDIUM,2.0,True,4,9.0,False,,160.658,False,False,27.0,43.9,41.0,1013.0,1.7,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,3.0,1.0,MEDIUM,3.0,True,4,8.0,False,,167.594,False,False,27.1,43.5,42.0,1013.0,1.5,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,4.0,1.0,MEDIUM,4.0,True,41,8.0,False,,167.047,False,False,27.2,43.7,41.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,5.0,1.0,MEDIUM,5.0,True,1,7.0,True,,99.465,False,False,27.2,42.6,43.0,1013.0,2.0,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,6.0,1.0,MEDIUM,6.0,True,1,8.0,True,,99.518,False,False,27.2,43.0,42.0,1012.9,3.0,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,7.0,1.0,MEDIUM,7.0,True,1,8.0,True,,99.582,False,False,27.1,42.8,42.0,1013.0,1.3,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,8.0,1.0,MEDIUM,8.0,True,1,8.0,True,,99.672,False,False,27.2,43.1,41.0,1013.0,1.2,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,9.0,1.0,MEDIUM,9.0,True,1,8.0,True,,99.767,False,False,27.1,43.0,41.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,10.0,1.0,MEDIUM,10.0,True,1,8.0,True,,99.894,False,False,27.1,43.5,40.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,11.0,1.0,MEDIUM,11.0,True,1,8.0,True,,100.012,False,False,27.2,43.3,41.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,12.0,1.0,MEDIUM,12.0,True,12,7.0,True,,99.236,False,False,27.3,43.3,40.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,13.0,1.0,MEDIUM,13.0,True,1,7.0,True,,99.213,False,False,27.3,43.4,41.0,1012.9,1.2,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,14.0,1.0,MEDIUM,14.0,True,167,6.0,False,,118.599,False,False,27.3,43.2,41.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,15.0,1.0,MEDIUM,15.0,True,1,6.0,True,,98.768,False,False,27.2,43.0,40.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,16.0,1.0,MEDIUM,16.0,True,1,5.0,True,,100.5,False,False,27.2,43.1,40.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,17.0,1.0,MEDIUM,17.0,True,1,4.0,True,,99.13,False,False,27.3,43.0,40.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,18.0,1.0,MEDIUM,18.0,True,1,2.0,True,,99.553,False,False,27.3,42.8,42.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,19.0,1.0,MEDIUM,19.0,True,1,2.0,True,,100.016,False,False,27.2,42.6,42.0,1012.9,1.2,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,20.0,1.0,MEDIUM,20.0,True,1,2.0,True,,99.419,False,False,27.3,42.3,42.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,21.0,1.0,MEDIUM,21.0,True,1,2.0,True,,99.559,False,False,27.3,42.7,43.0,1013.0,1.3,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,22.0,1.0,MEDIUM,22.0,True,1,2.0,True,,99.565,False,False,27.3,40.8,43.0,1013.0,1.7,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,23.0,1.0,MEDIUM,23.0,True,1,2.0,True,,99.439,False,False,27.3,40.5,41.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,24.0,1.0,MEDIUM,24.0,True,1,4.0,False,,101.402,True,False,27.4,40.2,39.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,25.0,2.0,HARD,1.0,True,1,7.0,False,,118.114,False,True,27.5,39.6,39.0,1013.0,1.1,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,26.0,2.0,HARD,2.0,True,1,7.0,True,,98.014,False,False,27.4,39.2,40.0,1013.0,0.5,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,27.0,2.0,HARD,3.0,True,1,7.0,True,,97.653,False,False,27.4,39.1,41.0,1013.0,2.2,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,28.0,2.0,HARD,4.0,True,1,7.0,True,,97.678,False,False,27.3,38.7,42.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,29.0,2.0,HARD,5.0,True,1,7.0,True,,97.841,False,False,27.4,38.2,42.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,30.0,2.0,HARD,6.0,True,1,7.0,True,,97.951,False,False,27.4,38.4,40.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,31.0,2.0,HARD,7.0,True,1,7.0,True,,98.002,False,False,27.4,38.4,40.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,32.0,2.0,HARD,8.0,True,1,7.0,True,,98.196,False,False,27.4,38.3,42.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,33.0,2.0,HARD,9.0,True,1,7.0,True,,98.129,False,False,27.4,37.9,41.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,34.0,2.0,HARD,10.0,True,1,7.0,True,,98.097,False,False,27.3,37.8,41.0,1012.7,1.2,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,35.0,2.0,HARD,11.0,True,1,5.0,True,,98.197,False,False,27.2,37.7,41.0,1012.7,1.5,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,36.0,2.0,HARD,12.0,True,1,4.0,True,,97.997,False,False,27.3,37.4,42.0,1012.7,1.0,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,37.0,2.0,HARD,13.0,True,1,3.0,True,,98.48,False,False,27.3,37.4,42.0,1012.7,1.1,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,38.0,2.0,HARD,14.0,True,1,4.0,True,,99.043,False,False,27.4,38.0,41.0,1012.7,0.8,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,39.0,2.0,HARD,15.0,True,1,3.0,True,,98.016,False,False,27.3,38.0,42.0,1012.7,1.5,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,40.0,2.0,HARD,16.0,True,1,3.0,True,,97.692,False,False,27.3,37.0,45.0,1012.7,1.7,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,41.0,2.0,HARD,17.0,True,1,3.0,True,,98.022,False,False,27.3,37.3,44.0,1012.7,1.0,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,42.0,2.0,HARD,18.0,True,1,4.0,True,,98.579,False,False,27.3,37.2,45.0,1012.9,1.6,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,43.0,2.0,HARD,19.0,True,1,4.0,True,,98.1,False,False,27.4,37.4,44.0,1012.7,0.5,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,44.0,2.0,HARD,20.0,True,1,4.0,True,,98.454,False,False,27.1,37.1,46.0,1012.7,1.8,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,45.0,2.0,HARD,21.0,True,1,5.0,True,,99.238,False,False,27.1,36.9,44.0,1012.7,1.8,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,46.0,2.0,HARD,22.0,True,1,5.0,True,,98.44,False,False,27.1,36.9,44.0,1012.9,2.7,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,47.0,2.0,HARD,23.0,True,1,5.0,True,,98.739,False,False,27.2,36.7,45.0,1012.9,1.3,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,48.0,2.0,HARD,24.0,True,1,5.0,True,,98.356,False,False,27.1,36.8,45.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,49.0,2.0,HARD,25.0,True,1,6.0,True,,100.592,False,False,27.2,36.6,47.0,1012.9,1.2,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,50.0,2.0,HARD,26.0,True,1,7.0,True,,99.679,False,False,27.2,36.9,47.0,1012.7,1.1,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,51.0,2.0,HARD,27.0,True,1,7.0,True,,99.071,False,False,27.2,36.7,47.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,52.0,2.0,HARD,28.0,True,1,7.0,True,,99.055,False,False,27.2,36.8,46.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+RUS,Mercedes,53.0,2.0,HARD,29.0,True,1,7.0,True,,98.88,False,False,27.1,36.5,47.0,1012.7,1.3,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,1.0,1.0,SOFT,4.0,False,124,6.0,False,,129.194,False,False,27.0,44.0,42.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,2.0,1.0,SOFT,5.0,False,4,6.0,False,,162.981,False,False,27.0,43.9,41.0,1013.0,1.7,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,3.0,1.0,SOFT,6.0,False,4,6.0,False,,166.946,False,False,27.1,43.5,42.0,1013.0,1.5,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,4.0,1.0,SOFT,7.0,False,41,6.0,False,,168.972,False,False,27.2,43.7,41.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,5.0,1.0,SOFT,8.0,False,1,6.0,True,,99.508,False,False,27.2,42.6,43.0,1013.0,2.0,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,6.0,1.0,SOFT,9.0,False,1,6.0,True,,99.488,False,False,27.2,43.0,42.0,1012.9,3.0,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,7.0,1.0,SOFT,10.0,False,1,6.0,True,,99.138,False,False,27.1,42.8,42.0,1013.0,1.3,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,8.0,1.0,SOFT,11.0,False,1,6.0,True,,99.15,False,False,27.2,43.1,41.0,1013.0,1.2,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,9.0,1.0,SOFT,12.0,False,1,6.0,True,,99.884,False,False,27.1,43.0,41.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,10.0,1.0,SOFT,13.0,False,1,6.0,True,,99.697,False,False,27.1,43.5,40.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,11.0,1.0,SOFT,14.0,False,1,7.0,False,,102.32,True,False,27.2,43.3,41.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,12.0,2.0,HARD,1.0,True,12,12.0,False,,118.522,False,True,27.3,43.3,40.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,13.0,2.0,HARD,2.0,True,16,11.0,False,,104.729,False,False,27.3,43.4,41.0,1012.9,1.2,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,14.0,2.0,HARD,3.0,True,671,11.0,False,,112.044,False,False,27.3,43.2,41.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,15.0,2.0,HARD,4.0,True,1,10.0,True,,98.126,False,False,27.2,43.0,40.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,16.0,2.0,HARD,5.0,True,1,10.0,True,,98.651,False,False,27.3,43.1,40.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,17.0,2.0,HARD,6.0,True,1,9.0,True,,98.412,False,False,27.3,43.0,40.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,18.0,2.0,HARD,7.0,True,1,7.0,True,,99.263,False,False,27.3,42.8,42.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,19.0,2.0,HARD,8.0,True,1,7.0,True,,100.092,False,False,27.2,42.6,42.0,1012.9,1.2,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,20.0,2.0,HARD,9.0,True,1,8.0,True,,101.133,False,False,27.3,42.3,42.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,21.0,2.0,HARD,10.0,True,1,9.0,True,,101.105,False,False,27.3,42.7,43.0,1013.0,1.3,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,22.0,2.0,HARD,11.0,True,1,9.0,True,,100.041,False,False,27.3,40.7,42.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,23.0,2.0,HARD,12.0,True,1,9.0,True,,101.023,False,False,27.3,40.5,41.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,24.0,2.0,HARD,13.0,True,1,9.0,True,,99.754,False,False,27.4,40.2,39.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,25.0,2.0,HARD,14.0,True,1,9.0,False,,103.68,True,False,27.4,39.6,39.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,26.0,3.0,HARD,1.0,True,1,12.0,False,,116.635,False,True,27.4,39.2,40.0,1013.0,0.5,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,27.0,3.0,HARD,2.0,True,1,11.0,True,,97.308,False,False,27.4,39.1,41.0,1013.0,2.2,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,28.0,3.0,HARD,3.0,True,1,11.0,True,,97.203,False,False,27.4,38.2,42.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,29.0,3.0,HARD,4.0,True,1,9.0,True,,98.749,False,False,27.4,38.2,42.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,30.0,3.0,HARD,5.0,True,1,9.0,True,,97.273,False,False,27.4,38.4,40.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,31.0,3.0,HARD,6.0,True,1,9.0,True,,97.582,False,False,27.4,38.4,40.0,1012.9,0.5,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,32.0,3.0,HARD,7.0,True,1,9.0,True,,97.628,False,False,27.4,38.3,42.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,33.0,3.0,HARD,8.0,True,1,9.0,True,,97.335,False,False,27.4,37.9,41.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,34.0,3.0,HARD,9.0,True,1,9.0,True,,97.461,False,False,27.3,37.7,41.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,35.0,3.0,HARD,10.0,True,1,8.0,True,,98.27,False,False,27.2,37.7,41.0,1012.7,1.5,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,36.0,3.0,HARD,11.0,True,1,8.0,True,,98.009,False,False,27.3,37.4,42.0,1012.7,1.0,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,37.0,3.0,HARD,12.0,True,1,8.0,True,,98.139,False,False,27.3,37.4,42.0,1012.7,1.1,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,38.0,3.0,HARD,13.0,True,1,8.0,True,,98.0,False,False,27.4,38.0,41.0,1012.7,0.8,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,39.0,3.0,HARD,14.0,True,1,8.0,True,,98.036,False,False,27.3,37.4,44.0,1012.7,2.2,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,40.0,3.0,HARD,15.0,True,1,8.0,True,,98.059,False,False,27.3,37.0,45.0,1012.7,1.7,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,41.0,3.0,HARD,16.0,True,1,8.0,True,,98.182,False,False,27.3,37.3,44.0,1012.7,1.0,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,42.0,3.0,HARD,17.0,True,1,8.0,True,,98.357,False,False,27.4,37.2,44.0,1012.7,1.2,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,43.0,3.0,HARD,18.0,True,1,8.0,True,,98.413,False,False,27.4,37.4,44.0,1012.7,0.5,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,44.0,3.0,HARD,19.0,True,1,8.0,True,,98.699,False,False,27.1,37.1,46.0,1012.7,1.8,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,45.0,3.0,HARD,20.0,True,1,8.0,True,,98.432,False,False,27.1,36.9,44.0,1012.7,2.4,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,46.0,3.0,HARD,21.0,True,1,8.0,True,,98.413,False,False,27.1,36.9,44.0,1012.9,2.7,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,47.0,3.0,HARD,22.0,True,1,8.0,True,,98.637,False,False,27.2,36.7,45.0,1012.9,1.3,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,48.0,3.0,HARD,23.0,True,1,8.0,True,,98.406,False,False,27.1,36.6,46.0,1012.7,2.2,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,49.0,3.0,HARD,24.0,True,1,8.0,True,,98.809,False,False,27.2,36.6,47.0,1012.9,1.2,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,50.0,3.0,HARD,25.0,True,1,8.0,True,,99.155,False,False,27.2,36.9,47.0,1012.7,1.1,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,51.0,3.0,HARD,26.0,True,1,8.0,True,,99.221,False,False,27.2,36.7,47.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,52.0,3.0,HARD,27.0,True,1,8.0,True,,99.232,False,False,27.2,36.8,46.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+ALO,Aston Martin,53.0,3.0,HARD,28.0,True,1,8.0,True,,99.65,False,False,27.0,36.3,47.0,1012.9,1.3,False,2023,16,Japanese Grand Prix
+OCO,Alpine,1.0,1.0,MEDIUM,1.0,True,124,19.0,False,,161.813,True,False,27.0,44.0,42.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+OCO,Alpine,2.0,2.0,HARD,1.0,True,4,16.0,False,,144.519,False,True,27.1,44.1,39.0,1013.0,2.7,False,2023,16,Japanese Grand Prix
+OCO,Alpine,3.0,2.0,HARD,2.0,True,4,15.0,False,,169.053,False,False,27.1,43.5,42.0,1013.0,1.5,False,2023,16,Japanese Grand Prix
+OCO,Alpine,4.0,2.0,HARD,3.0,True,41,15.0,False,,158.072,False,False,27.2,43.7,41.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+OCO,Alpine,5.0,2.0,HARD,4.0,True,1,15.0,True,,100.016,False,False,27.2,42.6,43.0,1013.0,2.0,False,2023,16,Japanese Grand Prix
+OCO,Alpine,6.0,2.0,HARD,5.0,True,1,15.0,True,,100.478,False,False,27.2,43.0,42.0,1012.9,3.0,False,2023,16,Japanese Grand Prix
+OCO,Alpine,7.0,2.0,HARD,6.0,True,1,15.0,True,,100.535,False,False,27.1,42.8,42.0,1013.0,1.3,False,2023,16,Japanese Grand Prix
+OCO,Alpine,8.0,2.0,HARD,7.0,True,1,15.0,True,,100.401,False,False,27.2,43.1,41.0,1013.0,1.2,False,2023,16,Japanese Grand Prix
+OCO,Alpine,9.0,2.0,HARD,8.0,True,1,14.0,True,,100.497,False,False,27.1,43.0,41.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+OCO,Alpine,10.0,2.0,HARD,9.0,True,1,13.0,True,,100.689,False,False,27.1,43.5,40.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+OCO,Alpine,11.0,2.0,HARD,10.0,True,1,11.0,True,,99.825,False,False,27.2,43.3,41.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+OCO,Alpine,12.0,2.0,HARD,11.0,True,12,10.0,True,,100.552,False,False,27.3,43.3,40.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+OCO,Alpine,13.0,2.0,HARD,12.0,True,16,10.0,False,,107.894,False,False,27.3,43.4,41.0,1012.9,1.2,False,2023,16,Japanese Grand Prix
+OCO,Alpine,14.0,2.0,HARD,13.0,True,671,10.0,False,,111.462,False,False,27.3,43.2,41.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+OCO,Alpine,15.0,2.0,HARD,14.0,True,1,9.0,True,,99.631,False,False,27.2,43.0,40.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+OCO,Alpine,16.0,2.0,HARD,15.0,True,1,9.0,True,,100.029,False,False,27.2,43.1,40.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+OCO,Alpine,17.0,2.0,HARD,16.0,True,1,8.0,True,,99.924,False,False,27.3,43.0,40.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+OCO,Alpine,18.0,2.0,HARD,17.0,True,1,6.0,True,,100.746,False,False,27.3,42.8,42.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+OCO,Alpine,19.0,2.0,HARD,18.0,True,1,6.0,True,,100.621,False,False,27.2,42.6,42.0,1012.9,1.2,False,2023,16,Japanese Grand Prix
+OCO,Alpine,20.0,2.0,HARD,19.0,True,1,6.0,True,,100.417,False,False,27.3,42.3,42.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+OCO,Alpine,21.0,2.0,HARD,20.0,True,1,7.0,True,,100.916,False,False,27.3,42.7,43.0,1013.0,1.3,False,2023,16,Japanese Grand Prix
+OCO,Alpine,22.0,2.0,HARD,21.0,True,1,8.0,True,,100.942,False,False,27.3,40.8,43.0,1013.0,1.7,False,2023,16,Japanese Grand Prix
+OCO,Alpine,23.0,2.0,HARD,22.0,True,1,8.0,True,,100.263,False,False,27.3,40.5,41.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+OCO,Alpine,24.0,2.0,HARD,23.0,True,1,8.0,True,,100.477,False,False,27.4,40.2,39.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+OCO,Alpine,25.0,2.0,HARD,24.0,True,1,8.0,True,,101.252,False,False,27.4,39.6,39.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+OCO,Alpine,26.0,2.0,HARD,25.0,True,1,8.0,True,,100.552,False,False,27.4,39.2,40.0,1013.0,0.5,False,2023,16,Japanese Grand Prix
+OCO,Alpine,27.0,2.0,HARD,26.0,True,1,8.0,True,,100.489,False,False,27.4,39.1,41.0,1013.0,2.2,False,2023,16,Japanese Grand Prix
+OCO,Alpine,28.0,2.0,HARD,27.0,True,1,9.0,False,,102.901,True,False,27.4,38.2,42.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+OCO,Alpine,29.0,3.0,HARD,1.0,True,1,12.0,False,,117.871,False,True,27.4,38.2,42.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+OCO,Alpine,30.0,3.0,HARD,2.0,True,1,11.0,True,,97.572,False,False,27.4,38.4,40.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+OCO,Alpine,31.0,3.0,HARD,3.0,True,1,10.0,True,,97.978,False,False,27.4,38.4,40.0,1012.9,0.5,False,2023,16,Japanese Grand Prix
+OCO,Alpine,32.0,3.0,HARD,4.0,True,1,10.0,True,,97.833,False,False,27.4,38.1,41.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+OCO,Alpine,33.0,3.0,HARD,5.0,True,1,10.0,True,,97.853,False,False,27.4,37.9,41.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+OCO,Alpine,34.0,3.0,HARD,6.0,True,1,10.0,True,,97.398,False,False,27.3,37.7,41.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+OCO,Alpine,35.0,3.0,HARD,7.0,True,1,9.0,True,,97.848,False,False,27.2,37.7,41.0,1012.7,1.5,False,2023,16,Japanese Grand Prix
+OCO,Alpine,36.0,3.0,HARD,8.0,True,1,9.0,True,,97.616,False,False,27.3,37.4,42.0,1012.7,1.0,False,2023,16,Japanese Grand Prix
+OCO,Alpine,37.0,3.0,HARD,9.0,True,1,9.0,True,,98.094,False,False,27.3,37.4,41.0,1012.7,0.6,False,2023,16,Japanese Grand Prix
+OCO,Alpine,38.0,3.0,HARD,10.0,True,1,9.0,True,,97.88,False,False,27.4,38.0,41.0,1012.7,0.8,False,2023,16,Japanese Grand Prix
+OCO,Alpine,39.0,3.0,HARD,11.0,True,1,9.0,True,,98.026,False,False,27.3,37.4,44.0,1012.7,2.2,False,2023,16,Japanese Grand Prix
+OCO,Alpine,40.0,3.0,HARD,12.0,True,1,9.0,True,,97.904,False,False,27.3,37.3,45.0,1012.7,1.5,False,2023,16,Japanese Grand Prix
+OCO,Alpine,41.0,3.0,HARD,13.0,True,1,9.0,True,,97.773,False,False,27.3,37.3,44.0,1012.7,1.0,False,2023,16,Japanese Grand Prix
+OCO,Alpine,42.0,3.0,HARD,14.0,True,1,9.0,True,,97.82,False,False,27.4,37.2,44.0,1012.7,1.2,False,2023,16,Japanese Grand Prix
+OCO,Alpine,43.0,3.0,HARD,15.0,True,1,9.0,True,,97.793,False,False,27.4,37.4,44.0,1012.7,0.5,False,2023,16,Japanese Grand Prix
+OCO,Alpine,44.0,3.0,HARD,16.0,True,1,9.0,True,,98.316,False,False,27.1,37.1,46.0,1012.7,1.8,False,2023,16,Japanese Grand Prix
+OCO,Alpine,45.0,3.0,HARD,17.0,True,1,9.0,True,,98.198,False,False,27.1,36.9,44.0,1012.7,2.4,False,2023,16,Japanese Grand Prix
+OCO,Alpine,46.0,3.0,HARD,18.0,True,1,10.0,True,,100.776,False,False,27.1,36.9,44.0,1012.9,2.7,False,2023,16,Japanese Grand Prix
+OCO,Alpine,47.0,3.0,HARD,19.0,True,1,10.0,True,,98.758,False,False,27.2,36.7,45.0,1012.9,1.3,False,2023,16,Japanese Grand Prix
+OCO,Alpine,48.0,3.0,HARD,20.0,True,1,10.0,True,,98.392,False,False,27.1,36.6,46.0,1012.7,2.2,False,2023,16,Japanese Grand Prix
+OCO,Alpine,49.0,3.0,HARD,21.0,True,1,10.0,True,,98.381,False,False,27.2,36.6,47.0,1012.9,1.2,False,2023,16,Japanese Grand Prix
+OCO,Alpine,50.0,3.0,HARD,22.0,True,1,10.0,True,,98.33,False,False,27.2,36.9,47.0,1012.7,1.1,False,2023,16,Japanese Grand Prix
+OCO,Alpine,51.0,3.0,HARD,23.0,True,1,10.0,True,,98.386,False,False,27.3,36.8,46.0,1012.9,0.6,False,2023,16,Japanese Grand Prix
+OCO,Alpine,52.0,3.0,HARD,24.0,True,1,10.0,True,,98.045,False,False,27.2,36.8,46.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+OCO,Alpine,53.0,3.0,HARD,25.0,True,1,9.0,True,,98.292,False,False,27.0,36.3,47.0,1012.9,1.3,False,2023,16,Japanese Grand Prix
+GAS,Alpine,1.0,1.0,MEDIUM,1.0,True,124,14.0,False,,142.428,False,False,27.0,44.0,42.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+GAS,Alpine,2.0,1.0,MEDIUM,2.0,True,4,14.0,False,,161.986,False,False,27.1,44.1,39.0,1013.0,2.7,False,2023,16,Japanese Grand Prix
+GAS,Alpine,3.0,1.0,MEDIUM,3.0,True,4,13.0,False,,168.462,False,False,27.1,43.5,42.0,1013.0,1.5,False,2023,16,Japanese Grand Prix
+GAS,Alpine,4.0,1.0,MEDIUM,4.0,True,41,13.0,False,,159.244,False,False,27.2,43.7,41.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+GAS,Alpine,5.0,1.0,MEDIUM,5.0,True,1,13.0,True,,100.27,False,False,27.2,42.6,43.0,1013.0,2.0,False,2023,16,Japanese Grand Prix
+GAS,Alpine,6.0,1.0,MEDIUM,6.0,True,1,13.0,True,,100.284,False,False,27.2,43.0,42.0,1012.9,3.0,False,2023,16,Japanese Grand Prix
+GAS,Alpine,7.0,1.0,MEDIUM,7.0,True,1,13.0,True,,100.154,False,False,27.1,42.8,42.0,1013.0,1.3,False,2023,16,Japanese Grand Prix
+GAS,Alpine,8.0,1.0,MEDIUM,8.0,True,1,12.0,True,,100.256,False,False,27.2,43.1,41.0,1013.0,1.2,False,2023,16,Japanese Grand Prix
+GAS,Alpine,9.0,1.0,MEDIUM,9.0,True,1,11.0,True,,99.96,False,False,27.1,43.0,41.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+GAS,Alpine,10.0,1.0,MEDIUM,10.0,True,1,11.0,True,,100.248,False,False,27.1,43.5,40.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+GAS,Alpine,11.0,1.0,MEDIUM,11.0,True,1,10.0,True,,100.283,False,False,27.2,43.3,41.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+GAS,Alpine,12.0,1.0,MEDIUM,12.0,True,12,9.0,True,,100.335,False,False,27.3,43.3,40.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+GAS,Alpine,13.0,1.0,MEDIUM,13.0,True,16,9.0,False,,103.153,False,False,27.3,43.4,41.0,1012.9,1.2,False,2023,16,Japanese Grand Prix
+GAS,Alpine,14.0,1.0,MEDIUM,14.0,True,671,7.0,False,,115.777,False,False,27.3,43.2,41.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+GAS,Alpine,15.0,1.0,MEDIUM,15.0,True,1,8.0,True,,100.886,False,False,27.2,43.0,40.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+GAS,Alpine,16.0,1.0,MEDIUM,16.0,True,1,8.0,True,,100.451,False,False,27.2,43.1,40.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+GAS,Alpine,17.0,1.0,MEDIUM,17.0,True,1,7.0,True,,100.032,False,False,27.3,43.0,40.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+GAS,Alpine,18.0,1.0,MEDIUM,18.0,True,1,8.0,False,,102.948,True,False,27.3,42.8,42.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+GAS,Alpine,19.0,2.0,HARD,1.0,True,1,15.0,False,,119.628,False,True,27.2,42.6,42.0,1012.9,1.2,False,2023,16,Japanese Grand Prix
+GAS,Alpine,20.0,2.0,HARD,2.0,True,1,14.0,True,,97.279,False,False,27.3,42.3,42.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+GAS,Alpine,21.0,2.0,HARD,3.0,True,1,12.0,True,,100.098,False,False,27.3,42.7,43.0,1013.0,1.3,False,2023,16,Japanese Grand Prix
+GAS,Alpine,22.0,2.0,HARD,4.0,True,1,12.0,True,,98.181,False,False,27.3,40.7,42.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+GAS,Alpine,23.0,2.0,HARD,5.0,True,1,11.0,True,,98.656,False,False,27.3,40.5,41.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+GAS,Alpine,24.0,2.0,HARD,6.0,True,1,10.0,True,,98.243,False,False,27.4,40.2,39.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+GAS,Alpine,25.0,2.0,HARD,7.0,True,1,10.0,True,,99.012,False,False,27.4,39.6,39.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+GAS,Alpine,26.0,2.0,HARD,8.0,True,1,9.0,True,,98.692,False,False,27.4,39.2,40.0,1013.0,0.5,False,2023,16,Japanese Grand Prix
+GAS,Alpine,27.0,2.0,HARD,9.0,True,1,9.0,True,,98.607,False,False,27.4,39.1,41.0,1013.0,2.2,False,2023,16,Japanese Grand Prix
+GAS,Alpine,28.0,2.0,HARD,10.0,True,1,8.0,True,,98.858,False,False,27.4,38.2,42.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+GAS,Alpine,29.0,2.0,HARD,11.0,True,1,8.0,True,,99.041,False,False,27.4,38.2,42.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+GAS,Alpine,30.0,2.0,HARD,12.0,True,1,8.0,True,,98.819,False,False,27.4,38.4,40.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+GAS,Alpine,31.0,2.0,HARD,13.0,True,1,8.0,True,,98.826,False,False,27.4,38.4,40.0,1012.9,0.5,False,2023,16,Japanese Grand Prix
+GAS,Alpine,32.0,2.0,HARD,14.0,True,1,8.0,True,,98.894,False,False,27.4,38.3,42.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+GAS,Alpine,33.0,2.0,HARD,15.0,True,1,8.0,True,,98.849,False,False,27.4,37.9,41.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+GAS,Alpine,34.0,2.0,HARD,16.0,True,1,8.0,False,,101.378,True,False,27.3,37.7,41.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+GAS,Alpine,35.0,3.0,HARD,1.0,True,1,11.0,False,,118.774,False,True,27.2,37.7,41.0,1012.7,1.5,False,2023,16,Japanese Grand Prix
+GAS,Alpine,36.0,3.0,HARD,2.0,True,1,10.0,True,,96.371,False,False,27.3,37.4,42.0,1012.7,1.0,False,2023,16,Japanese Grand Prix
+GAS,Alpine,37.0,3.0,HARD,3.0,True,1,10.0,True,,97.0,False,False,27.3,37.4,41.0,1012.7,0.6,False,2023,16,Japanese Grand Prix
+GAS,Alpine,38.0,3.0,HARD,4.0,True,1,10.0,True,,97.203,False,False,27.4,38.0,41.0,1012.7,0.8,False,2023,16,Japanese Grand Prix
+GAS,Alpine,39.0,3.0,HARD,5.0,True,1,10.0,True,,96.98,False,False,27.3,37.4,44.0,1012.7,2.2,False,2023,16,Japanese Grand Prix
+GAS,Alpine,40.0,3.0,HARD,6.0,True,1,10.0,True,,96.96,False,False,27.3,37.3,45.0,1012.7,1.5,False,2023,16,Japanese Grand Prix
+GAS,Alpine,41.0,3.0,HARD,7.0,True,1,10.0,True,,97.249,False,False,27.3,37.3,44.0,1012.7,1.0,False,2023,16,Japanese Grand Prix
+GAS,Alpine,42.0,3.0,HARD,8.0,True,1,10.0,True,,97.2,False,False,27.4,37.2,44.0,1012.7,1.2,False,2023,16,Japanese Grand Prix
+GAS,Alpine,43.0,3.0,HARD,9.0,True,1,10.0,True,,97.551,False,False,27.4,37.4,44.0,1012.7,0.5,False,2023,16,Japanese Grand Prix
+GAS,Alpine,44.0,3.0,HARD,10.0,True,1,10.0,True,,97.733,False,False,27.1,37.1,46.0,1012.7,1.8,False,2023,16,Japanese Grand Prix
+GAS,Alpine,45.0,3.0,HARD,11.0,True,1,10.0,True,,97.792,False,False,27.1,36.9,44.0,1012.7,2.4,False,2023,16,Japanese Grand Prix
+GAS,Alpine,46.0,3.0,HARD,12.0,True,1,9.0,True,,97.761,False,False,27.1,36.9,44.0,1012.9,2.7,False,2023,16,Japanese Grand Prix
+GAS,Alpine,47.0,3.0,HARD,13.0,True,1,9.0,True,,98.066,False,False,27.2,36.7,45.0,1012.9,1.3,False,2023,16,Japanese Grand Prix
+GAS,Alpine,48.0,3.0,HARD,14.0,True,1,9.0,True,,98.134,False,False,27.1,36.6,46.0,1012.7,2.2,False,2023,16,Japanese Grand Prix
+GAS,Alpine,49.0,3.0,HARD,15.0,True,1,9.0,True,,97.977,False,False,27.2,36.6,47.0,1012.9,1.2,False,2023,16,Japanese Grand Prix
+GAS,Alpine,50.0,3.0,HARD,16.0,True,1,9.0,True,,98.149,False,False,27.2,36.9,47.0,1012.7,1.1,False,2023,16,Japanese Grand Prix
+GAS,Alpine,51.0,3.0,HARD,17.0,True,1,9.0,True,,97.949,False,False,27.3,36.8,46.0,1012.9,0.6,False,2023,16,Japanese Grand Prix
+GAS,Alpine,52.0,3.0,HARD,18.0,True,1,9.0,True,,98.242,False,False,27.2,36.8,46.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+GAS,Alpine,53.0,3.0,HARD,19.0,True,1,10.0,True,,104.267,False,False,27.0,36.3,47.0,1012.9,1.3,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,1.0,1.0,SOFT,1.0,True,124,10.0,False,,136.7,False,False,27.0,44.0,42.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,2.0,1.0,SOFT,2.0,True,4,10.0,False,,160.45,False,False,27.0,43.9,41.0,1013.0,1.7,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,3.0,1.0,SOFT,3.0,True,4,9.0,False,,167.744,False,False,27.1,43.5,42.0,1013.0,1.5,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,4.0,1.0,SOFT,4.0,True,41,9.0,False,,165.06,False,False,27.2,43.7,41.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,5.0,1.0,SOFT,5.0,True,1,9.0,True,,99.472,False,False,27.2,42.6,43.0,1013.0,2.0,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,6.0,1.0,SOFT,6.0,True,1,9.0,True,,99.925,False,False,27.2,43.0,42.0,1012.9,3.0,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,7.0,1.0,SOFT,7.0,True,1,9.0,True,,99.949,False,False,27.1,42.8,42.0,1013.0,1.3,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,8.0,1.0,SOFT,8.0,True,1,9.0,True,,99.811,False,False,27.2,43.1,41.0,1013.0,1.2,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,9.0,1.0,SOFT,9.0,True,1,9.0,True,,100.245,False,False,27.1,43.0,41.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,10.0,1.0,SOFT,10.0,True,1,10.0,False,,102.431,True,False,27.1,43.5,40.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,11.0,2.0,MEDIUM,1.0,True,1,16.0,False,,118.568,False,True,27.2,43.3,41.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,12.0,2.0,MEDIUM,2.0,True,12,14.0,True,,99.212,False,False,27.3,43.4,41.0,1012.7,1.2,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,13.0,2.0,MEDIUM,3.0,True,16,14.0,False,,108.962,False,False,27.3,43.4,41.0,1012.9,1.2,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,14.0,2.0,MEDIUM,4.0,True,671,13.0,False,,110.559,False,False,27.3,43.2,41.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,15.0,2.0,MEDIUM,5.0,True,1,12.0,True,,99.871,False,False,27.2,43.0,40.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,16.0,2.0,MEDIUM,6.0,True,1,12.0,True,,99.715,False,False,27.3,43.1,40.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,17.0,2.0,MEDIUM,7.0,True,1,12.0,True,,100.392,False,False,27.3,43.0,40.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,18.0,2.0,MEDIUM,8.0,True,1,12.0,True,,100.279,False,False,27.3,42.8,42.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,19.0,2.0,MEDIUM,9.0,True,1,11.0,True,,100.178,False,False,27.3,42.5,43.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,20.0,2.0,MEDIUM,10.0,True,1,11.0,True,,100.586,False,False,27.3,42.3,42.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,21.0,2.0,MEDIUM,11.0,True,1,11.0,True,,101.015,False,False,27.3,42.7,43.0,1013.0,1.3,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,22.0,2.0,MEDIUM,12.0,True,1,11.0,True,,100.809,False,False,27.3,40.7,42.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,23.0,2.0,MEDIUM,13.0,True,1,12.0,True,,101.565,False,False,27.3,40.5,41.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,24.0,2.0,MEDIUM,14.0,True,1,12.0,True,,100.596,False,False,27.4,40.2,39.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,25.0,2.0,MEDIUM,15.0,True,1,12.0,False,,102.855,True,False,27.4,39.6,39.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,26.0,3.0,HARD,1.0,True,1,15.0,False,,118.827,False,True,27.4,39.2,40.0,1013.0,0.5,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,27.0,3.0,HARD,2.0,True,1,15.0,True,,98.667,False,False,27.4,39.1,41.0,1013.0,2.2,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,28.0,3.0,HARD,3.0,True,1,15.0,True,,98.832,False,False,27.4,38.2,42.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,29.0,3.0,HARD,4.0,True,1,15.0,True,,99.124,False,False,27.3,38.4,41.0,1013.0,1.7,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,30.0,3.0,HARD,5.0,True,1,13.0,True,,98.819,False,False,27.4,38.4,40.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,31.0,3.0,HARD,6.0,True,1,12.0,True,,99.327,False,False,27.4,38.4,40.0,1012.9,0.5,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,32.0,3.0,HARD,7.0,True,1,12.0,True,,98.802,False,False,27.4,38.1,41.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,33.0,3.0,HARD,8.0,True,1,12.0,True,,98.642,False,False,27.4,37.9,41.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,34.0,3.0,HARD,9.0,True,1,12.0,True,,98.397,False,False,27.3,37.7,41.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,35.0,3.0,HARD,10.0,True,1,12.0,True,,98.369,False,False,27.2,37.6,42.0,1012.7,1.0,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,36.0,3.0,HARD,11.0,True,1,12.0,True,,98.268,False,False,27.3,37.4,42.0,1012.7,1.0,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,37.0,3.0,HARD,12.0,True,1,12.0,True,,98.489,False,False,27.3,37.4,41.0,1012.7,0.6,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,38.0,3.0,HARD,13.0,True,1,11.0,True,,98.343,False,False,27.3,38.0,42.0,1012.7,1.5,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,39.0,3.0,HARD,14.0,True,1,11.0,True,,98.478,False,False,27.3,37.4,44.0,1012.7,2.2,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,40.0,3.0,HARD,15.0,True,1,11.0,True,,98.423,False,False,27.3,37.3,45.0,1012.7,1.5,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,41.0,3.0,HARD,16.0,True,1,11.0,True,,98.512,False,False,27.3,37.3,44.0,1012.7,1.0,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,42.0,3.0,HARD,17.0,True,1,11.0,True,,98.643,False,False,27.4,37.2,44.0,1012.7,1.2,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,43.0,3.0,HARD,18.0,True,1,11.0,True,,98.696,False,False,27.3,37.4,45.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,44.0,3.0,HARD,19.0,True,1,11.0,True,,98.8,False,False,27.1,37.1,46.0,1012.7,1.8,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,45.0,3.0,HARD,20.0,True,1,11.0,True,,98.583,False,False,27.1,36.9,44.0,1012.7,2.4,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,46.0,3.0,HARD,21.0,True,1,11.0,True,,98.663,False,False,27.2,36.6,45.0,1012.7,1.7,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,47.0,3.0,HARD,22.0,True,1,11.0,True,,98.665,False,False,27.2,36.7,45.0,1012.9,1.3,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,48.0,3.0,HARD,23.0,True,1,11.0,True,,98.673,False,False,27.1,36.6,46.0,1012.7,2.2,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,49.0,3.0,HARD,24.0,True,1,11.0,True,,98.348,False,False,27.2,36.6,47.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,50.0,3.0,HARD,25.0,True,1,11.0,True,,98.267,False,False,27.2,36.9,47.0,1012.7,1.1,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,51.0,3.0,HARD,26.0,True,1,11.0,True,,98.515,False,False,27.3,36.8,46.0,1012.9,0.6,False,2023,16,Japanese Grand Prix
+LAW,AlphaTauri,52.0,3.0,HARD,27.0,True,1,11.0,True,,100.389,False,False,27.1,36.5,47.0,1012.7,1.3,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,1.0,1.0,SOFT,4.0,False,124,11.0,False,,138.243,False,False,27.0,44.0,42.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,2.0,1.0,SOFT,5.0,False,4,11.0,False,,161.764,False,False,27.1,44.1,39.0,1013.0,2.7,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,3.0,1.0,SOFT,6.0,False,4,10.0,False,,167.198,False,False,27.1,43.5,42.0,1013.0,1.5,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,4.0,1.0,SOFT,7.0,False,41,10.0,False,,163.237,False,False,27.2,43.7,41.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,5.0,1.0,SOFT,8.0,False,1,10.0,True,,100.385,False,False,27.2,42.6,43.0,1013.0,2.0,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,6.0,1.0,SOFT,9.0,False,1,10.0,True,,99.966,False,False,27.2,43.0,42.0,1012.9,3.0,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,7.0,1.0,SOFT,10.0,False,1,10.0,True,,99.941,False,False,27.1,42.8,42.0,1013.0,1.3,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,8.0,1.0,SOFT,11.0,False,1,10.0,True,,100.115,False,False,27.2,43.1,41.0,1013.0,1.2,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,9.0,1.0,SOFT,12.0,False,1,12.0,False,,102.396,True,False,27.1,43.0,41.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,10.0,2.0,MEDIUM,1.0,True,1,17.0,False,,117.38,False,True,27.1,43.5,40.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,11.0,2.0,MEDIUM,2.0,True,1,15.0,True,,98.737,False,False,27.2,43.3,41.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,12.0,2.0,MEDIUM,3.0,True,12,13.0,True,,99.473,False,False,27.3,43.4,41.0,1012.7,1.2,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,13.0,2.0,MEDIUM,4.0,True,16,13.0,False,,107.276,False,False,27.3,43.4,41.0,1012.9,1.2,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,14.0,2.0,MEDIUM,5.0,True,671,12.0,False,,111.573,False,False,27.3,43.2,41.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,15.0,2.0,MEDIUM,6.0,True,1,11.0,True,,99.684,False,False,27.2,43.0,40.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,16.0,2.0,MEDIUM,7.0,True,1,11.0,True,,99.874,False,False,27.3,43.1,40.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,17.0,2.0,MEDIUM,8.0,True,1,11.0,True,,100.664,False,False,27.3,43.0,40.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,18.0,2.0,MEDIUM,9.0,True,1,11.0,True,,100.142,False,False,27.3,42.8,42.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,19.0,2.0,MEDIUM,10.0,True,1,10.0,True,,100.216,False,False,27.3,42.5,43.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,20.0,2.0,MEDIUM,11.0,True,1,10.0,True,,100.487,False,False,27.3,42.3,42.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,21.0,2.0,MEDIUM,12.0,True,1,10.0,True,,100.492,False,False,27.3,42.7,43.0,1013.0,1.3,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,22.0,2.0,MEDIUM,13.0,True,1,10.0,True,,100.651,False,False,27.3,40.7,42.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,23.0,2.0,MEDIUM,14.0,True,1,10.0,True,,100.761,False,False,27.3,40.5,41.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,24.0,2.0,MEDIUM,15.0,True,1,11.0,True,,101.239,False,False,27.4,40.2,39.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,25.0,2.0,MEDIUM,16.0,True,1,11.0,True,,100.349,False,False,27.4,39.6,39.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,26.0,2.0,MEDIUM,17.0,True,1,10.0,True,,100.672,False,False,27.4,39.2,40.0,1013.0,0.5,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,27.0,2.0,MEDIUM,18.0,True,1,10.0,True,,100.486,False,False,27.4,39.1,41.0,1013.0,2.2,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,28.0,2.0,MEDIUM,19.0,True,1,10.0,True,,100.578,False,False,27.4,38.2,42.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,29.0,2.0,MEDIUM,20.0,True,1,10.0,True,,101.219,False,False,27.4,38.2,42.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,30.0,2.0,MEDIUM,21.0,True,1,10.0,False,,102.697,True,False,27.4,38.4,40.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,31.0,3.0,HARD,1.0,True,1,14.0,False,,118.908,False,True,27.4,38.4,40.0,1012.9,0.5,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,32.0,3.0,HARD,2.0,True,1,13.0,True,,97.853,False,False,27.4,38.1,41.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,33.0,3.0,HARD,3.0,True,1,13.0,True,,98.093,False,False,27.4,37.9,41.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,34.0,3.0,HARD,4.0,True,1,13.0,True,,97.898,False,False,27.3,37.7,41.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,35.0,3.0,HARD,5.0,True,1,13.0,True,,97.977,False,False,27.2,37.6,42.0,1012.7,1.0,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,36.0,3.0,HARD,6.0,True,1,13.0,True,,97.768,False,False,27.3,37.4,42.0,1012.7,1.0,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,37.0,3.0,HARD,7.0,True,1,13.0,True,,98.013,False,False,27.3,37.4,41.0,1012.7,0.6,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,38.0,3.0,HARD,8.0,True,1,12.0,True,,97.816,False,False,27.3,38.0,42.0,1012.7,1.5,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,39.0,3.0,HARD,9.0,True,1,12.0,True,,98.097,False,False,27.3,37.4,44.0,1012.7,2.2,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,40.0,3.0,HARD,10.0,True,1,12.0,True,,97.92,False,False,27.3,37.3,45.0,1012.7,1.5,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,41.0,3.0,HARD,11.0,True,1,12.0,True,,98.218,False,False,27.3,37.3,44.0,1012.7,1.0,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,42.0,3.0,HARD,12.0,True,1,12.0,True,,98.419,False,False,27.4,37.2,44.0,1012.7,1.2,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,43.0,3.0,HARD,13.0,True,1,12.0,True,,98.768,False,False,27.3,37.4,45.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,44.0,3.0,HARD,14.0,True,1,12.0,True,,98.51,False,False,27.1,37.1,46.0,1012.7,1.8,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,45.0,3.0,HARD,15.0,True,1,12.0,True,,98.538,False,False,27.1,36.9,44.0,1012.7,2.4,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,46.0,3.0,HARD,16.0,True,1,12.0,True,,98.683,False,False,27.2,36.6,45.0,1012.7,1.7,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,47.0,3.0,HARD,17.0,True,1,12.0,True,,98.604,False,False,27.2,36.7,45.0,1012.9,1.3,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,48.0,3.0,HARD,18.0,True,1,12.0,True,,98.687,False,False,27.1,36.6,46.0,1012.7,2.2,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,49.0,3.0,HARD,19.0,True,1,12.0,True,,98.499,False,False,27.2,36.6,47.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,50.0,3.0,HARD,20.0,True,1,12.0,True,,98.264,False,False,27.2,36.9,47.0,1012.7,1.1,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,51.0,3.0,HARD,21.0,True,1,12.0,True,,99.867,False,False,27.3,36.8,46.0,1012.9,0.6,False,2023,16,Japanese Grand Prix
+TSU,AlphaTauri,52.0,3.0,HARD,22.0,True,1,12.0,True,,99.1,False,False,27.1,36.5,47.0,1012.7,1.3,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,1.0,1.0,SOFT,1.0,True,124,18.0,False,,150.466,True,False,27.0,44.0,42.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,2.0,2.0,SOFT,1.0,True,4,18.0,False,,159.696,False,True,27.1,44.1,39.0,1013.0,2.7,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,3.0,2.0,SOFT,2.0,True,4,16.0,False,,166.608,False,False,27.1,43.5,42.0,1013.0,1.5,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,4.0,2.0,SOFT,3.0,True,41,16.0,False,,156.814,False,False,27.2,43.7,41.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,5.0,2.0,SOFT,4.0,True,1,16.0,True,,100.207,False,False,27.2,42.6,43.0,1013.0,2.0,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,6.0,2.0,SOFT,5.0,True,1,16.0,True,,101.337,False,False,27.2,43.0,42.0,1012.9,3.0,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,7.0,2.0,SOFT,6.0,True,1,17.0,True,,101.028,False,False,27.1,42.8,42.0,1013.0,1.3,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,8.0,2.0,SOFT,7.0,True,1,17.0,True,,100.729,False,False,27.2,43.1,41.0,1013.0,1.2,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,9.0,2.0,SOFT,8.0,True,1,16.0,True,,100.915,False,False,27.1,43.0,41.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,10.0,2.0,SOFT,9.0,True,1,16.0,False,,103.013,True,False,27.1,43.5,40.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,11.0,3.0,SOFT,1.0,True,1,18.0,False,,118.22,False,True,27.2,43.3,41.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,12.0,3.0,SOFT,2.0,True,12,16.0,True,,99.205,False,False,27.3,43.4,41.0,1012.7,1.2,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,13.0,3.0,SOFT,3.0,True,16,16.0,False,,110.341,False,False,27.4,43.1,41.0,1012.9,1.6,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,14.0,3.0,SOFT,4.0,True,671,15.0,False,,108.905,False,False,27.3,43.2,41.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,15.0,3.0,SOFT,5.0,True,1,15.0,True,,99.106,False,False,27.2,43.0,40.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,16.0,3.0,SOFT,6.0,True,1,15.0,True,,100.159,False,False,27.3,43.1,40.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,17.0,3.0,SOFT,7.0,True,1,15.0,True,,99.867,False,False,27.3,43.0,40.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,18.0,3.0,SOFT,8.0,True,1,15.0,True,,100.016,False,False,27.3,42.8,42.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,19.0,3.0,SOFT,9.0,True,1,14.0,True,,99.809,False,False,27.3,42.5,43.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,20.0,3.0,SOFT,10.0,True,1,15.0,True,,100.741,False,False,27.3,42.3,42.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,21.0,3.0,SOFT,11.0,True,1,14.0,True,,100.625,False,False,27.3,42.7,43.0,1013.0,1.3,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,22.0,3.0,SOFT,12.0,True,1,13.0,True,,100.415,False,False,27.3,40.7,42.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,23.0,3.0,SOFT,13.0,True,1,13.0,True,,100.134,False,False,27.3,40.5,41.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,24.0,3.0,SOFT,14.0,True,1,13.0,True,,99.971,False,False,27.4,40.2,39.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,25.0,3.0,SOFT,15.0,True,1,13.0,True,,99.999,False,False,27.4,39.6,39.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,26.0,3.0,SOFT,16.0,True,1,11.0,True,,100.423,False,False,27.4,39.1,40.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,27.0,3.0,SOFT,17.0,True,1,12.0,True,,100.822,False,False,27.4,39.1,41.0,1013.0,2.2,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,28.0,3.0,SOFT,18.0,True,1,12.0,True,,100.264,False,False,27.4,38.2,42.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,29.0,3.0,SOFT,19.0,True,1,11.0,False,,102.733,True,False,27.3,38.4,41.0,1013.0,1.7,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,30.0,4.0,HARD,1.0,True,1,15.0,False,,118.128,False,True,27.4,38.4,40.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,31.0,4.0,HARD,2.0,True,1,15.0,True,,98.278,False,False,27.4,38.4,40.0,1012.9,0.5,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,32.0,4.0,HARD,3.0,True,1,14.0,True,,98.465,False,False,27.4,38.1,41.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,33.0,4.0,HARD,4.0,True,1,14.0,True,,98.643,False,False,27.4,37.9,41.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,34.0,4.0,HARD,5.0,True,1,14.0,True,,98.649,False,False,27.3,37.7,41.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,35.0,4.0,HARD,6.0,True,1,14.0,True,,98.641,False,False,27.2,37.6,42.0,1012.7,1.0,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,36.0,4.0,HARD,7.0,True,1,14.0,True,,98.255,False,False,27.3,37.4,42.0,1012.7,1.0,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,37.0,4.0,HARD,8.0,True,1,14.0,True,,98.43,False,False,27.3,37.4,41.0,1012.7,0.6,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,38.0,4.0,HARD,9.0,True,1,13.0,True,,98.211,False,False,27.3,38.0,42.0,1012.7,1.5,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,39.0,4.0,HARD,10.0,True,1,13.0,True,,97.992,False,False,27.3,37.4,44.0,1012.7,2.2,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,40.0,4.0,HARD,11.0,True,1,13.0,True,,98.332,False,False,27.3,37.3,45.0,1012.7,1.5,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,41.0,4.0,HARD,12.0,True,1,13.0,True,,98.191,False,False,27.3,37.2,45.0,1012.9,1.6,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,42.0,4.0,HARD,13.0,True,1,13.0,True,,97.906,False,False,27.4,37.2,44.0,1012.7,1.2,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,43.0,4.0,HARD,14.0,True,1,13.0,True,,98.213,False,False,27.3,37.4,45.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,44.0,4.0,HARD,15.0,True,1,13.0,True,,98.202,False,False,27.1,36.9,44.0,1012.7,1.8,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,45.0,4.0,HARD,16.0,True,1,13.0,True,,97.791,False,False,27.1,36.9,44.0,1012.7,2.4,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,46.0,4.0,HARD,17.0,True,1,13.0,True,,98.264,False,False,27.2,36.6,45.0,1012.7,1.7,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,47.0,4.0,HARD,18.0,True,1,13.0,True,,98.232,False,False,27.2,36.7,45.0,1012.9,1.3,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,48.0,4.0,HARD,19.0,True,1,13.0,True,,98.585,False,False,27.1,36.6,46.0,1012.7,2.2,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,49.0,4.0,HARD,20.0,True,1,13.0,True,,99.73,False,False,27.2,36.6,47.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,50.0,4.0,HARD,21.0,True,1,13.0,True,,98.098,False,False,27.2,36.9,47.0,1012.7,1.1,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,51.0,4.0,HARD,22.0,True,1,13.0,True,,98.444,False,False,27.3,36.8,46.0,1012.9,0.6,False,2023,16,Japanese Grand Prix
+ZHO,Alfa Romeo,52.0,4.0,HARD,23.0,True,1,13.0,True,,98.513,False,False,27.1,36.5,47.0,1012.7,1.3,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,1.0,1.0,SOFT,1.0,True,124,13.0,False,,141.615,False,False,27.0,44.0,42.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,2.0,1.0,SOFT,2.0,True,4,13.0,False,,161.615,False,False,27.1,44.1,39.0,1013.0,2.7,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,3.0,1.0,SOFT,3.0,True,4,12.0,False,,168.3,False,False,27.1,43.5,42.0,1013.0,1.5,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,4.0,1.0,SOFT,4.0,True,41,12.0,False,,159.836,False,False,27.2,43.7,41.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,5.0,1.0,SOFT,5.0,True,1,12.0,True,,100.552,False,False,27.2,42.6,43.0,1013.0,2.0,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,6.0,1.0,SOFT,6.0,True,1,12.0,True,,100.114,False,False,27.2,43.0,42.0,1012.9,3.0,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,7.0,1.0,SOFT,7.0,True,1,12.0,True,,100.209,False,False,27.1,42.8,42.0,1013.0,1.3,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,8.0,1.0,SOFT,8.0,True,1,14.0,False,,102.501,True,False,27.2,43.1,41.0,1013.0,1.2,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,9.0,2.0,MEDIUM,1.0,True,1,18.0,False,,119.085,False,True,27.1,43.0,41.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,10.0,2.0,MEDIUM,2.0,True,1,18.0,True,,98.724,False,False,27.1,43.5,40.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,11.0,2.0,MEDIUM,3.0,True,1,17.0,True,,99.849,False,False,27.2,43.3,41.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,12.0,2.0,MEDIUM,4.0,True,12,15.0,True,,100.196,False,False,27.3,43.4,41.0,1012.7,1.2,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,13.0,2.0,MEDIUM,5.0,True,16,15.0,False,,108.186,False,False,27.3,43.4,41.0,1012.9,1.2,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,14.0,2.0,MEDIUM,6.0,True,671,14.0,False,,110.866,False,False,27.3,43.2,41.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,15.0,2.0,MEDIUM,7.0,True,1,13.0,True,,99.628,False,False,27.2,43.0,40.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,16.0,2.0,MEDIUM,8.0,True,1,13.0,True,,99.635,False,False,27.3,43.1,40.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,17.0,2.0,MEDIUM,9.0,True,1,13.0,True,,100.133,False,False,27.3,43.0,40.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,18.0,2.0,MEDIUM,10.0,True,1,14.0,True,,101.398,False,False,27.3,42.8,42.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,19.0,2.0,MEDIUM,11.0,True,1,13.0,True,,100.325,False,False,27.3,42.5,43.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,20.0,2.0,MEDIUM,12.0,True,1,13.0,True,,100.577,False,False,27.3,42.3,42.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,21.0,2.0,MEDIUM,13.0,True,1,13.0,False,,102.637,True,False,27.3,42.7,43.0,1013.0,1.3,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,22.0,3.0,HARD,1.0,True,1,15.0,False,,120.084,False,True,27.3,40.7,42.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,23.0,3.0,HARD,2.0,True,1,15.0,True,,99.327,False,False,27.4,40.4,39.0,1012.9,1.3,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,24.0,3.0,HARD,3.0,True,1,15.0,True,,98.328,False,False,27.4,40.2,39.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,25.0,3.0,HARD,4.0,True,1,15.0,True,,98.587,False,False,27.4,39.6,39.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,26.0,3.0,HARD,5.0,True,1,13.0,True,,98.418,False,False,27.4,39.1,40.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,27.0,3.0,HARD,6.0,True,1,13.0,True,,98.322,False,False,27.4,39.1,41.0,1013.0,2.2,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,28.0,3.0,HARD,7.0,True,1,13.0,True,,98.809,False,False,27.4,38.2,42.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,29.0,3.0,HARD,8.0,True,1,13.0,True,,98.541,False,False,27.3,38.4,41.0,1013.0,1.7,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,30.0,3.0,HARD,9.0,True,1,12.0,True,,98.623,False,False,27.4,38.4,40.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,31.0,3.0,HARD,10.0,True,1,11.0,True,,99.032,False,False,27.4,38.4,40.0,1012.9,0.5,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,32.0,3.0,HARD,11.0,True,1,11.0,True,,98.492,False,False,27.4,38.1,41.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,33.0,3.0,HARD,12.0,True,1,11.0,True,,98.55,False,False,27.4,37.9,41.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,34.0,3.0,HARD,13.0,True,1,11.0,True,,98.661,False,False,27.3,37.7,41.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,35.0,3.0,HARD,14.0,True,1,10.0,True,,99.028,False,False,27.2,37.6,42.0,1012.7,1.0,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,36.0,3.0,HARD,15.0,True,1,11.0,True,,99.961,False,False,27.3,37.4,42.0,1012.7,1.0,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,37.0,3.0,HARD,16.0,True,1,11.0,False,,101.42,True,False,27.3,37.4,41.0,1012.7,0.6,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,38.0,4.0,MEDIUM,1.0,True,1,14.0,False,,118.934,False,True,27.3,38.0,42.0,1012.7,1.5,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,39.0,4.0,MEDIUM,2.0,True,1,14.0,True,,98.39,False,False,27.3,37.0,45.0,1012.7,1.7,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,40.0,4.0,MEDIUM,3.0,True,1,14.0,True,,97.656,False,False,27.3,37.3,45.0,1012.7,1.5,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,41.0,4.0,MEDIUM,4.0,True,1,14.0,True,,97.395,False,False,27.3,37.2,45.0,1012.9,1.6,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,42.0,4.0,MEDIUM,5.0,True,1,14.0,True,,97.309,False,False,27.4,37.2,44.0,1012.7,1.2,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,43.0,4.0,MEDIUM,6.0,True,1,14.0,True,,97.445,False,False,27.3,37.4,45.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,44.0,4.0,MEDIUM,7.0,True,1,14.0,True,,97.25,False,False,27.1,36.9,44.0,1012.7,1.8,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,45.0,4.0,MEDIUM,8.0,True,1,14.0,True,,99.136,False,False,27.1,36.9,44.0,1012.7,2.4,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,46.0,4.0,MEDIUM,9.0,True,1,14.0,True,,97.811,False,False,27.2,36.6,45.0,1012.7,1.7,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,47.0,4.0,MEDIUM,10.0,True,1,14.0,True,,97.628,False,False,27.1,36.8,45.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,48.0,4.0,MEDIUM,11.0,True,1,14.0,True,,97.86,False,False,27.1,36.6,46.0,1012.7,2.2,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,49.0,4.0,MEDIUM,12.0,True,1,14.0,True,,97.713,False,False,27.2,36.6,47.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,50.0,4.0,MEDIUM,13.0,True,1,14.0,True,,97.655,False,False,27.2,36.9,47.0,1012.7,1.1,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,51.0,4.0,MEDIUM,14.0,True,1,14.0,True,,97.744,False,False,27.3,36.8,46.0,1012.9,0.6,False,2023,16,Japanese Grand Prix
+HUL,Haas F1 Team,52.0,4.0,MEDIUM,15.0,True,1,14.0,True,,97.929,False,False,27.1,36.5,47.0,1012.7,1.3,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,1.0,1.0,MEDIUM,1.0,True,124,15.0,False,,143.466,False,False,27.0,44.0,42.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,2.0,1.0,MEDIUM,2.0,True,4,15.0,False,,161.863,False,False,27.1,44.1,39.0,1013.0,2.7,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,3.0,1.0,MEDIUM,3.0,True,4,14.0,False,,169.127,False,False,27.1,43.5,42.0,1013.0,1.5,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,4.0,1.0,MEDIUM,4.0,True,41,14.0,False,,158.209,False,False,27.2,43.7,41.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,5.0,1.0,MEDIUM,5.0,True,1,14.0,True,,100.348,False,False,27.2,42.6,43.0,1013.0,2.0,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,6.0,1.0,MEDIUM,6.0,True,1,14.0,True,,100.367,False,False,27.2,43.0,42.0,1012.9,3.0,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,7.0,1.0,MEDIUM,7.0,True,1,14.0,True,,100.571,False,False,27.1,42.8,42.0,1013.0,1.3,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,8.0,1.0,MEDIUM,8.0,True,1,13.0,True,,100.534,False,False,27.2,43.1,41.0,1013.0,1.2,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,9.0,1.0,MEDIUM,9.0,True,1,13.0,True,,100.318,False,False,27.1,43.0,41.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,10.0,1.0,MEDIUM,10.0,True,1,12.0,True,,100.956,False,False,27.1,43.5,40.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,11.0,1.0,MEDIUM,11.0,True,1,12.0,True,,101.042,False,False,27.2,43.3,41.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,12.0,1.0,MEDIUM,12.0,True,12,18.0,False,,122.936,True,False,27.3,43.3,40.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,13.0,2.0,HARD,1.0,True,167,17.0,False,,138.051,False,True,27.4,43.1,41.0,1012.9,1.6,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,14.0,2.0,HARD,2.0,True,71,16.0,False,,100.56,False,False,27.3,43.0,40.0,1012.7,0.8,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,15.0,2.0,HARD,3.0,True,1,16.0,True,,98.373,False,False,27.2,43.1,40.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,16.0,2.0,HARD,4.0,True,1,16.0,True,,99.064,False,False,27.3,43.1,40.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,17.0,2.0,HARD,5.0,True,1,16.0,True,,99.208,False,False,27.3,43.2,41.0,1012.9,2.0,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,18.0,2.0,HARD,6.0,True,1,16.0,True,,99.285,False,False,27.3,42.8,42.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,19.0,2.0,HARD,7.0,True,1,16.0,True,,99.437,False,False,27.3,42.5,43.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,20.0,2.0,HARD,8.0,True,1,16.0,True,,99.268,False,False,27.3,42.3,42.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,21.0,2.0,HARD,9.0,True,1,15.0,True,,99.634,False,False,27.3,42.7,43.0,1013.0,1.3,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,22.0,2.0,HARD,10.0,True,1,14.0,True,,99.755,False,False,27.3,40.7,42.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,23.0,2.0,HARD,11.0,True,1,14.0,True,,99.53,False,False,27.4,40.4,39.0,1012.9,1.3,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,24.0,2.0,HARD,12.0,True,1,14.0,True,,99.841,False,False,27.4,40.2,39.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,25.0,2.0,HARD,13.0,True,1,14.0,True,,99.501,False,False,27.4,39.6,39.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,26.0,2.0,HARD,14.0,True,1,14.0,True,,100.681,False,False,27.4,39.1,40.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,27.0,2.0,HARD,15.0,True,1,14.0,True,,99.656,False,False,27.4,39.1,41.0,1013.0,2.2,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,28.0,2.0,HARD,16.0,True,1,14.0,True,,100.279,False,False,27.4,38.2,42.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,29.0,2.0,HARD,17.0,True,1,14.0,True,,100.344,False,False,27.3,38.4,41.0,1013.0,1.7,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,30.0,2.0,HARD,18.0,True,1,14.0,True,,101.122,False,False,27.4,38.4,40.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,31.0,2.0,HARD,19.0,True,1,13.0,False,,102.504,True,False,27.4,38.4,40.0,1012.9,0.5,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,32.0,3.0,HARD,1.0,True,1,15.0,False,,118.476,False,True,27.4,38.1,41.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,33.0,3.0,HARD,2.0,True,1,15.0,True,,98.277,False,False,27.3,37.8,41.0,1012.7,1.2,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,34.0,3.0,HARD,3.0,True,1,15.0,True,,98.264,False,False,27.3,37.7,41.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,35.0,3.0,HARD,4.0,True,1,15.0,True,,98.677,False,False,27.2,37.6,42.0,1012.7,1.0,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,36.0,3.0,HARD,5.0,True,1,15.0,True,,98.018,False,False,27.3,37.4,42.0,1012.7,1.1,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,37.0,3.0,HARD,6.0,True,1,15.0,True,,98.172,False,False,27.3,37.4,41.0,1012.7,0.6,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,38.0,3.0,HARD,7.0,True,1,15.0,True,,98.221,False,False,27.3,38.0,42.0,1012.7,1.5,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,39.0,3.0,HARD,8.0,True,1,15.0,True,,98.005,False,False,27.3,37.0,45.0,1012.7,1.7,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,40.0,3.0,HARD,9.0,True,1,15.0,True,,97.958,False,False,27.3,37.3,45.0,1012.7,1.5,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,41.0,3.0,HARD,10.0,True,1,15.0,True,,97.842,False,False,27.3,37.2,45.0,1012.9,1.6,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,42.0,3.0,HARD,11.0,True,1,15.0,True,,99.229,False,False,27.4,37.2,44.0,1012.7,1.2,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,43.0,3.0,HARD,12.0,True,1,15.0,True,,98.206,False,False,27.3,37.4,45.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,44.0,3.0,HARD,13.0,True,1,15.0,True,,98.066,False,False,27.1,36.9,44.0,1012.7,1.8,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,45.0,3.0,HARD,14.0,True,1,15.0,True,,98.507,False,False,27.1,36.9,44.0,1012.7,2.4,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,46.0,3.0,HARD,15.0,True,1,15.0,True,,98.898,False,False,27.2,36.6,45.0,1012.7,1.7,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,47.0,3.0,HARD,16.0,True,1,15.0,True,,98.802,False,False,27.1,36.8,45.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,48.0,3.0,HARD,17.0,True,1,15.0,True,,102.684,False,False,27.1,36.6,46.0,1012.7,2.2,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,49.0,3.0,HARD,18.0,True,1,15.0,True,,99.439,False,False,27.2,36.6,47.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,50.0,3.0,HARD,19.0,True,1,15.0,True,,98.9,False,False,27.2,36.7,47.0,1012.9,1.8,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,51.0,3.0,HARD,20.0,True,1,15.0,True,,98.892,False,False,27.3,36.8,46.0,1012.9,0.6,False,2023,16,Japanese Grand Prix
+MAG,Haas F1 Team,52.0,3.0,HARD,21.0,True,1,15.0,True,,98.628,False,False,27.1,36.5,47.0,1012.7,1.3,False,2023,16,Japanese Grand Prix
+ALB,Williams,1.0,1.0,MEDIUM,1.0,True,124,17.0,False,,145.855,True,False,27.0,44.0,42.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+ALB,Williams,2.0,2.0,MEDIUM,1.0,True,4,19.0,False,,166.932,False,True,27.1,44.1,39.0,1013.0,2.7,False,2023,16,Japanese Grand Prix
+ALB,Williams,3.0,2.0,MEDIUM,2.0,True,4,17.0,False,,165.092,False,False,27.1,43.5,42.0,1013.0,1.5,False,2023,16,Japanese Grand Prix
+ALB,Williams,4.0,2.0,MEDIUM,3.0,True,41,17.0,False,,156.307,False,False,27.2,43.7,41.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+ALB,Williams,5.0,2.0,MEDIUM,4.0,True,1,18.0,True,,101.436,False,False,27.2,42.6,43.0,1013.0,2.0,False,2023,16,Japanese Grand Prix
+ALB,Williams,6.0,2.0,MEDIUM,5.0,True,1,18.0,True,,101.273,False,False,27.2,43.0,42.0,1012.9,3.0,False,2023,16,Japanese Grand Prix
+ALB,Williams,7.0,2.0,MEDIUM,6.0,True,1,18.0,True,,100.904,False,False,27.1,42.8,42.0,1013.0,1.3,False,2023,16,Japanese Grand Prix
+ALB,Williams,8.0,2.0,MEDIUM,7.0,True,1,18.0,True,,101.168,False,False,27.2,43.1,41.0,1013.0,1.2,False,2023,16,Japanese Grand Prix
+ALB,Williams,9.0,2.0,MEDIUM,8.0,True,1,17.0,True,,100.764,False,False,27.1,42.9,41.0,1013.0,1.0,False,2023,16,Japanese Grand Prix
+ALB,Williams,10.0,2.0,MEDIUM,9.0,True,1,15.0,True,,100.45,False,False,27.1,43.5,40.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+ALB,Williams,11.0,2.0,MEDIUM,10.0,True,1,14.0,True,,101.14,False,False,27.2,43.3,41.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+ALB,Williams,12.0,2.0,MEDIUM,11.0,True,12,11.0,True,,102.28,False,False,27.3,43.4,41.0,1012.7,1.2,False,2023,16,Japanese Grand Prix
+ALB,Williams,13.0,2.0,MEDIUM,12.0,True,16,12.0,False,,110.904,True,False,27.3,43.4,41.0,1012.9,1.2,False,2023,16,Japanese Grand Prix
+ALB,Williams,14.0,3.0,SOFT,1.0,True,671,17.0,False,,148.318,False,True,27.3,43.2,41.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+ALB,Williams,15.0,3.0,SOFT,2.0,True,1,17.0,True,,99.185,False,False,27.2,43.1,40.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+ALB,Williams,16.0,3.0,SOFT,3.0,True,1,17.0,True,,99.549,False,False,27.3,43.1,40.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+ALB,Williams,17.0,3.0,SOFT,4.0,True,1,17.0,True,,99.93,False,False,27.3,43.2,41.0,1012.9,2.0,False,2023,16,Japanese Grand Prix
+ALB,Williams,18.0,3.0,SOFT,5.0,True,1,17.0,True,,100.339,False,False,27.2,42.6,42.0,1012.9,1.2,False,2023,16,Japanese Grand Prix
+ALB,Williams,19.0,3.0,SOFT,6.0,True,1,17.0,True,,99.872,False,False,27.3,42.5,43.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+ALB,Williams,20.0,3.0,SOFT,7.0,True,1,17.0,True,,100.098,False,False,27.3,42.3,42.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+ALB,Williams,21.0,3.0,SOFT,8.0,True,1,16.0,True,,100.421,False,False,27.3,40.8,43.0,1013.0,1.7,False,2023,16,Japanese Grand Prix
+ALB,Williams,22.0,3.0,SOFT,9.0,True,1,16.0,True,,100.071,False,False,27.3,40.7,42.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+ALB,Williams,23.0,3.0,SOFT,10.0,True,1,16.0,True,,99.919,False,False,27.4,40.4,39.0,1012.9,1.3,False,2023,16,Japanese Grand Prix
+ALB,Williams,24.0,3.0,SOFT,11.0,True,1,16.0,True,,100.147,False,False,27.5,39.6,39.0,1013.0,1.1,False,2023,16,Japanese Grand Prix
+ALB,Williams,25.0,3.0,SOFT,12.0,True,1,16.0,True,,100.286,False,False,27.4,39.6,39.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+ALB,Williams,26.0,3.0,SOFT,13.0,True,1,16.0,False,,108.437,True,False,27.4,39.1,40.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+SAR,Williams,1.0,1.0,MEDIUM,1.0,True,124,16.0,False,,144.824,False,True,27.0,44.0,42.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+SAR,Williams,2.0,1.0,MEDIUM,2.0,True,4,17.0,False,,162.662,True,False,27.1,44.1,39.0,1013.0,2.7,False,2023,16,Japanese Grand Prix
+SAR,Williams,3.0,2.0,MEDIUM,3.0,False,4,19.0,False,,172.882,False,True,27.1,43.5,42.0,1013.0,1.5,False,2023,16,Japanese Grand Prix
+SAR,Williams,4.0,2.0,MEDIUM,4.0,False,41,19.0,False,,155.09,False,False,27.2,43.7,41.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+SAR,Williams,5.0,2.0,MEDIUM,5.0,False,1,19.0,False,,104.961,True,False,27.2,42.6,43.0,1013.0,2.0,False,2023,16,Japanese Grand Prix
+SAR,Williams,6.0,3.0,MEDIUM,1.0,True,1,20.0,False,,139.442,False,True,27.1,42.4,43.0,1013.0,2.4,False,2023,16,Japanese Grand Prix
+SAR,Williams,7.0,3.0,MEDIUM,2.0,True,1,19.0,True,,98.848,False,False,27.1,43.0,42.0,1013.0,1.2,False,2023,16,Japanese Grand Prix
+SAR,Williams,8.0,3.0,MEDIUM,3.0,True,1,19.0,True,,99.721,False,False,27.1,43.0,41.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+SAR,Williams,9.0,3.0,MEDIUM,4.0,True,1,19.0,True,,100.317,False,False,27.1,42.9,41.0,1013.0,1.0,False,2023,16,Japanese Grand Prix
+SAR,Williams,10.0,3.0,MEDIUM,5.0,True,1,19.0,True,,100.619,False,False,27.2,43.5,40.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+SAR,Williams,11.0,3.0,MEDIUM,6.0,True,1,19.0,True,,101.063,False,False,27.3,43.3,40.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+SAR,Williams,12.0,3.0,MEDIUM,7.0,True,12,19.0,True,,100.716,False,False,27.3,43.4,41.0,1012.7,1.2,False,2023,16,Japanese Grand Prix
+SAR,Williams,13.0,3.0,MEDIUM,8.0,True,167,18.0,False,,119.577,False,False,27.4,43.1,41.0,1012.9,1.6,False,2023,16,Japanese Grand Prix
+SAR,Williams,14.0,3.0,MEDIUM,9.0,True,71,18.0,False,,104.171,False,False,27.3,43.0,40.0,1012.7,0.8,False,2023,16,Japanese Grand Prix
+SAR,Williams,15.0,3.0,MEDIUM,10.0,True,1,18.0,True,,100.853,False,False,27.2,43.1,40.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+SAR,Williams,16.0,3.0,MEDIUM,11.0,True,1,18.0,True,,100.472,False,False,27.3,43.1,40.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+SAR,Williams,17.0,3.0,MEDIUM,12.0,True,1,18.0,True,,100.746,False,False,27.3,43.2,41.0,1012.9,2.0,False,2023,16,Japanese Grand Prix
+SAR,Williams,18.0,3.0,MEDIUM,13.0,True,1,18.0,True,,100.568,False,False,27.2,42.6,42.0,1012.9,1.2,False,2023,16,Japanese Grand Prix
+SAR,Williams,19.0,3.0,MEDIUM,14.0,True,1,18.0,True,,100.463,False,False,27.3,42.5,43.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+SAR,Williams,20.0,3.0,MEDIUM,15.0,True,1,18.0,True,,101.168,False,False,27.3,42.3,42.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+SAR,Williams,21.0,3.0,MEDIUM,16.0,True,1,17.0,False,,103.371,True,False,27.3,40.8,43.0,1013.0,1.7,False,2023,16,Japanese Grand Prix
+SAR,Williams,22.0,4.0,HARD,1.0,True,1,17.0,False,,137.039,True,True,27.3,40.7,42.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+STR,Aston Martin,1.0,1.0,SOFT,1.0,True,124,12.0,False,,139.493,False,False,27.0,44.0,42.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+STR,Aston Martin,2.0,1.0,SOFT,2.0,True,4,12.0,False,,161.776,False,False,27.1,44.1,39.0,1013.0,2.7,False,2023,16,Japanese Grand Prix
+STR,Aston Martin,3.0,1.0,SOFT,3.0,True,4,11.0,False,,168.543,False,False,27.1,43.5,42.0,1013.0,1.5,False,2023,16,Japanese Grand Prix
+STR,Aston Martin,4.0,1.0,SOFT,4.0,True,41,11.0,False,,161.256,False,False,27.2,43.7,41.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+STR,Aston Martin,5.0,1.0,SOFT,5.0,True,1,11.0,True,,100.379,False,False,27.2,42.6,43.0,1013.0,2.0,False,2023,16,Japanese Grand Prix
+STR,Aston Martin,6.0,1.0,SOFT,6.0,True,1,11.0,True,,99.849,False,False,27.2,43.0,42.0,1012.9,3.0,False,2023,16,Japanese Grand Prix
+STR,Aston Martin,7.0,1.0,SOFT,7.0,True,1,11.0,True,,100.052,False,False,27.1,42.8,42.0,1013.0,1.3,False,2023,16,Japanese Grand Prix
+STR,Aston Martin,8.0,1.0,SOFT,8.0,True,1,11.0,True,,100.141,False,False,27.2,43.1,41.0,1013.0,1.2,False,2023,16,Japanese Grand Prix
+STR,Aston Martin,9.0,1.0,SOFT,9.0,True,1,10.0,True,,100.376,False,False,27.1,43.0,41.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+STR,Aston Martin,10.0,1.0,SOFT,10.0,True,1,9.0,True,,99.829,False,False,27.1,43.5,40.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+STR,Aston Martin,11.0,1.0,SOFT,11.0,True,1,9.0,True,,100.151,False,False,27.2,43.3,41.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+STR,Aston Martin,12.0,1.0,SOFT,12.0,True,12,8.0,True,,100.35,False,False,27.3,43.3,40.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+STR,Aston Martin,13.0,1.0,SOFT,13.0,True,16,8.0,False,,100.757,False,False,27.3,43.4,41.0,1012.9,1.2,False,2023,16,Japanese Grand Prix
+STR,Aston Martin,14.0,1.0,SOFT,14.0,True,671,8.0,False,,121.131,True,False,27.3,43.2,41.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+STR,Aston Martin,15.0,2.0,MEDIUM,1.0,True,1,14.0,False,,118.13,False,True,27.2,43.0,40.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+STR,Aston Martin,16.0,2.0,MEDIUM,2.0,True,1,14.0,True,,99.05,False,False,27.3,43.1,40.0,1012.9,1.1,False,2023,16,Japanese Grand Prix
+STR,Aston Martin,17.0,2.0,MEDIUM,3.0,True,1,14.0,True,,100.082,False,False,27.3,43.0,40.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+STR,Aston Martin,18.0,2.0,MEDIUM,4.0,True,1,13.0,True,,99.112,False,False,27.3,42.8,42.0,1012.9,1.0,False,2023,16,Japanese Grand Prix
+STR,Aston Martin,19.0,2.0,MEDIUM,5.0,True,1,12.0,True,,99.551,False,False,27.3,42.5,43.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+STR,Aston Martin,20.0,2.0,MEDIUM,6.0,True,1,12.0,False,,103.295,True,False,27.3,42.3,42.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+PER,Red Bull Racing,1.0,1.0,MEDIUM,1.0,True,124,7.0,False,,130.824,False,False,27.0,44.0,42.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+PER,Red Bull Racing,2.0,1.0,MEDIUM,2.0,True,4,7.0,False,,161.609,True,False,27.0,43.9,41.0,1013.0,1.7,False,2023,16,Japanese Grand Prix
+PER,Red Bull Racing,3.0,2.0,HARD,1.0,True,4,18.0,False,,186.858,False,True,27.1,43.5,42.0,1013.0,1.5,False,2023,16,Japanese Grand Prix
+PER,Red Bull Racing,4.0,2.0,HARD,2.0,True,41,18.0,False,,155.525,False,False,27.2,43.7,41.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+PER,Red Bull Racing,5.0,2.0,HARD,3.0,True,1,17.0,True,,99.985,False,False,27.2,42.6,43.0,1013.0,2.0,False,2023,16,Japanese Grand Prix
+PER,Red Bull Racing,6.0,2.0,HARD,4.0,True,1,17.0,True,,100.759,False,False,27.2,43.0,42.0,1012.9,3.0,False,2023,16,Japanese Grand Prix
+PER,Red Bull Racing,7.0,2.0,HARD,5.0,True,1,16.0,True,,100.134,False,False,27.1,42.8,42.0,1013.0,1.3,False,2023,16,Japanese Grand Prix
+PER,Red Bull Racing,8.0,2.0,HARD,6.0,True,1,16.0,True,,99.704,False,False,27.2,43.1,41.0,1013.0,1.2,False,2023,16,Japanese Grand Prix
+PER,Red Bull Racing,9.0,2.0,HARD,7.0,True,1,15.0,True,,100.466,False,False,27.1,43.0,41.0,1012.9,1.7,False,2023,16,Japanese Grand Prix
+PER,Red Bull Racing,10.0,2.0,HARD,8.0,True,1,14.0,True,,100.744,False,False,27.1,43.5,40.0,1012.9,1.5,False,2023,16,Japanese Grand Prix
+PER,Red Bull Racing,11.0,2.0,HARD,9.0,True,1,13.0,True,,100.896,False,False,27.2,43.3,41.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+PER,Red Bull Racing,12.0,2.0,HARD,10.0,True,12,17.0,False,,121.045,True,False,27.3,43.3,40.0,1012.9,0.8,False,2023,16,Japanese Grand Prix
+PER,Red Bull Racing,13.0,3.0,SOFT,4.0,False,167,19.0,False,,,True,True,27.4,43.1,41.0,1012.9,1.6,False,2023,16,Japanese Grand Prix
+PER,Red Bull Racing,14.0,4.0,SOFT,4.0,False,1,19.0,False,,,True,True,27.2,43.0,40.0,1012.7,1.6,False,2023,16,Japanese Grand Prix
+PER,Red Bull Racing,15.0,5.0,SOFT,7.0,False,1,19.0,False,,132.535,True,True,27.3,37.3,44.0,1012.7,1.0,False,2023,16,Japanese Grand Prix
+BOT,Alfa Romeo,1.0,1.0,SOFT,1.0,True,124,20.0,False,,174.634,True,False,27.0,44.0,42.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+BOT,Alfa Romeo,2.0,2.0,SOFT,1.0,True,4,20.0,False,,167.576,False,True,27.1,44.1,39.0,1013.0,2.7,False,2023,16,Japanese Grand Prix
+BOT,Alfa Romeo,3.0,2.0,SOFT,2.0,True,4,20.0,False,,140.615,False,False,27.2,43.5,42.0,1013.0,1.7,False,2023,16,Japanese Grand Prix
+BOT,Alfa Romeo,4.0,2.0,SOFT,3.0,True,41,20.0,False,,152.824,False,False,27.2,43.7,41.0,1013.0,2.5,False,2023,16,Japanese Grand Prix
+BOT,Alfa Romeo,5.0,2.0,SOFT,4.0,True,1,20.0,True,,122.755,False,False,27.2,42.6,43.0,1013.0,2.0,False,2023,16,Japanese Grand Prix
+BOT,Alfa Romeo,6.0,2.0,SOFT,5.0,True,1,19.0,False,,106.852,True,False,27.1,42.4,43.0,1013.0,2.4,False,2023,16,Japanese Grand Prix
+BOT,Alfa Romeo,7.0,3.0,HARD,1.0,True,1,20.0,False,,158.277,True,True,27.1,43.0,42.0,1013.0,1.2,False,2023,16,Japanese Grand Prix

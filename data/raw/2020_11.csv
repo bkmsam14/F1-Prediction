@@ -1,0 +1,1020 @@
+Driver,Team,LapNumber,Stint,Compound,TyreLife,FreshTyre,TrackStatus,Position,IsAccurate,Deleted,LapTimeSec,PitInLap,PitOutLap,AirTemp,TrackTemp,Humidity,Pressure,WindSpeed,Rainfall,Year,Round,EventName
+GAS,AlphaTauri,1.0,1.0,MEDIUM,1.0,True,,13.0,False,,103.776,False,False,9.0,18.0,59.2,947.4,2.7,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,2.0,1.0,MEDIUM,2.0,True,1,14.0,True,,97.911,False,False,8.9,18.2,58.9,947.4,2.7,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,3.0,1.0,MEDIUM,3.0,True,1,14.0,True,,95.49,False,False,9.2,19.1,58.2,947.4,2.5,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,4.0,1.0,MEDIUM,4.0,True,1,14.0,True,,94.495,False,False,9.4,18.6,58.0,947.4,0.8,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,5.0,1.0,MEDIUM,5.0,True,1,14.0,True,,94.167,False,False,9.3,17.7,58.4,947.5,2.4,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,6.0,1.0,MEDIUM,6.0,True,1,14.0,True,,94.393,False,False,9.4,17.6,58.5,947.4,1.3,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,7.0,1.0,MEDIUM,7.0,True,1,14.0,True,,94.333,False,False,9.3,17.2,58.4,947.4,1.9,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,8.0,1.0,MEDIUM,8.0,True,1,13.0,True,,94.717,False,False,9.5,17.1,58.7,947.4,1.8,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,9.0,1.0,MEDIUM,9.0,True,1,13.0,True,,94.719,False,False,9.7,16.8,58.0,947.4,1.7,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,10.0,1.0,MEDIUM,10.0,True,1,13.0,True,,94.817,False,False,9.8,16.6,57.6,947.5,1.6,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,11.0,1.0,MEDIUM,11.0,True,1,10.0,True,,95.552,False,False,9.8,16.3,57.8,947.4,1.2,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,12.0,1.0,MEDIUM,12.0,True,1,10.0,True,,93.697,False,False,9.5,15.9,58.9,947.5,2.2,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,13.0,1.0,MEDIUM,13.0,True,12,10.0,True,,94.16,False,False,9.5,15.9,59.5,947.3,1.5,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,14.0,1.0,MEDIUM,14.0,True,1,9.0,True,,93.232,False,False,9.5,15.6,59.7,947.4,1.3,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,15.0,1.0,MEDIUM,15.0,True,1,9.0,True,,93.644,False,False,9.6,15.6,59.9,947.4,1.4,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,16.0,1.0,MEDIUM,16.0,True,167,9.0,False,,113.692,False,False,9.6,15.6,59.1,947.4,1.6,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,17.0,1.0,MEDIUM,17.0,True,12,8.0,True,,95.016,False,False,9.1,15.2,60.9,947.3,1.6,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,18.0,1.0,MEDIUM,18.0,True,2,8.0,True,,94.324,False,False,9.1,15.3,61.5,947.4,1.2,True,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,19.0,1.0,MEDIUM,19.0,True,21,8.0,True,,94.129,False,False,9.2,15.1,62.9,947.4,1.9,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,20.0,1.0,MEDIUM,20.0,True,1,8.0,True,,93.506,False,False,9.2,15.2,62.4,947.4,2.4,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,21.0,1.0,MEDIUM,21.0,True,1,8.0,True,,93.411,False,False,9.4,15.4,61.7,947.5,1.4,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,22.0,1.0,MEDIUM,22.0,True,1,7.0,True,,94.052,False,False,9.4,15.6,61.0,947.4,2.3,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,23.0,1.0,MEDIUM,23.0,True,1,7.0,True,,93.637,False,False,9.5,15.7,60.9,947.4,1.4,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,24.0,1.0,MEDIUM,24.0,True,1,7.0,True,,93.251,False,False,9.7,16.0,60.5,947.5,1.3,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,25.0,1.0,MEDIUM,25.0,True,1,7.0,True,,93.341,False,False,9.6,16.0,60.2,947.3,2.4,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,26.0,1.0,MEDIUM,26.0,True,1,7.0,True,,93.483,False,False,9.6,16.0,60.0,947.4,2.1,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,27.0,1.0,MEDIUM,27.0,True,1,7.0,True,,93.649,False,False,9.7,16.1,59.8,947.4,1.5,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,28.0,1.0,MEDIUM,28.0,True,1,8.0,True,,95.435,False,False,9.7,16.1,59.1,947.4,1.1,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,29.0,1.0,MEDIUM,29.0,True,1,7.0,True,,95.416,False,False,9.6,16.7,58.9,947.3,1.7,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,30.0,1.0,MEDIUM,30.0,True,1,8.0,False,,97.398,True,False,9.7,17.2,59.3,947.3,2.2,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,31.0,2.0,HARD,1.0,True,1,12.0,False,,114.106,False,True,9.5,17.0,59.3,947.3,1.7,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,32.0,2.0,HARD,2.0,True,1,12.0,True,,91.732,False,False,9.4,16.6,59.7,947.4,1.1,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,33.0,2.0,HARD,3.0,True,1,12.0,True,,91.253,False,False,9.6,16.4,59.5,947.3,1.5,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,34.0,2.0,HARD,4.0,True,1,11.0,True,,91.838,False,False,9.6,16.6,58.1,947.4,1.5,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,35.0,2.0,HARD,5.0,True,1,11.0,True,,91.456,False,False,9.7,16.4,57.9,947.3,1.4,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,36.0,2.0,HARD,6.0,True,1,11.0,True,,94.086,False,False,9.5,16.3,57.8,947.3,1.9,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,37.0,2.0,HARD,7.0,True,1,10.0,True,,92.191,False,False,9.5,16.3,57.9,947.5,1.4,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,38.0,2.0,HARD,8.0,True,1,9.0,True,,92.661,False,False,9.4,16.1,58.3,947.4,2.1,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,39.0,2.0,HARD,9.0,True,1,9.0,True,,91.718,False,False,9.6,16.1,58.3,947.5,1.0,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,40.0,2.0,HARD,10.0,True,1,8.0,True,,91.834,False,False,9.5,16.0,58.8,947.3,1.0,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,41.0,2.0,HARD,11.0,True,1,8.0,True,,91.178,False,False,9.4,16.0,59.2,947.4,1.4,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,42.0,2.0,HARD,12.0,True,1,8.0,True,,91.288,False,False,9.4,16.2,59.7,947.4,1.5,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,43.0,2.0,HARD,13.0,True,12,7.0,True,,91.516,False,False,9.6,15.9,59.7,947.5,2.0,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,44.0,2.0,HARD,14.0,True,24,7.0,False,,112.211,True,False,9.7,15.8,59.8,947.3,2.2,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,45.0,3.0,SOFT,1.0,True,4,8.0,False,,136.55,False,True,9.9,15.9,58.5,947.3,1.4,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,46.0,3.0,SOFT,2.0,True,4,8.0,False,,139.19,False,False,9.4,15.3,59.2,947.4,0.3,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,47.0,3.0,SOFT,3.0,True,4,8.0,False,,95.896,False,False,9.5,16.0,59.7,947.3,0.9,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,48.0,3.0,SOFT,4.0,True,4,8.0,False,,93.975,False,False,9.6,16.3,59.2,947.3,1.3,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,49.0,3.0,SOFT,5.0,True,41,8.0,False,,117.483,False,False,9.5,16.5,59.3,947.3,1.3,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,50.0,3.0,SOFT,6.0,True,1,7.0,True,,92.542,False,False,9.6,16.8,58.6,947.3,1.2,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,51.0,3.0,SOFT,7.0,True,1,6.0,True,,90.811,False,False,9.6,16.2,58.7,947.4,1.0,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,52.0,3.0,SOFT,8.0,True,1,6.0,True,,90.522,False,False,9.5,15.6,59.8,947.3,1.0,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,53.0,3.0,SOFT,9.0,True,1,6.0,True,,90.11,False,False,9.4,15.6,60.2,947.2,1.8,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,54.0,3.0,SOFT,10.0,True,1,6.0,True,,90.255,False,False,9.3,15.6,60.1,947.3,1.2,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,55.0,3.0,SOFT,11.0,True,1,6.0,True,,90.507,False,False,9.2,15.6,60.7,947.3,0.7,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,56.0,3.0,SOFT,12.0,True,1,6.0,True,,90.72,False,False,9.3,15.8,61.2,947.3,0.7,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,57.0,3.0,SOFT,13.0,True,1,6.0,True,,90.717,False,False,9.5,16.7,60.8,947.3,1.6,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,58.0,3.0,SOFT,14.0,True,1,6.0,True,,90.528,False,False,9.8,17.5,59.9,947.2,1.4,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,59.0,3.0,SOFT,15.0,True,1,6.0,True,,90.276,False,False,9.9,17.5,59.5,947.2,1.9,False,2020,11,Eifel Grand Prix
+GAS,AlphaTauri,60.0,3.0,SOFT,16.0,True,1,6.0,True,,90.414,False,False,9.8,17.3,58.9,947.3,1.3,False,2020,11,Eifel Grand Prix
+PER,Racing Point,1.0,1.0,SOFT,4.0,False,,8.0,False,,100.884,False,False,9.0,18.0,59.2,947.4,2.7,False,2020,11,Eifel Grand Prix
+PER,Racing Point,2.0,1.0,SOFT,5.0,False,1,8.0,True,,95.329,False,False,8.9,18.2,58.9,947.4,2.7,False,2020,11,Eifel Grand Prix
+PER,Racing Point,3.0,1.0,SOFT,6.0,False,1,8.0,True,,94.201,False,False,9.2,19.1,58.2,947.4,2.5,False,2020,11,Eifel Grand Prix
+PER,Racing Point,4.0,1.0,SOFT,7.0,False,1,8.0,True,,94.559,False,False,9.4,18.6,58.0,947.4,0.8,False,2020,11,Eifel Grand Prix
+PER,Racing Point,5.0,1.0,SOFT,8.0,False,1,8.0,True,,93.973,False,False,9.4,18.2,58.0,947.3,2.7,False,2020,11,Eifel Grand Prix
+PER,Racing Point,6.0,1.0,SOFT,9.0,False,1,8.0,True,,94.565,False,False,9.4,17.6,58.5,947.4,1.3,False,2020,11,Eifel Grand Prix
+PER,Racing Point,7.0,1.0,SOFT,10.0,False,1,7.0,True,,93.606,False,False,9.3,17.2,58.4,947.4,1.9,False,2020,11,Eifel Grand Prix
+PER,Racing Point,8.0,1.0,SOFT,11.0,False,1,7.0,True,,93.361,False,False,9.5,17.1,58.7,947.4,1.8,False,2020,11,Eifel Grand Prix
+PER,Racing Point,9.0,1.0,SOFT,12.0,False,1,7.0,True,,93.92,False,False,9.7,16.8,58.0,947.4,1.7,False,2020,11,Eifel Grand Prix
+PER,Racing Point,10.0,1.0,SOFT,13.0,False,1,6.0,True,,94.858,False,False,9.8,16.6,57.6,947.5,1.6,False,2020,11,Eifel Grand Prix
+PER,Racing Point,11.0,1.0,SOFT,14.0,False,1,6.0,True,,93.522,False,False,9.8,16.3,57.8,947.4,1.2,False,2020,11,Eifel Grand Prix
+PER,Racing Point,12.0,1.0,SOFT,15.0,False,1,6.0,True,,93.274,False,False,9.6,16.0,58.6,947.4,2.0,False,2020,11,Eifel Grand Prix
+PER,Racing Point,13.0,1.0,SOFT,16.0,False,12,6.0,True,,92.944,False,False,9.5,15.9,59.5,947.3,1.5,False,2020,11,Eifel Grand Prix
+PER,Racing Point,14.0,1.0,SOFT,17.0,False,1,6.0,True,,93.428,False,False,9.5,15.6,59.7,947.4,1.3,False,2020,11,Eifel Grand Prix
+PER,Racing Point,15.0,1.0,SOFT,18.0,False,1,6.0,True,,93.2,False,False,9.6,15.6,59.9,947.4,1.4,False,2020,11,Eifel Grand Prix
+PER,Racing Point,16.0,1.0,SOFT,19.0,False,167,6.0,False,,111.293,False,False,9.6,15.6,59.1,947.4,1.6,False,2020,11,Eifel Grand Prix
+PER,Racing Point,17.0,1.0,SOFT,20.0,False,12,4.0,True,,94.598,False,False,9.4,15.4,60.3,947.4,1.3,False,2020,11,Eifel Grand Prix
+PER,Racing Point,18.0,1.0,SOFT,21.0,False,2,4.0,True,,93.978,False,False,9.1,15.3,61.5,947.4,1.2,True,2020,11,Eifel Grand Prix
+PER,Racing Point,19.0,1.0,SOFT,22.0,False,21,4.0,True,,93.705,False,False,9.2,15.1,62.9,947.4,1.9,False,2020,11,Eifel Grand Prix
+PER,Racing Point,20.0,1.0,SOFT,23.0,False,1,4.0,True,,93.275,False,False,9.2,15.2,62.4,947.4,2.4,False,2020,11,Eifel Grand Prix
+PER,Racing Point,21.0,1.0,SOFT,24.0,False,1,4.0,True,,92.848,False,False,9.4,15.4,61.7,947.5,1.4,False,2020,11,Eifel Grand Prix
+PER,Racing Point,22.0,1.0,SOFT,25.0,False,1,4.0,True,,93.121,False,False,9.4,15.5,61.3,947.5,0.9,False,2020,11,Eifel Grand Prix
+PER,Racing Point,23.0,1.0,SOFT,26.0,False,1,4.0,True,,93.189,False,False,9.5,15.7,60.9,947.4,1.4,False,2020,11,Eifel Grand Prix
+PER,Racing Point,24.0,1.0,SOFT,27.0,False,1,4.0,True,,93.106,False,False,9.6,15.9,60.8,947.4,2.3,False,2020,11,Eifel Grand Prix
+PER,Racing Point,25.0,1.0,SOFT,28.0,False,1,4.0,True,,92.97,False,False,9.6,16.0,60.2,947.3,2.4,False,2020,11,Eifel Grand Prix
+PER,Racing Point,26.0,1.0,SOFT,29.0,False,1,4.0,True,,93.166,False,False,9.6,16.0,60.0,947.4,2.1,False,2020,11,Eifel Grand Prix
+PER,Racing Point,27.0,1.0,SOFT,30.0,False,1,4.0,True,,93.64,False,False,9.7,16.1,59.8,947.4,1.5,False,2020,11,Eifel Grand Prix
+PER,Racing Point,28.0,1.0,SOFT,31.0,False,1,4.0,False,,96.465,True,False,9.7,16.1,59.1,947.4,1.1,False,2020,11,Eifel Grand Prix
+PER,Racing Point,29.0,2.0,MEDIUM,1.0,True,1,6.0,False,,113.285,False,True,9.7,16.1,58.8,947.3,1.8,False,2020,11,Eifel Grand Prix
+PER,Racing Point,30.0,2.0,MEDIUM,2.0,True,1,5.0,True,,92.456,False,False,9.7,17.2,59.3,947.3,2.2,False,2020,11,Eifel Grand Prix
+PER,Racing Point,31.0,2.0,MEDIUM,3.0,True,1,5.0,True,,91.438,False,False,9.5,17.0,59.3,947.3,1.7,False,2020,11,Eifel Grand Prix
+PER,Racing Point,32.0,2.0,MEDIUM,4.0,True,1,5.0,True,,91.606,False,False,9.4,16.8,59.6,947.3,2.2,False,2020,11,Eifel Grand Prix
+PER,Racing Point,33.0,2.0,MEDIUM,5.0,True,1,4.0,True,,93.307,False,False,9.6,16.4,59.5,947.3,1.5,False,2020,11,Eifel Grand Prix
+PER,Racing Point,34.0,2.0,MEDIUM,6.0,True,1,4.0,True,,92.923,False,False,9.6,16.4,58.6,947.3,1.6,False,2020,11,Eifel Grand Prix
+PER,Racing Point,35.0,2.0,MEDIUM,7.0,True,1,4.0,True,,91.264,False,False,9.7,16.4,57.9,947.3,1.4,False,2020,11,Eifel Grand Prix
+PER,Racing Point,36.0,2.0,MEDIUM,8.0,True,1,4.0,True,,91.27,False,False,9.6,16.4,57.7,947.2,3.1,False,2020,11,Eifel Grand Prix
+PER,Racing Point,37.0,2.0,MEDIUM,9.0,True,1,4.0,True,,91.011,False,False,9.5,16.3,57.9,947.5,1.4,False,2020,11,Eifel Grand Prix
+PER,Racing Point,38.0,2.0,MEDIUM,10.0,True,1,4.0,True,,90.989,False,False,9.5,16.2,58.3,947.4,1.7,False,2020,11,Eifel Grand Prix
+PER,Racing Point,39.0,2.0,MEDIUM,11.0,True,1,4.0,True,,90.575,False,False,9.6,16.1,58.3,947.5,1.0,False,2020,11,Eifel Grand Prix
+PER,Racing Point,40.0,2.0,MEDIUM,12.0,True,1,4.0,True,,90.633,False,False,9.6,16.0,58.1,947.4,1.6,False,2020,11,Eifel Grand Prix
+PER,Racing Point,41.0,2.0,MEDIUM,13.0,True,1,4.0,True,,90.757,False,False,9.4,16.0,59.2,947.4,1.4,False,2020,11,Eifel Grand Prix
+PER,Racing Point,42.0,2.0,MEDIUM,14.0,True,1,4.0,True,,90.541,False,False,9.5,16.2,59.2,947.4,1.6,False,2020,11,Eifel Grand Prix
+PER,Racing Point,43.0,2.0,MEDIUM,15.0,True,1,4.0,True,,90.476,False,False,9.5,16.0,59.9,947.4,1.3,False,2020,11,Eifel Grand Prix
+PER,Racing Point,44.0,2.0,MEDIUM,16.0,True,124,4.0,False,,97.965,False,False,9.6,15.9,59.7,947.5,2.0,False,2020,11,Eifel Grand Prix
+PER,Racing Point,45.0,2.0,MEDIUM,17.0,True,4,3.0,False,,123.507,True,False,9.8,15.9,59.5,947.4,1.1,False,2020,11,Eifel Grand Prix
+PER,Racing Point,46.0,3.0,SOFT,4.0,False,4,4.0,False,,123.907,False,True,9.7,15.6,58.5,947.3,1.9,False,2020,11,Eifel Grand Prix
+PER,Racing Point,47.0,3.0,SOFT,5.0,False,4,4.0,False,,102.868,False,False,9.3,15.1,60.0,947.4,0.5,False,2020,11,Eifel Grand Prix
+PER,Racing Point,48.0,3.0,SOFT,6.0,False,4,4.0,False,,132.177,False,False,9.5,16.0,59.7,947.3,0.9,False,2020,11,Eifel Grand Prix
+PER,Racing Point,49.0,3.0,SOFT,7.0,False,41,4.0,False,,148.904,False,False,9.5,16.5,59.4,947.2,1.4,False,2020,11,Eifel Grand Prix
+PER,Racing Point,50.0,3.0,SOFT,8.0,False,1,4.0,True,,92.208,False,False,9.6,16.8,58.6,947.3,1.2,False,2020,11,Eifel Grand Prix
+PER,Racing Point,51.0,3.0,SOFT,9.0,False,1,4.0,True,,90.471,False,False,9.6,16.2,58.7,947.4,1.0,False,2020,11,Eifel Grand Prix
+PER,Racing Point,52.0,3.0,SOFT,10.0,False,1,4.0,True,,89.968,False,False,9.5,15.6,59.8,947.3,1.0,False,2020,11,Eifel Grand Prix
+PER,Racing Point,53.0,3.0,SOFT,11.0,False,1,4.0,True,,90.056,False,False,9.4,15.6,60.2,947.2,1.8,False,2020,11,Eifel Grand Prix
+PER,Racing Point,54.0,3.0,SOFT,12.0,False,1,4.0,True,,90.14,False,False,9.3,15.6,60.1,947.3,1.2,False,2020,11,Eifel Grand Prix
+PER,Racing Point,55.0,3.0,SOFT,13.0,False,1,4.0,True,,90.235,False,False,9.2,15.6,60.7,947.3,0.7,False,2020,11,Eifel Grand Prix
+PER,Racing Point,56.0,3.0,SOFT,14.0,False,1,4.0,True,,90.052,False,False,9.3,15.8,61.2,947.3,0.7,False,2020,11,Eifel Grand Prix
+PER,Racing Point,57.0,3.0,SOFT,15.0,False,1,4.0,True,,89.896,False,False,9.5,16.7,60.8,947.3,1.6,False,2020,11,Eifel Grand Prix
+PER,Racing Point,58.0,3.0,SOFT,16.0,False,1,4.0,True,,89.7,False,False,9.8,17.5,59.9,947.2,1.4,False,2020,11,Eifel Grand Prix
+PER,Racing Point,59.0,3.0,SOFT,17.0,False,1,4.0,True,,89.981,False,False,9.9,17.5,59.5,947.2,1.9,False,2020,11,Eifel Grand Prix
+PER,Racing Point,60.0,3.0,SOFT,18.0,False,1,4.0,True,,90.167,False,False,9.8,17.3,58.9,947.3,1.3,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,1.0,1.0,SOFT,4.0,False,,4.0,False,,97.473,False,False,9.0,18.0,59.2,947.4,2.7,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,2.0,1.0,SOFT,5.0,False,1,4.0,True,,95.048,False,False,8.9,18.2,58.9,947.4,2.7,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,3.0,1.0,SOFT,6.0,False,1,4.0,True,,94.182,False,False,9.2,19.1,58.2,947.4,2.5,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,4.0,1.0,SOFT,7.0,False,1,4.0,True,,94.062,False,False,9.4,18.6,58.0,947.4,0.8,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,5.0,1.0,SOFT,8.0,False,1,4.0,True,,94.072,False,False,9.4,18.2,58.0,947.3,2.7,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,6.0,1.0,SOFT,9.0,False,1,4.0,True,,94.52,False,False,9.4,17.6,58.5,947.4,1.3,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,7.0,1.0,SOFT,10.0,False,1,4.0,True,,93.989,False,False,9.3,17.2,58.4,947.4,1.9,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,8.0,1.0,SOFT,11.0,False,1,4.0,True,,94.256,False,False,9.5,17.1,58.7,947.4,1.8,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,9.0,1.0,SOFT,12.0,False,1,5.0,True,,95.537,False,False,9.7,16.8,58.0,947.4,1.7,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,10.0,1.0,SOFT,13.0,False,1,8.0,False,,97.859,True,False,9.8,16.6,57.6,947.5,1.6,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,11.0,2.0,MEDIUM,1.0,True,1,19.0,False,,113.564,False,True,9.8,16.3,57.8,947.4,1.2,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,12.0,2.0,MEDIUM,2.0,True,1,17.0,True,,93.245,False,False,9.5,15.9,58.9,947.5,2.2,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,13.0,2.0,MEDIUM,3.0,True,12,16.0,True,,94.114,False,False,9.5,15.9,59.5,947.3,1.5,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,14.0,2.0,MEDIUM,4.0,True,1,15.0,True,,94.07,False,False,9.5,15.6,59.7,947.4,1.3,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,15.0,2.0,MEDIUM,5.0,True,1,14.0,True,,92.525,False,False,9.6,15.6,59.9,947.4,1.4,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,16.0,2.0,MEDIUM,6.0,True,167,12.0,False,,111.567,False,False,9.6,15.6,59.1,947.4,1.6,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,17.0,2.0,MEDIUM,7.0,True,12,12.0,True,,94.043,False,False,9.1,15.2,60.9,947.3,1.6,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,18.0,2.0,MEDIUM,8.0,True,2,11.0,True,,93.865,False,False,9.1,15.3,61.5,947.4,1.2,True,2020,11,Eifel Grand Prix
+LEC,Ferrari,19.0,2.0,MEDIUM,9.0,True,21,11.0,True,,93.751,False,False,9.2,15.1,62.9,947.4,1.9,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,20.0,2.0,MEDIUM,10.0,True,1,10.0,True,,92.808,False,False,9.3,15.2,62.2,947.4,1.6,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,21.0,2.0,MEDIUM,11.0,True,1,10.0,True,,92.832,False,False,9.4,15.4,61.7,947.5,1.4,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,22.0,2.0,MEDIUM,12.0,True,1,9.0,True,,92.911,False,False,9.4,15.6,61.0,947.4,2.3,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,23.0,2.0,MEDIUM,13.0,True,1,8.0,True,,93.209,False,False,9.5,15.7,60.9,947.4,1.4,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,24.0,2.0,MEDIUM,14.0,True,1,8.0,True,,92.663,False,False,9.7,16.0,60.5,947.5,1.3,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,25.0,2.0,MEDIUM,15.0,True,1,8.0,True,,92.677,False,False,9.6,16.0,60.2,947.3,2.4,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,26.0,2.0,MEDIUM,16.0,True,1,8.0,True,,93.224,False,False,9.6,16.0,60.0,947.4,2.1,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,27.0,2.0,MEDIUM,17.0,True,1,8.0,True,,93.115,False,False,9.7,16.1,59.8,947.4,1.5,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,28.0,2.0,MEDIUM,18.0,True,1,7.0,True,,92.636,False,False,9.7,16.1,59.1,947.4,1.1,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,29.0,2.0,MEDIUM,19.0,True,1,5.0,True,,93.197,False,False,9.6,16.7,58.9,947.3,1.7,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,30.0,2.0,MEDIUM,20.0,True,1,4.0,True,,92.831,False,False,9.7,17.2,59.3,947.3,2.2,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,31.0,2.0,MEDIUM,21.0,True,1,4.0,True,,92.819,False,False,9.5,17.0,59.3,947.3,1.7,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,32.0,2.0,MEDIUM,22.0,True,1,4.0,True,,92.511,False,False,9.4,16.8,59.6,947.3,2.2,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,33.0,2.0,MEDIUM,23.0,True,1,5.0,True,,94.189,False,False,9.6,16.4,59.5,947.3,1.5,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,34.0,2.0,MEDIUM,24.0,True,1,5.0,True,,93.464,False,False,9.6,16.4,58.6,947.3,1.6,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,35.0,2.0,MEDIUM,25.0,True,1,6.0,False,,95.955,True,False,9.7,16.4,57.9,947.3,1.4,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,36.0,3.0,MEDIUM,6.0,False,1,10.0,False,,113.802,False,True,9.6,16.4,57.7,947.2,3.1,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,37.0,3.0,MEDIUM,7.0,False,1,9.0,True,,91.604,False,False,9.5,16.3,57.9,947.5,1.4,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,38.0,3.0,MEDIUM,8.0,False,1,8.0,True,,91.443,False,False,9.4,16.1,58.3,947.4,2.1,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,39.0,3.0,MEDIUM,9.0,False,1,7.0,True,,91.198,False,False,9.6,16.1,58.3,947.5,1.0,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,40.0,3.0,MEDIUM,10.0,False,1,7.0,True,,91.138,False,False,9.5,16.0,58.8,947.3,1.0,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,41.0,3.0,MEDIUM,11.0,False,1,7.0,True,,90.863,False,False,9.4,16.0,59.2,947.4,1.4,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,42.0,3.0,MEDIUM,12.0,False,1,7.0,True,,91.01,False,False,9.4,16.2,59.7,947.4,1.5,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,43.0,3.0,MEDIUM,13.0,False,12,6.0,True,,91.029,False,False,9.5,16.0,59.9,947.4,1.3,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,44.0,3.0,MEDIUM,14.0,False,24,6.0,False,,112.71,False,False,9.7,15.8,59.8,947.3,2.2,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,45.0,3.0,MEDIUM,15.0,False,4,6.0,False,,133.677,False,False,9.9,15.9,58.5,947.3,1.4,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,46.0,3.0,MEDIUM,16.0,False,4,6.0,False,,141.611,False,False,9.4,15.3,59.2,947.4,0.3,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,47.0,3.0,MEDIUM,17.0,False,4,6.0,False,,95.301,False,False,9.4,15.6,59.3,947.3,0.8,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,48.0,3.0,MEDIUM,18.0,False,4,6.0,False,,92.346,False,False,9.6,16.3,59.2,947.3,1.3,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,49.0,3.0,MEDIUM,19.0,False,41,6.0,False,,123.404,False,False,9.5,16.5,59.3,947.3,1.3,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,50.0,3.0,MEDIUM,20.0,False,1,6.0,True,,93.555,False,False,9.6,16.8,58.6,947.3,1.2,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,51.0,3.0,MEDIUM,21.0,False,1,7.0,True,,92.461,False,False,9.6,16.2,58.7,947.4,1.0,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,52.0,3.0,MEDIUM,22.0,False,1,7.0,True,,91.142,False,False,9.5,15.6,59.8,947.3,1.0,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,53.0,3.0,MEDIUM,23.0,False,1,7.0,True,,90.863,False,False,9.4,15.6,60.2,947.2,1.8,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,54.0,3.0,MEDIUM,24.0,False,1,7.0,True,,90.712,False,False,9.3,15.6,60.1,947.3,1.2,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,55.0,3.0,MEDIUM,25.0,False,1,7.0,True,,91.038,False,False,9.2,15.6,60.7,947.3,0.7,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,56.0,3.0,MEDIUM,26.0,False,1,7.0,True,,91.246,False,False,9.3,15.8,61.2,947.3,0.7,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,57.0,3.0,MEDIUM,27.0,False,1,7.0,True,,91.365,False,False,9.5,16.7,60.8,947.3,1.6,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,58.0,3.0,MEDIUM,28.0,False,1,7.0,True,,91.017,False,False,9.8,17.5,59.9,947.2,1.4,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,59.0,3.0,MEDIUM,29.0,False,1,7.0,True,,91.11,False,False,9.9,17.5,59.5,947.2,1.9,False,2020,11,Eifel Grand Prix
+LEC,Ferrari,60.0,3.0,MEDIUM,30.0,False,1,7.0,True,,92.027,False,False,9.8,17.3,58.9,947.3,1.3,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,1.0,1.0,SOFT,1.0,True,,14.0,False,,104.391,False,False,9.0,18.0,59.2,947.4,2.7,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,2.0,1.0,SOFT,2.0,True,1,13.0,True,,96.509,False,False,8.9,18.2,58.9,947.4,2.7,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,3.0,1.0,SOFT,3.0,True,1,13.0,True,,95.129,False,False,9.2,19.1,58.2,947.4,2.5,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,4.0,1.0,SOFT,4.0,True,1,13.0,True,,94.714,False,False,9.4,18.6,58.0,947.4,0.8,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,5.0,1.0,SOFT,5.0,True,1,13.0,True,,94.413,False,False,9.3,17.7,58.4,947.5,2.4,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,6.0,1.0,SOFT,6.0,True,1,13.0,True,,94.658,False,False,9.4,17.6,58.5,947.4,1.3,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,7.0,1.0,SOFT,7.0,True,1,13.0,True,,94.433,False,False,9.3,17.2,58.4,947.4,1.9,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,8.0,1.0,SOFT,8.0,True,1,12.0,True,,94.601,False,False,9.5,17.1,58.7,947.4,1.8,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,9.0,1.0,SOFT,9.0,True,1,12.0,True,,94.745,False,False,9.7,16.8,58.0,947.4,1.7,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,10.0,1.0,SOFT,10.0,True,1,12.0,True,,94.825,False,False,9.8,16.6,57.6,947.5,1.6,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,11.0,1.0,SOFT,11.0,True,1,11.0,True,,96.917,False,False,9.8,16.3,57.8,947.4,1.2,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,12.0,1.0,SOFT,12.0,True,1,11.0,True,,94.99,False,False,9.5,15.9,58.9,947.5,2.2,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,13.0,1.0,SOFT,13.0,True,12,13.0,True,,96.913,False,False,9.5,15.9,59.5,947.3,1.5,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,14.0,1.0,SOFT,14.0,True,1,14.0,False,,97.855,True,False,9.5,15.6,59.7,947.4,1.3,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,15.0,2.0,MEDIUM,1.0,True,16,18.0,False,,118.83,False,True,9.6,15.6,59.9,947.4,1.4,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,16.0,2.0,MEDIUM,2.0,True,6712,18.0,False,,108.717,False,False,9.6,15.6,59.1,947.4,1.6,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,17.0,2.0,MEDIUM,3.0,True,2,17.0,True,,94.27,False,False,9.1,15.2,60.9,947.3,1.6,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,18.0,2.0,MEDIUM,4.0,True,2,17.0,True,,93.698,False,False,9.1,15.2,61.9,947.4,1.4,True,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,19.0,2.0,MEDIUM,5.0,True,21,16.0,True,,93.662,False,False,9.2,15.1,62.9,947.4,1.9,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,20.0,2.0,MEDIUM,6.0,True,1,16.0,True,,93.084,False,False,9.3,15.2,62.2,947.4,1.6,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,21.0,2.0,MEDIUM,7.0,True,1,16.0,True,,92.973,False,False,9.4,15.5,61.3,947.5,0.9,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,22.0,2.0,MEDIUM,8.0,True,1,16.0,True,,92.976,False,False,9.4,15.6,61.0,947.4,2.3,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,23.0,2.0,MEDIUM,9.0,True,1,15.0,True,,92.917,False,False,9.6,15.9,60.8,947.4,2.3,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,24.0,2.0,MEDIUM,10.0,True,1,14.0,True,,92.874,False,False,9.7,16.0,60.5,947.5,1.3,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,25.0,2.0,MEDIUM,11.0,True,1,14.0,True,,92.758,False,False,9.5,16.0,60.4,947.4,1.3,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,26.0,2.0,MEDIUM,12.0,True,1,14.0,True,,92.751,False,False,9.6,16.0,60.0,947.4,2.1,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,27.0,2.0,MEDIUM,13.0,True,1,14.0,True,,93.048,False,False,9.8,16.0,59.3,947.4,2.2,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,28.0,2.0,MEDIUM,14.0,True,1,14.0,True,,94.64,False,False,9.7,16.1,59.1,947.4,1.1,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,29.0,2.0,MEDIUM,15.0,True,1,13.0,True,,93.192,False,False,9.6,16.7,58.9,947.3,1.7,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,30.0,2.0,MEDIUM,16.0,True,1,12.0,True,,95.355,False,False,9.7,17.2,59.3,947.3,2.2,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,31.0,2.0,MEDIUM,17.0,True,1,11.0,True,,92.95,False,False,9.5,17.0,59.3,947.3,1.7,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,32.0,2.0,MEDIUM,18.0,True,1,11.0,True,,92.864,False,False,9.4,16.6,59.7,947.4,1.1,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,33.0,2.0,MEDIUM,19.0,True,1,11.0,True,,93.166,False,False,9.6,16.4,59.5,947.3,1.5,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,34.0,2.0,MEDIUM,20.0,True,1,14.0,False,,98.154,True,False,9.6,16.6,58.1,947.4,1.5,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,35.0,3.0,MEDIUM,1.0,True,1,14.0,False,,113.185,False,True,9.7,16.4,57.9,947.3,1.4,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,36.0,3.0,MEDIUM,2.0,True,1,14.0,True,,90.647,False,False,9.5,16.3,57.8,947.3,1.9,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,37.0,3.0,MEDIUM,3.0,True,1,14.0,True,,90.456,False,False,9.5,16.2,58.3,947.4,1.7,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,38.0,3.0,MEDIUM,4.0,True,1,14.0,True,,90.75,False,False,9.4,16.1,58.3,947.4,2.1,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,39.0,3.0,MEDIUM,5.0,True,1,14.0,True,,90.853,False,False,9.6,16.0,58.1,947.4,1.6,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,40.0,3.0,MEDIUM,6.0,True,1,14.0,True,,91.012,False,False,9.5,16.0,58.8,947.3,1.0,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,41.0,3.0,MEDIUM,7.0,True,1,14.0,True,,91.386,False,False,9.5,16.2,59.2,947.4,1.6,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,42.0,3.0,MEDIUM,8.0,True,1,13.0,True,,91.363,False,False,9.4,16.2,59.7,947.4,1.5,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,43.0,3.0,MEDIUM,9.0,True,12,12.0,True,,91.696,False,False,9.6,15.9,59.7,947.5,2.0,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,44.0,3.0,MEDIUM,10.0,True,24,12.0,False,,118.0,False,False,9.7,15.8,59.8,947.3,2.2,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,45.0,3.0,MEDIUM,11.0,True,4,11.0,False,,121.337,False,False,9.9,15.9,58.5,947.3,1.4,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,46.0,3.0,MEDIUM,12.0,True,4,11.0,False,,133.778,False,False,9.4,15.3,59.2,947.4,0.3,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,47.0,3.0,MEDIUM,13.0,True,4,11.0,False,,98.433,False,False,9.5,16.0,59.7,947.3,0.9,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,48.0,3.0,MEDIUM,14.0,True,4,11.0,False,,96.353,False,False,9.6,16.3,59.2,947.3,1.3,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,49.0,3.0,MEDIUM,15.0,True,41,11.0,False,,109.311,False,False,9.5,16.5,59.3,947.3,1.3,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,50.0,3.0,MEDIUM,16.0,True,1,11.0,True,,94.675,False,False,9.6,16.8,58.6,947.3,1.2,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,51.0,3.0,MEDIUM,17.0,True,1,11.0,True,,92.841,False,False,9.6,16.2,58.7,947.4,1.0,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,52.0,3.0,MEDIUM,18.0,True,1,11.0,True,,92.216,False,False,9.5,15.6,59.8,947.3,1.0,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,53.0,3.0,MEDIUM,19.0,True,1,11.0,True,,92.157,False,False,9.4,15.6,60.2,947.2,1.8,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,54.0,3.0,MEDIUM,20.0,True,1,11.0,True,,92.053,False,False,9.3,15.6,60.1,947.3,1.2,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,55.0,3.0,MEDIUM,21.0,True,1,13.0,True,,94.797,False,False,9.2,15.6,60.7,947.3,0.7,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,56.0,3.0,MEDIUM,22.0,True,1,13.0,True,,93.189,False,False,9.3,15.8,61.2,947.3,0.7,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,57.0,3.0,MEDIUM,23.0,True,1,13.0,True,,92.399,False,False,9.7,17.4,59.8,947.4,1.6,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,58.0,3.0,MEDIUM,24.0,True,1,13.0,True,,93.613,False,False,9.8,17.5,59.9,947.2,1.4,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,59.0,3.0,MEDIUM,25.0,True,1,13.0,True,,92.259,False,False,9.8,17.3,58.9,947.3,1.3,False,2020,11,Eifel Grand Prix
+MAG,Haas F1 Team,60.0,3.0,MEDIUM,26.0,True,1,13.0,True,,92.495,False,False,9.8,17.3,58.9,947.3,1.3,False,2020,11,Eifel Grand Prix
+ALB,Red Bull Racing,1.0,1.0,SOFT,4.0,False,,6.0,False,,99.301,False,False,9.0,18.0,59.2,947.4,2.7,False,2020,11,Eifel Grand Prix
+ALB,Red Bull Racing,2.0,1.0,SOFT,5.0,False,1,6.0,True,,94.815,False,False,8.9,18.2,58.9,947.4,2.7,False,2020,11,Eifel Grand Prix
+ALB,Red Bull Racing,3.0,1.0,SOFT,6.0,False,1,6.0,True,,94.299,False,False,9.2,19.1,58.2,947.4,2.5,False,2020,11,Eifel Grand Prix
+ALB,Red Bull Racing,4.0,1.0,SOFT,7.0,False,1,6.0,True,,94.331,False,False,9.4,18.6,58.0,947.4,0.8,False,2020,11,Eifel Grand Prix
+ALB,Red Bull Racing,5.0,1.0,SOFT,8.0,False,1,6.0,True,,94.194,False,False,9.4,18.2,58.0,947.3,2.7,False,2020,11,Eifel Grand Prix
+ALB,Red Bull Racing,6.0,1.0,SOFT,9.0,False,1,6.0,True,,94.119,False,False,9.4,17.6,58.5,947.4,1.3,False,2020,11,Eifel Grand Prix
+ALB,Red Bull Racing,7.0,1.0,SOFT,10.0,False,1,8.0,False,,97.23,True,False,9.3,17.2,58.4,947.4,1.9,False,2020,11,Eifel Grand Prix
+ALB,Red Bull Racing,8.0,2.0,MEDIUM,1.0,True,1,20.0,False,,112.682,False,True,9.5,17.1,58.7,947.4,1.8,False,2020,11,Eifel Grand Prix
+ALB,Red Bull Racing,9.0,2.0,MEDIUM,2.0,True,1,20.0,True,,92.33,False,False,9.7,16.8,58.0,947.4,1.7,False,2020,11,Eifel Grand Prix
+ALB,Red Bull Racing,10.0,2.0,MEDIUM,3.0,True,1,19.0,True,,94.881,False,False,9.9,16.4,57.3,947.4,2.1,False,2020,11,Eifel Grand Prix
+ALB,Red Bull Racing,11.0,2.0,MEDIUM,4.0,True,1,15.0,True,,92.916,False,False,9.8,16.3,57.8,947.4,1.2,False,2020,11,Eifel Grand Prix
+ALB,Red Bull Racing,12.0,2.0,MEDIUM,5.0,True,1,14.0,True,,92.626,False,False,9.5,15.9,58.9,947.5,2.2,False,2020,11,Eifel Grand Prix
+ALB,Red Bull Racing,13.0,2.0,MEDIUM,6.0,True,12,12.0,True,,92.477,False,False,9.5,15.9,59.5,947.3,1.5,False,2020,11,Eifel Grand Prix
+ALB,Red Bull Racing,14.0,2.0,MEDIUM,7.0,True,1,12.0,True,,93.516,False,False,9.5,15.6,59.7,947.4,1.3,False,2020,11,Eifel Grand Prix
+ALB,Red Bull Racing,15.0,2.0,MEDIUM,8.0,True,1,11.0,True,,95.335,False,False,9.6,15.6,59.9,947.4,1.4,False,2020,11,Eifel Grand Prix
+ALB,Red Bull Racing,16.0,2.0,MEDIUM,9.0,True,167,10.0,False,,112.436,False,False,9.6,15.6,59.1,947.4,1.6,False,2020,11,Eifel Grand Prix
+ALB,Red Bull Racing,17.0,2.0,MEDIUM,10.0,True,12,10.0,True,,93.09,False,False,9.1,15.2,60.9,947.3,1.6,False,2020,11,Eifel Grand Prix
+ALB,Red Bull Racing,18.0,2.0,MEDIUM,11.0,True,2,9.0,True,,93.005,False,False,9.1,15.3,61.5,947.4,1.2,True,2020,11,Eifel Grand Prix
+ALB,Red Bull Racing,19.0,2.0,MEDIUM,12.0,True,21,9.0,True,,93.422,False,False,9.2,15.1,62.9,947.4,1.9,False,2020,11,Eifel Grand Prix
+ALB,Red Bull Racing,20.0,2.0,MEDIUM,13.0,True,1,9.0,True,,93.51,False,False,9.2,15.2,62.4,947.4,2.4,False,2020,11,Eifel Grand Prix
+ALB,Red Bull Racing,21.0,2.0,MEDIUM,14.0,True,1,9.0,True,,93.321,False,False,9.4,15.4,61.7,947.5,1.4,False,2020,11,Eifel Grand Prix
+ALB,Red Bull Racing,22.0,2.0,MEDIUM,15.0,True,1,8.0,True,,94.266,False,False,9.4,15.6,61.0,947.4,2.3,False,2020,11,Eifel Grand Prix
+ALB,Red Bull Racing,23.0,2.0,MEDIUM,16.0,True,1,9.0,False,,98.433,True,False,9.5,15.7,60.9,947.4,1.4,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,1.0,1.0,MEDIUM,1.0,True,,15.0,False,,104.911,False,False,9.0,18.0,59.2,947.4,2.7,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,2.0,1.0,MEDIUM,2.0,True,1,15.0,True,,97.394,False,False,8.9,18.2,58.9,947.4,2.7,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,3.0,1.0,MEDIUM,3.0,True,1,15.0,True,,95.433,False,False,9.2,19.1,58.2,947.4,2.5,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,4.0,1.0,MEDIUM,4.0,True,1,15.0,True,,94.794,False,False,9.4,18.6,58.0,947.4,0.8,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,5.0,1.0,MEDIUM,5.0,True,1,15.0,True,,94.246,False,False,9.3,17.7,58.4,947.5,2.4,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,6.0,1.0,MEDIUM,6.0,True,1,15.0,True,,94.812,False,False,9.4,17.6,58.5,947.4,1.3,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,7.0,1.0,MEDIUM,7.0,True,1,15.0,True,,94.192,False,False,9.3,17.2,58.4,947.4,1.9,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,8.0,1.0,MEDIUM,8.0,True,1,14.0,True,,94.503,False,False,9.5,17.1,58.7,947.4,1.8,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,9.0,1.0,MEDIUM,9.0,True,1,14.0,True,,94.504,False,False,9.7,16.8,58.0,947.4,1.7,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,10.0,1.0,MEDIUM,10.0,True,1,14.0,True,,94.893,False,False,9.8,16.6,57.6,947.5,1.6,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,11.0,1.0,MEDIUM,11.0,True,1,12.0,True,,96.105,False,False,9.8,16.3,57.8,947.4,1.2,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,12.0,1.0,MEDIUM,12.0,True,1,12.0,True,,94.916,False,False,9.5,15.9,58.9,947.5,2.2,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,13.0,1.0,MEDIUM,13.0,True,12,11.0,True,,94.186,False,False,9.5,15.9,59.5,947.3,1.5,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,14.0,1.0,MEDIUM,14.0,True,1,11.0,True,,94.233,False,False,9.5,15.6,59.7,947.4,1.3,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,15.0,1.0,MEDIUM,15.0,True,1,10.0,True,,95.311,False,False,9.6,15.6,59.9,947.4,1.4,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,16.0,1.0,MEDIUM,16.0,True,167,13.0,False,,115.686,False,False,9.6,15.6,59.1,947.4,1.6,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,17.0,1.0,MEDIUM,17.0,True,12,19.0,False,,122.578,True,False,9.1,15.2,60.9,947.3,1.6,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,18.0,2.0,HARD,1.0,True,21,19.0,False,,127.494,False,True,9.1,15.2,61.9,947.4,1.4,True,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,19.0,2.0,HARD,2.0,True,1,18.0,True,,93.334,False,False,9.2,15.2,62.4,947.4,2.4,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,20.0,2.0,HARD,3.0,True,1,18.0,True,,92.963,False,False,9.4,15.4,61.7,947.5,1.4,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,21.0,2.0,HARD,4.0,True,1,18.0,True,,93.052,False,False,9.4,15.5,61.3,947.5,0.9,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,22.0,2.0,HARD,5.0,True,1,18.0,True,,92.761,False,False,9.5,15.7,60.9,947.4,1.4,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,23.0,2.0,HARD,6.0,True,1,17.0,True,,92.717,False,False,9.6,15.9,60.8,947.4,2.3,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,24.0,2.0,HARD,7.0,True,1,16.0,True,,92.898,False,False,9.6,16.0,60.2,947.3,2.4,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,25.0,2.0,HARD,8.0,True,1,16.0,True,,92.528,False,False,9.5,16.0,60.4,947.4,1.3,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,26.0,2.0,HARD,9.0,True,1,16.0,True,,92.568,False,False,9.7,16.1,59.8,947.4,1.5,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,27.0,2.0,HARD,10.0,True,1,16.0,True,,92.306,False,False,9.8,16.0,59.3,947.4,2.2,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,28.0,2.0,HARD,11.0,True,1,16.0,True,,92.6,False,False,9.7,16.1,58.8,947.3,1.8,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,29.0,2.0,HARD,12.0,True,1,16.0,True,,92.473,False,False,9.7,17.2,59.3,947.3,2.2,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,30.0,2.0,HARD,13.0,True,1,16.0,True,,92.647,False,False,9.6,17.1,59.5,947.4,2.2,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,31.0,2.0,HARD,14.0,True,1,16.0,True,,92.431,False,False,9.4,16.8,59.6,947.3,2.2,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,32.0,2.0,HARD,15.0,True,1,16.0,True,,92.42,False,False,9.4,16.6,59.7,947.4,1.1,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,33.0,2.0,HARD,16.0,True,1,16.0,True,,92.509,False,False,9.6,16.4,58.6,947.3,1.6,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,34.0,2.0,HARD,17.0,True,1,16.0,True,,93.601,False,False,9.6,16.6,58.1,947.4,1.5,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,35.0,2.0,HARD,18.0,True,1,16.0,True,,93.103,False,False,9.6,16.4,57.7,947.2,3.1,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,36.0,2.0,HARD,19.0,True,1,16.0,True,,92.543,False,False,9.5,16.3,57.8,947.3,1.9,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,37.0,2.0,HARD,20.0,True,1,16.0,True,,92.638,False,False,9.5,16.2,58.3,947.4,1.7,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,38.0,2.0,HARD,21.0,True,1,16.0,True,,92.336,False,False,9.4,16.1,58.3,947.4,2.1,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,39.0,2.0,HARD,22.0,True,1,16.0,True,,92.775,False,False,9.6,16.0,58.1,947.4,1.6,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,40.0,2.0,HARD,23.0,True,1,16.0,True,,92.366,False,False,9.4,16.0,59.2,947.4,1.4,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,41.0,2.0,HARD,24.0,True,1,16.0,True,,92.214,False,False,9.5,16.2,59.2,947.4,1.6,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,42.0,2.0,HARD,25.0,True,1,16.0,True,,92.685,False,False,9.5,16.0,59.9,947.4,1.3,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,43.0,2.0,HARD,26.0,True,124,15.0,False,,93.627,False,False,9.6,15.9,59.7,947.5,2.0,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,44.0,2.0,HARD,27.0,True,4,15.0,False,,124.888,True,False,9.8,15.9,59.5,947.4,1.1,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,45.0,3.0,SOFT,1.0,True,4,15.0,False,,133.7,False,True,9.7,15.6,58.5,947.3,1.9,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,46.0,3.0,SOFT,2.0,True,4,15.0,False,,103.008,False,False,9.3,15.1,60.0,947.4,0.5,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,47.0,3.0,SOFT,3.0,True,4,15.0,False,,97.612,False,False,9.5,16.0,59.7,947.3,0.9,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,48.0,3.0,SOFT,4.0,True,4,15.0,False,,96.898,False,False,9.6,16.3,59.2,947.3,1.3,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,49.0,3.0,SOFT,5.0,True,41,15.0,False,,104.002,False,False,9.5,16.5,59.3,947.3,1.3,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,50.0,3.0,SOFT,6.0,True,1,15.0,True,,95.108,False,False,9.6,16.8,58.6,947.3,1.2,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,51.0,3.0,SOFT,7.0,True,1,15.0,True,,93.345,False,False,9.6,16.2,58.7,947.4,1.0,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,52.0,3.0,SOFT,8.0,True,1,15.0,True,,92.941,False,False,9.5,15.6,59.8,947.3,1.0,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,53.0,3.0,SOFT,9.0,True,1,15.0,True,,93.586,False,False,9.4,15.6,60.2,947.2,1.8,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,54.0,3.0,SOFT,10.0,True,1,15.0,True,,92.367,False,False,9.3,15.6,60.1,947.3,1.2,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,55.0,3.0,SOFT,11.0,True,1,15.0,True,,93.773,False,False,9.2,15.6,60.7,947.3,0.7,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,56.0,3.0,SOFT,12.0,True,1,15.0,True,,92.73,False,False,9.3,15.8,61.2,947.3,0.7,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,57.0,3.0,SOFT,13.0,True,1,15.0,True,,94.173,False,False,9.7,17.4,59.8,947.4,1.6,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,58.0,3.0,SOFT,14.0,True,1,15.0,True,,92.574,False,False,9.8,17.5,59.9,947.2,1.4,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,59.0,3.0,SOFT,15.0,True,1,15.0,True,,92.65,False,False,9.8,17.3,58.9,947.3,1.3,False,2020,11,Eifel Grand Prix
+KVY,AlphaTauri,60.0,3.0,SOFT,16.0,True,1,15.0,True,,93.588,False,False,9.8,17.3,58.9,947.3,1.3,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,1.0,1.0,SOFT,1.0,True,,17.0,False,,106.054,False,False,9.0,18.0,59.2,947.4,2.7,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,2.0,1.0,SOFT,2.0,True,1,17.0,True,,97.734,False,False,8.9,18.2,58.9,947.4,2.7,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,3.0,1.0,SOFT,3.0,True,1,17.0,True,,95.456,False,False,9.2,19.1,58.2,947.4,2.5,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,4.0,1.0,SOFT,4.0,True,1,17.0,True,,95.372,False,False,9.4,18.6,58.0,947.4,0.8,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,5.0,1.0,SOFT,5.0,True,1,17.0,True,,94.85,False,False,9.3,17.7,58.4,947.5,2.4,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,6.0,1.0,SOFT,6.0,True,1,17.0,True,,94.436,False,False,9.4,17.6,58.5,947.4,1.3,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,7.0,1.0,SOFT,7.0,True,1,17.0,True,,94.818,False,False,9.3,17.2,58.4,947.4,1.9,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,8.0,1.0,SOFT,8.0,True,1,16.0,True,,94.704,False,False,9.5,17.1,58.7,947.4,1.8,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,9.0,1.0,SOFT,9.0,True,1,16.0,True,,95.305,False,False,9.7,16.8,58.0,947.4,1.7,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,10.0,1.0,SOFT,10.0,True,1,16.0,True,,95.475,False,False,9.9,16.4,57.3,947.4,2.1,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,11.0,1.0,SOFT,11.0,True,1,13.0,True,,95.253,False,False,9.8,16.3,57.8,947.4,1.2,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,12.0,1.0,SOFT,12.0,True,1,13.0,True,,93.662,False,False,9.5,15.9,58.9,947.5,2.2,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,13.0,1.0,SOFT,13.0,True,12,14.0,True,,95.496,False,False,9.5,15.9,59.5,947.3,1.5,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,14.0,1.0,SOFT,14.0,True,1,13.0,True,,94.515,False,False,9.5,15.6,59.7,947.4,1.3,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,15.0,1.0,SOFT,15.0,True,1,12.0,True,,93.939,False,False,9.6,15.6,59.9,947.4,1.4,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,16.0,1.0,SOFT,16.0,True,167,11.0,False,,111.978,False,False,9.6,15.6,59.1,947.4,1.6,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,17.0,1.0,SOFT,17.0,True,12,11.0,True,,94.053,False,False,9.1,15.2,60.9,947.3,1.6,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,18.0,1.0,SOFT,18.0,True,2,10.0,True,,94.326,False,False,9.1,15.3,61.5,947.4,1.2,True,2020,11,Eifel Grand Prix
+HUL,Racing Point,19.0,1.0,SOFT,19.0,True,21,10.0,True,,93.788,False,False,9.2,15.1,62.9,947.4,1.9,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,20.0,1.0,SOFT,20.0,True,1,11.0,True,,94.594,False,False,9.3,15.2,62.2,947.4,1.6,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,21.0,1.0,SOFT,21.0,True,1,11.0,True,,93.708,False,False,9.4,15.4,61.7,947.5,1.4,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,22.0,1.0,SOFT,22.0,True,1,11.0,True,,93.853,False,False,9.4,15.6,61.0,947.4,2.3,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,23.0,1.0,SOFT,23.0,True,1,10.0,True,,93.604,False,False,9.5,15.7,60.9,947.4,1.4,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,24.0,1.0,SOFT,24.0,True,1,9.0,True,,93.146,False,False,9.7,16.0,60.5,947.5,1.3,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,25.0,1.0,SOFT,25.0,True,1,9.0,True,,93.523,False,False,9.6,16.0,60.2,947.3,2.4,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,26.0,1.0,SOFT,26.0,True,1,9.0,True,,93.735,False,False,9.6,16.0,60.0,947.4,2.1,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,27.0,1.0,SOFT,27.0,True,1,9.0,True,,93.711,False,False,9.8,16.0,59.3,947.4,2.2,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,28.0,1.0,SOFT,28.0,True,1,9.0,True,,93.618,False,False,9.7,16.1,59.1,947.4,1.1,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,29.0,1.0,SOFT,29.0,True,1,9.0,False,,96.925,True,False,9.6,16.7,58.9,947.3,1.7,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,30.0,2.0,MEDIUM,1.0,True,1,14.0,False,,112.649,False,True,9.7,17.2,59.3,947.3,2.2,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,31.0,2.0,MEDIUM,2.0,True,1,14.0,True,,94.062,False,False,9.5,17.0,59.3,947.3,1.7,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,32.0,2.0,MEDIUM,3.0,True,1,13.0,True,,91.193,False,False,9.4,16.6,59.7,947.4,1.1,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,33.0,2.0,MEDIUM,4.0,True,1,13.0,True,,92.277,False,False,9.6,16.4,59.5,947.3,1.5,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,34.0,2.0,MEDIUM,5.0,True,1,12.0,True,,91.829,False,False,9.6,16.6,58.1,947.4,1.5,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,35.0,2.0,MEDIUM,6.0,True,1,12.0,True,,92.13,False,False,9.7,16.4,57.9,947.3,1.4,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,36.0,2.0,MEDIUM,7.0,True,1,12.0,True,,92.566,False,False,9.5,16.3,57.8,947.3,1.9,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,37.0,2.0,MEDIUM,8.0,True,1,11.0,True,,92.396,False,False,9.5,16.3,57.9,947.5,1.4,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,38.0,2.0,MEDIUM,9.0,True,1,11.0,True,,92.586,False,False,9.4,16.1,58.3,947.4,2.1,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,39.0,2.0,MEDIUM,10.0,True,1,10.0,True,,92.222,False,False,9.6,16.1,58.3,947.5,1.0,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,40.0,2.0,MEDIUM,11.0,True,1,10.0,True,,92.771,False,False,9.5,16.0,58.8,947.3,1.0,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,41.0,2.0,MEDIUM,12.0,True,1,9.0,True,,91.717,False,False,9.5,16.2,59.2,947.4,1.6,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,42.0,2.0,MEDIUM,13.0,True,1,9.0,True,,91.929,False,False,9.4,16.2,59.7,947.4,1.5,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,43.0,2.0,MEDIUM,14.0,True,12,8.0,True,,91.599,False,False,9.6,15.9,59.7,947.5,2.0,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,44.0,2.0,MEDIUM,15.0,True,24,8.0,False,,112.748,True,False,9.7,15.8,59.8,947.3,2.2,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,45.0,3.0,SOFT,1.0,True,4,9.0,False,,134.744,False,True,9.9,15.9,58.5,947.3,1.4,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,46.0,3.0,SOFT,2.0,True,4,9.0,False,,137.412,False,False,9.4,15.3,59.2,947.4,0.3,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,47.0,3.0,SOFT,3.0,True,4,9.0,False,,96.022,False,False,9.5,16.0,59.7,947.3,0.9,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,48.0,3.0,SOFT,4.0,True,4,9.0,False,,93.815,False,False,9.6,16.3,59.2,947.3,1.3,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,49.0,3.0,SOFT,5.0,True,41,9.0,False,,116.933,False,False,9.5,16.5,59.3,947.3,1.3,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,50.0,3.0,SOFT,6.0,True,1,8.0,True,,93.063,False,False,9.6,16.8,58.6,947.3,1.2,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,51.0,3.0,SOFT,7.0,True,1,8.0,True,,92.213,False,False,9.6,16.2,58.7,947.4,1.0,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,52.0,3.0,SOFT,8.0,True,1,8.0,True,,91.229,False,False,9.5,15.6,59.8,947.3,1.0,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,53.0,3.0,SOFT,9.0,True,1,8.0,True,,91.179,False,False,9.4,15.6,60.2,947.2,1.8,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,54.0,3.0,SOFT,10.0,True,1,8.0,True,,91.341,False,False,9.3,15.6,60.1,947.3,1.2,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,55.0,3.0,SOFT,11.0,True,1,8.0,True,,91.427,False,False,9.2,15.6,60.7,947.3,0.7,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,56.0,3.0,SOFT,12.0,True,1,8.0,True,,91.178,False,False,9.3,15.8,61.2,947.3,0.7,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,57.0,3.0,SOFT,13.0,True,1,8.0,True,,91.196,False,False,9.5,16.7,60.8,947.3,1.6,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,58.0,3.0,SOFT,14.0,True,1,8.0,True,,90.733,False,False,9.8,17.5,59.9,947.2,1.4,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,59.0,3.0,SOFT,15.0,True,1,8.0,True,,91.052,False,False,9.9,17.5,59.5,947.2,1.9,False,2020,11,Eifel Grand Prix
+HUL,Racing Point,60.0,3.0,SOFT,16.0,True,1,8.0,True,,92.395,False,False,9.8,17.3,58.9,947.3,1.3,False,2020,11,Eifel Grand Prix
+RIC,Renault,1.0,1.0,SOFT,4.0,False,,5.0,False,,98.224,False,False,9.0,18.0,59.2,947.4,2.7,False,2020,11,Eifel Grand Prix
+RIC,Renault,2.0,1.0,SOFT,5.0,False,1,5.0,True,,94.973,False,False,8.9,18.2,58.9,947.4,2.7,False,2020,11,Eifel Grand Prix
+RIC,Renault,3.0,1.0,SOFT,6.0,False,1,5.0,True,,94.134,False,False,9.2,19.1,58.2,947.4,2.5,False,2020,11,Eifel Grand Prix
+RIC,Renault,4.0,1.0,SOFT,7.0,False,1,5.0,True,,94.123,False,False,9.4,18.6,58.0,947.4,0.8,False,2020,11,Eifel Grand Prix
+RIC,Renault,5.0,1.0,SOFT,8.0,False,1,5.0,True,,93.912,False,False,9.4,18.2,58.0,947.3,2.7,False,2020,11,Eifel Grand Prix
+RIC,Renault,6.0,1.0,SOFT,9.0,False,1,5.0,True,,94.611,False,False,9.4,17.6,58.5,947.4,1.3,False,2020,11,Eifel Grand Prix
+RIC,Renault,7.0,1.0,SOFT,10.0,False,1,5.0,True,,93.956,False,False,9.3,17.2,58.4,947.4,1.9,False,2020,11,Eifel Grand Prix
+RIC,Renault,8.0,1.0,SOFT,11.0,False,1,5.0,True,,94.077,False,False,9.5,17.1,58.7,947.4,1.8,False,2020,11,Eifel Grand Prix
+RIC,Renault,9.0,1.0,SOFT,12.0,False,1,4.0,True,,93.194,False,False,9.7,16.8,58.0,947.4,1.7,False,2020,11,Eifel Grand Prix
+RIC,Renault,10.0,1.0,SOFT,13.0,False,1,4.0,True,,93.206,False,False,9.8,16.6,57.6,947.5,1.6,False,2020,11,Eifel Grand Prix
+RIC,Renault,11.0,1.0,SOFT,14.0,False,1,4.0,True,,93.08,False,False,9.8,16.3,57.8,947.4,1.2,False,2020,11,Eifel Grand Prix
+RIC,Renault,12.0,1.0,SOFT,15.0,False,1,4.0,True,,93.102,False,False,9.6,16.0,58.6,947.4,2.0,False,2020,11,Eifel Grand Prix
+RIC,Renault,13.0,1.0,SOFT,16.0,False,12,4.0,True,,93.023,False,False,9.5,15.9,59.5,947.3,1.5,False,2020,11,Eifel Grand Prix
+RIC,Renault,14.0,1.0,SOFT,17.0,False,1,3.0,True,,93.28,False,False,9.4,15.7,59.5,947.3,2.3,False,2020,11,Eifel Grand Prix
+RIC,Renault,15.0,1.0,SOFT,18.0,False,1,4.0,True,,93.935,False,False,9.6,15.6,59.9,947.4,1.4,False,2020,11,Eifel Grand Prix
+RIC,Renault,16.0,1.0,SOFT,19.0,False,167,4.0,False,,114.702,True,False,9.6,15.6,59.1,947.4,1.6,False,2020,11,Eifel Grand Prix
+RIC,Renault,17.0,2.0,MEDIUM,1.0,True,12,9.0,False,,113.362,False,True,9.4,15.4,60.3,947.4,1.3,False,2020,11,Eifel Grand Prix
+RIC,Renault,18.0,2.0,MEDIUM,2.0,True,2,7.0,True,,92.534,False,False,9.1,15.3,61.5,947.4,1.2,True,2020,11,Eifel Grand Prix
+RIC,Renault,19.0,2.0,MEDIUM,3.0,True,21,7.0,True,,92.255,False,False,9.2,15.1,62.9,947.4,1.9,False,2020,11,Eifel Grand Prix
+RIC,Renault,20.0,2.0,MEDIUM,4.0,True,1,7.0,True,,92.352,False,False,9.2,15.2,62.4,947.4,2.4,False,2020,11,Eifel Grand Prix
+RIC,Renault,21.0,2.0,MEDIUM,5.0,True,1,7.0,True,,92.38,False,False,9.4,15.4,61.7,947.5,1.4,False,2020,11,Eifel Grand Prix
+RIC,Renault,22.0,2.0,MEDIUM,6.0,True,1,6.0,True,,92.69,False,False,9.4,15.6,61.0,947.4,2.3,False,2020,11,Eifel Grand Prix
+RIC,Renault,23.0,2.0,MEDIUM,7.0,True,1,6.0,True,,92.428,False,False,9.5,15.7,60.9,947.4,1.4,False,2020,11,Eifel Grand Prix
+RIC,Renault,24.0,2.0,MEDIUM,8.0,True,1,6.0,True,,92.421,False,False,9.7,16.0,60.5,947.5,1.3,False,2020,11,Eifel Grand Prix
+RIC,Renault,25.0,2.0,MEDIUM,9.0,True,1,6.0,True,,92.486,False,False,9.6,16.0,60.2,947.3,2.4,False,2020,11,Eifel Grand Prix
+RIC,Renault,26.0,2.0,MEDIUM,10.0,True,1,6.0,True,,92.478,False,False,9.6,16.0,60.0,947.4,2.1,False,2020,11,Eifel Grand Prix
+RIC,Renault,27.0,2.0,MEDIUM,11.0,True,1,6.0,True,,92.528,False,False,9.7,16.1,59.8,947.4,1.5,False,2020,11,Eifel Grand Prix
+RIC,Renault,28.0,2.0,MEDIUM,12.0,True,1,5.0,True,,92.906,False,False,9.7,16.1,59.1,947.4,1.1,False,2020,11,Eifel Grand Prix
+RIC,Renault,29.0,2.0,MEDIUM,13.0,True,1,4.0,True,,92.09,False,False,9.7,16.1,58.8,947.3,1.8,False,2020,11,Eifel Grand Prix
+RIC,Renault,30.0,2.0,MEDIUM,14.0,True,1,3.0,True,,92.235,False,False,9.7,17.2,59.3,947.3,2.2,False,2020,11,Eifel Grand Prix
+RIC,Renault,31.0,2.0,MEDIUM,15.0,True,1,3.0,True,,92.116,False,False,9.6,17.1,59.5,947.4,2.2,False,2020,11,Eifel Grand Prix
+RIC,Renault,32.0,2.0,MEDIUM,16.0,True,1,3.0,True,,91.852,False,False,9.4,16.8,59.6,947.3,2.2,False,2020,11,Eifel Grand Prix
+RIC,Renault,33.0,2.0,MEDIUM,17.0,True,1,3.0,True,,91.806,False,False,9.4,16.6,59.7,947.4,1.1,False,2020,11,Eifel Grand Prix
+RIC,Renault,34.0,2.0,MEDIUM,18.0,True,1,3.0,True,,91.972,False,False,9.6,16.4,58.6,947.3,1.6,False,2020,11,Eifel Grand Prix
+RIC,Renault,35.0,2.0,MEDIUM,19.0,True,1,3.0,True,,93.069,False,False,9.7,16.4,57.9,947.3,1.4,False,2020,11,Eifel Grand Prix
+RIC,Renault,36.0,2.0,MEDIUM,20.0,True,1,3.0,True,,91.584,False,False,9.6,16.4,57.7,947.2,3.1,False,2020,11,Eifel Grand Prix
+RIC,Renault,37.0,2.0,MEDIUM,21.0,True,1,3.0,True,,91.478,False,False,9.5,16.3,57.9,947.5,1.4,False,2020,11,Eifel Grand Prix
+RIC,Renault,38.0,2.0,MEDIUM,22.0,True,1,3.0,True,,91.852,False,False,9.5,16.2,58.3,947.4,1.7,False,2020,11,Eifel Grand Prix
+RIC,Renault,39.0,2.0,MEDIUM,23.0,True,1,3.0,True,,91.494,False,False,9.6,16.1,58.3,947.5,1.0,False,2020,11,Eifel Grand Prix
+RIC,Renault,40.0,2.0,MEDIUM,24.0,True,1,3.0,True,,91.605,False,False,9.6,16.0,58.1,947.4,1.6,False,2020,11,Eifel Grand Prix
+RIC,Renault,41.0,2.0,MEDIUM,25.0,True,1,3.0,True,,91.388,False,False,9.4,16.0,59.2,947.4,1.4,False,2020,11,Eifel Grand Prix
+RIC,Renault,42.0,2.0,MEDIUM,26.0,True,1,3.0,True,,91.096,False,False,9.5,16.2,59.2,947.4,1.6,False,2020,11,Eifel Grand Prix
+RIC,Renault,43.0,2.0,MEDIUM,27.0,True,1,3.0,True,,91.447,False,False,9.5,16.0,59.9,947.4,1.3,False,2020,11,Eifel Grand Prix
+RIC,Renault,44.0,2.0,MEDIUM,28.0,True,124,3.0,False,,97.214,True,False,9.6,15.9,59.7,947.5,2.0,False,2020,11,Eifel Grand Prix
+RIC,Renault,45.0,3.0,SOFT,4.0,False,4,4.0,False,,136.01,False,True,9.8,15.9,59.5,947.4,1.1,False,2020,11,Eifel Grand Prix
+RIC,Renault,46.0,3.0,SOFT,5.0,False,4,3.0,False,,111.967,False,False,9.7,15.6,58.5,947.3,1.9,False,2020,11,Eifel Grand Prix
+RIC,Renault,47.0,3.0,SOFT,6.0,False,4,3.0,False,,106.951,False,False,9.3,15.1,60.0,947.4,0.5,False,2020,11,Eifel Grand Prix
+RIC,Renault,48.0,3.0,SOFT,7.0,False,4,3.0,False,,137.477,False,False,9.5,16.0,59.7,947.3,0.9,False,2020,11,Eifel Grand Prix
+RIC,Renault,49.0,3.0,SOFT,8.0,False,41,3.0,False,,149.35,False,False,9.5,16.5,59.4,947.2,1.4,False,2020,11,Eifel Grand Prix
+RIC,Renault,50.0,3.0,SOFT,9.0,False,1,3.0,True,,91.905,False,False,9.6,16.8,58.6,947.3,1.2,False,2020,11,Eifel Grand Prix
+RIC,Renault,51.0,3.0,SOFT,10.0,False,1,3.0,True,,90.286,False,False,9.6,16.2,58.7,947.4,1.0,False,2020,11,Eifel Grand Prix
+RIC,Renault,52.0,3.0,SOFT,11.0,False,1,3.0,True,,89.874,False,False,9.5,15.6,59.8,947.3,1.0,False,2020,11,Eifel Grand Prix
+RIC,Renault,53.0,3.0,SOFT,12.0,False,1,3.0,True,,89.584,False,False,9.4,15.6,60.2,947.2,1.8,False,2020,11,Eifel Grand Prix
+RIC,Renault,54.0,3.0,SOFT,13.0,False,1,3.0,True,,89.969,False,False,9.3,15.6,60.1,947.3,1.2,False,2020,11,Eifel Grand Prix
+RIC,Renault,55.0,3.0,SOFT,14.0,False,1,3.0,True,,90.251,False,False,9.2,15.6,60.7,947.3,0.7,False,2020,11,Eifel Grand Prix
+RIC,Renault,56.0,3.0,SOFT,15.0,False,1,3.0,True,,90.159,False,False,9.3,15.8,61.2,947.3,0.7,False,2020,11,Eifel Grand Prix
+RIC,Renault,57.0,3.0,SOFT,16.0,False,1,3.0,True,,90.009,False,False,9.5,16.7,60.8,947.3,1.6,False,2020,11,Eifel Grand Prix
+RIC,Renault,58.0,3.0,SOFT,17.0,False,1,3.0,True,,89.789,False,False,9.8,17.5,59.9,947.2,1.4,False,2020,11,Eifel Grand Prix
+RIC,Renault,59.0,3.0,SOFT,18.0,False,1,3.0,True,,89.701,False,False,9.9,17.5,59.5,947.2,1.9,False,2020,11,Eifel Grand Prix
+RIC,Renault,60.0,3.0,SOFT,19.0,False,1,3.0,True,,90.322,False,False,9.8,17.3,58.9,947.3,1.3,False,2020,11,Eifel Grand Prix
+OCO,Renault,1.0,1.0,SOFT,4.0,False,,9.0,False,,101.472,False,False,9.0,18.0,59.2,947.4,2.7,False,2020,11,Eifel Grand Prix
+OCO,Renault,2.0,1.0,SOFT,5.0,False,1,9.0,True,,95.44,False,False,8.9,18.2,58.9,947.4,2.7,False,2020,11,Eifel Grand Prix
+OCO,Renault,3.0,1.0,SOFT,6.0,False,1,9.0,True,,94.611,False,False,9.2,19.1,58.2,947.4,2.5,False,2020,11,Eifel Grand Prix
+OCO,Renault,4.0,1.0,SOFT,7.0,False,1,9.0,True,,94.531,False,False,9.4,18.6,58.0,947.4,0.8,False,2020,11,Eifel Grand Prix
+OCO,Renault,5.0,1.0,SOFT,8.0,False,1,9.0,True,,94.339,False,False,9.4,18.2,58.0,947.3,2.7,False,2020,11,Eifel Grand Prix
+OCO,Renault,6.0,1.0,SOFT,9.0,False,1,9.0,True,,94.363,False,False,9.4,17.6,58.5,947.4,1.3,False,2020,11,Eifel Grand Prix
+OCO,Renault,7.0,1.0,SOFT,10.0,False,1,9.0,True,,94.191,False,False,9.3,17.2,58.4,947.4,1.9,False,2020,11,Eifel Grand Prix
+OCO,Renault,8.0,1.0,SOFT,11.0,False,1,8.0,True,,93.668,False,False,9.5,17.1,58.7,947.4,1.8,False,2020,11,Eifel Grand Prix
+OCO,Renault,9.0,1.0,SOFT,12.0,False,1,8.0,True,,93.777,False,False,9.7,16.8,58.0,947.4,1.7,False,2020,11,Eifel Grand Prix
+OCO,Renault,10.0,1.0,SOFT,13.0,False,1,7.0,True,,94.029,False,False,9.8,16.6,57.6,947.5,1.6,False,2020,11,Eifel Grand Prix
+OCO,Renault,11.0,1.0,SOFT,14.0,False,1,7.0,True,,94.006,False,False,9.8,16.3,57.8,947.4,1.2,False,2020,11,Eifel Grand Prix
+OCO,Renault,12.0,1.0,SOFT,15.0,False,1,7.0,True,,93.745,False,False,9.6,16.0,58.6,947.4,2.0,False,2020,11,Eifel Grand Prix
+OCO,Renault,13.0,1.0,SOFT,16.0,False,12,7.0,True,,93.556,False,False,9.5,15.9,59.5,947.3,1.5,False,2020,11,Eifel Grand Prix
+OCO,Renault,14.0,1.0,SOFT,17.0,False,1,7.0,True,,93.903,False,False,9.5,15.6,59.7,947.4,1.3,False,2020,11,Eifel Grand Prix
+OCO,Renault,15.0,1.0,SOFT,18.0,False,1,7.0,True,,93.716,False,False,9.6,15.6,59.9,947.4,1.4,False,2020,11,Eifel Grand Prix
+OCO,Renault,16.0,1.0,SOFT,19.0,False,167,7.0,False,,113.347,False,False,9.6,15.6,59.1,947.4,1.6,False,2020,11,Eifel Grand Prix
+OCO,Renault,17.0,1.0,SOFT,20.0,False,12,6.0,True,,94.557,False,False,9.1,15.2,60.9,947.3,1.6,False,2020,11,Eifel Grand Prix
+OCO,Renault,18.0,1.0,SOFT,21.0,False,2,5.0,True,,93.735,False,False,9.1,15.3,61.5,947.4,1.2,True,2020,11,Eifel Grand Prix
+OCO,Renault,19.0,1.0,SOFT,22.0,False,21,5.0,True,,93.819,False,False,9.2,15.1,62.9,947.4,1.9,False,2020,11,Eifel Grand Prix
+OCO,Renault,20.0,1.0,SOFT,23.0,False,1,5.0,True,,93.252,False,False,9.2,15.2,62.4,947.4,2.4,False,2020,11,Eifel Grand Prix
+OCO,Renault,21.0,1.0,SOFT,24.0,False,1,5.0,True,,93.189,False,False,9.4,15.4,61.7,947.5,1.4,False,2020,11,Eifel Grand Prix
+OCO,Renault,22.0,1.0,SOFT,25.0,False,1,10.0,False,,109.095,True,False,9.4,15.5,61.3,947.5,0.9,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,1.0,1.0,SOFT,4.0,False,,3.0,False,,95.799,False,False,9.0,18.0,59.2,947.4,2.7,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,2.0,1.0,SOFT,5.0,False,,3.0,False,,92.647,False,False,8.9,18.2,58.9,947.4,2.7,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,3.0,1.0,SOFT,6.0,False,1,3.0,True,,92.588,False,False,9.2,19.1,58.2,947.4,2.5,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,4.0,1.0,SOFT,7.0,False,1,3.0,True,,92.525,False,False,9.4,18.6,58.0,947.4,0.8,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,5.0,1.0,SOFT,8.0,False,1,3.0,True,,92.335,False,False,9.4,18.2,58.0,947.3,2.7,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,6.0,1.0,SOFT,9.0,False,1,3.0,True,,92.108,False,False,9.4,17.6,58.5,947.4,1.3,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,7.0,1.0,SOFT,10.0,False,1,3.0,True,,91.938,False,False,9.3,17.4,58.9,947.4,1.9,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,8.0,1.0,SOFT,11.0,False,1,3.0,True,,91.933,False,False,9.5,17.1,58.7,947.4,1.8,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,9.0,1.0,SOFT,12.0,False,1,3.0,True,,92.009,False,False,9.6,17.0,58.3,947.4,1.7,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,10.0,1.0,SOFT,13.0,False,1,3.0,True,,92.264,False,False,9.8,16.6,57.6,947.5,1.6,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,11.0,1.0,SOFT,14.0,False,1,3.0,True,,91.927,False,False,9.9,16.4,57.3,947.4,2.1,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,12.0,1.0,SOFT,15.0,False,1,3.0,True,,91.822,False,False,9.6,16.0,58.6,947.4,2.0,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,13.0,1.0,SOFT,16.0,False,12,2.0,True,,93.148,False,False,9.5,15.9,59.5,947.3,1.5,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,14.0,1.0,SOFT,17.0,False,12,2.0,True,,92.446,False,False,9.4,15.7,59.5,947.3,2.3,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,15.0,1.0,SOFT,18.0,False,1,2.0,True,,91.817,False,False,9.6,15.6,59.9,947.4,1.4,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,16.0,1.0,SOFT,19.0,False,16,2.0,False,,104.836,True,False,9.7,15.7,59.6,947.4,1.1,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,17.0,2.0,MEDIUM,1.0,True,6712,2.0,False,,112.775,False,True,9.4,15.4,60.3,947.4,1.3,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,18.0,2.0,MEDIUM,2.0,True,2,2.0,True,,91.051,False,False,9.1,15.3,61.5,947.4,1.2,True,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,19.0,2.0,MEDIUM,3.0,True,21,2.0,True,,91.15,False,False,9.1,15.2,61.9,947.4,1.4,True,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,20.0,2.0,MEDIUM,4.0,True,1,2.0,True,,90.439,False,False,9.2,15.2,62.4,947.4,2.4,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,21.0,2.0,MEDIUM,5.0,True,1,2.0,True,,90.516,False,False,9.3,15.2,62.2,947.4,1.6,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,22.0,2.0,MEDIUM,6.0,True,1,2.0,True,,90.777,False,False,9.4,15.5,61.3,947.5,0.9,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,23.0,2.0,MEDIUM,7.0,True,1,2.0,True,,90.627,False,False,9.4,15.6,61.0,947.4,2.3,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,24.0,2.0,MEDIUM,8.0,True,1,2.0,True,,90.746,False,False,9.6,15.9,60.8,947.4,2.3,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,25.0,2.0,MEDIUM,9.0,True,1,2.0,True,,90.939,False,False,9.7,16.0,60.5,947.5,1.3,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,26.0,2.0,MEDIUM,10.0,True,1,2.0,True,,90.817,False,False,9.5,16.0,60.4,947.4,1.3,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,27.0,2.0,MEDIUM,11.0,True,1,2.0,True,,90.836,False,False,9.6,16.0,60.0,947.4,2.1,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,28.0,2.0,MEDIUM,12.0,True,1,2.0,True,,91.086,False,False,9.8,16.0,59.3,947.4,2.2,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,29.0,2.0,MEDIUM,13.0,True,1,2.0,True,,91.324,False,False,9.7,16.1,59.1,947.4,1.1,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,30.0,2.0,MEDIUM,14.0,True,1,2.0,True,,91.569,False,False,9.6,16.7,58.9,947.3,1.7,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,31.0,2.0,MEDIUM,15.0,True,1,2.0,True,,91.565,False,False,9.7,17.2,59.3,947.3,2.2,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,32.0,2.0,MEDIUM,16.0,True,1,2.0,True,,90.923,False,False,9.5,17.0,59.3,947.3,1.7,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,33.0,2.0,MEDIUM,17.0,True,1,2.0,True,,91.096,False,False,9.4,16.6,59.7,947.4,1.1,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,34.0,2.0,MEDIUM,18.0,True,1,2.0,True,,91.836,False,False,9.6,16.4,59.5,947.3,1.5,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,35.0,2.0,MEDIUM,19.0,True,1,2.0,True,,92.035,False,False,9.6,16.6,58.1,947.4,1.5,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,36.0,2.0,MEDIUM,20.0,True,1,2.0,True,,91.172,False,False,9.7,16.4,57.9,947.3,1.4,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,37.0,2.0,MEDIUM,21.0,True,1,2.0,True,,90.919,False,False,9.5,16.3,57.8,947.3,1.9,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,38.0,2.0,MEDIUM,22.0,True,1,2.0,True,,91.267,False,False,9.5,16.3,57.9,947.5,1.4,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,39.0,2.0,MEDIUM,23.0,True,1,2.0,True,,91.1,False,False,9.4,16.1,58.3,947.4,2.1,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,40.0,2.0,MEDIUM,24.0,True,1,2.0,True,,91.006,False,False,9.6,16.1,58.3,947.5,1.0,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,41.0,2.0,MEDIUM,25.0,True,1,2.0,True,,91.107,False,False,9.5,16.0,58.8,947.3,1.0,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,42.0,2.0,MEDIUM,26.0,True,1,2.0,True,,91.11,False,False,9.4,16.0,59.2,947.4,1.4,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,43.0,2.0,MEDIUM,27.0,True,1,2.0,True,,90.825,False,False,9.4,16.2,59.7,947.4,1.5,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,44.0,2.0,MEDIUM,28.0,True,12,2.0,True,,90.988,False,False,9.5,16.0,59.9,947.4,1.3,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,45.0,2.0,MEDIUM,29.0,True,24,2.0,False,,107.798,True,False,9.7,15.8,59.8,947.3,2.2,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,46.0,3.0,SOFT,4.0,False,4,2.0,False,,151.729,False,True,9.9,15.9,58.5,947.3,1.4,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,47.0,3.0,SOFT,5.0,False,4,2.0,False,,159.467,False,False,9.4,15.3,59.2,947.4,0.3,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,48.0,3.0,SOFT,6.0,False,4,2.0,False,,139.129,False,False,9.5,16.0,59.7,947.3,0.9,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,49.0,3.0,SOFT,7.0,False,41,2.0,False,,150.327,False,False,9.5,16.5,59.4,947.2,1.4,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,50.0,3.0,SOFT,8.0,False,1,2.0,True,,91.024,False,False,9.6,16.8,58.6,947.3,1.2,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,51.0,3.0,SOFT,9.0,False,1,2.0,True,,88.744,False,False,9.6,16.2,58.7,947.4,1.0,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,52.0,3.0,SOFT,10.0,False,1,2.0,True,,89.058,False,False,9.5,15.6,59.8,947.3,1.0,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,53.0,3.0,SOFT,11.0,False,1,2.0,True,,88.854,False,False,9.4,15.6,60.2,947.2,1.8,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,54.0,3.0,SOFT,12.0,False,1,2.0,True,,89.235,False,False,9.3,15.6,60.1,947.3,1.2,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,55.0,3.0,SOFT,13.0,False,1,2.0,True,,88.709,False,False,9.2,15.6,60.7,947.3,0.7,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,56.0,3.0,SOFT,14.0,False,1,2.0,True,,89.118,False,False,9.3,15.8,61.2,947.3,0.7,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,57.0,3.0,SOFT,15.0,False,1,2.0,True,,89.46,False,False,9.5,16.7,60.8,947.3,1.6,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,58.0,3.0,SOFT,16.0,False,1,2.0,True,,88.994,False,False,9.7,17.4,59.8,947.4,1.6,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,59.0,3.0,SOFT,17.0,False,1,2.0,True,,90.583,False,False,9.9,17.5,59.5,947.2,1.9,False,2020,11,Eifel Grand Prix
+VER,Red Bull Racing,60.0,3.0,SOFT,18.0,False,1,2.0,True,,88.139,False,False,9.8,17.3,58.9,947.3,1.3,False,2020,11,Eifel Grand Prix
+NOR,McLaren,1.0,1.0,SOFT,4.0,False,,7.0,False,,100.311,False,False,9.0,18.0,59.2,947.4,2.7,False,2020,11,Eifel Grand Prix
+NOR,McLaren,2.0,1.0,SOFT,5.0,False,1,7.0,True,,94.983,False,False,8.9,18.2,58.9,947.4,2.7,False,2020,11,Eifel Grand Prix
+NOR,McLaren,3.0,1.0,SOFT,6.0,False,1,7.0,True,,94.416,False,False,9.2,19.1,58.2,947.4,2.5,False,2020,11,Eifel Grand Prix
+NOR,McLaren,4.0,1.0,SOFT,7.0,False,1,7.0,True,,94.419,False,False,9.4,18.6,58.0,947.4,0.8,False,2020,11,Eifel Grand Prix
+NOR,McLaren,5.0,1.0,SOFT,8.0,False,1,7.0,True,,93.941,False,False,9.4,18.2,58.0,947.3,2.7,False,2020,11,Eifel Grand Prix
+NOR,McLaren,6.0,1.0,SOFT,9.0,False,1,7.0,True,,94.028,False,False,9.4,17.6,58.5,947.4,1.3,False,2020,11,Eifel Grand Prix
+NOR,McLaren,7.0,1.0,SOFT,10.0,False,1,6.0,True,,94.072,False,False,9.3,17.2,58.4,947.4,1.9,False,2020,11,Eifel Grand Prix
+NOR,McLaren,8.0,1.0,SOFT,11.0,False,1,6.0,True,,93.378,False,False,9.5,17.1,58.7,947.4,1.8,False,2020,11,Eifel Grand Prix
+NOR,McLaren,9.0,1.0,SOFT,12.0,False,1,6.0,True,,94.349,False,False,9.7,16.8,58.0,947.4,1.7,False,2020,11,Eifel Grand Prix
+NOR,McLaren,10.0,1.0,SOFT,13.0,False,1,5.0,True,,94.599,False,False,9.8,16.6,57.6,947.5,1.6,False,2020,11,Eifel Grand Prix
+NOR,McLaren,11.0,1.0,SOFT,14.0,False,1,5.0,True,,92.959,False,False,9.8,16.3,57.8,947.4,1.2,False,2020,11,Eifel Grand Prix
+NOR,McLaren,12.0,1.0,SOFT,15.0,False,1,5.0,True,,92.965,False,False,9.6,16.0,58.6,947.4,2.0,False,2020,11,Eifel Grand Prix
+NOR,McLaren,13.0,1.0,SOFT,16.0,False,12,5.0,True,,92.77,False,False,9.5,15.9,59.5,947.3,1.5,False,2020,11,Eifel Grand Prix
+NOR,McLaren,14.0,1.0,SOFT,17.0,False,1,5.0,True,,93.481,False,False,9.4,15.7,59.5,947.3,2.3,False,2020,11,Eifel Grand Prix
+NOR,McLaren,15.0,1.0,SOFT,18.0,False,1,5.0,True,,93.171,False,False,9.6,15.6,59.9,947.4,1.4,False,2020,11,Eifel Grand Prix
+NOR,McLaren,16.0,1.0,SOFT,19.0,False,167,5.0,False,,111.919,False,False,9.6,15.6,59.1,947.4,1.6,False,2020,11,Eifel Grand Prix
+NOR,McLaren,17.0,1.0,SOFT,20.0,False,12,3.0,True,,95.193,False,False,9.4,15.4,60.3,947.4,1.3,False,2020,11,Eifel Grand Prix
+NOR,McLaren,18.0,1.0,SOFT,21.0,False,2,3.0,True,,93.452,False,False,9.1,15.3,61.5,947.4,1.2,True,2020,11,Eifel Grand Prix
+NOR,McLaren,19.0,1.0,SOFT,22.0,False,21,3.0,True,,93.264,False,False,9.2,15.1,62.9,947.4,1.9,False,2020,11,Eifel Grand Prix
+NOR,McLaren,20.0,1.0,SOFT,23.0,False,1,3.0,True,,92.688,False,False,9.2,15.2,62.4,947.4,2.4,False,2020,11,Eifel Grand Prix
+NOR,McLaren,21.0,1.0,SOFT,24.0,False,1,3.0,True,,92.683,False,False,9.4,15.4,61.7,947.5,1.4,False,2020,11,Eifel Grand Prix
+NOR,McLaren,22.0,1.0,SOFT,25.0,False,1,3.0,True,,92.864,False,False,9.4,15.5,61.3,947.5,0.9,False,2020,11,Eifel Grand Prix
+NOR,McLaren,23.0,1.0,SOFT,26.0,False,1,3.0,True,,92.785,False,False,9.5,15.7,60.9,947.4,1.4,False,2020,11,Eifel Grand Prix
+NOR,McLaren,24.0,1.0,SOFT,27.0,False,1,3.0,True,,92.834,False,False,9.6,15.9,60.8,947.4,2.3,False,2020,11,Eifel Grand Prix
+NOR,McLaren,25.0,1.0,SOFT,28.0,False,1,3.0,True,,93.848,False,False,9.6,16.0,60.2,947.3,2.4,False,2020,11,Eifel Grand Prix
+NOR,McLaren,26.0,1.0,SOFT,29.0,False,1,3.0,True,,93.974,False,False,9.5,16.0,60.4,947.4,1.3,False,2020,11,Eifel Grand Prix
+NOR,McLaren,27.0,1.0,SOFT,30.0,False,1,3.0,True,,93.757,False,False,9.7,16.1,59.8,947.4,1.5,False,2020,11,Eifel Grand Prix
+NOR,McLaren,28.0,1.0,SOFT,31.0,False,1,3.0,True,,93.879,False,False,9.7,16.1,59.1,947.4,1.1,False,2020,11,Eifel Grand Prix
+NOR,McLaren,29.0,1.0,SOFT,32.0,False,1,3.0,False,,97.365,True,False,9.7,16.1,58.8,947.3,1.8,False,2020,11,Eifel Grand Prix
+NOR,McLaren,30.0,2.0,MEDIUM,1.0,True,1,6.0,False,,112.826,False,True,9.7,17.2,59.3,947.3,2.2,False,2020,11,Eifel Grand Prix
+NOR,McLaren,31.0,2.0,MEDIUM,2.0,True,1,6.0,True,,93.189,False,False,9.5,17.0,59.3,947.3,1.7,False,2020,11,Eifel Grand Prix
+NOR,McLaren,32.0,2.0,MEDIUM,3.0,True,1,6.0,True,,92.787,False,False,9.4,16.8,59.6,947.3,2.2,False,2020,11,Eifel Grand Prix
+NOR,McLaren,33.0,2.0,MEDIUM,4.0,True,1,7.0,True,,94.324,False,False,9.6,16.4,59.5,947.3,1.5,False,2020,11,Eifel Grand Prix
+NOR,McLaren,34.0,2.0,MEDIUM,5.0,True,1,7.0,True,,92.877,False,False,9.6,16.4,58.6,947.3,1.6,False,2020,11,Eifel Grand Prix
+NOR,McLaren,35.0,2.0,MEDIUM,6.0,True,1,7.0,True,,92.556,False,False,9.7,16.4,57.9,947.3,1.4,False,2020,11,Eifel Grand Prix
+NOR,McLaren,36.0,2.0,MEDIUM,7.0,True,1,6.0,True,,92.577,False,False,9.6,16.4,57.7,947.2,3.1,False,2020,11,Eifel Grand Prix
+NOR,McLaren,37.0,2.0,MEDIUM,8.0,True,1,6.0,True,,92.521,False,False,9.5,16.3,57.9,947.5,1.4,False,2020,11,Eifel Grand Prix
+NOR,McLaren,38.0,2.0,MEDIUM,9.0,True,1,6.0,True,,95.205,False,False,9.4,16.1,58.3,947.4,2.1,False,2020,11,Eifel Grand Prix
+NOR,McLaren,39.0,2.0,MEDIUM,10.0,True,1,6.0,True,,92.898,False,False,9.6,16.1,58.3,947.5,1.0,False,2020,11,Eifel Grand Prix
+NOR,McLaren,40.0,2.0,MEDIUM,11.0,True,1,6.0,True,,92.328,False,False,9.5,16.0,58.8,947.3,1.0,False,2020,11,Eifel Grand Prix
+NOR,McLaren,41.0,2.0,MEDIUM,12.0,True,1,6.0,True,,94.616,False,False,9.4,16.0,59.2,947.4,1.4,False,2020,11,Eifel Grand Prix
+NOR,McLaren,42.0,2.0,MEDIUM,13.0,True,1,6.0,True,,92.5,False,False,9.4,16.2,59.7,947.4,1.5,False,2020,11,Eifel Grand Prix
+NOR,McLaren,43.0,2.0,MEDIUM,14.0,True,124,,False,,,False,False,9.5,16.0,59.9,947.4,1.3,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,1.0,1.0,SOFT,4.0,False,,2.0,False,,95.032,False,False,9.0,18.0,59.2,947.4,2.7,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,2.0,1.0,SOFT,5.0,False,,2.0,False,,92.41,False,False,8.9,18.2,58.9,947.4,2.7,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,3.0,1.0,SOFT,6.0,False,1,2.0,True,,92.165,False,False,9.2,19.1,58.2,947.4,2.5,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,4.0,1.0,SOFT,7.0,False,1,2.0,True,,92.543,False,False,9.4,18.6,58.0,947.4,0.8,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,5.0,1.0,SOFT,8.0,False,1,2.0,True,,92.153,False,False,9.4,18.2,58.0,947.3,2.7,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,6.0,1.0,SOFT,9.0,False,1,2.0,True,,91.951,False,False,9.4,17.6,58.5,947.4,1.3,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,7.0,1.0,SOFT,10.0,False,1,2.0,True,,92.101,False,False,9.3,17.4,58.9,947.4,1.9,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,8.0,1.0,SOFT,11.0,False,1,2.0,True,,91.622,False,False,9.5,17.1,58.7,947.4,1.8,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,9.0,1.0,SOFT,12.0,False,1,2.0,True,,91.835,False,False,9.6,17.0,58.3,947.4,1.7,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,10.0,1.0,SOFT,13.0,False,1,2.0,True,,91.996,False,False,9.8,16.6,57.6,947.5,1.6,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,11.0,1.0,SOFT,14.0,False,1,2.0,True,,91.853,False,False,9.9,16.4,57.3,947.4,2.1,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,12.0,1.0,SOFT,15.0,False,1,2.0,True,,92.072,False,False,9.6,16.0,58.6,947.4,2.0,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,13.0,1.0,SOFT,16.0,False,12,1.0,True,,91.704,False,False,9.5,15.9,59.5,947.3,1.5,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,14.0,1.0,SOFT,17.0,False,12,1.0,True,,91.781,False,False,9.4,15.7,59.5,947.3,2.3,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,15.0,1.0,SOFT,18.0,False,1,1.0,True,,91.74,False,False,9.6,15.6,59.9,947.4,1.4,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,16.0,1.0,SOFT,19.0,False,16,1.0,False,,103.842,True,False,9.7,15.7,59.6,947.4,1.1,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,17.0,2.0,MEDIUM,1.0,True,6712,1.0,False,,116.488,False,True,9.4,15.4,60.3,947.4,1.3,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,18.0,2.0,MEDIUM,2.0,True,2,1.0,True,,90.795,False,False,9.1,15.3,61.5,947.4,1.2,True,2020,11,Eifel Grand Prix
+HAM,Mercedes,19.0,2.0,MEDIUM,3.0,True,2,1.0,True,,90.454,False,False,9.1,15.2,61.9,947.4,1.4,True,2020,11,Eifel Grand Prix
+HAM,Mercedes,20.0,2.0,MEDIUM,4.0,True,21,1.0,True,,90.566,False,False,9.2,15.2,62.4,947.4,2.4,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,21.0,2.0,MEDIUM,5.0,True,1,1.0,True,,90.109,False,False,9.3,15.2,62.2,947.4,1.6,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,22.0,2.0,MEDIUM,6.0,True,1,1.0,True,,90.424,False,False,9.4,15.5,61.3,947.5,0.9,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,23.0,2.0,MEDIUM,7.0,True,1,1.0,True,,90.358,False,False,9.4,15.6,61.0,947.4,2.3,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,24.0,2.0,MEDIUM,8.0,True,1,1.0,True,,90.522,False,False,9.6,15.9,60.8,947.4,2.3,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,25.0,2.0,MEDIUM,9.0,True,1,1.0,True,,90.574,False,False,9.7,16.0,60.5,947.5,1.3,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,26.0,2.0,MEDIUM,10.0,True,1,1.0,True,,90.51,False,False,9.5,16.0,60.4,947.4,1.3,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,27.0,2.0,MEDIUM,11.0,True,1,1.0,True,,90.753,False,False,9.6,16.0,60.0,947.4,2.1,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,28.0,2.0,MEDIUM,12.0,True,1,1.0,True,,91.157,False,False,9.8,16.0,59.3,947.4,2.2,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,29.0,2.0,MEDIUM,13.0,True,1,1.0,True,,90.98,False,False,9.7,16.1,59.1,947.4,1.1,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,30.0,2.0,MEDIUM,14.0,True,1,1.0,True,,90.701,False,False,9.6,16.7,58.9,947.3,1.7,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,31.0,2.0,MEDIUM,15.0,True,1,1.0,True,,91.095,False,False,9.7,17.2,59.3,947.3,2.2,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,32.0,2.0,MEDIUM,16.0,True,1,1.0,True,,91.55,False,False,9.5,17.0,59.3,947.3,1.7,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,33.0,2.0,MEDIUM,17.0,True,1,1.0,True,,91.108,False,False,9.4,16.8,59.6,947.3,2.2,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,34.0,2.0,MEDIUM,18.0,True,1,1.0,True,,90.704,False,False,9.6,16.4,59.5,947.3,1.5,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,35.0,2.0,MEDIUM,19.0,True,1,1.0,True,,90.701,False,False,9.6,16.4,58.6,947.3,1.6,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,36.0,2.0,MEDIUM,20.0,True,1,1.0,True,,90.841,False,False,9.7,16.4,57.9,947.3,1.4,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,37.0,2.0,MEDIUM,21.0,True,1,1.0,True,,91.027,False,False,9.6,16.4,57.7,947.2,3.1,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,38.0,2.0,MEDIUM,22.0,True,1,1.0,True,,91.023,False,False,9.5,16.3,57.9,947.5,1.4,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,39.0,2.0,MEDIUM,23.0,True,1,1.0,True,,90.651,False,False,9.4,16.1,58.3,947.4,2.1,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,40.0,2.0,MEDIUM,24.0,True,1,1.0,True,,90.461,False,False,9.6,16.1,58.3,947.5,1.0,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,41.0,2.0,MEDIUM,25.0,True,1,1.0,True,,90.704,False,False,9.5,16.0,58.8,947.3,1.0,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,42.0,2.0,MEDIUM,26.0,True,1,1.0,True,,90.667,False,False,9.4,16.0,59.2,947.4,1.4,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,43.0,2.0,MEDIUM,27.0,True,1,1.0,True,,90.463,False,False,9.4,16.2,59.7,947.4,1.5,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,44.0,2.0,MEDIUM,28.0,True,1,1.0,True,,90.448,False,False,9.5,16.0,59.9,947.4,1.3,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,45.0,2.0,MEDIUM,29.0,True,124,1.0,False,,106.683,True,False,9.7,15.8,59.8,947.3,2.2,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,46.0,3.0,SOFT,4.0,False,4,1.0,False,,160.745,False,True,9.8,15.9,59.5,947.4,1.1,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,47.0,3.0,SOFT,5.0,False,4,1.0,False,,161.592,False,False,9.4,15.3,59.2,947.4,0.3,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,48.0,3.0,SOFT,6.0,False,4,1.0,False,,139.14,False,False,9.5,16.0,59.7,947.3,0.9,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,49.0,3.0,SOFT,7.0,False,41,1.0,False,,150.336,False,False,9.5,16.5,59.4,947.2,1.4,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,50.0,3.0,SOFT,8.0,False,1,1.0,True,,90.442,False,False,9.6,16.8,58.6,947.3,1.2,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,51.0,3.0,SOFT,9.0,False,1,1.0,True,,88.487,False,False,9.6,16.2,58.7,947.4,1.0,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,52.0,3.0,SOFT,10.0,False,1,1.0,True,,88.335,False,False,9.5,15.6,59.8,947.3,1.0,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,53.0,3.0,SOFT,11.0,False,1,1.0,True,,88.257,False,False,9.4,15.6,60.2,947.2,1.8,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,54.0,3.0,SOFT,12.0,False,1,1.0,True,,89.293,False,False,9.4,15.6,60.4,947.2,1.7,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,55.0,3.0,SOFT,13.0,False,1,1.0,True,,89.047,False,False,9.2,15.6,60.7,947.3,0.7,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,56.0,3.0,SOFT,14.0,False,1,1.0,True,,89.226,False,False,9.1,15.6,60.7,947.3,2.1,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,57.0,3.0,SOFT,15.0,False,1,1.0,True,,89.241,False,False,9.5,16.7,60.8,947.3,1.6,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,58.0,3.0,SOFT,16.0,False,1,1.0,True,,88.145,False,False,9.7,17.4,59.8,947.4,1.6,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,59.0,3.0,SOFT,17.0,False,1,1.0,True,,89.067,False,False,9.9,17.5,59.5,947.2,1.9,False,2020,11,Eifel Grand Prix
+HAM,Mercedes,60.0,3.0,SOFT,18.0,False,1,1.0,True,,88.971,False,False,9.8,17.3,58.9,947.3,1.3,False,2020,11,Eifel Grand Prix
+VET,Ferrari,1.0,1.0,MEDIUM,1.0,True,,12.0,False,,103.478,False,False,9.0,18.0,59.2,947.4,2.7,False,2020,11,Eifel Grand Prix
+VET,Ferrari,2.0,1.0,MEDIUM,2.0,True,1,12.0,True,,96.519,False,False,8.9,18.2,58.9,947.4,2.7,False,2020,11,Eifel Grand Prix
+VET,Ferrari,3.0,1.0,MEDIUM,3.0,True,1,12.0,True,,95.15,False,False,9.2,19.1,58.2,947.4,2.5,False,2020,11,Eifel Grand Prix
+VET,Ferrari,4.0,1.0,MEDIUM,4.0,True,1,12.0,True,,94.475,False,False,9.4,18.6,58.0,947.4,0.8,False,2020,11,Eifel Grand Prix
+VET,Ferrari,5.0,1.0,MEDIUM,5.0,True,1,12.0,True,,94.13,False,False,9.3,17.7,58.4,947.5,2.4,False,2020,11,Eifel Grand Prix
+VET,Ferrari,6.0,1.0,MEDIUM,6.0,True,1,12.0,True,,94.674,False,False,9.4,17.6,58.5,947.4,1.3,False,2020,11,Eifel Grand Prix
+VET,Ferrari,7.0,1.0,MEDIUM,7.0,True,1,12.0,True,,94.556,False,False,9.3,17.2,58.4,947.4,1.9,False,2020,11,Eifel Grand Prix
+VET,Ferrari,8.0,1.0,MEDIUM,8.0,True,1,11.0,True,,94.885,False,False,9.5,17.1,58.7,947.4,1.8,False,2020,11,Eifel Grand Prix
+VET,Ferrari,9.0,1.0,MEDIUM,9.0,True,1,11.0,True,,94.528,False,False,9.7,16.8,58.0,947.4,1.7,False,2020,11,Eifel Grand Prix
+VET,Ferrari,10.0,1.0,MEDIUM,10.0,True,1,11.0,True,,94.397,False,False,9.8,16.6,57.6,947.5,1.6,False,2020,11,Eifel Grand Prix
+VET,Ferrari,11.0,1.0,MEDIUM,11.0,True,1,16.0,False,,105.077,True,False,9.8,16.3,57.8,947.4,1.2,False,2020,11,Eifel Grand Prix
+VET,Ferrari,12.0,2.0,HARD,1.0,True,1,19.0,False,,115.669,False,True,9.5,15.9,58.9,947.5,2.2,False,2020,11,Eifel Grand Prix
+VET,Ferrari,13.0,2.0,HARD,2.0,True,12,18.0,True,,92.744,False,False,9.4,15.7,59.5,947.3,2.3,False,2020,11,Eifel Grand Prix
+VET,Ferrari,14.0,2.0,HARD,3.0,True,1,18.0,True,,92.606,False,False,9.5,15.6,59.7,947.4,1.3,False,2020,11,Eifel Grand Prix
+VET,Ferrari,15.0,2.0,HARD,4.0,True,16,16.0,False,,96.807,False,False,9.7,15.7,59.6,947.4,1.1,False,2020,11,Eifel Grand Prix
+VET,Ferrari,16.0,2.0,HARD,5.0,True,6712,16.0,False,,107.228,False,False,9.6,15.6,59.1,947.4,1.6,False,2020,11,Eifel Grand Prix
+VET,Ferrari,17.0,2.0,HARD,6.0,True,2,15.0,True,,94.183,False,False,9.1,15.2,60.9,947.3,1.6,False,2020,11,Eifel Grand Prix
+VET,Ferrari,18.0,2.0,HARD,7.0,True,2,15.0,True,,93.415,False,False,9.1,15.2,61.9,947.4,1.4,True,2020,11,Eifel Grand Prix
+VET,Ferrari,19.0,2.0,HARD,8.0,True,21,14.0,True,,93.053,False,False,9.2,15.1,62.9,947.4,1.9,False,2020,11,Eifel Grand Prix
+VET,Ferrari,20.0,2.0,HARD,9.0,True,1,14.0,True,,92.841,False,False,9.3,15.2,62.2,947.4,1.6,False,2020,11,Eifel Grand Prix
+VET,Ferrari,21.0,2.0,HARD,10.0,True,1,14.0,True,,93.005,False,False,9.4,15.4,61.7,947.5,1.4,False,2020,11,Eifel Grand Prix
+VET,Ferrari,22.0,2.0,HARD,11.0,True,1,14.0,True,,92.923,False,False,9.4,15.6,61.0,947.4,2.3,False,2020,11,Eifel Grand Prix
+VET,Ferrari,23.0,2.0,HARD,12.0,True,1,13.0,True,,92.946,False,False,9.5,15.7,60.9,947.4,1.4,False,2020,11,Eifel Grand Prix
+VET,Ferrari,24.0,2.0,HARD,13.0,True,1,12.0,True,,92.733,False,False,9.7,16.0,60.5,947.5,1.3,False,2020,11,Eifel Grand Prix
+VET,Ferrari,25.0,2.0,HARD,14.0,True,1,12.0,True,,92.824,False,False,9.5,16.0,60.4,947.4,1.3,False,2020,11,Eifel Grand Prix
+VET,Ferrari,26.0,2.0,HARD,15.0,True,1,12.0,True,,92.883,False,False,9.6,16.0,60.0,947.4,2.1,False,2020,11,Eifel Grand Prix
+VET,Ferrari,27.0,2.0,HARD,16.0,True,1,12.0,True,,92.819,False,False,9.8,16.0,59.3,947.4,2.2,False,2020,11,Eifel Grand Prix
+VET,Ferrari,28.0,2.0,HARD,17.0,True,1,12.0,True,,93.119,False,False,9.7,16.1,59.1,947.4,1.1,False,2020,11,Eifel Grand Prix
+VET,Ferrari,29.0,2.0,HARD,18.0,True,1,11.0,True,,93.214,False,False,9.6,16.7,58.9,947.3,1.7,False,2020,11,Eifel Grand Prix
+VET,Ferrari,30.0,2.0,HARD,19.0,True,1,10.0,True,,93.401,False,False,9.7,17.2,59.3,947.3,2.2,False,2020,11,Eifel Grand Prix
+VET,Ferrari,31.0,2.0,HARD,20.0,True,1,9.0,True,,94.78,False,False,9.5,17.0,59.3,947.3,1.7,False,2020,11,Eifel Grand Prix
+VET,Ferrari,32.0,2.0,HARD,21.0,True,1,9.0,True,,93.107,False,False,9.4,16.8,59.6,947.3,2.2,False,2020,11,Eifel Grand Prix
+VET,Ferrari,33.0,2.0,HARD,22.0,True,1,9.0,True,,95.019,False,False,9.6,16.4,59.5,947.3,1.5,False,2020,11,Eifel Grand Prix
+VET,Ferrari,34.0,2.0,HARD,23.0,True,1,9.0,True,,94.013,False,False,9.6,16.6,58.1,947.4,1.5,False,2020,11,Eifel Grand Prix
+VET,Ferrari,35.0,2.0,HARD,24.0,True,1,9.0,True,,93.346,False,False,9.7,16.4,57.9,947.3,1.4,False,2020,11,Eifel Grand Prix
+VET,Ferrari,36.0,2.0,HARD,25.0,True,1,7.0,True,,93.223,False,False,9.5,16.3,57.8,947.3,1.9,False,2020,11,Eifel Grand Prix
+VET,Ferrari,37.0,2.0,HARD,26.0,True,1,7.0,True,,92.398,False,False,9.5,16.3,57.9,947.5,1.4,False,2020,11,Eifel Grand Prix
+VET,Ferrari,38.0,2.0,HARD,27.0,True,1,7.0,True,,92.824,False,False,9.4,16.1,58.3,947.4,2.1,False,2020,11,Eifel Grand Prix
+VET,Ferrari,39.0,2.0,HARD,28.0,True,1,8.0,True,,94.385,False,False,9.6,16.1,58.3,947.5,1.0,False,2020,11,Eifel Grand Prix
+VET,Ferrari,40.0,2.0,HARD,29.0,True,1,9.0,True,,94.609,False,False,9.5,16.0,58.8,947.3,1.0,False,2020,11,Eifel Grand Prix
+VET,Ferrari,41.0,2.0,HARD,30.0,True,1,12.0,False,,97.666,True,False,9.5,16.2,59.2,947.4,1.6,False,2020,11,Eifel Grand Prix
+VET,Ferrari,42.0,3.0,SOFT,1.0,True,1,15.0,False,,112.527,False,True,9.4,16.2,59.7,947.4,1.5,False,2020,11,Eifel Grand Prix
+VET,Ferrari,43.0,3.0,SOFT,2.0,True,12,14.0,True,,90.408,False,False,9.6,15.9,59.7,947.5,2.0,False,2020,11,Eifel Grand Prix
+VET,Ferrari,44.0,3.0,SOFT,3.0,True,24,14.0,False,,119.674,False,False,9.8,15.9,59.5,947.4,1.1,False,2020,11,Eifel Grand Prix
+VET,Ferrari,45.0,3.0,SOFT,4.0,True,4,13.0,False,,121.398,False,False,9.7,15.6,58.5,947.3,1.9,False,2020,11,Eifel Grand Prix
+VET,Ferrari,46.0,3.0,SOFT,5.0,True,4,13.0,False,,126.439,False,False,9.3,15.1,60.0,947.4,0.5,False,2020,11,Eifel Grand Prix
+VET,Ferrari,47.0,3.0,SOFT,6.0,True,4,13.0,False,,97.913,False,False,9.5,16.0,59.7,947.3,0.9,False,2020,11,Eifel Grand Prix
+VET,Ferrari,48.0,3.0,SOFT,7.0,True,4,13.0,False,,96.351,False,False,9.6,16.3,59.2,947.3,1.3,False,2020,11,Eifel Grand Prix
+VET,Ferrari,49.0,3.0,SOFT,8.0,True,41,13.0,False,,106.945,False,False,9.5,16.5,59.3,947.3,1.3,False,2020,11,Eifel Grand Prix
+VET,Ferrari,50.0,3.0,SOFT,9.0,True,1,13.0,True,,95.243,False,False,9.6,16.8,58.6,947.3,1.2,False,2020,11,Eifel Grand Prix
+VET,Ferrari,51.0,3.0,SOFT,10.0,True,1,13.0,True,,93.265,False,False,9.6,16.2,58.7,947.4,1.0,False,2020,11,Eifel Grand Prix
+VET,Ferrari,52.0,3.0,SOFT,11.0,True,1,13.0,True,,92.878,False,False,9.5,15.6,59.8,947.3,1.0,False,2020,11,Eifel Grand Prix
+VET,Ferrari,53.0,3.0,SOFT,12.0,True,1,12.0,True,,90.973,False,False,9.4,15.6,60.2,947.2,1.8,False,2020,11,Eifel Grand Prix
+VET,Ferrari,54.0,3.0,SOFT,13.0,True,1,12.0,True,,91.133,False,False,9.3,15.6,60.1,947.3,1.2,False,2020,11,Eifel Grand Prix
+VET,Ferrari,55.0,3.0,SOFT,14.0,True,1,11.0,True,,92.093,False,False,9.2,15.6,60.7,947.3,0.7,False,2020,11,Eifel Grand Prix
+VET,Ferrari,56.0,3.0,SOFT,15.0,True,1,11.0,True,,91.356,False,False,9.3,15.8,61.2,947.3,0.7,False,2020,11,Eifel Grand Prix
+VET,Ferrari,57.0,3.0,SOFT,16.0,True,1,11.0,True,,91.443,False,False,9.5,16.7,60.8,947.3,1.6,False,2020,11,Eifel Grand Prix
+VET,Ferrari,58.0,3.0,SOFT,17.0,True,1,11.0,True,,91.17,False,False,9.8,17.5,59.9,947.2,1.4,False,2020,11,Eifel Grand Prix
+VET,Ferrari,59.0,3.0,SOFT,18.0,True,1,11.0,True,,91.707,False,False,9.9,17.5,59.5,947.2,1.9,False,2020,11,Eifel Grand Prix
+VET,Ferrari,60.0,3.0,SOFT,19.0,True,1,11.0,True,,91.883,False,False,9.8,17.3,58.9,947.3,1.3,False,2020,11,Eifel Grand Prix
+SAI,McLaren,1.0,1.0,SOFT,4.0,False,,10.0,False,,101.86,False,False,9.0,18.0,59.2,947.4,2.7,False,2020,11,Eifel Grand Prix
+SAI,McLaren,2.0,1.0,SOFT,5.0,False,1,10.0,True,,95.666,False,False,8.9,18.2,58.9,947.4,2.7,False,2020,11,Eifel Grand Prix
+SAI,McLaren,3.0,1.0,SOFT,6.0,False,1,10.0,True,,94.708,False,False,9.2,19.1,58.2,947.4,2.5,False,2020,11,Eifel Grand Prix
+SAI,McLaren,4.0,1.0,SOFT,7.0,False,1,10.0,True,,94.421,False,False,9.4,18.6,58.0,947.4,0.8,False,2020,11,Eifel Grand Prix
+SAI,McLaren,5.0,1.0,SOFT,8.0,False,1,10.0,True,,94.438,False,False,9.4,18.2,58.0,947.3,2.7,False,2020,11,Eifel Grand Prix
+SAI,McLaren,6.0,1.0,SOFT,9.0,False,1,10.0,True,,94.479,False,False,9.4,17.6,58.5,947.4,1.3,False,2020,11,Eifel Grand Prix
+SAI,McLaren,7.0,1.0,SOFT,10.0,False,1,10.0,True,,94.853,False,False,9.3,17.2,58.4,947.4,1.9,False,2020,11,Eifel Grand Prix
+SAI,McLaren,8.0,1.0,SOFT,11.0,False,1,9.0,True,,93.822,False,False,9.5,17.1,58.7,947.4,1.8,False,2020,11,Eifel Grand Prix
+SAI,McLaren,9.0,1.0,SOFT,12.0,False,1,9.0,True,,93.853,False,False,9.7,16.8,58.0,947.4,1.7,False,2020,11,Eifel Grand Prix
+SAI,McLaren,10.0,1.0,SOFT,13.0,False,1,9.0,True,,93.909,False,False,9.8,16.6,57.6,947.5,1.6,False,2020,11,Eifel Grand Prix
+SAI,McLaren,11.0,1.0,SOFT,14.0,False,1,8.0,True,,93.822,False,False,9.8,16.3,57.8,947.4,1.2,False,2020,11,Eifel Grand Prix
+SAI,McLaren,12.0,1.0,SOFT,15.0,False,1,8.0,True,,94.212,False,False,9.6,16.0,58.6,947.4,2.0,False,2020,11,Eifel Grand Prix
+SAI,McLaren,13.0,1.0,SOFT,16.0,False,12,8.0,True,,93.853,False,False,9.5,15.9,59.5,947.3,1.5,False,2020,11,Eifel Grand Prix
+SAI,McLaren,14.0,1.0,SOFT,17.0,False,1,8.0,True,,93.822,False,False,9.5,15.6,59.7,947.4,1.3,False,2020,11,Eifel Grand Prix
+SAI,McLaren,15.0,1.0,SOFT,18.0,False,1,8.0,True,,93.905,False,False,9.6,15.6,59.9,947.4,1.4,False,2020,11,Eifel Grand Prix
+SAI,McLaren,16.0,1.0,SOFT,19.0,False,167,8.0,False,,113.45,False,False,9.6,15.6,59.1,947.4,1.6,False,2020,11,Eifel Grand Prix
+SAI,McLaren,17.0,1.0,SOFT,20.0,False,12,7.0,True,,93.909,False,False,9.1,15.2,60.9,947.3,1.6,False,2020,11,Eifel Grand Prix
+SAI,McLaren,18.0,1.0,SOFT,21.0,False,2,6.0,True,,94.114,False,False,9.1,15.3,61.5,947.4,1.2,True,2020,11,Eifel Grand Prix
+SAI,McLaren,19.0,1.0,SOFT,22.0,False,21,6.0,True,,93.501,False,False,9.2,15.1,62.9,947.4,1.9,False,2020,11,Eifel Grand Prix
+SAI,McLaren,20.0,1.0,SOFT,23.0,False,1,6.0,True,,93.636,False,False,9.2,15.2,62.4,947.4,2.4,False,2020,11,Eifel Grand Prix
+SAI,McLaren,21.0,1.0,SOFT,24.0,False,1,6.0,True,,93.362,False,False,9.4,15.4,61.7,947.5,1.4,False,2020,11,Eifel Grand Prix
+SAI,McLaren,22.0,1.0,SOFT,25.0,False,1,5.0,True,,93.173,False,False,9.4,15.5,61.3,947.5,0.9,False,2020,11,Eifel Grand Prix
+SAI,McLaren,23.0,1.0,SOFT,26.0,False,1,5.0,True,,93.213,False,False,9.5,15.7,60.9,947.4,1.4,False,2020,11,Eifel Grand Prix
+SAI,McLaren,24.0,1.0,SOFT,27.0,False,1,5.0,True,,92.989,False,False,9.7,16.0,60.5,947.5,1.3,False,2020,11,Eifel Grand Prix
+SAI,McLaren,25.0,1.0,SOFT,28.0,False,1,5.0,True,,92.983,False,False,9.6,16.0,60.2,947.3,2.4,False,2020,11,Eifel Grand Prix
+SAI,McLaren,26.0,1.0,SOFT,29.0,False,1,5.0,True,,93.066,False,False,9.6,16.0,60.0,947.4,2.1,False,2020,11,Eifel Grand Prix
+SAI,McLaren,27.0,1.0,SOFT,30.0,False,1,5.0,True,,93.15,False,False,9.7,16.1,59.8,947.4,1.5,False,2020,11,Eifel Grand Prix
+SAI,McLaren,28.0,1.0,SOFT,31.0,False,1,6.0,False,,96.843,True,False,9.7,16.1,59.1,947.4,1.1,False,2020,11,Eifel Grand Prix
+SAI,McLaren,29.0,2.0,MEDIUM,1.0,True,1,8.0,False,,111.219,False,True,9.7,16.1,58.8,947.3,1.8,False,2020,11,Eifel Grand Prix
+SAI,McLaren,30.0,2.0,MEDIUM,2.0,True,1,7.0,True,,91.569,False,False,9.7,17.2,59.3,947.3,2.2,False,2020,11,Eifel Grand Prix
+SAI,McLaren,31.0,2.0,MEDIUM,3.0,True,1,7.0,True,,91.566,False,False,9.5,17.0,59.3,947.3,1.7,False,2020,11,Eifel Grand Prix
+SAI,McLaren,32.0,2.0,MEDIUM,4.0,True,1,7.0,True,,91.26,False,False,9.4,16.8,59.6,947.3,2.2,False,2020,11,Eifel Grand Prix
+SAI,McLaren,33.0,2.0,MEDIUM,5.0,True,1,6.0,True,,91.544,False,False,9.6,16.4,59.5,947.3,1.5,False,2020,11,Eifel Grand Prix
+SAI,McLaren,34.0,2.0,MEDIUM,6.0,True,1,6.0,True,,91.951,False,False,9.6,16.4,58.6,947.3,1.6,False,2020,11,Eifel Grand Prix
+SAI,McLaren,35.0,2.0,MEDIUM,7.0,True,1,5.0,True,,92.095,False,False,9.7,16.4,57.9,947.3,1.4,False,2020,11,Eifel Grand Prix
+SAI,McLaren,36.0,2.0,MEDIUM,8.0,True,1,5.0,True,,91.046,False,False,9.6,16.4,57.7,947.2,3.1,False,2020,11,Eifel Grand Prix
+SAI,McLaren,37.0,2.0,MEDIUM,9.0,True,1,5.0,True,,91.506,False,False,9.5,16.3,57.9,947.5,1.4,False,2020,11,Eifel Grand Prix
+SAI,McLaren,38.0,2.0,MEDIUM,10.0,True,1,5.0,True,,91.532,False,False,9.5,16.2,58.3,947.4,1.7,False,2020,11,Eifel Grand Prix
+SAI,McLaren,39.0,2.0,MEDIUM,11.0,True,1,5.0,True,,91.146,False,False,9.6,16.1,58.3,947.5,1.0,False,2020,11,Eifel Grand Prix
+SAI,McLaren,40.0,2.0,MEDIUM,12.0,True,1,5.0,True,,91.529,False,False,9.6,16.0,58.1,947.4,1.6,False,2020,11,Eifel Grand Prix
+SAI,McLaren,41.0,2.0,MEDIUM,13.0,True,1,5.0,True,,91.188,False,False,9.4,16.0,59.2,947.4,1.4,False,2020,11,Eifel Grand Prix
+SAI,McLaren,42.0,2.0,MEDIUM,14.0,True,1,5.0,True,,91.016,False,False,9.4,16.2,59.7,947.4,1.5,False,2020,11,Eifel Grand Prix
+SAI,McLaren,43.0,2.0,MEDIUM,15.0,True,1,5.0,True,,91.179,False,False,9.5,16.0,59.9,947.4,1.3,False,2020,11,Eifel Grand Prix
+SAI,McLaren,44.0,2.0,MEDIUM,16.0,True,124,5.0,False,,104.127,True,False,9.7,15.8,59.8,947.3,2.2,False,2020,11,Eifel Grand Prix
+SAI,McLaren,45.0,3.0,SOFT,4.0,False,4,5.0,False,,130.382,False,True,9.8,15.9,59.5,947.4,1.1,False,2020,11,Eifel Grand Prix
+SAI,McLaren,46.0,3.0,SOFT,5.0,False,4,5.0,False,,106.219,False,False,9.7,15.6,58.5,947.3,1.9,False,2020,11,Eifel Grand Prix
+SAI,McLaren,47.0,3.0,SOFT,6.0,False,4,5.0,False,,102.354,False,False,9.3,15.1,60.0,947.4,0.5,False,2020,11,Eifel Grand Prix
+SAI,McLaren,48.0,3.0,SOFT,7.0,False,4,5.0,False,,131.886,False,False,9.5,16.0,59.7,947.3,0.9,False,2020,11,Eifel Grand Prix
+SAI,McLaren,49.0,3.0,SOFT,8.0,False,41,5.0,False,,148.05,False,False,9.5,16.5,59.4,947.2,1.4,False,2020,11,Eifel Grand Prix
+SAI,McLaren,50.0,3.0,SOFT,9.0,False,1,5.0,True,,92.413,False,False,9.6,16.8,58.6,947.3,1.2,False,2020,11,Eifel Grand Prix
+SAI,McLaren,51.0,3.0,SOFT,10.0,False,1,5.0,True,,90.893,False,False,9.6,16.2,58.7,947.4,1.0,False,2020,11,Eifel Grand Prix
+SAI,McLaren,52.0,3.0,SOFT,11.0,False,1,5.0,True,,90.442,False,False,9.5,15.6,59.8,947.3,1.0,False,2020,11,Eifel Grand Prix
+SAI,McLaren,53.0,3.0,SOFT,12.0,False,1,5.0,True,,90.129,False,False,9.4,15.6,60.2,947.2,1.8,False,2020,11,Eifel Grand Prix
+SAI,McLaren,54.0,3.0,SOFT,13.0,False,1,5.0,True,,90.231,False,False,9.3,15.6,60.1,947.3,1.2,False,2020,11,Eifel Grand Prix
+SAI,McLaren,55.0,3.0,SOFT,14.0,False,1,5.0,True,,90.838,False,False,9.2,15.6,60.7,947.3,0.7,False,2020,11,Eifel Grand Prix
+SAI,McLaren,56.0,3.0,SOFT,15.0,False,1,5.0,True,,90.794,False,False,9.3,15.8,61.2,947.3,0.7,False,2020,11,Eifel Grand Prix
+SAI,McLaren,57.0,3.0,SOFT,16.0,False,1,5.0,True,,90.702,False,False,9.5,16.7,60.8,947.3,1.6,False,2020,11,Eifel Grand Prix
+SAI,McLaren,58.0,3.0,SOFT,17.0,False,1,5.0,True,,90.504,False,False,9.8,17.5,59.9,947.2,1.4,False,2020,11,Eifel Grand Prix
+SAI,McLaren,59.0,3.0,SOFT,18.0,False,1,5.0,True,,90.607,False,False,9.9,17.5,59.5,947.2,1.9,False,2020,11,Eifel Grand Prix
+SAI,McLaren,60.0,3.0,SOFT,19.0,False,1,5.0,True,,90.617,False,False,9.8,17.3,58.9,947.3,1.3,False,2020,11,Eifel Grand Prix
+LAT,Williams,1.0,1.0,SOFT,1.0,True,,18.0,False,,106.42,False,False,9.0,18.0,59.2,947.4,2.7,False,2020,11,Eifel Grand Prix
+LAT,Williams,2.0,1.0,SOFT,2.0,True,1,18.0,True,,97.865,False,False,8.9,18.2,58.9,947.4,2.7,False,2020,11,Eifel Grand Prix
+LAT,Williams,3.0,1.0,SOFT,3.0,True,1,18.0,True,,95.515,False,False,9.2,19.1,58.2,947.4,2.5,False,2020,11,Eifel Grand Prix
+LAT,Williams,4.0,1.0,SOFT,4.0,True,1,18.0,True,,95.425,False,False,9.4,18.6,58.0,947.4,0.8,False,2020,11,Eifel Grand Prix
+LAT,Williams,5.0,1.0,SOFT,5.0,True,1,18.0,True,,95.146,False,False,9.3,17.7,58.4,947.5,2.4,False,2020,11,Eifel Grand Prix
+LAT,Williams,6.0,1.0,SOFT,6.0,True,1,18.0,True,,94.955,False,False,9.4,17.6,58.5,947.4,1.3,False,2020,11,Eifel Grand Prix
+LAT,Williams,7.0,1.0,SOFT,7.0,True,1,18.0,True,,94.843,False,False,9.3,17.2,58.4,947.4,1.9,False,2020,11,Eifel Grand Prix
+LAT,Williams,8.0,1.0,SOFT,8.0,True,1,17.0,True,,94.547,False,False,9.5,17.1,58.7,947.4,1.8,False,2020,11,Eifel Grand Prix
+LAT,Williams,9.0,1.0,SOFT,9.0,True,1,17.0,True,,96.177,False,False,9.7,16.8,58.0,947.4,1.7,False,2020,11,Eifel Grand Prix
+LAT,Williams,10.0,1.0,SOFT,10.0,True,1,17.0,True,,94.892,False,False,9.9,16.4,57.3,947.4,2.1,False,2020,11,Eifel Grand Prix
+LAT,Williams,11.0,1.0,SOFT,11.0,True,1,14.0,True,,94.814,False,False,9.8,16.3,57.8,947.4,1.2,False,2020,11,Eifel Grand Prix
+LAT,Williams,12.0,1.0,SOFT,12.0,True,1,15.0,True,,95.209,False,False,9.5,15.9,58.9,947.5,2.2,False,2020,11,Eifel Grand Prix
+LAT,Williams,13.0,1.0,SOFT,13.0,True,12,15.0,True,,94.932,False,False,9.5,15.9,59.5,947.3,1.5,False,2020,11,Eifel Grand Prix
+LAT,Williams,14.0,1.0,SOFT,14.0,True,1,17.0,False,,97.743,True,False,9.5,15.6,59.7,947.4,1.3,False,2020,11,Eifel Grand Prix
+LAT,Williams,15.0,2.0,MEDIUM,1.0,True,16,19.0,False,,120.676,False,True,9.7,15.7,59.6,947.4,1.1,False,2020,11,Eifel Grand Prix
+LAT,Williams,16.0,2.0,MEDIUM,2.0,True,6712,19.0,False,,106.15,False,False,9.4,15.4,60.3,947.4,1.3,False,2020,11,Eifel Grand Prix
+LAT,Williams,17.0,2.0,MEDIUM,3.0,True,2,18.0,True,,93.783,False,False,9.1,15.2,60.9,947.3,1.6,False,2020,11,Eifel Grand Prix
+LAT,Williams,18.0,2.0,MEDIUM,4.0,True,2,18.0,True,,93.023,False,False,9.1,15.2,61.9,947.4,1.4,True,2020,11,Eifel Grand Prix
+LAT,Williams,19.0,2.0,MEDIUM,5.0,True,21,17.0,True,,93.393,False,False,9.2,15.1,62.9,947.4,1.9,False,2020,11,Eifel Grand Prix
+LAT,Williams,20.0,2.0,MEDIUM,6.0,True,1,17.0,True,,93.111,False,False,9.3,15.2,62.2,947.4,1.6,False,2020,11,Eifel Grand Prix
+LAT,Williams,21.0,2.0,MEDIUM,7.0,True,1,17.0,True,,93.317,False,False,9.4,15.5,61.3,947.5,0.9,False,2020,11,Eifel Grand Prix
+LAT,Williams,22.0,2.0,MEDIUM,8.0,True,1,17.0,True,,93.122,False,False,9.4,15.6,61.0,947.4,2.3,False,2020,11,Eifel Grand Prix
+LAT,Williams,23.0,2.0,MEDIUM,9.0,True,1,16.0,True,,92.881,False,False,9.6,15.9,60.8,947.4,2.3,False,2020,11,Eifel Grand Prix
+LAT,Williams,24.0,2.0,MEDIUM,10.0,True,1,15.0,True,,92.899,False,False,9.7,16.0,60.5,947.5,1.3,False,2020,11,Eifel Grand Prix
+LAT,Williams,25.0,2.0,MEDIUM,11.0,True,1,15.0,True,,92.91,False,False,9.5,16.0,60.4,947.4,1.3,False,2020,11,Eifel Grand Prix
+LAT,Williams,26.0,2.0,MEDIUM,12.0,True,1,15.0,True,,93.016,False,False,9.6,16.0,60.0,947.4,2.1,False,2020,11,Eifel Grand Prix
+LAT,Williams,27.0,2.0,MEDIUM,13.0,True,1,15.0,True,,94.743,False,False,9.8,16.0,59.3,947.4,2.2,False,2020,11,Eifel Grand Prix
+LAT,Williams,28.0,2.0,MEDIUM,14.0,True,1,15.0,True,,94.854,False,False,9.7,16.1,59.1,947.4,1.1,False,2020,11,Eifel Grand Prix
+LAT,Williams,29.0,2.0,MEDIUM,15.0,True,1,14.0,True,,93.386,False,False,9.6,16.7,58.9,947.3,1.7,False,2020,11,Eifel Grand Prix
+LAT,Williams,30.0,2.0,MEDIUM,16.0,True,1,13.0,True,,93.516,False,False,9.6,17.1,59.5,947.4,2.2,False,2020,11,Eifel Grand Prix
+LAT,Williams,31.0,2.0,MEDIUM,17.0,True,1,13.0,True,,94.747,False,False,9.5,17.0,59.3,947.3,1.7,False,2020,11,Eifel Grand Prix
+LAT,Williams,32.0,2.0,MEDIUM,18.0,True,1,14.0,True,,94.049,False,False,9.4,16.6,59.7,947.4,1.1,False,2020,11,Eifel Grand Prix
+LAT,Williams,33.0,2.0,MEDIUM,19.0,True,1,15.0,False,,97.38,True,False,9.6,16.4,59.5,947.3,1.5,False,2020,11,Eifel Grand Prix
+LAT,Williams,34.0,3.0,MEDIUM,1.0,True,1,15.0,False,,112.187,False,True,9.6,16.6,58.1,947.4,1.5,False,2020,11,Eifel Grand Prix
+LAT,Williams,35.0,3.0,MEDIUM,2.0,True,1,15.0,True,,91.494,False,False,9.6,16.4,57.7,947.2,3.1,False,2020,11,Eifel Grand Prix
+LAT,Williams,36.0,3.0,MEDIUM,3.0,True,1,15.0,True,,91.491,False,False,9.5,16.3,57.8,947.3,1.9,False,2020,11,Eifel Grand Prix
+LAT,Williams,37.0,3.0,MEDIUM,4.0,True,1,15.0,True,,91.52,False,False,9.5,16.2,58.3,947.4,1.7,False,2020,11,Eifel Grand Prix
+LAT,Williams,38.0,3.0,MEDIUM,5.0,True,1,15.0,True,,91.544,False,False,9.4,16.1,58.3,947.4,2.1,False,2020,11,Eifel Grand Prix
+LAT,Williams,39.0,3.0,MEDIUM,6.0,True,1,15.0,True,,91.377,False,False,9.6,16.0,58.1,947.4,1.6,False,2020,11,Eifel Grand Prix
+LAT,Williams,40.0,3.0,MEDIUM,7.0,True,1,15.0,True,,91.535,False,False,9.5,16.0,58.8,947.3,1.0,False,2020,11,Eifel Grand Prix
+LAT,Williams,41.0,3.0,MEDIUM,8.0,True,1,15.0,True,,91.382,False,False,9.5,16.2,59.2,947.4,1.6,False,2020,11,Eifel Grand Prix
+LAT,Williams,42.0,3.0,MEDIUM,9.0,True,1,14.0,True,,92.013,False,False,9.4,16.2,59.7,947.4,1.5,False,2020,11,Eifel Grand Prix
+LAT,Williams,43.0,3.0,MEDIUM,10.0,True,12,13.0,True,,91.978,False,False,9.6,15.9,59.7,947.5,2.0,False,2020,11,Eifel Grand Prix
+LAT,Williams,44.0,3.0,MEDIUM,11.0,True,24,13.0,False,,120.361,False,False,9.7,15.8,59.8,947.3,2.2,False,2020,11,Eifel Grand Prix
+LAT,Williams,45.0,3.0,MEDIUM,12.0,True,4,12.0,False,,120.81,False,False,9.9,15.9,58.5,947.3,1.4,False,2020,11,Eifel Grand Prix
+LAT,Williams,46.0,3.0,MEDIUM,13.0,True,4,12.0,False,,126.145,False,False,9.4,15.3,59.2,947.4,0.3,False,2020,11,Eifel Grand Prix
+LAT,Williams,47.0,3.0,MEDIUM,14.0,True,4,12.0,False,,99.387,False,False,9.5,16.0,59.7,947.3,0.9,False,2020,11,Eifel Grand Prix
+LAT,Williams,48.0,3.0,MEDIUM,15.0,True,4,12.0,False,,96.801,False,False,9.6,16.3,59.2,947.3,1.3,False,2020,11,Eifel Grand Prix
+LAT,Williams,49.0,3.0,MEDIUM,16.0,True,41,12.0,False,,107.415,False,False,9.5,16.5,59.3,947.3,1.3,False,2020,11,Eifel Grand Prix
+LAT,Williams,50.0,3.0,MEDIUM,17.0,True,1,12.0,True,,95.146,False,False,9.6,16.8,58.6,947.3,1.2,False,2020,11,Eifel Grand Prix
+LAT,Williams,51.0,3.0,MEDIUM,18.0,True,1,12.0,True,,93.178,False,False,9.6,16.2,58.7,947.4,1.0,False,2020,11,Eifel Grand Prix
+LAT,Williams,52.0,3.0,MEDIUM,19.0,True,1,12.0,True,,92.999,False,False,9.5,15.6,59.8,947.3,1.0,False,2020,11,Eifel Grand Prix
+LAT,Williams,53.0,3.0,MEDIUM,20.0,True,1,14.0,True,,94.529,False,False,9.4,15.6,60.2,947.2,1.8,False,2020,11,Eifel Grand Prix
+LAT,Williams,54.0,3.0,MEDIUM,21.0,True,1,14.0,True,,92.395,False,False,9.3,15.6,60.1,947.3,1.2,False,2020,11,Eifel Grand Prix
+LAT,Williams,55.0,3.0,MEDIUM,22.0,True,1,14.0,True,,93.837,False,False,9.2,15.6,60.7,947.3,0.7,False,2020,11,Eifel Grand Prix
+LAT,Williams,56.0,3.0,MEDIUM,23.0,True,1,14.0,True,,92.785,False,False,9.3,15.8,61.2,947.3,0.7,False,2020,11,Eifel Grand Prix
+LAT,Williams,57.0,3.0,MEDIUM,24.0,True,1,14.0,True,,94.099,False,False,9.7,17.4,59.8,947.4,1.6,False,2020,11,Eifel Grand Prix
+LAT,Williams,58.0,3.0,MEDIUM,25.0,True,1,14.0,True,,92.519,False,False,9.8,17.5,59.9,947.2,1.4,False,2020,11,Eifel Grand Prix
+LAT,Williams,59.0,3.0,MEDIUM,26.0,True,1,14.0,True,,92.799,False,False,9.8,17.3,58.9,947.3,1.3,False,2020,11,Eifel Grand Prix
+LAT,Williams,60.0,3.0,MEDIUM,27.0,True,1,14.0,True,,92.925,False,False,9.8,17.3,58.9,947.3,1.3,False,2020,11,Eifel Grand Prix
+RUS,Williams,1.0,1.0,SOFT,1.0,True,,16.0,False,,105.296,False,False,9.0,18.0,59.2,947.4,2.7,False,2020,11,Eifel Grand Prix
+RUS,Williams,2.0,1.0,SOFT,2.0,True,1,16.0,True,,97.697,False,False,8.9,18.2,58.9,947.4,2.7,False,2020,11,Eifel Grand Prix
+RUS,Williams,3.0,1.0,SOFT,3.0,True,1,16.0,True,,95.484,False,False,9.2,19.1,58.2,947.4,2.5,False,2020,11,Eifel Grand Prix
+RUS,Williams,4.0,1.0,SOFT,4.0,True,1,16.0,True,,95.346,False,False,9.4,18.6,58.0,947.4,0.8,False,2020,11,Eifel Grand Prix
+RUS,Williams,5.0,1.0,SOFT,5.0,True,1,16.0,True,,94.71,False,False,9.3,17.7,58.4,947.5,2.4,False,2020,11,Eifel Grand Prix
+RUS,Williams,6.0,1.0,SOFT,6.0,True,1,16.0,True,,94.526,False,False,9.4,17.6,58.5,947.4,1.3,False,2020,11,Eifel Grand Prix
+RUS,Williams,7.0,1.0,SOFT,7.0,True,1,16.0,True,,94.7,False,False,9.3,17.2,58.4,947.4,1.9,False,2020,11,Eifel Grand Prix
+RUS,Williams,8.0,1.0,SOFT,8.0,True,1,15.0,True,,94.929,False,False,9.5,17.1,58.7,947.4,1.8,False,2020,11,Eifel Grand Prix
+RUS,Williams,9.0,1.0,SOFT,9.0,True,1,15.0,True,,94.93,False,False,9.7,16.8,58.0,947.4,1.7,False,2020,11,Eifel Grand Prix
+RUS,Williams,10.0,1.0,SOFT,10.0,True,1,15.0,True,,95.208,False,False,9.9,16.4,57.3,947.4,2.1,False,2020,11,Eifel Grand Prix
+RUS,Williams,11.0,1.0,SOFT,11.0,True,1,17.0,False,,99.543,True,False,9.8,16.3,57.8,947.4,1.2,False,2020,11,Eifel Grand Prix
+RUS,Williams,12.0,2.0,MEDIUM,1.0,True,1,18.0,False,,115.084,False,True,9.5,15.9,58.9,947.5,2.2,False,2020,11,Eifel Grand Prix
+RUS,Williams,13.0,2.0,MEDIUM,2.0,True,12,,False,,,False,False,9.4,15.7,59.5,947.3,2.3,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,1.0,1.0,SOFT,1.0,True,,19.0,False,,106.8,False,False,9.0,18.0,59.2,947.4,2.7,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,2.0,1.0,SOFT,2.0,True,1,19.0,True,,97.937,False,False,8.9,18.2,58.9,947.4,2.7,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,3.0,1.0,SOFT,3.0,True,1,19.0,True,,95.941,False,False,9.2,19.1,58.2,947.4,2.5,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,4.0,1.0,SOFT,4.0,True,1,19.0,True,,95.305,False,False,9.4,18.6,58.0,947.4,0.8,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,5.0,1.0,SOFT,5.0,True,1,19.0,True,,94.833,False,False,9.3,17.7,58.4,947.5,2.4,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,6.0,1.0,SOFT,6.0,True,1,19.0,True,,95.194,False,False,9.4,17.6,58.5,947.4,1.3,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,7.0,1.0,SOFT,7.0,True,1,19.0,True,,95.028,False,False,9.3,17.2,58.4,947.4,1.9,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,8.0,1.0,SOFT,8.0,True,1,18.0,True,,94.772,False,False,9.5,17.1,58.7,947.4,1.8,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,9.0,1.0,SOFT,9.0,True,1,18.0,True,,95.761,False,False,9.7,16.8,58.0,947.4,1.7,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,10.0,1.0,SOFT,10.0,True,1,20.0,False,,98.377,True,False,9.9,16.4,57.3,947.4,2.1,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,11.0,2.0,MEDIUM,1.0,True,1,20.0,False,,112.935,False,True,9.8,16.3,57.8,947.4,1.2,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,12.0,2.0,MEDIUM,2.0,True,1,20.0,True,,94.996,False,False,9.5,15.9,58.9,947.5,2.2,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,13.0,2.0,MEDIUM,3.0,True,12,19.0,True,,93.641,False,False,9.4,15.7,59.5,947.3,2.3,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,14.0,2.0,MEDIUM,4.0,True,1,19.0,True,,92.161,False,False,9.5,15.6,59.7,947.4,1.3,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,15.0,2.0,MEDIUM,5.0,True,16,17.0,False,,97.17,False,False,9.7,15.7,59.6,947.4,1.1,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,16.0,2.0,MEDIUM,6.0,True,6712,17.0,False,,106.671,False,False,9.6,15.6,59.1,947.4,1.6,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,17.0,2.0,MEDIUM,7.0,True,2,16.0,True,,96.215,False,False,9.1,15.2,60.9,947.3,1.6,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,18.0,2.0,MEDIUM,8.0,True,2,16.0,True,,92.91,False,False,9.1,15.2,61.9,947.4,1.4,True,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,19.0,2.0,MEDIUM,9.0,True,21,15.0,True,,92.648,False,False,9.2,15.1,62.9,947.4,1.9,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,20.0,2.0,MEDIUM,10.0,True,1,15.0,True,,92.768,False,False,9.3,15.2,62.2,947.4,1.6,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,21.0,2.0,MEDIUM,11.0,True,1,15.0,True,,92.863,False,False,9.4,15.4,61.7,947.5,1.4,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,22.0,2.0,MEDIUM,12.0,True,1,15.0,True,,92.651,False,False,9.4,15.6,61.0,947.4,2.3,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,23.0,2.0,MEDIUM,13.0,True,1,14.0,True,,92.646,False,False,9.6,15.9,60.8,947.4,2.3,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,24.0,2.0,MEDIUM,14.0,True,1,13.0,True,,92.587,False,False,9.7,16.0,60.5,947.5,1.3,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,25.0,2.0,MEDIUM,15.0,True,1,13.0,True,,92.726,False,False,9.5,16.0,60.4,947.4,1.3,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,26.0,2.0,MEDIUM,16.0,True,1,13.0,True,,92.861,False,False,9.6,16.0,60.0,947.4,2.1,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,27.0,2.0,MEDIUM,17.0,True,1,13.0,True,,92.972,False,False,9.8,16.0,59.3,947.4,2.2,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,28.0,2.0,MEDIUM,18.0,True,1,13.0,True,,93.117,False,False,9.7,16.1,59.1,947.4,1.1,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,29.0,2.0,MEDIUM,19.0,True,1,12.0,True,,93.125,False,False,9.6,16.7,58.9,947.3,1.7,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,30.0,2.0,MEDIUM,20.0,True,1,11.0,True,,93.426,False,False,9.7,17.2,59.3,947.3,2.2,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,31.0,2.0,MEDIUM,21.0,True,1,10.0,True,,94.778,False,False,9.5,17.0,59.3,947.3,1.7,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,32.0,2.0,MEDIUM,22.0,True,1,10.0,True,,93.119,False,False,9.4,16.8,59.6,947.3,2.2,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,33.0,2.0,MEDIUM,23.0,True,1,10.0,True,,94.697,False,False,9.6,16.4,59.5,947.3,1.5,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,34.0,2.0,MEDIUM,24.0,True,1,10.0,True,,93.948,False,False,9.6,16.6,58.1,947.4,1.5,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,35.0,2.0,MEDIUM,25.0,True,1,10.0,True,,93.886,False,False,9.7,16.4,57.9,947.3,1.4,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,36.0,2.0,MEDIUM,26.0,True,1,8.0,True,,93.161,False,False,9.5,16.3,57.8,947.3,1.9,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,37.0,2.0,MEDIUM,27.0,True,1,8.0,True,,92.994,False,False,9.5,16.3,57.9,947.5,1.4,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,38.0,2.0,MEDIUM,28.0,True,1,10.0,True,,95.46,False,False,9.4,16.1,58.3,947.4,2.1,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,39.0,2.0,MEDIUM,29.0,True,1,11.0,True,,94.516,False,False,9.6,16.1,58.3,947.5,1.0,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,40.0,2.0,MEDIUM,30.0,True,1,11.0,True,,92.814,False,False,9.5,16.0,58.8,947.3,1.0,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,41.0,2.0,MEDIUM,31.0,True,1,10.0,True,,92.879,False,False,9.5,16.2,59.2,947.4,1.6,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,42.0,2.0,MEDIUM,32.0,True,1,10.0,True,,92.783,False,False,9.4,16.2,59.7,947.4,1.5,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,43.0,2.0,MEDIUM,33.0,True,12,9.0,True,,92.878,False,False,9.6,15.9,59.7,947.5,2.0,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,44.0,2.0,MEDIUM,34.0,True,24,9.0,False,,115.87,True,False,9.7,15.8,59.8,947.3,2.2,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,45.0,3.0,SOFT,1.0,True,4,14.0,False,,147.196,False,True,9.9,15.9,58.5,947.3,1.4,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,46.0,3.0,SOFT,2.0,True,4,14.0,False,,125.724,False,False,9.3,15.1,60.0,947.4,0.5,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,47.0,3.0,SOFT,3.0,True,4,14.0,False,,98.507,False,False,9.5,16.0,59.7,947.3,0.9,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,48.0,3.0,SOFT,4.0,True,4,14.0,False,,96.813,False,False,9.6,16.3,59.2,947.3,1.3,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,49.0,3.0,SOFT,5.0,True,41,14.0,False,,104.638,False,False,9.5,16.5,59.3,947.3,1.3,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,50.0,3.0,SOFT,6.0,True,1,14.0,True,,95.315,False,False,9.6,16.8,58.6,947.3,1.2,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,51.0,3.0,SOFT,7.0,True,1,14.0,True,,93.374,False,False,9.6,16.2,58.7,947.4,1.0,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,52.0,3.0,SOFT,8.0,True,1,14.0,True,,92.68,False,False,9.5,15.6,59.8,947.3,1.0,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,53.0,3.0,SOFT,9.0,True,1,13.0,True,,92.551,False,False,9.4,15.6,60.2,947.2,1.8,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,54.0,3.0,SOFT,10.0,True,1,13.0,True,,90.512,False,False,9.3,15.6,60.1,947.3,1.2,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,55.0,3.0,SOFT,11.0,True,1,12.0,True,,91.82,False,False,9.2,15.6,60.7,947.3,0.7,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,56.0,3.0,SOFT,12.0,True,1,12.0,True,,90.975,False,False,9.3,15.8,61.2,947.3,0.7,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,57.0,3.0,SOFT,13.0,True,1,12.0,True,,91.446,False,False,9.5,16.7,60.8,947.3,1.6,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,58.0,3.0,SOFT,14.0,True,1,12.0,True,,91.227,False,False,9.8,17.5,59.9,947.2,1.4,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,59.0,3.0,SOFT,15.0,True,1,12.0,True,,91.399,False,False,9.8,17.3,58.9,947.3,1.3,False,2020,11,Eifel Grand Prix
+RAI,Alfa Romeo Racing,60.0,3.0,SOFT,16.0,True,1,12.0,True,,92.12,False,False,9.8,17.3,58.9,947.3,1.3,False,2020,11,Eifel Grand Prix
+BOT,Mercedes,1.0,1.0,SOFT,4.0,False,,1.0,False,,93.51,False,False,9.0,18.0,59.2,947.4,2.7,False,2020,11,Eifel Grand Prix
+BOT,Mercedes,2.0,1.0,SOFT,5.0,False,,1.0,False,,92.48,False,False,8.9,18.2,58.9,947.4,2.7,False,2020,11,Eifel Grand Prix
+BOT,Mercedes,3.0,1.0,SOFT,6.0,False,1,1.0,True,,92.211,False,False,9.2,19.1,58.2,947.4,2.5,False,2020,11,Eifel Grand Prix
+BOT,Mercedes,4.0,1.0,SOFT,7.0,False,1,1.0,True,,92.242,False,False,9.4,18.6,58.0,947.4,0.8,False,2020,11,Eifel Grand Prix
+BOT,Mercedes,5.0,1.0,SOFT,8.0,False,1,1.0,True,,92.063,False,False,9.4,18.2,58.0,947.3,2.7,False,2020,11,Eifel Grand Prix
+BOT,Mercedes,6.0,1.0,SOFT,9.0,False,1,1.0,True,,91.98,False,False,9.4,17.6,58.5,947.4,1.3,False,2020,11,Eifel Grand Prix
+BOT,Mercedes,7.0,1.0,SOFT,10.0,False,1,1.0,True,,92.019,False,False,9.3,17.4,58.9,947.4,1.9,False,2020,11,Eifel Grand Prix
+BOT,Mercedes,8.0,1.0,SOFT,11.0,False,1,1.0,True,,91.884,False,False,9.5,17.1,58.7,947.4,1.8,False,2020,11,Eifel Grand Prix
+BOT,Mercedes,9.0,1.0,SOFT,12.0,False,1,1.0,True,,92.125,False,False,9.6,17.0,58.3,947.4,1.7,False,2020,11,Eifel Grand Prix
+BOT,Mercedes,10.0,1.0,SOFT,13.0,False,1,1.0,True,,91.886,False,False,9.8,16.6,57.6,947.5,1.6,False,2020,11,Eifel Grand Prix
+BOT,Mercedes,11.0,1.0,SOFT,14.0,False,1,1.0,True,,91.889,False,False,9.9,16.4,57.3,947.4,2.1,False,2020,11,Eifel Grand Prix
+BOT,Mercedes,12.0,1.0,SOFT,15.0,False,1,1.0,True,,92.325,False,False,9.6,16.0,58.6,947.4,2.0,False,2020,11,Eifel Grand Prix
+BOT,Mercedes,13.0,1.0,SOFT,16.0,False,12,3.0,False,,99.536,True,False,9.5,15.9,58.9,947.5,2.2,False,2020,11,Eifel Grand Prix
+BOT,Mercedes,14.0,2.0,MEDIUM,1.0,True,12,4.0,False,,111.656,False,True,9.4,15.7,59.5,947.3,2.3,False,2020,11,Eifel Grand Prix
+BOT,Mercedes,15.0,2.0,MEDIUM,2.0,True,1,3.0,True,,91.995,False,False,9.6,15.6,59.9,947.4,1.4,False,2020,11,Eifel Grand Prix
+BOT,Mercedes,16.0,2.0,MEDIUM,3.0,True,167,3.0,False,,111.089,False,False,9.6,15.6,59.1,947.4,1.6,False,2020,11,Eifel Grand Prix
+BOT,Mercedes,17.0,2.0,MEDIUM,4.0,True,712,5.0,False,,102.801,False,False,9.4,15.4,60.3,947.4,1.3,False,2020,11,Eifel Grand Prix
+BOT,Mercedes,18.0,2.0,MEDIUM,5.0,True,2,12.0,False,,116.086,True,False,9.1,15.3,61.5,947.4,1.2,True,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,1.0,1.0,MEDIUM,1.0,True,,20.0,False,,107.376,False,False,9.0,18.0,59.2,947.4,2.7,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,2.0,1.0,MEDIUM,2.0,True,1,20.0,True,,97.975,False,False,8.9,18.2,58.9,947.4,2.7,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,3.0,1.0,MEDIUM,3.0,True,1,20.0,True,,96.013,False,False,9.2,19.1,58.2,947.4,2.5,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,4.0,1.0,MEDIUM,4.0,True,1,20.0,True,,95.525,False,False,9.4,18.6,58.0,947.4,0.8,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,5.0,1.0,MEDIUM,5.0,True,1,20.0,True,,94.634,False,False,9.3,17.7,58.4,947.5,2.4,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,6.0,1.0,MEDIUM,6.0,True,1,20.0,True,,94.942,False,False,9.4,17.6,58.5,947.4,1.3,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,7.0,1.0,MEDIUM,7.0,True,1,20.0,True,,95.238,False,False,9.3,17.2,58.4,947.4,1.9,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,8.0,1.0,MEDIUM,8.0,True,1,19.0,True,,95.15,False,False,9.5,17.1,58.7,947.4,1.8,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,9.0,1.0,MEDIUM,9.0,True,1,19.0,True,,95.024,False,False,9.7,16.8,58.0,947.4,1.7,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,10.0,1.0,MEDIUM,10.0,True,1,18.0,True,,95.839,False,False,9.9,16.4,57.3,947.4,2.1,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,11.0,1.0,MEDIUM,11.0,True,1,18.0,True,,95.085,False,False,9.8,16.3,57.8,947.4,1.2,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,12.0,1.0,MEDIUM,12.0,True,1,16.0,True,,94.104,False,False,9.5,15.9,58.9,947.5,2.2,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,13.0,1.0,MEDIUM,13.0,True,12,17.0,True,,95.132,False,False,9.5,15.9,59.5,947.3,1.5,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,14.0,1.0,MEDIUM,14.0,True,1,16.0,True,,95.369,False,False,9.5,15.6,59.7,947.4,1.3,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,15.0,1.0,MEDIUM,15.0,True,1,15.0,True,,94.134,False,False,9.7,15.7,59.6,947.4,1.1,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,16.0,1.0,MEDIUM,16.0,True,1672,14.0,False,,111.896,False,False,9.6,15.6,59.1,947.4,1.6,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,17.0,1.0,MEDIUM,17.0,True,2,13.0,True,,95.123,False,False,9.1,15.2,60.9,947.3,1.6,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,18.0,1.0,MEDIUM,18.0,True,2,13.0,True,,94.226,False,False,9.1,15.2,61.9,947.4,1.4,True,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,19.0,1.0,MEDIUM,19.0,True,21,12.0,True,,93.603,False,False,9.2,15.1,62.9,947.4,1.9,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,20.0,1.0,MEDIUM,20.0,True,1,12.0,True,,93.528,False,False,9.3,15.2,62.2,947.4,1.6,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,21.0,1.0,MEDIUM,21.0,True,1,12.0,True,,93.455,False,False,9.4,15.4,61.7,947.5,1.4,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,22.0,1.0,MEDIUM,22.0,True,1,12.0,True,,93.624,False,False,9.4,15.6,61.0,947.4,2.3,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,23.0,1.0,MEDIUM,23.0,True,1,11.0,True,,93.644,False,False,9.5,15.7,60.9,947.4,1.4,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,24.0,1.0,MEDIUM,24.0,True,1,10.0,True,,93.316,False,False,9.7,16.0,60.5,947.5,1.3,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,25.0,1.0,MEDIUM,25.0,True,1,10.0,True,,93.452,False,False,9.6,16.0,60.2,947.3,2.4,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,26.0,1.0,MEDIUM,26.0,True,1,10.0,True,,93.871,False,False,9.6,16.0,60.0,947.4,2.1,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,27.0,1.0,MEDIUM,27.0,True,1,10.0,True,,93.692,False,False,9.8,16.0,59.3,947.4,2.2,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,28.0,1.0,MEDIUM,28.0,True,1,11.0,False,,97.233,True,False,9.7,16.1,59.1,947.4,1.1,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,29.0,2.0,HARD,1.0,True,1,15.0,False,,114.152,False,True,9.6,16.7,58.9,947.3,1.7,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,30.0,2.0,HARD,2.0,True,1,15.0,True,,91.569,False,False,9.6,17.1,59.5,947.4,2.2,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,31.0,2.0,HARD,3.0,True,1,15.0,True,,91.837,False,False,9.5,17.0,59.3,947.3,1.7,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,32.0,2.0,HARD,4.0,True,1,15.0,True,,92.694,False,False,9.4,16.6,59.7,947.4,1.1,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,33.0,2.0,HARD,5.0,True,1,14.0,True,,92.028,False,False,9.6,16.4,59.5,947.3,1.5,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,34.0,2.0,HARD,6.0,True,1,13.0,True,,91.998,False,False,9.6,16.6,58.1,947.4,1.5,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,35.0,2.0,HARD,7.0,True,1,13.0,True,,92.215,False,False,9.7,16.4,57.9,947.3,1.4,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,36.0,2.0,HARD,8.0,True,1,13.0,True,,92.814,False,False,9.5,16.3,57.8,947.3,1.9,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,37.0,2.0,HARD,9.0,True,1,12.0,True,,92.082,False,False,9.5,16.3,57.9,947.5,1.4,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,38.0,2.0,HARD,10.0,True,1,12.0,True,,92.642,False,False,9.4,16.1,58.3,947.4,2.1,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,39.0,2.0,HARD,11.0,True,1,12.0,True,,92.594,False,False,9.6,16.1,58.3,947.5,1.0,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,40.0,2.0,HARD,12.0,True,1,12.0,True,,92.373,False,False,9.5,16.0,58.8,947.3,1.0,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,41.0,2.0,HARD,13.0,True,1,11.0,True,,92.842,False,False,9.5,16.2,59.2,947.4,1.6,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,42.0,2.0,HARD,14.0,True,1,11.0,True,,93.277,False,False,9.4,16.2,59.7,947.4,1.5,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,43.0,2.0,HARD,15.0,True,12,10.0,True,,92.547,False,False,9.6,15.9,59.7,947.5,2.0,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,44.0,2.0,HARD,16.0,True,24,10.0,False,,115.473,False,False,9.7,15.8,59.8,947.3,2.2,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,45.0,2.0,HARD,17.0,True,4,7.0,False,,121.416,False,False,9.9,15.9,58.5,947.3,1.4,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,46.0,2.0,HARD,18.0,True,4,7.0,False,,139.735,False,False,9.4,15.3,59.2,947.4,0.3,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,47.0,2.0,HARD,19.0,True,4,7.0,False,,95.653,False,False,9.4,15.6,59.3,947.3,0.8,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,48.0,2.0,HARD,20.0,True,4,7.0,False,,93.728,False,False,9.6,16.3,59.2,947.3,1.3,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,49.0,2.0,HARD,21.0,True,41,7.0,False,,119.014,False,False,9.5,16.5,59.3,947.3,1.3,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,50.0,2.0,HARD,22.0,True,1,9.0,True,,94.75,False,False,9.6,16.8,58.6,947.3,1.2,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,51.0,2.0,HARD,23.0,True,1,9.0,True,,92.794,False,False,9.6,16.2,58.7,947.4,1.0,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,52.0,2.0,HARD,24.0,True,1,9.0,True,,91.832,False,False,9.5,15.6,59.8,947.3,1.0,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,53.0,2.0,HARD,25.0,True,1,9.0,True,,92.134,False,False,9.4,15.6,60.2,947.2,1.8,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,54.0,2.0,HARD,26.0,True,1,9.0,True,,91.562,False,False,9.3,15.6,60.1,947.3,1.2,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,55.0,2.0,HARD,27.0,True,1,9.0,True,,91.68,False,False,9.2,15.6,60.7,947.3,0.7,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,56.0,2.0,HARD,28.0,True,1,9.0,True,,91.715,False,False,9.3,15.8,61.2,947.3,0.7,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,57.0,2.0,HARD,29.0,True,1,9.0,True,,91.991,False,False,9.5,16.7,60.8,947.3,1.6,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,58.0,2.0,HARD,30.0,True,1,9.0,True,,91.618,False,False,9.8,17.5,59.9,947.2,1.4,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,59.0,2.0,HARD,31.0,True,1,9.0,True,,91.664,False,False,9.9,17.5,59.5,947.2,1.9,False,2020,11,Eifel Grand Prix
+GRO,Haas F1 Team,60.0,2.0,HARD,32.0,True,1,9.0,True,,92.096,False,False,9.8,17.3,58.9,947.3,1.3,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,1.0,1.0,SOFT,1.0,True,,11.0,False,,102.829,False,False,9.0,18.0,59.2,947.4,2.7,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,2.0,1.0,SOFT,2.0,True,1,11.0,True,,96.2,False,False,8.9,18.2,58.9,947.4,2.7,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,3.0,1.0,SOFT,3.0,True,1,11.0,True,,95.082,False,False,9.2,19.1,58.2,947.4,2.5,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,4.0,1.0,SOFT,4.0,True,1,11.0,True,,94.46,False,False,9.4,18.6,58.0,947.4,0.8,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,5.0,1.0,SOFT,5.0,True,1,11.0,True,,94.619,False,False,9.3,17.7,58.4,947.5,2.4,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,6.0,1.0,SOFT,6.0,True,1,11.0,True,,94.576,False,False,9.4,17.6,58.5,947.4,1.3,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,7.0,1.0,SOFT,7.0,True,1,11.0,True,,94.664,False,False,9.3,17.2,58.4,947.4,1.9,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,8.0,1.0,SOFT,8.0,True,1,10.0,True,,94.683,False,False,9.5,17.1,58.7,947.4,1.8,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,9.0,1.0,SOFT,9.0,True,1,10.0,True,,94.666,False,False,9.7,16.8,58.0,947.4,1.7,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,10.0,1.0,SOFT,10.0,True,1,10.0,True,,94.525,False,False,9.8,16.6,57.6,947.5,1.6,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,11.0,1.0,SOFT,11.0,True,1,9.0,True,,95.056,False,False,9.8,16.3,57.8,947.4,1.2,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,12.0,1.0,SOFT,12.0,True,1,9.0,True,,95.121,False,False,9.5,15.9,58.9,947.5,2.2,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,13.0,1.0,SOFT,13.0,True,12,9.0,True,,95.304,False,False,9.5,15.9,59.5,947.3,1.5,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,14.0,1.0,SOFT,14.0,True,1,10.0,True,,96.438,False,False,9.5,15.6,59.7,947.4,1.3,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,15.0,1.0,SOFT,15.0,True,1,13.0,False,,99.023,True,False,9.6,15.6,59.9,947.4,1.4,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,16.0,2.0,MEDIUM,1.0,True,1672,15.0,False,,127.802,False,True,9.6,15.6,59.1,947.4,1.6,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,17.0,2.0,MEDIUM,2.0,True,2,14.0,True,,94.88,False,False,9.1,15.2,60.9,947.3,1.6,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,18.0,2.0,MEDIUM,3.0,True,2,14.0,True,,93.25,False,False,9.1,15.2,61.9,947.4,1.4,True,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,19.0,2.0,MEDIUM,4.0,True,21,13.0,True,,92.881,False,False,9.2,15.1,62.9,947.4,1.9,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,20.0,2.0,MEDIUM,5.0,True,1,13.0,True,,92.838,False,False,9.3,15.2,62.2,947.4,1.6,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,21.0,2.0,MEDIUM,6.0,True,1,13.0,True,,92.943,False,False,9.4,15.4,61.7,947.5,1.4,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,22.0,2.0,MEDIUM,7.0,True,1,13.0,True,,92.86,False,False,9.4,15.6,61.0,947.4,2.3,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,23.0,2.0,MEDIUM,8.0,True,1,12.0,True,,92.862,False,False,9.5,15.7,60.9,947.4,1.4,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,24.0,2.0,MEDIUM,9.0,True,1,11.0,True,,92.894,False,False,9.7,16.0,60.5,947.5,1.3,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,25.0,2.0,MEDIUM,10.0,True,1,11.0,True,,92.749,False,False,9.5,16.0,60.4,947.4,1.3,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,26.0,2.0,MEDIUM,11.0,True,1,11.0,True,,93.006,False,False,9.6,16.0,60.0,947.4,2.1,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,27.0,2.0,MEDIUM,12.0,True,1,11.0,True,,92.719,False,False,9.8,16.0,59.3,947.4,2.2,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,28.0,2.0,MEDIUM,13.0,True,1,10.0,True,,93.048,False,False,9.7,16.1,59.1,947.4,1.1,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,29.0,2.0,MEDIUM,14.0,True,1,10.0,True,,93.421,False,False,9.6,16.7,58.9,947.3,1.7,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,30.0,2.0,MEDIUM,15.0,True,1,9.0,True,,93.553,False,False,9.7,17.2,59.3,947.3,2.2,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,31.0,2.0,MEDIUM,16.0,True,1,8.0,True,,93.137,False,False,9.5,17.0,59.3,947.3,1.7,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,32.0,2.0,MEDIUM,17.0,True,1,8.0,True,,95.105,False,False,9.4,16.8,59.6,947.3,2.2,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,33.0,2.0,MEDIUM,18.0,True,1,8.0,True,,93.545,False,False,9.6,16.4,59.5,947.3,1.5,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,34.0,2.0,MEDIUM,19.0,True,1,8.0,True,,95.648,False,False,9.6,16.6,58.1,947.4,1.5,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,35.0,2.0,MEDIUM,20.0,True,1,8.0,True,,93.277,False,False,9.7,16.4,57.9,947.3,1.4,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,36.0,2.0,MEDIUM,21.0,True,1,9.0,False,,96.293,True,False,9.5,16.3,57.8,947.3,1.9,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,37.0,3.0,MEDIUM,1.0,True,1,13.0,False,,112.52,False,True,9.5,16.3,57.9,947.5,1.4,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,38.0,3.0,MEDIUM,2.0,True,1,13.0,True,,90.909,False,False,9.4,16.1,58.3,947.4,2.1,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,39.0,3.0,MEDIUM,3.0,True,1,13.0,True,,91.241,False,False,9.6,16.0,58.1,947.4,1.6,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,40.0,3.0,MEDIUM,4.0,True,1,13.0,True,,91.064,False,False,9.5,16.0,58.8,947.3,1.0,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,41.0,3.0,MEDIUM,5.0,True,1,13.0,True,,91.283,False,False,9.5,16.2,59.2,947.4,1.6,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,42.0,3.0,MEDIUM,6.0,True,1,12.0,True,,91.368,False,False,9.4,16.2,59.7,947.4,1.5,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,43.0,3.0,MEDIUM,7.0,True,12,11.0,True,,91.516,False,False,9.6,15.9,59.7,947.5,2.0,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,44.0,3.0,MEDIUM,8.0,True,24,11.0,False,,116.253,False,False,9.7,15.8,59.8,947.3,2.2,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,45.0,3.0,MEDIUM,9.0,True,4,10.0,False,,121.243,False,False,9.9,15.9,58.5,947.3,1.4,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,46.0,3.0,MEDIUM,10.0,True,4,10.0,False,,136.759,False,False,9.4,15.3,59.2,947.4,0.3,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,47.0,3.0,MEDIUM,11.0,True,4,10.0,False,,99.337,False,False,9.5,16.0,59.7,947.3,0.9,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,48.0,3.0,MEDIUM,12.0,True,4,10.0,False,,92.557,False,False,9.6,16.3,59.2,947.3,1.3,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,49.0,3.0,MEDIUM,13.0,True,41,10.0,False,,113.802,False,False,9.5,16.5,59.3,947.3,1.3,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,50.0,3.0,MEDIUM,14.0,True,1,10.0,True,,94.486,False,False,9.6,16.8,58.6,947.3,1.2,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,51.0,3.0,MEDIUM,15.0,True,1,10.0,True,,92.804,False,False,9.6,16.2,58.7,947.4,1.0,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,52.0,3.0,MEDIUM,16.0,True,1,10.0,True,,92.388,False,False,9.5,15.6,59.8,947.3,1.0,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,53.0,3.0,MEDIUM,17.0,True,1,10.0,True,,92.017,False,False,9.4,15.6,60.2,947.2,1.8,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,54.0,3.0,MEDIUM,18.0,True,1,10.0,True,,91.801,False,False,9.3,15.6,60.1,947.3,1.2,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,55.0,3.0,MEDIUM,19.0,True,1,10.0,True,,91.701,False,False,9.2,15.6,60.7,947.3,0.7,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,56.0,3.0,MEDIUM,20.0,True,1,10.0,True,,91.778,False,False,9.3,15.8,61.2,947.3,0.7,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,57.0,3.0,MEDIUM,21.0,True,1,10.0,True,,91.779,False,False,9.5,16.7,60.8,947.3,1.6,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,58.0,3.0,MEDIUM,22.0,True,1,10.0,True,,91.544,False,False,9.8,17.5,59.9,947.2,1.4,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,59.0,3.0,MEDIUM,23.0,True,1,10.0,True,,91.689,False,False,9.9,17.5,59.5,947.2,1.9,False,2020,11,Eifel Grand Prix
+GIO,Alfa Romeo Racing,60.0,3.0,MEDIUM,24.0,True,1,10.0,True,,91.88,False,False,9.8,17.3,58.9,947.3,1.3,False,2020,11,Eifel Grand Prix

@@ -1,0 +1,944 @@
+Driver,Team,LapNumber,Stint,Compound,TyreLife,FreshTyre,TrackStatus,Position,IsAccurate,Deleted,LapTimeSec,PitInLap,PitOutLap,AirTemp,TrackTemp,Humidity,Pressure,WindSpeed,Rainfall,Year,Round,EventName
+GAS,AlphaTauri,1.0,1.0,SOFT,6.0,False,1,5.0,False,,115.24,False,False,24.6,40.2,51.6,1015.1,0.1,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,2.0,1.0,SOFT,7.0,False,1,5.0,True,,109.031,False,False,24.6,40.4,53.2,1015.0,0.8,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,3.0,1.0,SOFT,8.0,False,1,5.0,True,,109.207,False,False,24.3,40.4,54.5,1015.1,0.3,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,4.0,1.0,SOFT,9.0,False,12,5.0,True,,107.938,False,False,24.4,40.8,54.4,1015.0,0.3,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,5.0,1.0,SOFT,10.0,False,1,5.0,True,,107.643,False,False,24.8,40.9,54.6,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,6.0,1.0,SOFT,11.0,False,1,5.0,True,,107.915,False,False,24.8,41.0,53.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,7.0,1.0,SOFT,12.0,False,1,5.0,True,,107.705,False,False,24.7,41.0,53.9,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,8.0,1.0,SOFT,13.0,False,1,5.0,True,,107.396,False,False,24.8,41.2,53.7,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,9.0,1.0,SOFT,14.0,False,1,4.0,True,,107.41,False,False,24.9,41.2,52.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,10.0,1.0,SOFT,15.0,False,1,4.0,True,,107.098,False,False,24.6,40.9,55.3,1014.9,0.2,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,11.0,1.0,SOFT,16.0,False,12,4.0,False,,111.282,True,False,24.7,41.4,53.3,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,12.0,2.0,HARD,1.0,True,1,6.0,False,,124.046,False,True,24.8,41.4,53.3,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,13.0,2.0,HARD,2.0,True,1,6.0,True,,107.362,False,False,24.8,41.8,52.5,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,14.0,2.0,HARD,3.0,True,1,6.0,True,,107.88,False,False,24.8,42.2,51.8,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,15.0,2.0,HARD,4.0,True,1,6.0,True,,106.929,False,False,24.6,42.0,53.0,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,16.0,2.0,HARD,5.0,True,1,6.0,True,,107.048,False,False,24.6,40.9,53.6,1014.8,0.2,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,17.0,2.0,HARD,6.0,True,1,6.0,True,,107.607,False,False,24.6,39.9,53.4,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,18.0,2.0,HARD,7.0,True,1,6.0,True,,107.353,False,False,24.7,39.5,53.6,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,19.0,2.0,HARD,8.0,True,1,5.0,True,,106.751,False,False,24.6,39.6,54.7,1014.8,0.4,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,20.0,2.0,HARD,9.0,True,1,5.0,True,,106.923,False,False,24.3,39.2,55.4,1014.8,0.6,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,21.0,2.0,HARD,10.0,True,1,5.0,True,,106.675,False,False,24.3,39.1,55.8,1014.7,0.2,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,22.0,2.0,HARD,11.0,True,1,5.0,True,,106.781,False,False,24.4,39.5,54.4,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,23.0,2.0,HARD,12.0,True,12,5.0,True,,106.625,False,False,24.4,39.5,54.4,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,24.0,2.0,HARD,13.0,True,12,5.0,True,,107.113,False,False,24.4,39.1,54.6,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,25.0,2.0,HARD,14.0,True,21,5.0,True,,106.957,False,False,24.3,37.9,55.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,26.0,2.0,HARD,15.0,True,1,5.0,True,,106.735,False,False,24.1,38.3,55.7,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,27.0,2.0,HARD,16.0,True,1,5.0,True,,106.801,False,False,24.2,38.2,55.3,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,28.0,2.0,HARD,17.0,True,1,5.0,True,,106.585,False,False,24.2,38.4,55.8,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,29.0,2.0,HARD,18.0,True,1,5.0,True,,106.362,False,False,24.3,38.1,56.3,1014.5,0.5,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,30.0,2.0,HARD,19.0,True,12,4.0,True,,106.856,False,False,24.3,38.0,56.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,31.0,2.0,HARD,20.0,True,24,4.0,False,,138.563,False,False,24.6,38.4,55.6,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,32.0,2.0,HARD,21.0,True,4,4.0,False,,170.373,False,False,24.5,38.5,55.6,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,33.0,2.0,HARD,22.0,True,4,4.0,False,,175.3,False,False,24.4,38.9,55.2,1014.4,0.1,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,34.0,2.0,HARD,23.0,True,4,4.0,False,,170.608,False,False,24.4,38.2,56.6,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,35.0,2.0,HARD,24.0,True,41,4.0,False,,181.625,False,False,24.2,38.0,57.1,1014.4,0.2,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,36.0,2.0,HARD,25.0,True,1,5.0,True,,111.912,False,False,24.1,37.3,56.7,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,37.0,2.0,HARD,26.0,True,1,5.0,True,,108.223,False,False,24.1,37.3,57.0,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,38.0,2.0,HARD,27.0,True,1,5.0,True,,106.332,False,False,24.0,36.9,58.2,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,39.0,2.0,HARD,28.0,True,1,5.0,True,,106.032,False,False,23.9,36.4,58.8,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,40.0,2.0,HARD,29.0,True,1,5.0,True,,105.38,False,False,24.0,37.4,58.6,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,41.0,2.0,HARD,30.0,True,1,5.0,True,,105.486,False,False,24.0,37.1,58.2,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,42.0,2.0,HARD,31.0,True,1,5.0,True,,105.266,False,False,24.0,36.9,58.5,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,43.0,2.0,HARD,32.0,True,1,5.0,True,,105.669,False,False,24.0,36.9,58.4,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,44.0,2.0,HARD,33.0,True,1,5.0,True,,105.22,False,False,24.1,37.2,57.6,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,45.0,2.0,HARD,34.0,True,1,5.0,True,,105.442,False,False,24.1,37.9,56.5,1014.5,0.5,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,46.0,2.0,HARD,35.0,True,1,4.0,True,,105.449,False,False,24.0,37.5,58.0,1014.5,0.6,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,47.0,2.0,HARD,36.0,True,124,4.0,False,,133.442,True,False,24.3,37.6,56.8,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,48.0,3.0,HARD,37.0,False,45,4.0,False,,186.822,True,True,24.2,37.1,57.3,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,49.0,4.0,SOFT,3.0,False,1,4.0,False,,,False,True,23.1,34.4,58.5,1014.4,0.1,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,50.0,4.0,SOFT,4.0,False,12,4.0,True,,152.574,False,False,23.1,33.9,59.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+GAS,AlphaTauri,51.0,4.0,SOFT,5.0,False,1,3.0,True,,105.588,False,False,23.0,33.5,60.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,1.0,1.0,SOFT,4.0,False,1,4.0,False,,114.523,False,False,24.6,40.2,51.6,1015.1,0.1,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,2.0,1.0,SOFT,5.0,False,1,4.0,True,,109.18,False,False,24.6,40.4,53.2,1015.0,0.8,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,3.0,1.0,SOFT,6.0,False,1,4.0,True,,108.644,False,False,24.3,40.4,54.5,1015.1,0.3,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,4.0,1.0,SOFT,7.0,False,12,4.0,True,,107.842,False,False,24.4,40.8,54.4,1015.0,0.3,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,5.0,1.0,SOFT,8.0,False,1,4.0,True,,107.157,False,False,24.8,40.9,54.6,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,6.0,1.0,SOFT,9.0,False,1,4.0,True,,107.513,False,False,24.8,41.0,53.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,7.0,1.0,SOFT,10.0,False,1,3.0,True,,107.046,False,False,24.7,41.0,53.9,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,8.0,1.0,SOFT,11.0,False,1,3.0,True,,107.273,False,False,24.8,41.2,53.7,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,9.0,1.0,SOFT,12.0,False,1,3.0,True,,107.415,False,False,24.9,41.2,52.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,10.0,1.0,SOFT,13.0,False,1,3.0,True,,106.881,False,False,24.6,40.9,55.3,1014.9,0.2,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,11.0,1.0,SOFT,14.0,False,12,2.0,True,,107.497,False,False,24.6,40.9,55.3,1014.9,0.2,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,12.0,1.0,SOFT,15.0,False,21,1.0,True,,106.8,False,False,24.8,41.4,53.3,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,13.0,1.0,SOFT,16.0,False,1,1.0,False,,109.96,True,False,24.8,41.8,52.5,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,14.0,2.0,HARD,1.0,True,1,3.0,False,,124.379,False,True,24.8,42.2,51.8,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,15.0,2.0,HARD,2.0,True,1,3.0,True,,105.868,False,False,24.6,42.0,53.0,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,16.0,2.0,HARD,3.0,True,1,3.0,True,,106.341,False,False,24.6,40.9,53.6,1014.8,0.2,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,17.0,2.0,HARD,4.0,True,1,3.0,True,,106.122,False,False,24.7,39.9,53.4,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,18.0,2.0,HARD,5.0,True,1,3.0,True,,106.063,False,False,24.7,39.5,53.6,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,19.0,2.0,HARD,6.0,True,1,2.0,True,,105.798,False,False,24.6,39.6,54.7,1014.8,0.4,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,20.0,2.0,HARD,7.0,True,1,2.0,True,,105.837,False,False,24.3,39.2,55.4,1014.8,0.6,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,21.0,2.0,HARD,8.0,True,1,2.0,True,,105.722,False,False,24.3,39.1,55.8,1014.7,0.2,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,22.0,2.0,HARD,9.0,True,1,2.0,True,,105.898,False,False,24.3,39.1,55.8,1014.7,0.2,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,23.0,2.0,HARD,10.0,True,1,2.0,True,,105.616,False,False,24.4,39.5,54.4,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,24.0,2.0,HARD,11.0,True,12,2.0,True,,105.591,False,False,24.4,39.1,54.6,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,25.0,2.0,HARD,12.0,True,12,2.0,True,,105.605,False,False,24.3,37.9,55.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,26.0,2.0,HARD,13.0,True,1,2.0,True,,106.973,False,False,24.1,38.3,55.7,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,27.0,2.0,HARD,14.0,True,1,2.0,True,,105.995,False,False,24.2,38.2,55.3,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,28.0,2.0,HARD,15.0,True,1,2.0,True,,105.86,False,False,24.2,38.4,55.8,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,29.0,2.0,HARD,16.0,True,1,2.0,True,,105.81,False,False,24.3,38.1,56.3,1014.5,0.5,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,30.0,2.0,HARD,17.0,True,1,2.0,True,,106.023,False,False,24.3,38.0,56.6,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,31.0,2.0,HARD,18.0,True,124,2.0,False,,135.567,False,False,24.4,38.0,56.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,32.0,2.0,HARD,19.0,True,4,2.0,False,,187.842,False,False,24.6,38.4,55.6,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,33.0,2.0,HARD,20.0,True,4,2.0,False,,175.36,False,False,24.4,38.9,55.2,1014.4,0.1,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,34.0,2.0,HARD,21.0,True,4,2.0,False,,173.159,False,False,24.4,38.2,56.6,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,35.0,2.0,HARD,22.0,True,41,2.0,False,,184.268,False,False,24.2,38.0,57.1,1014.4,0.2,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,36.0,2.0,HARD,23.0,True,1,2.0,True,,109.238,False,False,24.1,37.3,56.7,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,37.0,2.0,HARD,24.0,True,1,2.0,True,,106.516,False,False,24.1,37.3,57.0,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,38.0,2.0,HARD,25.0,True,1,2.0,True,,105.889,False,False,24.0,36.9,58.2,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,39.0,2.0,HARD,26.0,True,1,2.0,True,,105.405,False,False,23.9,36.4,58.8,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,40.0,2.0,HARD,27.0,True,1,2.0,True,,105.196,False,False,24.0,37.4,58.6,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,41.0,2.0,HARD,28.0,True,1,2.0,True,,104.95,False,False,24.0,37.1,58.2,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,42.0,2.0,HARD,29.0,True,1,2.0,True,,105.051,False,False,24.0,36.9,58.5,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,43.0,2.0,HARD,30.0,True,1,2.0,True,,104.794,False,False,24.0,36.9,58.4,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,44.0,2.0,HARD,31.0,True,1,2.0,True,,104.873,False,False,24.1,37.2,57.6,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,45.0,2.0,HARD,32.0,True,1,2.0,True,,104.687,False,False,24.1,37.9,56.5,1014.5,0.5,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,46.0,2.0,HARD,33.0,True,1,1.0,True,,104.735,False,False,24.0,37.5,58.0,1014.5,0.6,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,47.0,2.0,HARD,34.0,True,124,1.0,False,,136.165,True,False,24.3,37.6,56.8,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,48.0,3.0,HARD,35.0,False,45,1.0,False,,186.897,True,True,24.2,37.1,57.3,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,49.0,4.0,SOFT,6.0,False,1,1.0,False,,,False,True,23.1,34.4,58.5,1014.4,0.1,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,50.0,4.0,SOFT,7.0,False,12,1.0,True,,158.614,False,False,23.1,33.9,59.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+PER,Red Bull Racing,51.0,4.0,SOFT,8.0,False,1,1.0,True,,104.703,False,False,23.0,33.5,60.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,1.0,1.0,SOFT,4.0,False,1,7.0,False,,117.109,False,False,24.6,40.2,51.6,1015.1,0.1,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,2.0,1.0,SOFT,5.0,False,1,7.0,True,,110.062,False,False,24.6,40.4,53.2,1015.0,0.8,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,3.0,1.0,SOFT,6.0,False,1,7.0,True,,108.76,False,False,24.3,40.4,54.5,1015.1,0.3,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,4.0,1.0,SOFT,7.0,False,12,7.0,True,,108.662,False,False,24.4,40.8,54.4,1015.0,0.3,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,5.0,1.0,SOFT,8.0,False,1,7.0,True,,108.448,False,False,24.8,40.9,54.6,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,6.0,1.0,SOFT,9.0,False,1,7.0,True,,108.932,False,False,24.8,41.0,53.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,7.0,1.0,SOFT,10.0,False,1,11.0,False,,114.515,True,False,24.7,41.0,53.9,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,8.0,2.0,HARD,1.0,True,1,14.0,False,,125.508,False,True,24.8,41.2,53.7,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,9.0,2.0,HARD,2.0,True,1,14.0,True,,108.046,False,False,24.9,41.2,52.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,10.0,2.0,HARD,3.0,True,1,14.0,True,,109.436,False,False,24.6,40.9,55.3,1014.9,0.2,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,11.0,2.0,HARD,4.0,True,12,13.0,True,,109.303,False,False,24.7,41.4,53.3,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,12.0,2.0,HARD,5.0,True,1,12.0,True,,108.142,False,False,24.7,41.8,52.5,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,13.0,2.0,HARD,6.0,True,1,12.0,True,,108.233,False,False,24.8,42.2,51.8,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,14.0,2.0,HARD,7.0,True,1,11.0,True,,108.362,False,False,24.8,42.2,51.8,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,15.0,2.0,HARD,8.0,True,1,11.0,True,,108.101,False,False,24.6,42.0,53.0,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,16.0,2.0,HARD,9.0,True,1,12.0,True,,108.945,False,False,24.6,40.9,53.6,1014.8,0.2,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,17.0,2.0,HARD,10.0,True,1,12.0,True,,108.42,False,False,24.6,39.9,53.4,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,18.0,2.0,HARD,11.0,True,1,12.0,True,,108.131,False,False,24.6,39.5,53.6,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,19.0,2.0,HARD,12.0,True,1,12.0,True,,108.25,False,False,24.6,39.6,54.7,1014.8,0.4,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,20.0,2.0,HARD,13.0,True,1,12.0,True,,107.835,False,False,24.3,39.2,55.4,1014.8,0.6,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,21.0,2.0,HARD,14.0,True,1,12.0,True,,107.927,False,False,24.3,39.1,55.8,1014.7,0.2,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,22.0,2.0,HARD,15.0,True,1,12.0,True,,107.669,False,False,24.4,39.5,54.4,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,23.0,2.0,HARD,16.0,True,12,12.0,True,,107.528,False,False,24.4,39.1,54.6,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,24.0,2.0,HARD,17.0,True,12,12.0,True,,107.225,False,False,24.3,37.9,55.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,25.0,2.0,HARD,18.0,True,1,12.0,True,,107.344,False,False,24.3,37.9,55.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,26.0,2.0,HARD,19.0,True,1,13.0,True,,107.613,False,False,24.1,38.3,55.7,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,27.0,2.0,HARD,20.0,True,1,13.0,True,,108.973,False,False,24.3,38.2,55.3,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,28.0,2.0,HARD,21.0,True,1,13.0,True,,107.235,False,False,24.2,38.1,56.7,1014.6,0.4,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,29.0,2.0,HARD,22.0,True,1,13.0,True,,107.202,False,False,24.3,38.1,56.3,1014.5,0.5,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,30.0,2.0,HARD,23.0,True,124,12.0,False,,116.935,False,False,24.3,38.0,56.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,31.0,2.0,HARD,24.0,True,4,12.0,False,,147.25,False,False,24.6,38.4,55.6,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,32.0,2.0,HARD,25.0,True,4,12.0,False,,147.2,False,False,24.5,38.5,55.6,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,33.0,2.0,HARD,26.0,True,4,12.0,False,,166.667,False,False,24.4,38.9,55.2,1014.4,0.1,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,34.0,2.0,HARD,27.0,True,4,13.0,False,,164.922,True,False,24.4,38.2,56.6,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,35.0,3.0,SOFT,3.0,False,41,14.0,False,,171.11,False,True,24.2,37.8,57.0,1014.4,0.3,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,36.0,3.0,SOFT,4.0,False,1,11.0,True,,114.09,False,False,24.1,37.3,57.0,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,37.0,3.0,SOFT,5.0,False,1,11.0,True,,109.079,False,False,24.1,37.3,57.0,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,38.0,3.0,SOFT,6.0,False,1,11.0,True,,106.996,False,False,24.0,36.9,58.2,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,39.0,3.0,SOFT,7.0,False,1,11.0,True,,106.314,False,False,23.9,36.4,58.8,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,40.0,3.0,SOFT,8.0,False,1,11.0,True,,106.649,False,False,24.0,37.4,58.6,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,41.0,3.0,SOFT,9.0,False,1,11.0,True,,106.344,False,False,24.0,37.1,58.2,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,42.0,3.0,SOFT,10.0,False,1,11.0,True,,105.624,False,False,24.0,36.9,58.5,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,43.0,3.0,SOFT,11.0,False,1,11.0,True,,106.035,False,False,24.0,36.9,58.4,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,44.0,3.0,SOFT,12.0,False,1,11.0,True,,106.276,False,False,24.1,37.2,57.6,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,45.0,3.0,SOFT,13.0,False,1,11.0,True,,107.271,False,False,24.1,37.5,58.0,1014.5,0.6,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,46.0,3.0,SOFT,14.0,False,12,10.0,True,,106.73,False,False,24.0,37.5,58.0,1014.5,0.6,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,47.0,3.0,SOFT,15.0,False,24,10.0,False,,138.391,True,False,24.3,37.6,56.8,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,48.0,4.0,SOFT,16.0,False,45,10.0,False,,181.4,True,True,24.0,37.1,57.8,1014.4,0.3,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,49.0,5.0,SOFT,17.0,False,1,10.0,False,,,False,True,23.1,34.4,58.5,1014.4,0.1,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,50.0,5.0,SOFT,18.0,False,12,6.0,True,,145.01,False,False,23.1,33.9,59.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+ALO,Alpine,51.0,5.0,SOFT,19.0,False,1,6.0,True,,105.715,False,False,23.0,33.5,60.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,1.0,1.0,SOFT,4.0,False,1,1.0,False,,112.162,False,False,24.6,40.2,51.6,1015.1,0.1,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,2.0,1.0,SOFT,5.0,False,1,2.0,True,,109.672,False,False,24.6,40.4,53.2,1015.0,0.8,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,3.0,1.0,SOFT,6.0,False,1,2.0,True,,108.746,False,False,24.3,40.4,54.5,1015.1,0.3,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,4.0,1.0,SOFT,7.0,False,12,2.0,True,,107.6,False,False,24.4,40.8,54.4,1015.0,0.3,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,5.0,1.0,SOFT,8.0,False,1,2.0,True,,107.26,False,False,24.8,40.9,54.6,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,6.0,1.0,SOFT,9.0,False,1,3.0,True,,107.963,False,False,24.8,41.0,53.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,7.0,1.0,SOFT,10.0,False,1,4.0,True,,108.611,False,False,24.7,41.0,53.9,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,8.0,1.0,SOFT,11.0,False,1,4.0,True,,108.721,False,False,24.8,41.2,53.7,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,9.0,1.0,SOFT,12.0,False,1,6.0,False,,111.823,True,False,24.9,41.2,52.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,10.0,2.0,HARD,1.0,True,1,10.0,False,,123.438,False,True,24.6,40.9,55.3,1014.9,0.2,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,11.0,2.0,HARD,2.0,True,12,9.0,True,,108.105,False,False,24.7,41.4,53.3,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,12.0,2.0,HARD,3.0,True,1,7.0,True,,109.086,False,False,24.7,41.8,52.5,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,13.0,2.0,HARD,4.0,True,1,7.0,True,,108.039,False,False,24.8,41.8,52.5,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,14.0,2.0,HARD,5.0,True,1,7.0,True,,107.674,False,False,24.8,42.2,51.8,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,15.0,2.0,HARD,6.0,True,1,7.0,True,,107.272,False,False,24.6,42.0,53.0,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,16.0,2.0,HARD,7.0,True,1,7.0,True,,107.24,False,False,24.6,40.9,53.6,1014.8,0.2,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,17.0,2.0,HARD,8.0,True,1,7.0,True,,107.574,False,False,24.6,39.9,53.4,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,18.0,2.0,HARD,9.0,True,1,7.0,True,,107.204,False,False,24.7,39.5,53.6,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,19.0,2.0,HARD,10.0,True,1,6.0,True,,107.286,False,False,24.6,39.6,54.7,1014.8,0.4,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,20.0,2.0,HARD,11.0,True,1,6.0,True,,107.182,False,False,24.3,39.2,55.4,1014.8,0.6,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,21.0,2.0,HARD,12.0,True,1,6.0,True,,107.258,False,False,24.3,39.1,55.8,1014.7,0.2,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,22.0,2.0,HARD,13.0,True,1,6.0,True,,106.512,False,False,24.4,39.5,54.4,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,23.0,2.0,HARD,14.0,True,12,6.0,True,,106.358,False,False,24.4,39.5,54.4,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,24.0,2.0,HARD,15.0,True,12,6.0,True,,106.492,False,False,24.4,39.1,54.6,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,25.0,2.0,HARD,16.0,True,21,6.0,True,,106.641,False,False,24.3,37.9,55.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,26.0,2.0,HARD,17.0,True,1,6.0,True,,106.387,False,False,24.1,38.3,55.7,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,27.0,2.0,HARD,18.0,True,1,6.0,True,,106.669,False,False,24.2,38.2,55.3,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,28.0,2.0,HARD,19.0,True,1,6.0,True,,106.516,False,False,24.2,38.4,55.8,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,29.0,2.0,HARD,20.0,True,1,6.0,True,,106.178,False,False,24.3,38.1,56.3,1014.5,0.5,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,30.0,2.0,HARD,21.0,True,12,5.0,True,,106.478,False,False,24.3,38.0,56.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,31.0,2.0,HARD,22.0,True,24,5.0,False,,139.518,False,False,24.6,38.4,55.6,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,32.0,2.0,HARD,23.0,True,4,5.0,False,,171.722,False,False,24.5,38.5,55.6,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,33.0,2.0,HARD,24.0,True,4,5.0,False,,173.539,False,False,24.4,38.9,55.2,1014.4,0.1,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,34.0,2.0,HARD,25.0,True,4,5.0,False,,170.506,False,False,24.4,38.2,56.6,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,35.0,2.0,HARD,26.0,True,41,5.0,False,,180.559,False,False,24.2,38.0,57.1,1014.4,0.2,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,36.0,2.0,HARD,27.0,True,1,6.0,True,,112.944,False,False,24.1,37.3,56.7,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,37.0,2.0,HARD,28.0,True,1,6.0,True,,107.663,False,False,24.1,37.3,57.0,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,38.0,2.0,HARD,29.0,True,1,6.0,True,,106.886,False,False,24.0,36.9,58.2,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,39.0,2.0,HARD,30.0,True,1,6.0,True,,105.805,False,False,23.9,36.4,58.8,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,40.0,2.0,HARD,31.0,True,1,6.0,True,,105.753,False,False,24.0,37.4,58.6,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,41.0,2.0,HARD,32.0,True,1,6.0,True,,105.732,False,False,24.0,37.1,58.2,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,42.0,2.0,HARD,33.0,True,1,6.0,True,,105.712,False,False,24.0,36.9,58.5,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,43.0,2.0,HARD,34.0,True,1,6.0,True,,105.594,False,False,24.0,36.9,58.4,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,44.0,2.0,HARD,35.0,True,1,6.0,True,,105.78,False,False,24.1,37.2,57.6,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,45.0,2.0,HARD,36.0,True,1,6.0,True,,105.538,False,False,24.1,37.5,58.0,1014.5,0.6,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,46.0,2.0,HARD,37.0,True,1,5.0,True,,105.382,False,False,24.0,37.5,58.0,1014.5,0.6,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,47.0,2.0,HARD,38.0,True,124,5.0,False,,133.338,True,False,24.3,37.6,56.8,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,48.0,3.0,HARD,39.0,False,45,5.0,False,,185.391,True,True,24.2,37.1,57.3,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,49.0,4.0,SOFT,3.0,False,1,5.0,False,,,False,True,23.1,34.4,58.5,1014.4,0.1,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,50.0,4.0,SOFT,4.0,False,12,3.0,True,,150.922,False,False,23.1,33.9,59.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+LEC,Ferrari,51.0,4.0,SOFT,5.0,False,1,4.0,True,,106.692,False,False,23.0,33.5,60.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+STR,Aston Martin,1.0,1.0,HARD,1.0,True,1,16.0,False,,124.253,False,False,24.6,40.2,51.6,1015.1,0.1,False,2021,6,Azerbaijan Grand Prix
+STR,Aston Martin,2.0,1.0,HARD,2.0,True,1,15.0,True,,111.395,False,False,24.6,40.4,53.2,1015.0,0.8,False,2021,6,Azerbaijan Grand Prix
+STR,Aston Martin,3.0,1.0,HARD,3.0,True,1,14.0,True,,109.532,False,False,24.3,40.4,54.5,1015.1,0.3,False,2021,6,Azerbaijan Grand Prix
+STR,Aston Martin,4.0,1.0,HARD,4.0,True,12,13.0,True,,108.911,False,False,24.4,40.8,54.4,1015.0,0.3,False,2021,6,Azerbaijan Grand Prix
+STR,Aston Martin,5.0,1.0,HARD,5.0,True,1,13.0,True,,108.862,False,False,24.8,40.9,54.6,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+STR,Aston Martin,6.0,1.0,HARD,6.0,True,1,13.0,True,,108.509,False,False,24.8,41.0,53.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+STR,Aston Martin,7.0,1.0,HARD,7.0,True,1,13.0,True,,108.233,False,False,24.7,41.0,53.9,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+STR,Aston Martin,8.0,1.0,HARD,8.0,True,1,11.0,True,,108.315,False,False,24.8,41.2,53.7,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+STR,Aston Martin,9.0,1.0,HARD,9.0,True,1,11.0,True,,108.007,False,False,24.9,41.2,52.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+STR,Aston Martin,10.0,1.0,HARD,10.0,True,1,9.0,True,,108.182,False,False,24.6,40.9,55.3,1014.9,0.2,False,2021,6,Azerbaijan Grand Prix
+STR,Aston Martin,11.0,1.0,HARD,11.0,True,12,7.0,True,,108.086,False,False,24.7,41.4,53.3,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+STR,Aston Martin,12.0,1.0,HARD,12.0,True,1,5.0,True,,108.432,False,False,24.7,41.8,52.5,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+STR,Aston Martin,13.0,1.0,HARD,13.0,True,1,5.0,True,,108.095,False,False,24.8,41.8,52.5,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+STR,Aston Martin,14.0,1.0,HARD,14.0,True,1,5.0,True,,107.262,False,False,24.8,42.2,51.8,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+STR,Aston Martin,15.0,1.0,HARD,15.0,True,1,5.0,True,,106.882,False,False,24.6,42.0,53.0,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+STR,Aston Martin,16.0,1.0,HARD,16.0,True,1,5.0,True,,106.798,False,False,24.6,40.9,53.6,1014.8,0.2,False,2021,6,Azerbaijan Grand Prix
+STR,Aston Martin,17.0,1.0,HARD,17.0,True,1,5.0,True,,106.953,False,False,24.6,39.9,53.4,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+STR,Aston Martin,18.0,1.0,HARD,18.0,True,1,5.0,True,,106.752,False,False,24.7,39.5,53.6,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+STR,Aston Martin,19.0,1.0,HARD,19.0,True,1,4.0,True,,106.737,False,False,24.6,39.6,54.7,1014.8,0.4,False,2021,6,Azerbaijan Grand Prix
+STR,Aston Martin,20.0,1.0,HARD,20.0,True,1,4.0,True,,106.641,False,False,24.3,39.2,55.4,1014.8,0.6,False,2021,6,Azerbaijan Grand Prix
+STR,Aston Martin,21.0,1.0,HARD,21.0,True,1,4.0,True,,106.813,False,False,24.3,39.1,55.8,1014.7,0.2,False,2021,6,Azerbaijan Grand Prix
+STR,Aston Martin,22.0,1.0,HARD,22.0,True,1,4.0,True,,106.611,False,False,24.3,39.1,55.8,1014.7,0.2,False,2021,6,Azerbaijan Grand Prix
+STR,Aston Martin,23.0,1.0,HARD,23.0,True,12,4.0,True,,106.582,False,False,24.4,39.5,54.4,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+STR,Aston Martin,24.0,1.0,HARD,24.0,True,1,4.0,True,,106.421,False,False,24.4,39.1,54.6,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+STR,Aston Martin,25.0,1.0,HARD,25.0,True,12,4.0,True,,106.296,False,False,24.3,37.9,55.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+STR,Aston Martin,26.0,1.0,HARD,26.0,True,1,4.0,True,,106.553,False,False,24.1,38.3,55.7,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+STR,Aston Martin,27.0,1.0,HARD,27.0,True,1,4.0,True,,106.408,False,False,24.2,38.2,55.3,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+STR,Aston Martin,28.0,1.0,HARD,28.0,True,1,4.0,True,,106.207,False,False,24.2,38.4,55.8,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+STR,Aston Martin,29.0,1.0,HARD,29.0,True,1,4.0,True,,106.534,False,False,24.3,38.1,56.3,1014.5,0.5,False,2021,6,Azerbaijan Grand Prix
+STR,Aston Martin,30.0,1.0,HARD,30.0,True,124,,False,,,False,False,24.3,38.0,56.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,1.0,1.0,SOFT,7.0,False,1,8.0,False,,117.578,False,False,24.6,40.2,51.6,1015.1,0.1,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,2.0,1.0,SOFT,8.0,False,1,8.0,True,,110.071,False,False,24.6,40.4,53.2,1015.0,0.8,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,3.0,1.0,SOFT,9.0,False,1,8.0,True,,108.534,False,False,24.3,40.4,54.5,1015.1,0.3,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,4.0,1.0,SOFT,10.0,False,12,8.0,True,,108.998,False,False,24.4,40.8,54.4,1015.0,0.3,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,5.0,1.0,SOFT,11.0,False,1,8.0,True,,108.142,False,False,24.8,40.9,54.6,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,6.0,1.0,SOFT,12.0,False,1,8.0,True,,108.695,False,False,24.8,41.0,53.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,7.0,1.0,SOFT,13.0,False,1,7.0,True,,108.91,False,False,24.7,41.0,53.9,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,8.0,1.0,SOFT,14.0,False,1,7.0,True,,108.338,False,False,24.8,41.2,53.7,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,9.0,1.0,SOFT,15.0,False,1,9.0,False,,111.376,True,False,24.9,41.2,52.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,10.0,2.0,HARD,1.0,True,1,12.0,False,,125.319,False,True,24.6,40.9,55.3,1014.9,0.2,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,11.0,2.0,HARD,2.0,True,12,11.0,True,,107.98,False,False,24.7,41.4,53.3,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,12.0,2.0,HARD,3.0,True,1,9.0,True,,107.429,False,False,24.7,41.8,52.5,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,13.0,2.0,HARD,4.0,True,1,8.0,True,,107.482,False,False,24.8,42.2,51.8,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,14.0,2.0,HARD,5.0,True,1,8.0,True,,107.272,False,False,24.8,42.2,51.8,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,15.0,2.0,HARD,6.0,True,1,8.0,True,,106.842,False,False,24.6,42.0,53.0,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,16.0,2.0,HARD,7.0,True,1,8.0,True,,107.023,False,False,24.6,40.9,53.6,1014.8,0.2,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,17.0,2.0,HARD,8.0,True,1,8.0,True,,106.921,False,False,24.6,39.9,53.4,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,18.0,2.0,HARD,9.0,True,1,8.0,True,,106.684,False,False,24.6,39.5,53.6,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,19.0,2.0,HARD,10.0,True,1,8.0,True,,106.852,False,False,24.6,39.6,54.7,1014.8,0.4,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,20.0,2.0,HARD,11.0,True,1,8.0,True,,106.951,False,False,24.3,39.2,55.4,1014.8,0.6,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,21.0,2.0,HARD,12.0,True,1,8.0,True,,106.688,False,False,24.3,39.1,55.8,1014.7,0.2,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,22.0,2.0,HARD,13.0,True,1,8.0,True,,106.932,False,False,24.4,39.5,54.4,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,23.0,2.0,HARD,14.0,True,12,8.0,True,,106.615,False,False,24.4,39.5,54.4,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,24.0,2.0,HARD,15.0,True,12,8.0,True,,106.388,False,False,24.4,39.1,54.6,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,25.0,2.0,HARD,16.0,True,21,8.0,True,,106.5,False,False,24.3,37.9,55.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,26.0,2.0,HARD,17.0,True,1,8.0,True,,106.727,False,False,24.1,38.3,55.7,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,27.0,2.0,HARD,18.0,True,1,8.0,True,,106.57,False,False,24.3,38.2,55.3,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,28.0,2.0,HARD,19.0,True,1,8.0,True,,106.53,False,False,24.2,38.4,55.8,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,29.0,2.0,HARD,20.0,True,1,8.0,True,,106.64,False,False,24.3,38.1,56.3,1014.5,0.5,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,30.0,2.0,HARD,21.0,True,12,7.0,True,,107.042,False,False,24.3,38.0,56.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,31.0,2.0,HARD,22.0,True,24,7.0,False,,141.75,False,False,24.6,38.4,55.6,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,32.0,2.0,HARD,23.0,True,4,7.0,False,,167.597,False,False,24.5,38.5,55.6,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,33.0,2.0,HARD,24.0,True,4,7.0,False,,172.159,False,False,24.4,38.9,55.2,1014.4,0.1,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,34.0,2.0,HARD,25.0,True,4,7.0,False,,170.831,False,False,24.4,38.2,56.6,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,35.0,2.0,HARD,26.0,True,41,7.0,False,,178.048,False,False,24.2,37.8,57.0,1014.4,0.3,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,36.0,2.0,HARD,27.0,True,1,7.0,True,,113.216,False,False,24.1,37.3,56.7,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,37.0,2.0,HARD,28.0,True,1,7.0,True,,107.86,False,False,24.1,37.3,57.0,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,38.0,2.0,HARD,29.0,True,1,7.0,True,,106.373,False,False,24.0,36.9,58.2,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,39.0,2.0,HARD,30.0,True,1,7.0,True,,106.039,False,False,23.9,36.4,58.8,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,40.0,2.0,HARD,31.0,True,1,7.0,True,,106.099,False,False,24.0,37.4,58.6,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,41.0,2.0,HARD,32.0,True,1,7.0,True,,105.809,False,False,24.0,37.1,58.2,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,42.0,2.0,HARD,33.0,True,1,7.0,True,,105.893,False,False,24.0,36.9,58.5,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,43.0,2.0,HARD,34.0,True,1,7.0,True,,105.744,False,False,24.0,36.9,58.4,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,44.0,2.0,HARD,35.0,True,1,7.0,True,,105.894,False,False,24.1,37.2,57.6,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,45.0,2.0,HARD,36.0,True,1,7.0,True,,105.481,False,False,24.1,37.5,58.0,1014.5,0.6,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,46.0,2.0,HARD,37.0,True,1,6.0,True,,104.939,False,False,24.0,37.5,58.0,1014.5,0.6,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,47.0,2.0,HARD,38.0,True,124,6.0,False,,134.982,True,False,24.3,37.6,56.8,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,48.0,3.0,HARD,39.0,False,45,6.0,False,,185.185,True,True,24.2,37.1,57.3,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,49.0,4.0,SOFT,3.0,False,1,6.0,False,,,False,True,23.1,34.4,58.5,1014.4,0.1,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,50.0,4.0,SOFT,4.0,False,12,7.0,True,,153.32,False,False,23.1,33.9,59.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+TSU,AlphaTauri,51.0,4.0,SOFT,5.0,False,1,7.0,True,,105.401,False,False,23.0,33.5,60.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,1.0,1.0,SOFT,1.0,True,1,13.0,False,,120.631,False,False,24.6,40.2,51.6,1015.1,0.1,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,2.0,1.0,SOFT,2.0,True,1,13.0,True,,110.972,False,False,24.6,40.4,53.2,1015.0,0.8,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,3.0,1.0,SOFT,3.0,True,1,12.0,True,,110.246,False,False,24.3,40.4,54.5,1015.1,0.3,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,4.0,1.0,SOFT,4.0,True,12,12.0,True,,108.635,False,False,24.4,40.8,54.4,1015.0,0.3,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,5.0,1.0,SOFT,5.0,True,1,12.0,True,,108.401,False,False,24.8,40.9,54.6,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,6.0,1.0,SOFT,6.0,True,1,12.0,True,,108.255,False,False,24.8,41.0,53.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,7.0,1.0,SOFT,7.0,True,1,10.0,True,,108.938,False,False,24.7,41.0,53.9,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,8.0,1.0,SOFT,8.0,True,1,10.0,True,,108.211,False,False,24.8,41.2,53.7,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,9.0,1.0,SOFT,9.0,True,1,10.0,True,,108.407,False,False,24.9,41.2,52.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,10.0,1.0,SOFT,10.0,True,1,8.0,True,,108.715,False,False,24.6,40.9,55.3,1014.9,0.2,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,11.0,1.0,SOFT,11.0,True,12,8.0,False,,112.582,True,False,24.7,41.4,53.3,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,12.0,2.0,HARD,1.0,True,1,13.0,False,,125.143,False,True,24.7,41.8,52.5,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,13.0,2.0,HARD,2.0,True,1,13.0,True,,107.98,False,False,24.8,42.2,51.8,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,14.0,2.0,HARD,3.0,True,1,12.0,True,,107.58,False,False,24.7,42.0,53.0,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,15.0,2.0,HARD,4.0,True,1,12.0,True,,106.981,False,False,24.6,42.0,53.0,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,16.0,2.0,HARD,5.0,True,1,11.0,True,,107.324,False,False,24.6,40.9,53.6,1014.8,0.2,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,17.0,2.0,HARD,6.0,True,1,11.0,True,,107.822,False,False,24.6,39.9,53.4,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,18.0,2.0,HARD,7.0,True,1,11.0,True,,107.2,False,False,24.6,39.5,53.6,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,19.0,2.0,HARD,8.0,True,1,11.0,True,,106.779,False,False,24.6,39.6,54.7,1014.8,0.4,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,20.0,2.0,HARD,9.0,True,1,11.0,True,,107.023,False,False,24.3,39.2,55.4,1014.8,0.6,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,21.0,2.0,HARD,10.0,True,1,11.0,True,,107.034,False,False,24.3,39.1,55.8,1014.7,0.2,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,22.0,2.0,HARD,11.0,True,1,11.0,True,,106.741,False,False,24.4,39.5,54.4,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,23.0,2.0,HARD,12.0,True,12,11.0,True,,106.759,False,False,24.4,39.1,54.6,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,24.0,2.0,HARD,13.0,True,12,11.0,True,,106.731,False,False,24.4,39.1,54.6,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,25.0,2.0,HARD,14.0,True,1,11.0,True,,107.021,False,False,24.3,37.9,55.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,26.0,2.0,HARD,15.0,True,1,11.0,True,,106.596,False,False,24.1,38.3,55.7,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,27.0,2.0,HARD,16.0,True,1,11.0,True,,106.567,False,False,24.3,38.2,55.3,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,28.0,2.0,HARD,17.0,True,1,11.0,True,,106.82,False,False,24.2,38.4,55.8,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,29.0,2.0,HARD,18.0,True,1,11.0,True,,106.549,False,False,24.3,38.1,56.3,1014.5,0.5,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,30.0,2.0,HARD,19.0,True,12,10.0,True,,107.757,False,False,24.3,38.0,56.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,31.0,2.0,HARD,20.0,True,24,10.0,False,,148.09,False,False,24.6,38.4,55.6,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,32.0,2.0,HARD,21.0,True,4,10.0,False,,157.575,False,False,24.5,38.5,55.6,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,33.0,2.0,HARD,22.0,True,4,10.0,False,,173.493,False,False,24.4,38.9,55.2,1014.4,0.1,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,34.0,2.0,HARD,23.0,True,4,10.0,False,,165.961,False,False,24.4,38.2,56.6,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,35.0,2.0,HARD,24.0,True,41,10.0,False,,173.628,False,False,24.2,37.8,57.0,1014.4,0.3,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,36.0,2.0,HARD,25.0,True,1,10.0,True,,114.044,False,False,24.1,37.3,56.7,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,37.0,2.0,HARD,26.0,True,1,10.0,True,,109.082,False,False,24.1,37.3,57.0,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,38.0,2.0,HARD,27.0,True,1,10.0,True,,107.29,False,False,24.0,36.9,58.2,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,39.0,2.0,HARD,28.0,True,1,10.0,True,,106.295,False,False,23.9,36.4,58.8,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,40.0,2.0,HARD,29.0,True,1,10.0,True,,106.101,False,False,24.0,37.4,58.6,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,41.0,2.0,HARD,30.0,True,1,10.0,True,,106.009,False,False,24.0,37.1,58.2,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,42.0,2.0,HARD,31.0,True,1,10.0,True,,105.923,False,False,24.0,36.9,58.5,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,43.0,2.0,HARD,32.0,True,1,10.0,True,,105.713,False,False,24.0,36.9,58.4,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,44.0,2.0,HARD,33.0,True,1,10.0,True,,105.779,False,False,24.1,37.2,57.6,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,45.0,2.0,HARD,34.0,True,1,10.0,True,,106.053,False,False,24.1,37.5,58.0,1014.5,0.6,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,46.0,2.0,HARD,35.0,True,12,9.0,True,,106.541,False,False,24.0,37.5,58.0,1014.5,0.6,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,47.0,2.0,HARD,36.0,True,24,9.0,False,,139.455,True,False,24.3,37.6,56.8,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,48.0,3.0,HARD,37.0,False,45,9.0,False,,180.019,True,True,24.2,37.1,57.3,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,49.0,4.0,SOFT,3.0,False,1,9.0,False,,,False,True,23.1,34.4,58.5,1014.4,0.1,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,50.0,4.0,SOFT,4.0,False,12,9.0,True,,149.461,False,False,23.1,33.9,59.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+RIC,McLaren,51.0,4.0,SOFT,5.0,False,1,9.0,True,,106.618,False,False,23.0,33.5,60.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+OCO,Alpine,1.0,1.0,SOFT,1.0,True,1,11.0,False,,120.049,False,False,24.6,40.2,51.6,1015.1,0.1,False,2021,6,Azerbaijan Grand Prix
+OCO,Alpine,2.0,1.0,SOFT,2.0,True,1,11.0,True,,110.85,False,False,24.6,40.4,53.2,1015.0,0.8,False,2021,6,Azerbaijan Grand Prix
+OCO,Alpine,3.0,1.0,SOFT,3.0,True,1,18.0,False,,130.806,True,False,24.3,40.4,54.5,1015.1,0.3,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,1.0,1.0,SOFT,2.0,False,1,3.0,False,,113.236,False,False,24.6,40.2,51.6,1015.1,0.1,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,2.0,1.0,SOFT,3.0,False,1,3.0,True,,109.55,False,False,24.6,40.4,53.2,1015.0,0.8,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,3.0,1.0,SOFT,4.0,False,1,3.0,True,,108.04,False,False,24.3,40.4,54.5,1015.1,0.3,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,4.0,1.0,SOFT,5.0,False,12,3.0,True,,107.826,False,False,24.4,40.8,54.4,1015.0,0.3,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,5.0,1.0,SOFT,6.0,False,1,3.0,True,,107.107,False,False,24.8,40.9,54.6,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,6.0,1.0,SOFT,7.0,False,1,2.0,True,,107.548,False,False,24.8,41.0,53.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,7.0,1.0,SOFT,8.0,False,1,2.0,True,,107.218,False,False,24.7,41.0,53.9,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,8.0,1.0,SOFT,9.0,False,1,2.0,True,,107.149,False,False,24.8,41.2,53.7,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,9.0,1.0,SOFT,10.0,False,1,2.0,True,,107.125,False,False,24.9,41.2,52.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,10.0,1.0,SOFT,11.0,False,1,2.0,True,,107.295,False,False,24.6,40.9,55.3,1014.9,0.2,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,11.0,1.0,SOFT,12.0,False,12,1.0,True,,107.327,False,False,24.6,40.9,55.3,1014.9,0.2,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,12.0,1.0,SOFT,13.0,False,21,2.0,False,,110.389,True,False,24.8,41.4,53.3,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,13.0,2.0,HARD,1.0,True,1,3.0,False,,122.951,False,True,24.8,41.8,52.5,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,14.0,2.0,HARD,2.0,True,1,2.0,True,,106.192,False,False,24.8,42.2,51.8,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,15.0,2.0,HARD,3.0,True,1,2.0,True,,106.385,False,False,24.6,42.0,53.0,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,16.0,2.0,HARD,4.0,True,1,2.0,True,,105.741,False,False,24.6,40.9,53.6,1014.8,0.2,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,17.0,2.0,HARD,5.0,True,1,2.0,True,,105.92,False,False,24.7,39.9,53.4,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,18.0,2.0,HARD,6.0,True,1,1.0,True,,106.101,False,False,24.7,39.5,53.6,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,19.0,2.0,HARD,7.0,True,1,1.0,True,,105.897,False,False,24.6,39.6,54.7,1014.8,0.4,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,20.0,2.0,HARD,8.0,True,1,1.0,True,,105.966,False,False,24.3,39.2,55.4,1014.8,0.6,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,21.0,2.0,HARD,9.0,True,1,1.0,True,,105.705,False,False,24.3,39.2,55.4,1014.8,0.6,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,22.0,2.0,HARD,10.0,True,1,1.0,True,,105.775,False,False,24.3,39.1,55.8,1014.7,0.2,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,23.0,2.0,HARD,11.0,True,1,1.0,True,,105.676,False,False,24.4,39.5,54.4,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,24.0,2.0,HARD,12.0,True,12,1.0,True,,105.456,False,False,24.4,39.1,54.6,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,25.0,2.0,HARD,13.0,True,12,1.0,True,,105.415,False,False,24.3,37.9,55.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,26.0,2.0,HARD,14.0,True,1,1.0,True,,105.352,False,False,24.1,38.3,55.7,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,27.0,2.0,HARD,15.0,True,1,1.0,True,,105.452,False,False,24.2,38.2,55.3,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,28.0,2.0,HARD,16.0,True,1,1.0,True,,105.55,False,False,24.2,38.4,55.8,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,29.0,2.0,HARD,17.0,True,1,1.0,True,,105.394,False,False,24.3,38.1,56.3,1014.5,0.5,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,30.0,2.0,HARD,18.0,True,1,1.0,True,,105.653,False,False,24.3,38.0,56.6,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,31.0,2.0,HARD,19.0,True,124,1.0,False,,132.177,False,False,24.4,38.0,56.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,32.0,2.0,HARD,20.0,True,4,1.0,False,,197.279,False,False,24.6,38.4,55.6,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,33.0,2.0,HARD,21.0,True,4,1.0,False,,175.319,False,False,24.4,38.9,55.2,1014.4,0.1,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,34.0,2.0,HARD,22.0,True,4,1.0,False,,172.599,False,False,24.4,38.1,56.0,1014.4,0.3,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,35.0,2.0,HARD,23.0,True,41,1.0,False,,185.197,False,False,24.2,38.0,57.1,1014.4,0.2,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,36.0,2.0,HARD,24.0,True,1,1.0,True,,107.649,False,False,24.1,37.3,56.7,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,37.0,2.0,HARD,25.0,True,1,1.0,True,,105.752,False,False,24.1,37.3,57.0,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,38.0,2.0,HARD,26.0,True,1,1.0,True,,105.326,False,False,24.0,36.9,58.2,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,39.0,2.0,HARD,27.0,True,1,1.0,True,,105.125,False,False,23.9,36.4,58.8,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,40.0,2.0,HARD,28.0,True,1,1.0,True,,104.805,False,False,24.0,37.4,58.6,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,41.0,2.0,HARD,29.0,True,1,1.0,True,,104.861,False,False,24.0,37.1,58.2,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,42.0,2.0,HARD,30.0,True,1,1.0,True,,105.186,False,False,24.0,36.9,58.5,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,43.0,2.0,HARD,31.0,True,1,1.0,True,,104.929,False,False,24.0,36.9,58.4,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,44.0,2.0,HARD,32.0,True,1,1.0,True,,104.481,False,False,24.1,37.2,57.6,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,45.0,2.0,HARD,33.0,True,1,1.0,True,,104.488,False,False,24.1,37.9,56.5,1014.5,0.5,False,2021,6,Azerbaijan Grand Prix
+VER,Red Bull Racing,46.0,2.0,HARD,34.0,True,124,,False,,,False,False,24.0,37.5,58.0,1014.5,0.6,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,1.0,1.0,SOFT,4.0,False,1,12.0,False,,120.202,False,False,24.6,40.2,51.6,1015.1,0.1,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,2.0,1.0,SOFT,5.0,False,1,12.0,True,,111.296,False,False,24.6,40.4,53.2,1015.0,0.8,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,3.0,1.0,SOFT,6.0,False,1,11.0,True,,109.911,False,False,24.3,40.4,54.5,1015.1,0.3,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,4.0,1.0,SOFT,7.0,False,12,11.0,True,,107.49,False,False,24.4,40.8,54.4,1015.0,0.3,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,5.0,1.0,SOFT,8.0,False,1,11.0,True,,109.001,False,False,24.8,40.9,54.6,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,6.0,1.0,SOFT,9.0,False,1,11.0,True,,108.772,False,False,24.8,41.0,53.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,7.0,1.0,SOFT,10.0,False,1,12.0,False,,112.031,True,False,24.7,41.0,53.9,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,8.0,2.0,HARD,1.0,True,1,17.0,False,,124.045,False,True,24.8,41.2,53.7,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,9.0,2.0,HARD,2.0,True,1,15.0,True,,107.474,False,False,24.9,41.2,52.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,10.0,2.0,HARD,3.0,True,1,13.0,True,,106.978,False,False,24.6,40.9,55.3,1014.9,0.2,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,11.0,2.0,HARD,4.0,True,12,12.0,True,,108.712,False,False,24.7,41.4,53.3,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,12.0,2.0,HARD,5.0,True,1,10.0,True,,107.556,False,False,24.7,41.8,52.5,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,13.0,2.0,HARD,6.0,True,1,9.0,True,,107.478,False,False,24.8,42.2,51.8,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,14.0,2.0,HARD,7.0,True,1,9.0,True,,107.256,False,False,24.8,42.2,51.8,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,15.0,2.0,HARD,8.0,True,1,9.0,True,,107.313,False,False,24.6,42.0,53.0,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,16.0,2.0,HARD,9.0,True,1,9.0,True,,106.845,False,False,24.6,40.9,53.6,1014.8,0.2,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,17.0,2.0,HARD,10.0,True,1,9.0,True,,106.758,False,False,24.6,39.9,53.4,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,18.0,2.0,HARD,11.0,True,1,9.0,True,,106.767,False,False,24.6,39.5,53.6,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,19.0,2.0,HARD,12.0,True,1,9.0,True,,106.424,False,False,24.6,39.6,54.7,1014.8,0.4,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,20.0,2.0,HARD,13.0,True,1,9.0,True,,107.001,False,False,24.3,39.2,55.4,1014.8,0.6,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,21.0,2.0,HARD,14.0,True,1,9.0,True,,107.261,False,False,24.3,39.1,55.8,1014.7,0.2,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,22.0,2.0,HARD,15.0,True,1,9.0,True,,106.879,False,False,24.4,39.5,54.4,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,23.0,2.0,HARD,16.0,True,12,9.0,True,,106.448,False,False,24.4,39.5,54.4,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,24.0,2.0,HARD,17.0,True,12,9.0,True,,106.566,False,False,24.4,39.1,54.6,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,25.0,2.0,HARD,18.0,True,1,9.0,True,,106.559,False,False,24.3,37.9,55.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,26.0,2.0,HARD,19.0,True,1,9.0,True,,106.613,False,False,24.1,38.3,55.7,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,27.0,2.0,HARD,20.0,True,1,9.0,True,,106.536,False,False,24.3,38.2,55.3,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,28.0,2.0,HARD,21.0,True,1,9.0,True,,106.458,False,False,24.2,38.4,55.8,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,29.0,2.0,HARD,22.0,True,1,9.0,True,,106.67,False,False,24.3,38.1,56.3,1014.5,0.5,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,30.0,2.0,HARD,23.0,True,12,8.0,True,,108.166,False,False,24.3,38.0,56.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,31.0,2.0,HARD,24.0,True,24,8.0,False,,151.344,False,False,24.6,38.4,55.6,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,32.0,2.0,HARD,25.0,True,4,8.0,False,,157.751,False,False,24.5,38.5,55.6,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,33.0,2.0,HARD,26.0,True,4,8.0,False,,174.646,False,False,24.4,38.9,55.2,1014.4,0.1,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,34.0,2.0,HARD,27.0,True,4,8.0,False,,166.614,False,False,24.4,38.2,56.6,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,35.0,2.0,HARD,28.0,True,41,8.0,False,,176.989,False,False,24.2,37.8,57.0,1014.4,0.3,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,36.0,2.0,HARD,29.0,True,1,8.0,True,,113.425,False,False,24.1,37.3,56.7,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,37.0,2.0,HARD,30.0,True,1,8.0,True,,108.098,False,False,24.1,37.3,57.0,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,38.0,2.0,HARD,31.0,True,1,8.0,True,,106.777,False,False,24.0,36.9,58.2,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,39.0,2.0,HARD,32.0,True,1,8.0,True,,106.075,False,False,23.9,36.4,58.8,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,40.0,2.0,HARD,33.0,True,1,8.0,True,,106.1,False,False,24.0,37.4,58.6,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,41.0,2.0,HARD,34.0,True,1,8.0,True,,105.326,False,False,24.0,37.1,58.2,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,42.0,2.0,HARD,35.0,True,1,8.0,True,,105.603,False,False,24.0,36.9,58.5,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,43.0,2.0,HARD,36.0,True,1,8.0,True,,105.83,False,False,24.0,36.9,58.4,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,44.0,2.0,HARD,37.0,True,1,8.0,True,,106.602,False,False,24.1,37.2,57.6,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,45.0,2.0,HARD,38.0,True,1,8.0,True,,105.917,False,False,24.1,37.5,58.0,1014.5,0.6,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,46.0,2.0,HARD,39.0,True,12,7.0,True,,106.085,False,False,24.0,37.5,58.0,1014.5,0.6,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,47.0,2.0,HARD,40.0,True,24,7.0,False,,134.859,True,False,24.3,37.6,56.8,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,48.0,3.0,HARD,41.0,False,45,7.0,False,,184.653,True,True,24.2,37.1,57.3,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,49.0,4.0,SOFT,3.0,False,1,7.0,False,,,False,True,23.1,34.4,58.5,1014.4,0.1,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,50.0,4.0,SOFT,4.0,False,12,5.0,True,,147.891,False,False,23.1,33.9,59.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+NOR,McLaren,51.0,4.0,SOFT,5.0,False,1,5.0,True,,106.663,False,False,23.0,33.5,60.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,1.0,1.0,SOFT,5.0,False,1,2.0,False,,112.533,False,False,24.6,40.2,51.6,1015.1,0.1,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,2.0,1.0,SOFT,6.0,False,1,1.0,True,,109.236,False,False,24.6,40.4,53.2,1015.0,0.8,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,3.0,1.0,SOFT,7.0,False,1,1.0,True,,108.06,False,False,24.3,40.4,54.5,1015.1,0.3,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,4.0,1.0,SOFT,8.0,False,12,1.0,True,,107.462,False,False,24.4,40.8,54.4,1015.0,0.3,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,5.0,1.0,SOFT,9.0,False,1,1.0,True,,107.642,False,False,24.8,40.9,54.6,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,6.0,1.0,SOFT,10.0,False,1,1.0,True,,107.394,False,False,24.8,41.0,53.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,7.0,1.0,SOFT,11.0,False,1,1.0,True,,107.056,False,False,24.7,41.0,53.9,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,8.0,1.0,SOFT,12.0,False,1,1.0,True,,107.084,False,False,24.8,41.2,53.7,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,9.0,1.0,SOFT,13.0,False,1,1.0,True,,107.399,False,False,24.9,41.2,52.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,10.0,1.0,SOFT,14.0,False,1,1.0,True,,107.441,False,False,24.6,40.9,55.3,1014.9,0.2,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,11.0,1.0,SOFT,15.0,False,12,3.0,False,,111.218,True,False,24.6,40.9,55.3,1014.9,0.2,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,12.0,2.0,HARD,1.0,True,1,4.0,False,,126.683,False,True,24.8,41.4,53.3,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,13.0,2.0,HARD,2.0,True,1,4.0,True,,106.6,False,False,24.8,41.8,52.5,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,14.0,2.0,HARD,3.0,True,1,4.0,True,,106.67,False,False,24.8,42.2,51.8,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,15.0,2.0,HARD,4.0,True,1,4.0,True,,106.913,False,False,24.6,42.0,53.0,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,16.0,2.0,HARD,5.0,True,1,4.0,True,,105.675,False,False,24.6,40.9,53.6,1014.8,0.2,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,17.0,2.0,HARD,6.0,True,1,4.0,True,,106.145,False,False,24.7,39.9,53.4,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,18.0,2.0,HARD,7.0,True,1,4.0,True,,105.763,False,False,24.7,39.5,53.6,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,19.0,2.0,HARD,8.0,True,1,3.0,True,,106.229,False,False,24.6,39.6,54.7,1014.8,0.4,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,20.0,2.0,HARD,9.0,True,1,3.0,True,,105.91,False,False,24.3,39.2,55.4,1014.8,0.6,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,21.0,2.0,HARD,10.0,True,1,3.0,True,,105.814,False,False,24.3,39.1,55.8,1014.7,0.2,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,22.0,2.0,HARD,11.0,True,1,3.0,True,,106.116,False,False,24.3,39.1,55.8,1014.7,0.2,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,23.0,2.0,HARD,12.0,True,1,3.0,True,,106.379,False,False,24.4,39.5,54.4,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,24.0,2.0,HARD,13.0,True,12,3.0,True,,106.283,False,False,24.4,39.1,54.6,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,25.0,2.0,HARD,14.0,True,12,3.0,True,,105.62,False,False,24.3,37.9,55.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,26.0,2.0,HARD,15.0,True,1,3.0,True,,106.044,False,False,24.1,38.3,55.7,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,27.0,2.0,HARD,16.0,True,1,3.0,True,,106.346,False,False,24.2,38.2,55.3,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,28.0,2.0,HARD,17.0,True,1,3.0,True,,106.101,False,False,24.2,38.4,55.8,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,29.0,2.0,HARD,18.0,True,1,3.0,True,,105.846,False,False,24.3,38.1,56.3,1014.5,0.5,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,30.0,2.0,HARD,19.0,True,1,3.0,True,,105.592,False,False,24.3,38.0,56.6,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,31.0,2.0,HARD,20.0,True,124,3.0,False,,138.41,False,False,24.4,38.0,56.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,32.0,2.0,HARD,21.0,True,4,3.0,False,,184.722,False,False,24.5,38.5,55.6,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,33.0,2.0,HARD,22.0,True,4,3.0,False,,175.025,False,False,24.4,38.9,55.2,1014.4,0.1,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,34.0,2.0,HARD,23.0,True,4,3.0,False,,172.744,False,False,24.4,38.2,56.6,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,35.0,2.0,HARD,24.0,True,41,3.0,False,,183.419,False,False,24.2,38.0,57.1,1014.4,0.2,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,36.0,2.0,HARD,25.0,True,1,3.0,True,,110.101,False,False,24.1,37.3,56.7,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,37.0,2.0,HARD,26.0,True,1,3.0,True,,106.514,False,False,24.1,37.3,57.0,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,38.0,2.0,HARD,27.0,True,1,3.0,True,,105.215,False,False,24.0,36.9,58.2,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,39.0,2.0,HARD,28.0,True,1,3.0,True,,106.02,False,False,23.9,36.4,58.8,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,40.0,2.0,HARD,29.0,True,1,3.0,True,,105.019,False,False,24.0,37.4,58.6,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,41.0,2.0,HARD,30.0,True,1,3.0,True,,105.027,False,False,24.0,37.1,58.2,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,42.0,2.0,HARD,31.0,True,1,3.0,True,,105.258,False,False,24.0,36.9,58.5,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,43.0,2.0,HARD,32.0,True,1,3.0,True,,104.769,False,False,24.0,36.9,58.4,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,44.0,2.0,HARD,33.0,True,1,3.0,True,,104.779,False,False,24.1,37.2,57.6,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,45.0,2.0,HARD,34.0,True,1,3.0,True,,104.857,False,False,24.1,37.9,56.5,1014.5,0.5,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,46.0,2.0,HARD,35.0,True,1,2.0,True,,105.104,False,False,24.0,37.5,58.0,1014.5,0.6,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,47.0,2.0,HARD,36.0,True,124,2.0,False,,135.406,True,False,24.3,37.6,56.8,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,48.0,3.0,HARD,37.0,False,45,2.0,False,,187.588,True,True,24.2,37.1,57.3,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,49.0,4.0,SOFT,5.0,False,1,2.0,False,,,False,True,23.1,34.4,58.5,1014.4,0.1,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,50.0,4.0,SOFT,6.0,False,12,16.0,True,,168.918,False,False,23.1,33.9,59.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+HAM,Mercedes,51.0,4.0,SOFT,7.0,False,1,16.0,True,,111.085,False,False,23.0,33.5,60.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,1.0,1.0,SOFT,1.0,True,1,18.0,False,,125.671,False,False,24.6,40.2,51.6,1015.1,0.1,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,2.0,1.0,SOFT,2.0,True,1,17.0,True,,112.393,False,False,24.4,40.4,54.5,1015.1,0.3,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,3.0,1.0,SOFT,3.0,True,1,16.0,True,,110.49,False,False,24.3,40.4,54.5,1015.1,0.3,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,4.0,1.0,SOFT,4.0,True,12,16.0,True,,110.588,False,False,24.4,40.8,54.4,1015.0,0.3,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,5.0,1.0,SOFT,5.0,True,1,16.0,True,,110.103,False,False,24.8,40.9,54.6,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,6.0,1.0,SOFT,6.0,True,1,16.0,True,,109.707,False,False,24.8,41.0,53.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,7.0,1.0,SOFT,7.0,True,1,16.0,True,,109.824,False,False,24.7,41.0,53.9,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,8.0,1.0,SOFT,8.0,True,1,16.0,False,,113.586,True,False,24.8,41.4,53.8,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,9.0,2.0,HARD,1.0,True,1,19.0,False,,128.615,False,True,24.9,41.2,52.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,10.0,2.0,HARD,2.0,True,1,18.0,True,,107.915,False,False,24.6,40.9,55.3,1014.9,0.2,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,11.0,2.0,HARD,3.0,True,12,18.0,True,,109.616,False,False,24.7,41.4,53.3,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,12.0,2.0,HARD,4.0,True,1,18.0,True,,108.415,False,False,24.7,41.8,52.5,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,13.0,2.0,HARD,5.0,True,1,18.0,True,,108.642,False,False,24.8,42.2,51.8,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,14.0,2.0,HARD,6.0,True,1,18.0,True,,108.641,False,False,24.7,42.0,53.0,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,15.0,2.0,HARD,7.0,True,1,18.0,True,,108.383,False,False,24.7,40.9,53.6,1014.8,0.2,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,16.0,2.0,HARD,8.0,True,1,18.0,True,,108.469,False,False,24.6,40.9,53.6,1014.8,0.2,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,17.0,2.0,HARD,9.0,True,1,18.0,True,,108.203,False,False,24.6,39.9,53.4,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,18.0,2.0,HARD,10.0,True,1,18.0,True,,108.595,False,False,24.6,39.5,53.6,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,19.0,2.0,HARD,11.0,True,1,18.0,True,,108.035,False,False,24.6,39.6,54.7,1014.8,0.4,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,20.0,2.0,HARD,12.0,True,1,18.0,True,,107.971,False,False,24.3,39.2,55.4,1014.8,0.6,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,21.0,2.0,HARD,13.0,True,1,18.0,True,,107.842,False,False,24.3,39.1,55.8,1014.7,0.2,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,22.0,2.0,HARD,14.0,True,1,18.0,True,,108.363,False,False,24.4,39.5,54.4,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,23.0,2.0,HARD,15.0,True,12,18.0,True,,107.844,False,False,24.4,39.1,54.6,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,24.0,2.0,HARD,16.0,True,12,18.0,True,,108.157,False,False,24.3,37.9,55.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,25.0,2.0,HARD,17.0,True,1,18.0,True,,107.834,False,False,24.1,38.3,55.7,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,26.0,2.0,HARD,18.0,True,1,18.0,True,,107.943,False,False,24.1,38.3,55.7,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,27.0,2.0,HARD,19.0,True,1,18.0,True,,108.519,False,False,24.3,38.2,55.3,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,28.0,2.0,HARD,20.0,True,1,18.0,True,,108.489,False,False,24.2,38.1,56.7,1014.6,0.4,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,29.0,2.0,HARD,21.0,True,1,18.0,True,,108.33,False,False,24.3,38.0,56.6,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,30.0,2.0,HARD,22.0,True,124,17.0,False,,129.562,False,False,24.4,38.0,56.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,31.0,2.0,HARD,23.0,True,4,17.0,False,,149.746,False,False,24.6,38.4,55.6,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,32.0,2.0,HARD,24.0,True,4,17.0,False,,129.207,False,False,24.5,38.5,55.6,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,33.0,2.0,HARD,25.0,True,4,17.0,False,,154.221,False,False,24.4,38.6,56.2,1014.4,0.3,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,34.0,2.0,HARD,26.0,True,4,17.0,False,,158.945,True,False,24.4,38.2,56.6,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,35.0,3.0,SOFT,3.0,False,41,17.0,False,,,False,True,24.2,37.8,57.0,1014.4,0.3,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,36.0,3.0,SOFT,4.0,False,1,17.0,True,,108.452,False,False,24.1,37.3,57.0,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,37.0,3.0,SOFT,5.0,False,1,17.0,True,,109.281,False,False,24.1,37.3,57.0,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,38.0,3.0,SOFT,6.0,False,1,17.0,True,,108.709,False,False,24.0,36.9,58.2,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,39.0,3.0,SOFT,7.0,False,1,17.0,True,,107.784,False,False,23.9,36.4,58.8,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,40.0,3.0,SOFT,8.0,False,1,17.0,True,,108.272,False,False,24.0,37.4,58.6,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,41.0,3.0,SOFT,9.0,False,1,17.0,True,,107.624,False,False,24.0,37.1,58.2,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,42.0,3.0,SOFT,10.0,False,1,17.0,True,,107.89,False,False,24.0,36.9,58.5,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,43.0,3.0,SOFT,11.0,False,1,17.0,True,,108.923,False,False,24.0,36.9,58.4,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,44.0,3.0,SOFT,12.0,False,1,17.0,False,,113.919,True,False,24.1,37.2,57.6,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,45.0,4.0,SOFT,3.0,False,1,17.0,False,,126.429,False,True,24.1,37.5,58.0,1014.5,0.6,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,46.0,4.0,SOFT,4.0,False,12,16.0,True,,112.849,False,False,24.1,37.3,57.6,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,47.0,4.0,SOFT,5.0,False,24,16.0,False,,151.357,True,False,24.3,37.6,56.8,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,48.0,5.0,SOFT,6.0,False,45,16.0,False,,161.097,True,True,24.0,36.8,58.1,1014.5,0.6,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,49.0,6.0,SOFT,4.0,False,1,15.0,False,,,False,True,23.1,34.4,58.5,1014.4,0.1,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,50.0,6.0,SOFT,5.0,False,12,15.0,True,,117.941,False,False,23.1,33.9,59.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+MSC,Haas F1 Team,51.0,6.0,SOFT,6.0,False,1,14.0,True,,107.769,False,False,23.0,33.5,60.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,1.0,1.0,SOFT,1.0,True,1,9.0,False,,118.358,False,False,24.6,40.2,51.6,1015.1,0.1,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,2.0,1.0,SOFT,2.0,True,1,9.0,True,,110.157,False,False,24.6,40.4,53.2,1015.0,0.8,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,3.0,1.0,SOFT,3.0,True,1,9.0,True,,109.02,False,False,24.3,40.4,54.5,1015.1,0.3,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,4.0,1.0,SOFT,4.0,True,12,9.0,True,,108.427,False,False,24.4,40.8,54.4,1015.0,0.3,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,5.0,1.0,SOFT,5.0,True,1,9.0,True,,108.787,False,False,24.8,40.9,54.6,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,6.0,1.0,SOFT,6.0,True,1,9.0,True,,108.717,False,False,24.8,41.0,53.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,7.0,1.0,SOFT,7.0,True,1,8.0,True,,108.43,False,False,24.7,41.0,53.9,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,8.0,1.0,SOFT,8.0,True,1,8.0,True,,108.189,False,False,24.8,41.2,53.7,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,9.0,1.0,SOFT,9.0,True,1,7.0,True,,109.127,False,False,24.9,41.2,52.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,10.0,1.0,SOFT,10.0,True,1,6.0,True,,107.658,False,False,24.6,40.9,55.3,1014.9,0.2,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,11.0,1.0,SOFT,11.0,True,12,5.0,True,,107.274,False,False,24.7,41.4,53.3,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,12.0,1.0,SOFT,12.0,True,1,3.0,True,,107.065,False,False,24.8,41.4,53.3,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,13.0,1.0,SOFT,13.0,True,1,2.0,True,,107.184,False,False,24.8,41.8,52.5,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,14.0,1.0,SOFT,14.0,True,1,1.0,True,,106.852,False,False,24.8,42.2,51.8,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,15.0,1.0,SOFT,15.0,True,1,1.0,True,,106.643,False,False,24.6,42.0,53.0,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,16.0,1.0,SOFT,16.0,True,1,1.0,True,,106.609,False,False,24.6,40.9,53.6,1014.8,0.2,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,17.0,1.0,SOFT,17.0,True,1,1.0,True,,106.582,False,False,24.7,39.9,53.4,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,18.0,1.0,SOFT,18.0,True,1,2.0,False,,110.359,True,False,24.7,39.5,53.6,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,19.0,2.0,HARD,1.0,True,1,7.0,False,,122.792,False,True,24.6,39.6,54.7,1014.8,0.4,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,20.0,2.0,HARD,2.0,True,1,7.0,True,,106.527,False,False,24.3,39.2,55.4,1014.8,0.6,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,21.0,2.0,HARD,3.0,True,1,7.0,True,,106.593,False,False,24.3,39.1,55.8,1014.7,0.2,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,22.0,2.0,HARD,4.0,True,1,7.0,True,,106.694,False,False,24.4,39.5,54.4,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,23.0,2.0,HARD,5.0,True,12,7.0,True,,106.468,False,False,24.4,39.5,54.4,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,24.0,2.0,HARD,6.0,True,12,7.0,True,,106.521,False,False,24.4,39.1,54.6,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,25.0,2.0,HARD,7.0,True,21,7.0,True,,106.344,False,False,24.3,37.9,55.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,26.0,2.0,HARD,8.0,True,1,7.0,True,,106.112,False,False,24.1,38.3,55.7,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,27.0,2.0,HARD,9.0,True,1,7.0,True,,106.649,False,False,24.2,38.2,55.3,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,28.0,2.0,HARD,10.0,True,1,7.0,True,,106.611,False,False,24.2,38.4,55.8,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,29.0,2.0,HARD,11.0,True,1,7.0,True,,106.298,False,False,24.3,38.1,56.3,1014.5,0.5,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,30.0,2.0,HARD,12.0,True,12,6.0,True,,107.095,False,False,24.3,38.0,56.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,31.0,2.0,HARD,13.0,True,24,6.0,False,,141.217,False,False,24.6,38.4,55.6,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,32.0,2.0,HARD,14.0,True,4,6.0,False,,170.195,False,False,24.5,38.5,55.6,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,33.0,2.0,HARD,15.0,True,4,6.0,False,,172.52,False,False,24.4,38.9,55.2,1014.4,0.1,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,34.0,2.0,HARD,16.0,True,4,6.0,False,,170.842,False,False,24.4,38.2,56.6,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,35.0,2.0,HARD,17.0,True,41,6.0,False,,179.206,False,False,24.2,38.0,57.1,1014.4,0.2,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,36.0,2.0,HARD,18.0,True,1,4.0,True,,111.402,False,False,24.1,37.3,56.7,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,37.0,2.0,HARD,19.0,True,1,4.0,True,,106.757,False,False,24.1,37.3,57.0,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,38.0,2.0,HARD,20.0,True,1,4.0,True,,105.928,False,False,24.0,36.9,58.2,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,39.0,2.0,HARD,21.0,True,1,4.0,True,,105.481,False,False,23.9,36.4,58.8,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,40.0,2.0,HARD,22.0,True,1,4.0,True,,105.462,False,False,24.0,37.4,58.6,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,41.0,2.0,HARD,23.0,True,1,4.0,True,,104.89,False,False,24.0,37.1,58.2,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,42.0,2.0,HARD,24.0,True,1,4.0,True,,105.376,False,False,24.0,36.9,58.5,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,43.0,2.0,HARD,25.0,True,1,4.0,True,,105.25,False,False,24.0,36.9,58.4,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,44.0,2.0,HARD,26.0,True,1,4.0,True,,104.914,False,False,24.1,37.2,57.6,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,45.0,2.0,HARD,27.0,True,1,4.0,True,,105.789,False,False,24.1,37.9,56.5,1014.5,0.5,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,46.0,2.0,HARD,28.0,True,1,3.0,True,,105.326,False,False,24.0,37.5,58.0,1014.5,0.6,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,47.0,2.0,HARD,29.0,True,124,3.0,False,,133.659,True,False,24.3,37.6,56.8,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,48.0,3.0,HARD,30.0,False,45,3.0,False,,187.726,True,True,24.2,37.1,57.3,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,49.0,4.0,SOFT,3.0,False,1,3.0,False,,,False,True,23.1,34.4,58.5,1014.4,0.1,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,50.0,4.0,SOFT,4.0,False,12,2.0,True,,156.528,False,False,23.1,33.9,59.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+VET,Aston Martin,51.0,4.0,SOFT,5.0,False,1,2.0,True,,105.138,False,False,23.0,33.5,60.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,1.0,1.0,SOFT,4.0,False,1,6.0,False,,115.799,False,False,24.6,40.2,51.6,1015.1,0.1,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,2.0,1.0,SOFT,5.0,False,1,6.0,True,,109.542,False,False,24.6,40.4,53.2,1015.0,0.8,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,3.0,1.0,SOFT,6.0,False,1,6.0,True,,109.3,False,False,24.3,40.4,54.5,1015.1,0.3,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,4.0,1.0,SOFT,7.0,False,12,6.0,True,,108.563,False,False,24.4,40.8,54.4,1015.0,0.3,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,5.0,1.0,SOFT,8.0,False,1,6.0,True,,107.796,False,False,24.8,40.9,54.6,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,6.0,1.0,SOFT,9.0,False,1,6.0,True,,107.894,False,False,24.8,41.0,53.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,7.0,1.0,SOFT,10.0,False,1,6.0,True,,108.084,False,False,24.7,41.0,53.9,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,8.0,1.0,SOFT,11.0,False,1,6.0,True,,107.762,False,False,24.8,41.2,53.7,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,9.0,1.0,SOFT,12.0,False,1,5.0,True,,107.295,False,False,24.9,41.2,52.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,10.0,1.0,SOFT,13.0,False,1,5.0,False,,111.542,True,False,24.6,40.9,55.3,1014.9,0.2,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,11.0,2.0,HARD,1.0,True,12,15.0,False,,144.01,False,True,24.7,41.4,53.3,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,12.0,2.0,HARD,2.0,True,1,15.0,True,,107.524,False,False,24.7,41.8,52.5,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,13.0,2.0,HARD,3.0,True,1,15.0,True,,107.216,False,False,24.8,42.2,51.8,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,14.0,2.0,HARD,4.0,True,1,14.0,True,,107.108,False,False,24.7,42.0,53.0,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,15.0,2.0,HARD,5.0,True,1,14.0,True,,107.136,False,False,24.6,42.0,53.0,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,16.0,2.0,HARD,6.0,True,1,14.0,True,,107.956,False,False,24.6,40.9,53.6,1014.8,0.2,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,17.0,2.0,HARD,7.0,True,1,14.0,True,,108.058,False,False,24.6,39.9,53.4,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,18.0,2.0,HARD,8.0,True,1,14.0,True,,107.732,False,False,24.6,39.5,53.6,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,19.0,2.0,HARD,9.0,True,1,14.0,True,,107.874,False,False,24.6,39.6,54.7,1014.8,0.4,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,20.0,2.0,HARD,10.0,True,1,14.0,True,,108.022,False,False,24.3,39.2,55.4,1014.8,0.6,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,21.0,2.0,HARD,11.0,True,1,14.0,True,,107.279,False,False,24.3,39.1,55.8,1014.7,0.2,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,22.0,2.0,HARD,12.0,True,1,14.0,True,,107.583,False,False,24.4,39.5,54.4,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,23.0,2.0,HARD,13.0,True,12,13.0,True,,108.433,False,False,24.4,39.1,54.6,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,24.0,2.0,HARD,14.0,True,12,13.0,True,,106.035,False,False,24.3,37.9,55.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,25.0,2.0,HARD,15.0,True,1,13.0,True,,106.342,False,False,24.3,37.9,55.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,26.0,2.0,HARD,16.0,True,1,12.0,True,,106.595,False,False,24.1,38.3,55.7,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,27.0,2.0,HARD,17.0,True,1,12.0,True,,107.451,False,False,24.3,38.2,55.3,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,28.0,2.0,HARD,18.0,True,1,12.0,True,,106.299,False,False,24.2,38.1,56.7,1014.6,0.4,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,29.0,2.0,HARD,19.0,True,1,12.0,True,,105.971,False,False,24.3,38.1,56.3,1014.5,0.5,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,30.0,2.0,HARD,20.0,True,124,11.0,False,,115.573,False,False,24.3,38.0,56.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,31.0,2.0,HARD,21.0,True,4,11.0,False,,150.484,False,False,24.6,38.4,55.6,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,32.0,2.0,HARD,22.0,True,4,11.0,False,,140.384,False,False,24.5,38.5,55.6,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,33.0,2.0,HARD,23.0,True,4,11.0,False,,173.797,False,False,24.4,38.9,55.2,1014.4,0.1,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,34.0,2.0,HARD,24.0,True,4,11.0,False,,163.934,False,False,24.4,38.2,56.6,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,35.0,2.0,HARD,25.0,True,41,11.0,False,,172.976,False,False,24.2,37.8,57.0,1014.4,0.3,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,36.0,2.0,HARD,26.0,True,1,9.0,True,,113.772,False,False,24.1,37.3,56.7,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,37.0,2.0,HARD,27.0,True,1,9.0,True,,108.282,False,False,24.1,37.3,57.0,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,38.0,2.0,HARD,28.0,True,1,9.0,True,,106.966,False,False,24.0,36.9,58.2,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,39.0,2.0,HARD,29.0,True,1,9.0,True,,106.229,False,False,23.9,36.4,58.8,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,40.0,2.0,HARD,30.0,True,1,9.0,True,,105.735,False,False,24.0,37.4,58.6,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,41.0,2.0,HARD,31.0,True,1,9.0,True,,105.901,False,False,24.0,37.1,58.2,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,42.0,2.0,HARD,32.0,True,1,9.0,True,,105.7,False,False,24.0,36.9,58.5,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,43.0,2.0,HARD,33.0,True,1,9.0,True,,105.823,False,False,24.0,36.9,58.4,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,44.0,2.0,HARD,34.0,True,1,9.0,True,,106.245,False,False,24.1,37.2,57.6,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,45.0,2.0,HARD,35.0,True,1,9.0,True,,105.701,False,False,24.1,37.5,58.0,1014.5,0.6,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,46.0,2.0,HARD,36.0,True,12,8.0,True,,106.94,False,False,24.0,37.5,58.0,1014.5,0.6,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,47.0,2.0,HARD,37.0,True,24,8.0,False,,135.333,True,False,24.3,37.6,56.8,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,48.0,3.0,HARD,38.0,False,45,8.0,False,,183.32,True,True,24.2,37.1,57.3,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,49.0,4.0,SOFT,3.0,False,1,8.0,False,,,False,True,23.1,34.4,58.5,1014.4,0.1,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,50.0,4.0,SOFT,4.0,False,12,8.0,True,,150.256,False,False,23.1,33.9,59.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+SAI,Ferrari,51.0,4.0,SOFT,5.0,False,1,8.0,True,,106.175,False,False,23.0,33.5,60.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,1.0,1.0,MEDIUM,1.0,True,1,17.0,False,,124.905,False,False,24.6,40.2,51.6,1015.1,0.1,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,2.0,1.0,MEDIUM,2.0,True,1,16.0,True,,112.208,False,False,24.6,40.4,53.2,1015.0,0.8,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,3.0,1.0,MEDIUM,3.0,True,1,15.0,True,,110.685,False,False,24.3,40.4,54.5,1015.1,0.3,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,4.0,1.0,MEDIUM,4.0,True,12,15.0,True,,109.947,False,False,24.4,40.8,54.4,1015.0,0.3,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,5.0,1.0,MEDIUM,5.0,True,1,15.0,True,,109.472,False,False,24.8,40.9,54.6,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,6.0,1.0,MEDIUM,6.0,True,1,15.0,True,,109.469,False,False,24.8,41.0,53.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,7.0,1.0,MEDIUM,7.0,True,1,15.0,True,,109.322,False,False,24.7,41.0,53.9,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,8.0,1.0,MEDIUM,8.0,True,1,13.0,True,,109.254,False,False,24.8,41.4,53.8,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,9.0,1.0,MEDIUM,9.0,True,1,13.0,False,,114.357,True,False,24.9,41.2,52.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,10.0,2.0,HARD,1.0,True,1,17.0,False,,128.706,False,True,24.6,40.9,55.3,1014.9,0.2,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,11.0,2.0,HARD,2.0,True,12,17.0,True,,108.547,False,False,24.7,41.4,53.3,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,12.0,2.0,HARD,3.0,True,1,17.0,True,,108.609,False,False,24.7,41.8,52.5,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,13.0,2.0,HARD,4.0,True,1,17.0,True,,108.413,False,False,24.8,42.2,51.8,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,14.0,2.0,HARD,5.0,True,1,17.0,True,,108.134,False,False,24.7,42.0,53.0,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,15.0,2.0,HARD,6.0,True,1,17.0,True,,108.536,False,False,24.7,40.9,53.6,1014.8,0.2,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,16.0,2.0,HARD,7.0,True,1,17.0,True,,108.063,False,False,24.6,40.9,53.6,1014.8,0.2,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,17.0,2.0,HARD,8.0,True,1,17.0,True,,107.868,False,False,24.6,39.9,53.4,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,18.0,2.0,HARD,9.0,True,1,17.0,True,,107.94,False,False,24.6,39.5,53.6,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,19.0,2.0,HARD,10.0,True,1,17.0,True,,107.754,False,False,24.6,39.6,54.7,1014.8,0.4,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,20.0,2.0,HARD,11.0,True,1,17.0,True,,108.02,False,False,24.3,39.2,55.4,1014.8,0.6,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,21.0,2.0,HARD,12.0,True,1,17.0,True,,107.604,False,False,24.3,39.1,55.8,1014.7,0.2,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,22.0,2.0,HARD,13.0,True,1,17.0,True,,107.69,False,False,24.4,39.5,54.4,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,23.0,2.0,HARD,14.0,True,12,17.0,True,,107.48,False,False,24.4,39.1,54.6,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,24.0,2.0,HARD,15.0,True,12,17.0,True,,107.954,False,False,24.3,37.9,55.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,25.0,2.0,HARD,16.0,True,1,17.0,True,,107.796,False,False,24.1,38.3,55.7,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,26.0,2.0,HARD,17.0,True,1,17.0,True,,107.636,False,False,24.1,38.3,55.7,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,27.0,2.0,HARD,18.0,True,1,17.0,True,,107.56,False,False,24.3,38.2,55.3,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,28.0,2.0,HARD,19.0,True,1,17.0,True,,107.649,False,False,24.2,38.1,56.7,1014.6,0.4,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,29.0,2.0,HARD,20.0,True,1,17.0,True,,107.623,False,False,24.3,38.0,56.6,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,30.0,2.0,HARD,21.0,True,124,16.0,False,,128.49,False,False,24.4,38.0,56.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,31.0,2.0,HARD,22.0,True,4,16.0,False,,144.259,False,False,24.6,38.4,55.6,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,32.0,2.0,HARD,23.0,True,4,16.0,False,,132.845,False,False,24.5,38.5,55.6,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,33.0,2.0,HARD,24.0,True,4,16.0,False,,163.145,False,False,24.4,38.9,55.2,1014.4,0.1,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,34.0,2.0,HARD,25.0,True,4,14.0,False,,157.327,False,False,24.4,38.2,56.6,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,35.0,2.0,HARD,26.0,True,41,13.0,False,,170.669,False,False,24.2,37.8,57.0,1014.4,0.3,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,36.0,2.0,HARD,27.0,True,1,15.0,True,,117.301,False,False,24.1,37.3,57.0,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,37.0,2.0,HARD,28.0,True,1,15.0,True,,109.57,False,False,24.1,37.3,57.0,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,38.0,2.0,HARD,29.0,True,1,16.0,True,,108.667,False,False,24.0,36.9,58.2,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,39.0,2.0,HARD,30.0,True,1,16.0,True,,108.612,False,False,23.9,36.4,58.8,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,40.0,2.0,HARD,31.0,True,1,16.0,True,,107.68,False,False,24.0,37.4,58.6,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,41.0,2.0,HARD,32.0,True,1,16.0,True,,107.546,False,False,24.0,37.1,58.2,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,42.0,2.0,HARD,33.0,True,1,16.0,True,,106.608,False,False,24.0,36.9,58.5,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,43.0,2.0,HARD,34.0,True,1,16.0,True,,107.098,False,False,24.0,36.9,58.4,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,44.0,2.0,HARD,35.0,True,1,16.0,True,,107.077,False,False,24.1,37.2,57.6,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,45.0,2.0,HARD,36.0,True,1,16.0,True,,106.745,False,False,24.1,37.5,58.0,1014.5,0.6,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,46.0,2.0,HARD,37.0,True,12,15.0,True,,111.373,False,False,24.1,37.3,57.6,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,47.0,2.0,HARD,38.0,True,24,15.0,False,,136.549,False,False,24.3,37.6,56.8,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,48.0,2.0,HARD,39.0,True,45,13.0,False,,173.07,True,False,24.0,37.1,57.8,1014.4,0.3,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,49.0,3.0,SOFT,1.0,True,1,14.0,False,,,False,True,23.1,34.4,58.5,1014.4,0.1,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,50.0,3.0,SOFT,2.0,True,12,13.0,True,,116.912,False,False,23.1,33.9,59.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+LAT,Williams,51.0,3.0,SOFT,3.0,True,1,13.0,True,,107.331,False,False,23.0,33.5,60.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,1.0,1.0,MEDIUM,1.0,True,1,20.0,False,,128.197,True,False,24.6,40.2,51.6,1015.1,0.1,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,2.0,2.0,HARD,1.0,True,1,20.0,False,,127.33,False,True,24.4,40.4,54.5,1015.1,0.3,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,3.0,2.0,HARD,2.0,True,1,20.0,True,,110.787,False,False,24.4,40.6,53.6,1015.1,0.5,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,4.0,2.0,HARD,3.0,True,12,19.0,True,,109.894,False,False,24.7,40.9,54.6,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,5.0,2.0,HARD,4.0,True,1,19.0,True,,109.098,False,False,24.8,40.9,54.6,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,6.0,2.0,HARD,5.0,True,1,19.0,True,,109.339,False,False,24.8,41.0,53.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,7.0,2.0,HARD,6.0,True,1,19.0,True,,109.446,False,False,24.7,41.0,53.9,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,8.0,2.0,HARD,7.0,True,1,19.0,True,,108.919,False,False,24.8,41.4,53.8,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,9.0,2.0,HARD,8.0,True,1,18.0,True,,108.821,False,False,24.7,41.2,52.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,10.0,2.0,HARD,9.0,True,1,16.0,True,,109.02,False,False,24.6,40.9,55.3,1014.9,0.2,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,11.0,2.0,HARD,10.0,True,12,16.0,True,,109.07,False,False,24.7,41.4,53.3,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,12.0,2.0,HARD,11.0,True,1,16.0,True,,108.867,False,False,24.7,41.8,52.5,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,13.0,2.0,HARD,12.0,True,1,16.0,True,,108.799,False,False,24.8,42.2,51.8,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,14.0,2.0,HARD,13.0,True,1,16.0,True,,110.084,False,False,24.7,42.0,53.0,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,15.0,2.0,HARD,14.0,True,1,16.0,True,,109.163,False,False,24.7,40.9,53.6,1014.8,0.2,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,16.0,2.0,HARD,15.0,True,1,16.0,True,,108.684,False,False,24.6,40.9,53.6,1014.8,0.2,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,17.0,2.0,HARD,16.0,True,1,16.0,True,,108.748,False,False,24.6,39.9,53.4,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,18.0,2.0,HARD,17.0,True,1,16.0,True,,108.378,False,False,24.6,39.5,53.6,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,19.0,2.0,HARD,18.0,True,1,16.0,True,,108.02,False,False,24.6,39.6,54.7,1014.8,0.4,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,20.0,2.0,HARD,19.0,True,1,16.0,True,,107.86,False,False,24.3,39.2,55.4,1014.8,0.6,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,21.0,2.0,HARD,20.0,True,1,16.0,True,,107.524,False,False,24.3,39.1,55.8,1014.7,0.2,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,22.0,2.0,HARD,21.0,True,1,16.0,True,,107.592,False,False,24.4,39.5,54.4,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,23.0,2.0,HARD,22.0,True,12,16.0,True,,107.542,False,False,24.4,39.1,54.6,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,24.0,2.0,HARD,23.0,True,12,16.0,True,,107.209,False,False,24.3,37.9,55.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,25.0,2.0,HARD,24.0,True,1,16.0,True,,107.095,False,False,24.1,38.3,55.7,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,26.0,2.0,HARD,25.0,True,1,16.0,True,,107.081,False,False,24.1,38.3,55.7,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,27.0,2.0,HARD,26.0,True,1,16.0,True,,107.497,False,False,24.3,38.2,55.3,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,28.0,2.0,HARD,27.0,True,1,16.0,True,,107.466,False,False,24.2,38.1,56.7,1014.6,0.4,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,29.0,2.0,HARD,28.0,True,1,16.0,True,,107.048,False,False,24.3,38.0,56.6,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,30.0,2.0,HARD,29.0,True,124,15.0,False,,123.604,False,False,24.3,38.0,56.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,31.0,2.0,HARD,30.0,True,4,15.0,False,,148.426,False,False,24.6,38.4,55.6,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,32.0,2.0,HARD,31.0,True,4,15.0,False,,135.643,False,False,24.5,38.5,55.6,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,33.0,2.0,HARD,32.0,True,4,15.0,False,,163.578,False,False,24.4,38.9,55.2,1014.4,0.1,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,34.0,2.0,HARD,33.0,True,4,16.0,False,,161.548,True,False,24.4,38.2,56.6,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,35.0,3.0,HARD,1.0,True,41,16.0,False,,169.33,False,True,24.2,37.8,57.0,1014.4,0.3,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,36.0,3.0,HARD,2.0,True,1,16.0,True,,117.492,False,False,24.1,37.3,57.0,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,37.0,3.0,HARD,3.0,True,1,16.0,True,,109.524,False,False,24.1,37.3,57.0,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,38.0,3.0,HARD,4.0,True,1,15.0,True,,107.739,False,False,24.0,36.9,58.2,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,39.0,3.0,HARD,5.0,True,1,15.0,True,,107.34,False,False,23.9,36.4,58.8,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,40.0,3.0,HARD,6.0,True,1,15.0,True,,106.781,False,False,24.0,37.4,58.6,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,41.0,3.0,HARD,7.0,True,1,15.0,True,,106.162,False,False,24.0,37.1,58.2,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,42.0,3.0,HARD,8.0,True,1,15.0,True,,106.054,False,False,24.0,36.9,58.5,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,43.0,3.0,HARD,9.0,True,1,15.0,True,,105.959,False,False,24.0,36.9,58.4,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,44.0,3.0,HARD,10.0,True,1,15.0,True,,106.717,False,False,24.1,37.2,57.6,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,45.0,3.0,HARD,11.0,True,1,15.0,True,,106.121,False,False,24.1,37.5,58.0,1014.5,0.6,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,46.0,3.0,HARD,12.0,True,12,14.0,True,,107.985,False,False,24.1,37.3,57.6,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,47.0,3.0,HARD,13.0,True,24,14.0,False,,135.933,True,False,24.3,37.6,56.8,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+RUS,Williams,48.0,4.0,SOFT,1.0,True,45,15.0,False,,191.692,True,True,24.0,37.1,57.8,1014.4,0.3,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,1.0,1.0,MEDIUM,1.0,True,1,14.0,False,,121.534,False,False,24.6,40.2,51.6,1015.1,0.1,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,2.0,1.0,MEDIUM,2.0,True,1,14.0,True,,111.655,False,False,24.6,40.4,53.2,1015.0,0.8,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,3.0,1.0,MEDIUM,3.0,True,1,13.0,True,,111.973,False,False,24.3,40.4,54.5,1015.1,0.3,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,4.0,1.0,MEDIUM,4.0,True,12,14.0,True,,110.255,False,False,24.4,40.8,54.4,1015.0,0.3,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,5.0,1.0,MEDIUM,5.0,True,1,14.0,True,,108.865,False,False,24.8,40.9,54.6,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,6.0,1.0,MEDIUM,6.0,True,1,14.0,True,,109.024,False,False,24.8,41.0,53.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,7.0,1.0,MEDIUM,7.0,True,1,14.0,True,,108.785,False,False,24.7,41.0,53.9,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,8.0,1.0,MEDIUM,8.0,True,1,12.0,True,,108.567,False,False,24.8,41.2,53.7,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,9.0,1.0,MEDIUM,9.0,True,1,12.0,True,,108.499,False,False,24.9,41.2,52.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,10.0,1.0,MEDIUM,10.0,True,1,11.0,True,,109.285,False,False,24.6,40.9,55.3,1014.9,0.2,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,11.0,1.0,MEDIUM,11.0,True,12,10.0,True,,109.351,False,False,24.7,41.4,53.3,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,12.0,1.0,MEDIUM,12.0,True,1,8.0,True,,109.263,False,False,24.7,41.8,52.5,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,13.0,1.0,MEDIUM,13.0,True,1,10.0,False,,114.15,True,False,24.8,42.2,51.8,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,14.0,2.0,HARD,1.0,True,1,15.0,False,,125.079,False,True,24.8,42.2,51.8,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,15.0,2.0,HARD,2.0,True,1,15.0,True,,108.235,False,False,24.7,40.9,53.6,1014.8,0.2,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,16.0,2.0,HARD,3.0,True,1,15.0,True,,108.408,False,False,24.6,40.9,53.6,1014.8,0.2,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,17.0,2.0,HARD,4.0,True,1,15.0,True,,107.681,False,False,24.6,39.9,53.4,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,18.0,2.0,HARD,5.0,True,1,15.0,True,,107.797,False,False,24.6,39.5,53.6,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,19.0,2.0,HARD,6.0,True,1,15.0,True,,107.474,False,False,24.6,39.6,54.7,1014.8,0.4,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,20.0,2.0,HARD,7.0,True,1,15.0,True,,107.202,False,False,24.3,39.2,55.4,1014.8,0.6,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,21.0,2.0,HARD,8.0,True,1,15.0,True,,107.658,False,False,24.3,39.1,55.8,1014.7,0.2,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,22.0,2.0,HARD,9.0,True,1,15.0,True,,107.458,False,False,24.4,39.5,54.4,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,23.0,2.0,HARD,10.0,True,12,15.0,True,,107.457,False,False,24.4,39.1,54.6,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,24.0,2.0,HARD,11.0,True,12,15.0,True,,107.535,False,False,24.3,37.9,55.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,25.0,2.0,HARD,12.0,True,1,15.0,True,,106.956,False,False,24.3,37.9,55.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,26.0,2.0,HARD,13.0,True,1,15.0,True,,107.106,False,False,24.1,38.3,55.7,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,27.0,2.0,HARD,14.0,True,1,15.0,True,,107.696,False,False,24.3,38.2,55.3,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,28.0,2.0,HARD,15.0,True,1,15.0,True,,107.061,False,False,24.2,38.1,56.7,1014.6,0.4,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,29.0,2.0,HARD,16.0,True,1,15.0,True,,106.644,False,False,24.3,38.0,56.6,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,30.0,2.0,HARD,17.0,True,124,14.0,False,,121.82,False,False,24.3,38.0,56.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,31.0,2.0,HARD,18.0,True,4,14.0,False,,148.201,False,False,24.6,38.4,55.6,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,32.0,2.0,HARD,19.0,True,4,14.0,False,,139.686,False,False,24.5,38.5,55.6,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,33.0,2.0,HARD,20.0,True,4,14.0,False,,165.0,False,False,24.4,38.9,55.2,1014.4,0.1,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,34.0,2.0,HARD,21.0,True,4,12.0,False,,160.708,False,False,24.4,38.2,56.6,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,35.0,2.0,HARD,22.0,True,41,12.0,False,,171.587,False,False,24.2,37.8,57.0,1014.4,0.3,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,36.0,2.0,HARD,23.0,True,1,12.0,True,,115.163,False,False,24.1,37.3,56.7,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,37.0,2.0,HARD,24.0,True,1,12.0,True,,109.247,False,False,24.1,37.3,57.0,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,38.0,2.0,HARD,25.0,True,1,12.0,True,,107.662,False,False,24.0,36.9,58.2,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,39.0,2.0,HARD,26.0,True,1,12.0,True,,106.164,False,False,23.9,36.4,58.8,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,40.0,2.0,HARD,27.0,True,1,12.0,True,,106.272,False,False,24.0,37.4,58.6,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,41.0,2.0,HARD,28.0,True,1,12.0,True,,106.29,False,False,24.0,37.1,58.2,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,42.0,2.0,HARD,29.0,True,1,12.0,True,,105.631,False,False,24.0,36.9,58.5,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,43.0,2.0,HARD,30.0,True,1,12.0,True,,105.601,False,False,24.0,36.9,58.4,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,44.0,2.0,HARD,31.0,True,1,12.0,True,,105.924,False,False,24.1,37.2,57.6,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,45.0,2.0,HARD,32.0,True,1,12.0,True,,107.316,False,False,24.1,37.5,58.0,1014.5,0.6,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,46.0,2.0,HARD,33.0,True,12,11.0,True,,106.959,False,False,24.0,37.5,58.0,1014.5,0.6,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,47.0,2.0,HARD,34.0,True,24,11.0,False,,139.263,True,False,24.3,37.6,56.8,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,48.0,3.0,HARD,35.0,False,45,11.0,False,,182.673,True,True,24.0,37.1,57.8,1014.4,0.3,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,49.0,4.0,SOFT,1.0,True,1,11.0,False,,,False,True,23.1,34.4,58.5,1014.4,0.1,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,50.0,4.0,SOFT,2.0,True,12,10.0,True,,142.545,False,False,23.1,33.9,59.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+RAI,Alfa Romeo Racing,51.0,4.0,SOFT,3.0,True,1,10.0,True,,106.426,False,False,23.0,33.5,60.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,1.0,1.0,SOFT,5.0,False,1,10.0,False,,119.467,False,False,24.6,40.2,51.6,1015.1,0.1,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,2.0,1.0,SOFT,6.0,False,1,10.0,True,,110.418,False,False,24.6,40.4,53.2,1015.0,0.8,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,3.0,1.0,SOFT,7.0,False,1,10.0,True,,109.315,False,False,24.3,40.4,54.5,1015.1,0.3,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,4.0,1.0,SOFT,8.0,False,12,10.0,True,,109.208,False,False,24.4,40.8,54.4,1015.0,0.3,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,5.0,1.0,SOFT,9.0,False,1,10.0,True,,108.222,False,False,24.8,40.9,54.6,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,6.0,1.0,SOFT,10.0,False,1,10.0,True,,108.335,False,False,24.8,41.0,53.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,7.0,1.0,SOFT,11.0,False,1,9.0,True,,108.877,False,False,24.7,41.0,53.9,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,8.0,1.0,SOFT,12.0,False,1,9.0,True,,108.418,False,False,24.8,41.2,53.7,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,9.0,1.0,SOFT,13.0,False,1,8.0,True,,108.134,False,False,24.9,41.2,52.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,10.0,1.0,SOFT,14.0,False,1,7.0,True,,108.326,False,False,24.6,40.9,55.3,1014.9,0.2,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,11.0,1.0,SOFT,15.0,False,12,6.0,False,,112.171,True,False,24.7,41.4,53.3,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,12.0,2.0,HARD,1.0,True,1,11.0,False,,124.342,False,True,24.7,41.8,52.5,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,13.0,2.0,HARD,2.0,True,1,11.0,True,,107.664,False,False,24.8,42.2,51.8,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,14.0,2.0,HARD,3.0,True,1,10.0,True,,107.352,False,False,24.8,42.2,51.8,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,15.0,2.0,HARD,4.0,True,1,10.0,True,,107.023,False,False,24.6,42.0,53.0,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,16.0,2.0,HARD,5.0,True,1,10.0,True,,106.626,False,False,24.6,40.9,53.6,1014.8,0.2,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,17.0,2.0,HARD,6.0,True,1,10.0,True,,106.612,False,False,24.6,39.9,53.4,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,18.0,2.0,HARD,7.0,True,1,10.0,True,,106.253,False,False,24.6,39.5,53.6,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,19.0,2.0,HARD,8.0,True,1,10.0,True,,106.172,False,False,24.6,39.6,54.7,1014.8,0.4,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,20.0,2.0,HARD,9.0,True,1,10.0,True,,106.61,False,False,24.3,39.2,55.4,1014.8,0.6,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,21.0,2.0,HARD,10.0,True,1,10.0,True,,107.358,False,False,24.3,39.1,55.8,1014.7,0.2,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,22.0,2.0,HARD,11.0,True,1,10.0,True,,107.513,False,False,24.4,39.5,54.4,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,23.0,2.0,HARD,12.0,True,12,10.0,True,,107.736,False,False,24.4,39.5,54.4,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,24.0,2.0,HARD,13.0,True,12,10.0,True,,106.903,False,False,24.4,39.1,54.6,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,25.0,2.0,HARD,14.0,True,1,10.0,True,,106.77,False,False,24.3,37.9,55.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,26.0,2.0,HARD,15.0,True,1,10.0,True,,106.336,False,False,24.1,38.3,55.7,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,27.0,2.0,HARD,16.0,True,1,10.0,True,,106.385,False,False,24.3,38.2,55.3,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,28.0,2.0,HARD,17.0,True,1,10.0,True,,106.064,False,False,24.2,38.4,55.8,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,29.0,2.0,HARD,18.0,True,1,10.0,True,,106.175,False,False,24.3,38.1,56.3,1014.5,0.5,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,30.0,2.0,HARD,19.0,True,12,9.0,True,,108.298,False,False,24.3,38.0,56.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,31.0,2.0,HARD,20.0,True,24,9.0,False,,152.239,False,False,24.6,38.4,55.6,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,32.0,2.0,HARD,21.0,True,4,9.0,False,,159.292,False,False,24.5,38.5,55.6,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,33.0,2.0,HARD,22.0,True,4,9.0,False,,171.985,False,False,24.4,38.9,55.2,1014.4,0.1,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,34.0,2.0,HARD,23.0,True,4,9.0,False,,167.055,False,False,24.4,38.2,56.6,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,35.0,2.0,HARD,24.0,True,41,9.0,False,,175.425,False,False,24.2,37.8,57.0,1014.4,0.3,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,36.0,2.0,HARD,25.0,True,1,13.0,True,,116.702,False,False,24.1,37.3,56.7,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,37.0,2.0,HARD,26.0,True,1,13.0,True,,108.988,False,False,24.1,37.3,57.0,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,38.0,2.0,HARD,27.0,True,1,14.0,True,,108.389,False,False,24.0,36.9,58.2,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,39.0,2.0,HARD,28.0,True,1,14.0,True,,107.724,False,False,23.9,36.4,58.8,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,40.0,2.0,HARD,29.0,True,1,14.0,True,,106.432,False,False,24.0,37.4,58.6,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,41.0,2.0,HARD,30.0,True,1,14.0,True,,106.362,False,False,24.0,37.1,58.2,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,42.0,2.0,HARD,31.0,True,1,14.0,True,,105.976,False,False,24.0,36.9,58.5,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,43.0,2.0,HARD,32.0,True,1,14.0,True,,105.665,False,False,24.0,36.9,58.4,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,44.0,2.0,HARD,33.0,True,1,14.0,True,,105.817,False,False,24.1,37.2,57.6,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,45.0,2.0,HARD,34.0,True,1,14.0,True,,106.196,False,False,24.1,37.5,58.0,1014.5,0.6,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,46.0,2.0,HARD,35.0,True,12,13.0,True,,108.552,False,False,24.0,37.5,58.0,1014.5,0.6,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,47.0,2.0,HARD,36.0,True,24,13.0,False,,138.072,True,False,24.3,37.6,56.8,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,48.0,3.0,SOFT,5.0,False,45,14.0,False,,186.921,True,True,24.0,37.1,57.8,1014.4,0.3,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,49.0,4.0,SOFT,5.0,False,1,13.0,False,,,False,True,23.1,34.4,58.5,1014.4,0.1,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,50.0,4.0,SOFT,6.0,False,12,12.0,True,,132.714,False,False,23.1,33.9,59.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+BOT,Mercedes,51.0,4.0,SOFT,7.0,False,1,12.0,True,,106.762,False,False,23.0,33.5,60.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,1.0,1.0,SOFT,1.0,True,1,19.0,False,,126.029,False,False,24.6,40.2,51.6,1015.1,0.1,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,2.0,1.0,SOFT,2.0,True,1,19.0,True,,113.144,False,False,24.4,40.4,54.5,1015.1,0.3,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,3.0,1.0,SOFT,3.0,True,1,17.0,True,,111.22,False,False,24.3,40.4,54.5,1015.1,0.3,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,4.0,1.0,SOFT,4.0,True,12,17.0,True,,109.955,False,False,24.4,40.8,54.4,1015.0,0.3,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,5.0,1.0,SOFT,5.0,True,1,17.0,True,,109.871,False,False,24.8,40.9,54.6,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,6.0,1.0,SOFT,6.0,True,1,17.0,True,,110.279,False,False,24.8,41.0,53.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,7.0,1.0,SOFT,7.0,True,1,17.0,True,,110.664,False,False,24.7,41.0,53.9,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,8.0,1.0,SOFT,8.0,True,1,15.0,True,,110.991,False,False,24.8,41.4,53.8,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,9.0,1.0,SOFT,9.0,True,1,17.0,False,,117.044,True,False,24.9,41.2,52.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,10.0,2.0,HARD,1.0,True,1,19.0,False,,130.548,False,True,24.6,40.9,55.3,1014.9,0.2,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,11.0,2.0,HARD,2.0,True,12,19.0,True,,111.471,False,False,24.8,41.4,53.3,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,12.0,2.0,HARD,3.0,True,1,19.0,True,,109.607,False,False,24.7,41.8,52.5,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,13.0,2.0,HARD,4.0,True,1,19.0,True,,109.01,False,False,24.8,42.2,51.8,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,14.0,2.0,HARD,5.0,True,1,19.0,True,,109.435,False,False,24.7,42.0,53.0,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,15.0,2.0,HARD,6.0,True,1,19.0,True,,109.724,False,False,24.7,40.9,53.6,1014.8,0.2,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,16.0,2.0,HARD,7.0,True,1,19.0,True,,109.15,False,False,24.7,39.9,53.4,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,17.0,2.0,HARD,8.0,True,1,19.0,True,,109.154,False,False,24.7,39.5,53.6,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,18.0,2.0,HARD,9.0,True,1,19.0,True,,109.033,False,False,24.6,39.5,53.6,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,19.0,2.0,HARD,10.0,True,1,19.0,True,,108.682,False,False,24.6,39.6,54.7,1014.8,0.4,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,20.0,2.0,HARD,11.0,True,1,19.0,True,,108.477,False,False,24.3,39.2,55.4,1014.8,0.6,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,21.0,2.0,HARD,12.0,True,1,19.0,True,,109.043,False,False,24.3,39.1,55.8,1014.7,0.2,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,22.0,2.0,HARD,13.0,True,1,19.0,True,,108.468,False,False,24.4,39.5,54.4,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,23.0,2.0,HARD,14.0,True,12,19.0,True,,108.723,False,False,24.4,39.1,54.6,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,24.0,2.0,HARD,15.0,True,12,19.0,True,,123.145,False,False,24.3,37.9,55.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,25.0,2.0,HARD,16.0,True,1,19.0,True,,111.506,False,False,24.1,38.3,55.7,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,26.0,2.0,HARD,17.0,True,1,19.0,True,,111.008,False,False,24.2,38.2,55.3,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,27.0,2.0,HARD,18.0,True,1,19.0,True,,109.012,False,False,24.2,38.4,55.8,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,28.0,2.0,HARD,19.0,True,1,19.0,True,,108.639,False,False,24.3,38.1,56.3,1014.5,0.5,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,29.0,2.0,HARD,20.0,True,12,19.0,True,,108.358,False,False,24.3,38.0,56.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,30.0,2.0,HARD,21.0,True,24,18.0,False,,138.302,False,False,24.4,38.0,56.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,31.0,2.0,HARD,22.0,True,4,18.0,False,,174.353,False,False,24.5,38.5,55.6,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,32.0,2.0,HARD,23.0,True,4,18.0,False,,175.35,False,False,24.4,38.9,55.2,1014.4,0.1,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,33.0,2.0,HARD,24.0,True,4,18.0,False,,168.728,False,False,24.4,38.2,56.6,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,34.0,2.0,HARD,25.0,True,4,18.0,False,,125.129,True,False,24.2,38.0,57.1,1014.4,0.2,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,35.0,3.0,SOFT,3.0,False,41,18.0,False,,131.838,False,True,24.1,37.3,56.7,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,36.0,3.0,SOFT,4.0,False,1,18.0,True,,110.393,False,False,24.1,37.3,57.0,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,37.0,3.0,SOFT,5.0,False,1,18.0,True,,108.315,False,False,24.0,36.9,58.2,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,38.0,3.0,SOFT,6.0,False,1,18.0,True,,108.11,False,False,23.9,36.4,58.8,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,39.0,3.0,SOFT,7.0,False,1,18.0,True,,107.819,False,False,24.0,37.0,58.6,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,40.0,3.0,SOFT,8.0,False,1,18.0,True,,107.747,False,False,24.0,37.1,58.2,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,41.0,3.0,SOFT,9.0,False,1,18.0,True,,107.939,False,False,24.0,36.9,58.5,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,42.0,3.0,SOFT,10.0,False,1,18.0,True,,108.846,False,False,24.0,36.9,58.5,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,43.0,3.0,SOFT,11.0,False,1,18.0,True,,110.255,False,False,24.0,37.1,58.2,1014.6,0.1,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,44.0,3.0,SOFT,12.0,False,1,18.0,False,,114.527,True,False,24.1,37.9,56.5,1014.5,0.5,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,45.0,4.0,SOFT,6.0,False,12,18.0,False,,138.566,False,True,24.0,37.5,58.0,1014.5,0.6,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,46.0,4.0,SOFT,7.0,False,24,17.0,False,,142.738,True,False,24.3,37.6,56.8,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,47.0,5.0,SOFT,8.0,False,45,17.0,False,,183.753,True,True,24.0,37.1,57.8,1014.4,0.3,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,48.0,6.0,SOFT,9.0,False,512,17.0,False,,,True,True,23.8,35.9,59.0,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,49.0,7.0,SOFT,10.0,False,1,16.0,False,,,False,True,23.1,34.4,58.5,1014.4,0.1,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,50.0,7.0,SOFT,11.0,False,12,14.0,True,,116.968,False,False,23.1,33.9,59.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+MAZ,Haas F1 Team,51.0,7.0,SOFT,12.0,False,1,15.0,True,,108.123,False,False,23.0,33.5,60.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,1.0,1.0,SOFT,1.0,True,1,15.0,False,,122.391,False,False,24.6,40.2,51.6,1015.1,0.1,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,2.0,1.0,SOFT,2.0,True,1,18.0,False,,115.997,True,False,24.6,40.4,53.2,1015.0,0.8,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,3.0,2.0,HARD,1.0,True,1,19.0,False,,126.274,False,True,24.3,40.4,54.5,1015.1,0.3,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,4.0,2.0,HARD,2.0,True,12,18.0,True,,108.836,False,False,24.4,40.8,54.4,1015.0,0.3,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,5.0,2.0,HARD,3.0,True,1,18.0,True,,108.592,False,False,24.8,40.9,54.6,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,6.0,2.0,HARD,4.0,True,1,18.0,True,,108.784,False,False,24.8,41.0,53.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,7.0,2.0,HARD,5.0,True,1,18.0,True,,108.703,False,False,24.7,41.0,53.9,1015.0,0.4,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,8.0,2.0,HARD,6.0,True,1,18.0,True,,108.64,False,False,24.8,41.4,53.8,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,9.0,2.0,HARD,7.0,True,1,16.0,True,,108.238,False,False,24.7,41.2,52.5,1014.9,0.5,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,10.0,2.0,HARD,8.0,True,1,15.0,True,,108.307,False,False,24.6,40.9,55.3,1014.9,0.2,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,11.0,2.0,HARD,9.0,True,12,14.0,True,,109.199,False,False,24.7,41.4,53.3,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,12.0,2.0,HARD,10.0,True,1,14.0,True,,108.243,False,False,24.7,41.8,52.5,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,13.0,2.0,HARD,11.0,True,1,14.0,True,,108.168,False,False,24.8,42.2,51.8,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,14.0,2.0,HARD,12.0,True,1,13.0,True,,107.832,False,False,24.7,42.0,53.0,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,15.0,2.0,HARD,13.0,True,1,13.0,True,,107.919,False,False,24.6,42.0,53.0,1014.8,0.3,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,16.0,2.0,HARD,14.0,True,1,13.0,True,,107.989,False,False,24.6,40.9,53.6,1014.8,0.2,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,17.0,2.0,HARD,15.0,True,1,13.0,True,,107.805,False,False,24.6,39.9,53.4,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,18.0,2.0,HARD,16.0,True,1,13.0,True,,108.093,False,False,24.6,39.5,53.6,1014.9,0.3,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,19.0,2.0,HARD,17.0,True,1,13.0,True,,107.798,False,False,24.6,39.6,54.7,1014.8,0.4,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,20.0,2.0,HARD,18.0,True,1,13.0,True,,107.774,False,False,24.3,39.2,55.4,1014.8,0.6,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,21.0,2.0,HARD,19.0,True,1,13.0,True,,107.507,False,False,24.3,39.1,55.8,1014.7,0.2,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,22.0,2.0,HARD,20.0,True,1,13.0,True,,107.755,False,False,24.4,39.5,54.4,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,23.0,2.0,HARD,21.0,True,12,14.0,True,,110.239,False,False,24.4,39.1,54.6,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,24.0,2.0,HARD,22.0,True,12,14.0,True,,108.258,False,False,24.3,37.9,55.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,25.0,2.0,HARD,23.0,True,1,14.0,True,,107.482,False,False,24.3,37.9,55.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,26.0,2.0,HARD,24.0,True,1,14.0,True,,107.359,False,False,24.1,38.3,55.7,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,27.0,2.0,HARD,25.0,True,1,14.0,True,,107.362,False,False,24.3,38.2,55.3,1014.7,0.3,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,28.0,2.0,HARD,26.0,True,1,14.0,True,,107.498,False,False,24.2,38.1,56.7,1014.6,0.4,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,29.0,2.0,HARD,27.0,True,1,14.0,True,,107.317,False,False,24.3,38.0,56.6,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,30.0,2.0,HARD,28.0,True,124,13.0,False,,120.15,False,False,24.3,38.0,56.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,31.0,2.0,HARD,29.0,True,4,13.0,False,,147.093,False,False,24.6,38.4,55.6,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,32.0,2.0,HARD,30.0,True,4,13.0,False,,142.062,False,False,24.5,38.5,55.6,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,33.0,2.0,HARD,31.0,True,4,13.0,False,,165.133,False,False,24.4,38.9,55.2,1014.4,0.1,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,34.0,2.0,HARD,32.0,True,4,15.0,False,,165.155,True,False,24.4,38.2,56.6,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,35.0,3.0,HARD,1.0,True,41,15.0,False,,170.266,False,True,24.2,37.8,57.0,1014.4,0.3,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,36.0,3.0,HARD,2.0,True,1,14.0,True,,116.087,False,False,24.1,37.3,57.0,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,37.0,3.0,HARD,3.0,True,1,14.0,True,,109.507,False,False,24.1,37.3,57.0,1014.6,0.2,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,38.0,3.0,HARD,4.0,True,1,13.0,True,,107.142,False,False,24.0,36.9,58.2,1014.5,0.2,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,39.0,3.0,HARD,5.0,True,1,13.0,True,,106.22,False,False,23.9,36.4,58.8,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,40.0,3.0,HARD,6.0,True,1,13.0,True,,106.36,False,False,24.0,37.4,58.6,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,41.0,3.0,HARD,7.0,True,1,13.0,True,,106.022,False,False,24.0,37.1,58.2,1014.6,0.3,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,42.0,3.0,HARD,8.0,True,1,13.0,True,,106.109,False,False,24.0,36.9,58.5,1014.5,0.3,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,43.0,3.0,HARD,9.0,True,1,13.0,True,,105.911,False,False,24.0,36.9,58.4,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,44.0,3.0,HARD,10.0,True,1,13.0,True,,105.575,False,False,24.1,37.2,57.6,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,45.0,3.0,HARD,11.0,True,1,13.0,True,,106.683,False,False,24.1,37.5,58.0,1014.5,0.6,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,46.0,3.0,HARD,12.0,True,12,12.0,True,,107.176,False,False,24.0,37.5,58.0,1014.5,0.6,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,47.0,3.0,HARD,13.0,True,24,12.0,False,,140.204,True,False,24.3,37.6,56.8,1014.5,0.1,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,48.0,4.0,HARD,14.0,False,45,12.0,False,,182.73,True,True,24.0,37.1,57.8,1014.4,0.3,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,49.0,5.0,SOFT,1.0,True,1,12.0,False,,,False,True,23.1,34.4,58.5,1014.4,0.1,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,50.0,5.0,SOFT,2.0,True,12,11.0,True,,140.563,False,False,23.1,33.9,59.3,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix
+GIO,Alfa Romeo Racing,51.0,5.0,SOFT,3.0,True,1,11.0,True,,106.651,False,False,23.0,33.5,60.4,1014.4,0.4,False,2021,6,Azerbaijan Grand Prix

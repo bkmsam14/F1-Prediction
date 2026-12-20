@@ -1,0 +1,1426 @@
+Driver,Team,LapNumber,Stint,Compound,TyreLife,FreshTyre,TrackStatus,Position,IsAccurate,Deleted,LapTimeSec,PitInLap,PitOutLap,AirTemp,TrackTemp,Humidity,Pressure,WindSpeed,Rainfall,Year,Round,EventName
+VER,Red Bull Racing,1.0,1.0,HARD,1.0,True,12,4.0,False,,87.02,False,False,22.0,45.2,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,2.0,1.0,HARD,2.0,True,16,4.0,False,,106.318,False,False,21.9,42.7,53.0,1016.9,0.9,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,3.0,1.0,HARD,3.0,True,6,4.0,False,,108.815,False,False,21.8,43.2,52.0,1016.9,1.6,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,4.0,1.0,HARD,4.0,True,671,4.0,False,,100.29,False,False,21.9,43.2,51.0,1016.9,1.0,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,5.0,1.0,HARD,5.0,True,1,4.0,True,,80.8,False,False,22.0,41.3,55.0,1016.9,0.5,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,6.0,1.0,HARD,6.0,True,1,4.0,True,,80.011,False,False,21.9,42.0,54.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,7.0,1.0,HARD,7.0,True,1,4.0,True,,78.968,False,False,22.0,43.1,54.0,1016.9,1.0,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,8.0,1.0,HARD,8.0,True,12,4.0,True,,77.714,False,False,22.1,44.1,52.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,9.0,1.0,HARD,9.0,True,2,4.0,True,,81.205,False,False,22.3,44.2,51.0,1016.9,1.3,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,10.0,1.0,HARD,10.0,True,2,4.0,True,,79.169,False,False,22.5,44.7,48.0,1017.0,1.3,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,11.0,1.0,HARD,11.0,True,21,4.0,True,,77.481,False,False,22.6,45.0,49.0,1017.0,1.1,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,12.0,1.0,HARD,12.0,True,1,4.0,True,,78.128,False,False,22.6,43.7,50.0,1016.9,1.5,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,13.0,1.0,HARD,13.0,True,1,4.0,True,,77.122,False,False,22.3,44.0,52.0,1017.0,0.9,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,14.0,1.0,HARD,14.0,True,1,4.0,True,,76.81,False,False,22.4,44.0,53.0,1017.0,0.8,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,15.0,1.0,HARD,15.0,True,1,4.0,True,,76.38,False,False,22.4,44.0,53.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,16.0,1.0,HARD,16.0,True,1,4.0,True,,75.392,False,False,22.5,44.3,51.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,17.0,1.0,HARD,17.0,True,1,4.0,True,,75.131,False,False,22.6,45.2,48.0,1016.7,0.5,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,18.0,1.0,HARD,18.0,True,1,4.0,True,,75.035,False,False,22.7,44.9,49.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,19.0,1.0,HARD,19.0,True,1,3.0,True,,75.413,False,False,22.8,44.5,49.0,1016.9,1.2,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,20.0,1.0,HARD,20.0,True,1,2.0,True,,75.233,False,False,22.8,44.5,50.0,1016.9,1.6,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,21.0,1.0,HARD,21.0,True,1,2.0,True,,75.248,False,False,22.5,44.0,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,22.0,1.0,HARD,22.0,True,1,1.0,True,,75.291,False,False,22.4,44.0,52.0,1016.9,0.5,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,23.0,1.0,HARD,23.0,True,1,1.0,True,,75.254,False,False,22.4,43.8,51.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,24.0,1.0,HARD,24.0,True,1,1.0,True,,75.181,False,False,22.5,43.1,52.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,25.0,1.0,HARD,25.0,True,1,1.0,True,,75.175,False,False,22.4,43.8,53.0,1016.9,1.4,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,26.0,1.0,HARD,26.0,True,1,1.0,True,,76.288,False,False,22.4,43.8,54.0,1016.8,0.7,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,27.0,1.0,HARD,27.0,True,1,1.0,True,,76.323,False,False,22.3,43.6,53.0,1016.8,0.6,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,28.0,1.0,HARD,28.0,True,1,4.0,False,,92.651,True,False,22.4,43.7,52.0,1016.8,1.0,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,29.0,2.0,MEDIUM,1.0,True,1,4.0,False,,78.571,False,True,22.4,43.6,53.0,1016.9,1.3,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,30.0,2.0,MEDIUM,2.0,True,1,4.0,True,,75.074,False,False,22.5,43.3,54.0,1016.8,1.1,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,31.0,2.0,MEDIUM,3.0,True,1,4.0,True,,75.133,False,False,22.4,43.7,54.0,1016.8,1.0,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,32.0,2.0,MEDIUM,4.0,True,1,4.0,True,,75.424,False,False,22.5,43.7,54.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,33.0,2.0,MEDIUM,5.0,True,1,4.0,True,,76.213,False,False,22.7,43.6,53.0,1016.9,1.1,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,34.0,2.0,MEDIUM,6.0,True,1,4.0,True,,75.8,False,False,22.6,43.2,54.0,1016.8,1.5,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,35.0,2.0,MEDIUM,7.0,True,1,4.0,True,,75.33,False,False,22.6,43.2,54.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,36.0,2.0,MEDIUM,8.0,True,1,4.0,True,,74.976,False,False,22.5,43.6,55.0,1016.7,0.0,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,37.0,2.0,MEDIUM,9.0,True,1,4.0,True,,75.025,False,False,22.5,43.7,55.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,38.0,2.0,MEDIUM,10.0,True,12,4.0,True,,74.677,False,False,22.5,43.7,54.0,1016.6,0.6,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,39.0,2.0,MEDIUM,11.0,True,1,4.0,True,,74.785,False,False,22.8,43.2,52.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,40.0,2.0,MEDIUM,12.0,True,1,4.0,True,,74.421,False,False,22.7,43.2,54.0,1016.7,0.6,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,41.0,2.0,MEDIUM,13.0,True,1,4.0,True,,74.39,False,False,22.8,43.4,54.0,1016.6,0.9,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,42.0,2.0,MEDIUM,14.0,True,1,4.0,True,,74.456,False,False,22.9,43.5,52.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,43.0,2.0,MEDIUM,15.0,True,1,4.0,True,,74.567,False,False,22.6,42.9,54.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,44.0,2.0,MEDIUM,16.0,True,1,4.0,True,,74.38,False,False,22.5,42.7,55.0,1016.6,0.5,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,45.0,2.0,MEDIUM,17.0,True,1,4.0,True,,74.23,False,False,22.5,43.0,54.0,1016.5,0.9,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,46.0,2.0,MEDIUM,18.0,True,1,4.0,True,,74.897,False,False,22.5,43.4,54.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,47.0,2.0,MEDIUM,19.0,True,1,4.0,True,,74.859,False,False,22.5,43.2,53.0,1016.5,0.5,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,48.0,2.0,MEDIUM,20.0,True,1,3.0,True,,74.538,False,False,22.5,42.4,55.0,1016.7,0.9,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,49.0,2.0,MEDIUM,21.0,True,1,2.0,True,,74.261,False,False,22.5,42.4,56.0,1016.7,0.9,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,50.0,2.0,MEDIUM,22.0,True,1,1.0,True,,74.426,False,False,22.5,42.3,56.0,1016.7,1.1,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,51.0,2.0,MEDIUM,23.0,True,1,1.0,True,,75.165,False,False,22.6,42.2,55.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,52.0,2.0,MEDIUM,24.0,True,1,1.0,True,,76.328,False,False,22.5,42.2,55.0,1016.5,0.9,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,53.0,2.0,MEDIUM,25.0,True,1,1.0,True,,77.547,False,False,22.4,42.1,55.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,54.0,2.0,MEDIUM,26.0,True,1,1.0,True,,75.872,False,False,22.5,42.2,55.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,55.0,2.0,MEDIUM,27.0,True,1,1.0,True,,75.62,False,False,22.5,42.2,54.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,56.0,2.0,MEDIUM,28.0,True,1,1.0,True,,75.33,False,False,22.5,42.9,53.0,1016.5,0.7,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,57.0,2.0,MEDIUM,29.0,True,1,1.0,True,,75.418,False,False,22.6,42.9,53.0,1016.4,0.7,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,58.0,2.0,MEDIUM,30.0,True,1,1.0,True,,75.247,False,False,22.6,43.9,53.0,1016.5,1.3,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,59.0,2.0,MEDIUM,31.0,True,1,1.0,True,,75.35,False,False,22.8,43.9,50.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,60.0,2.0,MEDIUM,32.0,True,1,1.0,True,,75.088,False,False,22.6,42.2,52.0,1016.5,1.0,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,61.0,2.0,MEDIUM,33.0,True,1,1.0,True,,75.064,False,False,22.5,42.2,52.0,1016.4,0.6,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,62.0,2.0,MEDIUM,34.0,True,1,1.0,True,,75.13,False,False,22.5,42.5,52.0,1016.4,0.0,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,63.0,2.0,MEDIUM,35.0,True,1,1.0,True,,75.088,False,False,22.6,43.0,51.0,1016.3,0.4,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,64.0,2.0,MEDIUM,36.0,True,1,1.0,True,,75.24,False,False,22.7,43.0,50.0,1016.4,0.8,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,65.0,2.0,MEDIUM,37.0,True,1,1.0,True,,75.122,False,False,22.8,42.8,49.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,66.0,2.0,MEDIUM,38.0,True,1,1.0,True,,75.214,False,False,22.8,42.8,48.0,1016.5,1.0,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,67.0,2.0,MEDIUM,39.0,True,1,1.0,True,,75.551,False,False,22.6,42.7,48.0,1016.4,0.8,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,68.0,2.0,MEDIUM,40.0,True,1,1.0,True,,76.273,False,False,22.5,42.7,49.0,1016.3,0.9,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,69.0,2.0,MEDIUM,41.0,True,1,1.0,True,,76.063,False,False,22.5,41.7,50.0,1016.5,0.4,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,70.0,2.0,MEDIUM,42.0,True,1,1.0,True,,75.812,False,False,22.4,41.3,51.0,1016.3,1.5,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,71.0,2.0,MEDIUM,43.0,True,1,1.0,True,,76.058,False,False,22.5,42.6,51.0,1016.2,0.8,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,72.0,2.0,MEDIUM,44.0,True,1,1.0,True,,76.072,False,False,22.5,42.2,50.0,1016.3,0.6,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,73.0,2.0,MEDIUM,45.0,True,1,1.0,True,,76.221,False,False,22.5,42.3,51.0,1016.3,1.9,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,74.0,2.0,MEDIUM,46.0,True,1,1.0,True,,76.349,False,False,22.5,42.0,50.0,1016.3,1.2,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,75.0,2.0,MEDIUM,47.0,True,1,1.0,True,,76.344,False,False,22.3,41.8,51.0,1016.3,1.6,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,76.0,2.0,MEDIUM,48.0,True,1,1.0,True,,76.468,False,False,22.3,41.6,51.0,1016.3,1.5,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,77.0,2.0,MEDIUM,49.0,True,1,4.0,False,,93.332,True,False,22.2,41.3,52.0,1016.2,1.5,False,2025,8,Monaco Grand Prix
+VER,Red Bull Racing,78.0,3.0,SOFT,4.0,False,1,4.0,False,,77.77,False,True,22.4,41.9,50.0,1016.2,1.5,False,2025,8,Monaco Grand Prix
+GAS,Alpine,1.0,1.0,MEDIUM,7.0,False,126,18.0,False,,112.223,True,False,22.0,45.2,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+GAS,Alpine,2.0,2.0,MEDIUM,1.0,True,6,18.0,False,,108.974,False,True,21.9,42.7,53.0,1016.9,0.9,False,2025,8,Monaco Grand Prix
+GAS,Alpine,3.0,2.0,MEDIUM,2.0,True,6,18.0,False,,108.723,False,False,21.8,43.2,52.0,1016.9,1.6,False,2025,8,Monaco Grand Prix
+GAS,Alpine,4.0,2.0,MEDIUM,3.0,True,671,18.0,False,,91.509,False,False,22.0,42.7,53.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+GAS,Alpine,5.0,2.0,MEDIUM,4.0,True,1,18.0,True,,78.864,False,False,22.0,41.3,55.0,1016.9,0.5,False,2025,8,Monaco Grand Prix
+GAS,Alpine,6.0,2.0,MEDIUM,5.0,True,1,18.0,True,,78.054,False,False,21.9,42.2,54.0,1016.9,1.1,False,2025,8,Monaco Grand Prix
+GAS,Alpine,7.0,2.0,MEDIUM,6.0,True,1,18.0,True,,79.262,False,False,22.0,43.1,54.0,1016.9,1.0,False,2025,8,Monaco Grand Prix
+GAS,Alpine,8.0,2.0,MEDIUM,7.0,True,12,19.0,False,,,True,False,22.1,44.1,52.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,1.0,1.0,HARD,1.0,True,126,14.0,False,,94.721,False,False,22.0,45.2,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,2.0,1.0,HARD,2.0,True,6,14.0,False,,111.408,False,False,21.9,42.7,53.0,1016.9,0.9,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,3.0,1.0,HARD,3.0,True,6,14.0,False,,108.871,False,False,21.8,43.2,52.0,1016.9,1.6,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,4.0,1.0,HARD,4.0,True,671,14.0,False,,96.575,False,False,22.0,42.7,53.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,5.0,1.0,HARD,5.0,True,1,14.0,True,,80.377,False,False,22.0,41.3,55.0,1016.9,0.5,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,6.0,1.0,HARD,6.0,True,1,14.0,True,,80.757,False,False,21.9,42.2,54.0,1016.9,1.1,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,7.0,1.0,HARD,7.0,True,1,14.0,True,,81.194,False,False,22.0,43.1,54.0,1016.9,1.0,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,8.0,1.0,HARD,8.0,True,12,14.0,True,,80.877,False,False,22.1,44.1,52.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,9.0,1.0,HARD,9.0,True,2,14.0,True,,83.326,False,False,22.4,44.6,50.0,1017.0,1.1,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,10.0,1.0,HARD,10.0,True,2,14.0,True,,81.523,False,False,22.5,44.7,48.0,1017.0,1.3,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,11.0,1.0,HARD,11.0,True,21,14.0,True,,79.894,False,False,22.6,45.0,49.0,1017.0,1.1,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,12.0,1.0,HARD,12.0,True,1,13.0,True,,79.788,False,False,22.5,43.7,52.0,1016.9,0.4,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,13.0,1.0,HARD,13.0,True,1,13.0,True,,78.868,False,False,22.3,44.0,52.0,1017.0,0.9,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,14.0,1.0,HARD,14.0,True,1,13.0,True,,79.075,False,False,22.4,44.0,53.0,1017.0,0.8,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,15.0,1.0,HARD,15.0,True,1,13.0,True,,79.858,False,False,22.5,44.3,51.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,16.0,1.0,HARD,16.0,True,1,13.0,True,,80.745,False,False,22.5,45.2,50.0,1016.9,1.2,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,17.0,1.0,HARD,17.0,True,1,13.0,True,,81.182,False,False,22.6,45.2,48.0,1016.7,0.5,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,18.0,1.0,HARD,18.0,True,1,13.0,True,,80.136,False,False,22.8,44.5,49.0,1016.9,1.2,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,19.0,1.0,HARD,19.0,True,1,13.0,True,,79.624,False,False,22.8,44.5,50.0,1016.9,1.6,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,20.0,1.0,HARD,20.0,True,1,13.0,True,,78.842,False,False,22.6,44.0,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,21.0,1.0,HARD,21.0,True,1,13.0,True,,77.914,False,False,22.4,44.0,52.0,1016.9,0.5,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,22.0,1.0,HARD,22.0,True,1,13.0,True,,77.273,False,False,22.4,43.8,51.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,23.0,1.0,HARD,23.0,True,1,13.0,True,,76.973,False,False,22.5,43.1,52.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,24.0,1.0,HARD,24.0,True,1,13.0,True,,76.939,False,False,22.3,43.2,53.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,25.0,1.0,HARD,25.0,True,1,13.0,True,,78.777,False,False,22.4,43.8,54.0,1016.8,0.7,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,26.0,1.0,HARD,26.0,True,1,13.0,True,,79.479,False,False,22.3,43.6,53.0,1016.8,0.6,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,27.0,1.0,HARD,27.0,True,1,13.0,True,,79.446,False,False,22.4,43.6,52.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,28.0,1.0,HARD,28.0,True,1,13.0,True,,79.91,False,False,22.4,43.6,53.0,1016.9,1.3,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,29.0,1.0,HARD,29.0,True,1,13.0,True,,79.074,False,False,22.5,43.3,54.0,1016.8,1.1,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,30.0,1.0,HARD,30.0,True,1,13.0,True,,80.406,False,False,22.5,43.7,55.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,31.0,1.0,HARD,31.0,True,1,13.0,True,,79.809,False,False,22.5,43.7,54.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,32.0,1.0,HARD,32.0,True,1,13.0,True,,79.689,False,False,22.7,43.6,53.0,1016.9,1.1,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,33.0,1.0,HARD,33.0,True,1,13.0,True,,79.344,False,False,22.6,43.2,54.0,1016.8,1.5,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,34.0,1.0,HARD,34.0,True,1,13.0,True,,78.763,False,False,22.6,43.2,54.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,35.0,1.0,HARD,35.0,True,1,13.0,True,,79.458,False,False,22.5,43.6,55.0,1016.7,0.0,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,36.0,1.0,HARD,36.0,True,1,13.0,True,,79.869,False,False,22.5,43.7,55.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,37.0,1.0,HARD,37.0,True,12,12.0,True,,78.87,False,False,22.6,43.5,53.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,38.0,1.0,HARD,38.0,True,1,12.0,True,,78.381,False,False,22.8,43.2,52.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,39.0,1.0,HARD,39.0,True,1,12.0,True,,78.721,False,False,22.7,43.2,54.0,1016.7,0.6,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,40.0,1.0,HARD,40.0,True,1,12.0,True,,78.95,False,False,22.9,43.5,52.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,41.0,1.0,HARD,41.0,True,1,12.0,True,,78.06,False,False,22.9,43.7,51.0,1016.7,0.5,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,42.0,1.0,HARD,42.0,True,1,12.0,True,,77.12,False,False,22.6,42.9,54.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,43.0,1.0,HARD,43.0,True,1,12.0,True,,78.31,False,False,22.5,43.0,54.0,1016.5,0.9,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,44.0,1.0,HARD,44.0,True,1,12.0,True,,78.885,False,False,22.5,43.4,54.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,45.0,1.0,HARD,45.0,True,1,12.0,True,,79.251,False,False,22.5,43.2,55.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,46.0,1.0,HARD,46.0,True,1,12.0,True,,79.265,False,False,22.5,43.2,53.0,1016.5,0.5,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,47.0,1.0,HARD,47.0,True,1,12.0,True,,80.131,False,False,22.5,42.4,56.0,1016.7,0.9,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,48.0,1.0,HARD,48.0,True,1,12.0,True,,78.844,False,False,22.5,42.3,56.0,1016.7,1.1,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,49.0,1.0,HARD,49.0,True,1,12.0,True,,78.328,False,False,22.5,42.2,56.0,1016.6,1.7,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,50.0,1.0,HARD,50.0,True,1,12.0,True,,79.093,False,False,22.5,42.2,55.0,1016.5,0.9,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,51.0,1.0,HARD,51.0,True,1,12.0,True,,80.341,False,False,22.4,42.1,55.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,52.0,1.0,HARD,52.0,True,1,12.0,True,,81.962,False,False,22.5,42.2,55.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,53.0,1.0,HARD,53.0,True,1,12.0,True,,79.263,False,False,22.5,42.2,54.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,54.0,1.0,HARD,54.0,True,1,12.0,True,,79.603,False,False,22.5,42.9,53.0,1016.5,0.7,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,55.0,1.0,HARD,55.0,True,1,12.0,True,,78.966,False,False,22.6,42.9,53.0,1016.4,0.7,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,56.0,1.0,HARD,56.0,True,1,12.0,True,,78.296,False,False,22.7,43.9,51.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,57.0,1.0,HARD,57.0,True,1,12.0,True,,78.511,False,False,22.8,43.9,50.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,58.0,1.0,HARD,58.0,True,1,12.0,True,,78.393,False,False,22.6,42.2,52.0,1016.5,1.0,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,59.0,1.0,HARD,59.0,True,1,12.0,True,,79.056,False,False,22.5,42.5,52.0,1016.4,0.0,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,60.0,1.0,HARD,60.0,True,1,12.0,True,,78.697,False,False,22.5,42.5,52.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,61.0,1.0,HARD,61.0,True,1,12.0,True,,78.59,False,False,22.6,43.0,51.0,1016.3,0.4,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,62.0,1.0,HARD,62.0,True,1,12.0,True,,78.448,False,False,22.8,42.8,49.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,63.0,1.0,HARD,63.0,True,1,12.0,True,,78.884,False,False,22.8,42.8,48.0,1016.5,1.0,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,64.0,1.0,HARD,64.0,True,1,12.0,True,,78.457,False,False,22.7,43.1,48.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,65.0,1.0,HARD,65.0,True,1,12.0,True,,77.696,False,False,22.5,42.7,49.0,1016.3,0.9,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,66.0,1.0,HARD,66.0,True,1,12.0,True,,77.398,False,False,22.5,41.7,50.0,1016.5,0.4,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,67.0,1.0,HARD,67.0,True,1,12.0,True,,75.551,False,False,22.4,41.3,51.0,1016.3,1.5,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,68.0,1.0,HARD,68.0,True,1,12.0,True,,75.019,False,False,22.4,41.8,51.0,1016.4,0.4,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,69.0,1.0,HARD,69.0,True,1,18.0,False,,94.121,True,False,22.5,42.2,50.0,1016.3,0.6,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,70.0,2.0,MEDIUM,1.0,True,1,18.0,False,,79.503,False,True,22.5,42.3,51.0,1016.3,1.9,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,71.0,2.0,MEDIUM,2.0,True,1,18.0,False,,91.512,True,False,22.6,42.7,50.0,1016.3,1.4,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,72.0,3.0,HARD,1.0,True,1,18.0,False,,79.009,False,True,22.3,41.8,51.0,1016.3,1.6,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,73.0,3.0,HARD,2.0,True,1,18.0,True,,73.651,False,False,22.3,41.6,51.0,1016.3,1.5,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,74.0,3.0,HARD,3.0,True,1,18.0,True,,73.518,False,False,22.3,41.3,51.0,1016.2,0.9,False,2025,8,Monaco Grand Prix
+ANT,Mercedes,75.0,3.0,HARD,4.0,True,1,18.0,True,,74.834,False,False,22.4,41.9,50.0,1016.2,1.5,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,1.0,1.0,HARD,2.0,False,12,6.0,False,,88.332,False,False,22.0,45.2,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,2.0,1.0,HARD,3.0,False,16,6.0,False,,107.072,False,False,21.9,42.7,53.0,1016.9,0.9,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,3.0,1.0,HARD,4.0,False,6,6.0,False,,109.211,False,False,21.8,43.2,52.0,1016.9,1.6,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,4.0,1.0,HARD,5.0,False,671,6.0,False,,99.675,False,False,21.9,43.2,51.0,1016.9,1.0,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,5.0,1.0,HARD,6.0,False,1,6.0,True,,80.94,False,False,22.0,41.3,55.0,1016.9,0.5,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,6.0,1.0,HARD,7.0,False,1,6.0,True,,80.424,False,False,21.9,42.0,54.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,7.0,1.0,HARD,8.0,False,1,6.0,True,,80.222,False,False,22.0,43.1,54.0,1016.9,1.0,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,8.0,1.0,HARD,9.0,False,12,6.0,True,,79.105,False,False,22.1,44.1,52.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,9.0,1.0,HARD,10.0,False,2,6.0,True,,82.183,False,False,22.3,44.2,51.0,1016.9,1.3,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,10.0,1.0,HARD,11.0,False,2,6.0,True,,80.167,False,False,22.5,44.7,48.0,1017.0,1.3,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,11.0,1.0,HARD,12.0,False,21,6.0,True,,77.469,False,False,22.6,45.0,49.0,1017.0,1.1,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,12.0,1.0,HARD,13.0,False,1,6.0,True,,77.319,False,False,22.6,43.7,50.0,1016.9,1.5,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,13.0,1.0,HARD,14.0,False,1,6.0,True,,76.411,False,False,22.3,44.0,52.0,1017.0,0.9,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,14.0,1.0,HARD,15.0,False,1,5.0,True,,76.295,False,False,22.4,44.0,53.0,1017.0,0.8,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,15.0,1.0,HARD,16.0,False,1,5.0,True,,75.593,False,False,22.4,44.0,53.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,16.0,1.0,HARD,17.0,False,1,6.0,False,,94.168,True,False,22.5,45.2,50.0,1016.9,1.2,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,17.0,2.0,HARD,2.0,False,1,7.0,False,,80.283,False,True,22.6,45.2,48.0,1016.7,0.5,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,18.0,2.0,HARD,3.0,False,1,7.0,True,,76.84,False,False,22.7,44.9,49.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,19.0,2.0,HARD,4.0,False,1,6.0,True,,77.226,False,False,22.8,44.5,50.0,1016.9,1.6,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,20.0,2.0,HARD,5.0,False,1,6.0,True,,77.267,False,False,22.6,44.0,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,21.0,2.0,HARD,6.0,False,1,6.0,True,,77.921,False,False,22.5,44.0,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,22.0,2.0,HARD,7.0,False,1,6.0,True,,78.938,False,False,22.4,43.8,51.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,23.0,2.0,HARD,8.0,False,1,6.0,True,,77.947,False,False,22.5,43.1,52.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,24.0,2.0,HARD,9.0,False,1,6.0,True,,77.748,False,False,22.3,43.2,53.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,25.0,2.0,HARD,10.0,False,1,6.0,True,,77.685,False,False,22.4,43.8,53.0,1016.9,1.4,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,26.0,2.0,HARD,11.0,False,1,6.0,True,,76.293,False,False,22.3,43.6,53.0,1016.8,0.6,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,27.0,2.0,HARD,12.0,False,1,6.0,True,,76.744,False,False,22.4,43.6,52.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,28.0,2.0,HARD,13.0,False,1,6.0,True,,76.414,False,False,22.4,43.7,52.0,1016.8,1.0,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,29.0,2.0,HARD,14.0,False,1,6.0,True,,76.279,False,False,22.5,43.3,54.0,1016.8,1.1,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,30.0,2.0,HARD,15.0,False,1,6.0,True,,77.307,False,False,22.5,43.7,55.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,31.0,2.0,HARD,16.0,False,1,6.0,True,,76.142,False,False,22.4,43.7,54.0,1016.8,1.0,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,32.0,2.0,HARD,17.0,False,1,6.0,True,,76.088,False,False,22.5,43.7,54.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,33.0,2.0,HARD,18.0,False,1,6.0,True,,75.823,False,False,22.6,43.2,54.0,1016.8,1.5,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,34.0,2.0,HARD,19.0,False,1,6.0,True,,77.347,False,False,22.5,43.1,53.0,1016.7,0.8,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,35.0,2.0,HARD,20.0,False,1,6.0,True,,76.024,False,False,22.6,43.2,54.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,36.0,2.0,HARD,21.0,False,1,6.0,True,,76.2,False,False,22.5,43.7,55.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+ALO,Aston Martin,37.0,2.0,HARD,22.0,False,12,,False,,,False,False,22.5,43.7,54.0,1016.6,0.6,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,1.0,1.0,MEDIUM,1.0,True,12,2.0,False,,84.481,False,False,22.0,45.2,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,2.0,1.0,MEDIUM,2.0,True,16,2.0,False,,104.769,False,False,21.9,42.7,53.0,1016.9,0.9,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,3.0,1.0,MEDIUM,3.0,True,6,2.0,False,,108.805,False,False,21.7,42.7,53.0,1016.9,0.9,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,4.0,1.0,MEDIUM,4.0,True,671,2.0,False,,101.248,False,False,21.9,43.2,51.0,1016.9,1.0,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,5.0,1.0,MEDIUM,5.0,True,1,2.0,True,,78.801,False,False,22.0,41.3,55.0,1016.9,0.5,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,6.0,1.0,MEDIUM,6.0,True,1,2.0,True,,79.267,False,False,21.9,42.0,54.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,7.0,1.0,MEDIUM,7.0,True,1,2.0,True,,78.656,False,False,22.0,43.1,54.0,1016.9,1.0,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,8.0,1.0,MEDIUM,8.0,True,12,2.0,True,,77.99,False,False,22.1,44.1,52.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,9.0,1.0,MEDIUM,9.0,True,2,2.0,True,,81.212,False,False,22.3,44.2,51.0,1016.9,1.3,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,10.0,1.0,MEDIUM,10.0,True,2,2.0,True,,79.912,False,False,22.5,44.7,48.0,1017.0,1.3,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,11.0,1.0,MEDIUM,11.0,True,21,2.0,True,,79.89,False,False,22.6,45.0,49.0,1017.0,1.1,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,12.0,1.0,MEDIUM,12.0,True,1,2.0,True,,76.439,False,False,22.6,43.7,50.0,1016.9,1.5,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,13.0,1.0,MEDIUM,13.0,True,1,2.0,True,,76.207,False,False,22.3,44.0,52.0,1017.0,0.9,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,14.0,1.0,MEDIUM,14.0,True,1,2.0,True,,76.63,False,False,22.4,44.0,53.0,1017.0,0.8,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,15.0,1.0,MEDIUM,15.0,True,1,2.0,True,,76.042,False,False,22.4,44.0,53.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,16.0,1.0,MEDIUM,16.0,True,1,2.0,True,,75.743,False,False,22.5,44.3,51.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,17.0,1.0,MEDIUM,17.0,True,1,2.0,True,,75.268,False,False,22.6,45.2,48.0,1016.7,0.5,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,18.0,1.0,MEDIUM,18.0,True,1,2.0,True,,74.821,False,False,22.7,44.9,49.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,19.0,1.0,MEDIUM,19.0,True,1,1.0,True,,75.516,False,False,22.8,44.5,49.0,1016.9,1.2,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,20.0,1.0,MEDIUM,20.0,True,1,1.0,True,,74.807,False,False,22.8,44.5,50.0,1016.9,1.6,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,21.0,1.0,MEDIUM,21.0,True,1,1.0,True,,75.782,False,False,22.5,44.0,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,22.0,1.0,MEDIUM,22.0,True,1,3.0,False,,92.412,True,False,22.4,44.0,52.0,1016.9,0.5,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,23.0,2.0,HARD,1.0,True,1,3.0,False,,80.099,False,True,22.4,43.8,51.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,24.0,2.0,HARD,2.0,True,1,3.0,True,,76.02,False,False,22.3,43.2,53.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,25.0,2.0,HARD,3.0,True,1,3.0,True,,74.618,False,False,22.4,43.8,53.0,1016.9,1.4,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,26.0,2.0,HARD,4.0,True,1,3.0,True,,74.714,False,False,22.4,43.8,54.0,1016.8,0.7,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,27.0,2.0,HARD,5.0,True,1,3.0,True,,74.819,False,False,22.4,43.6,52.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,28.0,2.0,HARD,6.0,True,1,2.0,True,,74.849,False,False,22.4,43.7,52.0,1016.8,1.0,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,29.0,2.0,HARD,7.0,True,1,2.0,True,,74.205,False,False,22.4,43.6,53.0,1016.9,1.3,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,30.0,2.0,HARD,8.0,True,1,2.0,True,,75.131,False,False,22.5,43.3,54.0,1016.8,1.1,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,31.0,2.0,HARD,9.0,True,1,2.0,True,,76.773,False,False,22.5,43.7,55.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,32.0,2.0,HARD,10.0,True,1,2.0,True,,76.418,False,False,22.5,43.7,54.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,33.0,2.0,HARD,11.0,True,1,2.0,True,,75.515,False,False,22.7,43.6,53.0,1016.9,1.1,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,34.0,2.0,HARD,12.0,True,1,2.0,True,,74.98,False,False,22.6,43.2,54.0,1016.8,1.5,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,35.0,2.0,HARD,13.0,True,1,2.0,True,,74.349,False,False,22.6,43.2,54.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,36.0,2.0,HARD,14.0,True,1,2.0,True,,74.055,False,False,22.5,43.6,55.0,1016.7,0.0,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,37.0,2.0,HARD,15.0,True,1,2.0,True,,74.105,False,False,22.5,43.7,55.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,38.0,2.0,HARD,16.0,True,12,2.0,True,,74.57,False,False,22.5,43.7,54.0,1016.6,0.6,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,39.0,2.0,HARD,17.0,True,1,2.0,True,,74.14,False,False,22.6,43.5,53.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,40.0,2.0,HARD,18.0,True,1,2.0,True,,74.056,False,False,22.7,43.2,54.0,1016.7,0.6,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,41.0,2.0,HARD,19.0,True,1,2.0,True,,74.835,False,False,22.8,43.4,54.0,1016.6,0.9,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,42.0,2.0,HARD,20.0,True,1,2.0,True,,75.133,False,False,22.9,43.5,52.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,43.0,2.0,HARD,21.0,True,1,2.0,True,,74.556,False,False,22.9,43.7,51.0,1016.7,0.5,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,44.0,2.0,HARD,22.0,True,1,2.0,True,,74.265,False,False,22.5,42.7,55.0,1016.6,0.5,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,45.0,2.0,HARD,23.0,True,1,2.0,True,,74.21,False,False,22.5,43.0,54.0,1016.5,0.9,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,46.0,2.0,HARD,24.0,True,1,2.0,True,,74.339,False,False,22.5,43.4,54.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,47.0,2.0,HARD,25.0,True,1,2.0,True,,74.534,False,False,22.5,43.2,55.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,48.0,2.0,HARD,26.0,True,1,2.0,True,,74.731,False,False,22.5,42.4,55.0,1016.7,0.9,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,49.0,2.0,HARD,27.0,True,1,3.0,False,,91.977,True,False,22.5,42.4,56.0,1016.7,0.9,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,50.0,3.0,MEDIUM,4.0,False,1,3.0,False,,77.1,False,True,22.5,42.3,56.0,1016.7,1.1,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,51.0,3.0,MEDIUM,5.0,False,1,3.0,True,,74.368,False,False,22.6,42.2,55.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,52.0,3.0,MEDIUM,6.0,False,1,3.0,True,,74.421,False,False,22.5,42.2,55.0,1016.5,0.9,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,53.0,3.0,MEDIUM,7.0,False,1,3.0,True,,75.407,False,False,22.4,42.1,55.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,54.0,3.0,MEDIUM,8.0,False,1,3.0,True,,77.108,False,False,22.5,42.2,55.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,55.0,3.0,MEDIUM,9.0,False,1,3.0,True,,74.497,False,False,22.5,42.2,54.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,56.0,3.0,MEDIUM,10.0,False,1,3.0,True,,74.342,False,False,22.5,42.9,53.0,1016.5,0.7,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,57.0,3.0,MEDIUM,11.0,False,1,3.0,True,,74.442,False,False,22.6,42.9,53.0,1016.4,0.7,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,58.0,3.0,MEDIUM,12.0,False,1,3.0,True,,74.566,False,False,22.6,43.9,53.0,1016.5,1.3,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,59.0,3.0,MEDIUM,13.0,False,1,3.0,True,,74.707,False,False,22.8,43.9,50.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,60.0,3.0,MEDIUM,14.0,False,1,3.0,True,,75.441,False,False,22.6,42.2,52.0,1016.5,1.0,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,61.0,3.0,MEDIUM,15.0,False,1,3.0,True,,75.405,False,False,22.5,42.2,52.0,1016.4,0.6,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,62.0,3.0,MEDIUM,16.0,False,1,3.0,True,,75.646,False,False,22.5,42.5,52.0,1016.4,0.0,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,63.0,3.0,MEDIUM,17.0,False,1,3.0,True,,75.365,False,False,22.6,43.0,51.0,1016.3,0.4,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,64.0,3.0,MEDIUM,18.0,False,1,3.0,True,,75.269,False,False,22.7,43.0,50.0,1016.4,0.8,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,65.0,3.0,MEDIUM,19.0,False,1,3.0,True,,75.395,False,False,22.8,42.8,49.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,66.0,3.0,MEDIUM,20.0,False,1,3.0,True,,74.915,False,False,22.8,42.8,48.0,1016.5,1.0,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,67.0,3.0,MEDIUM,21.0,False,1,3.0,True,,74.925,False,False,22.6,42.7,48.0,1016.4,0.8,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,68.0,3.0,MEDIUM,22.0,False,1,3.0,True,,75.636,False,False,22.5,42.7,49.0,1016.3,0.9,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,69.0,3.0,MEDIUM,23.0,False,1,3.0,True,,76.104,False,False,22.5,41.7,50.0,1016.5,0.4,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,70.0,3.0,MEDIUM,24.0,False,1,3.0,True,,76.05,False,False,22.4,41.8,51.0,1016.4,0.4,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,71.0,3.0,MEDIUM,25.0,False,1,3.0,True,,76.31,False,False,22.5,42.6,51.0,1016.2,0.8,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,72.0,3.0,MEDIUM,26.0,False,1,3.0,True,,76.479,False,False,22.5,42.2,50.0,1016.3,0.6,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,73.0,3.0,MEDIUM,27.0,False,1,3.0,True,,76.349,False,False,22.5,42.3,51.0,1016.3,1.9,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,74.0,3.0,MEDIUM,28.0,False,1,3.0,True,,76.248,False,False,22.5,42.0,50.0,1016.3,1.2,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,75.0,3.0,MEDIUM,29.0,False,1,3.0,True,,76.343,False,False,22.3,41.8,51.0,1016.3,1.6,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,76.0,3.0,MEDIUM,30.0,False,1,3.0,True,,75.963,False,False,22.3,41.6,51.0,1016.3,1.5,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,77.0,3.0,MEDIUM,31.0,False,1,2.0,True,,76.11,False,False,22.2,41.3,52.0,1016.2,1.5,False,2025,8,Monaco Grand Prix
+LEC,Ferrari,78.0,3.0,MEDIUM,32.0,False,1,2.0,True,,75.369,False,False,22.4,41.9,50.0,1016.2,1.5,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,1.0,1.0,HARD,2.0,False,126,16.0,False,,98.018,False,False,22.0,45.2,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,2.0,1.0,HARD,3.0,False,6,16.0,False,,109.806,False,False,21.9,42.7,53.0,1016.9,0.9,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,3.0,1.0,HARD,4.0,False,6,16.0,False,,109.353,False,False,21.8,43.2,52.0,1016.9,1.6,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,4.0,1.0,HARD,5.0,False,671,16.0,False,,96.353,False,False,22.0,42.7,53.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,5.0,1.0,HARD,6.0,False,1,16.0,True,,80.285,False,False,22.0,41.3,55.0,1016.9,0.5,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,6.0,1.0,HARD,7.0,False,1,16.0,True,,80.306,False,False,21.9,42.2,54.0,1016.9,1.1,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,7.0,1.0,HARD,8.0,False,1,16.0,True,,81.196,False,False,22.0,43.1,54.0,1016.9,1.0,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,8.0,1.0,HARD,9.0,False,12,16.0,True,,81.663,False,False,22.1,44.1,52.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,9.0,1.0,HARD,10.0,False,2,16.0,True,,82.321,False,False,22.4,44.6,50.0,1017.0,1.1,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,10.0,1.0,HARD,11.0,False,2,16.0,True,,81.708,False,False,22.5,44.7,48.0,1017.0,1.3,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,11.0,1.0,HARD,12.0,False,21,16.0,True,,80.118,False,False,22.6,45.0,49.0,1017.0,1.1,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,12.0,1.0,HARD,13.0,False,1,15.0,True,,79.565,False,False,22.5,43.7,52.0,1016.9,0.4,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,13.0,1.0,HARD,14.0,False,1,14.0,True,,79.387,False,False,22.3,44.0,52.0,1017.0,0.9,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,14.0,1.0,HARD,15.0,False,1,14.0,True,,78.472,False,False,22.4,44.0,53.0,1017.0,0.8,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,15.0,1.0,HARD,16.0,False,1,14.0,True,,79.347,False,False,22.5,44.3,51.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,16.0,1.0,HARD,17.0,False,1,14.0,True,,80.446,False,False,22.5,45.2,50.0,1016.9,1.2,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,17.0,1.0,HARD,18.0,False,1,18.0,False,,97.825,True,False,22.6,45.2,48.0,1016.7,0.5,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,18.0,2.0,HARD,2.0,False,1,18.0,False,,79.563,False,True,22.8,44.5,49.0,1016.9,1.2,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,19.0,2.0,HARD,3.0,False,1,18.0,True,,76.581,False,False,22.8,44.5,50.0,1016.9,1.6,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,20.0,2.0,HARD,4.0,False,1,18.0,True,,76.433,False,False,22.5,44.0,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,21.0,2.0,HARD,5.0,False,1,18.0,True,,76.907,False,False,22.4,44.0,52.0,1016.9,0.5,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,22.0,2.0,HARD,6.0,False,1,18.0,True,,76.673,False,False,22.4,43.8,51.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,23.0,2.0,HARD,7.0,False,1,18.0,True,,76.579,False,False,22.5,43.1,52.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,24.0,2.0,HARD,8.0,False,1,18.0,True,,77.042,False,False,22.4,43.8,53.0,1016.9,1.4,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,25.0,2.0,HARD,9.0,False,1,18.0,True,,77.241,False,False,22.4,43.8,54.0,1016.8,0.7,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,26.0,2.0,HARD,10.0,False,1,16.0,True,,78.901,False,False,22.3,43.6,53.0,1016.8,0.6,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,27.0,2.0,HARD,11.0,False,1,16.0,True,,77.027,False,False,22.4,43.7,52.0,1016.8,1.0,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,28.0,2.0,HARD,12.0,False,1,16.0,True,,77.272,False,False,22.4,43.6,53.0,1016.9,1.3,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,29.0,2.0,HARD,13.0,False,1,16.0,True,,80.119,False,False,22.5,43.3,54.0,1016.8,1.1,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,30.0,2.0,HARD,14.0,False,1,16.0,True,,80.246,False,False,22.5,43.7,55.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,31.0,2.0,HARD,15.0,False,1,16.0,True,,79.721,False,False,22.5,43.7,54.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,32.0,2.0,HARD,16.0,False,1,16.0,True,,80.498,False,False,22.7,43.6,53.0,1016.9,1.1,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,33.0,2.0,HARD,17.0,False,1,16.0,True,,78.23,False,False,22.6,43.2,54.0,1016.8,1.5,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,34.0,2.0,HARD,18.0,False,1,16.0,True,,80.199,False,False,22.6,43.2,54.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,35.0,2.0,HARD,19.0,False,1,16.0,True,,78.217,False,False,22.5,43.6,55.0,1016.7,0.0,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,36.0,2.0,HARD,20.0,False,1,16.0,True,,78.912,False,False,22.5,43.7,55.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,37.0,2.0,HARD,21.0,False,12,15.0,True,,78.946,False,False,22.6,43.5,53.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,38.0,2.0,HARD,22.0,False,1,15.0,True,,78.252,False,False,22.8,43.2,52.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,39.0,2.0,HARD,23.0,False,1,15.0,True,,78.805,False,False,22.7,43.2,54.0,1016.7,0.6,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,40.0,2.0,HARD,24.0,False,1,15.0,True,,78.785,False,False,22.9,43.5,52.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,41.0,2.0,HARD,25.0,False,1,15.0,True,,78.701,False,False,22.9,43.7,51.0,1016.7,0.5,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,42.0,2.0,HARD,26.0,False,1,15.0,True,,77.363,False,False,22.6,42.9,54.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,43.0,2.0,HARD,27.0,False,1,15.0,True,,77.762,False,False,22.5,43.0,54.0,1016.5,0.9,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,44.0,2.0,HARD,28.0,False,1,14.0,True,,78.615,False,False,22.5,43.4,54.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,45.0,2.0,HARD,29.0,False,1,14.0,True,,79.045,False,False,22.5,43.2,55.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,46.0,2.0,HARD,30.0,False,1,14.0,True,,79.02,False,False,22.5,43.2,53.0,1016.5,0.5,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,47.0,2.0,HARD,31.0,False,1,14.0,True,,80.384,False,False,22.5,42.4,56.0,1016.7,0.9,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,48.0,2.0,HARD,32.0,False,1,14.0,True,,78.618,False,False,22.5,42.3,56.0,1016.7,1.1,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,49.0,2.0,HARD,33.0,False,1,14.0,True,,78.251,False,False,22.5,42.2,56.0,1016.6,1.7,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,50.0,2.0,HARD,34.0,False,1,14.0,True,,79.001,False,False,22.5,42.2,55.0,1016.5,0.9,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,51.0,2.0,HARD,35.0,False,1,14.0,True,,80.289,False,False,22.4,42.1,55.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,52.0,2.0,HARD,36.0,False,1,14.0,True,,82.255,False,False,22.5,42.2,55.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,53.0,2.0,HARD,37.0,False,1,14.0,True,,78.963,False,False,22.5,42.2,54.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,54.0,2.0,HARD,38.0,False,1,14.0,True,,79.793,False,False,22.5,42.9,53.0,1016.5,0.7,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,55.0,2.0,HARD,39.0,False,1,14.0,True,,78.805,False,False,22.6,42.9,53.0,1016.4,0.7,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,56.0,2.0,HARD,40.0,False,1,14.0,True,,78.365,False,False,22.7,43.9,51.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,57.0,2.0,HARD,41.0,False,1,14.0,True,,78.494,False,False,22.8,43.9,50.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,58.0,2.0,HARD,42.0,False,1,14.0,True,,78.116,False,False,22.6,42.2,52.0,1016.5,1.0,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,59.0,2.0,HARD,43.0,False,1,14.0,True,,79.183,False,False,22.5,42.5,52.0,1016.4,0.0,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,60.0,2.0,HARD,44.0,False,1,14.0,True,,78.58,False,False,22.5,42.5,52.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,61.0,2.0,HARD,45.0,False,1,14.0,True,,78.751,False,False,22.6,43.0,51.0,1016.3,0.4,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,62.0,2.0,HARD,46.0,False,1,14.0,True,,78.282,False,False,22.8,42.8,49.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,63.0,2.0,HARD,47.0,False,1,14.0,True,,78.974,False,False,22.8,42.8,48.0,1016.5,1.0,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,64.0,2.0,HARD,48.0,False,1,18.0,False,,97.177,True,False,22.7,43.1,48.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,65.0,3.0,MEDIUM,2.0,False,1,18.0,False,,77.944,False,True,22.5,42.7,49.0,1016.3,0.9,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,66.0,3.0,MEDIUM,3.0,False,1,18.0,True,,74.886,False,False,22.5,41.7,50.0,1016.5,0.4,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,67.0,3.0,MEDIUM,4.0,False,1,18.0,True,,74.877,False,False,22.4,41.3,51.0,1016.3,1.5,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,68.0,3.0,MEDIUM,5.0,False,1,18.0,True,,75.326,False,False,22.5,42.6,51.0,1016.2,0.8,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,69.0,3.0,MEDIUM,6.0,False,1,17.0,True,,75.247,False,False,22.5,42.2,50.0,1016.3,0.6,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,70.0,3.0,MEDIUM,7.0,False,1,17.0,True,,76.215,False,False,22.5,42.3,51.0,1016.3,1.9,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,71.0,3.0,MEDIUM,8.0,False,1,17.0,True,,76.555,False,False,22.6,42.7,50.0,1016.3,1.4,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,72.0,3.0,MEDIUM,9.0,False,1,17.0,True,,76.161,False,False,22.3,41.8,51.0,1016.3,1.6,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,73.0,3.0,MEDIUM,10.0,False,1,16.0,True,,75.952,False,False,22.3,41.6,51.0,1016.3,1.5,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,74.0,3.0,MEDIUM,11.0,False,1,16.0,True,,77.061,False,False,22.2,41.3,52.0,1016.2,1.5,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,75.0,3.0,MEDIUM,12.0,False,1,16.0,True,,76.313,False,False,22.4,41.9,50.0,1016.2,1.5,False,2025,8,Monaco Grand Prix
+STR,Aston Martin,76.0,3.0,MEDIUM,13.0,False,1,15.0,True,,77.596,False,False,22.4,41.7,50.0,1016.2,1.0,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,1.0,1.0,SOFT,1.0,True,126,17.0,False,,110.476,True,False,22.0,45.2,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,2.0,2.0,HARD,1.0,True,6,17.0,False,,108.876,False,True,21.9,42.7,53.0,1016.9,0.9,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,3.0,2.0,HARD,2.0,True,6,17.0,False,,108.545,False,False,21.8,43.2,52.0,1016.9,1.6,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,4.0,2.0,HARD,3.0,True,671,17.0,False,,93.097,False,False,22.0,42.7,53.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,5.0,2.0,HARD,4.0,True,1,17.0,True,,78.663,False,False,22.0,41.3,55.0,1016.9,0.5,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,6.0,2.0,HARD,5.0,True,1,17.0,True,,78.281,False,False,21.9,42.2,54.0,1016.9,1.1,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,7.0,2.0,HARD,6.0,True,1,17.0,True,,79.157,False,False,22.0,43.1,54.0,1016.9,1.0,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,8.0,2.0,HARD,7.0,True,12,17.0,True,,83.351,False,False,22.1,44.1,52.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,9.0,2.0,HARD,8.0,True,2,17.0,True,,79.611,False,False,22.4,44.6,50.0,1017.0,1.1,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,10.0,2.0,HARD,9.0,True,2,17.0,True,,81.823,False,False,22.5,44.7,48.0,1017.0,1.3,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,11.0,2.0,HARD,10.0,True,21,17.0,True,,80.088,False,False,22.6,45.0,49.0,1017.0,1.1,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,12.0,2.0,HARD,11.0,True,1,16.0,True,,79.637,False,False,22.5,43.7,52.0,1016.9,0.4,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,13.0,2.0,HARD,12.0,True,1,15.0,True,,79.301,False,False,22.3,44.0,52.0,1017.0,0.9,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,14.0,2.0,HARD,13.0,True,1,15.0,True,,78.775,False,False,22.4,44.0,53.0,1017.0,0.8,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,15.0,2.0,HARD,14.0,True,1,15.0,True,,79.086,False,False,22.5,44.3,51.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,16.0,2.0,HARD,15.0,True,1,15.0,True,,80.444,False,False,22.5,45.2,50.0,1016.9,1.2,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,17.0,2.0,HARD,16.0,True,1,14.0,True,,81.081,False,False,22.6,45.2,48.0,1016.7,0.5,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,18.0,2.0,HARD,17.0,True,1,14.0,True,,79.608,False,False,22.8,44.5,49.0,1016.9,1.2,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,19.0,2.0,HARD,18.0,True,1,14.0,True,,79.752,False,False,22.8,44.5,50.0,1016.9,1.6,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,20.0,2.0,HARD,19.0,True,1,14.0,True,,78.896,False,False,22.6,44.0,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,21.0,2.0,HARD,20.0,True,1,14.0,True,,77.885,False,False,22.4,44.0,52.0,1016.9,0.5,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,22.0,2.0,HARD,21.0,True,1,14.0,True,,77.395,False,False,22.4,43.8,51.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,23.0,2.0,HARD,22.0,True,1,14.0,True,,76.933,False,False,22.5,43.1,52.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,24.0,2.0,HARD,23.0,True,1,14.0,True,,77.026,False,False,22.4,43.8,53.0,1016.9,1.4,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,25.0,2.0,HARD,24.0,True,1,14.0,True,,78.413,False,False,22.4,43.8,54.0,1016.8,0.7,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,26.0,2.0,HARD,25.0,True,1,14.0,True,,79.53,False,False,22.3,43.6,53.0,1016.8,0.6,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,27.0,2.0,HARD,26.0,True,1,14.0,True,,79.565,False,False,22.4,43.6,52.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,28.0,2.0,HARD,27.0,True,1,14.0,True,,79.786,False,False,22.4,43.6,53.0,1016.9,1.3,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,29.0,2.0,HARD,28.0,True,1,14.0,True,,79.313,False,False,22.5,43.3,54.0,1016.8,1.1,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,30.0,2.0,HARD,29.0,True,1,14.0,True,,80.165,False,False,22.5,43.7,55.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,31.0,2.0,HARD,30.0,True,1,14.0,True,,80.088,False,False,22.5,43.7,54.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,32.0,2.0,HARD,31.0,True,1,14.0,True,,80.951,False,False,22.7,43.6,53.0,1016.9,1.1,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,33.0,2.0,HARD,32.0,True,1,14.0,True,,78.035,False,False,22.6,43.2,54.0,1016.8,1.5,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,34.0,2.0,HARD,33.0,True,1,14.0,True,,78.623,False,False,22.6,43.2,54.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,35.0,2.0,HARD,34.0,True,1,14.0,True,,80.269,False,False,22.5,43.6,55.0,1016.7,0.0,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,36.0,2.0,HARD,35.0,True,1,14.0,True,,78.945,False,False,22.5,43.7,55.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,37.0,2.0,HARD,36.0,True,12,13.0,True,,78.933,False,False,22.6,43.5,53.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,38.0,2.0,HARD,37.0,True,1,13.0,True,,78.168,False,False,22.8,43.2,52.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,39.0,2.0,HARD,38.0,True,1,13.0,True,,78.879,False,False,22.7,43.2,54.0,1016.7,0.6,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,40.0,2.0,HARD,39.0,True,1,13.0,True,,78.913,False,False,22.9,43.5,52.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,41.0,2.0,HARD,40.0,True,1,13.0,True,,78.272,False,False,22.9,43.7,51.0,1016.7,0.5,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,42.0,2.0,HARD,41.0,True,1,13.0,True,,77.292,False,False,22.6,42.9,54.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,43.0,2.0,HARD,42.0,True,1,13.0,True,,78.05,False,False,22.5,43.0,54.0,1016.5,0.9,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,44.0,2.0,HARD,43.0,True,1,13.0,True,,78.827,False,False,22.5,43.4,54.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,45.0,2.0,HARD,44.0,True,1,13.0,True,,79.266,False,False,22.5,43.2,55.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,46.0,2.0,HARD,45.0,True,1,13.0,True,,79.246,False,False,22.5,43.2,53.0,1016.5,0.5,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,47.0,2.0,HARD,46.0,True,1,13.0,True,,80.203,False,False,22.5,42.4,56.0,1016.7,0.9,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,48.0,2.0,HARD,47.0,True,1,13.0,True,,78.979,False,False,22.5,42.3,56.0,1016.7,1.1,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,49.0,2.0,HARD,48.0,True,1,13.0,True,,77.998,False,False,22.5,42.2,56.0,1016.6,1.7,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,50.0,2.0,HARD,49.0,True,1,13.0,True,,79.205,False,False,22.5,42.2,55.0,1016.5,0.9,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,51.0,2.0,HARD,50.0,True,1,13.0,True,,80.267,False,False,22.4,42.1,55.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,52.0,2.0,HARD,51.0,True,1,13.0,True,,81.891,False,False,22.5,42.2,55.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,53.0,2.0,HARD,52.0,True,1,13.0,True,,79.395,False,False,22.5,42.2,54.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,54.0,2.0,HARD,53.0,True,1,13.0,True,,79.566,False,False,22.5,42.9,53.0,1016.5,0.7,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,55.0,2.0,HARD,54.0,True,1,13.0,True,,78.811,False,False,22.6,42.9,53.0,1016.4,0.7,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,56.0,2.0,HARD,55.0,True,1,13.0,True,,78.408,False,False,22.7,43.9,51.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,57.0,2.0,HARD,56.0,True,1,13.0,True,,78.497,False,False,22.8,43.9,50.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,58.0,2.0,HARD,57.0,True,1,13.0,True,,78.253,False,False,22.6,42.2,52.0,1016.5,1.0,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,59.0,2.0,HARD,58.0,True,1,13.0,True,,79.028,False,False,22.5,42.5,52.0,1016.4,0.0,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,60.0,2.0,HARD,59.0,True,1,13.0,True,,78.81,False,False,22.5,42.5,52.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,61.0,2.0,HARD,60.0,True,1,13.0,True,,78.547,False,False,22.6,43.0,51.0,1016.3,0.4,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,62.0,2.0,HARD,61.0,True,1,13.0,True,,78.43,False,False,22.8,42.8,49.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,63.0,2.0,HARD,62.0,True,1,13.0,True,,78.923,False,False,22.8,42.8,48.0,1016.5,1.0,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,64.0,2.0,HARD,63.0,True,1,13.0,True,,78.512,False,False,22.7,43.1,48.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,65.0,2.0,HARD,64.0,True,1,13.0,True,,77.611,False,False,22.5,42.7,49.0,1016.3,0.9,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,66.0,2.0,HARD,65.0,True,1,13.0,True,,77.61,False,False,22.5,41.7,50.0,1016.5,0.4,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,67.0,2.0,HARD,66.0,True,1,13.0,True,,75.969,False,False,22.4,41.3,51.0,1016.3,1.5,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,68.0,2.0,HARD,67.0,True,1,13.0,True,,75.966,False,False,22.4,41.8,51.0,1016.4,0.4,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,69.0,2.0,HARD,68.0,True,1,12.0,True,,78.332,False,False,22.5,42.2,50.0,1016.3,0.6,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,70.0,2.0,HARD,69.0,True,1,12.0,True,,76.046,False,False,22.5,42.3,51.0,1016.3,1.9,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,71.0,2.0,HARD,70.0,True,1,12.0,True,,75.607,False,False,22.6,42.7,50.0,1016.3,1.4,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,72.0,2.0,HARD,71.0,True,1,12.0,True,,75.32,False,False,22.5,42.0,50.0,1016.3,1.2,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,73.0,2.0,HARD,72.0,True,1,17.0,False,,91.926,True,False,22.3,41.6,51.0,1016.3,1.5,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,74.0,3.0,MEDIUM,1.0,True,1,17.0,False,,79.467,False,True,22.2,41.3,52.0,1016.2,1.5,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,75.0,3.0,MEDIUM,2.0,True,1,17.0,True,,74.913,False,False,22.4,41.9,50.0,1016.2,1.5,False,2025,8,Monaco Grand Prix
+TSU,Red Bull Racing,76.0,3.0,MEDIUM,3.0,True,1,17.0,True,,75.886,False,False,22.4,41.7,50.0,1016.2,1.0,False,2025,8,Monaco Grand Prix
+ALB,Williams,1.0,1.0,MEDIUM,5.0,False,12,10.0,False,,91.479,False,False,22.0,45.2,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+ALB,Williams,2.0,1.0,MEDIUM,6.0,False,16,10.0,False,,112.152,False,False,21.9,42.7,53.0,1016.9,0.9,False,2025,8,Monaco Grand Prix
+ALB,Williams,3.0,1.0,MEDIUM,7.0,False,6,10.0,False,,108.346,False,False,21.8,43.2,52.0,1016.9,1.6,False,2025,8,Monaco Grand Prix
+ALB,Williams,4.0,1.0,MEDIUM,8.0,False,671,10.0,False,,96.006,False,False,22.0,42.7,53.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+ALB,Williams,5.0,1.0,MEDIUM,9.0,False,1,10.0,True,,80.465,False,False,22.0,41.3,55.0,1016.9,0.5,False,2025,8,Monaco Grand Prix
+ALB,Williams,6.0,1.0,MEDIUM,10.0,False,1,10.0,True,,81.426,False,False,21.9,42.0,54.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+ALB,Williams,7.0,1.0,MEDIUM,11.0,False,1,10.0,True,,81.287,False,False,22.0,43.1,54.0,1016.9,1.0,False,2025,8,Monaco Grand Prix
+ALB,Williams,8.0,1.0,MEDIUM,12.0,False,12,10.0,True,,80.471,False,False,22.1,44.1,52.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+ALB,Williams,9.0,1.0,MEDIUM,13.0,False,2,10.0,True,,84.151,False,False,22.4,44.6,50.0,1017.0,1.1,False,2025,8,Monaco Grand Prix
+ALB,Williams,10.0,1.0,MEDIUM,14.0,False,2,10.0,True,,81.528,False,False,22.5,44.7,48.0,1017.0,1.3,False,2025,8,Monaco Grand Prix
+ALB,Williams,11.0,1.0,MEDIUM,15.0,False,21,10.0,True,,79.447,False,False,22.6,45.0,49.0,1017.0,1.1,False,2025,8,Monaco Grand Prix
+ALB,Williams,12.0,1.0,MEDIUM,16.0,False,1,10.0,True,,79.66,False,False,22.5,43.7,52.0,1016.9,0.4,False,2025,8,Monaco Grand Prix
+ALB,Williams,13.0,1.0,MEDIUM,17.0,False,1,10.0,True,,79.244,False,False,22.3,44.0,52.0,1017.0,0.9,False,2025,8,Monaco Grand Prix
+ALB,Williams,14.0,1.0,MEDIUM,18.0,False,1,10.0,True,,79.817,False,False,22.4,44.0,53.0,1017.0,0.8,False,2025,8,Monaco Grand Prix
+ALB,Williams,15.0,1.0,MEDIUM,19.0,False,1,10.0,True,,80.143,False,False,22.5,44.3,51.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+ALB,Williams,16.0,1.0,MEDIUM,20.0,False,1,10.0,True,,80.692,False,False,22.5,45.2,50.0,1016.9,1.2,False,2025,8,Monaco Grand Prix
+ALB,Williams,17.0,1.0,MEDIUM,21.0,False,1,10.0,True,,80.978,False,False,22.6,45.2,48.0,1016.7,0.5,False,2025,8,Monaco Grand Prix
+ALB,Williams,18.0,1.0,MEDIUM,22.0,False,1,10.0,True,,80.235,False,False,22.8,44.5,49.0,1016.9,1.2,False,2025,8,Monaco Grand Prix
+ALB,Williams,19.0,1.0,MEDIUM,23.0,False,1,10.0,True,,79.279,False,False,22.8,44.5,50.0,1016.9,1.6,False,2025,8,Monaco Grand Prix
+ALB,Williams,20.0,1.0,MEDIUM,24.0,False,1,10.0,True,,77.928,False,False,22.6,44.0,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+ALB,Williams,21.0,1.0,MEDIUM,25.0,False,1,10.0,True,,77.096,False,False,22.4,44.0,52.0,1016.9,0.5,False,2025,8,Monaco Grand Prix
+ALB,Williams,22.0,1.0,MEDIUM,26.0,False,1,10.0,True,,77.001,False,False,22.4,43.8,51.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+ALB,Williams,23.0,1.0,MEDIUM,27.0,False,1,10.0,True,,76.556,False,False,22.5,43.1,52.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+ALB,Williams,24.0,1.0,MEDIUM,28.0,False,1,10.0,True,,76.954,False,False,22.3,43.2,53.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+ALB,Williams,25.0,1.0,MEDIUM,29.0,False,1,10.0,True,,77.653,False,False,22.4,43.8,54.0,1016.8,0.7,False,2025,8,Monaco Grand Prix
+ALB,Williams,26.0,1.0,MEDIUM,30.0,False,1,10.0,True,,77.264,False,False,22.3,43.6,53.0,1016.8,0.6,False,2025,8,Monaco Grand Prix
+ALB,Williams,27.0,1.0,MEDIUM,31.0,False,1,10.0,True,,77.185,False,False,22.4,43.6,52.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+ALB,Williams,28.0,1.0,MEDIUM,32.0,False,1,9.0,True,,76.701,False,False,22.4,43.6,53.0,1016.9,1.3,False,2025,8,Monaco Grand Prix
+ALB,Williams,29.0,1.0,MEDIUM,33.0,False,1,9.0,True,,76.969,False,False,22.5,43.3,54.0,1016.8,1.1,False,2025,8,Monaco Grand Prix
+ALB,Williams,30.0,1.0,MEDIUM,34.0,False,1,9.0,True,,76.888,False,False,22.5,43.7,55.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+ALB,Williams,31.0,1.0,MEDIUM,35.0,False,1,8.0,True,,76.87,False,False,22.4,43.7,54.0,1016.8,1.0,False,2025,8,Monaco Grand Prix
+ALB,Williams,32.0,1.0,MEDIUM,36.0,False,1,9.0,False,,92.994,True,False,22.7,43.6,53.0,1016.9,1.1,False,2025,8,Monaco Grand Prix
+ALB,Williams,33.0,2.0,MEDIUM,9.0,False,1,10.0,False,,82.236,False,True,22.6,43.2,54.0,1016.8,1.5,False,2025,8,Monaco Grand Prix
+ALB,Williams,34.0,2.0,MEDIUM,10.0,False,1,10.0,True,,80.232,False,False,22.6,43.2,54.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+ALB,Williams,35.0,2.0,MEDIUM,11.0,False,1,10.0,True,,76.381,False,False,22.5,43.6,55.0,1016.7,0.0,False,2025,8,Monaco Grand Prix
+ALB,Williams,36.0,2.0,MEDIUM,12.0,False,1,10.0,True,,76.185,False,False,22.5,43.7,55.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+ALB,Williams,37.0,2.0,MEDIUM,13.0,False,12,9.0,True,,76.153,False,False,22.5,43.7,54.0,1016.6,0.6,False,2025,8,Monaco Grand Prix
+ALB,Williams,38.0,2.0,MEDIUM,14.0,False,1,9.0,True,,75.529,False,False,22.8,43.2,52.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+ALB,Williams,39.0,2.0,MEDIUM,15.0,False,1,9.0,True,,75.303,False,False,22.7,43.2,54.0,1016.7,0.6,False,2025,8,Monaco Grand Prix
+ALB,Williams,40.0,2.0,MEDIUM,16.0,False,1,9.0,False,,92.156,True,False,22.8,43.4,54.0,1016.6,0.9,False,2025,8,Monaco Grand Prix
+ALB,Williams,41.0,3.0,HARD,1.0,True,1,9.0,False,,81.398,False,True,22.9,43.7,51.0,1016.7,0.5,False,2025,8,Monaco Grand Prix
+ALB,Williams,42.0,3.0,HARD,2.0,True,1,10.0,True,,78.819,False,False,22.6,42.9,54.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+ALB,Williams,43.0,3.0,HARD,3.0,True,1,10.0,True,,78.638,False,False,22.5,42.7,55.0,1016.6,0.5,False,2025,8,Monaco Grand Prix
+ALB,Williams,44.0,3.0,HARD,4.0,True,1,10.0,True,,79.225,False,False,22.5,43.4,54.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+ALB,Williams,45.0,3.0,HARD,5.0,True,1,10.0,True,,79.224,False,False,22.5,43.2,55.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+ALB,Williams,46.0,3.0,HARD,6.0,True,1,10.0,True,,79.332,False,False,22.5,43.2,53.0,1016.5,0.5,False,2025,8,Monaco Grand Prix
+ALB,Williams,47.0,3.0,HARD,7.0,True,1,10.0,True,,79.173,False,False,22.5,42.4,56.0,1016.7,0.9,False,2025,8,Monaco Grand Prix
+ALB,Williams,48.0,3.0,HARD,8.0,True,1,11.0,True,,80.193,False,False,22.5,42.3,56.0,1016.7,1.1,False,2025,8,Monaco Grand Prix
+ALB,Williams,49.0,3.0,HARD,9.0,True,1,11.0,True,,78.234,False,False,22.5,42.2,56.0,1016.6,1.7,False,2025,8,Monaco Grand Prix
+ALB,Williams,50.0,3.0,HARD,10.0,True,1,11.0,True,,79.166,False,False,22.5,42.2,55.0,1016.5,0.9,False,2025,8,Monaco Grand Prix
+ALB,Williams,51.0,3.0,HARD,11.0,True,1,11.0,True,,79.828,False,False,22.4,42.1,55.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+ALB,Williams,52.0,3.0,HARD,12.0,True,1,11.0,True,,80.13,False,False,22.5,42.2,55.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+ALB,Williams,53.0,3.0,HARD,13.0,True,1,11.0,True,,79.403,False,False,22.5,42.2,54.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+ALB,Williams,54.0,3.0,HARD,14.0,True,1,11.0,True,,77.389,False,False,22.5,42.9,53.0,1016.5,0.7,False,2025,8,Monaco Grand Prix
+ALB,Williams,55.0,3.0,HARD,15.0,True,1,11.0,True,,77.086,False,False,22.6,42.9,53.0,1016.4,0.7,False,2025,8,Monaco Grand Prix
+ALB,Williams,56.0,3.0,HARD,16.0,True,1,11.0,True,,79.159,False,False,22.7,43.9,51.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+ALB,Williams,57.0,3.0,HARD,17.0,True,1,11.0,True,,76.136,False,False,22.8,43.9,50.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+ALB,Williams,58.0,3.0,HARD,18.0,True,1,11.0,True,,75.795,False,False,22.6,42.2,52.0,1016.5,1.0,False,2025,8,Monaco Grand Prix
+ALB,Williams,59.0,3.0,HARD,19.0,True,1,11.0,True,,75.509,False,False,22.5,42.2,52.0,1016.4,0.6,False,2025,8,Monaco Grand Prix
+ALB,Williams,60.0,3.0,HARD,20.0,True,1,11.0,True,,75.726,False,False,22.5,42.5,52.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+ALB,Williams,61.0,3.0,HARD,21.0,True,1,11.0,True,,76.046,False,False,22.6,43.0,51.0,1016.3,0.4,False,2025,8,Monaco Grand Prix
+ALB,Williams,62.0,3.0,HARD,22.0,True,1,10.0,True,,76.37,False,False,22.7,43.0,50.0,1016.4,0.8,False,2025,8,Monaco Grand Prix
+ALB,Williams,63.0,3.0,HARD,23.0,True,1,10.0,True,,75.082,False,False,22.8,42.8,48.0,1016.5,1.0,False,2025,8,Monaco Grand Prix
+ALB,Williams,64.0,3.0,HARD,24.0,True,1,9.0,True,,76.228,False,False,22.7,43.1,48.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+ALB,Williams,65.0,3.0,HARD,25.0,True,1,9.0,True,,75.156,False,False,22.6,42.7,48.0,1016.4,0.8,False,2025,8,Monaco Grand Prix
+ALB,Williams,66.0,3.0,HARD,26.0,True,1,9.0,True,,74.87,False,False,22.5,42.7,49.0,1016.3,0.9,False,2025,8,Monaco Grand Prix
+ALB,Williams,67.0,3.0,HARD,27.0,True,1,9.0,True,,74.928,False,False,22.4,41.3,51.0,1016.3,1.5,False,2025,8,Monaco Grand Prix
+ALB,Williams,68.0,3.0,HARD,28.0,True,1,9.0,True,,74.885,False,False,22.4,41.8,51.0,1016.4,0.4,False,2025,8,Monaco Grand Prix
+ALB,Williams,69.0,3.0,HARD,29.0,True,1,9.0,True,,76.79,False,False,22.5,42.6,51.0,1016.2,0.8,False,2025,8,Monaco Grand Prix
+ALB,Williams,70.0,3.0,HARD,30.0,True,1,9.0,True,,76.01,False,False,22.5,42.2,50.0,1016.3,0.6,False,2025,8,Monaco Grand Prix
+ALB,Williams,71.0,3.0,HARD,31.0,True,1,9.0,True,,75.751,False,False,22.6,42.7,50.0,1016.3,1.4,False,2025,8,Monaco Grand Prix
+ALB,Williams,72.0,3.0,HARD,32.0,True,1,9.0,True,,75.87,False,False,22.5,42.0,50.0,1016.3,1.2,False,2025,8,Monaco Grand Prix
+ALB,Williams,73.0,3.0,HARD,33.0,True,1,9.0,True,,75.15,False,False,22.3,41.8,51.0,1016.3,1.6,False,2025,8,Monaco Grand Prix
+ALB,Williams,74.0,3.0,HARD,34.0,True,1,9.0,True,,74.597,False,False,22.3,41.6,51.0,1016.3,1.5,False,2025,8,Monaco Grand Prix
+ALB,Williams,75.0,3.0,HARD,35.0,True,1,9.0,True,,74.6,False,False,22.3,41.3,51.0,1016.2,0.9,False,2025,8,Monaco Grand Prix
+ALB,Williams,76.0,3.0,HARD,36.0,True,1,9.0,True,,74.776,False,False,22.4,41.9,50.0,1016.2,1.5,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,1.0,1.0,MEDIUM,1.0,True,12,12.0,False,,92.788,False,False,22.0,45.2,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,2.0,1.0,MEDIUM,2.0,True,16,12.0,False,,112.404,False,False,21.9,42.7,53.0,1016.9,0.9,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,3.0,1.0,MEDIUM,3.0,True,6,12.0,False,,108.106,False,False,21.8,43.2,52.0,1016.9,1.6,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,4.0,1.0,MEDIUM,4.0,True,671,12.0,False,,96.696,False,False,22.0,42.7,53.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,5.0,1.0,MEDIUM,5.0,True,1,12.0,True,,80.475,False,False,22.0,41.3,55.0,1016.9,0.5,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,6.0,1.0,MEDIUM,6.0,True,1,12.0,True,,80.974,False,False,21.9,42.2,54.0,1016.9,1.1,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,7.0,1.0,MEDIUM,7.0,True,1,12.0,True,,81.264,False,False,22.0,43.1,54.0,1016.9,1.0,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,8.0,1.0,MEDIUM,8.0,True,12,12.0,True,,80.3,False,False,22.1,44.1,52.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,9.0,1.0,MEDIUM,9.0,True,2,12.0,True,,84.031,False,False,22.4,44.6,50.0,1017.0,1.1,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,10.0,1.0,MEDIUM,10.0,True,2,12.0,True,,81.507,False,False,22.5,44.7,48.0,1017.0,1.3,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,11.0,1.0,MEDIUM,11.0,True,21,12.0,True,,79.404,False,False,22.6,45.0,49.0,1017.0,1.1,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,12.0,1.0,MEDIUM,12.0,True,1,19.0,False,,96.743,True,False,22.5,43.7,52.0,1016.9,0.4,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,13.0,2.0,HARD,1.0,True,1,18.0,False,,78.279,False,True,22.3,44.0,52.0,1017.0,0.9,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,14.0,2.0,HARD,2.0,True,1,18.0,True,,76.106,False,False,22.4,44.0,53.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,15.0,2.0,HARD,3.0,True,1,18.0,True,,76.553,False,False,22.5,44.3,51.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,16.0,2.0,HARD,4.0,True,1,18.0,True,,78.317,False,False,22.5,45.2,50.0,1016.9,1.2,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,17.0,2.0,HARD,5.0,True,1,16.0,True,,79.969,False,False,22.6,45.2,48.0,1016.7,0.5,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,18.0,2.0,HARD,6.0,True,1,16.0,True,,78.044,False,False,22.8,44.5,49.0,1016.9,1.2,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,19.0,2.0,HARD,7.0,True,1,16.0,True,,79.058,False,False,22.8,44.5,50.0,1016.9,1.6,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,20.0,2.0,HARD,8.0,True,1,16.0,True,,79.381,False,False,22.6,44.0,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,21.0,2.0,HARD,9.0,True,1,16.0,True,,78.15,False,False,22.4,44.0,52.0,1016.9,0.5,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,22.0,2.0,HARD,10.0,True,1,16.0,True,,77.509,False,False,22.4,43.8,51.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,23.0,2.0,HARD,11.0,True,1,16.0,True,,77.557,False,False,22.5,43.1,52.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,24.0,2.0,HARD,12.0,True,1,16.0,True,,77.055,False,False,22.4,43.8,53.0,1016.9,1.4,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,25.0,2.0,HARD,13.0,True,1,16.0,True,,77.538,False,False,22.4,43.8,54.0,1016.8,0.7,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,26.0,2.0,HARD,14.0,True,1,15.0,True,,78.724,False,False,22.3,43.6,53.0,1016.8,0.6,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,27.0,2.0,HARD,15.0,True,1,15.0,True,,79.472,False,False,22.4,43.6,52.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,28.0,2.0,HARD,16.0,True,1,15.0,True,,79.264,False,False,22.4,43.6,53.0,1016.9,1.3,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,29.0,2.0,HARD,17.0,True,1,15.0,True,,79.749,False,False,22.5,43.3,54.0,1016.8,1.1,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,30.0,2.0,HARD,18.0,True,1,15.0,True,,80.392,False,False,22.5,43.7,55.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,31.0,2.0,HARD,19.0,True,1,15.0,True,,79.889,False,False,22.5,43.7,54.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,32.0,2.0,HARD,20.0,True,1,15.0,True,,80.602,False,False,22.7,43.6,53.0,1016.9,1.1,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,33.0,2.0,HARD,21.0,True,1,15.0,True,,77.84,False,False,22.6,43.2,54.0,1016.8,1.5,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,34.0,2.0,HARD,22.0,True,1,15.0,True,,78.4,False,False,22.6,43.2,54.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,35.0,2.0,HARD,23.0,True,1,15.0,True,,80.594,False,False,22.5,43.6,55.0,1016.7,0.0,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,36.0,2.0,HARD,24.0,True,1,15.0,True,,78.642,False,False,22.5,43.7,55.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,37.0,2.0,HARD,25.0,True,12,14.0,True,,78.904,False,False,22.6,43.5,53.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,38.0,2.0,HARD,26.0,True,1,14.0,True,,78.272,False,False,22.8,43.2,52.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,39.0,2.0,HARD,27.0,True,1,14.0,True,,78.876,False,False,22.7,43.2,54.0,1016.7,0.6,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,40.0,2.0,HARD,28.0,True,1,14.0,True,,78.804,False,False,22.9,43.5,52.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,41.0,2.0,HARD,29.0,True,1,14.0,True,,78.575,False,False,22.9,43.7,51.0,1016.7,0.5,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,42.0,2.0,HARD,30.0,True,1,14.0,True,,77.315,False,False,22.6,42.9,54.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,43.0,2.0,HARD,31.0,True,1,14.0,True,,77.929,False,False,22.5,43.0,54.0,1016.5,0.9,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,44.0,2.0,HARD,32.0,True,1,18.0,False,,95.627,True,False,22.5,43.4,54.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,45.0,3.0,SOFT,1.0,True,1,18.0,False,,79.068,False,True,22.5,43.2,55.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,46.0,3.0,SOFT,2.0,True,1,18.0,True,,75.909,False,False,22.5,42.4,55.0,1016.7,0.9,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,47.0,3.0,SOFT,3.0,True,1,18.0,True,,75.223,False,False,22.5,42.4,56.0,1016.7,0.9,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,48.0,3.0,SOFT,4.0,True,1,18.0,True,,76.246,False,False,22.5,42.3,56.0,1016.7,1.1,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,49.0,3.0,SOFT,5.0,True,1,18.0,True,,78.676,False,False,22.6,42.2,55.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,50.0,3.0,SOFT,6.0,True,1,18.0,True,,76.425,False,False,22.5,42.2,55.0,1016.5,0.9,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,51.0,3.0,SOFT,7.0,True,1,18.0,True,,81.177,False,False,22.4,42.1,55.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,52.0,3.0,SOFT,8.0,True,1,18.0,True,,80.376,False,False,22.5,42.2,55.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,53.0,3.0,SOFT,9.0,True,1,18.0,True,,79.628,False,False,22.5,42.2,54.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,54.0,3.0,SOFT,10.0,True,1,18.0,True,,78.841,False,False,22.5,42.9,53.0,1016.5,0.7,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,55.0,3.0,SOFT,11.0,True,1,18.0,True,,79.155,False,False,22.6,42.9,53.0,1016.4,0.7,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,56.0,3.0,SOFT,12.0,True,1,18.0,True,,77.976,False,False,22.7,43.9,51.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,57.0,3.0,SOFT,13.0,True,1,18.0,True,,78.661,False,False,22.8,43.9,50.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,58.0,3.0,SOFT,14.0,True,1,18.0,True,,77.942,False,False,22.6,42.2,52.0,1016.5,1.0,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,59.0,3.0,SOFT,15.0,True,1,18.0,True,,79.287,False,False,22.5,42.5,52.0,1016.4,0.0,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,60.0,3.0,SOFT,16.0,True,1,18.0,True,,78.508,False,False,22.5,42.5,52.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,61.0,3.0,SOFT,17.0,True,1,18.0,True,,79.041,False,False,22.6,43.0,51.0,1016.3,0.4,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,62.0,3.0,SOFT,18.0,True,1,18.0,True,,81.565,False,False,22.8,42.8,49.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,63.0,3.0,SOFT,19.0,True,1,18.0,True,,79.206,False,False,22.8,42.8,48.0,1016.5,1.0,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,64.0,3.0,SOFT,20.0,True,1,17.0,True,,80.147,False,False,22.7,43.1,48.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,65.0,3.0,SOFT,21.0,True,1,17.0,True,,77.571,False,False,22.5,42.7,49.0,1016.3,0.9,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,66.0,3.0,SOFT,22.0,True,1,17.0,True,,76.934,False,False,22.5,41.7,50.0,1016.5,0.4,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,67.0,3.0,SOFT,23.0,True,1,17.0,True,,77.445,False,False,22.4,41.3,51.0,1016.3,1.5,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,68.0,3.0,SOFT,24.0,True,1,17.0,True,,77.717,False,False,22.5,42.6,51.0,1016.2,0.8,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,69.0,3.0,SOFT,25.0,True,1,16.0,True,,76.974,False,False,22.5,42.2,50.0,1016.3,0.6,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,70.0,3.0,SOFT,26.0,True,1,16.0,True,,76.741,False,False,22.5,42.3,51.0,1016.3,1.9,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,71.0,3.0,SOFT,27.0,True,1,16.0,True,,76.602,False,False,22.6,42.7,50.0,1016.3,1.4,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,72.0,3.0,SOFT,28.0,True,1,16.0,True,,76.682,False,False,22.3,41.8,51.0,1016.3,1.6,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,73.0,3.0,SOFT,29.0,True,1,15.0,True,,76.717,False,False,22.3,41.6,51.0,1016.3,1.5,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,74.0,3.0,SOFT,30.0,True,1,15.0,True,,77.411,False,False,22.2,41.3,52.0,1016.2,1.5,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,75.0,3.0,SOFT,31.0,True,1,15.0,True,,76.504,False,False,22.3,41.3,51.0,1016.2,0.9,False,2025,8,Monaco Grand Prix
+HUL,Kick Sauber,76.0,3.0,SOFT,32.0,True,1,16.0,True,,78.954,False,False,22.4,41.7,50.0,1016.2,1.0,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,1.0,1.0,MEDIUM,1.0,True,12,9.0,False,,90.523,False,False,22.0,45.2,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,2.0,1.0,MEDIUM,2.0,True,16,9.0,False,,112.308,False,False,21.9,42.7,53.0,1016.9,0.9,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,3.0,1.0,MEDIUM,3.0,True,6,9.0,False,,108.504,False,False,21.8,43.2,52.0,1016.9,1.6,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,4.0,1.0,MEDIUM,4.0,True,671,9.0,False,,95.354,False,False,22.0,42.7,53.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,5.0,1.0,MEDIUM,5.0,True,1,9.0,True,,80.766,False,False,22.0,41.3,55.0,1016.9,0.5,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,6.0,1.0,MEDIUM,6.0,True,1,9.0,True,,81.542,False,False,21.9,42.0,54.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,7.0,1.0,MEDIUM,7.0,True,1,9.0,True,,81.507,False,False,22.0,43.1,54.0,1016.9,1.0,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,8.0,1.0,MEDIUM,8.0,True,12,9.0,True,,80.351,False,False,22.1,44.1,52.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,9.0,1.0,MEDIUM,9.0,True,2,9.0,True,,84.55,False,False,22.4,44.6,50.0,1017.0,1.1,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,10.0,1.0,MEDIUM,10.0,True,2,9.0,True,,81.421,False,False,22.5,44.7,48.0,1017.0,1.3,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,11.0,1.0,MEDIUM,11.0,True,21,9.0,True,,79.348,False,False,22.6,45.0,49.0,1017.0,1.1,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,12.0,1.0,MEDIUM,12.0,True,1,9.0,True,,79.771,False,False,22.5,43.7,52.0,1016.9,0.4,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,13.0,1.0,MEDIUM,13.0,True,1,9.0,True,,79.391,False,False,22.3,44.0,52.0,1017.0,0.9,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,14.0,1.0,MEDIUM,14.0,True,1,9.0,True,,79.572,False,False,22.4,44.0,53.0,1017.0,0.8,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,15.0,1.0,MEDIUM,15.0,True,1,9.0,True,,80.161,False,False,22.5,44.3,51.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,16.0,1.0,MEDIUM,16.0,True,1,9.0,True,,80.692,False,False,22.5,45.2,50.0,1016.9,1.2,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,17.0,1.0,MEDIUM,17.0,True,1,9.0,True,,80.979,False,False,22.6,45.2,48.0,1016.7,0.5,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,18.0,1.0,MEDIUM,18.0,True,1,9.0,True,,80.225,False,False,22.8,44.5,49.0,1016.9,1.2,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,19.0,1.0,MEDIUM,19.0,True,1,9.0,True,,79.333,False,False,22.8,44.5,50.0,1016.9,1.6,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,20.0,1.0,MEDIUM,20.0,True,1,9.0,True,,77.398,False,False,22.6,44.0,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,21.0,1.0,MEDIUM,21.0,True,1,9.0,True,,77.057,False,False,22.4,44.0,52.0,1016.9,0.5,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,22.0,1.0,MEDIUM,22.0,True,1,9.0,True,,76.734,False,False,22.4,43.8,51.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,23.0,1.0,MEDIUM,23.0,True,1,9.0,True,,76.784,False,False,22.5,43.1,52.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,24.0,1.0,MEDIUM,24.0,True,1,9.0,True,,76.712,False,False,22.3,43.2,53.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,25.0,1.0,MEDIUM,25.0,True,1,9.0,True,,77.59,False,False,22.4,43.8,54.0,1016.8,0.7,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,26.0,1.0,MEDIUM,26.0,True,1,9.0,True,,77.456,False,False,22.3,43.6,53.0,1016.8,0.6,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,27.0,1.0,MEDIUM,27.0,True,1,9.0,True,,77.04,False,False,22.4,43.6,52.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,28.0,1.0,MEDIUM,28.0,True,1,8.0,True,,76.902,False,False,22.4,43.6,53.0,1016.9,1.3,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,29.0,1.0,MEDIUM,29.0,True,1,8.0,True,,76.74,False,False,22.5,43.3,54.0,1016.8,1.1,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,30.0,1.0,MEDIUM,30.0,True,1,8.0,True,,76.607,False,False,22.5,43.7,55.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,31.0,1.0,MEDIUM,31.0,True,1,10.0,False,,93.531,True,False,22.4,43.7,54.0,1016.8,1.0,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,32.0,2.0,SOFT,4.0,False,1,10.0,False,,79.201,False,True,22.7,43.6,53.0,1016.9,1.1,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,33.0,2.0,SOFT,5.0,False,1,9.0,True,,78.285,False,False,22.6,43.2,54.0,1016.8,1.5,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,34.0,2.0,SOFT,6.0,False,1,9.0,True,,76.425,False,False,22.6,43.2,54.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,35.0,2.0,SOFT,7.0,False,1,9.0,True,,75.942,False,False,22.5,43.6,55.0,1016.7,0.0,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,36.0,2.0,SOFT,8.0,False,1,9.0,True,,80.271,False,False,22.5,43.7,55.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,37.0,2.0,SOFT,9.0,False,12,8.0,True,,75.89,False,False,22.5,43.7,54.0,1016.6,0.6,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,38.0,2.0,SOFT,10.0,False,1,8.0,True,,75.964,False,False,22.8,43.2,52.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,39.0,2.0,SOFT,11.0,False,1,8.0,True,,75.8,False,False,22.7,43.2,54.0,1016.7,0.6,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,40.0,2.0,SOFT,12.0,False,1,8.0,False,,92.467,True,False,22.8,43.4,54.0,1016.6,0.9,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,41.0,3.0,HARD,2.0,False,1,8.0,False,,80.883,False,True,22.9,43.7,51.0,1016.7,0.5,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,42.0,3.0,HARD,3.0,False,1,8.0,True,,76.743,False,False,22.6,42.9,54.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,43.0,3.0,HARD,4.0,False,1,8.0,True,,75.931,False,False,22.5,42.7,55.0,1016.6,0.5,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,44.0,3.0,HARD,5.0,False,1,8.0,True,,75.958,False,False,22.5,43.4,54.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,45.0,3.0,HARD,6.0,False,1,8.0,True,,75.605,False,False,22.5,43.2,55.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,46.0,3.0,HARD,7.0,False,1,8.0,True,,75.476,False,False,22.5,43.2,53.0,1016.5,0.5,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,47.0,3.0,HARD,8.0,False,1,8.0,True,,75.461,False,False,22.5,42.4,55.0,1016.7,0.9,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,48.0,3.0,HARD,9.0,False,1,8.0,True,,75.418,False,False,22.5,42.3,56.0,1016.7,1.1,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,49.0,3.0,HARD,10.0,False,1,8.0,True,,75.567,False,False,22.5,42.2,56.0,1016.6,1.7,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,50.0,3.0,HARD,11.0,False,1,8.0,True,,75.479,False,False,22.6,42.2,55.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,51.0,3.0,HARD,12.0,False,1,8.0,True,,75.399,False,False,22.5,42.2,55.0,1016.5,0.9,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,52.0,3.0,HARD,13.0,False,1,8.0,True,,75.377,False,False,22.5,42.2,55.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,53.0,3.0,HARD,14.0,False,1,8.0,True,,75.356,False,False,22.4,42.2,54.0,1016.6,1.0,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,54.0,3.0,HARD,15.0,False,1,8.0,True,,75.321,False,False,22.5,42.2,54.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,55.0,3.0,HARD,16.0,False,1,8.0,True,,75.597,False,False,22.6,42.9,53.0,1016.4,0.7,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,56.0,3.0,HARD,17.0,False,1,8.0,True,,76.96,False,False,22.6,43.9,53.0,1016.5,1.3,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,57.0,3.0,HARD,18.0,False,1,8.0,True,,76.583,False,False,22.7,43.9,51.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,58.0,3.0,HARD,19.0,False,1,8.0,True,,77.684,False,False,22.8,43.9,50.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,59.0,3.0,HARD,20.0,False,1,8.0,True,,76.772,False,False,22.5,42.2,52.0,1016.4,0.6,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,60.0,3.0,HARD,21.0,False,1,8.0,True,,76.672,False,False,22.5,42.5,52.0,1016.4,0.0,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,61.0,3.0,HARD,22.0,False,1,8.0,True,,76.173,False,False,22.5,42.5,52.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,62.0,3.0,HARD,23.0,False,1,8.0,True,,76.864,False,False,22.6,43.0,51.0,1016.3,0.4,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,63.0,3.0,HARD,24.0,False,1,8.0,True,,77.611,False,False,22.8,42.8,49.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,64.0,3.0,HARD,25.0,False,1,8.0,True,,77.155,False,False,22.8,42.8,48.0,1016.5,1.0,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,65.0,3.0,HARD,26.0,False,1,8.0,True,,79.159,False,False,22.7,43.1,48.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,66.0,3.0,HARD,27.0,False,1,8.0,True,,76.955,False,False,22.5,42.7,49.0,1016.3,0.9,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,67.0,3.0,HARD,28.0,False,1,8.0,True,,77.409,False,False,22.5,41.7,50.0,1016.5,0.4,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,68.0,3.0,HARD,29.0,False,1,8.0,True,,77.363,False,False,22.4,41.3,51.0,1016.3,1.5,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,69.0,3.0,HARD,30.0,False,1,8.0,True,,77.136,False,False,22.4,41.8,51.0,1016.4,0.4,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,70.0,3.0,HARD,31.0,False,1,8.0,True,,76.905,False,False,22.5,42.2,50.0,1016.3,0.6,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,71.0,3.0,HARD,32.0,False,1,8.0,True,,77.053,False,False,22.5,42.3,51.0,1016.3,1.9,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,72.0,3.0,HARD,33.0,False,1,8.0,True,,76.392,False,False,22.6,42.7,50.0,1016.3,1.4,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,73.0,3.0,HARD,34.0,False,1,8.0,True,,76.597,False,False,22.3,41.8,51.0,1016.3,1.6,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,74.0,3.0,HARD,35.0,False,1,8.0,True,,77.066,False,False,22.3,41.6,51.0,1016.3,1.5,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,75.0,3.0,HARD,36.0,False,1,8.0,True,,76.757,False,False,22.2,41.3,52.0,1016.2,1.5,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,76.0,3.0,HARD,37.0,False,1,8.0,True,,76.028,False,False,22.3,41.3,51.0,1016.2,0.9,False,2025,8,Monaco Grand Prix
+LAW,Racing Bulls,77.0,3.0,HARD,38.0,False,1,8.0,True,,76.63,False,False,22.4,41.7,50.0,1016.2,1.0,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,1.0,1.0,MEDIUM,1.0,True,12,8.0,False,,89.926,False,False,22.0,45.2,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,2.0,1.0,MEDIUM,2.0,True,16,8.0,False,,111.527,False,False,21.9,42.7,53.0,1016.9,0.9,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,3.0,1.0,MEDIUM,3.0,True,6,8.0,False,,109.187,False,False,21.8,43.2,52.0,1016.9,1.6,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,4.0,1.0,MEDIUM,4.0,True,671,8.0,False,,95.23,False,False,22.0,42.7,53.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,5.0,1.0,MEDIUM,5.0,True,1,8.0,True,,80.666,False,False,22.0,41.3,55.0,1016.9,0.5,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,6.0,1.0,MEDIUM,6.0,True,1,8.0,True,,80.506,False,False,21.9,42.0,54.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,7.0,1.0,MEDIUM,7.0,True,1,8.0,True,,80.545,False,False,22.0,43.1,54.0,1016.9,1.0,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,8.0,1.0,MEDIUM,8.0,True,12,8.0,True,,79.207,False,False,22.1,44.1,52.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,9.0,1.0,MEDIUM,9.0,True,2,8.0,True,,82.712,False,False,22.3,44.2,51.0,1016.9,1.3,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,10.0,1.0,MEDIUM,10.0,True,2,8.0,True,,80.33,False,False,22.5,44.7,48.0,1017.0,1.3,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,11.0,1.0,MEDIUM,11.0,True,21,8.0,True,,77.319,False,False,22.6,45.0,49.0,1017.0,1.1,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,12.0,1.0,MEDIUM,12.0,True,1,8.0,True,,77.358,False,False,22.6,43.7,50.0,1016.9,1.5,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,13.0,1.0,MEDIUM,13.0,True,1,8.0,True,,77.241,False,False,22.3,44.0,52.0,1017.0,0.9,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,14.0,1.0,MEDIUM,14.0,True,1,7.0,True,,76.453,False,False,22.4,44.0,53.0,1017.0,0.8,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,15.0,1.0,MEDIUM,15.0,True,1,7.0,True,,76.577,False,False,22.4,44.0,53.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,16.0,1.0,MEDIUM,16.0,True,1,8.0,False,,94.94,True,False,22.5,45.2,50.0,1016.9,1.2,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,17.0,2.0,MEDIUM,5.0,False,1,8.0,False,,78.801,False,True,22.6,45.2,48.0,1016.7,0.5,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,18.0,2.0,MEDIUM,6.0,False,1,8.0,True,,75.774,False,False,22.7,44.9,49.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,19.0,2.0,MEDIUM,7.0,False,1,7.0,True,,76.74,False,False,22.8,44.5,50.0,1016.9,1.6,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,20.0,2.0,MEDIUM,8.0,False,1,7.0,True,,76.599,False,False,22.6,44.0,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,21.0,2.0,MEDIUM,9.0,False,1,7.0,True,,77.503,False,False,22.5,44.0,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,22.0,2.0,MEDIUM,10.0,False,1,7.0,True,,78.5,False,False,22.4,43.8,51.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,23.0,2.0,MEDIUM,11.0,False,1,7.0,True,,78.075,False,False,22.5,43.1,52.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,24.0,2.0,MEDIUM,12.0,False,1,7.0,True,,77.911,False,False,22.3,43.2,53.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,25.0,2.0,MEDIUM,13.0,False,1,7.0,True,,77.72,False,False,22.4,43.8,53.0,1016.9,1.4,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,26.0,2.0,MEDIUM,14.0,False,1,7.0,True,,76.527,False,False,22.3,43.6,53.0,1016.8,0.6,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,27.0,2.0,MEDIUM,15.0,False,1,7.0,True,,76.705,False,False,22.4,43.6,52.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,28.0,2.0,MEDIUM,16.0,False,1,10.0,False,,94.005,True,False,22.4,43.7,52.0,1016.8,1.0,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,29.0,3.0,HARD,1.0,True,1,10.0,False,,79.488,False,True,22.5,43.3,54.0,1016.8,1.1,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,30.0,3.0,HARD,2.0,True,1,10.0,True,,75.796,False,False,22.5,43.7,55.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,31.0,3.0,HARD,3.0,True,1,9.0,True,,75.43,False,False,22.4,43.7,54.0,1016.8,1.0,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,32.0,3.0,HARD,4.0,True,1,8.0,True,,75.503,False,False,22.7,43.6,53.0,1016.9,1.1,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,33.0,3.0,HARD,5.0,True,1,8.0,True,,75.22,False,False,22.6,43.2,54.0,1016.8,1.5,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,34.0,3.0,HARD,6.0,True,1,8.0,True,,75.157,False,False,22.5,43.1,53.0,1016.7,0.8,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,35.0,3.0,HARD,7.0,True,1,8.0,True,,75.846,False,False,22.5,43.6,55.0,1016.7,0.0,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,36.0,3.0,HARD,8.0,True,1,8.0,True,,76.149,False,False,22.5,43.7,55.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,37.0,3.0,HARD,9.0,True,12,7.0,True,,77.197,False,False,22.5,43.7,54.0,1016.6,0.6,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,38.0,3.0,HARD,10.0,True,1,7.0,True,,76.298,False,False,22.6,43.5,53.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,39.0,3.0,HARD,11.0,True,1,7.0,True,,78.41,False,False,22.7,43.2,54.0,1016.7,0.6,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,40.0,3.0,HARD,12.0,True,1,7.0,True,,76.525,False,False,22.8,43.4,54.0,1016.6,0.9,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,41.0,3.0,HARD,13.0,True,1,7.0,True,,78.126,False,False,22.9,43.5,52.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,42.0,3.0,HARD,14.0,True,1,7.0,True,,76.24,False,False,22.9,43.7,51.0,1016.7,0.5,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,43.0,3.0,HARD,15.0,True,1,7.0,True,,76.584,False,False,22.5,42.7,55.0,1016.6,0.5,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,44.0,3.0,HARD,16.0,True,1,7.0,True,,77.324,False,False,22.5,43.0,54.0,1016.5,0.9,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,45.0,3.0,HARD,17.0,True,1,7.0,True,,78.452,False,False,22.5,43.4,54.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,46.0,3.0,HARD,18.0,True,1,7.0,True,,77.007,False,False,22.5,43.2,53.0,1016.5,0.5,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,47.0,3.0,HARD,19.0,True,1,7.0,True,,77.341,False,False,22.5,42.4,55.0,1016.7,0.9,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,48.0,3.0,HARD,20.0,True,1,7.0,True,,78.068,False,False,22.5,42.4,56.0,1016.7,0.9,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,49.0,3.0,HARD,21.0,True,1,7.0,True,,78.235,False,False,22.5,42.2,56.0,1016.6,1.7,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,50.0,3.0,HARD,22.0,True,1,7.0,True,,77.902,False,False,22.6,42.2,55.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,51.0,3.0,HARD,23.0,True,1,7.0,True,,78.424,False,False,22.5,42.2,55.0,1016.5,0.9,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,52.0,3.0,HARD,24.0,True,1,7.0,True,,77.45,False,False,22.4,42.1,55.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,53.0,3.0,HARD,25.0,True,1,7.0,True,,79.133,False,False,22.4,42.2,54.0,1016.6,1.0,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,54.0,3.0,HARD,26.0,True,1,7.0,True,,77.744,False,False,22.5,42.2,54.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,55.0,3.0,HARD,27.0,True,1,7.0,True,,78.492,False,False,22.5,42.9,53.0,1016.5,0.7,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,56.0,3.0,HARD,28.0,True,1,7.0,True,,77.541,False,False,22.6,43.9,53.0,1016.5,1.3,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,57.0,3.0,HARD,29.0,True,1,7.0,True,,77.871,False,False,22.7,43.9,51.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,58.0,3.0,HARD,30.0,True,1,7.0,True,,77.184,False,False,22.8,43.9,50.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,59.0,3.0,HARD,31.0,True,1,7.0,True,,77.137,False,False,22.5,42.2,52.0,1016.4,0.6,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,60.0,3.0,HARD,32.0,True,1,7.0,True,,77.606,False,False,22.5,42.5,52.0,1016.4,0.0,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,61.0,3.0,HARD,33.0,True,1,7.0,True,,77.644,False,False,22.5,42.5,52.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,62.0,3.0,HARD,34.0,True,1,7.0,True,,77.67,False,False,22.6,43.0,51.0,1016.3,0.4,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,63.0,3.0,HARD,35.0,True,1,7.0,True,,78.295,False,False,22.8,42.8,49.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,64.0,3.0,HARD,36.0,True,1,7.0,True,,77.903,False,False,22.8,42.8,48.0,1016.5,1.0,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,65.0,3.0,HARD,37.0,True,1,7.0,True,,78.271,False,False,22.7,43.1,48.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,66.0,3.0,HARD,38.0,True,1,7.0,True,,78.81,False,False,22.5,42.7,49.0,1016.3,0.9,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,67.0,3.0,HARD,39.0,True,1,7.0,True,,77.401,False,False,22.5,41.7,50.0,1016.5,0.4,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,68.0,3.0,HARD,40.0,True,1,7.0,True,,77.467,False,False,22.4,41.3,51.0,1016.3,1.5,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,69.0,3.0,HARD,41.0,True,1,7.0,True,,76.985,False,False,22.4,41.8,51.0,1016.4,0.4,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,70.0,3.0,HARD,42.0,True,1,7.0,True,,77.069,False,False,22.5,42.2,50.0,1016.3,0.6,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,71.0,3.0,HARD,43.0,True,1,7.0,True,,76.828,False,False,22.5,42.3,51.0,1016.3,1.9,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,72.0,3.0,HARD,44.0,True,1,7.0,True,,76.768,False,False,22.6,42.7,50.0,1016.3,1.4,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,73.0,3.0,HARD,45.0,True,1,7.0,True,,76.652,False,False,22.3,41.8,51.0,1016.3,1.6,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,74.0,3.0,HARD,46.0,True,1,7.0,True,,76.58,False,False,22.3,41.6,51.0,1016.3,1.5,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,75.0,3.0,HARD,47.0,True,1,7.0,True,,76.714,False,False,22.2,41.3,52.0,1016.2,1.5,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,76.0,3.0,HARD,48.0,True,1,7.0,True,,76.604,False,False,22.3,41.3,51.0,1016.2,0.9,False,2025,8,Monaco Grand Prix
+OCO,Haas F1 Team,77.0,3.0,HARD,49.0,True,1,7.0,True,,76.747,False,False,22.4,41.7,50.0,1016.2,1.0,False,2025,8,Monaco Grand Prix
+NOR,McLaren,1.0,1.0,MEDIUM,1.0,True,12,1.0,False,,83.34,False,False,22.0,45.2,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+NOR,McLaren,2.0,1.0,MEDIUM,2.0,True,16,1.0,False,,104.634,False,False,21.9,42.7,53.0,1016.9,0.9,False,2025,8,Monaco Grand Prix
+NOR,McLaren,3.0,1.0,MEDIUM,3.0,True,6,1.0,False,,109.015,False,False,21.7,42.7,53.0,1016.9,0.9,False,2025,8,Monaco Grand Prix
+NOR,McLaren,4.0,1.0,MEDIUM,4.0,True,671,1.0,False,,101.564,False,False,21.9,43.2,51.0,1016.9,1.0,False,2025,8,Monaco Grand Prix
+NOR,McLaren,5.0,1.0,MEDIUM,5.0,True,1,1.0,True,,78.05,False,False,22.0,41.3,55.0,1016.9,0.5,False,2025,8,Monaco Grand Prix
+NOR,McLaren,6.0,1.0,MEDIUM,6.0,True,1,1.0,True,,79.172,False,False,21.9,42.0,54.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+NOR,McLaren,7.0,1.0,MEDIUM,7.0,True,1,1.0,True,,78.47,False,False,22.0,43.1,54.0,1016.9,1.0,False,2025,8,Monaco Grand Prix
+NOR,McLaren,8.0,1.0,MEDIUM,8.0,True,12,1.0,True,,77.626,False,False,22.1,44.1,52.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+NOR,McLaren,9.0,1.0,MEDIUM,9.0,True,2,1.0,True,,82.148,False,False,22.3,44.2,51.0,1016.9,1.3,False,2025,8,Monaco Grand Prix
+NOR,McLaren,10.0,1.0,MEDIUM,10.0,True,2,1.0,True,,80.385,False,False,22.5,44.7,48.0,1017.0,1.3,False,2025,8,Monaco Grand Prix
+NOR,McLaren,11.0,1.0,MEDIUM,11.0,True,21,1.0,True,,79.771,False,False,22.6,45.0,49.0,1017.0,1.1,False,2025,8,Monaco Grand Prix
+NOR,McLaren,12.0,1.0,MEDIUM,12.0,True,1,1.0,True,,76.3,False,False,22.6,43.7,50.0,1016.9,1.5,False,2025,8,Monaco Grand Prix
+NOR,McLaren,13.0,1.0,MEDIUM,13.0,True,1,1.0,True,,75.988,False,False,22.3,44.0,52.0,1017.0,0.9,False,2025,8,Monaco Grand Prix
+NOR,McLaren,14.0,1.0,MEDIUM,14.0,True,1,1.0,True,,76.122,False,False,22.4,44.0,53.0,1017.0,0.8,False,2025,8,Monaco Grand Prix
+NOR,McLaren,15.0,1.0,MEDIUM,15.0,True,1,1.0,True,,75.673,False,False,22.4,44.0,53.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+NOR,McLaren,16.0,1.0,MEDIUM,16.0,True,1,1.0,True,,74.914,False,False,22.5,44.3,51.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+NOR,McLaren,17.0,1.0,MEDIUM,17.0,True,1,1.0,True,,74.659,False,False,22.6,45.2,48.0,1016.7,0.5,False,2025,8,Monaco Grand Prix
+NOR,McLaren,18.0,1.0,MEDIUM,18.0,True,1,1.0,True,,75.28,False,False,22.7,44.9,49.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+NOR,McLaren,19.0,1.0,MEDIUM,19.0,True,1,4.0,False,,92.254,True,False,22.8,44.5,49.0,1016.9,1.2,False,2025,8,Monaco Grand Prix
+NOR,McLaren,20.0,2.0,HARD,1.0,True,1,3.0,False,,78.033,False,True,22.6,44.0,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+NOR,McLaren,21.0,2.0,HARD,2.0,True,1,3.0,True,,75.259,False,False,22.5,44.0,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+NOR,McLaren,22.0,2.0,HARD,3.0,True,1,2.0,True,,74.846,False,False,22.4,44.0,52.0,1016.9,0.5,False,2025,8,Monaco Grand Prix
+NOR,McLaren,23.0,2.0,HARD,4.0,True,1,2.0,True,,75.315,False,False,22.4,43.8,51.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+NOR,McLaren,24.0,2.0,HARD,5.0,True,1,2.0,True,,75.22,False,False,22.3,43.2,53.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+NOR,McLaren,25.0,2.0,HARD,6.0,True,1,2.0,True,,74.4,False,False,22.4,43.8,53.0,1016.9,1.4,False,2025,8,Monaco Grand Prix
+NOR,McLaren,26.0,2.0,HARD,7.0,True,1,2.0,True,,74.727,False,False,22.4,43.8,54.0,1016.8,0.7,False,2025,8,Monaco Grand Prix
+NOR,McLaren,27.0,2.0,HARD,8.0,True,1,2.0,True,,74.622,False,False,22.3,43.6,53.0,1016.8,0.6,False,2025,8,Monaco Grand Prix
+NOR,McLaren,28.0,2.0,HARD,9.0,True,1,1.0,True,,74.618,False,False,22.4,43.7,52.0,1016.8,1.0,False,2025,8,Monaco Grand Prix
+NOR,McLaren,29.0,2.0,HARD,10.0,True,1,1.0,True,,75.777,False,False,22.4,43.6,53.0,1016.9,1.3,False,2025,8,Monaco Grand Prix
+NOR,McLaren,30.0,2.0,HARD,11.0,True,1,1.0,True,,77.259,False,False,22.5,43.3,54.0,1016.8,1.1,False,2025,8,Monaco Grand Prix
+NOR,McLaren,31.0,2.0,HARD,12.0,True,1,1.0,True,,76.797,False,False,22.5,43.7,55.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+NOR,McLaren,32.0,2.0,HARD,13.0,True,1,1.0,True,,74.711,False,False,22.5,43.7,54.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+NOR,McLaren,33.0,2.0,HARD,14.0,True,1,1.0,True,,74.642,False,False,22.7,43.6,53.0,1016.9,1.1,False,2025,8,Monaco Grand Prix
+NOR,McLaren,34.0,2.0,HARD,15.0,True,1,1.0,True,,74.689,False,False,22.6,43.2,54.0,1016.8,1.5,False,2025,8,Monaco Grand Prix
+NOR,McLaren,35.0,2.0,HARD,16.0,True,1,1.0,True,,74.184,False,False,22.5,43.1,53.0,1016.7,0.8,False,2025,8,Monaco Grand Prix
+NOR,McLaren,36.0,2.0,HARD,17.0,True,1,1.0,True,,74.785,False,False,22.5,43.6,55.0,1016.7,0.0,False,2025,8,Monaco Grand Prix
+NOR,McLaren,37.0,2.0,HARD,18.0,True,1,1.0,True,,74.67,False,False,22.5,43.7,55.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+NOR,McLaren,38.0,2.0,HARD,19.0,True,12,1.0,True,,74.907,False,False,22.5,43.7,54.0,1016.6,0.6,False,2025,8,Monaco Grand Prix
+NOR,McLaren,39.0,2.0,HARD,20.0,True,1,1.0,True,,74.141,False,False,22.6,43.5,53.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+NOR,McLaren,40.0,2.0,HARD,21.0,True,1,1.0,True,,75.237,False,False,22.7,43.2,54.0,1016.7,0.6,False,2025,8,Monaco Grand Prix
+NOR,McLaren,41.0,2.0,HARD,22.0,True,1,1.0,True,,74.026,False,False,22.8,43.4,54.0,1016.6,0.9,False,2025,8,Monaco Grand Prix
+NOR,McLaren,42.0,2.0,HARD,23.0,True,1,1.0,True,,74.419,False,False,22.9,43.5,52.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+NOR,McLaren,43.0,2.0,HARD,24.0,True,1,1.0,True,,74.174,False,False,22.9,43.7,51.0,1016.7,0.5,False,2025,8,Monaco Grand Prix
+NOR,McLaren,44.0,2.0,HARD,25.0,True,1,1.0,True,,73.872,False,False,22.5,42.7,55.0,1016.6,0.5,False,2025,8,Monaco Grand Prix
+NOR,McLaren,45.0,2.0,HARD,26.0,True,1,1.0,True,,74.384,False,False,22.5,43.0,54.0,1016.5,0.9,False,2025,8,Monaco Grand Prix
+NOR,McLaren,46.0,2.0,HARD,27.0,True,1,1.0,True,,74.177,False,False,22.5,43.4,54.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+NOR,McLaren,47.0,2.0,HARD,28.0,True,1,1.0,True,,74.357,False,False,22.5,43.2,55.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+NOR,McLaren,48.0,2.0,HARD,29.0,True,1,1.0,True,,75.701,False,False,22.5,42.4,55.0,1016.7,0.9,False,2025,8,Monaco Grand Prix
+NOR,McLaren,49.0,2.0,HARD,30.0,True,1,1.0,True,,76.684,False,False,22.5,42.4,56.0,1016.7,0.9,False,2025,8,Monaco Grand Prix
+NOR,McLaren,50.0,2.0,HARD,31.0,True,1,2.0,False,,90.893,True,False,22.5,42.3,56.0,1016.7,1.1,False,2025,8,Monaco Grand Prix
+NOR,McLaren,51.0,3.0,HARD,1.0,True,1,2.0,False,,78.237,False,True,22.6,42.2,55.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+NOR,McLaren,52.0,3.0,HARD,2.0,True,1,2.0,True,,75.039,False,False,22.5,42.2,55.0,1016.5,0.9,False,2025,8,Monaco Grand Prix
+NOR,McLaren,53.0,3.0,HARD,3.0,True,1,2.0,True,,75.848,False,False,22.4,42.1,55.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+NOR,McLaren,54.0,3.0,HARD,4.0,True,1,2.0,True,,76.308,False,False,22.5,42.2,55.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+NOR,McLaren,55.0,3.0,HARD,5.0,True,1,2.0,True,,74.993,False,False,22.5,42.2,54.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+NOR,McLaren,56.0,3.0,HARD,6.0,True,1,2.0,True,,74.821,False,False,22.5,42.9,53.0,1016.5,0.7,False,2025,8,Monaco Grand Prix
+NOR,McLaren,57.0,3.0,HARD,7.0,True,1,2.0,True,,74.676,False,False,22.6,42.9,53.0,1016.4,0.7,False,2025,8,Monaco Grand Prix
+NOR,McLaren,58.0,3.0,HARD,8.0,True,1,2.0,True,,75.159,False,False,22.6,43.9,53.0,1016.5,1.3,False,2025,8,Monaco Grand Prix
+NOR,McLaren,59.0,3.0,HARD,9.0,True,1,2.0,True,,75.107,False,False,22.8,43.9,50.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+NOR,McLaren,60.0,3.0,HARD,10.0,True,1,2.0,True,,75.584,False,False,22.6,42.2,52.0,1016.5,1.0,False,2025,8,Monaco Grand Prix
+NOR,McLaren,61.0,3.0,HARD,11.0,True,1,2.0,True,,75.199,False,False,22.5,42.2,52.0,1016.4,0.6,False,2025,8,Monaco Grand Prix
+NOR,McLaren,62.0,3.0,HARD,12.0,True,1,2.0,True,,75.514,False,False,22.5,42.5,52.0,1016.4,0.0,False,2025,8,Monaco Grand Prix
+NOR,McLaren,63.0,3.0,HARD,13.0,True,1,2.0,True,,75.301,False,False,22.6,43.0,51.0,1016.3,0.4,False,2025,8,Monaco Grand Prix
+NOR,McLaren,64.0,3.0,HARD,14.0,True,1,2.0,True,,75.313,False,False,22.7,43.0,50.0,1016.4,0.8,False,2025,8,Monaco Grand Prix
+NOR,McLaren,65.0,3.0,HARD,15.0,True,1,2.0,True,,75.478,False,False,22.8,42.8,49.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+NOR,McLaren,66.0,3.0,HARD,16.0,True,1,2.0,True,,74.968,False,False,22.8,42.8,48.0,1016.5,1.0,False,2025,8,Monaco Grand Prix
+NOR,McLaren,67.0,3.0,HARD,17.0,True,1,2.0,True,,75.007,False,False,22.6,42.7,48.0,1016.4,0.8,False,2025,8,Monaco Grand Prix
+NOR,McLaren,68.0,3.0,HARD,18.0,True,1,2.0,True,,75.615,False,False,22.5,42.7,49.0,1016.3,0.9,False,2025,8,Monaco Grand Prix
+NOR,McLaren,69.0,3.0,HARD,19.0,True,1,2.0,True,,75.984,False,False,22.5,41.7,50.0,1016.5,0.4,False,2025,8,Monaco Grand Prix
+NOR,McLaren,70.0,3.0,HARD,20.0,True,1,2.0,True,,76.238,False,False,22.4,41.8,51.0,1016.4,0.4,False,2025,8,Monaco Grand Prix
+NOR,McLaren,71.0,3.0,HARD,21.0,True,1,2.0,True,,76.362,False,False,22.5,42.6,51.0,1016.2,0.8,False,2025,8,Monaco Grand Prix
+NOR,McLaren,72.0,3.0,HARD,22.0,True,1,2.0,True,,76.38,False,False,22.5,42.2,50.0,1016.3,0.6,False,2025,8,Monaco Grand Prix
+NOR,McLaren,73.0,3.0,HARD,23.0,True,1,2.0,True,,76.355,False,False,22.5,42.3,51.0,1016.3,1.9,False,2025,8,Monaco Grand Prix
+NOR,McLaren,74.0,3.0,HARD,24.0,True,1,2.0,True,,76.287,False,False,22.5,42.0,50.0,1016.3,1.2,False,2025,8,Monaco Grand Prix
+NOR,McLaren,75.0,3.0,HARD,25.0,True,1,2.0,True,,76.405,False,False,22.3,41.8,51.0,1016.3,1.6,False,2025,8,Monaco Grand Prix
+NOR,McLaren,76.0,3.0,HARD,26.0,True,1,2.0,True,,75.836,False,False,22.3,41.6,51.0,1016.3,1.5,False,2025,8,Monaco Grand Prix
+NOR,McLaren,77.0,3.0,HARD,27.0,True,1,1.0,True,,75.717,False,False,22.2,41.3,52.0,1016.2,1.5,False,2025,8,Monaco Grand Prix
+NOR,McLaren,78.0,3.0,HARD,28.0,True,1,1.0,True,,73.221,False,False,22.4,41.9,50.0,1016.2,1.5,False,2025,8,Monaco Grand Prix
+COL,Alpine,1.0,1.0,HARD,1.0,True,126,15.0,False,,96.577,False,False,22.0,45.2,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+COL,Alpine,2.0,1.0,HARD,2.0,True,6,15.0,False,,110.894,False,False,21.9,42.7,53.0,1016.9,0.9,False,2025,8,Monaco Grand Prix
+COL,Alpine,3.0,1.0,HARD,3.0,True,6,15.0,False,,108.913,False,False,21.8,43.2,52.0,1016.9,1.6,False,2025,8,Monaco Grand Prix
+COL,Alpine,4.0,1.0,HARD,4.0,True,671,15.0,False,,96.476,False,False,22.0,42.7,53.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+COL,Alpine,5.0,1.0,HARD,5.0,True,1,15.0,True,,79.999,False,False,22.0,41.3,55.0,1016.9,0.5,False,2025,8,Monaco Grand Prix
+COL,Alpine,6.0,1.0,HARD,6.0,True,1,15.0,True,,80.746,False,False,21.9,42.2,54.0,1016.9,1.1,False,2025,8,Monaco Grand Prix
+COL,Alpine,7.0,1.0,HARD,7.0,True,1,15.0,True,,80.915,False,False,22.0,43.1,54.0,1016.9,1.0,False,2025,8,Monaco Grand Prix
+COL,Alpine,8.0,1.0,HARD,8.0,True,12,15.0,True,,80.987,False,False,22.1,44.1,52.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+COL,Alpine,9.0,1.0,HARD,9.0,True,2,15.0,True,,83.197,False,False,22.4,44.6,50.0,1017.0,1.1,False,2025,8,Monaco Grand Prix
+COL,Alpine,10.0,1.0,HARD,10.0,True,2,15.0,True,,81.709,False,False,22.5,44.7,48.0,1017.0,1.3,False,2025,8,Monaco Grand Prix
+COL,Alpine,11.0,1.0,HARD,11.0,True,21,15.0,True,,79.851,False,False,22.6,45.0,49.0,1017.0,1.1,False,2025,8,Monaco Grand Prix
+COL,Alpine,12.0,1.0,HARD,12.0,True,1,14.0,True,,79.827,False,False,22.5,43.7,52.0,1016.9,0.4,False,2025,8,Monaco Grand Prix
+COL,Alpine,13.0,1.0,HARD,13.0,True,1,19.0,False,,95.917,True,False,22.3,44.0,52.0,1017.0,0.9,False,2025,8,Monaco Grand Prix
+COL,Alpine,14.0,2.0,MEDIUM,8.0,False,1,19.0,False,,80.062,False,True,22.4,44.0,53.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+COL,Alpine,15.0,2.0,MEDIUM,9.0,False,1,19.0,True,,75.509,False,False,22.5,44.3,51.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+COL,Alpine,16.0,2.0,MEDIUM,10.0,False,1,19.0,True,,75.435,False,False,22.5,45.2,50.0,1016.9,1.2,False,2025,8,Monaco Grand Prix
+COL,Alpine,17.0,2.0,MEDIUM,11.0,False,1,17.0,True,,77.547,False,False,22.6,45.2,48.0,1016.7,0.5,False,2025,8,Monaco Grand Prix
+COL,Alpine,18.0,2.0,MEDIUM,12.0,False,1,17.0,True,,78.351,False,False,22.8,44.5,49.0,1016.9,1.2,False,2025,8,Monaco Grand Prix
+COL,Alpine,19.0,2.0,MEDIUM,13.0,False,1,17.0,True,,78.851,False,False,22.8,44.5,50.0,1016.9,1.6,False,2025,8,Monaco Grand Prix
+COL,Alpine,20.0,2.0,MEDIUM,14.0,False,1,17.0,True,,79.296,False,False,22.6,44.0,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+COL,Alpine,21.0,2.0,MEDIUM,15.0,False,1,17.0,True,,78.214,False,False,22.4,44.0,52.0,1016.9,0.5,False,2025,8,Monaco Grand Prix
+COL,Alpine,22.0,2.0,MEDIUM,16.0,False,1,17.0,True,,77.808,False,False,22.4,43.8,51.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+COL,Alpine,23.0,2.0,MEDIUM,17.0,False,1,17.0,True,,77.626,False,False,22.5,43.1,52.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+COL,Alpine,24.0,2.0,MEDIUM,18.0,False,1,17.0,True,,77.233,False,False,22.4,43.8,53.0,1016.9,1.4,False,2025,8,Monaco Grand Prix
+COL,Alpine,25.0,2.0,MEDIUM,19.0,False,1,17.0,True,,77.209,False,False,22.4,43.8,54.0,1016.8,0.7,False,2025,8,Monaco Grand Prix
+COL,Alpine,26.0,2.0,MEDIUM,20.0,False,1,19.0,False,,95.572,True,False,22.3,43.6,53.0,1016.8,0.6,False,2025,8,Monaco Grand Prix
+COL,Alpine,27.0,3.0,MEDIUM,1.0,True,1,19.0,False,,80.237,False,True,22.4,43.7,52.0,1016.8,1.0,False,2025,8,Monaco Grand Prix
+COL,Alpine,28.0,3.0,MEDIUM,2.0,True,1,19.0,True,,78.135,False,False,22.4,43.6,53.0,1016.9,1.3,False,2025,8,Monaco Grand Prix
+COL,Alpine,29.0,3.0,MEDIUM,3.0,True,1,19.0,True,,75.914,False,False,22.5,43.3,54.0,1016.8,1.1,False,2025,8,Monaco Grand Prix
+COL,Alpine,30.0,3.0,MEDIUM,4.0,True,1,19.0,True,,75.298,False,False,22.4,43.7,54.0,1016.8,1.0,False,2025,8,Monaco Grand Prix
+COL,Alpine,31.0,3.0,MEDIUM,5.0,True,1,19.0,True,,76.007,False,False,22.5,43.7,54.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+COL,Alpine,32.0,3.0,MEDIUM,6.0,True,1,19.0,True,,79.845,False,False,22.7,43.6,53.0,1016.9,1.1,False,2025,8,Monaco Grand Prix
+COL,Alpine,33.0,3.0,MEDIUM,7.0,True,1,19.0,True,,78.528,False,False,22.5,43.1,53.0,1016.7,0.8,False,2025,8,Monaco Grand Prix
+COL,Alpine,34.0,3.0,MEDIUM,8.0,True,1,19.0,True,,78.704,False,False,22.6,43.2,54.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+COL,Alpine,35.0,3.0,MEDIUM,9.0,True,1,18.0,True,,78.67,False,False,22.5,43.6,55.0,1016.7,0.0,False,2025,8,Monaco Grand Prix
+COL,Alpine,36.0,3.0,MEDIUM,10.0,True,1,18.0,True,,77.955,False,False,22.5,43.7,55.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+COL,Alpine,37.0,3.0,MEDIUM,11.0,True,12,17.0,True,,78.66,False,False,22.6,43.5,53.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+COL,Alpine,38.0,3.0,MEDIUM,12.0,True,1,17.0,True,,78.728,False,False,22.8,43.2,52.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+COL,Alpine,39.0,3.0,MEDIUM,13.0,True,1,17.0,True,,78.889,False,False,22.7,43.2,54.0,1016.7,0.6,False,2025,8,Monaco Grand Prix
+COL,Alpine,40.0,3.0,MEDIUM,14.0,True,1,17.0,True,,78.443,False,False,22.9,43.5,52.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+COL,Alpine,41.0,3.0,MEDIUM,15.0,True,1,17.0,True,,78.866,False,False,22.9,43.7,51.0,1016.7,0.5,False,2025,8,Monaco Grand Prix
+COL,Alpine,42.0,3.0,MEDIUM,16.0,True,1,17.0,True,,77.798,False,False,22.6,42.9,54.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+COL,Alpine,43.0,3.0,MEDIUM,17.0,True,1,17.0,True,,77.541,False,False,22.5,43.0,54.0,1016.5,0.9,False,2025,8,Monaco Grand Prix
+COL,Alpine,44.0,3.0,MEDIUM,18.0,True,1,16.0,True,,78.439,False,False,22.5,43.4,54.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+COL,Alpine,45.0,3.0,MEDIUM,19.0,True,1,16.0,True,,78.71,False,False,22.5,43.2,55.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+COL,Alpine,46.0,3.0,MEDIUM,20.0,True,1,16.0,True,,80.19,False,False,22.5,43.2,53.0,1016.5,0.5,False,2025,8,Monaco Grand Prix
+COL,Alpine,47.0,3.0,MEDIUM,21.0,True,1,16.0,True,,79.889,False,False,22.5,42.4,56.0,1016.7,0.9,False,2025,8,Monaco Grand Prix
+COL,Alpine,48.0,3.0,MEDIUM,22.0,True,1,16.0,True,,78.24,False,False,22.5,42.3,56.0,1016.7,1.1,False,2025,8,Monaco Grand Prix
+COL,Alpine,49.0,3.0,MEDIUM,23.0,True,1,16.0,True,,78.159,False,False,22.5,42.2,56.0,1016.6,1.7,False,2025,8,Monaco Grand Prix
+COL,Alpine,50.0,3.0,MEDIUM,24.0,True,1,16.0,True,,79.965,False,False,22.5,42.2,55.0,1016.5,0.9,False,2025,8,Monaco Grand Prix
+COL,Alpine,51.0,3.0,MEDIUM,25.0,True,1,16.0,True,,80.722,False,False,22.4,42.1,55.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+COL,Alpine,52.0,3.0,MEDIUM,26.0,True,1,16.0,True,,80.423,False,False,22.5,42.2,55.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+COL,Alpine,53.0,3.0,MEDIUM,27.0,True,1,16.0,True,,80.255,False,False,22.5,42.2,54.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+COL,Alpine,54.0,3.0,MEDIUM,28.0,True,1,16.0,True,,78.71,False,False,22.5,42.9,53.0,1016.5,0.7,False,2025,8,Monaco Grand Prix
+COL,Alpine,55.0,3.0,MEDIUM,29.0,True,1,16.0,True,,78.692,False,False,22.6,42.9,53.0,1016.4,0.7,False,2025,8,Monaco Grand Prix
+COL,Alpine,56.0,3.0,MEDIUM,30.0,True,1,16.0,True,,78.489,False,False,22.7,43.9,51.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+COL,Alpine,57.0,3.0,MEDIUM,31.0,True,1,16.0,True,,78.426,False,False,22.8,43.9,50.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+COL,Alpine,58.0,3.0,MEDIUM,32.0,True,1,16.0,True,,78.249,False,False,22.6,42.2,52.0,1016.5,1.0,False,2025,8,Monaco Grand Prix
+COL,Alpine,59.0,3.0,MEDIUM,33.0,True,1,16.0,True,,79.063,False,False,22.5,42.5,52.0,1016.4,0.0,False,2025,8,Monaco Grand Prix
+COL,Alpine,60.0,3.0,MEDIUM,34.0,True,1,16.0,True,,78.687,False,False,22.5,42.5,52.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+COL,Alpine,61.0,3.0,MEDIUM,35.0,True,1,16.0,True,,78.878,False,False,22.6,43.0,51.0,1016.3,0.4,False,2025,8,Monaco Grand Prix
+COL,Alpine,62.0,3.0,MEDIUM,36.0,True,1,16.0,True,,78.214,False,False,22.8,42.8,49.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+COL,Alpine,63.0,3.0,MEDIUM,37.0,True,1,16.0,True,,78.877,False,False,22.8,42.8,48.0,1016.5,1.0,False,2025,8,Monaco Grand Prix
+COL,Alpine,64.0,3.0,MEDIUM,38.0,True,1,15.0,True,,78.379,False,False,22.7,43.1,48.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+COL,Alpine,65.0,3.0,MEDIUM,39.0,True,1,15.0,True,,77.338,False,False,22.5,42.7,49.0,1016.3,0.9,False,2025,8,Monaco Grand Prix
+COL,Alpine,66.0,3.0,MEDIUM,40.0,True,1,15.0,True,,77.517,False,False,22.5,41.7,50.0,1016.5,0.4,False,2025,8,Monaco Grand Prix
+COL,Alpine,67.0,3.0,MEDIUM,41.0,True,1,15.0,True,,78.018,False,False,22.4,41.3,51.0,1016.3,1.5,False,2025,8,Monaco Grand Prix
+COL,Alpine,68.0,3.0,MEDIUM,42.0,True,1,15.0,True,,77.1,False,False,22.4,41.8,51.0,1016.4,0.4,False,2025,8,Monaco Grand Prix
+COL,Alpine,69.0,3.0,MEDIUM,43.0,True,1,14.0,True,,76.703,False,False,22.5,42.2,50.0,1016.3,0.6,False,2025,8,Monaco Grand Prix
+COL,Alpine,70.0,3.0,MEDIUM,44.0,True,1,14.0,True,,76.707,False,False,22.5,42.3,51.0,1016.3,1.9,False,2025,8,Monaco Grand Prix
+COL,Alpine,71.0,3.0,MEDIUM,45.0,True,1,14.0,True,,76.256,False,False,22.6,42.7,50.0,1016.3,1.4,False,2025,8,Monaco Grand Prix
+COL,Alpine,72.0,3.0,MEDIUM,46.0,True,1,14.0,True,,76.135,False,False,22.3,41.8,51.0,1016.3,1.6,False,2025,8,Monaco Grand Prix
+COL,Alpine,73.0,3.0,MEDIUM,47.0,True,1,13.0,True,,75.669,False,False,22.3,41.6,51.0,1016.3,1.5,False,2025,8,Monaco Grand Prix
+COL,Alpine,74.0,3.0,MEDIUM,48.0,True,1,13.0,True,,75.564,False,False,22.2,41.3,52.0,1016.2,1.5,False,2025,8,Monaco Grand Prix
+COL,Alpine,75.0,3.0,MEDIUM,49.0,True,1,13.0,True,,75.92,False,False,22.3,41.3,51.0,1016.2,0.9,False,2025,8,Monaco Grand Prix
+COL,Alpine,76.0,3.0,MEDIUM,50.0,True,1,13.0,True,,75.435,False,False,22.4,41.7,50.0,1016.2,1.0,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,1.0,1.0,HARD,1.0,True,12,7.0,False,,89.406,False,False,22.0,45.2,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,2.0,1.0,HARD,2.0,True,16,7.0,False,,111.437,False,False,21.9,42.7,53.0,1016.9,0.9,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,3.0,1.0,HARD,3.0,True,6,7.0,False,,109.212,False,False,21.8,43.2,52.0,1016.9,1.6,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,4.0,1.0,HARD,4.0,True,671,7.0,False,,94.73,False,False,22.0,42.7,53.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,5.0,1.0,HARD,5.0,True,1,7.0,True,,81.057,False,False,22.0,41.3,55.0,1016.9,0.5,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,6.0,1.0,HARD,6.0,True,1,7.0,True,,80.225,False,False,21.9,42.0,54.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,7.0,1.0,HARD,7.0,True,1,7.0,True,,80.931,False,False,22.0,43.1,54.0,1016.9,1.0,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,8.0,1.0,HARD,8.0,True,12,7.0,True,,79.039,False,False,22.1,44.1,52.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,9.0,1.0,HARD,9.0,True,2,7.0,True,,82.018,False,False,22.3,44.2,51.0,1016.9,1.3,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,10.0,1.0,HARD,10.0,True,2,7.0,True,,80.528,False,False,22.5,44.7,48.0,1017.0,1.3,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,11.0,1.0,HARD,11.0,True,21,7.0,True,,77.12,False,False,22.6,45.0,49.0,1017.0,1.1,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,12.0,1.0,HARD,12.0,True,1,7.0,True,,77.53,False,False,22.6,43.7,50.0,1016.9,1.5,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,13.0,1.0,HARD,13.0,True,1,7.0,True,,76.799,False,False,22.3,44.0,52.0,1017.0,0.9,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,14.0,1.0,HARD,14.0,True,1,6.0,True,,76.151,False,False,22.4,44.0,53.0,1017.0,0.8,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,15.0,1.0,HARD,15.0,True,1,6.0,True,,75.991,False,False,22.4,44.0,53.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,16.0,1.0,HARD,16.0,True,1,5.0,True,,75.941,False,False,22.5,45.2,50.0,1016.9,1.2,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,17.0,1.0,HARD,17.0,True,1,5.0,True,,74.977,False,False,22.6,45.2,48.0,1016.7,0.5,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,18.0,1.0,HARD,18.0,True,1,5.0,False,,91.862,True,False,22.7,44.9,49.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,19.0,2.0,HARD,2.0,False,1,5.0,False,,78.042,False,True,22.8,44.5,50.0,1016.9,1.6,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,20.0,2.0,HARD,3.0,False,1,5.0,True,,75.065,False,False,22.6,44.0,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,21.0,2.0,HARD,4.0,False,1,5.0,True,,75.75,False,False,22.5,44.0,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,22.0,2.0,HARD,5.0,False,1,5.0,True,,75.003,False,False,22.4,44.0,52.0,1016.9,0.5,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,23.0,2.0,HARD,6.0,False,1,5.0,True,,75.012,False,False,22.5,43.1,52.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,24.0,2.0,HARD,7.0,False,1,5.0,True,,75.212,False,False,22.3,43.2,53.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,25.0,2.0,HARD,8.0,False,1,5.0,True,,74.698,False,False,22.4,43.8,53.0,1016.9,1.4,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,26.0,2.0,HARD,9.0,False,1,5.0,True,,74.804,False,False,22.4,43.8,54.0,1016.8,0.7,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,27.0,2.0,HARD,10.0,False,1,5.0,True,,74.533,False,False,22.4,43.6,52.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,28.0,2.0,HARD,11.0,False,1,5.0,True,,75.42,False,False,22.4,43.7,52.0,1016.8,1.0,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,29.0,2.0,HARD,12.0,False,1,5.0,True,,76.81,False,False,22.4,43.6,53.0,1016.9,1.3,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,30.0,2.0,HARD,13.0,False,1,5.0,True,,75.884,False,False,22.5,43.3,54.0,1016.8,1.1,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,31.0,2.0,HARD,14.0,False,1,5.0,True,,75.648,False,False,22.4,43.7,54.0,1016.8,1.0,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,32.0,2.0,HARD,15.0,False,1,5.0,True,,75.676,False,False,22.5,43.7,54.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,33.0,2.0,HARD,16.0,False,1,5.0,True,,76.536,False,False,22.7,43.6,53.0,1016.9,1.1,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,34.0,2.0,HARD,17.0,False,1,5.0,True,,77.566,False,False,22.6,43.2,54.0,1016.8,1.5,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,35.0,2.0,HARD,18.0,False,1,5.0,True,,77.826,False,False,22.6,43.2,54.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,36.0,2.0,HARD,19.0,False,1,5.0,True,,77.218,False,False,22.5,43.6,55.0,1016.7,0.0,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,37.0,2.0,HARD,20.0,False,1,5.0,True,,77.288,False,False,22.5,43.7,55.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,38.0,2.0,HARD,21.0,False,12,5.0,True,,75.938,False,False,22.6,43.5,53.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,39.0,2.0,HARD,22.0,False,1,5.0,True,,75.446,False,False,22.8,43.2,52.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,40.0,2.0,HARD,23.0,False,1,5.0,True,,74.951,False,False,22.7,43.2,54.0,1016.7,0.6,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,41.0,2.0,HARD,24.0,False,1,5.0,True,,75.111,False,False,22.8,43.4,54.0,1016.6,0.9,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,42.0,2.0,HARD,25.0,False,1,5.0,True,,74.984,False,False,22.9,43.7,51.0,1016.7,0.5,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,43.0,2.0,HARD,26.0,False,1,5.0,True,,74.854,False,False,22.6,42.9,54.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,44.0,2.0,HARD,27.0,False,1,5.0,True,,74.686,False,False,22.5,42.7,55.0,1016.6,0.5,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,45.0,2.0,HARD,28.0,False,1,5.0,True,,74.849,False,False,22.5,43.0,54.0,1016.5,0.9,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,46.0,2.0,HARD,29.0,False,1,5.0,True,,75.323,False,False,22.5,43.2,55.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,47.0,2.0,HARD,30.0,False,1,5.0,True,,75.703,False,False,22.5,43.2,53.0,1016.5,0.5,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,48.0,2.0,HARD,31.0,False,1,5.0,True,,75.113,False,False,22.5,42.4,55.0,1016.7,0.9,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,49.0,2.0,HARD,32.0,False,1,5.0,True,,75.569,False,False,22.5,42.4,56.0,1016.7,0.9,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,50.0,2.0,HARD,33.0,False,1,5.0,True,,75.694,False,False,22.5,42.2,56.0,1016.6,1.7,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,51.0,2.0,HARD,34.0,False,1,5.0,True,,75.559,False,False,22.6,42.2,55.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,52.0,2.0,HARD,35.0,False,1,5.0,True,,75.494,False,False,22.5,42.2,55.0,1016.5,0.9,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,53.0,2.0,HARD,36.0,False,1,5.0,True,,76.185,False,False,22.4,42.1,55.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,54.0,2.0,HARD,37.0,False,1,5.0,True,,76.217,False,False,22.4,42.2,54.0,1016.6,1.0,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,55.0,2.0,HARD,38.0,False,1,5.0,True,,76.657,False,False,22.5,42.2,54.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,56.0,2.0,HARD,39.0,False,1,5.0,False,,93.566,True,False,22.5,42.9,53.0,1016.5,0.7,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,57.0,3.0,MEDIUM,4.0,False,1,5.0,False,,81.468,False,True,22.6,43.9,53.0,1016.5,1.3,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,58.0,3.0,MEDIUM,5.0,False,1,5.0,True,,78.349,False,False,22.7,43.9,51.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,59.0,3.0,MEDIUM,6.0,False,1,5.0,True,,76.686,False,False,22.6,42.2,52.0,1016.5,1.0,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,60.0,3.0,MEDIUM,7.0,False,1,5.0,True,,75.767,False,False,22.5,42.2,52.0,1016.4,0.6,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,61.0,3.0,MEDIUM,8.0,False,1,5.0,True,,75.431,False,False,22.5,42.5,52.0,1016.4,0.0,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,62.0,3.0,MEDIUM,9.0,False,1,5.0,True,,74.916,False,False,22.5,42.5,52.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,63.0,3.0,MEDIUM,10.0,False,1,5.0,True,,74.193,False,False,22.7,43.0,50.0,1016.4,0.8,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,64.0,3.0,MEDIUM,11.0,False,1,5.0,True,,76.306,False,False,22.8,42.8,49.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,65.0,3.0,MEDIUM,12.0,False,1,5.0,True,,76.238,False,False,22.8,42.8,48.0,1016.5,1.0,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,66.0,3.0,MEDIUM,13.0,False,1,5.0,True,,76.659,False,False,22.7,43.1,48.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,67.0,3.0,MEDIUM,14.0,False,1,5.0,True,,76.016,False,False,22.5,42.7,49.0,1016.3,0.9,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,68.0,3.0,MEDIUM,15.0,False,1,5.0,True,,75.861,False,False,22.5,41.7,50.0,1016.5,0.4,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,69.0,3.0,MEDIUM,16.0,False,1,5.0,True,,75.585,False,False,22.4,41.3,51.0,1016.3,1.5,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,70.0,3.0,MEDIUM,17.0,False,1,5.0,True,,75.257,False,False,22.4,41.8,51.0,1016.4,0.4,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,71.0,3.0,MEDIUM,18.0,False,1,5.0,True,,75.088,False,False,22.5,42.2,50.0,1016.3,0.6,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,72.0,3.0,MEDIUM,19.0,False,1,5.0,True,,74.273,False,False,22.5,42.3,51.0,1016.3,1.9,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,73.0,3.0,MEDIUM,20.0,False,1,5.0,True,,74.09,False,False,22.6,42.7,50.0,1016.3,1.4,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,74.0,3.0,MEDIUM,21.0,False,1,5.0,True,,75.388,False,False,22.5,42.0,50.0,1016.3,1.2,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,75.0,3.0,MEDIUM,22.0,False,1,5.0,True,,76.317,False,False,22.3,41.6,51.0,1016.3,1.5,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,76.0,3.0,MEDIUM,23.0,False,1,5.0,True,,76.537,False,False,22.2,41.3,52.0,1016.2,1.5,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,77.0,3.0,MEDIUM,24.0,False,1,5.0,True,,76.522,False,False,22.3,41.3,51.0,1016.2,0.9,False,2025,8,Monaco Grand Prix
+HAM,Ferrari,78.0,3.0,MEDIUM,25.0,False,1,5.0,True,,77.439,False,False,22.4,41.9,50.0,1016.2,1.5,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,1.0,1.0,MEDIUM,1.0,True,126,20.0,False,,145.564,True,False,22.0,45.2,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,2.0,2.0,HARD,1.0,True,6,20.0,False,,109.746,False,True,21.7,42.7,53.0,1016.9,0.9,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,3.0,2.0,HARD,2.0,True,6,20.0,False,,109.362,False,False,21.9,43.2,51.0,1016.9,1.0,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,4.0,2.0,HARD,3.0,True,671,20.0,False,,83.609,False,False,22.0,42.7,53.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,5.0,2.0,HARD,4.0,True,1,20.0,True,,76.394,False,False,21.9,42.0,54.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,6.0,2.0,HARD,5.0,True,1,20.0,True,,75.757,False,False,21.9,42.2,54.0,1016.9,1.1,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,7.0,2.0,HARD,6.0,True,1,20.0,True,,75.721,False,False,22.0,43.1,54.0,1016.9,1.0,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,8.0,2.0,HARD,7.0,True,12,20.0,True,,78.331,False,False,22.3,44.2,51.0,1016.9,1.3,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,9.0,2.0,HARD,8.0,True,2,19.0,True,,78.411,False,False,22.4,44.6,50.0,1017.0,1.1,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,10.0,2.0,HARD,9.0,True,2,19.0,True,,76.782,False,False,22.5,44.7,48.0,1017.0,1.3,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,11.0,2.0,HARD,10.0,True,21,19.0,True,,76.256,False,False,22.6,45.0,49.0,1017.0,1.1,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,12.0,2.0,HARD,11.0,True,1,18.0,True,,77.804,False,False,22.5,43.7,52.0,1016.9,0.4,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,13.0,2.0,HARD,12.0,True,1,17.0,True,,79.088,False,False,22.3,44.0,52.0,1017.0,0.9,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,14.0,2.0,HARD,13.0,True,1,17.0,True,,78.481,False,False,22.4,44.0,53.0,1017.0,0.8,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,15.0,2.0,HARD,14.0,True,1,17.0,True,,78.647,False,False,22.5,44.3,51.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,16.0,2.0,HARD,15.0,True,1,17.0,True,,80.378,False,False,22.5,45.2,50.0,1016.9,1.2,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,17.0,2.0,HARD,16.0,True,1,15.0,True,,80.937,False,False,22.6,45.2,48.0,1016.7,0.5,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,18.0,2.0,HARD,17.0,True,1,15.0,True,,79.222,False,False,22.8,44.5,49.0,1016.9,1.2,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,19.0,2.0,HARD,18.0,True,1,15.0,True,,79.729,False,False,22.8,44.5,50.0,1016.9,1.6,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,20.0,2.0,HARD,19.0,True,1,15.0,True,,79.335,False,False,22.6,44.0,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,21.0,2.0,HARD,20.0,True,1,15.0,True,,77.718,False,False,22.4,44.0,52.0,1016.9,0.5,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,22.0,2.0,HARD,21.0,True,1,15.0,True,,77.664,False,False,22.4,43.8,51.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,23.0,2.0,HARD,22.0,True,1,15.0,True,,77.216,False,False,22.5,43.1,52.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,24.0,2.0,HARD,23.0,True,1,15.0,True,,77.286,False,False,22.4,43.8,53.0,1016.9,1.4,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,25.0,2.0,HARD,24.0,True,1,15.0,True,,77.965,False,False,22.4,43.8,54.0,1016.8,0.7,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,26.0,2.0,HARD,25.0,True,1,18.0,False,,96.175,True,False,22.3,43.6,53.0,1016.8,0.6,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,27.0,3.0,SOFT,1.0,True,1,18.0,False,,80.209,False,True,22.4,43.7,52.0,1016.8,1.0,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,28.0,3.0,SOFT,2.0,True,1,18.0,True,,76.02,False,False,22.4,43.6,53.0,1016.9,1.3,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,29.0,3.0,SOFT,3.0,True,1,18.0,True,,75.193,False,False,22.5,43.3,54.0,1016.8,1.1,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,30.0,3.0,SOFT,4.0,True,1,18.0,True,,75.543,False,False,22.4,43.7,54.0,1016.8,1.0,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,31.0,3.0,SOFT,5.0,True,1,18.0,True,,78.214,False,False,22.5,43.7,54.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,32.0,3.0,SOFT,6.0,True,1,18.0,True,,79.347,False,False,22.7,43.6,53.0,1016.9,1.1,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,33.0,3.0,SOFT,7.0,True,1,18.0,True,,79.276,False,False,22.6,43.2,54.0,1016.8,1.5,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,34.0,3.0,SOFT,8.0,True,1,18.0,True,,79.276,False,False,22.6,43.2,54.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,35.0,3.0,SOFT,9.0,True,1,19.0,False,,95.247,True,False,22.5,43.6,55.0,1016.7,0.0,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,36.0,4.0,MEDIUM,1.0,False,1,19.0,False,,78.607,False,True,22.5,43.7,54.0,1016.6,0.6,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,37.0,4.0,MEDIUM,2.0,False,12,18.0,True,,74.884,False,False,22.6,43.5,53.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,38.0,4.0,MEDIUM,3.0,False,1,18.0,True,,74.97,False,False,22.8,43.2,52.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,39.0,4.0,MEDIUM,4.0,False,1,18.0,True,,75.888,False,False,22.8,43.4,54.0,1016.6,0.9,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,40.0,4.0,MEDIUM,5.0,False,1,18.0,True,,76.335,False,False,22.9,43.5,52.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,41.0,4.0,MEDIUM,6.0,False,1,18.0,True,,76.847,False,False,22.9,43.7,51.0,1016.7,0.5,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,42.0,4.0,MEDIUM,7.0,False,1,18.0,True,,77.678,False,False,22.6,42.9,54.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,43.0,4.0,MEDIUM,8.0,False,1,18.0,True,,77.037,False,False,22.5,43.0,54.0,1016.5,0.9,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,44.0,4.0,MEDIUM,9.0,False,1,17.0,True,,78.35,False,False,22.5,43.4,54.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,45.0,4.0,MEDIUM,10.0,False,1,17.0,True,,78.458,False,False,22.5,43.2,55.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,46.0,4.0,MEDIUM,11.0,False,1,17.0,True,,79.853,False,False,22.5,42.4,55.0,1016.7,0.9,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,47.0,4.0,MEDIUM,12.0,False,1,17.0,True,,80.127,False,False,22.5,42.4,56.0,1016.7,0.9,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,48.0,4.0,MEDIUM,13.0,False,1,17.0,True,,78.016,False,False,22.5,42.3,56.0,1016.7,1.1,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,49.0,4.0,MEDIUM,14.0,False,1,17.0,True,,78.411,False,False,22.5,42.2,56.0,1016.6,1.7,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,50.0,4.0,MEDIUM,15.0,False,1,17.0,True,,79.679,False,False,22.5,42.2,55.0,1016.5,0.9,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,51.0,4.0,MEDIUM,16.0,False,1,17.0,True,,80.698,False,False,22.4,42.1,55.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,52.0,4.0,MEDIUM,17.0,False,1,17.0,True,,80.809,False,False,22.5,42.2,55.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,53.0,4.0,MEDIUM,18.0,False,1,17.0,True,,79.965,False,False,22.5,42.2,54.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,54.0,4.0,MEDIUM,19.0,False,1,17.0,True,,78.704,False,False,22.5,42.9,53.0,1016.5,0.7,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,55.0,4.0,MEDIUM,20.0,False,1,17.0,True,,78.823,False,False,22.6,42.9,53.0,1016.4,0.7,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,56.0,4.0,MEDIUM,21.0,False,1,17.0,True,,78.451,False,False,22.7,43.9,51.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,57.0,4.0,MEDIUM,22.0,False,1,17.0,True,,78.438,False,False,22.8,43.9,50.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,58.0,4.0,MEDIUM,23.0,False,1,17.0,True,,78.118,False,False,22.6,42.2,52.0,1016.5,1.0,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,59.0,4.0,MEDIUM,24.0,False,1,17.0,True,,78.997,False,False,22.5,42.5,52.0,1016.4,0.0,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,60.0,4.0,MEDIUM,25.0,False,1,17.0,True,,78.808,False,False,22.5,42.5,52.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,61.0,4.0,MEDIUM,26.0,False,1,17.0,True,,78.797,False,False,22.6,43.0,51.0,1016.3,0.4,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,62.0,4.0,MEDIUM,27.0,False,1,17.0,True,,78.266,False,False,22.8,42.8,49.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,63.0,4.0,MEDIUM,28.0,False,1,17.0,True,,78.906,False,False,22.8,42.8,48.0,1016.5,1.0,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,64.0,4.0,MEDIUM,29.0,False,1,16.0,True,,82.158,False,False,22.7,43.1,48.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,65.0,4.0,MEDIUM,30.0,False,1,16.0,True,,78.96,False,False,22.5,42.7,49.0,1016.3,0.9,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,66.0,4.0,MEDIUM,31.0,False,1,16.0,True,,77.324,False,False,22.5,41.7,50.0,1016.5,0.4,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,67.0,4.0,MEDIUM,32.0,False,1,16.0,True,,77.412,False,False,22.4,41.3,51.0,1016.3,1.5,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,68.0,4.0,MEDIUM,33.0,False,1,16.0,True,,77.248,False,False,22.5,42.6,51.0,1016.2,0.8,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,69.0,4.0,MEDIUM,34.0,False,1,15.0,True,,76.985,False,False,22.5,42.2,50.0,1016.3,0.6,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,70.0,4.0,MEDIUM,35.0,False,1,15.0,True,,77.096,False,False,22.5,42.3,51.0,1016.3,1.9,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,71.0,4.0,MEDIUM,36.0,False,1,15.0,True,,76.484,False,False,22.6,42.7,50.0,1016.3,1.4,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,72.0,4.0,MEDIUM,37.0,False,1,15.0,True,,76.624,False,False,22.3,41.8,51.0,1016.3,1.6,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,73.0,4.0,MEDIUM,38.0,False,1,14.0,True,,76.774,False,False,22.3,41.6,51.0,1016.3,1.5,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,74.0,4.0,MEDIUM,39.0,False,1,14.0,True,,76.831,False,False,22.2,41.3,52.0,1016.2,1.5,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,75.0,4.0,MEDIUM,40.0,False,1,14.0,True,,76.681,False,False,22.3,41.3,51.0,1016.2,0.9,False,2025,8,Monaco Grand Prix
+BOR,Kick Sauber,76.0,4.0,MEDIUM,41.0,False,1,14.0,True,,76.867,False,False,22.4,41.7,50.0,1016.2,1.0,False,2025,8,Monaco Grand Prix
+SAI,Williams,1.0,1.0,HARD,1.0,True,12,11.0,False,,92.413,False,False,22.0,45.2,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+SAI,Williams,2.0,1.0,HARD,2.0,True,16,11.0,False,,111.609,False,False,21.9,42.7,53.0,1016.9,0.9,False,2025,8,Monaco Grand Prix
+SAI,Williams,3.0,1.0,HARD,3.0,True,6,11.0,False,,108.386,False,False,21.8,43.2,52.0,1016.9,1.6,False,2025,8,Monaco Grand Prix
+SAI,Williams,4.0,1.0,HARD,4.0,True,671,11.0,False,,96.808,False,False,22.0,42.7,53.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+SAI,Williams,5.0,1.0,HARD,5.0,True,1,11.0,True,,80.58,False,False,22.0,41.3,55.0,1016.9,0.5,False,2025,8,Monaco Grand Prix
+SAI,Williams,6.0,1.0,HARD,6.0,True,1,11.0,True,,81.056,False,False,21.9,42.0,54.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+SAI,Williams,7.0,1.0,HARD,7.0,True,1,11.0,True,,81.577,False,False,22.0,43.1,54.0,1016.9,1.0,False,2025,8,Monaco Grand Prix
+SAI,Williams,8.0,1.0,HARD,8.0,True,12,11.0,True,,80.384,False,False,22.1,44.1,52.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+SAI,Williams,9.0,1.0,HARD,9.0,True,2,11.0,True,,83.673,False,False,22.4,44.6,50.0,1017.0,1.1,False,2025,8,Monaco Grand Prix
+SAI,Williams,10.0,1.0,HARD,10.0,True,2,11.0,True,,81.668,False,False,22.5,44.7,48.0,1017.0,1.3,False,2025,8,Monaco Grand Prix
+SAI,Williams,11.0,1.0,HARD,11.0,True,21,11.0,True,,79.43,False,False,22.6,45.0,49.0,1017.0,1.1,False,2025,8,Monaco Grand Prix
+SAI,Williams,12.0,1.0,HARD,12.0,True,1,11.0,True,,80.134,False,False,22.5,43.7,52.0,1016.9,0.4,False,2025,8,Monaco Grand Prix
+SAI,Williams,13.0,1.0,HARD,13.0,True,1,11.0,True,,79.149,False,False,22.3,44.0,52.0,1017.0,0.9,False,2025,8,Monaco Grand Prix
+SAI,Williams,14.0,1.0,HARD,14.0,True,1,11.0,True,,79.429,False,False,22.4,44.0,53.0,1017.0,0.8,False,2025,8,Monaco Grand Prix
+SAI,Williams,15.0,1.0,HARD,15.0,True,1,11.0,True,,79.999,False,False,22.5,44.3,51.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+SAI,Williams,16.0,1.0,HARD,16.0,True,1,11.0,True,,80.697,False,False,22.5,45.2,50.0,1016.9,1.2,False,2025,8,Monaco Grand Prix
+SAI,Williams,17.0,1.0,HARD,17.0,True,1,11.0,True,,81.06,False,False,22.6,45.2,48.0,1016.7,0.5,False,2025,8,Monaco Grand Prix
+SAI,Williams,18.0,1.0,HARD,18.0,True,1,11.0,True,,80.143,False,False,22.8,44.5,49.0,1016.9,1.2,False,2025,8,Monaco Grand Prix
+SAI,Williams,19.0,1.0,HARD,19.0,True,1,11.0,True,,79.522,False,False,22.8,44.5,50.0,1016.9,1.6,False,2025,8,Monaco Grand Prix
+SAI,Williams,20.0,1.0,HARD,20.0,True,1,11.0,True,,77.855,False,False,22.6,44.0,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+SAI,Williams,21.0,1.0,HARD,21.0,True,1,11.0,True,,77.461,False,False,22.4,44.0,52.0,1016.9,0.5,False,2025,8,Monaco Grand Prix
+SAI,Williams,22.0,1.0,HARD,22.0,True,1,11.0,True,,77.064,False,False,22.4,43.8,51.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+SAI,Williams,23.0,1.0,HARD,23.0,True,1,11.0,True,,76.75,False,False,22.5,43.1,52.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+SAI,Williams,24.0,1.0,HARD,24.0,True,1,11.0,True,,77.018,False,False,22.3,43.2,53.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+SAI,Williams,25.0,1.0,HARD,25.0,True,1,11.0,True,,80.726,False,False,22.4,43.8,54.0,1016.8,0.7,False,2025,8,Monaco Grand Prix
+SAI,Williams,26.0,1.0,HARD,26.0,True,1,11.0,True,,79.31,False,False,22.3,43.6,53.0,1016.8,0.6,False,2025,8,Monaco Grand Prix
+SAI,Williams,27.0,1.0,HARD,27.0,True,1,11.0,True,,79.588,False,False,22.4,43.6,52.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+SAI,Williams,28.0,1.0,HARD,28.0,True,1,11.0,True,,79.617,False,False,22.4,43.6,53.0,1016.9,1.3,False,2025,8,Monaco Grand Prix
+SAI,Williams,29.0,1.0,HARD,29.0,True,1,11.0,True,,79.113,False,False,22.5,43.3,54.0,1016.8,1.1,False,2025,8,Monaco Grand Prix
+SAI,Williams,30.0,1.0,HARD,30.0,True,1,11.0,True,,80.644,False,False,22.5,43.7,55.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+SAI,Williams,31.0,1.0,HARD,31.0,True,1,11.0,True,,77.277,False,False,22.5,43.7,54.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+SAI,Williams,32.0,1.0,HARD,32.0,True,1,11.0,True,,80.054,False,False,22.7,43.6,53.0,1016.9,1.1,False,2025,8,Monaco Grand Prix
+SAI,Williams,33.0,1.0,HARD,33.0,True,1,11.0,True,,80.878,False,False,22.6,43.2,54.0,1016.8,1.5,False,2025,8,Monaco Grand Prix
+SAI,Williams,34.0,1.0,HARD,34.0,True,1,11.0,True,,79.22,False,False,22.6,43.2,54.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+SAI,Williams,35.0,1.0,HARD,35.0,True,1,11.0,True,,79.464,False,False,22.5,43.6,55.0,1016.7,0.0,False,2025,8,Monaco Grand Prix
+SAI,Williams,36.0,1.0,HARD,36.0,True,1,11.0,True,,79.778,False,False,22.5,43.7,55.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+SAI,Williams,37.0,1.0,HARD,37.0,True,12,10.0,True,,78.753,False,False,22.6,43.5,53.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+SAI,Williams,38.0,1.0,HARD,38.0,True,1,10.0,True,,78.526,False,False,22.8,43.2,52.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+SAI,Williams,39.0,1.0,HARD,39.0,True,1,10.0,True,,78.819,False,False,22.7,43.2,54.0,1016.7,0.6,False,2025,8,Monaco Grand Prix
+SAI,Williams,40.0,1.0,HARD,40.0,True,1,10.0,True,,78.988,False,False,22.9,43.5,52.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+SAI,Williams,41.0,1.0,HARD,41.0,True,1,10.0,True,,76.822,False,False,22.9,43.7,51.0,1016.7,0.5,False,2025,8,Monaco Grand Prix
+SAI,Williams,42.0,1.0,HARD,42.0,True,1,9.0,True,,76.706,False,False,22.6,42.9,54.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+SAI,Williams,43.0,1.0,HARD,43.0,True,1,9.0,True,,75.881,False,False,22.5,42.7,55.0,1016.6,0.5,False,2025,8,Monaco Grand Prix
+SAI,Williams,44.0,1.0,HARD,44.0,True,1,9.0,True,,76.059,False,False,22.5,43.4,54.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+SAI,Williams,45.0,1.0,HARD,45.0,True,1,9.0,True,,76.124,False,False,22.5,43.2,55.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+SAI,Williams,46.0,1.0,HARD,46.0,True,1,9.0,True,,76.081,False,False,22.5,43.2,53.0,1016.5,0.5,False,2025,8,Monaco Grand Prix
+SAI,Williams,47.0,1.0,HARD,47.0,True,1,9.0,True,,75.516,False,False,22.5,42.4,56.0,1016.7,0.9,False,2025,8,Monaco Grand Prix
+SAI,Williams,48.0,1.0,HARD,48.0,True,1,9.0,False,,92.875,True,False,22.5,42.3,56.0,1016.7,1.1,False,2025,8,Monaco Grand Prix
+SAI,Williams,49.0,2.0,MEDIUM,1.0,True,1,9.0,False,,78.962,False,True,22.5,42.2,56.0,1016.6,1.7,False,2025,8,Monaco Grand Prix
+SAI,Williams,50.0,2.0,MEDIUM,2.0,True,1,9.0,True,,75.287,False,False,22.5,42.2,55.0,1016.5,0.9,False,2025,8,Monaco Grand Prix
+SAI,Williams,51.0,2.0,MEDIUM,3.0,True,1,9.0,True,,74.496,False,False,22.4,42.1,55.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+SAI,Williams,52.0,2.0,MEDIUM,4.0,True,1,9.0,True,,74.634,False,False,22.5,42.2,55.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+SAI,Williams,53.0,2.0,MEDIUM,5.0,True,1,9.0,False,,91.446,True,False,22.4,42.2,54.0,1016.6,1.0,False,2025,8,Monaco Grand Prix
+SAI,Williams,54.0,3.0,MEDIUM,9.0,False,1,9.0,False,,80.701,False,True,22.5,42.9,53.0,1016.5,0.7,False,2025,8,Monaco Grand Prix
+SAI,Williams,55.0,3.0,MEDIUM,10.0,False,1,9.0,True,,75.399,False,False,22.6,42.9,53.0,1016.4,0.7,False,2025,8,Monaco Grand Prix
+SAI,Williams,56.0,3.0,MEDIUM,11.0,False,1,9.0,True,,74.596,False,False,22.7,43.9,51.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+SAI,Williams,57.0,3.0,MEDIUM,12.0,False,1,9.0,True,,75.024,False,False,22.8,43.9,50.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+SAI,Williams,58.0,3.0,MEDIUM,13.0,False,1,9.0,True,,76.214,False,False,22.6,42.2,52.0,1016.5,1.0,False,2025,8,Monaco Grand Prix
+SAI,Williams,59.0,3.0,MEDIUM,14.0,False,1,9.0,True,,77.954,False,False,22.5,42.2,52.0,1016.4,0.6,False,2025,8,Monaco Grand Prix
+SAI,Williams,60.0,3.0,MEDIUM,15.0,False,1,9.0,True,,76.693,False,False,22.5,42.5,52.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+SAI,Williams,61.0,3.0,MEDIUM,16.0,False,1,9.0,True,,76.622,False,False,22.6,43.0,51.0,1016.3,0.4,False,2025,8,Monaco Grand Prix
+SAI,Williams,62.0,3.0,MEDIUM,17.0,False,1,9.0,True,,76.99,False,False,22.7,43.0,50.0,1016.4,0.8,False,2025,8,Monaco Grand Prix
+SAI,Williams,63.0,3.0,MEDIUM,18.0,False,1,9.0,True,,77.864,False,False,22.8,42.8,49.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+SAI,Williams,64.0,3.0,MEDIUM,19.0,False,1,10.0,True,,80.206,False,False,22.7,43.1,48.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+SAI,Williams,65.0,3.0,MEDIUM,20.0,False,1,10.0,True,,76.154,False,False,22.6,42.7,48.0,1016.4,0.8,False,2025,8,Monaco Grand Prix
+SAI,Williams,66.0,3.0,MEDIUM,21.0,False,1,10.0,True,,74.264,False,False,22.5,42.7,49.0,1016.3,0.9,False,2025,8,Monaco Grand Prix
+SAI,Williams,67.0,3.0,MEDIUM,22.0,False,1,10.0,True,,77.001,False,False,22.4,41.3,51.0,1016.3,1.5,False,2025,8,Monaco Grand Prix
+SAI,Williams,68.0,3.0,MEDIUM,23.0,False,1,10.0,True,,73.988,False,False,22.4,41.8,51.0,1016.4,0.4,False,2025,8,Monaco Grand Prix
+SAI,Williams,69.0,3.0,MEDIUM,24.0,False,1,10.0,True,,76.776,False,False,22.5,42.6,51.0,1016.2,0.8,False,2025,8,Monaco Grand Prix
+SAI,Williams,70.0,3.0,MEDIUM,25.0,False,1,10.0,True,,74.36,False,False,22.5,42.2,50.0,1016.3,0.6,False,2025,8,Monaco Grand Prix
+SAI,Williams,71.0,3.0,MEDIUM,26.0,False,1,10.0,True,,76.42,False,False,22.6,42.7,50.0,1016.3,1.4,False,2025,8,Monaco Grand Prix
+SAI,Williams,72.0,3.0,MEDIUM,27.0,False,1,10.0,True,,75.794,False,False,22.5,42.0,50.0,1016.3,1.2,False,2025,8,Monaco Grand Prix
+SAI,Williams,73.0,3.0,MEDIUM,28.0,False,1,10.0,True,,76.53,False,False,22.3,41.8,51.0,1016.3,1.6,False,2025,8,Monaco Grand Prix
+SAI,Williams,74.0,3.0,MEDIUM,29.0,False,1,10.0,True,,74.295,False,False,22.3,41.6,51.0,1016.3,1.5,False,2025,8,Monaco Grand Prix
+SAI,Williams,75.0,3.0,MEDIUM,30.0,False,1,10.0,True,,74.539,False,False,22.3,41.3,51.0,1016.2,0.9,False,2025,8,Monaco Grand Prix
+SAI,Williams,76.0,3.0,MEDIUM,31.0,False,1,10.0,True,,75.182,False,False,22.4,41.9,50.0,1016.2,1.5,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,1.0,1.0,MEDIUM,1.0,True,12,5.0,False,,87.567,False,False,22.0,45.2,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,2.0,1.0,MEDIUM,2.0,True,16,5.0,False,,106.692,False,False,21.9,42.7,53.0,1016.9,0.9,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,3.0,1.0,MEDIUM,3.0,True,6,5.0,False,,109.414,False,False,21.8,43.2,52.0,1016.9,1.6,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,4.0,1.0,MEDIUM,4.0,True,671,5.0,False,,99.64,False,False,21.9,43.2,51.0,1016.9,1.0,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,5.0,1.0,MEDIUM,5.0,True,1,5.0,True,,80.952,False,False,22.0,41.3,55.0,1016.9,0.5,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,6.0,1.0,MEDIUM,6.0,True,1,5.0,True,,80.143,False,False,21.9,42.0,54.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,7.0,1.0,MEDIUM,7.0,True,1,5.0,True,,79.554,False,False,22.0,43.1,54.0,1016.9,1.0,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,8.0,1.0,MEDIUM,8.0,True,12,5.0,True,,78.388,False,False,22.1,44.1,52.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,9.0,1.0,MEDIUM,9.0,True,2,5.0,True,,81.968,False,False,22.3,44.2,51.0,1016.9,1.3,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,10.0,1.0,MEDIUM,10.0,True,2,5.0,True,,78.529,False,False,22.5,44.7,48.0,1017.0,1.3,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,11.0,1.0,MEDIUM,11.0,True,21,5.0,True,,78.183,False,False,22.6,45.0,49.0,1017.0,1.1,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,12.0,1.0,MEDIUM,12.0,True,1,5.0,True,,77.376,False,False,22.6,43.7,50.0,1016.9,1.5,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,13.0,1.0,MEDIUM,13.0,True,1,5.0,True,,77.088,False,False,22.3,44.0,52.0,1017.0,0.9,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,14.0,1.0,MEDIUM,14.0,True,1,8.0,False,,94.072,True,False,22.4,44.0,53.0,1017.0,0.8,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,15.0,2.0,SOFT,4.0,False,1,8.0,False,,79.771,False,True,22.4,44.0,53.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,16.0,2.0,SOFT,5.0,False,1,7.0,True,,75.981,False,False,22.5,45.2,50.0,1016.9,1.2,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,17.0,2.0,SOFT,6.0,False,1,6.0,True,,77.191,False,False,22.6,45.2,48.0,1016.7,0.5,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,18.0,2.0,SOFT,7.0,False,1,6.0,True,,76.372,False,False,22.7,44.9,49.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,19.0,2.0,SOFT,8.0,False,1,8.0,False,,93.324,True,False,22.8,44.5,50.0,1016.9,1.6,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,20.0,3.0,HARD,2.0,False,1,8.0,False,,79.175,False,True,22.6,44.0,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,21.0,3.0,HARD,3.0,False,1,8.0,True,,76.136,False,False,22.4,44.0,52.0,1016.9,0.5,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,22.0,3.0,HARD,4.0,False,1,8.0,True,,76.357,False,False,22.4,43.8,51.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,23.0,3.0,HARD,5.0,False,1,8.0,True,,77.581,False,False,22.5,43.1,52.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,24.0,3.0,HARD,6.0,False,1,8.0,True,,77.79,False,False,22.3,43.2,53.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,25.0,3.0,HARD,7.0,False,1,8.0,True,,77.832,False,False,22.4,43.8,54.0,1016.8,0.7,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,26.0,3.0,HARD,8.0,False,1,8.0,True,,77.625,False,False,22.3,43.6,53.0,1016.8,0.6,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,27.0,3.0,HARD,9.0,False,1,8.0,True,,76.482,False,False,22.4,43.6,52.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,28.0,3.0,HARD,10.0,False,1,7.0,True,,76.441,False,False,22.4,43.6,53.0,1016.9,1.3,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,29.0,3.0,HARD,11.0,False,1,7.0,True,,76.497,False,False,22.5,43.3,54.0,1016.8,1.1,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,30.0,3.0,HARD,12.0,False,1,7.0,True,,76.432,False,False,22.5,43.7,55.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,31.0,3.0,HARD,13.0,False,1,7.0,True,,76.289,False,False,22.4,43.7,54.0,1016.8,1.0,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,32.0,3.0,HARD,14.0,False,1,7.0,True,,76.307,False,False,22.7,43.6,53.0,1016.9,1.1,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,33.0,3.0,HARD,15.0,False,1,7.0,True,,76.044,False,False,22.6,43.2,54.0,1016.8,1.5,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,34.0,3.0,HARD,16.0,False,1,7.0,True,,76.07,False,False,22.5,43.1,53.0,1016.7,0.8,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,35.0,3.0,HARD,17.0,False,1,7.0,True,,76.212,False,False,22.6,43.2,54.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,36.0,3.0,HARD,18.0,False,1,7.0,True,,76.125,False,False,22.5,43.7,55.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,37.0,3.0,HARD,19.0,False,12,6.0,True,,76.419,False,False,22.5,43.7,54.0,1016.6,0.6,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,38.0,3.0,HARD,20.0,False,1,6.0,True,,76.4,False,False,22.6,43.5,53.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,39.0,3.0,HARD,21.0,False,1,6.0,True,,76.92,False,False,22.7,43.2,54.0,1016.7,0.6,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,40.0,3.0,HARD,22.0,False,1,6.0,True,,77.025,False,False,22.8,43.4,54.0,1016.6,0.9,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,41.0,3.0,HARD,23.0,False,1,6.0,True,,77.242,False,False,22.9,43.5,52.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,42.0,3.0,HARD,24.0,False,1,6.0,True,,79.685,False,False,22.9,43.7,51.0,1016.7,0.5,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,43.0,3.0,HARD,25.0,False,1,6.0,True,,78.924,False,False,22.5,42.7,55.0,1016.6,0.5,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,44.0,3.0,HARD,26.0,False,1,6.0,True,,76.93,False,False,22.5,43.0,54.0,1016.5,0.9,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,45.0,3.0,HARD,27.0,False,1,6.0,True,,77.914,False,False,22.5,43.4,54.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,46.0,3.0,HARD,28.0,False,1,6.0,True,,79.607,False,False,22.5,43.2,53.0,1016.5,0.5,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,47.0,3.0,HARD,29.0,False,1,6.0,True,,77.129,False,False,22.5,42.4,55.0,1016.7,0.9,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,48.0,3.0,HARD,30.0,False,1,6.0,True,,77.451,False,False,22.5,42.4,56.0,1016.7,0.9,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,49.0,3.0,HARD,31.0,False,1,6.0,True,,78.076,False,False,22.5,42.3,56.0,1016.7,1.1,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,50.0,3.0,HARD,32.0,False,1,6.0,True,,77.235,False,False,22.6,42.2,55.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,51.0,3.0,HARD,33.0,False,1,6.0,True,,78.932,False,False,22.5,42.2,55.0,1016.5,0.9,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,52.0,3.0,HARD,34.0,False,1,6.0,True,,77.718,False,False,22.4,42.1,55.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,53.0,3.0,HARD,35.0,False,1,6.0,True,,77.42,False,False,22.4,42.2,54.0,1016.6,1.0,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,54.0,3.0,HARD,36.0,False,1,6.0,True,,79.723,False,False,22.5,42.2,54.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,55.0,3.0,HARD,37.0,False,1,6.0,True,,77.863,False,False,22.5,42.9,53.0,1016.5,0.7,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,56.0,3.0,HARD,38.0,False,1,6.0,True,,77.484,False,False,22.6,43.9,53.0,1016.5,1.3,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,57.0,3.0,HARD,39.0,False,1,6.0,True,,77.268,False,False,22.7,43.9,51.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,58.0,3.0,HARD,40.0,False,1,6.0,True,,76.984,False,False,22.8,43.9,50.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,59.0,3.0,HARD,41.0,False,1,6.0,True,,77.717,False,False,22.6,42.2,52.0,1016.5,1.0,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,60.0,3.0,HARD,42.0,False,1,6.0,True,,78.008,False,False,22.5,42.5,52.0,1016.4,0.0,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,61.0,3.0,HARD,43.0,False,1,6.0,True,,78.069,False,False,22.5,42.5,52.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,62.0,3.0,HARD,44.0,False,1,6.0,True,,77.876,False,False,22.6,43.0,51.0,1016.3,0.4,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,63.0,3.0,HARD,45.0,False,1,6.0,True,,78.071,False,False,22.8,42.8,49.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,64.0,3.0,HARD,46.0,False,1,6.0,True,,78.299,False,False,22.8,42.8,48.0,1016.5,1.0,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,65.0,3.0,HARD,47.0,False,1,6.0,True,,78.125,False,False,22.7,43.1,48.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,66.0,3.0,HARD,48.0,False,1,6.0,True,,77.52,False,False,22.5,42.7,49.0,1016.3,0.9,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,67.0,3.0,HARD,49.0,False,1,6.0,True,,79.017,False,False,22.5,41.7,50.0,1016.5,0.4,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,68.0,3.0,HARD,50.0,False,1,6.0,True,,77.28,False,False,22.4,41.3,51.0,1016.3,1.5,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,69.0,3.0,HARD,51.0,False,1,6.0,True,,76.917,False,False,22.4,41.8,51.0,1016.4,0.4,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,70.0,3.0,HARD,52.0,False,1,6.0,True,,77.002,False,False,22.5,42.2,50.0,1016.3,0.6,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,71.0,3.0,HARD,53.0,False,1,6.0,True,,76.798,False,False,22.5,42.3,51.0,1016.3,1.9,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,72.0,3.0,HARD,54.0,False,1,6.0,True,,76.92,False,False,22.6,42.7,50.0,1016.3,1.4,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,73.0,3.0,HARD,55.0,False,1,6.0,True,,76.724,False,False,22.3,41.8,51.0,1016.3,1.6,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,74.0,3.0,HARD,56.0,False,1,6.0,True,,76.627,False,False,22.3,41.6,51.0,1016.3,1.5,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,75.0,3.0,HARD,57.0,False,1,6.0,True,,76.575,False,False,22.2,41.3,52.0,1016.2,1.5,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,76.0,3.0,HARD,58.0,False,1,6.0,True,,76.633,False,False,22.3,41.3,51.0,1016.2,0.9,False,2025,8,Monaco Grand Prix
+HAD,Racing Bulls,77.0,3.0,HARD,59.0,False,1,6.0,True,,76.798,False,False,22.4,41.7,50.0,1016.2,1.0,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,1.0,1.0,HARD,1.0,True,126,13.0,False,,94.077,False,False,22.0,45.2,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,2.0,1.0,HARD,2.0,True,6,13.0,False,,111.593,False,False,21.9,42.7,53.0,1016.9,0.9,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,3.0,1.0,HARD,3.0,True,6,13.0,False,,108.563,False,False,21.8,43.2,52.0,1016.9,1.6,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,4.0,1.0,HARD,4.0,True,671,13.0,False,,96.667,False,False,22.0,42.7,53.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,5.0,1.0,HARD,5.0,True,1,13.0,True,,80.576,False,False,22.0,41.3,55.0,1016.9,0.5,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,6.0,1.0,HARD,6.0,True,1,13.0,True,,80.75,False,False,21.9,42.2,54.0,1016.9,1.1,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,7.0,1.0,HARD,7.0,True,1,13.0,True,,81.214,False,False,22.0,43.1,54.0,1016.9,1.0,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,8.0,1.0,HARD,8.0,True,12,13.0,True,,80.793,False,False,22.1,44.1,52.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,9.0,1.0,HARD,9.0,True,2,13.0,True,,83.39,False,False,22.4,44.6,50.0,1017.0,1.1,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,10.0,1.0,HARD,10.0,True,2,13.0,True,,81.501,False,False,22.5,44.7,48.0,1017.0,1.3,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,11.0,1.0,HARD,11.0,True,21,13.0,True,,79.853,False,False,22.6,45.0,49.0,1017.0,1.1,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,12.0,1.0,HARD,12.0,True,1,12.0,True,,79.726,False,False,22.5,43.7,52.0,1016.9,0.4,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,13.0,1.0,HARD,13.0,True,1,12.0,True,,78.901,False,False,22.3,44.0,52.0,1017.0,0.9,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,14.0,1.0,HARD,14.0,True,1,12.0,True,,79.247,False,False,22.4,44.0,53.0,1017.0,0.8,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,15.0,1.0,HARD,15.0,True,1,12.0,True,,79.764,False,False,22.5,44.3,51.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,16.0,1.0,HARD,16.0,True,1,12.0,True,,80.766,False,False,22.5,45.2,50.0,1016.9,1.2,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,17.0,1.0,HARD,17.0,True,1,12.0,True,,81.057,False,False,22.6,45.2,48.0,1016.7,0.5,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,18.0,1.0,HARD,18.0,True,1,12.0,True,,80.126,False,False,22.8,44.5,49.0,1016.9,1.2,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,19.0,1.0,HARD,19.0,True,1,12.0,True,,79.629,False,False,22.8,44.5,50.0,1016.9,1.6,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,20.0,1.0,HARD,20.0,True,1,12.0,True,,78.513,False,False,22.6,44.0,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,21.0,1.0,HARD,21.0,True,1,12.0,True,,77.775,False,False,22.4,44.0,52.0,1016.9,0.5,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,22.0,1.0,HARD,22.0,True,1,12.0,True,,77.301,False,False,22.4,43.8,51.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,23.0,1.0,HARD,23.0,True,1,12.0,True,,76.9,False,False,22.5,43.1,52.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,24.0,1.0,HARD,24.0,True,1,12.0,True,,76.935,False,False,22.3,43.2,53.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,25.0,1.0,HARD,25.0,True,1,12.0,True,,79.216,False,False,22.4,43.8,54.0,1016.8,0.7,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,26.0,1.0,HARD,26.0,True,1,12.0,True,,79.491,False,False,22.3,43.6,53.0,1016.8,0.6,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,27.0,1.0,HARD,27.0,True,1,12.0,True,,79.453,False,False,22.4,43.6,52.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,28.0,1.0,HARD,28.0,True,1,12.0,True,,79.673,False,False,22.4,43.6,53.0,1016.9,1.3,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,29.0,1.0,HARD,29.0,True,1,12.0,True,,79.247,False,False,22.5,43.3,54.0,1016.8,1.1,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,30.0,1.0,HARD,30.0,True,1,12.0,True,,80.514,False,False,22.5,43.7,55.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,31.0,1.0,HARD,31.0,True,1,12.0,True,,78.068,False,False,22.5,43.7,54.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,32.0,1.0,HARD,32.0,True,1,12.0,True,,79.384,False,False,22.7,43.6,53.0,1016.9,1.1,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,33.0,1.0,HARD,33.0,True,1,12.0,True,,81.135,False,False,22.6,43.2,54.0,1016.8,1.5,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,34.0,1.0,HARD,34.0,True,1,12.0,True,,78.936,False,False,22.6,43.2,54.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,35.0,1.0,HARD,35.0,True,1,12.0,True,,79.219,False,False,22.5,43.6,55.0,1016.7,0.0,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,36.0,1.0,HARD,36.0,True,1,12.0,True,,79.952,False,False,22.5,43.7,55.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,37.0,1.0,HARD,37.0,True,12,11.0,True,,78.925,False,False,22.6,43.5,53.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,38.0,1.0,HARD,38.0,True,1,11.0,True,,78.468,False,False,22.8,43.2,52.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,39.0,1.0,HARD,39.0,True,1,11.0,True,,78.865,False,False,22.7,43.2,54.0,1016.7,0.6,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,40.0,1.0,HARD,40.0,True,1,11.0,True,,78.936,False,False,22.9,43.5,52.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,41.0,1.0,HARD,41.0,True,1,11.0,True,,77.272,False,False,22.9,43.7,51.0,1016.7,0.5,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,42.0,1.0,HARD,42.0,True,1,11.0,True,,77.617,False,False,22.6,42.9,54.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,43.0,1.0,HARD,43.0,True,1,11.0,True,,78.494,False,False,22.5,42.7,55.0,1016.6,0.5,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,44.0,1.0,HARD,44.0,True,1,11.0,True,,79.072,False,False,22.5,43.4,54.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,45.0,1.0,HARD,45.0,True,1,11.0,True,,79.192,False,False,22.5,43.2,55.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,46.0,1.0,HARD,46.0,True,1,11.0,True,,79.289,False,False,22.5,43.2,53.0,1016.5,0.5,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,47.0,1.0,HARD,47.0,True,1,11.0,True,,79.959,False,False,22.5,42.4,56.0,1016.7,0.9,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,48.0,1.0,HARD,48.0,True,1,10.0,True,,77.477,False,False,22.5,42.3,56.0,1016.7,1.1,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,49.0,1.0,HARD,49.0,True,1,10.0,True,,77.379,False,False,22.5,42.2,56.0,1016.6,1.7,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,50.0,1.0,HARD,50.0,True,1,10.0,True,,75.966,False,False,22.5,42.2,55.0,1016.5,0.9,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,51.0,1.0,HARD,51.0,True,1,10.0,True,,76.095,False,False,22.4,42.1,55.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,52.0,1.0,HARD,52.0,True,1,10.0,True,,76.023,False,False,22.5,42.2,55.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,53.0,1.0,HARD,53.0,True,1,10.0,False,,87.933,True,False,22.4,42.2,54.0,1016.6,1.0,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,54.0,2.0,MEDIUM,1.0,True,1,10.0,False,,80.782,False,True,22.5,42.9,53.0,1016.5,0.7,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,55.0,2.0,MEDIUM,2.0,True,1,10.0,True,,76.455,False,False,22.6,42.9,53.0,1016.4,0.7,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,56.0,2.0,MEDIUM,3.0,True,1,10.0,True,,78.479,False,False,22.7,43.9,51.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,57.0,2.0,MEDIUM,4.0,True,1,10.0,True,,76.715,False,False,22.8,43.9,50.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,58.0,2.0,MEDIUM,5.0,True,1,10.0,True,,76.037,False,False,22.6,42.2,52.0,1016.5,1.0,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,59.0,2.0,MEDIUM,6.0,True,1,10.0,True,,76.082,False,False,22.5,42.2,52.0,1016.4,0.6,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,60.0,2.0,MEDIUM,7.0,True,1,10.0,True,,76.207,False,False,22.5,42.5,52.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,61.0,2.0,MEDIUM,8.0,True,1,10.0,True,,75.998,False,False,22.6,43.0,51.0,1016.3,0.4,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,62.0,2.0,MEDIUM,9.0,True,1,11.0,False,,94.078,True,False,22.7,43.0,50.0,1016.4,0.8,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,63.0,2.0,MEDIUM,10.0,True,1,11.0,False,,77.761,False,True,22.8,42.8,48.0,1016.5,1.0,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,64.0,2.0,MEDIUM,11.0,True,1,11.0,True,,73.864,False,False,22.7,43.1,48.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,65.0,2.0,MEDIUM,12.0,True,1,11.0,True,,74.28,False,False,22.6,42.7,48.0,1016.4,0.8,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,66.0,2.0,MEDIUM,13.0,True,1,11.0,True,,73.918,False,False,22.5,41.7,50.0,1016.5,0.4,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,67.0,2.0,MEDIUM,14.0,True,1,11.0,True,,73.483,False,False,22.4,41.3,51.0,1016.3,1.5,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,68.0,2.0,MEDIUM,15.0,True,1,11.0,False,,91.077,True,False,22.4,41.8,51.0,1016.4,0.4,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,69.0,3.0,HARD,1.0,True,1,11.0,False,,78.119,False,True,22.5,42.2,50.0,1016.3,0.6,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,70.0,3.0,HARD,2.0,True,1,11.0,True,,74.303,False,False,22.5,42.3,51.0,1016.3,1.9,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,71.0,3.0,HARD,3.0,True,1,11.0,True,,74.053,False,False,22.6,42.7,50.0,1016.3,1.4,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,72.0,3.0,HARD,4.0,True,1,11.0,True,,73.865,False,False,22.5,42.0,50.0,1016.3,1.2,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,73.0,3.0,HARD,5.0,True,1,11.0,True,,73.596,False,False,22.3,41.6,51.0,1016.3,1.5,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,74.0,3.0,HARD,6.0,True,1,11.0,True,,73.405,False,False,22.2,41.3,52.0,1016.2,1.5,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,75.0,3.0,HARD,7.0,True,1,11.0,True,,73.773,False,False,22.3,41.3,51.0,1016.2,0.9,False,2025,8,Monaco Grand Prix
+RUS,Mercedes,76.0,3.0,HARD,8.0,True,1,11.0,True,,74.49,False,False,22.4,41.9,50.0,1016.2,1.5,False,2025,8,Monaco Grand Prix
+PIA,McLaren,1.0,1.0,MEDIUM,1.0,True,12,3.0,False,,86.141,False,False,22.0,45.2,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+PIA,McLaren,2.0,1.0,MEDIUM,2.0,True,16,3.0,False,,106.466,False,False,21.9,42.7,53.0,1016.9,0.9,False,2025,8,Monaco Grand Prix
+PIA,McLaren,3.0,1.0,MEDIUM,3.0,True,6,3.0,False,,108.176,False,False,21.8,43.2,52.0,1016.9,1.6,False,2025,8,Monaco Grand Prix
+PIA,McLaren,4.0,1.0,MEDIUM,4.0,True,671,3.0,False,,100.676,False,False,21.9,43.2,51.0,1016.9,1.0,False,2025,8,Monaco Grand Prix
+PIA,McLaren,5.0,1.0,MEDIUM,5.0,True,1,3.0,True,,80.048,False,False,22.0,41.3,55.0,1016.9,0.5,False,2025,8,Monaco Grand Prix
+PIA,McLaren,6.0,1.0,MEDIUM,6.0,True,1,3.0,True,,79.793,False,False,21.9,42.0,54.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+PIA,McLaren,7.0,1.0,MEDIUM,7.0,True,1,3.0,True,,79.261,False,False,22.0,43.1,54.0,1016.9,1.0,False,2025,8,Monaco Grand Prix
+PIA,McLaren,8.0,1.0,MEDIUM,8.0,True,12,3.0,True,,78.029,False,False,22.1,44.1,52.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+PIA,McLaren,9.0,1.0,MEDIUM,9.0,True,2,3.0,True,,82.281,False,False,22.3,44.2,51.0,1016.9,1.3,False,2025,8,Monaco Grand Prix
+PIA,McLaren,10.0,1.0,MEDIUM,10.0,True,2,3.0,True,,79.16,False,False,22.5,44.7,48.0,1017.0,1.3,False,2025,8,Monaco Grand Prix
+PIA,McLaren,11.0,1.0,MEDIUM,11.0,True,21,3.0,True,,77.335,False,False,22.6,45.0,49.0,1017.0,1.1,False,2025,8,Monaco Grand Prix
+PIA,McLaren,12.0,1.0,MEDIUM,12.0,True,1,3.0,True,,77.393,False,False,22.6,43.7,50.0,1016.9,1.5,False,2025,8,Monaco Grand Prix
+PIA,McLaren,13.0,1.0,MEDIUM,13.0,True,1,3.0,True,,76.748,False,False,22.3,44.0,52.0,1017.0,0.9,False,2025,8,Monaco Grand Prix
+PIA,McLaren,14.0,1.0,MEDIUM,14.0,True,1,3.0,True,,76.412,False,False,22.4,44.0,53.0,1017.0,0.8,False,2025,8,Monaco Grand Prix
+PIA,McLaren,15.0,1.0,MEDIUM,15.0,True,1,3.0,True,,75.522,False,False,22.4,44.0,53.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+PIA,McLaren,16.0,1.0,MEDIUM,16.0,True,1,3.0,True,,75.643,False,False,22.5,44.3,51.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+PIA,McLaren,17.0,1.0,MEDIUM,17.0,True,1,3.0,True,,75.457,False,False,22.6,45.2,48.0,1016.7,0.5,False,2025,8,Monaco Grand Prix
+PIA,McLaren,18.0,1.0,MEDIUM,18.0,True,1,3.0,True,,74.934,False,False,22.7,44.9,49.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+PIA,McLaren,19.0,1.0,MEDIUM,19.0,True,1,2.0,True,,75.049,False,False,22.8,44.5,49.0,1016.9,1.2,False,2025,8,Monaco Grand Prix
+PIA,McLaren,20.0,1.0,MEDIUM,20.0,True,1,4.0,False,,93.72,True,False,22.8,44.5,50.0,1016.9,1.6,False,2025,8,Monaco Grand Prix
+PIA,McLaren,21.0,2.0,HARD,1.0,True,1,4.0,False,,78.014,False,True,22.5,44.0,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+PIA,McLaren,22.0,2.0,HARD,2.0,True,1,4.0,True,,73.818,False,False,22.4,44.0,52.0,1016.9,0.5,False,2025,8,Monaco Grand Prix
+PIA,McLaren,23.0,2.0,HARD,3.0,True,1,4.0,True,,77.79,False,False,22.5,43.1,52.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+PIA,McLaren,24.0,2.0,HARD,4.0,True,1,4.0,True,,75.487,False,False,22.3,43.2,53.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+PIA,McLaren,25.0,2.0,HARD,5.0,True,1,4.0,True,,74.94,False,False,22.4,43.8,53.0,1016.9,1.4,False,2025,8,Monaco Grand Prix
+PIA,McLaren,26.0,2.0,HARD,6.0,True,1,4.0,True,,74.96,False,False,22.4,43.8,54.0,1016.8,0.7,False,2025,8,Monaco Grand Prix
+PIA,McLaren,27.0,2.0,HARD,7.0,True,1,4.0,True,,74.772,False,False,22.4,43.6,52.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+PIA,McLaren,28.0,2.0,HARD,8.0,True,1,3.0,True,,75.556,False,False,22.4,43.7,52.0,1016.8,1.0,False,2025,8,Monaco Grand Prix
+PIA,McLaren,29.0,2.0,HARD,9.0,True,1,3.0,True,,74.736,False,False,22.4,43.6,53.0,1016.9,1.3,False,2025,8,Monaco Grand Prix
+PIA,McLaren,30.0,2.0,HARD,10.0,True,1,3.0,True,,74.868,False,False,22.5,43.3,54.0,1016.8,1.1,False,2025,8,Monaco Grand Prix
+PIA,McLaren,31.0,2.0,HARD,11.0,True,1,3.0,True,,75.735,False,False,22.4,43.7,54.0,1016.8,1.0,False,2025,8,Monaco Grand Prix
+PIA,McLaren,32.0,2.0,HARD,12.0,True,1,3.0,True,,76.822,False,False,22.5,43.7,54.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+PIA,McLaren,33.0,2.0,HARD,13.0,True,1,3.0,True,,76.325,False,False,22.7,43.6,53.0,1016.9,1.1,False,2025,8,Monaco Grand Prix
+PIA,McLaren,34.0,2.0,HARD,14.0,True,1,3.0,True,,75.947,False,False,22.6,43.2,54.0,1016.8,1.5,False,2025,8,Monaco Grand Prix
+PIA,McLaren,35.0,2.0,HARD,15.0,True,1,3.0,True,,74.819,False,False,22.6,43.2,54.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+PIA,McLaren,36.0,2.0,HARD,16.0,True,1,3.0,True,,75.107,False,False,22.5,43.6,55.0,1016.7,0.0,False,2025,8,Monaco Grand Prix
+PIA,McLaren,37.0,2.0,HARD,17.0,True,1,3.0,True,,75.396,False,False,22.5,43.7,55.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+PIA,McLaren,38.0,2.0,HARD,18.0,True,12,3.0,True,,74.475,False,False,22.5,43.7,54.0,1016.6,0.6,False,2025,8,Monaco Grand Prix
+PIA,McLaren,39.0,2.0,HARD,19.0,True,1,3.0,True,,74.594,False,False,22.8,43.2,52.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+PIA,McLaren,40.0,2.0,HARD,20.0,True,1,3.0,True,,74.344,False,False,22.7,43.2,54.0,1016.7,0.6,False,2025,8,Monaco Grand Prix
+PIA,McLaren,41.0,2.0,HARD,21.0,True,1,3.0,True,,74.297,False,False,22.8,43.4,54.0,1016.6,0.9,False,2025,8,Monaco Grand Prix
+PIA,McLaren,42.0,2.0,HARD,22.0,True,1,3.0,True,,74.137,False,False,22.9,43.5,52.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+PIA,McLaren,43.0,2.0,HARD,23.0,True,1,3.0,True,,75.181,False,False,22.6,42.9,54.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+PIA,McLaren,44.0,2.0,HARD,24.0,True,1,3.0,True,,74.676,False,False,22.5,42.7,55.0,1016.6,0.5,False,2025,8,Monaco Grand Prix
+PIA,McLaren,45.0,2.0,HARD,25.0,True,1,3.0,True,,75.124,False,False,22.5,43.0,54.0,1016.5,0.9,False,2025,8,Monaco Grand Prix
+PIA,McLaren,46.0,2.0,HARD,26.0,True,1,3.0,True,,74.875,False,False,22.5,43.4,54.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+PIA,McLaren,47.0,2.0,HARD,27.0,True,1,3.0,True,,74.092,False,False,22.5,43.2,53.0,1016.5,0.5,False,2025,8,Monaco Grand Prix
+PIA,McLaren,48.0,2.0,HARD,28.0,True,1,4.0,False,,91.028,True,False,22.5,42.4,55.0,1016.7,0.9,False,2025,8,Monaco Grand Prix
+PIA,McLaren,49.0,3.0,HARD,1.0,True,1,4.0,False,,78.461,False,True,22.5,42.4,56.0,1016.7,0.9,False,2025,8,Monaco Grand Prix
+PIA,McLaren,50.0,3.0,HARD,2.0,True,1,4.0,True,,74.121,False,False,22.5,42.2,56.0,1016.6,1.7,False,2025,8,Monaco Grand Prix
+PIA,McLaren,51.0,3.0,HARD,3.0,True,1,4.0,True,,74.713,False,False,22.6,42.2,55.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+PIA,McLaren,52.0,3.0,HARD,4.0,True,1,4.0,True,,74.087,False,False,22.5,42.2,55.0,1016.5,0.9,False,2025,8,Monaco Grand Prix
+PIA,McLaren,53.0,3.0,HARD,5.0,True,1,4.0,True,,74.004,False,False,22.4,42.1,55.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+PIA,McLaren,54.0,3.0,HARD,6.0,True,1,4.0,True,,74.703,False,False,22.4,42.2,54.0,1016.6,1.0,False,2025,8,Monaco Grand Prix
+PIA,McLaren,55.0,3.0,HARD,7.0,True,1,4.0,True,,76.244,False,False,22.5,42.2,54.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+PIA,McLaren,56.0,3.0,HARD,8.0,True,1,4.0,True,,75.113,False,False,22.5,42.9,53.0,1016.5,0.7,False,2025,8,Monaco Grand Prix
+PIA,McLaren,57.0,3.0,HARD,9.0,True,1,4.0,True,,74.81,False,False,22.6,42.9,53.0,1016.4,0.7,False,2025,8,Monaco Grand Prix
+PIA,McLaren,58.0,3.0,HARD,10.0,True,1,4.0,True,,74.83,False,False,22.7,43.9,51.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+PIA,McLaren,59.0,3.0,HARD,11.0,True,1,4.0,True,,73.916,False,False,22.8,43.9,50.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+PIA,McLaren,60.0,3.0,HARD,12.0,True,1,4.0,True,,73.745,False,False,22.6,42.2,52.0,1016.5,1.0,False,2025,8,Monaco Grand Prix
+PIA,McLaren,61.0,3.0,HARD,13.0,True,1,4.0,True,,74.485,False,False,22.5,42.2,52.0,1016.4,0.6,False,2025,8,Monaco Grand Prix
+PIA,McLaren,62.0,3.0,HARD,14.0,True,1,4.0,True,,75.213,False,False,22.5,42.5,52.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+PIA,McLaren,63.0,3.0,HARD,15.0,True,1,4.0,True,,74.381,False,False,22.6,43.0,51.0,1016.3,0.4,False,2025,8,Monaco Grand Prix
+PIA,McLaren,64.0,3.0,HARD,16.0,True,1,4.0,True,,75.204,False,False,22.7,43.0,50.0,1016.4,0.8,False,2025,8,Monaco Grand Prix
+PIA,McLaren,65.0,3.0,HARD,17.0,True,1,4.0,True,,74.661,False,False,22.8,42.8,49.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+PIA,McLaren,66.0,3.0,HARD,18.0,True,1,4.0,True,,75.106,False,False,22.7,43.1,48.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+PIA,McLaren,67.0,3.0,HARD,19.0,True,1,4.0,True,,75.014,False,False,22.6,42.7,48.0,1016.4,0.8,False,2025,8,Monaco Grand Prix
+PIA,McLaren,68.0,3.0,HARD,20.0,True,1,4.0,True,,75.26,False,False,22.5,42.7,49.0,1016.3,0.9,False,2025,8,Monaco Grand Prix
+PIA,McLaren,69.0,3.0,HARD,21.0,True,1,4.0,True,,75.638,False,False,22.5,41.7,50.0,1016.5,0.4,False,2025,8,Monaco Grand Prix
+PIA,McLaren,70.0,3.0,HARD,22.0,True,1,4.0,True,,75.899,False,False,22.4,41.8,51.0,1016.4,0.4,False,2025,8,Monaco Grand Prix
+PIA,McLaren,71.0,3.0,HARD,23.0,True,1,4.0,True,,75.595,False,False,22.5,42.6,51.0,1016.2,0.8,False,2025,8,Monaco Grand Prix
+PIA,McLaren,72.0,3.0,HARD,24.0,True,1,4.0,True,,76.141,False,False,22.5,42.2,50.0,1016.3,0.6,False,2025,8,Monaco Grand Prix
+PIA,McLaren,73.0,3.0,HARD,25.0,True,1,4.0,True,,76.214,False,False,22.5,42.3,51.0,1016.3,1.9,False,2025,8,Monaco Grand Prix
+PIA,McLaren,74.0,3.0,HARD,26.0,True,1,4.0,True,,76.193,False,False,22.5,42.0,50.0,1016.3,1.2,False,2025,8,Monaco Grand Prix
+PIA,McLaren,75.0,3.0,HARD,27.0,True,1,4.0,True,,76.139,False,False,22.3,41.8,51.0,1016.3,1.6,False,2025,8,Monaco Grand Prix
+PIA,McLaren,76.0,3.0,HARD,28.0,True,1,4.0,True,,75.909,False,False,22.3,41.6,51.0,1016.3,1.5,False,2025,8,Monaco Grand Prix
+PIA,McLaren,77.0,3.0,HARD,29.0,True,1,3.0,True,,76.523,False,False,22.2,41.3,52.0,1016.2,1.5,False,2025,8,Monaco Grand Prix
+PIA,McLaren,78.0,3.0,HARD,30.0,True,1,3.0,True,,75.02,False,False,22.4,41.9,50.0,1016.2,1.5,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,1.0,1.0,MEDIUM,1.0,True,126,19.0,False,,139.932,True,False,22.0,45.2,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,2.0,2.0,HARD,1.0,True,6,19.0,False,,110.654,False,True,21.7,42.7,53.0,1016.9,0.9,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,3.0,2.0,HARD,2.0,True,6,19.0,False,,110.334,False,False,21.9,43.2,51.0,1016.9,1.0,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,4.0,2.0,HARD,3.0,True,671,19.0,False,,82.127,False,False,22.0,42.7,53.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,5.0,2.0,HARD,4.0,True,1,19.0,True,,75.576,False,False,21.9,42.0,54.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,6.0,2.0,HARD,5.0,True,1,19.0,True,,74.855,False,False,21.9,42.2,54.0,1016.9,1.1,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,7.0,2.0,HARD,6.0,True,1,19.0,True,,75.058,False,False,22.0,43.1,54.0,1016.9,1.0,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,8.0,2.0,HARD,7.0,True,12,18.0,True,,78.303,False,False,22.1,44.1,52.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,9.0,2.0,HARD,8.0,True,2,18.0,True,,76.467,False,False,22.4,44.6,50.0,1017.0,1.1,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,10.0,2.0,HARD,9.0,True,2,18.0,True,,79.555,False,False,22.5,44.7,48.0,1017.0,1.3,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,11.0,2.0,HARD,10.0,True,21,18.0,True,,80.017,False,False,22.6,45.0,49.0,1017.0,1.1,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,12.0,2.0,HARD,11.0,True,1,17.0,True,,79.401,False,False,22.5,43.7,52.0,1016.9,0.4,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,13.0,2.0,HARD,12.0,True,1,16.0,True,,79.68,False,False,22.3,44.0,52.0,1017.0,0.9,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,14.0,2.0,HARD,13.0,True,1,16.0,True,,78.386,False,False,22.4,44.0,53.0,1017.0,0.8,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,15.0,2.0,HARD,14.0,True,1,16.0,True,,79.194,False,False,22.5,44.3,51.0,1016.9,0.8,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,16.0,2.0,HARD,15.0,True,1,16.0,True,,80.638,False,False,22.5,45.2,50.0,1016.9,1.2,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,17.0,2.0,HARD,16.0,True,1,19.0,False,,97.866,True,False,22.6,45.2,48.0,1016.7,0.5,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,18.0,3.0,MEDIUM,1.0,True,1,19.0,False,,78.426,False,True,22.8,44.5,49.0,1016.9,1.2,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,19.0,3.0,MEDIUM,2.0,True,1,19.0,True,,76.285,False,False,22.8,44.5,50.0,1016.9,1.6,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,20.0,3.0,MEDIUM,3.0,True,1,19.0,True,,76.53,False,False,22.5,44.0,51.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,21.0,3.0,MEDIUM,4.0,True,1,19.0,True,,77.189,False,False,22.4,44.0,52.0,1016.9,0.5,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,22.0,3.0,MEDIUM,5.0,True,1,19.0,True,,76.562,False,False,22.4,43.8,51.0,1016.9,0.6,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,23.0,3.0,MEDIUM,6.0,True,1,19.0,True,,76.542,False,False,22.5,43.1,52.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,24.0,3.0,MEDIUM,7.0,True,1,19.0,True,,77.056,False,False,22.4,43.8,53.0,1016.9,1.4,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,25.0,3.0,MEDIUM,8.0,True,1,19.0,True,,78.369,False,False,22.4,43.8,54.0,1016.8,0.7,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,26.0,3.0,MEDIUM,9.0,True,1,17.0,True,,78.034,False,False,22.3,43.6,53.0,1016.8,0.6,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,27.0,3.0,MEDIUM,10.0,True,1,17.0,True,,77.0,False,False,22.4,43.7,52.0,1016.8,1.0,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,28.0,3.0,MEDIUM,11.0,True,1,17.0,True,,77.126,False,False,22.4,43.6,53.0,1016.9,1.3,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,29.0,3.0,MEDIUM,12.0,True,1,17.0,True,,81.565,False,False,22.5,43.3,54.0,1016.8,1.1,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,30.0,3.0,MEDIUM,13.0,True,1,17.0,True,,78.778,False,False,22.5,43.7,55.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,31.0,3.0,MEDIUM,14.0,True,1,17.0,True,,79.927,False,False,22.5,43.7,54.0,1016.8,0.8,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,32.0,3.0,MEDIUM,15.0,True,1,17.0,True,,80.227,False,False,22.7,43.6,53.0,1016.9,1.1,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,33.0,3.0,MEDIUM,16.0,True,1,17.0,True,,78.784,False,False,22.6,43.2,54.0,1016.8,1.5,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,34.0,3.0,MEDIUM,17.0,True,1,17.0,True,,79.725,False,False,22.6,43.2,54.0,1016.8,0.9,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,35.0,3.0,MEDIUM,18.0,True,1,17.0,True,,78.006,False,False,22.5,43.6,55.0,1016.7,0.0,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,36.0,3.0,MEDIUM,19.0,True,1,17.0,True,,79.059,False,False,22.5,43.7,55.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,37.0,3.0,MEDIUM,20.0,True,12,16.0,True,,78.885,False,False,22.6,43.5,53.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,38.0,3.0,MEDIUM,21.0,True,1,16.0,True,,78.333,False,False,22.8,43.2,52.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,39.0,3.0,MEDIUM,22.0,True,1,16.0,True,,78.791,False,False,22.7,43.2,54.0,1016.7,0.6,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,40.0,3.0,MEDIUM,23.0,True,1,16.0,True,,78.768,False,False,22.9,43.5,52.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,41.0,3.0,MEDIUM,24.0,True,1,16.0,True,,78.741,False,False,22.9,43.7,51.0,1016.7,0.5,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,42.0,3.0,MEDIUM,25.0,True,1,16.0,True,,77.424,False,False,22.6,42.9,54.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,43.0,3.0,MEDIUM,26.0,True,1,16.0,True,,77.648,False,False,22.5,43.0,54.0,1016.5,0.9,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,44.0,3.0,MEDIUM,27.0,True,1,15.0,True,,78.511,False,False,22.5,43.4,54.0,1016.6,0.8,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,45.0,3.0,MEDIUM,28.0,True,1,15.0,True,,79.057,False,False,22.5,43.2,55.0,1016.7,0.7,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,46.0,3.0,MEDIUM,29.0,True,1,15.0,True,,79.294,False,False,22.5,43.2,53.0,1016.5,0.5,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,47.0,3.0,MEDIUM,30.0,True,1,15.0,True,,80.078,False,False,22.5,42.4,56.0,1016.7,0.9,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,48.0,3.0,MEDIUM,31.0,True,1,15.0,True,,78.965,False,False,22.5,42.3,56.0,1016.7,1.1,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,49.0,3.0,MEDIUM,32.0,True,1,15.0,True,,77.921,False,False,22.5,42.2,56.0,1016.6,1.7,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,50.0,3.0,MEDIUM,33.0,True,1,15.0,True,,79.103,False,False,22.5,42.2,55.0,1016.5,0.9,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,51.0,3.0,MEDIUM,34.0,True,1,15.0,True,,82.205,False,False,22.4,42.1,55.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,52.0,3.0,MEDIUM,35.0,True,1,15.0,True,,79.988,False,False,22.5,42.2,55.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,53.0,3.0,MEDIUM,36.0,True,1,15.0,True,,80.306,False,False,22.5,42.2,54.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,54.0,3.0,MEDIUM,37.0,True,1,15.0,True,,78.82,False,False,22.5,42.9,53.0,1016.5,0.7,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,55.0,3.0,MEDIUM,38.0,True,1,15.0,True,,78.659,False,False,22.6,42.9,53.0,1016.4,0.7,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,56.0,3.0,MEDIUM,39.0,True,1,15.0,True,,78.306,False,False,22.7,43.9,51.0,1016.5,0.8,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,57.0,3.0,MEDIUM,40.0,True,1,15.0,True,,78.584,False,False,22.8,43.9,50.0,1016.5,1.1,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,58.0,3.0,MEDIUM,41.0,True,1,15.0,True,,78.038,False,False,22.6,42.2,52.0,1016.5,1.0,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,59.0,3.0,MEDIUM,42.0,True,1,15.0,True,,79.233,False,False,22.5,42.5,52.0,1016.4,0.0,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,60.0,3.0,MEDIUM,43.0,True,1,15.0,True,,78.669,False,False,22.5,42.5,52.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,61.0,3.0,MEDIUM,44.0,True,1,15.0,True,,78.715,False,False,22.6,43.0,51.0,1016.3,0.4,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,62.0,3.0,MEDIUM,45.0,True,1,15.0,True,,78.364,False,False,22.8,42.8,49.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,63.0,3.0,MEDIUM,46.0,True,1,15.0,True,,78.836,False,False,22.8,42.8,48.0,1016.5,1.0,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,64.0,3.0,MEDIUM,47.0,True,1,14.0,True,,78.404,False,False,22.7,43.1,48.0,1016.4,1.0,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,65.0,3.0,MEDIUM,48.0,True,1,14.0,True,,77.177,False,False,22.5,42.7,49.0,1016.3,0.9,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,66.0,3.0,MEDIUM,49.0,True,1,14.0,True,,77.748,False,False,22.5,41.7,50.0,1016.5,0.4,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,67.0,3.0,MEDIUM,50.0,True,1,14.0,True,,76.362,False,False,22.4,41.3,51.0,1016.3,1.5,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,68.0,3.0,MEDIUM,51.0,True,1,14.0,True,,77.602,False,False,22.4,41.8,51.0,1016.4,0.4,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,69.0,3.0,MEDIUM,52.0,True,1,13.0,True,,76.187,False,False,22.5,42.2,50.0,1016.3,0.6,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,70.0,3.0,MEDIUM,53.0,True,1,13.0,True,,76.663,False,False,22.5,42.3,51.0,1016.3,1.9,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,71.0,3.0,MEDIUM,54.0,True,1,13.0,True,,75.748,False,False,22.6,42.7,50.0,1016.3,1.4,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,72.0,3.0,MEDIUM,55.0,True,1,13.0,True,,75.427,False,False,22.5,42.0,50.0,1016.3,1.2,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,73.0,3.0,MEDIUM,56.0,True,1,12.0,True,,75.355,False,False,22.3,41.6,51.0,1016.3,1.5,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,74.0,3.0,MEDIUM,57.0,True,1,12.0,True,,75.365,False,False,22.2,41.3,52.0,1016.2,1.5,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,75.0,3.0,MEDIUM,58.0,True,1,12.0,True,,75.799,False,False,22.3,41.3,51.0,1016.2,0.9,False,2025,8,Monaco Grand Prix
+BEA,Haas F1 Team,76.0,3.0,MEDIUM,59.0,True,1,12.0,True,,77.224,False,False,22.4,41.7,50.0,1016.2,1.0,False,2025,8,Monaco Grand Prix

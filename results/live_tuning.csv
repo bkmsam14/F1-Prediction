@@ -1,0 +1,22 @@
+model,settings,validation MAE (s),fit time (s)
+Ridge regression,{'model__alpha': 0.1},0.4222110621676158,0.06865239143371582
+Ridge regression,{'model__alpha': 1},0.4222134856229668,0.0702199935913086
+Ridge regression,{'model__alpha': 10},0.42223914188273615,0.0695500373840332
+Ridge regression,{'model__alpha': 100},0.4225578168124078,0.0681915283203125
+K-nearest neighbours,{'model__n_neighbors': 10},0.4769011398745701,0.057897090911865234
+K-nearest neighbours,{'model__n_neighbors': 25},0.4580908542563317,0.06249499320983887
+K-nearest neighbours,{'model__n_neighbors': 50},0.4527053720528198,0.06346368789672852
+Random Forest,"{'max_depth': 12, 'min_samples_leaf': 20}",0.3815230960557549,5.077227830886841
+Random Forest,"{'max_depth': 18, 'min_samples_leaf': 10}",0.38308289198607354,6.637260675430298
+Random Forest,"{'max_depth': 24, 'min_samples_leaf': 5}",0.3859797143014386,8.569581031799316
+XGBoost,"{'max_depth': 4, 'n_estimators': 600}",0.39632138049116333,1.301975965499878
+XGBoost,"{'max_depth': 6, 'n_estimators': 600}",0.40348855646958104,2.0473010540008545
+XGBoost,"{'max_depth': 8, 'n_estimators': 400}",0.4143577857251755,2.1977834701538086
+LightGBM,{'num_leaves': 15},0.3888074881290501,1.254606008529663
+LightGBM,{'num_leaves': 31},0.3959907269733648,1.5905704498291016
+LightGBM,{'num_leaves': 63},0.3999513167049769,2.211660385131836
+CatBoost,{'depth': 4},0.4007912432698033,4.300414562225342
+CatBoost,{'depth': 6},0.4060693354832352,5.969045877456665
+CatBoost,{'depth': 8},0.40617754789968064,10.133700609207153
+NGBoost,{'model__Base__max_depth': 3},0.39287008695540404,90.20789957046509
+NGBoost,{'model__Base__max_depth': 5},0.3988039888631387,131.28952956199646

@@ -1,0 +1,793 @@
+Driver,Team,LapNumber,Stint,Compound,TyreLife,FreshTyre,TrackStatus,Position,IsAccurate,Deleted,LapTimeSec,PitInLap,PitOutLap,AirTemp,TrackTemp,Humidity,Pressure,WindSpeed,Rainfall,Year,Round,EventName
+VER,Red Bull Racing,1.0,1.0,SOFT,1.0,True,12,8.0,False,,123.282,False,False,21.7,36.4,40.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,2.0,1.0,SOFT,2.0,True,124,8.0,False,,139.517,False,False,21.9,37.0,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,3.0,1.0,SOFT,3.0,True,4,8.0,False,,184.045,False,False,21.9,36.6,40.0,971.0,2.0,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,4.0,1.0,SOFT,4.0,True,41,8.0,False,,176.46,False,False,22.0,36.6,39.0,971.2,1.2,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,5.0,1.0,SOFT,5.0,True,1,6.0,True,,113.951,False,False,22.0,36.9,38.0,971.0,1.7,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,6.0,1.0,SOFT,6.0,True,1,5.0,True,,113.748,False,False,21.9,36.4,40.0,971.0,0.4,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,7.0,1.0,SOFT,7.0,True,1,4.0,True,,111.954,False,False,22.0,36.4,40.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,8.0,1.0,SOFT,8.0,True,1,3.0,True,,112.641,False,False,22.0,36.3,41.0,971.0,1.3,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,9.0,1.0,SOFT,9.0,True,1,3.0,True,,113.532,False,False,22.2,36.9,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,10.0,1.0,SOFT,10.0,True,1,3.0,True,,113.969,False,False,22.2,37.0,38.0,971.2,3.5,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,11.0,1.0,SOFT,11.0,True,1,2.0,True,,114.634,False,False,21.9,36.0,39.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,12.0,1.0,SOFT,12.0,True,1,1.0,True,,113.158,False,False,21.8,35.7,39.0,971.2,3.2,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,13.0,1.0,SOFT,13.0,True,1,1.0,True,,113.728,False,False,22.0,34.9,40.0,971.0,2.0,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,14.0,1.0,SOFT,14.0,True,1,1.0,True,,113.898,False,False,22.0,35.7,39.0,971.0,1.3,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,15.0,1.0,SOFT,15.0,True,1,1.0,False,,117.82,True,False,22.2,36.2,38.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,16.0,2.0,MEDIUM,1.0,True,1,2.0,False,,125.124,False,True,22.1,36.0,39.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,17.0,2.0,MEDIUM,2.0,True,1,2.0,True,,110.747,False,False,22.3,35.3,39.0,971.0,0.6,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,18.0,2.0,MEDIUM,3.0,True,1,1.0,True,,111.048,False,False,22.2,35.6,39.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,19.0,2.0,MEDIUM,4.0,True,1,1.0,True,,111.913,False,False,22.2,36.6,39.0,970.9,1.0,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,20.0,2.0,MEDIUM,5.0,True,1,1.0,True,,112.208,False,False,22.4,36.7,37.0,971.0,1.2,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,21.0,2.0,MEDIUM,6.0,True,1,1.0,True,,112.175,False,False,22.4,36.8,36.0,970.9,0.8,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,22.0,2.0,MEDIUM,7.0,True,1,1.0,True,,112.382,False,False,22.4,36.9,37.0,970.9,1.1,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,23.0,2.0,MEDIUM,8.0,True,1,1.0,True,,112.273,False,False,22.3,36.8,38.0,971.0,1.2,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,24.0,2.0,MEDIUM,9.0,True,1,1.0,True,,112.467,False,False,22.2,36.8,39.0,970.9,1.5,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,25.0,2.0,MEDIUM,10.0,True,1,1.0,True,,112.555,False,False,22.1,36.7,39.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,26.0,2.0,MEDIUM,11.0,True,1,1.0,True,,112.526,False,False,22.1,36.9,39.0,971.0,2.5,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,27.0,2.0,MEDIUM,12.0,True,1,1.0,True,,112.869,False,False,22.2,36.6,40.0,970.9,1.1,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,28.0,2.0,MEDIUM,13.0,True,1,1.0,True,,112.71,False,False,22.3,37.2,38.0,970.9,0.6,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,29.0,2.0,MEDIUM,14.0,True,1,1.0,True,,112.762,False,False,22.4,37.2,38.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,30.0,2.0,MEDIUM,15.0,True,1,1.0,False,,117.131,True,False,22.1,36.8,40.0,971.0,2.5,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,31.0,3.0,MEDIUM,1.0,True,1,1.0,False,,123.664,False,True,22.2,36.7,39.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,32.0,3.0,MEDIUM,2.0,True,1,1.0,True,,109.354,False,False,21.9,36.3,40.0,970.7,2.2,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,33.0,3.0,MEDIUM,3.0,True,1,1.0,True,,111.144,False,False,22.0,36.4,40.0,971.0,1.8,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,34.0,3.0,MEDIUM,4.0,True,1,1.0,True,,111.034,False,False,22.0,36.5,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,35.0,3.0,MEDIUM,5.0,True,1,1.0,True,,111.469,False,False,22.4,36.4,41.0,970.9,0.5,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,36.0,3.0,MEDIUM,6.0,True,1,1.0,True,,111.551,False,False,22.4,36.8,41.0,970.7,3.2,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,37.0,3.0,MEDIUM,7.0,True,1,1.0,True,,111.587,False,False,22.4,36.6,40.0,970.9,2.0,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,38.0,3.0,MEDIUM,8.0,True,1,1.0,True,,111.513,False,False,22.3,36.6,40.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,39.0,3.0,MEDIUM,9.0,True,1,1.0,True,,112.26,False,False,22.3,36.4,41.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,40.0,3.0,MEDIUM,10.0,True,1,1.0,True,,111.889,False,False,22.5,36.3,40.0,970.9,1.6,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,41.0,3.0,MEDIUM,11.0,True,1,1.0,True,,112.165,False,False,22.3,36.6,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,42.0,3.0,MEDIUM,12.0,True,1,1.0,True,,112.157,False,False,22.3,36.3,40.0,970.9,2.5,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,43.0,3.0,MEDIUM,13.0,True,1,1.0,True,,112.731,False,False,22.1,34.7,41.0,970.9,1.5,False,2022,14,Belgian Grand Prix
+VER,Red Bull Racing,44.0,3.0,MEDIUM,14.0,True,1,1.0,True,,113.149,False,False,22.0,34.7,41.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,1.0,1.0,MEDIUM,1.0,True,12,19.0,False,,127.058,False,True,21.7,36.4,40.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,2.0,1.0,MEDIUM,2.0,True,124,17.0,False,,151.835,False,False,21.9,37.0,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,3.0,1.0,MEDIUM,3.0,True,4,17.0,False,,179.08,False,False,21.9,36.6,40.0,971.0,2.0,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,4.0,1.0,MEDIUM,4.0,True,41,16.0,False,,169.239,False,False,22.0,36.6,39.0,971.2,1.2,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,5.0,1.0,MEDIUM,5.0,True,1,15.0,True,,115.353,False,False,22.0,36.9,38.0,971.0,1.7,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,6.0,1.0,MEDIUM,6.0,True,1,15.0,True,,115.433,False,False,21.9,36.4,40.0,971.0,0.4,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,7.0,1.0,MEDIUM,7.0,True,1,15.0,True,,115.716,False,False,22.0,36.4,40.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,8.0,1.0,MEDIUM,8.0,True,1,16.0,True,,117.112,False,False,22.0,36.3,41.0,971.0,1.3,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,9.0,1.0,MEDIUM,9.0,True,1,16.0,True,,117.232,False,False,22.2,36.9,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,10.0,1.0,MEDIUM,10.0,True,1,18.0,False,,120.981,True,False,22.2,37.0,38.0,971.2,3.5,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,11.0,2.0,HARD,1.0,True,1,18.0,False,,127.761,False,True,21.9,36.0,39.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,12.0,2.0,HARD,2.0,True,1,17.0,True,,113.638,False,False,21.9,34.9,40.0,971.2,1.8,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,13.0,2.0,HARD,3.0,True,1,17.0,True,,114.569,False,False,22.0,35.3,39.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,14.0,2.0,HARD,4.0,True,1,15.0,True,,114.546,False,False,22.2,35.7,39.0,971.2,1.6,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,15.0,2.0,HARD,5.0,True,1,13.0,True,,114.735,False,False,22.2,35.9,39.0,971.0,0.8,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,16.0,2.0,HARD,6.0,True,1,12.0,True,,114.94,False,False,22.1,36.0,39.0,971.0,0.8,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,17.0,2.0,HARD,7.0,True,1,12.0,True,,114.254,False,False,22.4,35.3,39.0,971.0,1.3,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,18.0,2.0,HARD,8.0,True,1,12.0,True,,114.821,False,False,22.1,36.2,40.0,970.9,1.6,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,19.0,2.0,HARD,9.0,True,1,11.0,True,,115.471,False,False,22.2,36.6,39.0,970.9,1.0,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,20.0,2.0,HARD,10.0,True,1,11.0,True,,115.432,False,False,22.4,36.7,37.0,971.0,1.2,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,21.0,2.0,HARD,11.0,True,1,12.0,True,,116.081,False,False,22.4,36.8,36.0,970.9,0.8,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,22.0,2.0,HARD,12.0,True,1,14.0,False,,119.515,True,False,22.4,36.8,37.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,23.0,3.0,SOFT,1.0,True,1,17.0,False,,126.735,False,True,22.2,36.8,38.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,24.0,3.0,SOFT,2.0,True,1,16.0,True,,113.002,False,False,22.1,36.8,39.0,970.9,1.5,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,25.0,3.0,SOFT,3.0,True,1,16.0,True,,113.468,False,False,22.2,36.9,38.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,26.0,3.0,SOFT,4.0,True,1,16.0,True,,114.261,False,False,22.1,36.6,39.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,27.0,3.0,SOFT,5.0,True,1,13.0,True,,113.863,False,False,22.2,36.5,40.0,970.9,0.6,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,28.0,3.0,SOFT,6.0,True,1,12.0,True,,113.56,False,False,22.4,37.2,38.0,970.9,0.6,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,29.0,3.0,SOFT,7.0,True,1,11.0,True,,113.509,False,False,22.1,36.8,40.0,971.0,2.5,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,30.0,3.0,SOFT,8.0,True,1,10.0,True,,113.426,False,False,22.2,36.7,39.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,31.0,3.0,SOFT,9.0,True,1,10.0,True,,113.578,False,False,21.9,36.3,40.0,970.7,2.2,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,32.0,3.0,SOFT,10.0,True,1,9.0,True,,113.584,False,False,21.9,36.4,40.0,970.9,2.5,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,33.0,3.0,SOFT,11.0,True,1,8.0,True,,113.758,False,False,22.0,36.5,40.0,970.9,1.8,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,34.0,3.0,SOFT,12.0,True,1,7.0,True,,114.385,False,False,22.2,36.5,41.0,970.9,1.1,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,35.0,3.0,SOFT,13.0,True,1,9.0,True,,116.174,False,False,22.4,36.4,40.0,970.7,0.8,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,36.0,3.0,SOFT,14.0,True,1,9.0,True,,114.009,False,False,22.4,36.5,41.0,970.7,2.5,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,37.0,3.0,SOFT,15.0,True,1,9.0,True,,114.085,False,False,22.5,36.6,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,38.0,3.0,SOFT,16.0,True,1,9.0,True,,114.452,False,False,22.3,36.4,41.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,39.0,3.0,SOFT,17.0,True,1,9.0,True,,113.873,False,False,22.5,36.3,40.0,970.9,1.6,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,40.0,3.0,SOFT,18.0,True,1,9.0,True,,113.993,False,False,22.3,36.6,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,41.0,3.0,SOFT,19.0,True,1,9.0,True,,114.088,False,False,22.3,36.3,40.0,970.9,2.5,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,42.0,3.0,SOFT,20.0,True,1,9.0,True,,114.206,False,False,22.1,35.5,41.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,43.0,3.0,SOFT,21.0,True,1,9.0,True,,113.992,False,False,22.0,34.7,40.0,970.9,1.1,False,2022,14,Belgian Grand Prix
+GAS,AlphaTauri,44.0,3.0,SOFT,22.0,True,12,9.0,True,,114.272,False,False,21.9,34.0,41.0,970.9,1.0,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,1.0,1.0,MEDIUM,1.0,True,12,2.0,False,,116.093,False,False,21.7,36.4,40.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,2.0,1.0,MEDIUM,2.0,True,124,2.0,False,,132.454,False,False,21.9,37.0,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,3.0,1.0,MEDIUM,3.0,True,4,2.0,False,,186.529,False,False,21.9,36.6,40.0,971.0,2.0,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,4.0,1.0,MEDIUM,4.0,True,41,2.0,False,,185.892,False,False,22.0,36.6,39.0,971.2,1.2,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,5.0,1.0,MEDIUM,5.0,True,1,2.0,True,,112.872,False,False,22.0,36.9,38.0,971.0,1.7,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,6.0,1.0,MEDIUM,6.0,True,1,2.0,True,,112.708,False,False,21.9,36.4,40.0,971.0,0.4,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,7.0,1.0,MEDIUM,7.0,True,1,2.0,True,,113.008,False,False,22.0,36.4,40.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,8.0,1.0,MEDIUM,8.0,True,1,2.0,True,,113.535,False,False,22.0,36.3,41.0,971.0,1.3,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,9.0,1.0,MEDIUM,9.0,True,1,2.0,True,,114.803,False,False,22.2,36.9,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,10.0,1.0,MEDIUM,10.0,True,1,2.0,True,,114.571,False,False,22.2,37.0,38.0,971.2,3.5,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,11.0,1.0,MEDIUM,11.0,True,1,1.0,True,,114.843,False,False,22.1,36.6,39.0,971.0,2.2,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,12.0,1.0,MEDIUM,12.0,True,1,2.0,True,,115.163,False,False,21.8,35.7,39.0,971.2,3.2,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,13.0,1.0,MEDIUM,13.0,True,1,2.0,True,,115.277,False,False,22.0,34.9,40.0,971.0,2.0,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,14.0,1.0,MEDIUM,14.0,True,1,2.0,False,,119.07,True,False,22.0,35.7,39.0,971.0,1.3,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,15.0,2.0,MEDIUM,1.0,True,1,3.0,False,,124.971,False,True,22.2,36.2,38.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,16.0,2.0,MEDIUM,2.0,True,1,3.0,True,,111.556,False,False,22.1,36.0,39.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,17.0,2.0,MEDIUM,3.0,True,1,3.0,True,,111.689,False,False,22.3,35.3,39.0,971.0,0.6,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,18.0,2.0,MEDIUM,4.0,True,1,3.0,True,,112.249,False,False,22.2,35.6,39.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,19.0,2.0,MEDIUM,5.0,True,1,3.0,True,,112.557,False,False,22.2,36.6,39.0,970.9,1.0,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,20.0,2.0,MEDIUM,6.0,True,1,3.0,True,,113.665,False,False,22.4,36.7,37.0,971.0,1.2,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,21.0,2.0,MEDIUM,7.0,True,1,2.0,True,,112.805,False,False,22.4,36.8,36.0,970.9,0.8,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,22.0,2.0,MEDIUM,8.0,True,1,2.0,True,,113.123,False,False,22.4,36.8,37.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,23.0,2.0,MEDIUM,9.0,True,1,2.0,True,,113.383,False,False,22.3,36.8,38.0,971.0,1.2,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,24.0,2.0,MEDIUM,10.0,True,1,2.0,True,,113.474,False,False,22.2,36.8,39.0,970.9,1.5,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,25.0,2.0,MEDIUM,11.0,True,1,2.0,True,,113.351,False,False,22.1,36.7,39.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,26.0,2.0,MEDIUM,12.0,True,1,2.0,True,,113.73,False,False,22.1,36.9,39.0,971.0,2.5,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,27.0,2.0,MEDIUM,13.0,True,1,2.0,False,,118.272,True,False,22.2,36.6,40.0,970.9,1.1,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,28.0,3.0,HARD,1.0,True,1,3.0,False,,125.054,False,True,22.3,37.2,38.0,970.9,0.6,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,29.0,3.0,HARD,2.0,True,1,2.0,True,,110.764,False,False,22.4,37.2,38.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,30.0,3.0,HARD,3.0,True,1,2.0,True,,111.225,False,False,22.1,36.4,40.0,970.7,1.7,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,31.0,3.0,HARD,4.0,True,1,2.0,True,,111.285,False,False,21.9,36.3,40.0,971.0,2.9,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,32.0,3.0,HARD,5.0,True,1,2.0,True,,111.66,False,False,21.9,36.4,40.0,970.9,2.5,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,33.0,3.0,HARD,6.0,True,1,2.0,True,,111.885,False,False,22.0,36.4,40.0,971.0,1.8,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,34.0,3.0,HARD,7.0,True,1,2.0,True,,112.147,False,False,22.0,36.5,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,35.0,3.0,HARD,8.0,True,1,2.0,True,,111.953,False,False,22.4,36.4,41.0,970.9,0.5,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,36.0,3.0,HARD,9.0,True,1,2.0,True,,112.531,False,False,22.4,36.8,41.0,970.7,3.2,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,37.0,3.0,HARD,10.0,True,1,2.0,True,,112.35,False,False,22.4,36.6,40.0,970.9,2.0,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,38.0,3.0,HARD,11.0,True,1,2.0,True,,112.412,False,False,22.3,36.6,40.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,39.0,3.0,HARD,12.0,True,1,2.0,True,,112.549,False,False,22.4,36.4,40.0,970.9,1.0,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,40.0,3.0,HARD,13.0,True,1,2.0,True,,112.271,False,False,22.3,36.5,42.0,970.7,1.7,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,41.0,3.0,HARD,14.0,True,1,2.0,True,,112.452,False,False,22.3,36.6,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,42.0,3.0,HARD,15.0,True,1,2.0,True,,113.04,False,False,22.3,36.3,40.0,970.9,2.5,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,43.0,3.0,HARD,16.0,True,1,2.0,True,,112.671,False,False,22.1,34.7,41.0,970.9,1.5,False,2022,14,Belgian Grand Prix
+PER,Red Bull Racing,44.0,3.0,HARD,17.0,True,12,2.0,True,,112.843,False,False,22.0,34.7,41.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+ALO,Alpine,1.0,1.0,MEDIUM,1.0,True,12,4.0,False,,119.705,False,False,21.7,36.4,40.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+ALO,Alpine,2.0,1.0,MEDIUM,2.0,True,124,4.0,False,,135.896,False,False,21.9,37.0,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+ALO,Alpine,3.0,1.0,MEDIUM,3.0,True,4,4.0,False,,183.757,False,False,21.9,36.6,40.0,971.0,2.0,False,2022,14,Belgian Grand Prix
+ALO,Alpine,4.0,1.0,MEDIUM,4.0,True,41,4.0,False,,182.258,False,False,22.0,36.6,39.0,971.2,1.2,False,2022,14,Belgian Grand Prix
+ALO,Alpine,5.0,1.0,MEDIUM,5.0,True,1,4.0,True,,114.347,False,False,22.0,36.9,38.0,971.0,1.7,False,2022,14,Belgian Grand Prix
+ALO,Alpine,6.0,1.0,MEDIUM,6.0,True,1,4.0,True,,114.275,False,False,21.9,36.4,40.0,971.0,0.4,False,2022,14,Belgian Grand Prix
+ALO,Alpine,7.0,1.0,MEDIUM,7.0,True,1,5.0,True,,114.691,False,False,22.0,36.4,40.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+ALO,Alpine,8.0,1.0,MEDIUM,8.0,True,1,5.0,True,,115.01,False,False,22.0,36.3,41.0,971.0,1.3,False,2022,14,Belgian Grand Prix
+ALO,Alpine,9.0,1.0,MEDIUM,9.0,True,1,5.0,True,,115.459,False,False,22.2,36.9,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+ALO,Alpine,10.0,1.0,MEDIUM,10.0,True,1,5.0,True,,115.356,False,False,22.2,37.0,38.0,971.2,3.5,False,2022,14,Belgian Grand Prix
+ALO,Alpine,11.0,1.0,MEDIUM,11.0,True,1,6.0,False,,119.751,True,False,21.9,36.0,39.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+ALO,Alpine,12.0,2.0,MEDIUM,1.0,True,1,13.0,False,,127.81,False,True,21.9,34.9,40.0,971.2,1.8,False,2022,14,Belgian Grand Prix
+ALO,Alpine,13.0,2.0,MEDIUM,2.0,True,1,10.0,True,,114.587,False,False,22.0,35.3,39.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+ALO,Alpine,14.0,2.0,MEDIUM,3.0,True,1,9.0,True,,115.838,False,False,22.2,35.7,39.0,971.2,1.6,False,2022,14,Belgian Grand Prix
+ALO,Alpine,15.0,2.0,MEDIUM,4.0,True,1,8.0,True,,115.183,False,False,22.2,35.9,39.0,971.0,0.8,False,2022,14,Belgian Grand Prix
+ALO,Alpine,16.0,2.0,MEDIUM,5.0,True,1,6.0,True,,113.954,False,False,22.1,36.0,39.0,971.0,0.8,False,2022,14,Belgian Grand Prix
+ALO,Alpine,17.0,2.0,MEDIUM,6.0,True,1,6.0,True,,114.954,False,False,22.3,35.3,39.0,971.0,0.6,False,2022,14,Belgian Grand Prix
+ALO,Alpine,18.0,2.0,MEDIUM,7.0,True,1,6.0,True,,114.636,False,False,22.2,35.6,39.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+ALO,Alpine,19.0,2.0,MEDIUM,8.0,True,1,6.0,True,,114.922,False,False,22.2,36.6,39.0,970.9,1.0,False,2022,14,Belgian Grand Prix
+ALO,Alpine,20.0,2.0,MEDIUM,9.0,True,1,6.0,True,,115.269,False,False,22.4,36.7,37.0,971.0,1.2,False,2022,14,Belgian Grand Prix
+ALO,Alpine,21.0,2.0,MEDIUM,10.0,True,1,6.0,True,,115.207,False,False,22.4,36.8,36.0,970.9,0.8,False,2022,14,Belgian Grand Prix
+ALO,Alpine,22.0,2.0,MEDIUM,11.0,True,1,6.0,True,,115.197,False,False,22.4,36.8,37.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+ALO,Alpine,23.0,2.0,MEDIUM,12.0,True,1,6.0,True,,114.856,False,False,22.2,36.8,38.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+ALO,Alpine,24.0,2.0,MEDIUM,13.0,True,1,6.0,True,,115.169,False,False,22.1,36.8,39.0,970.9,1.5,False,2022,14,Belgian Grand Prix
+ALO,Alpine,25.0,2.0,MEDIUM,14.0,True,1,8.0,False,,119.47,True,False,22.2,36.9,38.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+ALO,Alpine,26.0,3.0,HARD,1.0,True,1,12.0,False,,128.138,False,True,22.1,36.6,39.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+ALO,Alpine,27.0,3.0,HARD,2.0,True,1,10.0,True,,113.34,False,False,22.2,36.5,40.0,970.9,0.6,False,2022,14,Belgian Grand Prix
+ALO,Alpine,28.0,3.0,HARD,3.0,True,1,9.0,True,,112.981,False,False,22.4,37.2,38.0,970.9,0.6,False,2022,14,Belgian Grand Prix
+ALO,Alpine,29.0,3.0,HARD,4.0,True,1,8.0,True,,113.676,False,False,22.1,36.8,40.0,971.0,2.5,False,2022,14,Belgian Grand Prix
+ALO,Alpine,30.0,3.0,HARD,5.0,True,1,8.0,True,,114.155,False,False,22.2,36.7,39.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+ALO,Alpine,31.0,3.0,HARD,6.0,True,1,8.0,True,,113.735,False,False,21.9,36.3,40.0,971.0,2.9,False,2022,14,Belgian Grand Prix
+ALO,Alpine,32.0,3.0,HARD,7.0,True,1,8.0,True,,113.372,False,False,21.9,36.4,40.0,970.9,2.5,False,2022,14,Belgian Grand Prix
+ALO,Alpine,33.0,3.0,HARD,8.0,True,1,7.0,True,,113.087,False,False,22.0,36.5,40.0,970.9,1.8,False,2022,14,Belgian Grand Prix
+ALO,Alpine,34.0,3.0,HARD,9.0,True,1,6.0,True,,113.201,False,False,22.2,36.5,41.0,970.9,1.1,False,2022,14,Belgian Grand Prix
+ALO,Alpine,35.0,3.0,HARD,10.0,True,1,6.0,True,,112.868,False,False,22.4,36.4,40.0,970.7,0.8,False,2022,14,Belgian Grand Prix
+ALO,Alpine,36.0,3.0,HARD,11.0,True,1,6.0,True,,113.03,False,False,22.4,36.5,41.0,970.7,2.5,False,2022,14,Belgian Grand Prix
+ALO,Alpine,37.0,3.0,HARD,12.0,True,1,6.0,True,,113.215,False,False,22.5,36.6,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+ALO,Alpine,38.0,3.0,HARD,13.0,True,1,6.0,True,,113.357,False,False,22.3,36.4,41.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+ALO,Alpine,39.0,3.0,HARD,14.0,True,1,6.0,True,,113.376,False,False,22.5,36.3,40.0,970.9,1.6,False,2022,14,Belgian Grand Prix
+ALO,Alpine,40.0,3.0,HARD,15.0,True,1,6.0,True,,113.118,False,False,22.3,36.5,42.0,970.7,1.7,False,2022,14,Belgian Grand Prix
+ALO,Alpine,41.0,3.0,HARD,16.0,True,1,6.0,True,,113.078,False,False,22.4,36.6,41.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+ALO,Alpine,42.0,3.0,HARD,17.0,True,1,6.0,True,,113.313,False,False,22.1,35.5,41.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+ALO,Alpine,43.0,3.0,HARD,18.0,True,1,5.0,True,,113.793,False,False,22.0,34.7,40.0,970.9,1.1,False,2022,14,Belgian Grand Prix
+ALO,Alpine,44.0,3.0,HARD,19.0,True,12,6.0,True,,113.76,False,False,21.9,34.0,41.0,970.9,1.0,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,1.0,1.0,SOFT,1.0,True,12,10.0,False,,124.04,False,False,21.7,36.4,40.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,2.0,1.0,SOFT,2.0,True,124,9.0,False,,140.48,False,False,21.9,37.0,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,3.0,1.0,SOFT,3.0,True,4,12.0,False,,187.212,True,False,21.9,36.6,40.0,971.0,2.0,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,4.0,2.0,MEDIUM,1.0,True,41,17.0,False,,176.292,False,True,22.0,36.6,39.0,971.2,1.2,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,5.0,2.0,MEDIUM,2.0,True,1,17.0,True,,115.169,False,False,22.0,36.9,38.0,971.0,1.7,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,6.0,2.0,MEDIUM,3.0,True,1,16.0,True,,115.276,False,False,21.9,36.4,40.0,971.0,0.4,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,7.0,2.0,MEDIUM,4.0,True,1,16.0,True,,115.579,False,False,22.0,36.4,40.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,8.0,2.0,MEDIUM,5.0,True,1,14.0,True,,115.857,False,False,22.0,36.3,41.0,971.0,1.3,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,9.0,2.0,MEDIUM,6.0,True,1,13.0,True,,116.322,False,False,22.2,36.9,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,10.0,2.0,MEDIUM,7.0,True,1,12.0,True,,114.888,False,False,22.2,37.0,38.0,971.2,3.5,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,11.0,2.0,MEDIUM,8.0,True,1,11.0,True,,115.601,False,False,21.9,36.0,39.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,12.0,2.0,MEDIUM,9.0,True,1,7.0,True,,114.671,False,False,21.9,34.9,40.0,971.2,1.8,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,13.0,2.0,MEDIUM,10.0,True,1,7.0,True,,115.029,False,False,22.0,35.3,39.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,14.0,2.0,MEDIUM,11.0,True,1,5.0,True,,114.132,False,False,22.2,35.7,39.0,971.2,1.6,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,15.0,2.0,MEDIUM,12.0,True,1,4.0,True,,114.724,False,False,22.2,36.2,38.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,16.0,2.0,MEDIUM,13.0,True,1,5.0,True,,115.66,False,False,22.1,36.0,39.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,17.0,2.0,MEDIUM,14.0,True,1,5.0,True,,114.271,False,False,22.3,35.3,39.0,971.0,0.6,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,18.0,2.0,MEDIUM,15.0,True,1,5.0,True,,114.575,False,False,22.2,35.6,39.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,19.0,2.0,MEDIUM,16.0,True,1,5.0,True,,115.149,False,False,22.2,36.6,39.0,970.9,1.0,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,20.0,2.0,MEDIUM,17.0,True,1,5.0,True,,114.615,False,False,22.4,36.7,37.0,971.0,1.2,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,21.0,2.0,MEDIUM,18.0,True,1,5.0,True,,115.082,False,False,22.4,36.8,36.0,970.9,0.8,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,22.0,2.0,MEDIUM,19.0,True,1,5.0,True,,115.001,False,False,22.4,36.8,37.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,23.0,2.0,MEDIUM,20.0,True,1,5.0,True,,114.64,False,False,22.2,36.8,38.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,24.0,2.0,MEDIUM,21.0,True,1,5.0,True,,115.158,False,False,22.1,36.8,39.0,970.9,1.5,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,25.0,2.0,MEDIUM,22.0,True,1,5.0,False,,119.575,True,False,22.2,36.9,38.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,26.0,3.0,MEDIUM,1.0,True,1,7.0,False,,127.552,False,True,22.1,36.6,39.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,27.0,3.0,MEDIUM,2.0,True,1,7.0,True,,112.515,False,False,22.2,36.5,40.0,970.9,0.6,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,28.0,3.0,MEDIUM,3.0,True,1,7.0,True,,112.46,False,False,22.4,37.2,38.0,970.9,0.6,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,29.0,3.0,MEDIUM,4.0,True,1,6.0,True,,112.51,False,False,22.4,37.2,38.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,30.0,3.0,MEDIUM,5.0,True,1,6.0,True,,112.663,False,False,22.1,36.4,40.0,970.7,1.7,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,31.0,3.0,MEDIUM,6.0,True,1,5.0,True,,111.677,False,False,21.9,36.3,40.0,971.0,2.9,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,32.0,3.0,MEDIUM,7.0,True,1,5.0,True,,111.872,False,False,21.9,36.4,40.0,970.9,2.5,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,33.0,3.0,MEDIUM,8.0,True,1,5.0,True,,112.014,False,False,22.0,36.5,40.0,970.9,1.8,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,34.0,3.0,MEDIUM,9.0,True,1,5.0,True,,112.683,False,False,22.2,36.5,41.0,970.9,1.1,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,35.0,3.0,MEDIUM,10.0,True,1,5.0,True,,112.492,False,False,22.4,36.4,40.0,970.7,0.8,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,36.0,3.0,MEDIUM,11.0,True,1,5.0,True,,113.507,False,False,22.4,36.5,41.0,970.7,2.5,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,37.0,3.0,MEDIUM,12.0,True,1,5.0,True,,113.284,False,False,22.4,36.6,40.0,970.9,2.0,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,38.0,3.0,MEDIUM,13.0,True,1,5.0,True,,113.296,False,False,22.3,36.6,40.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,39.0,3.0,MEDIUM,14.0,True,1,5.0,True,,112.735,False,False,22.4,36.4,40.0,970.9,1.0,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,40.0,3.0,MEDIUM,15.0,True,1,5.0,True,,112.545,False,False,22.3,36.5,42.0,970.7,1.7,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,41.0,3.0,MEDIUM,16.0,True,1,5.0,True,,113.248,False,False,22.4,36.6,41.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,42.0,3.0,MEDIUM,17.0,True,1,5.0,False,,118.112,True,False,22.1,35.5,41.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,43.0,4.0,SOFT,4.0,False,1,6.0,False,,128.683,False,True,22.0,34.7,40.0,970.9,1.1,False,2022,14,Belgian Grand Prix
+LEC,Ferrari,44.0,4.0,SOFT,5.0,False,12,5.0,True,,109.984,False,False,21.9,34.0,41.0,970.9,1.0,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,1.0,1.0,MEDIUM,2.0,False,12,9.0,False,,123.494,False,False,21.7,36.4,40.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,2.0,1.0,MEDIUM,3.0,False,124,10.0,False,,142.601,False,False,21.9,37.0,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,3.0,1.0,MEDIUM,4.0,False,4,9.0,False,,182.719,False,False,21.9,36.6,40.0,971.0,2.0,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,4.0,1.0,MEDIUM,5.0,False,41,9.0,False,,175.106,False,False,22.0,36.6,39.0,971.2,1.2,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,5.0,1.0,MEDIUM,6.0,False,1,9.0,True,,114.921,False,False,22.0,36.9,38.0,971.0,1.7,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,6.0,1.0,MEDIUM,7.0,False,1,9.0,True,,115.579,False,False,21.9,36.4,40.0,971.0,0.4,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,7.0,1.0,MEDIUM,8.0,False,1,9.0,True,,114.698,False,False,22.0,36.4,40.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,8.0,1.0,MEDIUM,9.0,False,1,9.0,True,,115.305,False,False,22.0,36.3,41.0,971.0,1.3,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,9.0,1.0,MEDIUM,10.0,False,1,9.0,True,,116.013,False,False,22.2,36.9,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,10.0,1.0,MEDIUM,11.0,False,1,8.0,True,,116.802,False,False,22.2,37.0,38.0,971.2,3.5,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,11.0,1.0,MEDIUM,12.0,False,1,8.0,True,,115.941,False,False,21.9,36.0,39.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,12.0,1.0,MEDIUM,13.0,False,1,6.0,True,,116.688,False,False,21.9,34.9,40.0,971.2,1.8,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,13.0,1.0,MEDIUM,14.0,False,1,6.0,True,,115.892,False,False,22.0,35.3,39.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,14.0,1.0,MEDIUM,15.0,False,1,7.0,True,,116.948,False,False,22.2,35.7,39.0,971.2,1.6,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,15.0,1.0,MEDIUM,16.0,False,1,6.0,False,,120.62,True,False,22.2,36.2,38.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,16.0,2.0,MEDIUM,2.0,False,1,14.0,False,,127.929,False,True,22.1,36.0,39.0,971.0,0.8,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,17.0,2.0,MEDIUM,3.0,False,1,14.0,True,,113.961,False,False,22.4,35.3,39.0,971.0,1.3,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,18.0,2.0,MEDIUM,4.0,False,1,13.0,True,,114.071,False,False,22.1,36.2,40.0,970.9,1.6,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,19.0,2.0,MEDIUM,5.0,False,1,12.0,True,,114.744,False,False,22.2,36.6,39.0,970.9,1.0,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,20.0,2.0,MEDIUM,6.0,False,1,12.0,True,,115.696,False,False,22.4,36.7,37.0,971.0,1.2,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,21.0,2.0,MEDIUM,7.0,False,1,11.0,True,,114.58,False,False,22.4,36.8,36.0,970.9,0.8,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,22.0,2.0,MEDIUM,8.0,False,1,11.0,True,,114.852,False,False,22.4,36.8,37.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,23.0,2.0,MEDIUM,9.0,False,1,11.0,True,,115.291,False,False,22.2,36.8,38.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,24.0,2.0,MEDIUM,10.0,False,1,11.0,True,,116.263,False,False,22.1,36.8,39.0,970.9,1.5,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,25.0,2.0,MEDIUM,11.0,False,1,11.0,True,,116.232,False,False,22.2,36.9,38.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,26.0,2.0,MEDIUM,12.0,False,1,13.0,False,,120.327,True,False,22.1,36.6,39.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,27.0,3.0,HARD,1.0,False,1,17.0,False,,130.036,False,True,22.2,36.5,40.0,970.9,0.6,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,28.0,3.0,HARD,2.0,False,1,16.0,True,,113.008,False,False,22.4,37.2,38.0,970.9,0.6,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,29.0,3.0,HARD,3.0,False,1,14.0,True,,112.88,False,False,22.1,36.8,40.0,971.0,2.5,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,30.0,3.0,HARD,4.0,False,1,13.0,True,,113.083,False,False,22.2,36.7,39.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,31.0,3.0,HARD,5.0,False,1,12.0,True,,114.181,False,False,21.9,36.3,40.0,970.7,2.2,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,32.0,3.0,HARD,6.0,False,1,12.0,True,,114.026,False,False,22.0,36.4,40.0,971.0,1.8,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,33.0,3.0,HARD,7.0,False,1,11.0,True,,114.026,False,False,22.0,36.5,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,34.0,3.0,HARD,8.0,False,1,11.0,True,,113.939,False,False,22.2,36.5,41.0,970.9,1.1,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,35.0,3.0,HARD,9.0,False,1,11.0,True,,114.109,False,False,22.4,36.4,40.0,970.7,0.8,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,36.0,3.0,HARD,10.0,False,1,11.0,True,,114.27,False,False,22.4,36.5,41.0,970.7,2.5,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,37.0,3.0,HARD,11.0,False,1,11.0,True,,114.122,False,False,22.5,36.6,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,38.0,3.0,HARD,12.0,False,1,11.0,True,,114.431,False,False,22.3,36.4,41.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,39.0,3.0,HARD,13.0,False,1,11.0,True,,114.13,False,False,22.5,36.3,40.0,970.9,1.6,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,40.0,3.0,HARD,14.0,False,1,11.0,True,,114.142,False,False,22.3,36.6,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,41.0,3.0,HARD,15.0,False,1,11.0,True,,114.465,False,False,22.3,36.3,40.0,970.9,2.5,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,42.0,3.0,HARD,16.0,False,1,11.0,True,,114.868,False,False,22.1,34.7,41.0,970.9,1.5,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,43.0,3.0,HARD,17.0,False,1,11.0,True,,114.223,False,False,22.0,34.7,41.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+STR,Aston Martin,44.0,3.0,HARD,18.0,False,12,11.0,True,,114.76,False,False,21.9,34.0,41.0,970.9,1.0,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,1.0,1.0,MEDIUM,1.0,True,12,11.0,False,,124.5,False,False,21.7,36.4,40.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,2.0,1.0,MEDIUM,2.0,True,124,11.0,False,,142.27,False,False,21.9,37.0,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,3.0,1.0,MEDIUM,3.0,True,4,10.0,False,,182.733,False,False,21.9,36.6,40.0,971.0,2.0,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,4.0,1.0,MEDIUM,4.0,True,41,10.0,False,,174.861,False,False,22.0,36.6,39.0,971.2,1.2,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,5.0,1.0,MEDIUM,5.0,True,1,10.0,True,,115.521,False,False,22.0,36.9,38.0,971.0,1.7,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,6.0,1.0,MEDIUM,6.0,True,1,10.0,True,,115.439,False,False,21.9,36.4,40.0,971.0,0.4,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,7.0,1.0,MEDIUM,7.0,True,1,11.0,True,,116.214,False,False,22.0,36.4,40.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,8.0,1.0,MEDIUM,8.0,True,1,11.0,True,,116.73,False,False,22.0,36.3,41.0,971.0,1.3,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,9.0,1.0,MEDIUM,9.0,True,1,12.0,True,,117.616,False,False,22.2,36.9,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,10.0,1.0,MEDIUM,10.0,True,1,13.0,True,,117.228,False,False,22.2,37.0,38.0,971.2,3.5,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,11.0,1.0,MEDIUM,11.0,True,1,16.0,False,,121.489,True,False,21.9,36.0,39.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,12.0,2.0,HARD,1.0,True,1,18.0,False,,131.935,False,True,21.9,34.9,40.0,971.2,1.8,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,13.0,2.0,HARD,2.0,True,1,18.0,True,,114.773,False,False,22.0,35.3,39.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,14.0,2.0,HARD,3.0,True,1,18.0,True,,114.434,False,False,22.2,35.7,39.0,971.2,1.6,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,15.0,2.0,HARD,4.0,True,1,16.0,True,,114.5,False,False,22.2,35.9,39.0,971.0,0.8,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,16.0,2.0,HARD,5.0,True,1,16.0,True,,115.273,False,False,22.1,36.0,39.0,971.0,0.8,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,17.0,2.0,HARD,6.0,True,1,16.0,True,,114.454,False,False,22.4,35.3,39.0,971.0,1.3,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,18.0,2.0,HARD,7.0,True,1,16.0,True,,115.134,False,False,22.1,36.2,40.0,970.9,1.6,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,19.0,2.0,HARD,8.0,True,1,15.0,True,,115.386,False,False,22.3,36.7,37.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,20.0,2.0,HARD,9.0,True,1,15.0,True,,115.496,False,False,22.4,36.7,37.0,971.0,1.2,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,21.0,2.0,HARD,10.0,True,1,15.0,True,,115.584,False,False,22.4,36.8,36.0,970.9,0.8,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,22.0,2.0,HARD,11.0,True,1,15.0,True,,116.301,False,False,22.4,36.8,37.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,23.0,2.0,HARD,12.0,True,1,14.0,True,,115.601,False,False,22.2,36.8,38.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,24.0,2.0,HARD,13.0,True,1,14.0,True,,115.714,False,False,22.1,36.8,39.0,970.9,1.5,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,25.0,2.0,HARD,14.0,True,1,14.0,True,,115.919,False,False,22.2,36.9,38.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,26.0,2.0,HARD,15.0,True,1,15.0,True,,116.732,False,False,22.1,36.6,39.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,27.0,2.0,HARD,16.0,True,1,14.0,False,,120.4,True,False,22.2,36.5,40.0,970.9,0.6,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,28.0,3.0,MEDIUM,1.0,True,1,18.0,False,,127.345,False,True,22.4,37.2,38.0,970.9,0.6,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,29.0,3.0,MEDIUM,2.0,True,1,18.0,True,,113.332,False,False,22.1,36.8,40.0,971.0,2.5,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,30.0,3.0,MEDIUM,3.0,True,1,18.0,True,,114.041,False,False,22.2,36.7,39.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,31.0,3.0,MEDIUM,4.0,True,1,16.0,True,,113.636,False,False,21.9,36.3,40.0,970.7,2.2,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,32.0,3.0,MEDIUM,5.0,True,1,16.0,True,,114.235,False,False,22.0,36.4,40.0,971.0,1.8,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,33.0,3.0,MEDIUM,6.0,True,1,16.0,True,,114.262,False,False,22.0,36.5,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,34.0,3.0,MEDIUM,7.0,True,1,16.0,True,,114.369,False,False,22.4,36.4,41.0,970.9,0.5,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,35.0,3.0,MEDIUM,8.0,True,1,16.0,True,,113.974,False,False,22.4,36.8,41.0,970.7,3.2,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,36.0,3.0,MEDIUM,9.0,True,1,16.0,True,,114.147,False,False,22.4,36.5,41.0,970.7,2.5,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,37.0,3.0,MEDIUM,10.0,True,1,16.0,True,,114.187,False,False,22.5,36.6,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,38.0,3.0,MEDIUM,11.0,True,1,16.0,True,,114.132,False,False,22.3,36.4,41.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,39.0,3.0,MEDIUM,12.0,True,1,16.0,True,,114.069,False,False,22.5,36.3,40.0,970.9,1.6,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,40.0,3.0,MEDIUM,13.0,True,1,16.0,True,,114.031,False,False,22.3,36.6,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,41.0,3.0,MEDIUM,14.0,True,1,16.0,True,,114.316,False,False,22.3,36.3,40.0,970.9,2.5,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,42.0,3.0,MEDIUM,15.0,True,1,16.0,True,,114.628,False,False,22.1,34.7,41.0,970.9,1.5,False,2022,14,Belgian Grand Prix
+MAG,Haas F1 Team,43.0,3.0,MEDIUM,16.0,True,1,16.0,True,,116.391,False,False,22.0,34.7,41.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,1.0,1.0,HARD,1.0,True,12,18.0,False,,126.738,False,True,21.7,36.4,40.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,2.0,1.0,HARD,2.0,True,124,16.0,False,,149.823,False,False,21.9,37.0,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,3.0,1.0,HARD,3.0,True,4,16.0,False,,181.058,False,False,21.9,36.6,40.0,971.0,2.0,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,4.0,1.0,HARD,4.0,True,41,15.0,False,,169.21,False,False,22.0,36.6,39.0,971.2,1.2,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,5.0,1.0,HARD,5.0,True,1,14.0,True,,114.967,False,False,22.0,36.9,38.0,971.0,1.7,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,6.0,1.0,HARD,6.0,True,1,14.0,True,,115.724,False,False,21.9,36.4,40.0,971.0,0.4,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,7.0,1.0,HARD,7.0,True,1,14.0,True,,115.771,False,False,22.0,36.4,40.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,8.0,1.0,HARD,8.0,True,1,15.0,True,,116.983,False,False,22.0,36.3,41.0,971.0,1.3,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,9.0,1.0,HARD,9.0,True,1,15.0,True,,116.9,False,False,22.2,36.9,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,10.0,1.0,HARD,10.0,True,1,15.0,True,,117.09,False,False,22.2,37.0,38.0,971.2,3.5,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,11.0,1.0,HARD,11.0,True,1,13.0,True,,116.56,False,False,21.9,36.0,39.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,12.0,1.0,HARD,12.0,True,1,12.0,True,,115.75,False,False,21.9,34.9,40.0,971.2,1.8,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,13.0,1.0,HARD,13.0,True,1,9.0,True,,116.064,False,False,22.0,35.3,39.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,14.0,1.0,HARD,14.0,True,1,8.0,True,,115.584,False,False,22.2,35.7,39.0,971.2,1.6,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,15.0,1.0,HARD,15.0,True,1,7.0,True,,115.127,False,False,22.2,35.9,39.0,971.0,0.8,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,16.0,1.0,HARD,16.0,True,1,7.0,True,,116.671,False,False,22.1,36.0,39.0,971.0,0.8,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,17.0,1.0,HARD,17.0,True,1,7.0,True,,115.621,False,False,22.3,35.3,39.0,971.0,0.6,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,18.0,1.0,HARD,18.0,True,1,10.0,False,,119.545,True,False,22.2,35.6,39.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,19.0,2.0,MEDIUM,1.0,True,1,17.0,False,,135.802,False,True,22.2,36.6,39.0,970.9,1.0,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,20.0,2.0,MEDIUM,2.0,True,1,16.0,True,,113.929,False,False,22.4,36.7,38.0,970.9,0.6,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,21.0,2.0,MEDIUM,3.0,True,1,16.0,True,,114.302,False,False,22.4,36.9,37.0,970.9,1.1,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,22.0,2.0,MEDIUM,4.0,True,1,16.0,True,,114.179,False,False,22.4,36.8,37.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,23.0,2.0,MEDIUM,5.0,True,1,15.0,True,,113.793,False,False,22.2,36.8,38.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,24.0,2.0,MEDIUM,6.0,True,1,15.0,True,,113.82,False,False,22.1,36.8,39.0,970.9,1.5,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,25.0,2.0,MEDIUM,7.0,True,1,15.0,True,,114.55,False,False,22.2,36.9,38.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,26.0,2.0,MEDIUM,8.0,True,1,14.0,True,,114.252,False,False,22.1,36.6,39.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,27.0,2.0,MEDIUM,9.0,True,1,12.0,True,,113.928,False,False,22.2,36.5,40.0,970.9,0.6,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,28.0,2.0,MEDIUM,10.0,True,1,11.0,True,,113.944,False,False,22.4,37.2,38.0,970.9,0.6,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,29.0,2.0,MEDIUM,11.0,True,1,10.0,True,,114.059,False,False,22.1,36.8,40.0,971.0,2.5,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,30.0,2.0,MEDIUM,12.0,True,1,11.0,False,,117.806,True,False,22.2,36.7,39.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,31.0,3.0,SOFT,1.0,True,1,15.0,False,,128.656,False,True,21.9,36.3,40.0,970.7,2.2,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,32.0,3.0,SOFT,2.0,True,1,15.0,True,,112.436,False,False,22.0,36.4,40.0,971.0,1.8,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,33.0,3.0,SOFT,3.0,True,1,14.0,True,,112.677,False,False,22.0,36.5,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,34.0,3.0,SOFT,4.0,True,1,14.0,True,,112.593,False,False,22.4,36.4,41.0,970.9,0.5,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,35.0,3.0,SOFT,5.0,True,1,14.0,True,,113.291,False,False,22.4,36.4,40.0,970.7,0.8,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,36.0,3.0,SOFT,6.0,True,1,14.0,True,,113.699,False,False,22.4,36.5,41.0,970.7,2.5,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,37.0,3.0,SOFT,7.0,True,1,14.0,True,,114.075,False,False,22.5,36.6,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,38.0,3.0,SOFT,8.0,True,1,14.0,True,,114.483,False,False,22.3,36.4,41.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,39.0,3.0,SOFT,9.0,True,1,14.0,True,,114.362,False,False,22.5,36.3,40.0,970.9,1.6,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,40.0,3.0,SOFT,10.0,True,1,14.0,True,,114.333,False,False,22.3,36.6,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,41.0,3.0,SOFT,11.0,True,1,13.0,True,,113.988,False,False,22.3,36.3,40.0,970.9,2.5,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,42.0,3.0,SOFT,12.0,True,1,14.0,True,,115.42,False,False,22.1,34.7,41.0,970.9,1.5,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,43.0,3.0,SOFT,13.0,True,1,14.0,True,,114.684,False,False,22.0,34.7,41.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+TSU,AlphaTauri,44.0,3.0,SOFT,14.0,True,12,13.0,True,,113.864,False,False,21.9,34.6,41.0,970.9,1.0,False,2022,14,Belgian Grand Prix
+ALB,Williams,1.0,1.0,MEDIUM,1.0,True,12,7.0,False,,122.604,False,False,21.7,36.4,40.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+ALB,Williams,2.0,1.0,MEDIUM,2.0,True,124,7.0,False,,138.752,False,False,21.9,37.0,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+ALB,Williams,3.0,1.0,MEDIUM,3.0,True,4,7.0,False,,184.275,False,False,21.9,36.6,40.0,971.0,2.0,False,2022,14,Belgian Grand Prix
+ALB,Williams,4.0,1.0,MEDIUM,4.0,True,41,7.0,False,,177.252,False,False,22.0,36.6,39.0,971.2,1.2,False,2022,14,Belgian Grand Prix
+ALB,Williams,5.0,1.0,MEDIUM,5.0,True,1,8.0,True,,115.429,False,False,22.0,36.9,38.0,971.0,1.7,False,2022,14,Belgian Grand Prix
+ALB,Williams,6.0,1.0,MEDIUM,6.0,True,1,7.0,True,,114.61,False,False,21.9,36.4,40.0,971.0,0.4,False,2022,14,Belgian Grand Prix
+ALB,Williams,7.0,1.0,MEDIUM,7.0,True,1,7.0,True,,114.705,False,False,22.0,36.4,40.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+ALB,Williams,8.0,1.0,MEDIUM,8.0,True,1,7.0,True,,115.328,False,False,22.0,36.3,41.0,971.0,1.3,False,2022,14,Belgian Grand Prix
+ALB,Williams,9.0,1.0,MEDIUM,9.0,True,1,7.0,True,,116.42,False,False,22.2,36.9,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+ALB,Williams,10.0,1.0,MEDIUM,10.0,True,1,11.0,False,,121.128,True,False,22.2,37.0,38.0,971.2,3.5,False,2022,14,Belgian Grand Prix
+ALB,Williams,11.0,2.0,HARD,1.0,True,1,17.0,False,,129.727,False,True,21.9,36.0,39.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+ALB,Williams,12.0,2.0,HARD,2.0,True,1,16.0,True,,113.956,False,False,21.9,34.9,40.0,971.2,1.8,False,2022,14,Belgian Grand Prix
+ALB,Williams,13.0,2.0,HARD,3.0,True,1,14.0,True,,115.027,False,False,22.0,35.3,39.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+ALB,Williams,14.0,2.0,HARD,4.0,True,1,12.0,True,,115.335,False,False,22.2,35.7,39.0,971.2,1.6,False,2022,14,Belgian Grand Prix
+ALB,Williams,15.0,2.0,HARD,5.0,True,1,9.0,True,,114.516,False,False,22.2,35.9,39.0,971.0,0.8,False,2022,14,Belgian Grand Prix
+ALB,Williams,16.0,2.0,HARD,6.0,True,1,8.0,True,,114.63,False,False,22.1,36.0,39.0,971.0,0.8,False,2022,14,Belgian Grand Prix
+ALB,Williams,17.0,2.0,HARD,7.0,True,1,9.0,True,,115.459,False,False,22.4,35.3,39.0,971.0,1.3,False,2022,14,Belgian Grand Prix
+ALB,Williams,18.0,2.0,HARD,8.0,True,1,8.0,True,,115.06,False,False,22.2,35.6,39.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+ALB,Williams,19.0,2.0,HARD,9.0,True,1,8.0,True,,115.534,False,False,22.2,36.6,39.0,970.9,1.0,False,2022,14,Belgian Grand Prix
+ALB,Williams,20.0,2.0,HARD,10.0,True,1,9.0,True,,116.255,False,False,22.4,36.7,37.0,971.0,1.2,False,2022,14,Belgian Grand Prix
+ALB,Williams,21.0,2.0,HARD,11.0,True,1,9.0,True,,115.742,False,False,22.4,36.8,36.0,970.9,0.8,False,2022,14,Belgian Grand Prix
+ALB,Williams,22.0,2.0,HARD,12.0,True,1,9.0,True,,115.649,False,False,22.4,36.8,37.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+ALB,Williams,23.0,2.0,HARD,13.0,True,1,9.0,True,,115.912,False,False,22.2,36.8,38.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+ALB,Williams,24.0,2.0,HARD,14.0,True,1,9.0,True,,116.102,False,False,22.1,36.8,39.0,970.9,1.5,False,2022,14,Belgian Grand Prix
+ALB,Williams,25.0,2.0,HARD,15.0,True,1,9.0,True,,116.118,False,False,22.2,36.9,38.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+ALB,Williams,26.0,2.0,HARD,16.0,True,1,11.0,False,,120.055,True,False,22.1,36.6,39.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+ALB,Williams,27.0,3.0,MEDIUM,1.0,True,1,16.0,False,,128.062,False,True,22.2,36.5,40.0,970.9,0.6,False,2022,14,Belgian Grand Prix
+ALB,Williams,28.0,3.0,MEDIUM,2.0,True,1,14.0,True,,113.055,False,False,22.4,37.2,38.0,970.9,0.6,False,2022,14,Belgian Grand Prix
+ALB,Williams,29.0,3.0,MEDIUM,3.0,True,1,13.0,True,,114.027,False,False,22.1,36.8,40.0,971.0,2.5,False,2022,14,Belgian Grand Prix
+ALB,Williams,30.0,3.0,MEDIUM,4.0,True,1,12.0,True,,114.426,False,False,22.2,36.7,39.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+ALB,Williams,31.0,3.0,MEDIUM,5.0,True,1,11.0,True,,114.667,False,False,21.9,36.3,40.0,970.7,2.2,False,2022,14,Belgian Grand Prix
+ALB,Williams,32.0,3.0,MEDIUM,6.0,True,1,11.0,True,,113.935,False,False,22.0,36.4,40.0,971.0,1.8,False,2022,14,Belgian Grand Prix
+ALB,Williams,33.0,3.0,MEDIUM,7.0,True,1,10.0,True,,113.955,False,False,22.0,36.5,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+ALB,Williams,34.0,3.0,MEDIUM,8.0,True,1,10.0,True,,113.989,False,False,22.2,36.5,41.0,970.9,1.1,False,2022,14,Belgian Grand Prix
+ALB,Williams,35.0,3.0,MEDIUM,9.0,True,1,10.0,True,,114.044,False,False,22.4,36.4,40.0,970.7,0.8,False,2022,14,Belgian Grand Prix
+ALB,Williams,36.0,3.0,MEDIUM,10.0,True,1,10.0,True,,114.348,False,False,22.4,36.5,41.0,970.7,2.5,False,2022,14,Belgian Grand Prix
+ALB,Williams,37.0,3.0,MEDIUM,11.0,True,1,10.0,True,,114.253,False,False,22.5,36.6,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+ALB,Williams,38.0,3.0,MEDIUM,12.0,True,1,10.0,True,,114.234,False,False,22.3,36.4,41.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+ALB,Williams,39.0,3.0,MEDIUM,13.0,True,1,10.0,True,,114.189,False,False,22.5,36.3,40.0,970.9,1.6,False,2022,14,Belgian Grand Prix
+ALB,Williams,40.0,3.0,MEDIUM,14.0,True,1,10.0,True,,114.091,False,False,22.3,36.6,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+ALB,Williams,41.0,3.0,MEDIUM,15.0,True,1,10.0,True,,114.512,False,False,22.3,36.3,40.0,970.9,2.5,False,2022,14,Belgian Grand Prix
+ALB,Williams,42.0,3.0,MEDIUM,16.0,True,1,10.0,True,,114.711,False,False,22.1,34.7,41.0,970.9,1.5,False,2022,14,Belgian Grand Prix
+ALB,Williams,43.0,3.0,MEDIUM,17.0,True,1,10.0,True,,114.46,False,False,22.0,34.7,41.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+ALB,Williams,44.0,3.0,MEDIUM,18.0,True,12,10.0,True,,114.256,False,False,21.9,34.0,41.0,970.9,1.0,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,1.0,1.0,MEDIUM,1.0,True,12,16.0,False,,126.107,False,False,21.7,36.4,40.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,2.0,1.0,MEDIUM,2.0,True,124,14.0,False,,145.82,False,False,21.9,37.0,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,3.0,1.0,MEDIUM,3.0,True,4,14.0,False,,182.552,False,False,21.9,36.6,40.0,971.0,2.0,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,4.0,1.0,MEDIUM,4.0,True,41,13.0,False,,171.162,False,False,22.0,36.6,39.0,971.2,1.2,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,5.0,1.0,MEDIUM,5.0,True,1,13.0,True,,115.321,False,False,22.0,36.9,38.0,971.0,1.7,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,6.0,1.0,MEDIUM,6.0,True,1,13.0,True,,115.707,False,False,21.9,36.4,40.0,971.0,0.4,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,7.0,1.0,MEDIUM,7.0,True,1,13.0,True,,115.884,False,False,22.0,36.4,40.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,8.0,1.0,MEDIUM,8.0,True,1,13.0,True,,116.44,False,False,22.0,36.3,41.0,971.0,1.3,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,9.0,1.0,MEDIUM,9.0,True,1,14.0,True,,117.715,False,False,22.2,36.9,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,10.0,1.0,MEDIUM,10.0,True,1,14.0,True,,116.977,False,False,22.2,37.0,38.0,971.2,3.5,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,11.0,1.0,MEDIUM,11.0,True,1,12.0,True,,115.378,False,False,21.9,36.0,39.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,12.0,1.0,MEDIUM,12.0,True,1,11.0,True,,116.36,False,False,21.9,34.9,40.0,971.2,1.8,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,13.0,1.0,MEDIUM,13.0,True,1,8.0,True,,115.991,False,False,22.0,35.3,39.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,14.0,1.0,MEDIUM,14.0,True,1,10.0,False,,119.834,True,False,22.2,35.7,39.0,971.2,1.6,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,15.0,2.0,MEDIUM,1.0,True,1,17.0,False,,129.502,False,True,22.2,35.9,39.0,971.0,0.8,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,16.0,2.0,MEDIUM,2.0,True,1,15.0,True,,112.748,False,False,22.1,36.0,39.0,971.0,0.8,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,17.0,2.0,MEDIUM,3.0,True,1,15.0,True,,112.917,False,False,22.4,35.3,39.0,971.0,1.3,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,18.0,2.0,MEDIUM,4.0,True,1,15.0,True,,114.301,False,False,22.1,36.2,40.0,970.9,1.6,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,19.0,2.0,MEDIUM,5.0,True,1,14.0,True,,114.712,False,False,22.2,36.6,39.0,970.9,1.0,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,20.0,2.0,MEDIUM,6.0,True,1,14.0,True,,115.454,False,False,22.4,36.7,37.0,971.0,1.2,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,21.0,2.0,MEDIUM,7.0,True,1,14.0,True,,115.964,False,False,22.4,36.8,36.0,970.9,0.8,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,22.0,2.0,MEDIUM,8.0,True,1,13.0,True,,115.375,False,False,22.4,36.8,37.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,23.0,2.0,MEDIUM,9.0,True,1,13.0,True,,114.831,False,False,22.2,36.8,38.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,24.0,2.0,MEDIUM,10.0,True,1,13.0,True,,115.243,False,False,22.1,36.8,39.0,970.9,1.5,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,25.0,2.0,MEDIUM,11.0,True,1,13.0,True,,116.121,False,False,22.2,36.9,38.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,26.0,2.0,MEDIUM,12.0,True,1,10.0,True,,116.283,False,False,22.1,36.6,39.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,27.0,2.0,MEDIUM,13.0,True,1,11.0,True,,116.725,False,False,22.2,36.5,40.0,970.9,0.6,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,28.0,2.0,MEDIUM,14.0,True,1,13.0,False,,119.296,True,False,22.4,37.2,38.0,970.9,0.6,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,29.0,3.0,SOFT,1.0,True,1,16.0,False,,128.058,False,True,22.1,36.8,40.0,971.0,2.5,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,30.0,3.0,SOFT,2.0,True,1,14.0,True,,112.317,False,False,22.2,36.7,39.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,31.0,3.0,SOFT,3.0,True,1,14.0,True,,113.345,False,False,21.9,36.3,40.0,970.7,2.2,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,32.0,3.0,SOFT,4.0,True,1,14.0,True,,112.375,False,False,22.0,36.4,40.0,971.0,1.8,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,33.0,3.0,SOFT,5.0,True,1,13.0,True,,112.937,False,False,22.0,36.5,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,34.0,3.0,SOFT,6.0,True,1,13.0,True,,113.614,False,False,22.2,36.5,41.0,970.9,1.1,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,35.0,3.0,SOFT,7.0,True,1,13.0,True,,114.219,False,False,22.4,36.4,40.0,970.7,0.8,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,36.0,3.0,SOFT,8.0,True,1,13.0,True,,114.37,False,False,22.4,36.5,41.0,970.7,2.5,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,37.0,3.0,SOFT,9.0,True,1,13.0,True,,114.44,False,False,22.5,36.6,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,38.0,3.0,SOFT,10.0,True,1,13.0,True,,114.485,False,False,22.3,36.4,41.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,39.0,3.0,SOFT,11.0,True,1,13.0,True,,114.321,False,False,22.5,36.3,40.0,970.9,1.6,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,40.0,3.0,SOFT,12.0,True,1,13.0,True,,114.164,False,False,22.3,36.6,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,41.0,3.0,SOFT,13.0,True,1,14.0,True,,114.997,False,False,22.3,36.3,40.0,970.9,2.5,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,42.0,3.0,SOFT,14.0,True,1,13.0,True,,114.554,False,False,22.1,34.7,41.0,970.9,1.5,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,43.0,3.0,SOFT,15.0,True,1,13.0,True,,114.843,False,False,22.0,34.7,41.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+ZHO,Alfa Romeo,44.0,3.0,SOFT,16.0,True,12,14.0,True,,115.387,False,False,21.9,34.6,41.0,970.9,1.0,False,2022,14,Belgian Grand Prix
+RIC,McLaren,1.0,1.0,MEDIUM,1.0,True,12,6.0,False,,121.872,False,False,21.7,36.4,40.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+RIC,McLaren,2.0,1.0,MEDIUM,2.0,True,124,6.0,False,,138.591,False,False,21.9,37.0,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+RIC,McLaren,3.0,1.0,MEDIUM,3.0,True,4,6.0,False,,183.984,False,False,21.9,36.6,40.0,971.0,2.0,False,2022,14,Belgian Grand Prix
+RIC,McLaren,4.0,1.0,MEDIUM,4.0,True,41,6.0,False,,178.103,False,False,22.0,36.6,39.0,971.2,1.2,False,2022,14,Belgian Grand Prix
+RIC,McLaren,5.0,1.0,MEDIUM,5.0,True,1,7.0,True,,115.095,False,False,22.0,36.9,38.0,971.0,1.7,False,2022,14,Belgian Grand Prix
+RIC,McLaren,6.0,1.0,MEDIUM,6.0,True,1,8.0,True,,116.283,False,False,21.9,36.4,40.0,971.0,0.4,False,2022,14,Belgian Grand Prix
+RIC,McLaren,7.0,1.0,MEDIUM,7.0,True,1,8.0,True,,114.4,False,False,22.0,36.4,40.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+RIC,McLaren,8.0,1.0,MEDIUM,8.0,True,1,8.0,True,,115.551,False,False,22.0,36.3,41.0,971.0,1.3,False,2022,14,Belgian Grand Prix
+RIC,McLaren,9.0,1.0,MEDIUM,9.0,True,1,8.0,True,,115.868,False,False,22.2,36.9,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+RIC,McLaren,10.0,1.0,MEDIUM,10.0,True,1,7.0,True,,116.847,False,False,22.2,37.0,38.0,971.2,3.5,False,2022,14,Belgian Grand Prix
+RIC,McLaren,11.0,1.0,MEDIUM,11.0,True,1,7.0,True,,115.718,False,False,21.9,36.0,39.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+RIC,McLaren,12.0,1.0,MEDIUM,12.0,True,1,8.0,False,,120.518,True,False,21.9,34.9,40.0,971.2,1.8,False,2022,14,Belgian Grand Prix
+RIC,McLaren,13.0,2.0,HARD,1.0,True,1,15.0,False,,128.049,False,True,22.0,35.3,39.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+RIC,McLaren,14.0,2.0,HARD,2.0,True,1,13.0,True,,115.509,False,False,22.2,35.7,39.0,971.2,1.6,False,2022,14,Belgian Grand Prix
+RIC,McLaren,15.0,2.0,HARD,3.0,True,1,12.0,True,,116.459,False,False,22.2,35.9,39.0,971.0,0.8,False,2022,14,Belgian Grand Prix
+RIC,McLaren,16.0,2.0,HARD,4.0,True,1,11.0,True,,114.234,False,False,22.1,36.0,39.0,971.0,0.8,False,2022,14,Belgian Grand Prix
+RIC,McLaren,17.0,2.0,HARD,5.0,True,1,11.0,True,,114.129,False,False,22.4,35.3,39.0,971.0,1.3,False,2022,14,Belgian Grand Prix
+RIC,McLaren,18.0,2.0,HARD,6.0,True,1,11.0,True,,114.571,False,False,22.2,35.6,39.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+RIC,McLaren,19.0,2.0,HARD,7.0,True,1,10.0,True,,115.316,False,False,22.2,36.6,39.0,970.9,1.0,False,2022,14,Belgian Grand Prix
+RIC,McLaren,20.0,2.0,HARD,8.0,True,1,10.0,True,,115.541,False,False,22.4,36.7,37.0,971.0,1.2,False,2022,14,Belgian Grand Prix
+RIC,McLaren,21.0,2.0,HARD,9.0,True,1,10.0,True,,115.879,False,False,22.4,36.8,36.0,970.9,0.8,False,2022,14,Belgian Grand Prix
+RIC,McLaren,22.0,2.0,HARD,10.0,True,1,10.0,True,,115.6,False,False,22.4,36.8,37.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+RIC,McLaren,23.0,2.0,HARD,11.0,True,1,10.0,True,,115.906,False,False,22.2,36.8,38.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+RIC,McLaren,24.0,2.0,HARD,12.0,True,1,10.0,True,,116.214,False,False,22.1,36.8,39.0,970.9,1.5,False,2022,14,Belgian Grand Prix
+RIC,McLaren,25.0,2.0,HARD,13.0,True,1,10.0,True,,116.056,False,False,22.2,36.9,38.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+RIC,McLaren,26.0,2.0,HARD,14.0,True,1,8.0,True,,116.162,False,False,22.1,36.6,39.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+RIC,McLaren,27.0,2.0,HARD,15.0,True,1,8.0,True,,114.526,False,False,22.2,36.5,40.0,970.9,0.6,False,2022,14,Belgian Grand Prix
+RIC,McLaren,28.0,2.0,HARD,16.0,True,1,8.0,True,,114.583,False,False,22.4,37.2,38.0,970.9,0.6,False,2022,14,Belgian Grand Prix
+RIC,McLaren,29.0,2.0,HARD,17.0,True,1,9.0,True,,115.575,False,False,22.1,36.8,40.0,971.0,2.5,False,2022,14,Belgian Grand Prix
+RIC,McLaren,30.0,2.0,HARD,18.0,True,1,9.0,True,,115.04,False,False,22.2,36.7,39.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+RIC,McLaren,31.0,2.0,HARD,19.0,True,1,9.0,True,,115.07,False,False,21.9,36.3,40.0,971.0,2.9,False,2022,14,Belgian Grand Prix
+RIC,McLaren,32.0,2.0,HARD,20.0,True,1,10.0,False,,119.059,True,False,21.9,36.4,40.0,970.9,2.5,False,2022,14,Belgian Grand Prix
+RIC,McLaren,33.0,3.0,MEDIUM,1.0,True,1,15.0,False,,127.783,False,True,22.0,36.5,40.0,970.9,1.8,False,2022,14,Belgian Grand Prix
+RIC,McLaren,34.0,3.0,MEDIUM,2.0,True,1,15.0,True,,113.08,False,False,22.4,36.4,41.0,970.9,0.5,False,2022,14,Belgian Grand Prix
+RIC,McLaren,35.0,3.0,MEDIUM,3.0,True,1,15.0,True,,113.528,False,False,22.4,36.4,40.0,970.7,0.8,False,2022,14,Belgian Grand Prix
+RIC,McLaren,36.0,3.0,MEDIUM,4.0,True,1,15.0,True,,113.688,False,False,22.4,36.5,41.0,970.7,2.5,False,2022,14,Belgian Grand Prix
+RIC,McLaren,37.0,3.0,MEDIUM,5.0,True,1,15.0,True,,113.878,False,False,22.5,36.6,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+RIC,McLaren,38.0,3.0,MEDIUM,6.0,True,1,15.0,True,,114.036,False,False,22.3,36.4,41.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+RIC,McLaren,39.0,3.0,MEDIUM,7.0,True,1,15.0,True,,114.013,False,False,22.5,36.3,40.0,970.9,1.6,False,2022,14,Belgian Grand Prix
+RIC,McLaren,40.0,3.0,MEDIUM,8.0,True,1,15.0,True,,114.337,False,False,22.3,36.6,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+RIC,McLaren,41.0,3.0,MEDIUM,9.0,True,1,15.0,True,,114.405,False,False,22.3,36.3,40.0,970.9,2.5,False,2022,14,Belgian Grand Prix
+RIC,McLaren,42.0,3.0,MEDIUM,10.0,True,1,15.0,True,,115.078,False,False,22.1,34.7,41.0,970.9,1.5,False,2022,14,Belgian Grand Prix
+RIC,McLaren,43.0,3.0,MEDIUM,11.0,True,1,15.0,True,,114.828,False,False,22.0,34.7,41.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+RIC,McLaren,44.0,3.0,MEDIUM,12.0,True,12,15.0,True,,115.095,False,False,21.9,34.6,41.0,970.9,1.0,False,2022,14,Belgian Grand Prix
+OCO,Alpine,1.0,1.0,MEDIUM,1.0,True,12,13.0,False,,125.446,False,False,21.7,36.4,40.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+OCO,Alpine,2.0,1.0,MEDIUM,2.0,True,124,12.0,False,,142.332,False,False,21.9,37.0,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+OCO,Alpine,3.0,1.0,MEDIUM,3.0,True,4,11.0,False,,183.314,False,False,21.9,36.6,40.0,971.0,2.0,False,2022,14,Belgian Grand Prix
+OCO,Alpine,4.0,1.0,MEDIUM,4.0,True,41,11.0,False,,173.746,False,False,22.0,36.6,39.0,971.2,1.2,False,2022,14,Belgian Grand Prix
+OCO,Alpine,5.0,1.0,MEDIUM,5.0,True,1,11.0,True,,115.451,False,False,22.0,36.9,38.0,971.0,1.7,False,2022,14,Belgian Grand Prix
+OCO,Alpine,6.0,1.0,MEDIUM,6.0,True,1,11.0,True,,115.402,False,False,21.9,36.4,40.0,971.0,0.4,False,2022,14,Belgian Grand Prix
+OCO,Alpine,7.0,1.0,MEDIUM,7.0,True,1,10.0,True,,114.506,False,False,22.0,36.4,40.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+OCO,Alpine,8.0,1.0,MEDIUM,8.0,True,1,10.0,True,,115.347,False,False,22.0,36.3,41.0,971.0,1.3,False,2022,14,Belgian Grand Prix
+OCO,Alpine,9.0,1.0,MEDIUM,9.0,True,1,10.0,True,,115.826,False,False,22.2,36.9,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+OCO,Alpine,10.0,1.0,MEDIUM,10.0,True,1,9.0,True,,116.416,False,False,22.2,37.0,38.0,971.2,3.5,False,2022,14,Belgian Grand Prix
+OCO,Alpine,11.0,1.0,MEDIUM,11.0,True,1,9.0,True,,116.218,False,False,21.9,36.0,39.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+OCO,Alpine,12.0,1.0,MEDIUM,12.0,True,1,10.0,False,,120.431,True,False,21.9,34.9,40.0,971.2,1.8,False,2022,14,Belgian Grand Prix
+OCO,Alpine,13.0,2.0,HARD,1.0,True,1,16.0,False,,127.553,False,True,22.0,35.3,39.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+OCO,Alpine,14.0,2.0,HARD,2.0,True,1,14.0,True,,114.927,False,False,22.2,35.7,39.0,971.2,1.6,False,2022,14,Belgian Grand Prix
+OCO,Alpine,15.0,2.0,HARD,3.0,True,1,11.0,True,,115.408,False,False,22.2,35.9,39.0,971.0,0.8,False,2022,14,Belgian Grand Prix
+OCO,Alpine,16.0,2.0,HARD,4.0,True,1,10.0,True,,113.488,False,False,22.1,36.0,39.0,971.0,0.8,False,2022,14,Belgian Grand Prix
+OCO,Alpine,17.0,2.0,HARD,5.0,True,1,10.0,True,,113.963,False,False,22.4,35.3,39.0,971.0,1.3,False,2022,14,Belgian Grand Prix
+OCO,Alpine,18.0,2.0,HARD,6.0,True,1,9.0,True,,114.841,False,False,22.2,35.6,39.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+OCO,Alpine,19.0,2.0,HARD,7.0,True,1,9.0,True,,115.468,False,False,22.2,36.6,39.0,970.9,1.0,False,2022,14,Belgian Grand Prix
+OCO,Alpine,20.0,2.0,HARD,8.0,True,1,8.0,True,,114.143,False,False,22.4,36.7,37.0,971.0,1.2,False,2022,14,Belgian Grand Prix
+OCO,Alpine,21.0,2.0,HARD,9.0,True,1,8.0,True,,114.598,False,False,22.4,36.8,36.0,970.9,0.8,False,2022,14,Belgian Grand Prix
+OCO,Alpine,22.0,2.0,HARD,10.0,True,1,8.0,True,,114.576,False,False,22.4,36.8,37.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+OCO,Alpine,23.0,2.0,HARD,11.0,True,1,8.0,True,,114.638,False,False,22.2,36.8,38.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+OCO,Alpine,24.0,2.0,HARD,12.0,True,1,8.0,True,,114.666,False,False,22.1,36.8,39.0,970.9,1.5,False,2022,14,Belgian Grand Prix
+OCO,Alpine,25.0,2.0,HARD,13.0,True,1,7.0,True,,114.651,False,False,22.2,36.9,38.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+OCO,Alpine,26.0,2.0,HARD,14.0,True,1,6.0,True,,114.76,False,False,22.1,36.6,39.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+OCO,Alpine,27.0,2.0,HARD,15.0,True,1,6.0,True,,114.593,False,False,22.2,36.5,40.0,970.9,0.6,False,2022,14,Belgian Grand Prix
+OCO,Alpine,28.0,2.0,HARD,16.0,True,1,6.0,True,,114.343,False,False,22.4,37.2,38.0,970.9,0.6,False,2022,14,Belgian Grand Prix
+OCO,Alpine,29.0,2.0,HARD,17.0,True,1,7.0,True,,115.208,False,False,22.4,37.2,38.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+OCO,Alpine,30.0,2.0,HARD,18.0,True,1,7.0,True,,114.449,False,False,22.1,36.4,40.0,970.7,1.7,False,2022,14,Belgian Grand Prix
+OCO,Alpine,31.0,2.0,HARD,19.0,True,1,7.0,True,,114.483,False,False,21.9,36.3,40.0,971.0,2.9,False,2022,14,Belgian Grand Prix
+OCO,Alpine,32.0,2.0,HARD,20.0,True,1,7.0,False,,118.692,True,False,21.9,36.4,40.0,970.9,2.5,False,2022,14,Belgian Grand Prix
+OCO,Alpine,33.0,3.0,MEDIUM,1.0,True,1,9.0,False,,126.455,False,True,22.0,36.5,40.0,970.9,1.8,False,2022,14,Belgian Grand Prix
+OCO,Alpine,34.0,3.0,MEDIUM,2.0,True,1,9.0,True,,112.375,False,False,22.2,36.5,41.0,970.9,1.1,False,2022,14,Belgian Grand Prix
+OCO,Alpine,35.0,3.0,MEDIUM,3.0,True,1,7.0,True,,111.91,False,False,22.4,36.4,40.0,970.7,0.8,False,2022,14,Belgian Grand Prix
+OCO,Alpine,36.0,3.0,MEDIUM,4.0,True,1,7.0,True,,111.717,False,False,22.4,36.5,41.0,970.7,2.5,False,2022,14,Belgian Grand Prix
+OCO,Alpine,37.0,3.0,MEDIUM,5.0,True,1,7.0,True,,112.149,False,False,22.5,36.6,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+OCO,Alpine,38.0,3.0,MEDIUM,6.0,True,1,7.0,True,,112.377,False,False,22.3,36.4,41.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+OCO,Alpine,39.0,3.0,MEDIUM,7.0,True,1,7.0,True,,112.608,False,False,22.5,36.3,40.0,970.9,1.6,False,2022,14,Belgian Grand Prix
+OCO,Alpine,40.0,3.0,MEDIUM,8.0,True,1,7.0,True,,112.766,False,False,22.3,36.6,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+OCO,Alpine,41.0,3.0,MEDIUM,9.0,True,1,7.0,True,,112.762,False,False,22.4,36.6,41.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+OCO,Alpine,42.0,3.0,MEDIUM,10.0,True,1,7.0,True,,113.258,False,False,22.1,35.5,41.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+OCO,Alpine,43.0,3.0,MEDIUM,11.0,True,1,7.0,True,,113.229,False,False,22.0,34.7,40.0,970.9,1.1,False,2022,14,Belgian Grand Prix
+OCO,Alpine,44.0,3.0,MEDIUM,12.0,True,12,7.0,True,,113.045,False,False,21.9,34.0,41.0,970.9,1.0,False,2022,14,Belgian Grand Prix
+NOR,McLaren,1.0,1.0,MEDIUM,1.0,True,12,15.0,False,,125.839,False,False,21.7,36.4,40.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+NOR,McLaren,2.0,1.0,MEDIUM,2.0,True,124,13.0,False,,144.247,False,False,21.9,37.0,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+NOR,McLaren,3.0,1.0,MEDIUM,3.0,True,4,13.0,False,,182.73,False,False,21.9,36.6,40.0,971.0,2.0,False,2022,14,Belgian Grand Prix
+NOR,McLaren,4.0,1.0,MEDIUM,4.0,True,41,12.0,False,,172.374,False,False,22.0,36.6,39.0,971.2,1.2,False,2022,14,Belgian Grand Prix
+NOR,McLaren,5.0,1.0,MEDIUM,5.0,True,1,12.0,True,,115.401,False,False,22.0,36.9,38.0,971.0,1.7,False,2022,14,Belgian Grand Prix
+NOR,McLaren,6.0,1.0,MEDIUM,6.0,True,1,12.0,True,,115.662,False,False,21.9,36.4,40.0,971.0,0.4,False,2022,14,Belgian Grand Prix
+NOR,McLaren,7.0,1.0,MEDIUM,7.0,True,1,12.0,True,,115.792,False,False,22.0,36.4,40.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+NOR,McLaren,8.0,1.0,MEDIUM,8.0,True,1,12.0,True,,116.433,False,False,22.0,36.3,41.0,971.0,1.3,False,2022,14,Belgian Grand Prix
+NOR,McLaren,9.0,1.0,MEDIUM,9.0,True,1,11.0,True,,115.516,False,False,22.2,36.9,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+NOR,McLaren,10.0,1.0,MEDIUM,10.0,True,1,10.0,True,,116.133,False,False,22.2,37.0,38.0,971.2,3.5,False,2022,14,Belgian Grand Prix
+NOR,McLaren,11.0,1.0,MEDIUM,11.0,True,1,10.0,True,,116.091,False,False,21.9,36.0,39.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+NOR,McLaren,12.0,1.0,MEDIUM,12.0,True,1,9.0,True,,116.673,False,False,21.9,34.9,40.0,971.2,1.8,False,2022,14,Belgian Grand Prix
+NOR,McLaren,13.0,1.0,MEDIUM,13.0,True,1,11.0,False,,120.657,True,False,22.0,35.3,39.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+NOR,McLaren,14.0,2.0,HARD,1.0,True,1,17.0,False,,129.629,False,True,22.2,35.7,39.0,971.2,1.6,False,2022,14,Belgian Grand Prix
+NOR,McLaren,15.0,2.0,HARD,2.0,True,1,15.0,True,,114.171,False,False,22.2,35.9,39.0,971.0,0.8,False,2022,14,Belgian Grand Prix
+NOR,McLaren,16.0,2.0,HARD,3.0,True,1,13.0,True,,113.387,False,False,22.1,36.0,39.0,971.0,0.8,False,2022,14,Belgian Grand Prix
+NOR,McLaren,17.0,2.0,HARD,4.0,True,1,13.0,True,,113.921,False,False,22.4,35.3,39.0,971.0,1.3,False,2022,14,Belgian Grand Prix
+NOR,McLaren,18.0,2.0,HARD,5.0,True,1,14.0,True,,115.419,False,False,22.1,36.2,40.0,970.9,1.6,False,2022,14,Belgian Grand Prix
+NOR,McLaren,19.0,2.0,HARD,6.0,True,1,13.0,True,,114.591,False,False,22.2,36.6,39.0,970.9,1.0,False,2022,14,Belgian Grand Prix
+NOR,McLaren,20.0,2.0,HARD,7.0,True,1,13.0,True,,115.725,False,False,22.4,36.7,37.0,971.0,1.2,False,2022,14,Belgian Grand Prix
+NOR,McLaren,21.0,2.0,HARD,8.0,True,1,13.0,True,,115.752,False,False,22.4,36.8,36.0,970.9,0.8,False,2022,14,Belgian Grand Prix
+NOR,McLaren,22.0,2.0,HARD,9.0,True,1,12.0,True,,115.251,False,False,22.4,36.8,37.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+NOR,McLaren,23.0,2.0,HARD,10.0,True,1,12.0,True,,114.742,False,False,22.2,36.8,38.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+NOR,McLaren,24.0,2.0,HARD,11.0,True,1,12.0,True,,115.43,False,False,22.1,36.8,39.0,970.9,1.5,False,2022,14,Belgian Grand Prix
+NOR,McLaren,25.0,2.0,HARD,12.0,True,1,12.0,True,,116.143,False,False,22.2,36.9,38.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+NOR,McLaren,26.0,2.0,HARD,13.0,True,1,9.0,True,,115.731,False,False,22.1,36.6,39.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+NOR,McLaren,27.0,2.0,HARD,14.0,True,1,9.0,True,,114.98,False,False,22.2,36.5,40.0,970.9,0.6,False,2022,14,Belgian Grand Prix
+NOR,McLaren,28.0,2.0,HARD,15.0,True,1,10.0,True,,115.916,False,False,22.4,37.2,38.0,970.9,0.6,False,2022,14,Belgian Grand Prix
+NOR,McLaren,29.0,2.0,HARD,16.0,True,1,12.0,False,,118.878,True,False,22.1,36.8,40.0,971.0,2.5,False,2022,14,Belgian Grand Prix
+NOR,McLaren,30.0,3.0,MEDIUM,1.0,True,1,15.0,False,,128.261,False,True,22.2,36.7,39.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+NOR,McLaren,31.0,3.0,MEDIUM,2.0,True,1,13.0,True,,111.678,False,False,21.9,36.3,40.0,970.7,2.2,False,2022,14,Belgian Grand Prix
+NOR,McLaren,32.0,3.0,MEDIUM,3.0,True,1,13.0,True,,112.418,False,False,22.0,36.4,40.0,971.0,1.8,False,2022,14,Belgian Grand Prix
+NOR,McLaren,33.0,3.0,MEDIUM,4.0,True,1,12.0,True,,113.432,False,False,22.0,36.5,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+NOR,McLaren,34.0,3.0,MEDIUM,5.0,True,1,12.0,True,,113.989,False,False,22.2,36.5,41.0,970.9,1.1,False,2022,14,Belgian Grand Prix
+NOR,McLaren,35.0,3.0,MEDIUM,6.0,True,1,12.0,True,,114.165,False,False,22.4,36.4,40.0,970.7,0.8,False,2022,14,Belgian Grand Prix
+NOR,McLaren,36.0,3.0,MEDIUM,7.0,True,1,12.0,True,,114.184,False,False,22.4,36.5,41.0,970.7,2.5,False,2022,14,Belgian Grand Prix
+NOR,McLaren,37.0,3.0,MEDIUM,8.0,True,1,12.0,True,,114.369,False,False,22.5,36.6,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+NOR,McLaren,38.0,3.0,MEDIUM,9.0,True,1,12.0,True,,114.327,False,False,22.3,36.4,41.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+NOR,McLaren,39.0,3.0,MEDIUM,10.0,True,1,12.0,True,,114.26,False,False,22.5,36.3,40.0,970.9,1.6,False,2022,14,Belgian Grand Prix
+NOR,McLaren,40.0,3.0,MEDIUM,11.0,True,1,12.0,True,,114.318,False,False,22.3,36.6,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+NOR,McLaren,41.0,3.0,MEDIUM,12.0,True,1,12.0,True,,114.497,False,False,22.3,36.3,40.0,970.9,2.5,False,2022,14,Belgian Grand Prix
+NOR,McLaren,42.0,3.0,MEDIUM,13.0,True,1,12.0,True,,114.749,False,False,22.1,34.7,41.0,970.9,1.5,False,2022,14,Belgian Grand Prix
+NOR,McLaren,43.0,3.0,MEDIUM,14.0,True,1,12.0,True,,115.015,False,False,22.0,34.7,41.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+NOR,McLaren,44.0,3.0,MEDIUM,15.0,True,12,12.0,True,,114.757,False,False,21.9,34.0,41.0,970.9,1.0,False,2022,14,Belgian Grand Prix
+HAM,Mercedes,1.0,1.0,MEDIUM,1.0,True,12,,False,,,False,False,21.7,36.4,40.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,1.0,1.0,MEDIUM,1.0,True,12,17.0,False,,126.331,False,False,21.7,36.4,40.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,2.0,1.0,MEDIUM,2.0,True,124,15.0,False,,147.169,False,False,21.9,37.0,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,3.0,1.0,MEDIUM,3.0,True,4,15.0,False,,182.569,False,False,21.9,36.6,40.0,971.0,2.0,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,4.0,1.0,MEDIUM,4.0,True,41,14.0,False,,170.13,False,False,22.0,36.6,39.0,971.2,1.2,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,5.0,1.0,MEDIUM,5.0,True,1,16.0,True,,116.895,False,False,22.0,36.9,38.0,971.0,1.7,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,6.0,1.0,MEDIUM,6.0,True,1,18.0,True,,117.07,False,False,21.9,36.4,40.0,971.0,0.4,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,7.0,1.0,MEDIUM,7.0,True,1,18.0,True,,115.507,False,False,22.0,36.4,40.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,8.0,1.0,MEDIUM,8.0,True,1,18.0,True,,116.686,False,False,22.0,36.3,41.0,971.0,1.3,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,9.0,1.0,MEDIUM,9.0,True,1,18.0,True,,117.022,False,False,22.2,36.9,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,10.0,1.0,MEDIUM,10.0,True,1,17.0,True,,117.466,False,False,22.2,37.0,38.0,971.2,3.5,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,11.0,1.0,MEDIUM,11.0,True,1,15.0,True,,116.932,False,False,21.9,36.0,39.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,12.0,1.0,MEDIUM,12.0,True,1,15.0,True,,117.216,False,False,21.9,34.9,40.0,971.2,1.8,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,13.0,1.0,MEDIUM,13.0,True,1,13.0,True,,117.907,False,False,22.0,35.3,39.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,14.0,1.0,MEDIUM,14.0,True,1,16.0,False,,123.227,True,False,22.2,35.7,39.0,971.2,1.6,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,15.0,2.0,HARD,1.0,True,1,18.0,False,,129.716,False,True,22.2,35.9,39.0,971.0,0.8,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,16.0,2.0,HARD,2.0,True,1,17.0,True,,114.167,False,False,22.1,36.0,39.0,971.0,0.8,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,17.0,2.0,HARD,3.0,True,1,17.0,True,,113.911,False,False,22.4,35.3,39.0,971.0,1.3,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,18.0,2.0,HARD,4.0,True,1,17.0,True,,115.217,False,False,22.1,36.2,40.0,970.9,1.6,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,19.0,2.0,HARD,5.0,True,1,16.0,True,,115.443,False,False,22.3,36.7,37.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,20.0,2.0,HARD,6.0,True,1,17.0,True,,116.057,False,False,22.4,36.7,38.0,970.9,0.6,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,21.0,2.0,HARD,7.0,True,1,17.0,True,,114.706,False,False,22.4,36.9,37.0,970.9,1.1,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,22.0,2.0,HARD,8.0,True,1,17.0,True,,114.809,False,False,22.4,36.8,37.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,23.0,2.0,HARD,9.0,True,1,16.0,True,,114.906,False,False,22.2,36.8,38.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,24.0,2.0,HARD,10.0,True,1,17.0,True,,115.862,False,False,22.1,36.8,39.0,970.9,1.5,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,25.0,2.0,HARD,11.0,True,1,17.0,True,,115.36,False,False,22.2,36.9,38.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,26.0,2.0,HARD,12.0,True,1,17.0,True,,115.521,False,False,22.1,36.6,39.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,27.0,2.0,HARD,13.0,True,1,15.0,True,,115.06,False,False,22.2,36.5,40.0,970.9,0.6,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,28.0,2.0,HARD,14.0,True,1,15.0,True,,116.598,False,False,22.4,37.2,38.0,970.9,0.6,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,29.0,2.0,HARD,15.0,True,1,15.0,True,,116.333,False,False,22.1,36.8,40.0,971.0,2.5,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,30.0,2.0,HARD,16.0,True,1,16.0,False,,119.187,True,False,22.2,36.7,39.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,31.0,3.0,MEDIUM,1.0,True,1,18.0,False,,129.597,False,True,21.9,36.3,40.0,970.7,2.2,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,32.0,3.0,MEDIUM,2.0,True,1,18.0,True,,112.212,False,False,22.0,36.4,40.0,971.0,1.8,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,33.0,3.0,MEDIUM,3.0,True,1,18.0,True,,112.922,False,False,22.0,36.5,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,34.0,3.0,MEDIUM,4.0,True,1,17.0,True,,113.468,False,False,22.4,36.4,41.0,970.9,0.5,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,35.0,3.0,MEDIUM,5.0,True,1,17.0,True,,112.646,False,False,22.4,36.8,41.0,970.7,3.2,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,36.0,3.0,MEDIUM,6.0,True,1,17.0,True,,113.28,False,False,22.4,36.6,40.0,970.9,2.0,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,37.0,3.0,MEDIUM,7.0,True,1,17.0,True,,112.913,False,False,22.5,36.6,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,38.0,3.0,MEDIUM,8.0,True,1,17.0,True,,113.302,False,False,22.3,36.4,41.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,39.0,3.0,MEDIUM,9.0,True,1,17.0,True,,112.851,False,False,22.5,36.3,40.0,970.9,1.6,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,40.0,3.0,MEDIUM,10.0,True,1,17.0,True,,113.291,False,False,22.3,36.6,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,41.0,3.0,MEDIUM,11.0,True,1,17.0,True,,113.37,False,False,22.3,36.3,40.0,970.9,2.5,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,42.0,3.0,MEDIUM,12.0,True,1,17.0,True,,115.762,False,False,22.1,34.7,41.0,970.9,1.5,False,2022,14,Belgian Grand Prix
+MSC,Haas F1 Team,43.0,3.0,MEDIUM,13.0,True,12,17.0,True,,115.558,False,False,22.0,34.7,41.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,1.0,1.0,MEDIUM,2.0,False,12,5.0,False,,121.131,False,False,21.7,36.4,40.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,2.0,1.0,MEDIUM,3.0,False,124,5.0,False,,137.537,False,False,21.9,37.0,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,3.0,1.0,MEDIUM,4.0,False,4,5.0,False,,183.282,False,False,21.9,36.6,40.0,971.0,2.0,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,4.0,1.0,MEDIUM,5.0,False,41,5.0,False,,180.051,False,False,22.0,36.6,39.0,971.2,1.2,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,5.0,1.0,MEDIUM,6.0,False,1,5.0,True,,114.49,False,False,22.0,36.9,38.0,971.0,1.7,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,6.0,1.0,MEDIUM,7.0,False,1,6.0,True,,114.854,False,False,21.9,36.4,40.0,971.0,0.4,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,7.0,1.0,MEDIUM,8.0,False,1,6.0,True,,114.47,False,False,22.0,36.4,40.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,8.0,1.0,MEDIUM,9.0,False,1,6.0,True,,114.967,False,False,22.0,36.3,41.0,971.0,1.3,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,9.0,1.0,MEDIUM,10.0,False,1,6.0,True,,115.57,False,False,22.2,36.9,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,10.0,1.0,MEDIUM,11.0,False,1,6.0,True,,115.521,False,False,22.2,37.0,38.0,971.2,3.5,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,11.0,1.0,MEDIUM,12.0,False,1,5.0,True,,115.82,False,False,21.9,36.0,39.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,12.0,1.0,MEDIUM,13.0,False,1,4.0,True,,115.533,False,False,21.9,34.9,40.0,971.2,1.8,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,13.0,1.0,MEDIUM,14.0,False,1,5.0,True,,116.516,False,False,22.0,35.3,39.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,14.0,1.0,MEDIUM,15.0,False,1,4.0,False,,119.972,True,False,22.0,35.7,39.0,971.0,1.3,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,15.0,2.0,HARD,1.0,False,1,10.0,False,,129.646,False,True,22.2,36.2,38.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,16.0,2.0,HARD,2.0,False,1,9.0,True,,114.685,False,False,22.1,36.0,39.0,971.0,0.8,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,17.0,2.0,HARD,3.0,False,1,8.0,True,,113.525,False,False,22.4,35.3,39.0,971.0,1.3,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,18.0,2.0,HARD,4.0,False,1,7.0,True,,114.183,False,False,22.2,35.6,39.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,19.0,2.0,HARD,5.0,False,1,7.0,True,,114.498,False,False,22.2,36.6,39.0,970.9,1.0,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,20.0,2.0,HARD,6.0,False,1,7.0,True,,114.522,False,False,22.4,36.7,37.0,971.0,1.2,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,21.0,2.0,HARD,7.0,False,1,7.0,True,,114.454,False,False,22.4,36.8,36.0,970.9,0.8,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,22.0,2.0,HARD,8.0,False,1,7.0,True,,114.604,False,False,22.4,36.8,37.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,23.0,2.0,HARD,9.0,False,1,7.0,True,,114.697,False,False,22.2,36.8,38.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,24.0,2.0,HARD,10.0,False,1,7.0,True,,114.657,False,False,22.1,36.8,39.0,970.9,1.5,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,25.0,2.0,HARD,11.0,False,1,6.0,True,,114.689,False,False,22.2,36.9,38.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,26.0,2.0,HARD,12.0,False,1,5.0,True,,114.461,False,False,22.1,36.6,39.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,27.0,2.0,HARD,13.0,False,1,5.0,True,,113.997,False,False,22.2,36.5,40.0,970.9,0.6,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,28.0,2.0,HARD,14.0,False,1,5.0,True,,114.298,False,False,22.3,37.2,38.0,970.9,0.6,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,29.0,2.0,HARD,15.0,False,1,5.0,True,,114.867,False,False,22.4,37.2,38.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,30.0,2.0,HARD,16.0,False,1,5.0,True,,114.658,False,False,22.1,36.4,40.0,970.7,1.7,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,31.0,2.0,HARD,17.0,False,1,6.0,True,,114.856,False,False,21.9,36.3,40.0,971.0,2.9,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,32.0,2.0,HARD,18.0,False,1,6.0,True,,114.518,False,False,21.9,36.4,40.0,970.9,2.5,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,33.0,2.0,HARD,19.0,False,1,6.0,False,,119.088,True,False,22.0,36.5,40.0,970.9,1.8,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,34.0,3.0,MEDIUM,2.0,False,1,8.0,False,,127.378,False,True,22.2,36.5,41.0,970.9,1.1,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,35.0,3.0,MEDIUM,3.0,False,1,8.0,True,,113.675,False,False,22.4,36.4,40.0,970.7,0.8,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,36.0,3.0,MEDIUM,4.0,False,1,8.0,True,,112.643,False,False,22.4,36.5,41.0,970.7,2.5,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,37.0,3.0,MEDIUM,5.0,False,1,8.0,True,,112.825,False,False,22.5,36.6,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,38.0,3.0,MEDIUM,6.0,False,1,8.0,True,,112.739,False,False,22.3,36.4,41.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,39.0,3.0,MEDIUM,7.0,False,1,8.0,True,,112.773,False,False,22.5,36.3,40.0,970.9,1.6,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,40.0,3.0,MEDIUM,8.0,False,1,8.0,True,,112.515,False,False,22.3,36.6,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,41.0,3.0,MEDIUM,9.0,False,1,8.0,True,,112.765,False,False,22.4,36.6,41.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,42.0,3.0,MEDIUM,10.0,False,1,8.0,True,,113.084,False,False,22.1,35.5,41.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,43.0,3.0,MEDIUM,11.0,False,1,8.0,True,,112.988,False,False,22.0,34.7,40.0,970.9,1.1,False,2022,14,Belgian Grand Prix
+VET,Aston Martin,44.0,3.0,MEDIUM,12.0,False,12,8.0,True,,112.999,False,False,21.9,34.0,41.0,970.9,1.0,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,1.0,1.0,SOFT,3.0,False,12,1.0,False,,113.943,False,False,21.7,36.4,40.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,2.0,1.0,SOFT,4.0,False,124,1.0,False,,131.068,False,False,21.9,37.0,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,3.0,1.0,SOFT,5.0,False,4,1.0,False,,187.807,False,False,21.9,36.6,40.0,971.0,2.0,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,4.0,1.0,SOFT,6.0,False,41,1.0,False,,187.552,False,False,22.0,36.6,39.0,971.2,1.2,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,5.0,1.0,SOFT,7.0,False,1,1.0,True,,112.198,False,False,22.0,36.9,38.0,971.0,1.7,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,6.0,1.0,SOFT,8.0,False,1,1.0,True,,112.322,False,False,21.9,36.4,40.0,971.0,0.4,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,7.0,1.0,SOFT,9.0,False,1,1.0,True,,112.759,False,False,22.0,36.4,40.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,8.0,1.0,SOFT,10.0,False,1,1.0,True,,114.08,False,False,22.0,36.3,41.0,971.0,1.3,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,9.0,1.0,SOFT,11.0,False,1,1.0,True,,114.625,False,False,22.2,36.9,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,10.0,1.0,SOFT,12.0,False,1,1.0,True,,114.625,False,False,22.2,37.0,38.0,971.2,3.5,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,11.0,1.0,SOFT,13.0,False,1,3.0,False,,119.054,True,False,22.1,36.6,39.0,971.0,2.2,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,12.0,2.0,MEDIUM,1.0,True,1,5.0,False,,126.005,False,True,21.8,35.7,39.0,971.2,3.2,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,13.0,2.0,MEDIUM,2.0,True,1,4.0,True,,113.107,False,False,22.0,35.3,39.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,14.0,2.0,MEDIUM,3.0,True,1,3.0,True,,113.271,False,False,22.0,35.7,39.0,971.0,1.3,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,15.0,2.0,MEDIUM,4.0,True,1,2.0,True,,112.725,False,False,22.2,36.2,38.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,16.0,2.0,MEDIUM,5.0,True,1,1.0,True,,113.242,False,False,22.1,36.0,39.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,17.0,2.0,MEDIUM,6.0,True,1,1.0,True,,113.123,False,False,22.3,35.3,39.0,971.0,0.6,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,18.0,2.0,MEDIUM,7.0,True,1,2.0,True,,113.802,False,False,22.2,35.6,39.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,19.0,2.0,MEDIUM,8.0,True,1,2.0,True,,113.594,False,False,22.2,36.6,39.0,970.9,1.0,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,20.0,2.0,MEDIUM,9.0,True,1,2.0,True,,114.015,False,False,22.4,36.7,37.0,971.0,1.2,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,21.0,2.0,MEDIUM,10.0,True,1,3.0,True,,114.941,False,False,22.4,36.8,36.0,970.9,0.8,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,22.0,2.0,MEDIUM,11.0,True,1,3.0,True,,114.547,False,False,22.4,36.8,37.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,23.0,2.0,MEDIUM,12.0,True,1,3.0,True,,114.168,False,False,22.3,36.8,38.0,971.0,1.2,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,24.0,2.0,MEDIUM,13.0,True,1,3.0,True,,114.259,False,False,22.2,36.8,39.0,970.9,1.5,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,25.0,2.0,MEDIUM,14.0,True,1,4.0,False,,118.369,True,False,22.1,36.7,39.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,26.0,3.0,HARD,1.0,True,1,4.0,False,,126.889,False,True,22.1,36.9,39.0,971.0,2.5,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,27.0,3.0,HARD,2.0,True,1,4.0,True,,112.398,False,False,22.2,36.6,40.0,970.9,1.1,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,28.0,3.0,HARD,3.0,True,1,4.0,True,,112.235,False,False,22.3,37.2,38.0,970.9,0.6,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,29.0,3.0,HARD,4.0,True,1,4.0,True,,112.878,False,False,22.4,37.2,38.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,30.0,3.0,HARD,5.0,True,1,3.0,True,,112.423,False,False,22.1,36.4,40.0,970.7,1.7,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,31.0,3.0,HARD,6.0,True,1,3.0,True,,112.158,False,False,21.9,36.3,40.0,971.0,2.9,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,32.0,3.0,HARD,7.0,True,1,3.0,True,,111.977,False,False,21.9,36.4,40.0,970.9,2.5,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,33.0,3.0,HARD,8.0,True,1,3.0,True,,112.257,False,False,22.0,36.5,40.0,970.9,1.8,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,34.0,3.0,HARD,9.0,True,1,3.0,True,,112.213,False,False,22.0,36.5,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,35.0,3.0,HARD,10.0,True,1,3.0,True,,112.468,False,False,22.4,36.4,41.0,970.9,0.5,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,36.0,3.0,HARD,11.0,True,1,3.0,True,,112.645,False,False,22.4,36.8,41.0,970.7,3.2,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,37.0,3.0,HARD,12.0,True,1,3.0,True,,112.338,False,False,22.4,36.6,40.0,970.9,2.0,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,38.0,3.0,HARD,13.0,True,1,3.0,True,,112.378,False,False,22.3,36.6,40.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,39.0,3.0,HARD,14.0,True,1,3.0,True,,112.454,False,False,22.4,36.4,40.0,970.9,1.0,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,40.0,3.0,HARD,15.0,True,1,3.0,True,,112.447,False,False,22.3,36.5,42.0,970.7,1.7,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,41.0,3.0,HARD,16.0,True,1,3.0,True,,112.605,False,False,22.4,36.6,41.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,42.0,3.0,HARD,17.0,True,1,3.0,True,,112.71,False,False,22.3,36.3,40.0,970.9,2.5,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,43.0,3.0,HARD,18.0,True,1,3.0,True,,112.501,False,False,22.1,34.7,41.0,970.9,1.5,False,2022,14,Belgian Grand Prix
+SAI,Ferrari,44.0,3.0,HARD,19.0,True,12,3.0,True,,112.605,False,False,22.0,34.7,41.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+LAT,Williams,1.0,1.0,MEDIUM,1.0,True,12,12.0,False,,124.932,False,False,21.7,36.4,40.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+LAT,Williams,2.0,1.0,MEDIUM,2.0,True,124,18.0,False,,156.537,False,False,21.9,37.0,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+LAT,Williams,3.0,1.0,MEDIUM,3.0,True,4,18.0,False,,182.851,True,False,21.9,36.6,40.0,971.0,2.0,False,2022,14,Belgian Grand Prix
+LAT,Williams,4.0,2.0,MEDIUM,2.0,False,41,18.0,False,,164.257,False,True,22.0,36.5,39.0,971.2,1.1,False,2022,14,Belgian Grand Prix
+LAT,Williams,5.0,2.0,MEDIUM,3.0,False,1,18.0,True,,115.344,False,False,22.0,36.9,38.0,971.0,1.7,False,2022,14,Belgian Grand Prix
+LAT,Williams,6.0,2.0,MEDIUM,4.0,False,1,17.0,True,,115.363,False,False,21.9,36.4,40.0,971.0,0.4,False,2022,14,Belgian Grand Prix
+LAT,Williams,7.0,2.0,MEDIUM,5.0,False,1,17.0,True,,115.404,False,False,22.0,36.4,40.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+LAT,Williams,8.0,2.0,MEDIUM,6.0,False,1,17.0,True,,116.572,False,False,22.0,36.3,41.0,971.0,1.3,False,2022,14,Belgian Grand Prix
+LAT,Williams,9.0,2.0,MEDIUM,7.0,False,1,17.0,True,,117.065,False,False,22.2,36.9,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+LAT,Williams,10.0,2.0,MEDIUM,8.0,False,1,16.0,True,,117.249,False,False,22.2,37.0,38.0,971.2,3.5,False,2022,14,Belgian Grand Prix
+LAT,Williams,11.0,2.0,MEDIUM,9.0,False,1,14.0,True,,116.703,False,False,21.9,36.0,39.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+LAT,Williams,12.0,2.0,MEDIUM,10.0,False,1,14.0,True,,116.711,False,False,21.9,34.9,40.0,971.2,1.8,False,2022,14,Belgian Grand Prix
+LAT,Williams,13.0,2.0,MEDIUM,11.0,False,1,12.0,True,,117.784,False,False,22.0,35.3,39.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+LAT,Williams,14.0,2.0,MEDIUM,12.0,False,1,11.0,True,,117.194,False,False,22.2,35.7,39.0,971.2,1.6,False,2022,14,Belgian Grand Prix
+LAT,Williams,15.0,2.0,MEDIUM,13.0,False,1,14.0,False,,122.821,True,False,22.2,35.9,39.0,971.0,0.8,False,2022,14,Belgian Grand Prix
+LAT,Williams,16.0,3.0,HARD,1.0,True,1,18.0,False,,130.889,False,True,22.1,36.0,39.0,971.0,0.8,False,2022,14,Belgian Grand Prix
+LAT,Williams,17.0,3.0,HARD,2.0,True,1,18.0,True,,114.924,False,False,22.4,35.3,39.0,971.0,1.3,False,2022,14,Belgian Grand Prix
+LAT,Williams,18.0,3.0,HARD,3.0,True,1,18.0,True,,114.803,False,False,22.1,36.2,40.0,970.9,1.6,False,2022,14,Belgian Grand Prix
+LAT,Williams,19.0,3.0,HARD,4.0,True,1,18.0,True,,115.567,False,False,22.3,36.7,37.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+LAT,Williams,20.0,3.0,HARD,5.0,True,1,18.0,True,,115.143,False,False,22.4,36.7,38.0,970.9,0.6,False,2022,14,Belgian Grand Prix
+LAT,Williams,21.0,3.0,HARD,6.0,True,1,18.0,True,,114.884,False,False,22.4,36.9,37.0,970.9,1.1,False,2022,14,Belgian Grand Prix
+LAT,Williams,22.0,3.0,HARD,7.0,True,1,18.0,True,,115.256,False,False,22.4,36.8,37.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+LAT,Williams,23.0,3.0,HARD,8.0,True,1,18.0,True,,115.868,False,False,22.2,36.8,38.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+LAT,Williams,24.0,3.0,HARD,9.0,True,1,18.0,True,,115.18,False,False,22.1,36.8,39.0,970.9,1.5,False,2022,14,Belgian Grand Prix
+LAT,Williams,25.0,3.0,HARD,10.0,True,1,18.0,True,,115.717,False,False,22.2,36.9,38.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+LAT,Williams,26.0,3.0,HARD,11.0,True,1,18.0,True,,116.515,False,False,22.1,36.6,39.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+LAT,Williams,27.0,3.0,HARD,12.0,True,1,18.0,True,,116.356,False,False,22.2,36.5,40.0,970.9,0.6,False,2022,14,Belgian Grand Prix
+LAT,Williams,28.0,3.0,HARD,13.0,True,1,17.0,True,,115.469,False,False,22.4,37.2,38.0,970.9,0.6,False,2022,14,Belgian Grand Prix
+LAT,Williams,29.0,3.0,HARD,14.0,True,1,17.0,True,,117.078,False,False,22.1,36.8,40.0,971.0,2.5,False,2022,14,Belgian Grand Prix
+LAT,Williams,30.0,3.0,HARD,15.0,True,1,17.0,True,,116.051,False,False,22.2,36.7,39.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+LAT,Williams,31.0,3.0,HARD,16.0,True,1,17.0,True,,116.951,False,False,21.9,36.3,40.0,970.7,2.2,False,2022,14,Belgian Grand Prix
+LAT,Williams,32.0,3.0,HARD,17.0,True,1,17.0,True,,116.002,False,False,22.0,36.4,40.0,971.0,1.8,False,2022,14,Belgian Grand Prix
+LAT,Williams,33.0,3.0,HARD,18.0,True,1,17.0,True,,115.914,False,False,22.0,36.5,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+LAT,Williams,34.0,3.0,HARD,19.0,True,1,18.0,False,,119.932,True,False,22.4,36.4,41.0,970.9,0.5,False,2022,14,Belgian Grand Prix
+LAT,Williams,35.0,4.0,SOFT,1.0,True,1,18.0,False,,127.351,False,True,22.4,36.8,41.0,970.7,3.2,False,2022,14,Belgian Grand Prix
+LAT,Williams,36.0,4.0,SOFT,2.0,True,1,18.0,True,,112.375,False,False,22.4,36.6,40.0,970.9,2.0,False,2022,14,Belgian Grand Prix
+LAT,Williams,37.0,4.0,SOFT,3.0,True,1,18.0,True,,112.358,False,False,22.3,36.6,40.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+LAT,Williams,38.0,4.0,SOFT,4.0,True,1,18.0,True,,112.256,False,False,22.4,36.4,40.0,970.9,1.0,False,2022,14,Belgian Grand Prix
+LAT,Williams,39.0,4.0,SOFT,5.0,True,1,18.0,True,,112.334,False,False,22.5,36.3,40.0,970.9,1.6,False,2022,14,Belgian Grand Prix
+LAT,Williams,40.0,4.0,SOFT,6.0,True,1,18.0,True,,112.772,False,False,22.3,36.6,40.0,970.7,1.2,False,2022,14,Belgian Grand Prix
+LAT,Williams,41.0,4.0,SOFT,7.0,True,1,18.0,True,,113.083,False,False,22.3,36.3,40.0,970.9,2.5,False,2022,14,Belgian Grand Prix
+LAT,Williams,42.0,4.0,SOFT,8.0,True,1,18.0,True,,113.023,False,False,22.1,34.7,41.0,970.9,1.5,False,2022,14,Belgian Grand Prix
+LAT,Williams,43.0,4.0,SOFT,9.0,True,12,18.0,True,,112.954,False,False,22.0,34.7,41.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,1.0,1.0,MEDIUM,1.0,True,12,3.0,False,,117.286,False,False,21.7,36.4,40.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,2.0,1.0,MEDIUM,2.0,True,124,3.0,False,,134.791,False,False,21.9,37.0,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,3.0,1.0,MEDIUM,3.0,True,4,3.0,False,,184.806,False,False,21.9,36.6,40.0,971.0,2.0,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,4.0,1.0,MEDIUM,4.0,True,41,3.0,False,,184.245,False,False,22.0,36.6,39.0,971.2,1.2,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,5.0,1.0,MEDIUM,5.0,True,1,3.0,True,,113.854,False,False,22.0,36.9,38.0,971.0,1.7,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,6.0,1.0,MEDIUM,6.0,True,1,3.0,True,,113.586,False,False,21.9,36.4,40.0,971.0,0.4,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,7.0,1.0,MEDIUM,7.0,True,1,3.0,True,,113.447,False,False,22.0,36.4,40.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,8.0,1.0,MEDIUM,8.0,True,1,4.0,True,,114.854,False,False,22.0,36.3,41.0,971.0,1.3,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,9.0,1.0,MEDIUM,9.0,True,1,4.0,True,,114.706,False,False,22.2,36.9,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,10.0,1.0,MEDIUM,10.0,True,1,4.0,True,,114.975,False,False,22.2,37.0,38.0,971.2,3.5,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,11.0,1.0,MEDIUM,11.0,True,1,4.0,True,,114.677,False,False,21.9,36.0,39.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,12.0,1.0,MEDIUM,12.0,True,1,3.0,True,,114.835,False,False,21.8,35.7,39.0,971.2,3.2,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,13.0,1.0,MEDIUM,13.0,True,1,3.0,False,,119.064,True,False,22.0,34.9,40.0,971.0,2.0,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,14.0,2.0,MEDIUM,1.0,True,1,6.0,False,,127.143,False,True,22.0,35.7,39.0,971.0,1.3,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,15.0,2.0,MEDIUM,2.0,True,1,5.0,True,,113.204,False,False,22.2,36.2,38.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,16.0,2.0,MEDIUM,3.0,True,1,4.0,True,,112.979,False,False,22.1,36.0,39.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,17.0,2.0,MEDIUM,4.0,True,1,4.0,True,,113.07,False,False,22.3,35.3,39.0,971.0,0.6,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,18.0,2.0,MEDIUM,5.0,True,1,4.0,True,,113.171,False,False,22.2,35.6,39.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,19.0,2.0,MEDIUM,6.0,True,1,4.0,True,,113.53,False,False,22.2,36.6,39.0,970.9,1.0,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,20.0,2.0,MEDIUM,7.0,True,1,4.0,True,,113.587,False,False,22.4,36.7,37.0,971.0,1.2,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,21.0,2.0,MEDIUM,8.0,True,1,4.0,True,,113.302,False,False,22.4,36.8,36.0,970.9,0.8,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,22.0,2.0,MEDIUM,9.0,True,1,4.0,True,,113.372,False,False,22.4,36.8,37.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,23.0,2.0,MEDIUM,10.0,True,1,4.0,True,,113.572,False,False,22.2,36.8,38.0,970.9,1.2,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,24.0,2.0,MEDIUM,11.0,True,1,4.0,True,,113.375,False,False,22.2,36.8,39.0,970.9,1.5,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,25.0,2.0,MEDIUM,12.0,True,1,3.0,True,,113.552,False,False,22.1,36.7,39.0,971.0,1.1,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,26.0,2.0,MEDIUM,13.0,True,1,3.0,True,,113.887,False,False,22.1,36.9,39.0,971.0,2.5,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,27.0,2.0,MEDIUM,14.0,True,1,3.0,True,,113.864,False,False,22.2,36.6,40.0,970.9,1.1,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,28.0,2.0,MEDIUM,15.0,True,1,2.0,True,,113.459,False,False,22.3,37.2,38.0,970.9,0.6,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,29.0,2.0,MEDIUM,16.0,True,1,3.0,False,,117.799,True,False,22.4,37.2,38.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,30.0,3.0,HARD,1.0,True,1,4.0,False,,125.447,False,True,22.1,36.4,40.0,970.7,1.7,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,31.0,3.0,HARD,2.0,True,1,4.0,True,,110.793,False,False,21.9,36.3,40.0,971.0,2.9,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,32.0,3.0,HARD,3.0,True,1,4.0,True,,111.098,False,False,21.9,36.4,40.0,970.9,2.5,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,33.0,3.0,HARD,4.0,True,1,4.0,True,,111.119,False,False,22.0,36.5,40.0,970.9,1.8,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,34.0,3.0,HARD,5.0,True,1,4.0,True,,112.067,False,False,22.2,36.5,41.0,970.9,1.1,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,35.0,3.0,HARD,6.0,True,1,4.0,True,,111.744,False,False,22.4,36.4,41.0,970.9,0.5,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,36.0,3.0,HARD,7.0,True,1,4.0,True,,111.627,False,False,22.4,36.8,41.0,970.7,3.2,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,37.0,3.0,HARD,8.0,True,1,4.0,True,,112.205,False,False,22.4,36.6,40.0,970.9,2.0,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,38.0,3.0,HARD,9.0,True,1,4.0,True,,112.175,False,False,22.3,36.6,40.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,39.0,3.0,HARD,10.0,True,1,4.0,True,,113.197,False,False,22.4,36.4,40.0,970.9,1.0,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,40.0,3.0,HARD,11.0,True,1,4.0,True,,112.159,False,False,22.3,36.5,42.0,970.7,1.7,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,41.0,3.0,HARD,12.0,True,1,4.0,True,,112.391,False,False,22.4,36.6,41.0,970.9,1.3,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,42.0,3.0,HARD,13.0,True,1,4.0,True,,112.79,False,False,22.1,35.5,41.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,43.0,3.0,HARD,14.0,True,1,4.0,True,,112.593,False,False,22.1,34.7,41.0,970.9,1.5,False,2022,14,Belgian Grand Prix
+RUS,Mercedes,44.0,3.0,HARD,15.0,True,12,4.0,True,,112.637,False,False,22.0,34.7,41.0,970.9,1.7,False,2022,14,Belgian Grand Prix
+BOT,Alfa Romeo,1.0,1.0,SOFT,1.0,True,12,14.0,False,,125.651,False,False,21.7,36.4,40.0,971.0,1.6,False,2022,14,Belgian Grand Prix
+BOT,Alfa Romeo,2.0,1.0,SOFT,2.0,True,124,,False,,,False,False,21.9,37.0,39.0,971.2,1.3,False,2022,14,Belgian Grand Prix

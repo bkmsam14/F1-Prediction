@@ -1,0 +1,1252 @@
+Driver,Team,LapNumber,Stint,Compound,TyreLife,FreshTyre,TrackStatus,Position,IsAccurate,Deleted,LapTimeSec,PitInLap,PitOutLap,AirTemp,TrackTemp,Humidity,Pressure,WindSpeed,Rainfall,Year,Round,EventName
+VER,Red Bull Racing,1.0,1.0,HARD,1.0,True,12,18.0,False,,87.191,False,True,17.5,30.8,69.0,929.8,0.4,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,2.0,1.0,HARD,2.0,True,24,17.0,False,,120.413,False,False,17.5,30.7,70.0,929.8,1.9,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,3.0,1.0,HARD,3.0,True,4,16.0,False,,109.007,False,False,17.5,30.5,70.0,929.8,1.4,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,4.0,1.0,HARD,4.0,True,4,16.0,False,,106.62,False,False,17.4,30.5,70.0,929.9,1.3,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,5.0,1.0,HARD,5.0,True,41,16.0,False,,107.889,False,False,17.4,30.5,71.0,929.9,1.3,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,6.0,1.0,HARD,6.0,True,12,13.0,True,,78.495,False,False,17.3,30.5,71.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,7.0,1.0,HARD,7.0,True,26,17.0,False,,107.461,True,False,17.3,30.3,71.0,929.9,1.7,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,8.0,2.0,MEDIUM,1.0,True,671,18.0,False,,104.348,False,True,17.2,30.5,71.0,929.9,1.0,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,9.0,2.0,MEDIUM,2.0,True,1,16.0,True,,73.141,False,False,17.3,30.2,70.0,929.9,1.5,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,10.0,2.0,MEDIUM,3.0,True,1,16.0,True,,73.049,False,False,17.3,30.1,70.0,929.8,0.9,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,11.0,2.0,MEDIUM,4.0,True,1,16.0,True,,73.735,False,False,17.3,30.1,69.0,929.9,2.1,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,12.0,2.0,MEDIUM,5.0,True,1,16.0,True,,74.816,False,False,17.3,30.2,69.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,13.0,2.0,MEDIUM,6.0,True,1,14.0,True,,75.065,False,False,17.4,30.3,69.0,929.8,1.2,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,14.0,2.0,MEDIUM,7.0,True,1,14.0,True,,75.081,False,False,17.5,30.4,69.0,929.8,1.3,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,15.0,2.0,MEDIUM,8.0,True,1,13.0,True,,75.354,False,False,17.5,30.4,69.0,929.8,0.9,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,16.0,2.0,MEDIUM,9.0,True,1,13.0,True,,75.725,False,False,17.5,30.7,68.0,929.8,1.5,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,17.0,2.0,MEDIUM,10.0,True,1,10.0,True,,75.809,False,False,17.6,30.8,68.0,929.7,0.4,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,18.0,2.0,MEDIUM,11.0,True,1,8.0,True,,75.048,False,False,17.6,31.0,67.0,929.8,2.0,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,19.0,2.0,MEDIUM,12.0,True,1,6.0,True,,75.17,False,False,17.6,31.3,68.0,929.7,1.5,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,20.0,2.0,MEDIUM,13.0,True,1,6.0,True,,75.162,False,False,17.6,31.3,68.0,929.7,2.2,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,21.0,2.0,MEDIUM,14.0,True,1,5.0,True,,74.829,False,False,17.6,31.4,69.0,929.7,1.3,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,22.0,2.0,MEDIUM,15.0,True,1,4.0,True,,74.948,False,False,17.7,31.4,68.0,929.7,1.1,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,23.0,2.0,MEDIUM,16.0,True,1,4.0,True,,74.727,False,False,17.7,31.7,67.0,929.6,1.9,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,24.0,2.0,MEDIUM,17.0,True,1,4.0,True,,74.769,False,False,17.7,31.5,68.0,929.6,1.3,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,25.0,2.0,MEDIUM,18.0,True,1,4.0,True,,74.828,False,False,17.7,31.1,67.0,929.7,1.6,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,26.0,2.0,MEDIUM,19.0,True,1,4.0,True,,75.193,False,False,17.7,31.1,67.0,929.6,1.6,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,27.0,2.0,MEDIUM,20.0,True,1,4.0,True,,74.912,False,False,17.6,31.0,68.0,929.7,1.5,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,28.0,2.0,MEDIUM,21.0,True,1,4.0,True,,75.306,False,False,17.5,31.1,68.0,929.7,1.7,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,29.0,2.0,MEDIUM,22.0,True,1,4.0,True,,75.165,False,False,17.5,31.2,68.0,929.6,1.4,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,30.0,2.0,MEDIUM,23.0,True,1,4.0,True,,74.965,False,False,17.5,31.1,68.0,929.6,0.7,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,31.0,2.0,MEDIUM,24.0,True,1,3.0,True,,75.164,False,False,17.5,30.8,68.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,32.0,2.0,MEDIUM,25.0,True,1,4.0,True,,75.33,False,False,17.4,30.9,68.0,929.7,1.1,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,33.0,2.0,MEDIUM,26.0,True,1,4.0,True,,76.145,False,False,17.5,30.9,68.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,34.0,2.0,MEDIUM,27.0,True,1,5.0,False,,79.344,True,False,17.5,30.8,68.0,929.6,0.6,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,35.0,3.0,MEDIUM,1.0,True,1,11.0,False,,91.337,False,True,17.4,30.3,69.0,929.6,2.4,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,36.0,3.0,MEDIUM,2.0,True,1,9.0,True,,73.307,False,False,17.4,30.3,69.0,929.6,1.3,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,37.0,3.0,MEDIUM,3.0,True,1,6.0,True,,74.006,False,False,17.3,30.3,70.0,929.6,1.7,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,38.0,3.0,MEDIUM,4.0,True,1,6.0,True,,73.528,False,False,17.3,30.2,71.0,929.5,1.0,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,39.0,3.0,MEDIUM,5.0,True,1,5.0,True,,73.586,False,False,17.2,30.2,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,40.0,3.0,MEDIUM,6.0,True,1,5.0,True,,73.678,False,False,17.2,30.1,71.0,929.6,1.4,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,41.0,3.0,MEDIUM,7.0,True,1,5.0,True,,73.659,False,False,17.2,30.3,70.0,929.4,1.0,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,42.0,3.0,MEDIUM,8.0,True,1,4.0,True,,73.689,False,False,17.2,30.2,71.0,929.4,1.7,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,43.0,3.0,MEDIUM,9.0,True,1,4.0,True,,73.415,False,False,17.2,30.2,71.0,929.4,1.3,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,44.0,3.0,MEDIUM,10.0,True,1,4.0,True,,73.552,False,False,17.2,30.2,71.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,45.0,3.0,MEDIUM,11.0,True,1,4.0,True,,73.844,False,False,17.2,30.2,71.0,929.5,1.8,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,46.0,3.0,MEDIUM,12.0,True,1,4.0,True,,73.843,False,False,17.1,30.0,71.0,929.5,2.0,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,47.0,3.0,MEDIUM,13.0,True,1,4.0,True,,74.022,False,False,17.1,30.3,71.0,929.3,1.1,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,48.0,3.0,MEDIUM,14.0,True,1,2.0,True,,73.81,False,False,17.1,30.6,70.0,929.4,0.9,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,49.0,3.0,MEDIUM,15.0,True,1,2.0,True,,73.717,False,False,17.2,30.6,69.0,929.4,1.0,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,50.0,3.0,MEDIUM,16.0,True,1,2.0,True,,73.848,False,False,17.2,30.5,69.0,929.4,2.2,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,51.0,3.0,MEDIUM,17.0,True,1,1.0,True,,73.658,False,False,17.3,30.6,70.0,929.4,1.3,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,52.0,3.0,MEDIUM,18.0,True,1,1.0,True,,73.992,False,False,17.4,30.8,71.0,929.4,2.7,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,53.0,3.0,MEDIUM,19.0,True,1,1.0,True,,74.128,False,False,17.5,31.2,71.0,929.4,1.2,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,54.0,3.0,MEDIUM,20.0,True,1,1.0,False,,77.514,True,False,17.5,31.4,70.0,929.5,1.9,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,55.0,4.0,SOFT,1.0,True,1,4.0,False,,90.317,False,True,17.5,31.4,70.0,929.4,0.9,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,56.0,4.0,SOFT,2.0,True,1,4.0,True,,72.447,False,False,17.4,31.5,70.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,57.0,4.0,SOFT,3.0,True,1,4.0,True,,72.582,False,False,17.4,31.4,70.0,929.4,2.0,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,58.0,4.0,SOFT,4.0,True,1,4.0,True,,72.966,False,False,17.5,31.1,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,59.0,4.0,SOFT,5.0,True,1,4.0,True,,72.833,False,False,17.4,31.4,71.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,60.0,4.0,SOFT,6.0,True,1,4.0,True,,73.212,False,False,17.5,31.8,70.0,929.4,1.8,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,61.0,4.0,SOFT,7.0,True,1,4.0,True,,73.136,False,False,17.5,31.8,70.0,929.4,2.8,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,62.0,4.0,SOFT,8.0,True,1,4.0,True,,73.296,False,False,17.4,31.2,72.0,929.4,2.9,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,63.0,4.0,SOFT,9.0,True,1,3.0,True,,73.401,False,False,17.2,31.0,72.0,929.5,2.7,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,64.0,4.0,SOFT,10.0,True,1,3.0,True,,73.216,False,False,17.3,31.0,72.0,929.5,2.5,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,65.0,4.0,SOFT,11.0,True,1,3.0,True,,73.124,False,False,17.3,30.9,72.0,929.5,1.4,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,66.0,4.0,SOFT,12.0,True,1,3.0,True,,73.469,False,False,17.2,31.0,72.0,929.5,1.6,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,67.0,4.0,SOFT,13.0,True,1,3.0,True,,73.463,False,False,17.3,31.0,72.0,929.4,1.4,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,68.0,4.0,SOFT,14.0,True,1,3.0,True,,73.536,False,False,17.2,31.0,72.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,69.0,4.0,SOFT,15.0,True,1,3.0,True,,73.472,False,False,17.2,31.2,71.0,929.4,1.8,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,70.0,4.0,SOFT,16.0,True,1,3.0,True,,73.84,False,False,17.2,31.3,71.0,929.5,1.4,False,2025,21,São Paulo Grand Prix
+VER,Red Bull Racing,71.0,4.0,SOFT,17.0,True,1,3.0,True,,73.699,False,False,17.2,31.3,72.0,929.5,1.9,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,1.0,1.0,SOFT,4.0,False,12,8.0,False,,83.216,False,False,17.5,30.8,69.0,929.8,0.4,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,2.0,1.0,SOFT,5.0,False,24,9.0,False,,111.215,False,False,17.5,30.7,70.0,929.8,1.9,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,3.0,1.0,SOFT,6.0,False,4,9.0,False,,112.063,False,False,17.5,30.5,70.0,929.8,1.4,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,4.0,1.0,SOFT,7.0,False,4,9.0,False,,108.619,False,False,17.4,30.5,70.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,5.0,1.0,SOFT,8.0,False,41,9.0,False,,114.339,False,False,17.4,30.5,71.0,929.9,1.3,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,6.0,1.0,SOFT,9.0,False,12,8.0,True,,78.106,False,False,17.3,30.5,71.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,7.0,1.0,SOFT,10.0,False,26,8.0,False,,103.042,False,False,17.3,30.3,71.0,929.9,1.7,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,8.0,1.0,SOFT,11.0,False,671,8.0,False,,99.247,False,False,17.2,30.5,71.0,929.9,1.0,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,9.0,1.0,SOFT,12.0,False,1,8.0,True,,75.653,False,False,17.3,30.2,70.0,929.9,1.5,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,10.0,1.0,SOFT,13.0,False,1,8.0,True,,74.707,False,False,17.3,30.1,70.0,929.8,0.9,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,11.0,1.0,SOFT,14.0,False,1,8.0,True,,74.672,False,False,17.3,30.1,70.0,929.9,0.9,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,12.0,1.0,SOFT,15.0,False,1,8.0,True,,75.674,False,False,17.3,30.2,69.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,13.0,1.0,SOFT,16.0,False,1,8.0,True,,76.208,False,False,17.4,30.3,69.0,929.8,1.2,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,14.0,1.0,SOFT,17.0,False,1,8.0,True,,75.919,False,False,17.5,30.4,69.0,929.8,1.3,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,15.0,1.0,SOFT,18.0,False,1,8.0,True,,75.877,False,False,17.5,30.4,69.0,929.8,0.9,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,16.0,1.0,SOFT,19.0,False,1,8.0,True,,75.955,False,False,17.5,30.7,68.0,929.8,1.5,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,17.0,1.0,SOFT,20.0,False,1,7.0,True,,76.148,False,False,17.6,30.8,68.0,929.7,0.4,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,18.0,1.0,SOFT,21.0,False,1,11.0,False,,79.74,True,False,17.6,31.0,67.0,929.8,2.0,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,19.0,2.0,MEDIUM,1.0,True,1,16.0,False,,92.147,False,True,17.6,31.3,68.0,929.7,1.5,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,20.0,2.0,MEDIUM,2.0,True,1,15.0,True,,74.027,False,False,17.6,31.3,68.0,929.7,2.2,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,21.0,2.0,MEDIUM,3.0,True,1,15.0,True,,74.87,False,False,17.6,31.4,69.0,929.7,1.3,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,22.0,2.0,MEDIUM,4.0,True,1,14.0,True,,74.657,False,False,17.7,31.7,67.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,23.0,2.0,MEDIUM,5.0,True,1,14.0,True,,74.229,False,False,17.7,31.7,67.0,929.6,1.9,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,24.0,2.0,MEDIUM,6.0,True,1,14.0,True,,74.78,False,False,17.7,31.5,68.0,929.6,1.3,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,25.0,2.0,MEDIUM,7.0,True,1,13.0,True,,74.799,False,False,17.7,31.1,67.0,929.7,1.6,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,26.0,2.0,MEDIUM,8.0,True,1,13.0,True,,74.739,False,False,17.6,30.8,69.0,929.7,1.8,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,27.0,2.0,MEDIUM,9.0,True,1,13.0,True,,76.199,False,False,17.6,31.0,68.0,929.7,1.5,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,28.0,2.0,MEDIUM,10.0,True,1,13.0,True,,75.264,False,False,17.5,31.1,68.0,929.7,1.7,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,29.0,2.0,MEDIUM,11.0,True,1,10.0,True,,75.119,False,False,17.5,31.2,68.0,929.6,1.4,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,30.0,2.0,MEDIUM,12.0,True,1,10.0,True,,75.17,False,False,17.5,31.0,67.0,929.6,1.1,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,31.0,2.0,MEDIUM,13.0,True,1,10.0,True,,75.137,False,False,17.5,30.8,68.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,32.0,2.0,MEDIUM,14.0,True,1,10.0,True,,75.102,False,False,17.4,30.9,68.0,929.7,1.1,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,33.0,2.0,MEDIUM,15.0,True,1,10.0,True,,74.737,False,False,17.5,30.9,68.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,34.0,2.0,MEDIUM,16.0,True,1,10.0,True,,75.769,False,False,17.4,30.4,68.0,929.6,1.7,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,35.0,2.0,MEDIUM,17.0,True,1,8.0,True,,75.672,False,False,17.4,30.3,69.0,929.6,2.4,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,36.0,2.0,MEDIUM,18.0,True,1,8.0,True,,75.022,False,False,17.4,30.3,69.0,929.6,1.3,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,37.0,2.0,MEDIUM,19.0,True,1,7.0,True,,75.054,False,False,17.3,30.3,70.0,929.6,1.7,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,38.0,2.0,MEDIUM,20.0,True,1,7.0,True,,75.387,False,False,17.3,30.2,71.0,929.5,1.0,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,39.0,2.0,MEDIUM,21.0,True,1,8.0,False,,78.463,True,False,17.2,30.2,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,40.0,3.0,MEDIUM,7.0,False,1,16.0,False,,92.407,False,True,17.2,30.1,71.0,929.6,1.4,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,41.0,3.0,MEDIUM,8.0,False,1,15.0,True,,74.774,False,False,17.2,30.3,70.0,929.5,1.2,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,42.0,3.0,MEDIUM,9.0,False,1,15.0,True,,73.736,False,False,17.2,30.2,71.0,929.4,1.7,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,43.0,3.0,MEDIUM,10.0,False,1,14.0,True,,74.029,False,False,17.2,30.2,71.0,929.4,1.3,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,44.0,3.0,MEDIUM,11.0,False,1,14.0,True,,74.281,False,False,17.2,30.2,71.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,45.0,3.0,MEDIUM,12.0,False,1,14.0,True,,74.128,False,False,17.1,30.0,71.0,929.5,2.0,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,46.0,3.0,MEDIUM,13.0,False,1,13.0,True,,74.113,False,False,17.1,30.2,71.0,929.5,1.6,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,47.0,3.0,MEDIUM,14.0,False,1,13.0,True,,74.447,False,False,17.1,30.3,71.0,929.3,1.1,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,48.0,3.0,MEDIUM,15.0,False,1,12.0,True,,74.607,False,False,17.1,30.6,70.0,929.4,0.9,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,49.0,3.0,MEDIUM,16.0,False,1,12.0,True,,75.086,False,False,17.2,30.5,69.0,929.4,2.2,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,50.0,3.0,MEDIUM,17.0,False,1,12.0,True,,74.576,False,False,17.2,30.4,70.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,51.0,3.0,MEDIUM,18.0,False,1,12.0,True,,74.878,False,False,17.3,30.6,70.0,929.4,1.3,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,52.0,3.0,MEDIUM,19.0,False,1,11.0,True,,74.958,False,False,17.4,30.8,71.0,929.4,2.7,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,53.0,3.0,MEDIUM,20.0,False,1,11.0,True,,74.78,False,False,17.5,31.4,70.0,929.5,1.9,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,54.0,3.0,MEDIUM,21.0,False,1,11.0,True,,74.553,False,False,17.5,31.4,70.0,929.4,1.7,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,55.0,3.0,MEDIUM,22.0,False,1,10.0,True,,74.534,False,False,17.5,31.4,70.0,929.4,0.9,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,56.0,3.0,MEDIUM,23.0,False,1,10.0,True,,74.518,False,False,17.4,31.5,70.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,57.0,3.0,MEDIUM,24.0,False,1,10.0,True,,74.358,False,False,17.5,31.1,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,58.0,3.0,MEDIUM,25.0,False,1,10.0,True,,74.411,False,False,17.5,31.1,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,59.0,3.0,MEDIUM,26.0,False,1,10.0,True,,74.529,False,False,17.4,31.4,71.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,60.0,3.0,MEDIUM,27.0,False,1,10.0,True,,74.711,False,False,17.5,31.8,70.0,929.4,1.8,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,61.0,3.0,MEDIUM,28.0,False,1,10.0,True,,74.541,False,False,17.4,31.2,72.0,929.4,2.9,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,62.0,3.0,MEDIUM,29.0,False,1,10.0,True,,74.309,False,False,17.3,31.2,72.0,929.5,1.8,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,63.0,3.0,MEDIUM,30.0,False,1,10.0,True,,74.405,False,False,17.2,31.0,72.0,929.5,2.7,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,64.0,3.0,MEDIUM,31.0,False,1,10.0,True,,74.171,False,False,17.3,31.0,72.0,929.5,2.5,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,65.0,3.0,MEDIUM,32.0,False,1,10.0,True,,74.56,False,False,17.3,30.9,72.0,929.5,1.4,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,66.0,3.0,MEDIUM,33.0,False,1,10.0,True,,75.062,False,False,17.3,31.0,72.0,929.4,1.4,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,67.0,3.0,MEDIUM,34.0,False,1,10.0,True,,75.612,False,False,17.3,31.0,72.0,929.4,2.1,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,68.0,3.0,MEDIUM,35.0,False,1,10.0,True,,75.403,False,False,17.2,31.0,72.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,69.0,3.0,MEDIUM,36.0,False,1,10.0,True,,75.318,False,False,17.2,31.3,71.0,929.5,1.4,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,70.0,3.0,MEDIUM,37.0,False,1,10.0,True,,75.943,False,False,17.2,31.3,72.0,929.5,1.9,False,2025,21,São Paulo Grand Prix
+GAS,Alpine,71.0,3.0,MEDIUM,38.0,False,1,10.0,True,,77.029,False,False,17.4,31.5,71.0,929.5,1.1,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,1.0,1.0,SOFT,4.0,False,12,2.0,False,,79.069,False,False,17.5,30.8,69.0,929.8,0.4,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,2.0,1.0,SOFT,5.0,False,24,2.0,False,,102.524,False,False,17.5,30.7,70.0,929.8,1.9,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,3.0,1.0,SOFT,6.0,False,4,2.0,False,,113.773,False,False,17.5,30.6,70.0,929.9,1.1,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,4.0,1.0,SOFT,7.0,False,4,2.0,False,,109.802,False,False,17.4,30.5,70.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,5.0,1.0,SOFT,8.0,False,41,2.0,False,,123.198,False,False,17.4,30.5,71.0,929.9,1.3,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,6.0,1.0,SOFT,9.0,False,12,3.0,True,,76.547,False,False,17.3,30.5,71.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,7.0,1.0,SOFT,10.0,False,26,3.0,False,,100.834,False,False,17.3,30.4,70.0,929.8,2.0,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,8.0,1.0,SOFT,11.0,False,671,3.0,False,,101.434,False,False,17.2,30.5,71.0,929.9,1.0,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,9.0,1.0,SOFT,12.0,False,1,3.0,True,,74.268,False,False,17.3,30.2,70.0,929.9,1.5,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,10.0,1.0,SOFT,13.0,False,1,3.0,True,,74.127,False,False,17.3,30.1,70.0,929.8,0.9,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,11.0,1.0,SOFT,14.0,False,1,3.0,True,,74.586,False,False,17.3,30.1,70.0,929.9,0.9,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,12.0,1.0,SOFT,15.0,False,1,3.0,True,,74.646,False,False,17.3,30.2,69.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,13.0,1.0,SOFT,16.0,False,1,3.0,True,,75.06,False,False,17.4,30.3,69.0,929.8,1.2,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,14.0,1.0,SOFT,17.0,False,1,3.0,True,,75.101,False,False,17.5,30.4,69.0,929.8,1.3,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,15.0,1.0,SOFT,18.0,False,1,3.0,True,,75.164,False,False,17.5,30.4,69.0,929.8,0.9,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,16.0,1.0,SOFT,19.0,False,1,3.0,True,,75.089,False,False,17.5,30.7,68.0,929.8,1.5,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,17.0,1.0,SOFT,20.0,False,1,3.0,True,,75.387,False,False,17.6,30.8,68.0,929.7,0.4,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,18.0,1.0,SOFT,21.0,False,1,3.0,True,,75.287,False,False,17.6,31.0,67.0,929.8,2.0,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,19.0,1.0,SOFT,22.0,False,1,3.0,True,,75.294,False,False,17.6,30.9,68.0,929.7,1.9,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,20.0,1.0,SOFT,23.0,False,1,3.0,True,,75.501,False,False,17.6,31.3,68.0,929.7,2.2,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,21.0,1.0,SOFT,24.0,False,1,4.0,False,,79.328,True,False,17.6,31.4,69.0,929.7,1.3,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,22.0,2.0,MEDIUM,1.0,True,1,11.0,False,,92.75,False,True,17.7,31.4,68.0,929.7,1.1,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,23.0,2.0,MEDIUM,2.0,True,1,9.0,True,,73.672,False,False,17.7,31.7,67.0,929.6,1.9,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,24.0,2.0,MEDIUM,3.0,True,1,8.0,True,,74.724,False,False,17.7,31.5,68.0,929.6,1.3,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,25.0,2.0,MEDIUM,4.0,True,1,7.0,True,,75.368,False,False,17.7,31.1,67.0,929.7,1.6,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,26.0,2.0,MEDIUM,5.0,True,1,7.0,True,,73.96,False,False,17.7,31.1,67.0,929.6,1.6,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,27.0,2.0,MEDIUM,6.0,True,1,7.0,True,,74.048,False,False,17.6,31.0,68.0,929.7,1.5,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,28.0,2.0,MEDIUM,7.0,True,1,7.0,True,,75.042,False,False,17.5,31.1,68.0,929.7,1.7,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,29.0,2.0,MEDIUM,8.0,True,1,6.0,True,,75.239,False,False,17.5,31.2,68.0,929.6,1.4,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,30.0,2.0,MEDIUM,9.0,True,1,5.0,True,,74.012,False,False,17.5,31.1,68.0,929.6,0.7,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,31.0,2.0,MEDIUM,10.0,True,1,5.0,True,,74.318,False,False,17.5,30.8,68.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,32.0,2.0,MEDIUM,11.0,True,1,5.0,True,,74.601,False,False,17.4,30.9,68.0,929.7,1.1,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,33.0,2.0,MEDIUM,12.0,True,1,5.0,True,,74.505,False,False,17.5,30.9,68.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,34.0,2.0,MEDIUM,13.0,True,1,4.0,True,,74.752,False,False,17.5,30.8,68.0,929.6,0.6,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,35.0,2.0,MEDIUM,14.0,True,1,3.0,True,,74.605,False,False,17.4,30.3,69.0,929.6,2.4,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,36.0,2.0,MEDIUM,15.0,True,1,3.0,True,,74.575,False,False,17.4,30.3,69.0,929.6,1.3,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,37.0,2.0,MEDIUM,16.0,True,1,3.0,True,,74.254,False,False,17.3,30.3,70.0,929.6,1.7,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,38.0,2.0,MEDIUM,17.0,True,1,3.0,True,,74.545,False,False,17.3,30.3,70.0,929.6,2.4,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,39.0,2.0,MEDIUM,18.0,True,1,2.0,True,,74.408,False,False,17.2,30.2,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,40.0,2.0,MEDIUM,19.0,True,1,2.0,True,,74.659,False,False,17.2,30.1,71.0,929.6,1.4,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,41.0,2.0,MEDIUM,20.0,True,1,2.0,True,,74.552,False,False,17.2,30.3,70.0,929.4,1.0,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,42.0,2.0,MEDIUM,21.0,True,1,2.0,True,,74.359,False,False,17.2,30.3,70.0,929.5,1.2,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,43.0,2.0,MEDIUM,22.0,True,1,2.0,True,,74.375,False,False,17.2,30.2,71.0,929.4,1.3,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,44.0,2.0,MEDIUM,23.0,True,1,2.0,True,,74.383,False,False,17.2,30.2,71.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,45.0,2.0,MEDIUM,24.0,True,1,2.0,True,,74.53,False,False,17.2,30.2,71.0,929.5,1.8,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,46.0,2.0,MEDIUM,25.0,True,1,2.0,True,,74.605,False,False,17.1,30.0,71.0,929.5,2.0,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,47.0,2.0,MEDIUM,26.0,True,1,3.0,False,,79.038,True,False,17.1,30.3,71.0,929.3,1.1,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,48.0,3.0,MEDIUM,6.0,False,1,6.0,False,,93.004,False,True,17.1,30.6,70.0,929.4,0.9,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,49.0,3.0,MEDIUM,7.0,False,1,5.0,True,,73.528,False,False,17.2,30.6,69.0,929.4,1.0,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,50.0,3.0,MEDIUM,8.0,False,1,4.0,True,,73.473,False,False,17.2,30.4,70.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,51.0,3.0,MEDIUM,9.0,False,1,4.0,True,,73.307,False,False,17.3,30.6,70.0,929.4,1.3,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,52.0,3.0,MEDIUM,10.0,False,1,3.0,True,,73.123,False,False,17.4,30.8,71.0,929.4,2.7,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,53.0,3.0,MEDIUM,11.0,False,1,3.0,True,,73.354,False,False,17.5,31.2,71.0,929.4,1.2,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,54.0,3.0,MEDIUM,12.0,False,1,3.0,True,,73.299,False,False,17.5,31.4,70.0,929.5,1.9,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,55.0,3.0,MEDIUM,13.0,False,1,2.0,True,,73.543,False,False,17.5,31.4,70.0,929.4,0.9,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,56.0,3.0,MEDIUM,14.0,False,1,2.0,True,,73.55,False,False,17.4,31.5,70.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,57.0,3.0,MEDIUM,15.0,False,1,2.0,True,,73.599,False,False,17.4,31.4,70.0,929.4,2.0,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,58.0,3.0,MEDIUM,16.0,False,1,2.0,True,,73.609,False,False,17.5,31.1,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,59.0,3.0,MEDIUM,17.0,False,1,2.0,True,,73.68,False,False,17.4,31.4,71.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,60.0,3.0,MEDIUM,18.0,False,1,2.0,True,,73.835,False,False,17.5,31.8,70.0,929.4,1.8,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,61.0,3.0,MEDIUM,19.0,False,1,2.0,True,,73.867,False,False,17.5,31.8,70.0,929.4,2.8,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,62.0,3.0,MEDIUM,20.0,False,1,2.0,True,,73.855,False,False,17.4,31.2,72.0,929.4,2.9,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,63.0,3.0,MEDIUM,21.0,False,1,2.0,True,,73.622,False,False,17.2,31.0,72.0,929.5,2.7,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,64.0,3.0,MEDIUM,22.0,False,1,2.0,True,,73.44,False,False,17.3,31.0,72.0,929.5,2.5,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,65.0,3.0,MEDIUM,23.0,False,1,2.0,True,,73.731,False,False,17.3,30.9,72.0,929.5,1.4,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,66.0,3.0,MEDIUM,24.0,False,1,2.0,True,,73.786,False,False,17.2,31.0,72.0,929.5,1.6,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,67.0,3.0,MEDIUM,25.0,False,1,2.0,True,,74.043,False,False,17.3,31.0,72.0,929.4,1.4,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,68.0,3.0,MEDIUM,26.0,False,1,2.0,True,,73.514,False,False,17.2,31.0,72.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,69.0,3.0,MEDIUM,27.0,False,1,2.0,True,,73.614,False,False,17.2,31.2,71.0,929.4,1.8,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,70.0,3.0,MEDIUM,28.0,False,1,2.0,True,,73.733,False,False,17.2,31.3,71.0,929.5,1.4,False,2025,21,São Paulo Grand Prix
+ANT,Mercedes,71.0,3.0,MEDIUM,29.0,False,1,2.0,True,,73.977,False,False,17.2,31.3,72.0,929.5,1.9,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,1.0,1.0,HARD,1.0,True,12,10.0,False,,84.077,False,False,17.5,30.8,69.0,929.8,0.4,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,2.0,1.0,HARD,2.0,True,24,10.0,False,,111.123,False,False,17.5,30.7,70.0,929.8,1.9,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,3.0,1.0,HARD,3.0,True,4,10.0,False,,112.471,False,False,17.5,30.5,70.0,929.8,1.4,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,4.0,1.0,HARD,4.0,True,4,10.0,False,,108.514,False,False,17.4,30.5,70.0,929.9,1.3,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,5.0,1.0,HARD,5.0,True,41,10.0,False,,113.761,False,False,17.4,30.5,71.0,929.9,1.3,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,6.0,1.0,HARD,6.0,True,12,10.0,True,,78.532,False,False,17.3,30.5,71.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,7.0,1.0,HARD,7.0,True,26,10.0,False,,104.221,False,False,17.3,30.3,71.0,929.9,1.7,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,8.0,1.0,HARD,8.0,True,671,10.0,False,,98.894,False,False,17.2,30.5,71.0,929.9,1.0,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,9.0,1.0,HARD,9.0,True,1,11.0,True,,75.722,False,False,17.3,30.2,70.0,929.9,1.5,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,10.0,1.0,HARD,10.0,True,1,11.0,True,,74.924,False,False,17.3,30.1,70.0,929.8,0.9,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,11.0,1.0,HARD,11.0,True,1,11.0,True,,75.166,False,False,17.3,30.1,70.0,929.9,0.9,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,12.0,1.0,HARD,12.0,True,1,11.0,True,,75.331,False,False,17.3,30.2,69.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,13.0,1.0,HARD,13.0,True,1,11.0,True,,75.888,False,False,17.4,30.3,69.0,929.8,1.2,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,14.0,1.0,HARD,14.0,True,1,11.0,True,,76.173,False,False,17.5,30.4,69.0,929.8,1.3,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,15.0,1.0,HARD,15.0,True,1,11.0,True,,75.983,False,False,17.5,30.4,69.0,929.8,0.9,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,16.0,1.0,HARD,16.0,True,1,11.0,True,,75.9,False,False,17.5,30.7,68.0,929.8,1.5,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,17.0,1.0,HARD,17.0,True,1,11.0,True,,76.556,False,False,17.6,30.8,68.0,929.7,0.4,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,18.0,1.0,HARD,18.0,True,1,9.0,True,,76.253,False,False,17.6,31.0,67.0,929.8,2.0,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,19.0,1.0,HARD,19.0,True,1,7.0,True,,75.808,False,False,17.6,31.3,68.0,929.7,1.5,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,20.0,1.0,HARD,20.0,True,1,7.0,True,,76.084,False,False,17.6,31.3,68.0,929.7,2.2,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,21.0,1.0,HARD,21.0,True,1,8.0,True,,76.59,False,False,17.6,31.4,69.0,929.7,1.3,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,22.0,1.0,HARD,22.0,True,1,7.0,True,,76.293,False,False,17.7,31.4,68.0,929.7,1.1,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,23.0,1.0,HARD,23.0,True,1,7.0,True,,75.926,False,False,17.7,31.7,67.0,929.6,1.9,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,24.0,1.0,HARD,24.0,True,1,7.0,True,,76.13,False,False,17.7,31.5,68.0,929.6,1.3,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,25.0,1.0,HARD,25.0,True,1,8.0,True,,76.335,False,False,17.7,31.1,67.0,929.7,1.6,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,26.0,1.0,HARD,26.0,True,1,8.0,True,,76.374,False,False,17.7,31.1,67.0,929.6,1.6,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,27.0,1.0,HARD,27.0,True,1,8.0,True,,76.123,False,False,17.6,31.0,68.0,929.7,1.5,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,28.0,1.0,HARD,28.0,True,1,11.0,False,,79.939,True,False,17.5,31.1,68.0,929.7,1.7,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,29.0,2.0,MEDIUM,7.0,False,1,17.0,False,,93.704,False,True,17.5,31.2,68.0,929.6,1.4,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,30.0,2.0,MEDIUM,8.0,False,1,15.0,True,,74.591,False,False,17.5,31.0,67.0,929.6,1.1,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,31.0,2.0,MEDIUM,9.0,False,1,15.0,True,,74.343,False,False,17.5,30.8,68.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,32.0,2.0,MEDIUM,10.0,False,1,14.0,True,,74.374,False,False,17.4,30.9,68.0,929.7,1.1,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,33.0,2.0,MEDIUM,11.0,False,1,14.0,True,,74.679,False,False,17.5,30.8,68.0,929.6,0.6,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,34.0,2.0,MEDIUM,12.0,False,1,14.0,True,,74.654,False,False,17.4,30.4,68.0,929.6,1.7,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,35.0,2.0,MEDIUM,13.0,False,1,14.0,True,,74.553,False,False,17.4,30.3,69.0,929.6,2.4,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,36.0,2.0,MEDIUM,14.0,False,1,13.0,True,,74.518,False,False,17.4,30.3,69.0,929.6,1.3,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,37.0,2.0,MEDIUM,15.0,False,1,12.0,True,,74.449,False,False,17.3,30.3,70.0,929.6,2.4,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,38.0,2.0,MEDIUM,16.0,False,1,11.0,True,,74.746,False,False,17.3,30.2,71.0,929.5,1.0,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,39.0,2.0,MEDIUM,17.0,False,1,10.0,True,,74.858,False,False,17.2,30.2,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,40.0,2.0,MEDIUM,18.0,False,1,9.0,True,,75.107,False,False,17.2,30.1,71.0,929.6,1.4,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,41.0,2.0,MEDIUM,19.0,False,1,10.0,True,,75.469,False,False,17.2,30.3,70.0,929.5,1.2,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,42.0,2.0,MEDIUM,20.0,False,1,11.0,True,,75.786,False,False,17.2,30.2,71.0,929.4,1.7,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,43.0,2.0,MEDIUM,21.0,False,1,10.0,True,,75.213,False,False,17.2,30.2,71.0,929.4,1.3,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,44.0,2.0,MEDIUM,22.0,False,1,10.0,True,,75.054,False,False,17.2,30.2,71.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,45.0,2.0,MEDIUM,23.0,False,1,11.0,True,,75.982,False,False,17.1,30.0,71.0,929.5,2.0,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,46.0,2.0,MEDIUM,24.0,False,1,15.0,False,,78.872,True,False,17.1,30.2,71.0,929.5,1.6,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,47.0,3.0,MEDIUM,1.0,True,1,16.0,False,,91.847,False,True,17.1,30.3,71.0,929.3,1.1,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,48.0,3.0,MEDIUM,2.0,True,1,15.0,True,,73.312,False,False,17.2,30.6,69.0,929.4,1.0,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,49.0,3.0,MEDIUM,3.0,True,1,15.0,True,,73.668,False,False,17.2,30.5,69.0,929.4,2.2,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,50.0,3.0,MEDIUM,4.0,True,1,15.0,True,,73.834,False,False,17.2,30.4,70.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,51.0,3.0,MEDIUM,5.0,True,1,15.0,True,,73.954,False,False,17.3,30.6,70.0,929.4,1.3,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,52.0,3.0,MEDIUM,6.0,True,1,15.0,True,,74.071,False,False,17.5,31.2,71.0,929.4,1.2,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,53.0,3.0,MEDIUM,7.0,True,1,15.0,True,,74.01,False,False,17.5,31.4,70.0,929.5,1.9,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,54.0,3.0,MEDIUM,8.0,True,1,15.0,True,,74.202,False,False,17.5,31.4,70.0,929.4,1.7,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,55.0,3.0,MEDIUM,9.0,True,1,14.0,True,,74.053,False,False,17.5,31.4,70.0,929.4,0.9,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,56.0,3.0,MEDIUM,10.0,True,1,13.0,True,,74.197,False,False,17.4,31.4,70.0,929.4,2.0,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,57.0,3.0,MEDIUM,11.0,True,1,13.0,True,,74.241,False,False,17.5,31.1,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,58.0,3.0,MEDIUM,12.0,True,1,13.0,True,,74.27,False,False,17.5,31.1,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,59.0,3.0,MEDIUM,13.0,True,1,13.0,True,,74.315,False,False,17.4,31.4,71.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,60.0,3.0,MEDIUM,14.0,True,1,14.0,True,,75.039,False,False,17.5,31.8,70.0,929.4,1.8,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,61.0,3.0,MEDIUM,15.0,True,1,14.0,True,,74.483,False,False,17.4,31.2,72.0,929.4,2.9,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,62.0,3.0,MEDIUM,16.0,True,1,14.0,True,,73.867,False,False,17.3,31.2,72.0,929.5,1.8,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,63.0,3.0,MEDIUM,17.0,True,1,14.0,True,,74.138,False,False,17.2,31.0,72.0,929.5,2.7,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,64.0,3.0,MEDIUM,18.0,True,1,14.0,True,,74.091,False,False,17.3,31.0,72.0,929.5,2.5,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,65.0,3.0,MEDIUM,19.0,True,1,14.0,True,,74.199,False,False,17.2,31.0,72.0,929.5,1.6,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,66.0,3.0,MEDIUM,20.0,True,1,14.0,True,,74.509,False,False,17.3,31.0,72.0,929.4,1.4,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,67.0,3.0,MEDIUM,21.0,True,1,14.0,True,,74.425,False,False,17.3,31.0,72.0,929.4,2.1,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,68.0,3.0,MEDIUM,22.0,True,1,14.0,True,,73.906,False,False,17.2,31.0,72.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,69.0,3.0,MEDIUM,23.0,True,1,14.0,True,,74.067,False,False,17.2,31.3,71.0,929.5,1.4,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,70.0,3.0,MEDIUM,24.0,True,1,14.0,True,,74.167,False,False,17.2,31.3,72.0,929.5,1.9,False,2025,21,São Paulo Grand Prix
+ALO,Aston Martin,71.0,3.0,MEDIUM,25.0,True,1,14.0,True,,74.454,False,False,17.4,31.5,71.0,929.5,1.1,False,2025,21,São Paulo Grand Prix
+LEC,Ferrari,1.0,1.0,MEDIUM,1.0,True,12,3.0,False,,79.556,False,False,17.5,30.8,69.0,929.8,0.4,False,2025,21,São Paulo Grand Prix
+LEC,Ferrari,2.0,1.0,MEDIUM,2.0,True,24,3.0,False,,103.56,False,False,17.5,30.7,70.0,929.8,1.9,False,2025,21,São Paulo Grand Prix
+LEC,Ferrari,3.0,1.0,MEDIUM,3.0,True,4,3.0,False,,113.343,False,False,17.5,30.6,70.0,929.9,1.1,False,2025,21,São Paulo Grand Prix
+LEC,Ferrari,4.0,1.0,MEDIUM,4.0,True,4,3.0,False,,110.062,False,False,17.4,30.5,70.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+LEC,Ferrari,5.0,1.0,MEDIUM,5.0,True,41,3.0,False,,121.899,False,False,17.4,30.5,71.0,929.9,1.3,False,2025,21,São Paulo Grand Prix
+LEC,Ferrari,6.0,1.0,MEDIUM,6.0,True,126,,False,,,False,False,17.3,30.5,71.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,1.0,1.0,HARD,1.0,True,12,15.0,False,,86.274,False,False,17.5,30.8,69.0,929.8,0.4,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,2.0,1.0,HARD,2.0,True,24,14.0,False,,116.064,False,False,17.5,30.7,70.0,929.8,1.9,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,3.0,1.0,HARD,3.0,True,4,14.0,False,,110.806,False,False,17.5,30.5,70.0,929.8,1.4,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,4.0,1.0,HARD,4.0,True,4,14.0,False,,106.901,False,False,17.4,30.5,70.0,929.9,1.3,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,5.0,1.0,HARD,5.0,True,41,15.0,False,,110.904,False,False,17.4,30.5,71.0,929.9,1.3,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,6.0,1.0,HARD,6.0,True,126,18.0,False,,88.766,False,False,17.3,30.5,71.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,7.0,1.0,HARD,7.0,True,6,18.0,False,,105.977,False,False,17.3,30.3,71.0,929.9,1.7,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,8.0,1.0,HARD,8.0,True,671,17.0,False,,95.556,False,False,17.2,30.5,71.0,929.9,1.0,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,9.0,1.0,HARD,9.0,True,1,17.0,True,,75.521,False,False,17.3,30.2,70.0,929.9,1.5,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,10.0,1.0,HARD,10.0,True,1,17.0,True,,74.536,False,False,17.3,30.1,70.0,929.8,0.9,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,11.0,1.0,HARD,11.0,True,1,17.0,True,,74.655,False,False,17.3,30.1,69.0,929.9,2.1,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,12.0,1.0,HARD,12.0,True,1,17.0,True,,75.336,False,False,17.3,30.2,69.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,13.0,1.0,HARD,13.0,True,1,17.0,True,,75.258,False,False,17.4,30.3,69.0,929.8,1.2,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,14.0,1.0,HARD,14.0,True,1,16.0,True,,75.576,False,False,17.5,30.4,69.0,929.8,1.3,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,15.0,1.0,HARD,15.0,True,1,16.0,True,,75.609,False,False,17.5,30.7,68.0,929.8,0.6,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,16.0,1.0,HARD,16.0,True,1,16.0,True,,75.412,False,False,17.5,30.7,68.0,929.8,1.5,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,17.0,1.0,HARD,17.0,True,1,16.0,True,,75.642,False,False,17.6,30.8,68.0,929.7,0.4,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,18.0,1.0,HARD,18.0,True,1,14.0,True,,75.614,False,False,17.6,31.0,67.0,929.8,2.0,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,19.0,1.0,HARD,19.0,True,1,12.0,True,,75.67,False,False,17.6,31.3,68.0,929.7,1.5,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,20.0,1.0,HARD,20.0,True,1,11.0,True,,75.811,False,False,17.6,31.3,68.0,929.7,2.2,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,21.0,1.0,HARD,21.0,True,1,11.0,True,,75.876,False,False,17.6,31.4,69.0,929.7,1.3,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,22.0,1.0,HARD,22.0,True,1,10.0,True,,76.267,False,False,17.7,31.4,68.0,929.7,1.1,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,23.0,1.0,HARD,23.0,True,1,11.0,True,,76.444,False,False,17.7,31.7,67.0,929.6,1.9,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,24.0,1.0,HARD,24.0,True,1,10.0,True,,75.655,False,False,17.7,31.5,68.0,929.6,1.3,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,25.0,1.0,HARD,25.0,True,1,11.0,True,,75.88,False,False,17.7,31.1,67.0,929.7,1.6,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,26.0,1.0,HARD,26.0,True,1,11.0,True,,76.451,False,False,17.7,31.1,67.0,929.6,1.6,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,27.0,1.0,HARD,27.0,True,1,11.0,True,,75.65,False,False,17.6,31.0,68.0,929.7,1.5,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,28.0,1.0,HARD,28.0,True,1,10.0,True,,76.059,False,False,17.5,31.1,68.0,929.7,1.7,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,29.0,1.0,HARD,29.0,True,1,14.0,False,,79.662,True,False,17.5,31.2,68.0,929.6,1.4,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,30.0,2.0,MEDIUM,7.0,False,1,18.0,False,,93.498,False,True,17.5,31.0,67.0,929.6,1.1,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,31.0,2.0,MEDIUM,8.0,False,1,17.0,True,,74.394,False,False,17.5,30.8,68.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,32.0,2.0,MEDIUM,9.0,False,1,17.0,True,,74.375,False,False,17.4,30.9,68.0,929.7,1.1,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,33.0,2.0,MEDIUM,10.0,False,1,16.0,True,,74.716,False,False,17.5,30.8,68.0,929.6,0.6,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,34.0,2.0,MEDIUM,11.0,False,1,16.0,True,,74.546,False,False,17.4,30.4,68.0,929.6,1.7,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,35.0,2.0,MEDIUM,12.0,False,1,16.0,True,,74.549,False,False,17.4,30.3,69.0,929.6,2.4,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,36.0,2.0,MEDIUM,13.0,False,1,15.0,True,,74.414,False,False,17.4,30.3,69.0,929.6,1.3,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,37.0,2.0,MEDIUM,14.0,False,1,16.0,True,,75.533,False,False,17.3,30.3,70.0,929.6,2.4,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,38.0,2.0,MEDIUM,15.0,False,1,15.0,True,,74.836,False,False,17.3,30.2,71.0,929.5,1.0,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,39.0,2.0,MEDIUM,16.0,False,1,14.0,True,,74.279,False,False,17.2,30.2,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,40.0,2.0,MEDIUM,17.0,False,1,13.0,True,,74.563,False,False,17.2,30.1,71.0,929.6,1.4,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,41.0,2.0,MEDIUM,18.0,False,1,13.0,True,,74.898,False,False,17.2,30.3,70.0,929.5,1.2,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,42.0,2.0,MEDIUM,19.0,False,1,12.0,True,,74.93,False,False,17.2,30.2,71.0,929.4,1.7,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,43.0,2.0,MEDIUM,20.0,False,1,12.0,True,,75.172,False,False,17.2,30.2,71.0,929.4,1.3,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,44.0,2.0,MEDIUM,21.0,False,1,12.0,True,,74.832,False,False,17.2,30.2,71.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,45.0,2.0,MEDIUM,22.0,False,1,12.0,True,,74.554,False,False,17.1,30.0,71.0,929.5,2.0,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,46.0,2.0,MEDIUM,23.0,False,1,11.0,True,,74.56,False,False,17.1,30.2,71.0,929.5,1.6,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,47.0,2.0,MEDIUM,24.0,False,1,11.0,True,,75.004,False,False,17.1,30.3,71.0,929.3,1.1,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,48.0,2.0,MEDIUM,25.0,False,1,10.0,True,,74.846,False,False,17.1,30.6,70.0,929.4,0.9,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,49.0,2.0,MEDIUM,26.0,False,1,10.0,True,,74.843,False,False,17.2,30.5,69.0,929.4,2.2,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,50.0,2.0,MEDIUM,27.0,False,1,10.0,True,,74.764,False,False,17.2,30.4,70.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,51.0,2.0,MEDIUM,28.0,False,1,10.0,True,,74.868,False,False,17.3,30.6,70.0,929.4,1.3,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,52.0,2.0,MEDIUM,29.0,False,1,12.0,True,,76.752,False,False,17.4,30.8,71.0,929.4,2.7,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,53.0,2.0,MEDIUM,30.0,False,1,12.0,True,,75.244,False,False,17.5,31.4,70.0,929.5,1.9,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,54.0,2.0,MEDIUM,31.0,False,1,13.0,False,,79.447,True,False,17.5,31.4,70.0,929.4,1.7,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,55.0,3.0,MEDIUM,7.0,False,1,16.0,False,,91.227,False,True,17.5,31.4,70.0,929.4,0.9,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,56.0,3.0,MEDIUM,8.0,False,1,16.0,True,,73.094,False,False,17.4,31.4,70.0,929.4,2.0,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,57.0,3.0,MEDIUM,9.0,False,1,16.0,True,,73.42,False,False,17.5,31.1,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,58.0,3.0,MEDIUM,10.0,False,1,16.0,True,,73.251,False,False,17.5,31.1,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,59.0,3.0,MEDIUM,11.0,False,1,16.0,True,,73.425,False,False,17.4,31.4,71.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,60.0,3.0,MEDIUM,12.0,False,1,16.0,True,,73.856,False,False,17.5,31.8,70.0,929.4,2.8,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,61.0,3.0,MEDIUM,13.0,False,1,16.0,True,,73.491,False,False,17.4,31.2,72.0,929.4,2.9,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,62.0,3.0,MEDIUM,14.0,False,1,16.0,True,,73.374,False,False,17.3,31.2,72.0,929.5,1.8,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,63.0,3.0,MEDIUM,15.0,False,1,16.0,True,,73.515,False,False,17.2,31.0,72.0,929.5,2.7,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,64.0,3.0,MEDIUM,16.0,False,1,16.0,True,,73.569,False,False,17.3,31.0,72.0,929.5,2.5,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,65.0,3.0,MEDIUM,17.0,False,1,16.0,True,,73.403,False,False,17.2,31.0,72.0,929.5,1.6,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,66.0,3.0,MEDIUM,18.0,False,1,16.0,True,,73.609,False,False,17.3,31.0,72.0,929.4,1.4,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,67.0,3.0,MEDIUM,19.0,False,1,16.0,True,,74.175,False,False,17.3,31.0,72.0,929.4,2.1,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,68.0,3.0,MEDIUM,20.0,False,1,16.0,True,,74.163,False,False,17.2,31.0,72.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,69.0,3.0,MEDIUM,21.0,False,1,16.0,True,,74.272,False,False,17.2,31.3,71.0,929.5,1.4,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,70.0,3.0,MEDIUM,22.0,False,1,16.0,True,,74.754,False,False,17.2,31.3,72.0,929.5,1.9,False,2025,21,São Paulo Grand Prix
+STR,Aston Martin,71.0,3.0,MEDIUM,23.0,False,1,16.0,True,,74.996,False,False,17.4,31.5,71.0,929.5,1.1,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,1.0,1.0,HARD,1.0,True,12,14.0,False,,85.506,False,False,17.5,30.8,69.0,929.8,0.4,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,2.0,1.0,HARD,2.0,True,24,16.0,False,,119.58,True,False,17.5,30.7,70.0,929.8,1.9,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,3.0,2.0,MEDIUM,1.0,True,4,18.0,False,,114.737,False,True,17.5,30.5,70.0,929.8,1.4,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,4.0,2.0,MEDIUM,2.0,True,4,18.0,False,,106.686,False,False,17.4,30.5,70.0,929.9,1.3,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,5.0,2.0,MEDIUM,3.0,True,41,18.0,False,,105.157,False,False,17.4,30.5,71.0,929.9,1.3,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,6.0,2.0,MEDIUM,4.0,True,12,15.0,True,,79.061,False,False,17.3,30.5,71.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,7.0,2.0,MEDIUM,5.0,True,26,14.0,False,,104.745,False,False,17.3,30.3,71.0,929.9,1.7,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,8.0,2.0,MEDIUM,6.0,True,671,13.0,False,,97.949,False,False,17.2,30.5,71.0,929.9,1.0,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,9.0,2.0,MEDIUM,7.0,True,1,13.0,True,,74.911,False,False,17.3,30.2,70.0,929.9,1.5,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,10.0,2.0,MEDIUM,8.0,True,1,13.0,True,,75.027,False,False,17.3,30.1,70.0,929.8,0.9,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,11.0,2.0,MEDIUM,9.0,True,1,13.0,True,,75.32,False,False,17.3,30.1,70.0,929.9,0.9,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,12.0,2.0,MEDIUM,10.0,True,1,13.0,True,,75.428,False,False,17.3,30.2,69.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,13.0,2.0,MEDIUM,11.0,True,1,13.0,True,,75.705,False,False,17.4,30.3,69.0,929.8,1.2,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,14.0,2.0,MEDIUM,12.0,True,1,13.0,True,,76.22,False,False,17.5,30.4,69.0,929.8,1.3,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,15.0,2.0,MEDIUM,13.0,True,1,14.0,True,,76.479,False,False,17.5,30.4,69.0,929.8,0.9,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,16.0,2.0,MEDIUM,14.0,True,1,14.0,True,,75.839,False,False,17.5,30.7,68.0,929.8,1.5,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,17.0,2.0,MEDIUM,15.0,True,1,13.0,True,,76.249,False,False,17.6,30.8,68.0,929.7,0.4,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,18.0,2.0,MEDIUM,16.0,True,1,12.0,True,,76.171,False,False,17.6,31.0,67.0,929.8,2.0,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,19.0,2.0,MEDIUM,17.0,True,1,10.0,True,,75.747,False,False,17.6,31.3,68.0,929.7,1.5,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,20.0,2.0,MEDIUM,18.0,True,1,9.0,True,,75.844,False,False,17.6,31.3,68.0,929.7,2.2,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,21.0,2.0,MEDIUM,19.0,True,1,9.0,True,,76.152,False,False,17.6,31.4,69.0,929.7,1.3,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,22.0,2.0,MEDIUM,20.0,True,1,8.0,True,,76.441,False,False,17.7,31.4,68.0,929.7,1.1,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,23.0,2.0,MEDIUM,21.0,True,1,8.0,True,,76.375,False,False,17.7,31.7,67.0,929.6,1.9,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,24.0,2.0,MEDIUM,22.0,True,1,12.0,False,,79.809,True,False,17.7,31.5,68.0,929.6,1.3,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,25.0,3.0,MEDIUM,1.0,True,1,18.0,False,,104.172,False,True,17.7,31.1,67.0,929.7,1.6,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,26.0,3.0,MEDIUM,2.0,True,1,18.0,True,,74.039,False,False,17.6,30.8,69.0,929.7,1.8,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,27.0,3.0,MEDIUM,3.0,True,1,18.0,True,,74.019,False,False,17.6,31.0,68.0,929.7,1.5,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,28.0,3.0,MEDIUM,4.0,True,1,18.0,True,,74.273,False,False,17.5,31.1,68.0,929.7,1.7,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,29.0,3.0,MEDIUM,5.0,True,1,18.0,True,,74.481,False,False,17.5,31.1,68.0,929.6,0.7,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,30.0,3.0,MEDIUM,6.0,True,1,17.0,True,,74.919,False,False,17.5,31.0,67.0,929.6,1.1,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,31.0,3.0,MEDIUM,7.0,True,1,18.0,True,,75.814,False,False,17.5,30.8,68.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,32.0,3.0,MEDIUM,8.0,True,1,18.0,True,,74.883,False,False,17.4,30.9,68.0,929.7,1.1,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,33.0,3.0,MEDIUM,9.0,True,1,17.0,True,,74.936,False,False,17.5,30.8,68.0,929.6,0.6,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,34.0,3.0,MEDIUM,10.0,True,1,17.0,True,,75.036,False,False,17.4,30.4,68.0,929.6,1.7,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,35.0,3.0,MEDIUM,11.0,True,1,17.0,True,,74.929,False,False,17.4,30.3,69.0,929.6,2.4,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,36.0,3.0,MEDIUM,12.0,True,1,17.0,True,,75.059,False,False,17.4,30.3,69.0,929.6,1.3,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,37.0,3.0,MEDIUM,13.0,True,1,17.0,True,,74.809,False,False,17.3,30.3,70.0,929.6,2.4,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,38.0,3.0,MEDIUM,14.0,True,1,16.0,True,,75.042,False,False,17.3,30.2,71.0,929.5,1.0,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,39.0,3.0,MEDIUM,15.0,True,1,16.0,True,,75.476,False,False,17.2,30.2,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,40.0,3.0,MEDIUM,16.0,True,1,15.0,True,,75.677,False,False,17.2,30.1,71.0,929.6,1.4,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,41.0,3.0,MEDIUM,17.0,True,1,16.0,True,,75.272,False,False,17.2,30.3,70.0,929.5,1.2,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,42.0,3.0,MEDIUM,18.0,True,1,17.0,True,,76.297,False,False,17.2,30.2,71.0,929.4,1.7,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,43.0,3.0,MEDIUM,19.0,True,1,17.0,True,,75.385,False,False,17.2,30.2,71.0,929.4,1.3,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,44.0,3.0,MEDIUM,20.0,True,1,16.0,True,,75.269,False,False,17.2,30.2,71.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,45.0,3.0,MEDIUM,21.0,True,1,16.0,True,,74.976,False,False,17.1,30.0,71.0,929.5,2.0,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,46.0,3.0,MEDIUM,22.0,True,1,16.0,True,,75.142,False,False,17.1,30.2,71.0,929.5,1.6,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,47.0,3.0,MEDIUM,23.0,True,1,15.0,False,,78.697,True,False,17.1,30.3,71.0,929.3,1.1,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,48.0,4.0,MEDIUM,1.0,True,1,17.0,False,,103.456,False,True,17.2,30.6,69.0,929.4,1.0,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,49.0,4.0,MEDIUM,2.0,True,1,17.0,True,,72.774,False,False,17.2,30.5,69.0,929.4,2.2,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,50.0,4.0,MEDIUM,3.0,True,1,17.0,True,,72.847,False,False,17.2,30.4,70.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,51.0,4.0,MEDIUM,4.0,True,1,17.0,True,,73.458,False,False,17.4,30.8,71.0,929.4,2.7,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,52.0,4.0,MEDIUM,5.0,True,1,17.0,True,,73.814,False,False,17.5,31.2,71.0,929.4,1.2,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,53.0,4.0,MEDIUM,6.0,True,1,17.0,True,,73.372,False,False,17.5,31.4,70.0,929.5,1.9,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,54.0,4.0,MEDIUM,7.0,True,1,17.0,True,,73.631,False,False,17.5,31.4,70.0,929.4,1.7,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,55.0,4.0,MEDIUM,8.0,True,1,17.0,True,,73.774,False,False,17.4,31.5,70.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,56.0,4.0,MEDIUM,9.0,True,1,17.0,True,,73.761,False,False,17.4,31.4,70.0,929.4,2.0,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,57.0,4.0,MEDIUM,10.0,True,1,17.0,True,,73.846,False,False,17.5,31.1,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,58.0,4.0,MEDIUM,11.0,True,1,17.0,True,,73.923,False,False,17.5,31.1,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,59.0,4.0,MEDIUM,12.0,True,1,17.0,True,,73.97,False,False,17.5,31.8,70.0,929.4,1.8,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,60.0,4.0,MEDIUM,13.0,True,1,17.0,True,,73.791,False,False,17.5,31.8,70.0,929.4,2.8,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,61.0,4.0,MEDIUM,14.0,True,1,17.0,True,,73.996,False,False,17.4,31.2,72.0,929.4,2.9,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,62.0,4.0,MEDIUM,15.0,True,1,17.0,True,,73.853,False,False,17.3,31.2,72.0,929.5,1.8,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,63.0,4.0,MEDIUM,16.0,True,1,17.0,True,,73.821,False,False,17.2,31.0,72.0,929.5,2.7,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,64.0,4.0,MEDIUM,17.0,True,1,17.0,True,,74.047,False,False,17.3,30.9,72.0,929.5,1.4,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,65.0,4.0,MEDIUM,18.0,True,1,17.0,True,,74.099,False,False,17.2,31.0,72.0,929.5,1.6,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,66.0,4.0,MEDIUM,19.0,True,1,17.0,True,,74.076,False,False,17.3,31.0,72.0,929.4,1.4,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,67.0,4.0,MEDIUM,20.0,True,1,17.0,True,,74.02,False,False,17.3,31.0,72.0,929.4,2.1,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,68.0,4.0,MEDIUM,21.0,True,1,17.0,True,,73.891,False,False,17.2,31.2,71.0,929.4,1.8,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,69.0,4.0,MEDIUM,22.0,True,1,17.0,True,,74.133,False,False,17.2,31.3,71.0,929.5,1.4,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,70.0,4.0,MEDIUM,23.0,True,1,17.0,True,,74.265,False,False,17.2,31.3,72.0,929.5,1.9,False,2025,21,São Paulo Grand Prix
+TSU,Red Bull Racing,71.0,4.0,MEDIUM,24.0,True,1,17.0,True,,74.414,False,False,17.4,31.5,71.0,929.5,1.1,False,2025,21,São Paulo Grand Prix
+ALB,Williams,1.0,1.0,MEDIUM,7.0,False,12,11.0,False,,84.43,False,False,17.5,30.8,69.0,929.8,0.4,False,2025,21,São Paulo Grand Prix
+ALB,Williams,2.0,1.0,MEDIUM,8.0,False,24,11.0,False,,111.703,False,False,17.5,30.7,70.0,929.8,1.9,False,2025,21,São Paulo Grand Prix
+ALB,Williams,3.0,1.0,MEDIUM,9.0,False,4,11.0,False,,112.479,False,False,17.5,30.5,70.0,929.8,1.4,False,2025,21,São Paulo Grand Prix
+ALB,Williams,4.0,1.0,MEDIUM,10.0,False,4,11.0,False,,108.374,False,False,17.4,30.5,70.0,929.9,1.3,False,2025,21,São Paulo Grand Prix
+ALB,Williams,5.0,1.0,MEDIUM,11.0,False,41,11.0,False,,113.023,False,False,17.4,30.5,71.0,929.9,1.3,False,2025,21,São Paulo Grand Prix
+ALB,Williams,6.0,1.0,MEDIUM,12.0,False,12,9.0,True,,77.95,False,False,17.3,30.5,71.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+ALB,Williams,7.0,1.0,MEDIUM,13.0,False,26,9.0,False,,103.396,False,False,17.3,30.3,71.0,929.9,1.7,False,2025,21,São Paulo Grand Prix
+ALB,Williams,8.0,1.0,MEDIUM,14.0,False,671,9.0,False,,99.163,False,False,17.2,30.5,71.0,929.9,1.0,False,2025,21,São Paulo Grand Prix
+ALB,Williams,9.0,1.0,MEDIUM,15.0,False,1,9.0,True,,75.523,False,False,17.3,30.2,70.0,929.9,1.5,False,2025,21,São Paulo Grand Prix
+ALB,Williams,10.0,1.0,MEDIUM,16.0,False,1,9.0,True,,74.525,False,False,17.3,30.1,70.0,929.8,0.9,False,2025,21,São Paulo Grand Prix
+ALB,Williams,11.0,1.0,MEDIUM,17.0,False,1,9.0,True,,75.039,False,False,17.3,30.1,70.0,929.9,0.9,False,2025,21,São Paulo Grand Prix
+ALB,Williams,12.0,1.0,MEDIUM,18.0,False,1,9.0,True,,75.488,False,False,17.3,30.2,69.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+ALB,Williams,13.0,1.0,MEDIUM,19.0,False,1,9.0,True,,76.052,False,False,17.4,30.3,69.0,929.8,1.2,False,2025,21,São Paulo Grand Prix
+ALB,Williams,14.0,1.0,MEDIUM,20.0,False,1,9.0,True,,76.04,False,False,17.5,30.4,69.0,929.8,1.3,False,2025,21,São Paulo Grand Prix
+ALB,Williams,15.0,1.0,MEDIUM,21.0,False,1,9.0,True,,75.996,False,False,17.5,30.4,69.0,929.8,0.9,False,2025,21,São Paulo Grand Prix
+ALB,Williams,16.0,1.0,MEDIUM,22.0,False,1,9.0,True,,75.844,False,False,17.5,30.7,68.0,929.8,1.5,False,2025,21,São Paulo Grand Prix
+ALB,Williams,17.0,1.0,MEDIUM,23.0,False,1,8.0,True,,76.245,False,False,17.6,30.8,68.0,929.7,0.4,False,2025,21,São Paulo Grand Prix
+ALB,Williams,18.0,1.0,MEDIUM,24.0,False,1,6.0,True,,75.859,False,False,17.6,31.0,67.0,929.8,2.0,False,2025,21,São Paulo Grand Prix
+ALB,Williams,19.0,1.0,MEDIUM,25.0,False,1,5.0,True,,75.626,False,False,17.6,31.3,68.0,929.7,1.5,False,2025,21,São Paulo Grand Prix
+ALB,Williams,20.0,1.0,MEDIUM,26.0,False,1,5.0,True,,75.707,False,False,17.6,31.3,68.0,929.7,2.2,False,2025,21,São Paulo Grand Prix
+ALB,Williams,21.0,1.0,MEDIUM,27.0,False,1,6.0,True,,76.246,False,False,17.6,31.4,69.0,929.7,1.3,False,2025,21,São Paulo Grand Prix
+ALB,Williams,22.0,1.0,MEDIUM,28.0,False,1,5.0,True,,75.853,False,False,17.7,31.4,68.0,929.7,1.1,False,2025,21,São Paulo Grand Prix
+ALB,Williams,23.0,1.0,MEDIUM,29.0,False,1,5.0,True,,75.732,False,False,17.7,31.7,67.0,929.6,1.9,False,2025,21,São Paulo Grand Prix
+ALB,Williams,24.0,1.0,MEDIUM,30.0,False,1,5.0,True,,75.803,False,False,17.7,31.5,68.0,929.6,1.3,False,2025,21,São Paulo Grand Prix
+ALB,Williams,25.0,1.0,MEDIUM,31.0,False,1,5.0,True,,75.652,False,False,17.7,31.1,67.0,929.7,1.6,False,2025,21,São Paulo Grand Prix
+ALB,Williams,26.0,1.0,MEDIUM,32.0,False,1,5.0,True,,75.956,False,False,17.7,31.1,67.0,929.6,1.6,False,2025,21,São Paulo Grand Prix
+ALB,Williams,27.0,1.0,MEDIUM,33.0,False,1,5.0,True,,75.687,False,False,17.6,31.0,68.0,929.7,1.5,False,2025,21,São Paulo Grand Prix
+ALB,Williams,28.0,1.0,MEDIUM,34.0,False,1,5.0,True,,75.751,False,False,17.5,31.1,68.0,929.7,1.7,False,2025,21,São Paulo Grand Prix
+ALB,Williams,29.0,1.0,MEDIUM,35.0,False,1,5.0,True,,75.63,False,False,17.5,31.2,68.0,929.6,1.4,False,2025,21,São Paulo Grand Prix
+ALB,Williams,30.0,1.0,MEDIUM,36.0,False,1,6.0,True,,76.068,False,False,17.5,31.1,68.0,929.6,0.7,False,2025,21,São Paulo Grand Prix
+ALB,Williams,31.0,1.0,MEDIUM,37.0,False,1,6.0,True,,75.673,False,False,17.5,30.8,68.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+ALB,Williams,32.0,1.0,MEDIUM,38.0,False,1,6.0,True,,76.378,False,False,17.4,30.9,68.0,929.7,1.1,False,2025,21,São Paulo Grand Prix
+ALB,Williams,33.0,1.0,MEDIUM,39.0,False,1,6.0,True,,76.412,False,False,17.5,30.9,68.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+ALB,Williams,34.0,1.0,MEDIUM,40.0,False,1,7.0,True,,77.045,False,False,17.5,30.8,68.0,929.6,0.6,False,2025,21,São Paulo Grand Prix
+ALB,Williams,35.0,1.0,MEDIUM,41.0,False,1,9.0,False,,80.772,True,False,17.4,30.3,69.0,929.6,2.4,False,2025,21,São Paulo Grand Prix
+ALB,Williams,36.0,2.0,SOFT,3.0,False,1,16.0,False,,91.62,False,True,17.4,30.3,69.0,929.6,1.3,False,2025,21,São Paulo Grand Prix
+ALB,Williams,37.0,2.0,SOFT,4.0,False,1,15.0,True,,73.495,False,False,17.3,30.3,70.0,929.6,2.4,False,2025,21,São Paulo Grand Prix
+ALB,Williams,38.0,2.0,SOFT,5.0,False,1,13.0,True,,73.875,False,False,17.3,30.2,71.0,929.5,1.0,False,2025,21,São Paulo Grand Prix
+ALB,Williams,39.0,2.0,SOFT,6.0,False,1,12.0,True,,73.683,False,False,17.2,30.2,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+ALB,Williams,40.0,2.0,SOFT,7.0,False,1,11.0,True,,74.502,False,False,17.2,30.1,71.0,929.6,1.4,False,2025,21,São Paulo Grand Prix
+ALB,Williams,41.0,2.0,SOFT,8.0,False,1,11.0,True,,74.924,False,False,17.2,30.3,70.0,929.5,1.2,False,2025,21,São Paulo Grand Prix
+ALB,Williams,42.0,2.0,SOFT,9.0,False,1,10.0,True,,74.517,False,False,17.2,30.2,71.0,929.4,1.7,False,2025,21,São Paulo Grand Prix
+ALB,Williams,43.0,2.0,SOFT,10.0,False,1,9.0,True,,74.872,False,False,17.2,30.2,71.0,929.4,1.3,False,2025,21,São Paulo Grand Prix
+ALB,Williams,44.0,2.0,SOFT,11.0,False,1,9.0,True,,74.768,False,False,17.2,30.2,71.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+ALB,Williams,45.0,2.0,SOFT,12.0,False,1,9.0,True,,74.683,False,False,17.1,30.0,71.0,929.5,2.0,False,2025,21,São Paulo Grand Prix
+ALB,Williams,46.0,2.0,SOFT,13.0,False,1,9.0,True,,74.603,False,False,17.1,30.2,71.0,929.5,1.6,False,2025,21,São Paulo Grand Prix
+ALB,Williams,47.0,2.0,SOFT,14.0,False,1,9.0,True,,75.614,False,False,17.1,30.3,71.0,929.3,1.1,False,2025,21,São Paulo Grand Prix
+ALB,Williams,48.0,2.0,SOFT,15.0,False,1,9.0,True,,74.876,False,False,17.1,30.6,70.0,929.4,0.9,False,2025,21,São Paulo Grand Prix
+ALB,Williams,49.0,2.0,SOFT,16.0,False,1,9.0,True,,74.896,False,False,17.2,30.5,69.0,929.4,2.2,False,2025,21,São Paulo Grand Prix
+ALB,Williams,50.0,2.0,SOFT,17.0,False,1,9.0,True,,74.961,False,False,17.2,30.4,70.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+ALB,Williams,51.0,2.0,SOFT,18.0,False,1,9.0,True,,74.977,False,False,17.3,30.6,70.0,929.4,1.3,False,2025,21,São Paulo Grand Prix
+ALB,Williams,52.0,2.0,SOFT,19.0,False,1,9.0,True,,74.96,False,False,17.4,30.8,71.0,929.4,2.7,False,2025,21,São Paulo Grand Prix
+ALB,Williams,53.0,2.0,SOFT,20.0,False,1,9.0,True,,75.021,False,False,17.5,31.4,70.0,929.5,1.9,False,2025,21,São Paulo Grand Prix
+ALB,Williams,54.0,2.0,SOFT,21.0,False,1,9.0,True,,75.285,False,False,17.5,31.4,70.0,929.4,1.7,False,2025,21,São Paulo Grand Prix
+ALB,Williams,55.0,2.0,SOFT,22.0,False,1,11.0,False,,78.437,True,False,17.5,31.4,70.0,929.4,0.9,False,2025,21,São Paulo Grand Prix
+ALB,Williams,56.0,3.0,MEDIUM,1.0,True,1,15.0,False,,91.062,False,True,17.4,31.5,70.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+ALB,Williams,57.0,3.0,MEDIUM,2.0,True,1,15.0,True,,72.509,False,False,17.5,31.1,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+ALB,Williams,58.0,3.0,MEDIUM,3.0,True,1,15.0,True,,72.655,False,False,17.5,31.1,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+ALB,Williams,59.0,3.0,MEDIUM,4.0,True,1,14.0,True,,72.4,False,False,17.4,31.4,71.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+ALB,Williams,60.0,3.0,MEDIUM,5.0,True,1,13.0,True,,73.249,False,False,17.5,31.8,70.0,929.4,1.8,False,2025,21,São Paulo Grand Prix
+ALB,Williams,61.0,3.0,MEDIUM,6.0,True,1,13.0,True,,73.329,False,False,17.4,31.2,72.0,929.4,2.9,False,2025,21,São Paulo Grand Prix
+ALB,Williams,62.0,3.0,MEDIUM,7.0,True,1,13.0,True,,73.011,False,False,17.3,31.2,72.0,929.5,1.8,False,2025,21,São Paulo Grand Prix
+ALB,Williams,63.0,3.0,MEDIUM,8.0,True,1,13.0,True,,73.345,False,False,17.2,31.0,72.0,929.5,2.7,False,2025,21,São Paulo Grand Prix
+ALB,Williams,64.0,3.0,MEDIUM,9.0,True,1,13.0,True,,73.314,False,False,17.3,31.0,72.0,929.5,2.5,False,2025,21,São Paulo Grand Prix
+ALB,Williams,65.0,3.0,MEDIUM,10.0,True,1,13.0,True,,73.849,False,False,17.2,31.0,72.0,929.5,1.6,False,2025,21,São Paulo Grand Prix
+ALB,Williams,66.0,3.0,MEDIUM,11.0,True,1,13.0,True,,73.895,False,False,17.3,31.0,72.0,929.4,1.4,False,2025,21,São Paulo Grand Prix
+ALB,Williams,67.0,3.0,MEDIUM,12.0,True,1,12.0,True,,74.466,False,False,17.3,31.0,72.0,929.4,2.1,False,2025,21,São Paulo Grand Prix
+ALB,Williams,68.0,3.0,MEDIUM,13.0,True,1,12.0,True,,74.002,False,False,17.2,31.0,72.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+ALB,Williams,69.0,3.0,MEDIUM,14.0,True,1,12.0,True,,74.44,False,False,17.2,31.3,71.0,929.5,1.4,False,2025,21,São Paulo Grand Prix
+ALB,Williams,70.0,3.0,MEDIUM,15.0,True,1,11.0,True,,75.582,False,False,17.2,31.3,72.0,929.5,1.9,False,2025,21,São Paulo Grand Prix
+ALB,Williams,71.0,3.0,MEDIUM,16.0,True,1,11.0,True,,76.983,False,False,17.4,31.5,71.0,929.5,1.1,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,1.0,1.0,MEDIUM,1.0,True,12,12.0,False,,84.736,False,False,17.5,30.8,69.0,929.8,0.4,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,2.0,1.0,MEDIUM,2.0,True,24,13.0,False,,114.736,False,False,17.5,30.7,70.0,929.8,1.9,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,3.0,1.0,MEDIUM,3.0,True,4,13.0,False,,112.587,False,False,17.5,30.5,70.0,929.8,1.4,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,4.0,1.0,MEDIUM,4.0,True,4,13.0,False,,107.063,False,False,17.4,30.5,70.0,929.9,1.3,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,5.0,1.0,MEDIUM,5.0,True,41,13.0,False,,111.395,False,False,17.4,30.5,71.0,929.9,1.3,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,6.0,1.0,MEDIUM,6.0,True,12,12.0,True,,78.426,False,False,17.3,30.5,71.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,7.0,1.0,MEDIUM,7.0,True,26,12.0,False,,104.699,False,False,17.3,30.3,71.0,929.9,1.7,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,8.0,1.0,MEDIUM,8.0,True,671,12.0,False,,98.885,False,False,17.2,30.5,71.0,929.9,1.0,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,9.0,1.0,MEDIUM,9.0,True,1,12.0,True,,74.979,False,False,17.3,30.2,70.0,929.9,1.5,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,10.0,1.0,MEDIUM,10.0,True,1,12.0,True,,75.135,False,False,17.3,30.1,70.0,929.8,0.9,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,11.0,1.0,MEDIUM,11.0,True,1,12.0,True,,75.189,False,False,17.3,30.1,70.0,929.9,0.9,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,12.0,1.0,MEDIUM,12.0,True,1,12.0,True,,75.53,False,False,17.3,30.2,69.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,13.0,1.0,MEDIUM,13.0,True,1,12.0,True,,75.768,False,False,17.4,30.3,69.0,929.8,1.2,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,14.0,1.0,MEDIUM,14.0,True,1,12.0,True,,75.846,False,False,17.5,30.4,69.0,929.8,1.3,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,15.0,1.0,MEDIUM,15.0,True,1,12.0,True,,76.284,False,False,17.5,30.4,69.0,929.8,0.9,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,16.0,1.0,MEDIUM,16.0,True,1,12.0,True,,75.828,False,False,17.5,30.7,68.0,929.8,1.5,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,17.0,1.0,MEDIUM,17.0,True,1,12.0,True,,76.92,False,False,17.6,30.8,68.0,929.7,0.4,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,18.0,1.0,MEDIUM,18.0,True,1,10.0,True,,76.017,False,False,17.6,31.0,67.0,929.8,2.0,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,19.0,1.0,MEDIUM,19.0,True,1,8.0,True,,75.639,False,False,17.6,31.3,68.0,929.7,1.5,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,20.0,1.0,MEDIUM,20.0,True,1,8.0,True,,75.942,False,False,17.6,31.3,68.0,929.7,2.2,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,21.0,1.0,MEDIUM,21.0,True,1,7.0,True,,75.064,False,False,17.6,31.4,69.0,929.7,1.3,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,22.0,1.0,MEDIUM,22.0,True,1,6.0,True,,75.603,False,False,17.7,31.4,68.0,929.7,1.1,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,23.0,1.0,MEDIUM,23.0,True,1,6.0,True,,75.459,False,False,17.7,31.7,67.0,929.6,1.9,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,24.0,1.0,MEDIUM,24.0,True,1,6.0,True,,75.153,False,False,17.7,31.5,68.0,929.6,1.3,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,25.0,1.0,MEDIUM,25.0,True,1,6.0,True,,75.484,False,False,17.7,31.1,67.0,929.7,1.6,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,26.0,1.0,MEDIUM,26.0,True,1,6.0,True,,75.886,False,False,17.7,31.1,67.0,929.6,1.6,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,27.0,1.0,MEDIUM,27.0,True,1,6.0,True,,75.691,False,False,17.6,31.0,68.0,929.7,1.5,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,28.0,1.0,MEDIUM,28.0,True,1,6.0,True,,75.552,False,False,17.5,31.1,68.0,929.7,1.7,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,29.0,1.0,MEDIUM,29.0,True,1,7.0,True,,76.229,False,False,17.5,31.2,68.0,929.6,1.4,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,30.0,1.0,MEDIUM,30.0,True,1,7.0,True,,75.705,False,False,17.5,31.1,68.0,929.6,0.7,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,31.0,1.0,MEDIUM,31.0,True,1,7.0,True,,75.419,False,False,17.5,30.8,68.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,32.0,1.0,MEDIUM,32.0,True,1,7.0,True,,76.344,False,False,17.4,30.9,68.0,929.7,1.1,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,33.0,1.0,MEDIUM,33.0,True,1,7.0,True,,76.378,False,False,17.5,30.9,68.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,34.0,1.0,MEDIUM,34.0,True,1,6.0,True,,75.474,False,False,17.5,30.8,68.0,929.6,0.6,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,35.0,1.0,MEDIUM,35.0,True,1,4.0,True,,75.618,False,False,17.4,30.3,69.0,929.6,2.4,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,36.0,1.0,MEDIUM,36.0,True,1,6.0,False,,78.996,True,False,17.4,30.3,69.0,929.6,1.3,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,37.0,2.0,SOFT,4.0,False,1,14.0,False,,92.054,False,True,17.3,30.3,70.0,929.6,1.7,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,38.0,2.0,SOFT,5.0,False,1,12.0,True,,73.773,False,False,17.3,30.2,71.0,929.5,1.0,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,39.0,2.0,SOFT,6.0,False,1,11.0,True,,73.474,False,False,17.2,30.2,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,40.0,2.0,SOFT,7.0,False,1,10.0,True,,74.766,False,False,17.2,30.1,71.0,929.6,1.4,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,41.0,2.0,SOFT,8.0,False,1,9.0,True,,73.91,False,False,17.2,30.3,70.0,929.5,1.2,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,42.0,2.0,SOFT,9.0,False,1,9.0,True,,74.337,False,False,17.2,30.2,71.0,929.4,1.7,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,43.0,2.0,SOFT,10.0,False,1,8.0,True,,74.548,False,False,17.2,30.2,71.0,929.4,1.3,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,44.0,2.0,SOFT,11.0,False,1,8.0,True,,74.683,False,False,17.2,30.2,71.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,45.0,2.0,SOFT,12.0,False,1,8.0,True,,74.534,False,False,17.1,30.0,71.0,929.5,2.0,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,46.0,2.0,SOFT,13.0,False,1,8.0,True,,74.5,False,False,17.1,30.2,71.0,929.5,1.6,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,47.0,2.0,SOFT,14.0,False,1,7.0,True,,75.136,False,False,17.1,30.3,71.0,929.3,1.1,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,48.0,2.0,SOFT,15.0,False,1,7.0,True,,74.684,False,False,17.1,30.6,70.0,929.4,0.9,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,49.0,2.0,SOFT,16.0,False,1,8.0,True,,76.238,False,False,17.2,30.6,69.0,929.4,1.0,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,50.0,2.0,SOFT,17.0,False,1,8.0,True,,74.791,False,False,17.2,30.4,70.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,51.0,2.0,SOFT,18.0,False,1,8.0,True,,74.578,False,False,17.3,30.6,70.0,929.4,1.3,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,52.0,2.0,SOFT,19.0,False,1,8.0,True,,74.848,False,False,17.4,30.8,71.0,929.4,2.7,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,53.0,2.0,SOFT,20.0,False,1,8.0,True,,75.0,False,False,17.5,31.2,71.0,929.4,1.2,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,54.0,2.0,SOFT,21.0,False,1,8.0,True,,74.604,False,False,17.5,31.4,70.0,929.4,1.7,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,55.0,2.0,SOFT,22.0,False,1,8.0,True,,74.609,False,False,17.5,31.4,70.0,929.4,0.9,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,56.0,2.0,SOFT,23.0,False,1,8.0,True,,74.851,False,False,17.4,31.5,70.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,57.0,2.0,SOFT,24.0,False,1,8.0,True,,74.683,False,False,17.4,31.4,70.0,929.4,2.0,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,58.0,2.0,SOFT,25.0,False,1,8.0,True,,74.526,False,False,17.5,31.1,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,59.0,2.0,SOFT,26.0,False,1,8.0,True,,74.678,False,False,17.4,31.4,71.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,60.0,2.0,SOFT,27.0,False,1,8.0,True,,74.923,False,False,17.5,31.8,70.0,929.4,1.8,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,61.0,2.0,SOFT,28.0,False,1,8.0,True,,74.781,False,False,17.5,31.8,70.0,929.4,2.8,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,62.0,2.0,SOFT,29.0,False,1,8.0,True,,74.945,False,False,17.3,31.2,72.0,929.5,1.8,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,63.0,2.0,SOFT,30.0,False,1,8.0,True,,74.577,False,False,17.2,31.0,72.0,929.5,2.7,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,64.0,2.0,SOFT,31.0,False,1,8.0,True,,74.884,False,False,17.3,31.0,72.0,929.5,2.5,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,65.0,2.0,SOFT,32.0,False,1,8.0,True,,75.113,False,False,17.3,30.9,72.0,929.5,1.4,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,66.0,2.0,SOFT,33.0,False,1,8.0,True,,76.553,False,False,17.3,31.0,72.0,929.4,1.4,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,67.0,2.0,SOFT,34.0,False,1,8.0,True,,75.545,False,False,17.3,31.0,72.0,929.4,2.1,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,68.0,2.0,SOFT,35.0,False,1,8.0,True,,75.459,False,False,17.2,31.0,72.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,69.0,2.0,SOFT,36.0,False,1,8.0,True,,75.533,False,False,17.2,31.2,71.0,929.4,1.8,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,70.0,2.0,SOFT,37.0,False,1,9.0,True,,76.389,False,False,17.2,31.3,72.0,929.5,1.9,False,2025,21,São Paulo Grand Prix
+HUL,Kick Sauber,71.0,2.0,SOFT,38.0,False,1,9.0,True,,76.754,False,False,17.4,31.5,71.0,929.5,1.1,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,1.0,1.0,SOFT,4.0,False,12,6.0,False,,81.83,False,False,17.5,30.8,69.0,929.8,0.4,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,2.0,1.0,SOFT,5.0,False,24,6.0,False,,107.67,False,False,17.5,30.7,70.0,929.8,1.9,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,3.0,1.0,SOFT,6.0,False,4,6.0,False,,113.614,False,False,17.5,30.5,70.0,929.8,1.4,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,4.0,1.0,SOFT,7.0,False,4,6.0,False,,108.804,False,False,17.4,30.5,70.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,5.0,1.0,SOFT,8.0,False,41,6.0,False,,116.919,False,False,17.4,30.5,71.0,929.9,1.3,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,6.0,1.0,SOFT,9.0,False,12,5.0,True,,77.329,False,False,17.3,30.5,71.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,7.0,1.0,SOFT,10.0,False,26,5.0,False,,102.334,False,False,17.3,30.4,70.0,929.8,2.0,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,8.0,1.0,SOFT,11.0,False,671,5.0,False,,100.51,False,False,17.2,30.5,71.0,929.9,1.0,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,9.0,1.0,SOFT,12.0,False,1,6.0,True,,75.547,False,False,17.3,30.2,70.0,929.9,1.5,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,10.0,1.0,SOFT,13.0,False,1,6.0,True,,74.318,False,False,17.3,30.1,70.0,929.8,0.9,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,11.0,1.0,SOFT,14.0,False,1,6.0,True,,74.938,False,False,17.3,30.1,70.0,929.9,0.9,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,12.0,1.0,SOFT,15.0,False,1,6.0,True,,75.683,False,False,17.3,30.2,69.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,13.0,1.0,SOFT,16.0,False,1,7.0,True,,76.722,False,False,17.4,30.3,69.0,929.8,1.2,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,14.0,1.0,SOFT,17.0,False,1,7.0,True,,75.956,False,False,17.5,30.4,69.0,929.8,1.3,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,15.0,1.0,SOFT,18.0,False,1,7.0,True,,75.823,False,False,17.5,30.4,69.0,929.8,0.9,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,16.0,1.0,SOFT,19.0,False,1,7.0,True,,76.016,False,False,17.5,30.7,68.0,929.8,1.5,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,17.0,1.0,SOFT,20.0,False,1,6.0,True,,75.996,False,False,17.6,30.8,68.0,929.7,0.4,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,18.0,1.0,SOFT,21.0,False,1,5.0,True,,75.93,False,False,17.6,31.0,67.0,929.8,2.0,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,19.0,1.0,SOFT,22.0,False,1,9.0,False,,79.832,True,False,17.6,30.9,68.0,929.7,1.9,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,20.0,2.0,MEDIUM,1.0,True,1,16.0,False,,92.394,False,True,17.6,31.3,68.0,929.7,2.2,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,21.0,2.0,MEDIUM,2.0,True,1,16.0,True,,74.029,False,False,17.6,31.4,69.0,929.7,1.3,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,22.0,2.0,MEDIUM,3.0,True,1,15.0,True,,74.76,False,False,17.7,31.7,67.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,23.0,2.0,MEDIUM,4.0,True,1,15.0,True,,74.535,False,False,17.7,31.7,67.0,929.6,1.9,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,24.0,2.0,MEDIUM,5.0,True,1,15.0,True,,74.91,False,False,17.7,31.5,68.0,929.6,1.3,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,25.0,2.0,MEDIUM,6.0,True,1,14.0,True,,74.662,False,False,17.7,31.1,67.0,929.7,1.6,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,26.0,2.0,MEDIUM,7.0,True,1,14.0,True,,74.946,False,False,17.6,30.8,69.0,929.7,1.8,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,27.0,2.0,MEDIUM,8.0,True,1,14.0,True,,75.37,False,False,17.6,31.0,68.0,929.7,1.5,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,28.0,2.0,MEDIUM,9.0,True,1,14.0,True,,75.412,False,False,17.5,31.1,68.0,929.7,1.7,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,29.0,2.0,MEDIUM,10.0,True,1,11.0,True,,75.166,False,False,17.5,31.2,68.0,929.6,1.4,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,30.0,2.0,MEDIUM,11.0,True,1,11.0,True,,75.203,False,False,17.5,31.0,67.0,929.6,1.1,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,31.0,2.0,MEDIUM,12.0,True,1,11.0,True,,74.841,False,False,17.5,30.8,68.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,32.0,2.0,MEDIUM,13.0,True,1,11.0,True,,75.692,False,False,17.4,30.9,68.0,929.7,1.1,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,33.0,2.0,MEDIUM,14.0,True,1,11.0,True,,75.093,False,False,17.5,30.9,68.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,34.0,2.0,MEDIUM,15.0,True,1,11.0,True,,75.224,False,False,17.4,30.4,68.0,929.6,1.7,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,35.0,2.0,MEDIUM,16.0,True,1,10.0,True,,75.422,False,False,17.4,30.3,69.0,929.6,2.4,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,36.0,2.0,MEDIUM,17.0,True,1,10.0,True,,75.546,False,False,17.4,30.3,69.0,929.6,1.3,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,37.0,2.0,MEDIUM,18.0,True,1,8.0,True,,75.793,False,False,17.3,30.3,70.0,929.6,1.7,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,38.0,2.0,MEDIUM,19.0,True,1,8.0,True,,74.837,False,False,17.3,30.2,71.0,929.5,1.0,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,39.0,2.0,MEDIUM,20.0,True,1,6.0,True,,74.629,False,False,17.2,30.2,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,40.0,2.0,MEDIUM,21.0,True,1,7.0,True,,74.674,False,False,17.2,30.1,71.0,929.6,1.4,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,41.0,2.0,MEDIUM,22.0,True,1,7.0,True,,75.305,False,False,17.2,30.3,70.0,929.4,1.0,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,42.0,2.0,MEDIUM,23.0,True,1,7.0,True,,74.733,False,False,17.2,30.2,71.0,929.4,1.7,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,43.0,2.0,MEDIUM,24.0,True,1,6.0,True,,74.44,False,False,17.2,30.2,71.0,929.4,1.3,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,44.0,2.0,MEDIUM,25.0,True,1,6.0,True,,74.599,False,False,17.2,30.2,71.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,45.0,2.0,MEDIUM,26.0,True,1,6.0,True,,74.542,False,False,17.2,30.2,71.0,929.5,1.8,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,46.0,2.0,MEDIUM,27.0,True,1,6.0,True,,74.951,False,False,17.1,30.2,71.0,929.5,1.6,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,47.0,2.0,MEDIUM,28.0,True,1,6.0,True,,75.062,False,False,17.1,30.3,71.0,929.3,1.1,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,48.0,2.0,MEDIUM,29.0,True,1,5.0,True,,74.925,False,False,17.1,30.6,70.0,929.4,0.9,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,49.0,2.0,MEDIUM,30.0,True,1,4.0,True,,74.908,False,False,17.2,30.6,69.0,929.4,1.0,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,50.0,2.0,MEDIUM,31.0,True,1,5.0,True,,75.648,False,False,17.2,30.4,70.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,51.0,2.0,MEDIUM,32.0,True,1,6.0,True,,75.59,False,False,17.3,30.6,70.0,929.4,1.3,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,52.0,2.0,MEDIUM,33.0,True,1,5.0,True,,74.871,False,False,17.4,30.8,71.0,929.4,2.7,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,53.0,2.0,MEDIUM,34.0,True,1,5.0,True,,74.954,False,False,17.5,31.2,71.0,929.4,1.2,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,54.0,2.0,MEDIUM,35.0,True,1,5.0,True,,75.38,False,False,17.5,31.4,70.0,929.4,1.7,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,55.0,2.0,MEDIUM,36.0,True,1,6.0,True,,75.911,False,False,17.5,31.4,70.0,929.4,0.9,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,56.0,2.0,MEDIUM,37.0,True,1,6.0,True,,75.363,False,False,17.4,31.5,70.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,57.0,2.0,MEDIUM,38.0,True,1,7.0,True,,76.131,False,False,17.4,31.4,70.0,929.4,2.0,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,58.0,2.0,MEDIUM,39.0,True,1,7.0,True,,75.259,False,False,17.5,31.1,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,59.0,2.0,MEDIUM,40.0,True,1,7.0,True,,75.195,False,False,17.4,31.4,71.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,60.0,2.0,MEDIUM,41.0,True,1,7.0,True,,75.417,False,False,17.5,31.8,70.0,929.4,1.8,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,61.0,2.0,MEDIUM,42.0,True,1,7.0,True,,75.503,False,False,17.5,31.8,70.0,929.4,2.8,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,62.0,2.0,MEDIUM,43.0,True,1,7.0,True,,75.266,False,False,17.3,31.2,72.0,929.5,1.8,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,63.0,2.0,MEDIUM,44.0,True,1,7.0,True,,75.154,False,False,17.2,31.0,72.0,929.5,2.7,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,64.0,2.0,MEDIUM,45.0,True,1,7.0,True,,74.981,False,False,17.3,31.0,72.0,929.5,2.5,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,65.0,2.0,MEDIUM,46.0,True,1,7.0,True,,75.385,False,False,17.3,30.9,72.0,929.5,1.4,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,66.0,2.0,MEDIUM,47.0,True,1,7.0,True,,76.435,False,False,17.3,31.0,72.0,929.4,1.4,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,67.0,2.0,MEDIUM,48.0,True,1,7.0,True,,75.555,False,False,17.3,31.0,72.0,929.4,2.1,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,68.0,2.0,MEDIUM,49.0,True,1,7.0,True,,75.364,False,False,17.2,31.0,72.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,69.0,2.0,MEDIUM,50.0,True,1,7.0,True,,75.584,False,False,17.2,31.2,71.0,929.4,1.8,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,70.0,2.0,MEDIUM,51.0,True,1,7.0,True,,75.815,False,False,17.2,31.3,72.0,929.5,1.9,False,2025,21,São Paulo Grand Prix
+LAW,Racing Bulls,71.0,2.0,MEDIUM,52.0,True,1,7.0,True,,77.103,False,False,17.4,31.5,71.0,929.5,1.1,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,1.0,1.0,HARD,1.0,True,12,19.0,False,,88.381,False,True,17.5,30.8,69.0,929.8,0.4,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,2.0,1.0,HARD,2.0,True,24,18.0,False,,120.336,False,False,17.5,30.7,70.0,929.8,1.9,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,3.0,1.0,HARD,3.0,True,4,17.0,False,,108.726,False,False,17.5,30.5,70.0,929.8,1.4,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,4.0,1.0,HARD,4.0,True,4,17.0,False,,106.784,False,False,17.4,30.5,70.0,929.9,1.3,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,5.0,1.0,HARD,5.0,True,41,17.0,False,,107.402,False,False,17.4,30.5,71.0,929.9,1.3,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,6.0,1.0,HARD,6.0,True,12,16.0,True,,79.208,False,False,17.3,30.5,71.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,7.0,1.0,HARD,7.0,True,26,15.0,False,,105.147,False,False,17.3,30.3,71.0,929.9,1.7,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,8.0,1.0,HARD,8.0,True,671,16.0,False,,101.912,True,False,17.2,30.5,71.0,929.9,1.0,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,9.0,2.0,MEDIUM,1.0,True,1,18.0,False,,93.352,False,True,17.3,30.2,70.0,929.9,1.5,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,10.0,2.0,MEDIUM,2.0,True,1,18.0,True,,73.481,False,False,17.3,30.1,70.0,929.9,0.9,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,11.0,2.0,MEDIUM,3.0,True,1,18.0,True,,74.204,False,False,17.3,30.1,69.0,929.9,2.1,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,12.0,2.0,MEDIUM,4.0,True,1,18.0,True,,74.512,False,False,17.3,30.2,69.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,13.0,2.0,MEDIUM,5.0,True,1,18.0,True,,74.672,False,False,17.4,30.3,69.0,929.8,1.2,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,14.0,2.0,MEDIUM,6.0,True,1,18.0,True,,75.017,False,False,17.5,30.4,69.0,929.8,0.9,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,15.0,2.0,MEDIUM,7.0,True,1,17.0,True,,75.234,False,False,17.5,30.7,68.0,929.8,0.6,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,16.0,2.0,MEDIUM,8.0,True,1,17.0,True,,75.144,False,False,17.5,30.7,68.0,929.8,1.5,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,17.0,2.0,MEDIUM,9.0,True,1,17.0,True,,75.583,False,False,17.6,30.8,68.0,929.7,0.4,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,18.0,2.0,MEDIUM,10.0,True,1,16.0,True,,75.518,False,False,17.6,30.9,68.0,929.7,1.9,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,19.0,2.0,MEDIUM,11.0,True,1,14.0,True,,75.803,False,False,17.6,31.3,68.0,929.7,1.5,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,20.0,2.0,MEDIUM,12.0,True,1,13.0,True,,75.177,False,False,17.6,31.3,68.0,929.7,2.2,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,21.0,2.0,MEDIUM,13.0,True,1,13.0,True,,75.094,False,False,17.6,31.4,69.0,929.7,1.3,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,22.0,2.0,MEDIUM,14.0,True,1,16.0,True,,77.174,False,False,17.7,31.7,67.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,23.0,2.0,MEDIUM,15.0,True,1,17.0,True,,75.889,False,False,17.7,31.7,67.0,929.6,1.9,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,24.0,2.0,MEDIUM,16.0,True,1,17.0,True,,75.375,False,False,17.7,31.5,68.0,929.6,1.3,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,25.0,2.0,MEDIUM,17.0,True,1,16.0,True,,75.485,False,False,17.7,31.1,67.0,929.7,1.6,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,26.0,2.0,MEDIUM,18.0,True,1,16.0,True,,75.497,False,False,17.6,30.8,69.0,929.7,1.8,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,27.0,2.0,MEDIUM,19.0,True,1,16.0,True,,75.483,False,False,17.6,31.0,68.0,929.7,1.5,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,28.0,2.0,MEDIUM,20.0,True,1,16.0,True,,75.502,False,False,17.5,31.1,68.0,929.7,1.7,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,29.0,2.0,MEDIUM,21.0,True,1,15.0,True,,75.636,False,False,17.5,31.2,68.0,929.6,1.4,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,30.0,2.0,MEDIUM,22.0,True,1,13.0,True,,75.355,False,False,17.5,31.0,67.0,929.6,1.1,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,31.0,2.0,MEDIUM,23.0,True,1,13.0,True,,75.335,False,False,17.5,30.8,68.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,32.0,2.0,MEDIUM,24.0,True,1,13.0,True,,75.371,False,False,17.4,30.9,68.0,929.7,1.1,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,33.0,2.0,MEDIUM,25.0,True,1,13.0,True,,75.144,False,False,17.5,30.9,68.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,34.0,2.0,MEDIUM,26.0,True,1,13.0,True,,75.523,False,False,17.4,30.4,68.0,929.6,1.7,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,35.0,2.0,MEDIUM,27.0,True,1,13.0,True,,75.595,False,False,17.4,30.3,69.0,929.6,2.4,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,36.0,2.0,MEDIUM,28.0,True,1,12.0,True,,75.277,False,False,17.4,30.3,69.0,929.6,1.3,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,37.0,2.0,MEDIUM,29.0,True,1,11.0,True,,75.289,False,False,17.3,30.3,70.0,929.6,1.7,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,38.0,2.0,MEDIUM,30.0,True,1,9.0,True,,75.165,False,False,17.3,30.2,71.0,929.5,1.0,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,39.0,2.0,MEDIUM,31.0,True,1,9.0,True,,75.32,False,False,17.2,30.2,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,40.0,2.0,MEDIUM,32.0,True,1,8.0,True,,75.388,False,False,17.2,30.1,71.0,929.6,1.4,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,41.0,2.0,MEDIUM,33.0,True,1,8.0,True,,75.11,False,False,17.2,30.3,70.0,929.4,1.0,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,42.0,2.0,MEDIUM,34.0,True,1,8.0,True,,75.165,False,False,17.2,30.2,71.0,929.4,1.7,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,43.0,2.0,MEDIUM,35.0,True,1,7.0,True,,75.009,False,False,17.2,30.2,71.0,929.4,1.3,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,44.0,2.0,MEDIUM,36.0,True,1,7.0,True,,75.19,False,False,17.2,30.2,71.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,45.0,2.0,MEDIUM,37.0,True,1,7.0,True,,75.067,False,False,17.2,30.2,71.0,929.5,1.8,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,46.0,2.0,MEDIUM,38.0,True,1,7.0,True,,75.097,False,False,17.1,30.2,71.0,929.5,1.6,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,47.0,2.0,MEDIUM,39.0,True,1,10.0,False,,80.583,True,False,17.1,30.3,71.0,929.3,1.1,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,48.0,3.0,MEDIUM,1.0,True,1,14.0,False,,92.569,False,True,17.1,30.6,70.0,929.4,0.9,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,49.0,3.0,MEDIUM,2.0,True,1,14.0,True,,73.688,False,False,17.2,30.5,69.0,929.4,2.2,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,50.0,3.0,MEDIUM,3.0,True,1,14.0,True,,73.571,False,False,17.2,30.4,70.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,51.0,3.0,MEDIUM,4.0,True,1,14.0,True,,73.745,False,False,17.3,30.6,70.0,929.4,1.3,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,52.0,3.0,MEDIUM,5.0,True,1,14.0,True,,73.61,False,False,17.5,31.2,71.0,929.4,1.2,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,53.0,3.0,MEDIUM,6.0,True,1,14.0,True,,73.767,False,False,17.5,31.4,70.0,929.5,1.9,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,54.0,3.0,MEDIUM,7.0,True,1,14.0,True,,73.816,False,False,17.5,31.4,70.0,929.4,1.7,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,55.0,3.0,MEDIUM,8.0,True,1,13.0,True,,73.974,False,False,17.5,31.4,70.0,929.4,0.9,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,56.0,3.0,MEDIUM,9.0,True,1,12.0,True,,73.749,False,False,17.4,31.5,70.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,57.0,3.0,MEDIUM,10.0,True,1,12.0,True,,73.923,False,False,17.5,31.1,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,58.0,3.0,MEDIUM,11.0,True,1,12.0,True,,73.987,False,False,17.5,31.1,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,59.0,3.0,MEDIUM,12.0,True,1,12.0,True,,73.875,False,False,17.4,31.4,71.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,60.0,3.0,MEDIUM,13.0,True,1,12.0,True,,74.04,False,False,17.5,31.8,70.0,929.4,1.8,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,61.0,3.0,MEDIUM,14.0,True,1,12.0,True,,73.778,False,False,17.4,31.2,72.0,929.4,2.9,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,62.0,3.0,MEDIUM,15.0,True,1,12.0,True,,73.924,False,False,17.3,31.2,72.0,929.5,1.8,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,63.0,3.0,MEDIUM,16.0,True,1,12.0,True,,74.051,False,False,17.2,31.0,72.0,929.5,2.7,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,64.0,3.0,MEDIUM,17.0,True,1,12.0,True,,73.912,False,False,17.3,31.0,72.0,929.5,2.5,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,65.0,3.0,MEDIUM,18.0,True,1,12.0,True,,73.907,False,False,17.2,31.0,72.0,929.5,1.6,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,66.0,3.0,MEDIUM,19.0,True,1,12.0,True,,74.65,False,False,17.3,31.0,72.0,929.4,1.4,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,67.0,3.0,MEDIUM,20.0,True,1,11.0,True,,74.487,False,False,17.3,31.0,72.0,929.4,2.1,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,68.0,3.0,MEDIUM,21.0,True,1,11.0,True,,73.993,False,False,17.2,31.0,72.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,69.0,3.0,MEDIUM,22.0,True,1,11.0,True,,75.114,False,False,17.2,31.3,71.0,929.5,1.4,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,70.0,3.0,MEDIUM,23.0,True,1,12.0,True,,76.387,False,False,17.2,31.3,72.0,929.5,1.9,False,2025,21,São Paulo Grand Prix
+OCO,Haas F1 Team,71.0,3.0,MEDIUM,24.0,True,1,12.0,True,,77.064,False,False,17.4,31.5,71.0,929.5,1.1,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,1.0,1.0,MEDIUM,1.0,True,12,1.0,False,,78.067,False,False,17.5,30.8,69.0,929.8,0.4,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,2.0,1.0,MEDIUM,2.0,True,24,1.0,False,,101.996,False,False,17.5,30.7,70.0,929.8,1.9,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,3.0,1.0,MEDIUM,3.0,True,4,1.0,False,,114.6,False,False,17.5,30.6,70.0,929.9,1.1,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,4.0,1.0,MEDIUM,4.0,True,4,1.0,False,,109.769,False,False,17.4,30.5,70.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,5.0,1.0,MEDIUM,5.0,True,41,1.0,False,,123.59,False,False,17.4,30.5,71.0,929.9,1.3,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,6.0,1.0,MEDIUM,6.0,True,12,1.0,True,,74.539,False,False,17.3,30.5,71.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,7.0,1.0,MEDIUM,7.0,True,26,1.0,False,,100.233,False,False,17.3,30.4,70.0,929.8,2.0,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,8.0,1.0,MEDIUM,8.0,True,671,1.0,False,,102.681,False,False,17.2,30.5,71.0,929.9,1.0,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,9.0,1.0,MEDIUM,9.0,True,1,1.0,True,,73.489,False,False,17.3,30.2,70.0,929.9,1.5,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,10.0,1.0,MEDIUM,10.0,True,1,1.0,True,,73.773,False,False,17.3,30.1,70.0,929.8,0.9,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,11.0,1.0,MEDIUM,11.0,True,1,1.0,True,,74.357,False,False,17.3,30.1,70.0,929.9,0.9,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,12.0,1.0,MEDIUM,12.0,True,1,1.0,True,,74.36,False,False,17.3,30.2,69.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,13.0,1.0,MEDIUM,13.0,True,1,1.0,True,,74.631,False,False,17.4,30.3,69.0,929.8,1.2,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,14.0,1.0,MEDIUM,14.0,True,1,1.0,True,,74.74,False,False,17.5,30.4,69.0,929.8,1.3,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,15.0,1.0,MEDIUM,15.0,True,1,1.0,True,,74.572,False,False,17.5,30.4,69.0,929.8,0.9,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,16.0,1.0,MEDIUM,16.0,True,1,1.0,True,,74.831,False,False,17.5,30.7,68.0,929.8,0.6,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,17.0,1.0,MEDIUM,17.0,True,1,1.0,True,,74.771,False,False,17.6,30.8,68.0,929.7,0.4,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,18.0,1.0,MEDIUM,18.0,True,1,1.0,True,,74.773,False,False,17.6,31.0,67.0,929.8,2.0,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,19.0,1.0,MEDIUM,19.0,True,1,1.0,True,,74.807,False,False,17.6,30.9,68.0,929.7,1.9,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,20.0,1.0,MEDIUM,20.0,True,1,1.0,True,,74.899,False,False,17.6,31.3,68.0,929.7,1.5,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,21.0,1.0,MEDIUM,21.0,True,1,1.0,True,,74.642,False,False,17.6,31.4,69.0,929.7,1.3,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,22.0,1.0,MEDIUM,22.0,True,1,1.0,True,,74.742,False,False,17.7,31.4,68.0,929.7,1.1,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,23.0,1.0,MEDIUM,23.0,True,1,1.0,True,,74.85,False,False,17.7,31.7,67.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,24.0,1.0,MEDIUM,24.0,True,1,1.0,True,,74.759,False,False,17.7,31.7,67.0,929.6,1.9,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,25.0,1.0,MEDIUM,25.0,True,1,1.0,True,,74.977,False,False,17.7,31.1,67.0,929.7,1.6,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,26.0,1.0,MEDIUM,26.0,True,1,1.0,True,,75.031,False,False,17.7,31.1,67.0,929.6,1.6,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,27.0,1.0,MEDIUM,27.0,True,1,1.0,True,,74.801,False,False,17.6,30.8,69.0,929.7,1.8,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,28.0,1.0,MEDIUM,28.0,True,1,1.0,True,,74.887,False,False,17.6,31.0,68.0,929.7,1.5,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,29.0,1.0,MEDIUM,29.0,True,1,1.0,True,,74.685,False,False,17.5,31.2,68.0,929.6,1.4,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,30.0,1.0,MEDIUM,30.0,True,1,1.0,False,,78.72,True,False,17.5,31.1,68.0,929.6,0.7,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,31.0,2.0,SOFT,4.0,False,1,4.0,False,,92.876,False,True,17.5,31.0,67.0,929.6,1.1,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,32.0,2.0,SOFT,5.0,False,1,3.0,True,,74.233,False,False,17.4,30.9,68.0,929.7,1.1,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,33.0,2.0,SOFT,6.0,False,1,3.0,True,,74.187,False,False,17.5,30.9,68.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,34.0,2.0,SOFT,7.0,False,1,2.0,True,,74.217,False,False,17.5,30.8,68.0,929.6,0.6,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,35.0,2.0,SOFT,8.0,False,1,2.0,True,,74.147,False,False,17.4,30.3,69.0,929.6,2.4,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,36.0,2.0,SOFT,9.0,False,1,2.0,True,,73.968,False,False,17.4,30.3,69.0,929.6,1.3,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,37.0,2.0,SOFT,10.0,False,1,2.0,True,,74.187,False,False,17.3,30.3,70.0,929.6,1.7,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,38.0,2.0,SOFT,11.0,False,1,2.0,True,,74.275,False,False,17.3,30.3,70.0,929.6,2.4,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,39.0,2.0,SOFT,12.0,False,1,1.0,True,,74.304,False,False,17.3,30.2,71.0,929.5,1.0,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,40.0,2.0,SOFT,13.0,False,1,1.0,True,,74.355,False,False,17.2,30.1,71.0,929.6,1.4,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,41.0,2.0,SOFT,14.0,False,1,1.0,True,,74.495,False,False,17.2,30.3,70.0,929.4,1.0,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,42.0,2.0,SOFT,15.0,False,1,1.0,True,,74.493,False,False,17.2,30.3,70.0,929.5,1.2,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,43.0,2.0,SOFT,16.0,False,1,1.0,True,,74.434,False,False,17.2,30.2,71.0,929.4,1.7,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,44.0,2.0,SOFT,17.0,False,1,1.0,True,,74.371,False,False,17.2,30.2,71.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,45.0,2.0,SOFT,18.0,False,1,1.0,True,,74.431,False,False,17.2,30.2,71.0,929.5,1.8,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,46.0,2.0,SOFT,19.0,False,1,1.0,True,,74.452,False,False,17.1,30.0,71.0,929.5,2.0,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,47.0,2.0,SOFT,20.0,False,1,1.0,True,,74.51,False,False,17.1,30.2,71.0,929.5,1.6,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,48.0,2.0,SOFT,21.0,False,1,1.0,True,,74.386,False,False,17.1,30.6,70.0,929.4,0.9,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,49.0,2.0,SOFT,22.0,False,1,1.0,True,,74.379,False,False,17.2,30.6,69.0,929.4,1.0,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,50.0,2.0,SOFT,23.0,False,1,1.0,False,,77.963,True,False,17.2,30.5,69.0,929.4,2.2,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,51.0,3.0,MEDIUM,10.0,False,1,3.0,False,,92.381,False,True,17.2,30.4,70.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,52.0,3.0,MEDIUM,11.0,False,1,2.0,True,,73.632,False,False,17.4,30.8,71.0,929.4,2.7,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,53.0,3.0,MEDIUM,12.0,False,1,2.0,True,,73.611,False,False,17.5,31.2,71.0,929.4,1.2,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,54.0,3.0,MEDIUM,13.0,False,1,2.0,True,,73.471,False,False,17.5,31.4,70.0,929.5,1.9,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,55.0,3.0,MEDIUM,14.0,False,1,1.0,True,,73.808,False,False,17.5,31.4,70.0,929.4,0.9,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,56.0,3.0,MEDIUM,15.0,False,1,1.0,True,,73.371,False,False,17.4,31.5,70.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,57.0,3.0,MEDIUM,16.0,False,1,1.0,True,,73.356,False,False,17.4,31.4,70.0,929.4,2.0,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,58.0,3.0,MEDIUM,17.0,False,1,1.0,True,,73.35,False,False,17.5,31.1,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,59.0,3.0,MEDIUM,18.0,False,1,1.0,True,,73.596,False,False,17.4,31.4,71.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,60.0,3.0,MEDIUM,19.0,False,1,1.0,True,,73.526,False,False,17.5,31.8,70.0,929.4,1.8,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,61.0,3.0,MEDIUM,20.0,False,1,1.0,True,,73.447,False,False,17.5,31.8,70.0,929.4,2.8,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,62.0,3.0,MEDIUM,21.0,False,1,1.0,True,,73.689,False,False,17.4,31.2,72.0,929.4,2.9,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,63.0,3.0,MEDIUM,22.0,False,1,1.0,True,,73.211,False,False,17.3,31.2,72.0,929.5,1.8,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,64.0,3.0,MEDIUM,23.0,False,1,1.0,True,,73.177,False,False,17.3,31.0,72.0,929.5,2.5,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,65.0,3.0,MEDIUM,24.0,False,1,1.0,True,,73.346,False,False,17.3,30.9,72.0,929.5,1.4,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,66.0,3.0,MEDIUM,25.0,False,1,1.0,True,,73.04,False,False,17.2,31.0,72.0,929.5,1.6,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,67.0,3.0,MEDIUM,26.0,False,1,1.0,True,,73.637,False,False,17.3,31.0,72.0,929.4,1.4,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,68.0,3.0,MEDIUM,27.0,False,1,1.0,True,,73.411,False,False,17.2,31.0,72.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,69.0,3.0,MEDIUM,28.0,False,1,1.0,True,,73.297,False,False,17.2,31.2,71.0,929.4,1.8,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,70.0,3.0,MEDIUM,29.0,False,1,1.0,True,,73.567,False,False,17.2,31.3,71.0,929.5,1.4,False,2025,21,São Paulo Grand Prix
+NOR,McLaren,71.0,3.0,MEDIUM,30.0,False,1,1.0,True,,73.437,False,False,17.2,31.3,72.0,929.5,1.9,False,2025,21,São Paulo Grand Prix
+COL,Alpine,1.0,1.0,MEDIUM,1.0,True,12,16.0,False,,86.575,False,False,17.5,30.8,69.0,929.8,0.4,False,2025,21,São Paulo Grand Prix
+COL,Alpine,2.0,1.0,MEDIUM,2.0,True,24,15.0,False,,118.185,False,False,17.5,30.7,70.0,929.8,1.9,False,2025,21,São Paulo Grand Prix
+COL,Alpine,3.0,1.0,MEDIUM,3.0,True,4,15.0,False,,109.957,False,False,17.5,30.5,70.0,929.8,1.4,False,2025,21,São Paulo Grand Prix
+COL,Alpine,4.0,1.0,MEDIUM,4.0,True,4,15.0,False,,106.598,False,False,17.4,30.5,70.0,929.9,1.3,False,2025,21,São Paulo Grand Prix
+COL,Alpine,5.0,1.0,MEDIUM,5.0,True,41,14.0,False,,109.687,False,False,17.4,30.5,71.0,929.9,1.3,False,2025,21,São Paulo Grand Prix
+COL,Alpine,6.0,1.0,MEDIUM,6.0,True,12,14.0,True,,79.463,False,False,17.3,30.5,71.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+COL,Alpine,7.0,1.0,MEDIUM,7.0,True,26,13.0,False,,104.125,False,False,17.3,30.3,71.0,929.9,1.7,False,2025,21,São Paulo Grand Prix
+COL,Alpine,8.0,1.0,MEDIUM,8.0,True,671,14.0,False,,98.845,False,False,17.2,30.5,71.0,929.9,1.0,False,2025,21,São Paulo Grand Prix
+COL,Alpine,9.0,1.0,MEDIUM,9.0,True,1,14.0,True,,75.51,False,False,17.3,30.2,70.0,929.9,1.5,False,2025,21,São Paulo Grand Prix
+COL,Alpine,10.0,1.0,MEDIUM,10.0,True,1,14.0,True,,75.342,False,False,17.3,30.1,70.0,929.8,0.9,False,2025,21,São Paulo Grand Prix
+COL,Alpine,11.0,1.0,MEDIUM,11.0,True,1,14.0,True,,75.439,False,False,17.3,30.1,70.0,929.9,0.9,False,2025,21,São Paulo Grand Prix
+COL,Alpine,12.0,1.0,MEDIUM,12.0,True,1,14.0,True,,75.489,False,False,17.3,30.2,69.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+COL,Alpine,13.0,1.0,MEDIUM,13.0,True,1,15.0,True,,76.069,False,False,17.4,30.3,69.0,929.8,1.2,False,2025,21,São Paulo Grand Prix
+COL,Alpine,14.0,1.0,MEDIUM,14.0,True,1,15.0,True,,76.473,False,False,17.5,30.4,69.0,929.8,1.3,False,2025,21,São Paulo Grand Prix
+COL,Alpine,15.0,1.0,MEDIUM,15.0,True,1,15.0,True,,76.704,False,False,17.5,30.7,68.0,929.8,0.6,False,2025,21,São Paulo Grand Prix
+COL,Alpine,16.0,1.0,MEDIUM,16.0,True,1,15.0,True,,76.245,False,False,17.5,30.7,68.0,929.8,1.5,False,2025,21,São Paulo Grand Prix
+COL,Alpine,17.0,1.0,MEDIUM,17.0,True,1,15.0,True,,76.103,False,False,17.6,30.8,68.0,929.7,0.4,False,2025,21,São Paulo Grand Prix
+COL,Alpine,18.0,1.0,MEDIUM,18.0,True,1,13.0,True,,75.752,False,False,17.6,31.0,67.0,929.8,2.0,False,2025,21,São Paulo Grand Prix
+COL,Alpine,19.0,1.0,MEDIUM,19.0,True,1,11.0,True,,75.867,False,False,17.6,31.3,68.0,929.7,1.5,False,2025,21,São Paulo Grand Prix
+COL,Alpine,20.0,1.0,MEDIUM,20.0,True,1,10.0,True,,75.94,False,False,17.6,31.3,68.0,929.7,2.2,False,2025,21,São Paulo Grand Prix
+COL,Alpine,21.0,1.0,MEDIUM,21.0,True,1,10.0,True,,75.943,False,False,17.6,31.4,69.0,929.7,1.3,False,2025,21,São Paulo Grand Prix
+COL,Alpine,22.0,1.0,MEDIUM,22.0,True,1,9.0,True,,76.161,False,False,17.7,31.4,68.0,929.7,1.1,False,2025,21,São Paulo Grand Prix
+COL,Alpine,23.0,1.0,MEDIUM,23.0,True,1,10.0,True,,76.066,False,False,17.7,31.7,67.0,929.6,1.9,False,2025,21,São Paulo Grand Prix
+COL,Alpine,24.0,1.0,MEDIUM,24.0,True,1,9.0,True,,76.443,False,False,17.7,31.5,68.0,929.6,1.3,False,2025,21,São Paulo Grand Prix
+COL,Alpine,25.0,1.0,MEDIUM,25.0,True,1,9.0,True,,75.987,False,False,17.7,31.1,67.0,929.7,1.6,False,2025,21,São Paulo Grand Prix
+COL,Alpine,26.0,1.0,MEDIUM,26.0,True,1,9.0,True,,76.006,False,False,17.7,31.1,67.0,929.6,1.6,False,2025,21,São Paulo Grand Prix
+COL,Alpine,27.0,1.0,MEDIUM,27.0,True,1,10.0,True,,76.581,False,False,17.6,31.0,68.0,929.7,1.5,False,2025,21,São Paulo Grand Prix
+COL,Alpine,28.0,1.0,MEDIUM,28.0,True,1,9.0,True,,76.059,False,False,17.5,31.1,68.0,929.7,1.7,False,2025,21,São Paulo Grand Prix
+COL,Alpine,29.0,1.0,MEDIUM,29.0,True,1,12.0,False,,79.686,True,False,17.5,31.2,68.0,929.6,1.4,False,2025,21,São Paulo Grand Prix
+COL,Alpine,30.0,2.0,SOFT,1.0,True,1,16.0,False,,92.679,False,True,17.5,31.0,67.0,929.6,1.1,False,2025,21,São Paulo Grand Prix
+COL,Alpine,31.0,2.0,SOFT,2.0,True,1,16.0,True,,74.429,False,False,17.5,30.8,68.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+COL,Alpine,32.0,2.0,SOFT,3.0,True,1,16.0,True,,74.301,False,False,17.4,30.9,68.0,929.7,1.1,False,2025,21,São Paulo Grand Prix
+COL,Alpine,33.0,2.0,SOFT,4.0,True,1,15.0,True,,74.622,False,False,17.5,30.8,68.0,929.6,0.6,False,2025,21,São Paulo Grand Prix
+COL,Alpine,34.0,2.0,SOFT,5.0,True,1,15.0,True,,74.573,False,False,17.4,30.4,68.0,929.6,1.7,False,2025,21,São Paulo Grand Prix
+COL,Alpine,35.0,2.0,SOFT,6.0,True,1,15.0,True,,74.504,False,False,17.4,30.3,69.0,929.6,2.4,False,2025,21,São Paulo Grand Prix
+COL,Alpine,36.0,2.0,SOFT,7.0,True,1,14.0,True,,74.751,False,False,17.4,30.3,69.0,929.6,1.3,False,2025,21,São Paulo Grand Prix
+COL,Alpine,37.0,2.0,SOFT,8.0,True,1,13.0,True,,74.417,False,False,17.3,30.3,70.0,929.6,2.4,False,2025,21,São Paulo Grand Prix
+COL,Alpine,38.0,2.0,SOFT,9.0,True,1,14.0,True,,76.046,False,False,17.3,30.2,71.0,929.5,1.0,False,2025,21,São Paulo Grand Prix
+COL,Alpine,39.0,2.0,SOFT,10.0,True,1,13.0,True,,74.745,False,False,17.2,30.2,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+COL,Alpine,40.0,2.0,SOFT,11.0,True,1,12.0,True,,74.663,False,False,17.2,30.1,71.0,929.6,1.4,False,2025,21,São Paulo Grand Prix
+COL,Alpine,41.0,2.0,SOFT,12.0,True,1,12.0,True,,74.97,False,False,17.2,30.3,70.0,929.5,1.2,False,2025,21,São Paulo Grand Prix
+COL,Alpine,42.0,2.0,SOFT,13.0,True,1,13.0,True,,76.38,False,False,17.2,30.2,71.0,929.4,1.7,False,2025,21,São Paulo Grand Prix
+COL,Alpine,43.0,2.0,SOFT,14.0,True,1,16.0,False,,79.598,True,False,17.2,30.2,71.0,929.4,1.3,False,2025,21,São Paulo Grand Prix
+COL,Alpine,44.0,3.0,MEDIUM,1.0,True,1,17.0,False,,94.676,False,True,17.2,30.2,71.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+COL,Alpine,45.0,3.0,MEDIUM,2.0,True,1,17.0,True,,72.816,False,False,17.1,30.0,71.0,929.5,2.0,False,2025,21,São Paulo Grand Prix
+COL,Alpine,46.0,3.0,MEDIUM,3.0,True,1,17.0,True,,73.363,False,False,17.1,30.2,71.0,929.5,1.6,False,2025,21,São Paulo Grand Prix
+COL,Alpine,47.0,3.0,MEDIUM,4.0,True,1,17.0,True,,74.181,False,False,17.1,30.3,71.0,929.3,1.1,False,2025,21,São Paulo Grand Prix
+COL,Alpine,48.0,3.0,MEDIUM,5.0,True,1,16.0,True,,74.034,False,False,17.2,30.6,69.0,929.4,1.0,False,2025,21,São Paulo Grand Prix
+COL,Alpine,49.0,3.0,MEDIUM,6.0,True,1,16.0,True,,73.795,False,False,17.2,30.5,69.0,929.4,2.2,False,2025,21,São Paulo Grand Prix
+COL,Alpine,50.0,3.0,MEDIUM,7.0,True,1,16.0,True,,73.794,False,False,17.2,30.4,70.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+COL,Alpine,51.0,3.0,MEDIUM,8.0,True,1,16.0,True,,74.037,False,False,17.3,30.6,70.0,929.4,1.3,False,2025,21,São Paulo Grand Prix
+COL,Alpine,52.0,3.0,MEDIUM,9.0,True,1,16.0,True,,74.134,False,False,17.5,31.2,71.0,929.4,1.2,False,2025,21,São Paulo Grand Prix
+COL,Alpine,53.0,3.0,MEDIUM,10.0,True,1,16.0,True,,74.124,False,False,17.5,31.4,70.0,929.5,1.9,False,2025,21,São Paulo Grand Prix
+COL,Alpine,54.0,3.0,MEDIUM,11.0,True,1,16.0,True,,74.044,False,False,17.5,31.4,70.0,929.4,1.7,False,2025,21,São Paulo Grand Prix
+COL,Alpine,55.0,3.0,MEDIUM,12.0,True,1,15.0,True,,74.112,False,False,17.5,31.4,70.0,929.4,0.9,False,2025,21,São Paulo Grand Prix
+COL,Alpine,56.0,3.0,MEDIUM,13.0,True,1,14.0,True,,74.02,False,False,17.4,31.4,70.0,929.4,2.0,False,2025,21,São Paulo Grand Prix
+COL,Alpine,57.0,3.0,MEDIUM,14.0,True,1,14.0,True,,74.127,False,False,17.5,31.1,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+COL,Alpine,58.0,3.0,MEDIUM,15.0,True,1,14.0,True,,73.967,False,False,17.5,31.1,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+COL,Alpine,59.0,3.0,MEDIUM,16.0,True,1,15.0,True,,74.908,False,False,17.4,31.4,71.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+COL,Alpine,60.0,3.0,MEDIUM,17.0,True,1,15.0,True,,74.497,False,False,17.5,31.8,70.0,929.4,2.8,False,2025,21,São Paulo Grand Prix
+COL,Alpine,61.0,3.0,MEDIUM,18.0,True,1,15.0,True,,74.3,False,False,17.4,31.2,72.0,929.4,2.9,False,2025,21,São Paulo Grand Prix
+COL,Alpine,62.0,3.0,MEDIUM,19.0,True,1,15.0,True,,74.033,False,False,17.3,31.2,72.0,929.5,1.8,False,2025,21,São Paulo Grand Prix
+COL,Alpine,63.0,3.0,MEDIUM,20.0,True,1,15.0,True,,73.953,False,False,17.2,31.0,72.0,929.5,2.7,False,2025,21,São Paulo Grand Prix
+COL,Alpine,64.0,3.0,MEDIUM,21.0,True,1,15.0,True,,73.972,False,False,17.3,31.0,72.0,929.5,2.5,False,2025,21,São Paulo Grand Prix
+COL,Alpine,65.0,3.0,MEDIUM,22.0,True,1,15.0,True,,74.187,False,False,17.2,31.0,72.0,929.5,1.6,False,2025,21,São Paulo Grand Prix
+COL,Alpine,66.0,3.0,MEDIUM,23.0,True,1,15.0,True,,74.003,False,False,17.3,31.0,72.0,929.4,1.4,False,2025,21,São Paulo Grand Prix
+COL,Alpine,67.0,3.0,MEDIUM,24.0,True,1,15.0,True,,74.285,False,False,17.3,31.0,72.0,929.4,2.1,False,2025,21,São Paulo Grand Prix
+COL,Alpine,68.0,3.0,MEDIUM,25.0,True,1,15.0,True,,74.11,False,False,17.2,31.0,72.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+COL,Alpine,69.0,3.0,MEDIUM,26.0,True,1,15.0,True,,74.287,False,False,17.2,31.3,71.0,929.5,1.4,False,2025,21,São Paulo Grand Prix
+COL,Alpine,70.0,3.0,MEDIUM,27.0,True,1,15.0,True,,74.779,False,False,17.2,31.3,72.0,929.5,1.9,False,2025,21,São Paulo Grand Prix
+COL,Alpine,71.0,3.0,MEDIUM,28.0,True,1,15.0,True,,74.857,False,False,17.4,31.5,71.0,929.5,1.1,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,1.0,1.0,SOFT,1.0,True,12,17.0,False,,86.869,False,False,17.5,30.8,69.0,929.8,0.4,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,2.0,1.0,SOFT,2.0,True,24,19.0,False,,125.836,True,False,17.5,30.7,70.0,929.8,1.9,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,3.0,2.0,HARD,1.0,True,4,19.0,False,,120.497,False,True,17.5,30.5,70.0,929.8,1.4,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,4.0,2.0,HARD,2.0,True,4,19.0,False,,93.973,False,False,17.4,30.5,70.0,929.9,1.3,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,5.0,2.0,HARD,3.0,True,41,19.0,False,,104.611,False,False,17.4,30.4,71.0,929.9,1.5,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,6.0,2.0,HARD,4.0,True,12,17.0,True,,79.573,False,False,17.3,30.5,71.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,7.0,2.0,HARD,5.0,True,26,16.0,False,,105.18,False,False,17.3,30.3,71.0,929.9,1.7,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,8.0,2.0,HARD,6.0,True,671,15.0,False,,97.867,False,False,17.2,30.5,71.0,929.9,1.0,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,9.0,2.0,HARD,7.0,True,1,15.0,True,,74.982,False,False,17.3,30.2,70.0,929.9,1.5,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,10.0,2.0,HARD,8.0,True,1,15.0,True,,75.019,False,False,17.3,30.1,70.0,929.8,0.9,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,11.0,2.0,HARD,9.0,True,1,15.0,True,,76.074,False,False,17.3,30.1,70.0,929.9,0.9,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,12.0,2.0,HARD,10.0,True,1,15.0,True,,75.606,False,False,17.3,30.2,69.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,13.0,2.0,HARD,11.0,True,1,16.0,True,,76.568,False,False,17.4,30.3,69.0,929.8,1.2,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,14.0,2.0,HARD,12.0,True,1,17.0,False,,80.101,True,False,17.5,30.4,69.0,929.8,1.3,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,15.0,3.0,MEDIUM,1.0,True,1,18.0,False,,92.848,False,True,17.5,30.7,68.0,929.8,0.6,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,16.0,3.0,MEDIUM,2.0,True,1,18.0,True,,74.273,False,False,17.5,30.7,68.0,929.8,1.5,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,17.0,3.0,MEDIUM,3.0,True,1,18.0,True,,74.473,False,False,17.6,30.8,68.0,929.7,0.4,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,18.0,3.0,MEDIUM,4.0,True,1,17.0,True,,74.747,False,False,17.6,30.9,68.0,929.7,1.9,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,19.0,3.0,MEDIUM,5.0,True,1,17.0,True,,75.24,False,False,17.6,31.3,68.0,929.7,1.5,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,20.0,3.0,MEDIUM,6.0,True,1,18.0,True,,76.095,False,False,17.6,31.3,68.0,929.7,2.2,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,21.0,3.0,MEDIUM,7.0,True,1,18.0,True,,75.452,False,False,17.6,31.4,69.0,929.7,1.3,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,22.0,3.0,MEDIUM,8.0,True,1,18.0,True,,75.409,False,False,17.7,31.7,67.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,23.0,3.0,MEDIUM,9.0,True,1,18.0,True,,76.476,False,False,17.7,31.7,67.0,929.6,1.9,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,24.0,3.0,MEDIUM,10.0,True,1,18.0,True,,75.721,False,False,17.7,31.5,68.0,929.6,1.3,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,25.0,3.0,MEDIUM,11.0,True,1,17.0,True,,76.093,False,False,17.7,31.1,67.0,929.7,1.6,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,26.0,3.0,MEDIUM,12.0,True,1,17.0,True,,75.65,False,False,17.6,30.8,69.0,929.7,1.8,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,27.0,3.0,MEDIUM,13.0,True,1,17.0,True,,75.978,False,False,17.6,31.0,68.0,929.7,1.5,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,28.0,3.0,MEDIUM,14.0,True,1,17.0,True,,75.612,False,False,17.5,31.1,68.0,929.7,1.7,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,29.0,3.0,MEDIUM,15.0,True,1,16.0,True,,75.58,False,False,17.5,31.1,68.0,929.6,0.7,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,30.0,3.0,MEDIUM,16.0,True,1,14.0,True,,75.685,False,False,17.5,31.0,67.0,929.6,1.1,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,31.0,3.0,MEDIUM,17.0,True,1,14.0,True,,75.546,False,False,17.5,30.8,68.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,32.0,3.0,MEDIUM,18.0,True,1,15.0,False,,80.294,True,False,17.4,30.9,68.0,929.7,1.1,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,33.0,4.0,MEDIUM,1.0,False,1,18.0,False,,101.262,False,True,17.5,30.8,68.0,929.6,0.6,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,34.0,4.0,MEDIUM,2.0,False,1,18.0,True,,74.832,False,False,17.4,30.4,68.0,929.6,1.7,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,35.0,4.0,MEDIUM,3.0,False,1,18.0,True,,73.844,False,False,17.4,30.3,69.0,929.6,1.3,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,36.0,4.0,MEDIUM,4.0,False,1,18.0,True,,74.279,False,False,17.3,30.3,70.0,929.6,1.7,False,2025,21,São Paulo Grand Prix
+HAM,Ferrari,37.0,4.0,MEDIUM,5.0,False,1,18.0,False,,84.144,True,False,17.3,30.3,70.0,929.6,2.4,False,2025,21,São Paulo Grand Prix
+BOR,Kick Sauber,1.0,1.0,SOFT,1.0,True,12,,False,,,False,False,17.5,30.8,69.0,929.8,0.4,False,2025,21,São Paulo Grand Prix
+SAI,Williams,1.0,1.0,SOFT,1.0,True,12,13.0,False,,84.958,False,False,17.5,30.8,69.0,929.8,0.4,False,2025,21,São Paulo Grand Prix
+SAI,Williams,2.0,1.0,SOFT,2.0,True,24,12.0,False,,112.471,False,False,17.5,30.7,70.0,929.8,1.9,False,2025,21,São Paulo Grand Prix
+SAI,Williams,3.0,1.0,SOFT,3.0,True,4,12.0,False,,112.755,False,False,17.5,30.5,70.0,929.8,1.4,False,2025,21,São Paulo Grand Prix
+SAI,Williams,4.0,1.0,SOFT,4.0,True,4,12.0,False,,107.743,False,False,17.4,30.5,70.0,929.9,1.3,False,2025,21,São Paulo Grand Prix
+SAI,Williams,5.0,1.0,SOFT,5.0,True,41,12.0,False,,112.415,False,False,17.4,30.5,71.0,929.9,1.3,False,2025,21,São Paulo Grand Prix
+SAI,Williams,6.0,1.0,SOFT,6.0,True,12,11.0,True,,78.464,False,False,17.3,30.5,71.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+SAI,Williams,7.0,1.0,SOFT,7.0,True,26,11.0,False,,104.397,False,False,17.3,30.3,71.0,929.9,1.7,False,2025,21,São Paulo Grand Prix
+SAI,Williams,8.0,1.0,SOFT,8.0,True,671,11.0,False,,98.479,False,False,17.2,30.5,71.0,929.9,1.0,False,2025,21,São Paulo Grand Prix
+SAI,Williams,9.0,1.0,SOFT,9.0,True,1,10.0,True,,74.985,False,False,17.3,30.2,70.0,929.9,1.5,False,2025,21,São Paulo Grand Prix
+SAI,Williams,10.0,1.0,SOFT,10.0,True,1,10.0,True,,74.897,False,False,17.3,30.1,70.0,929.8,0.9,False,2025,21,São Paulo Grand Prix
+SAI,Williams,11.0,1.0,SOFT,11.0,True,1,10.0,True,,74.938,False,False,17.3,30.1,70.0,929.9,0.9,False,2025,21,São Paulo Grand Prix
+SAI,Williams,12.0,1.0,SOFT,12.0,True,1,10.0,True,,75.34,False,False,17.3,30.2,69.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+SAI,Williams,13.0,1.0,SOFT,13.0,True,1,10.0,True,,76.07,False,False,17.4,30.3,69.0,929.8,1.2,False,2025,21,São Paulo Grand Prix
+SAI,Williams,14.0,1.0,SOFT,14.0,True,1,10.0,True,,76.225,False,False,17.5,30.4,69.0,929.8,1.3,False,2025,21,São Paulo Grand Prix
+SAI,Williams,15.0,1.0,SOFT,15.0,True,1,10.0,True,,76.055,False,False,17.5,30.4,69.0,929.8,0.9,False,2025,21,São Paulo Grand Prix
+SAI,Williams,16.0,1.0,SOFT,16.0,True,1,10.0,True,,76.123,False,False,17.5,30.7,68.0,929.8,1.5,False,2025,21,São Paulo Grand Prix
+SAI,Williams,17.0,1.0,SOFT,17.0,True,1,14.0,False,,80.066,True,False,17.6,30.8,68.0,929.7,0.4,False,2025,21,São Paulo Grand Prix
+SAI,Williams,18.0,2.0,MEDIUM,1.0,True,1,18.0,False,,94.423,False,True,17.6,31.0,67.0,929.8,2.0,False,2025,21,São Paulo Grand Prix
+SAI,Williams,19.0,2.0,MEDIUM,2.0,True,1,18.0,True,,73.683,False,False,17.6,31.3,68.0,929.7,1.5,False,2025,21,São Paulo Grand Prix
+SAI,Williams,20.0,2.0,MEDIUM,3.0,True,1,17.0,True,,74.472,False,False,17.6,31.3,68.0,929.7,2.2,False,2025,21,São Paulo Grand Prix
+SAI,Williams,21.0,2.0,MEDIUM,4.0,True,1,17.0,True,,74.459,False,False,17.6,31.4,69.0,929.7,1.3,False,2025,21,São Paulo Grand Prix
+SAI,Williams,22.0,2.0,MEDIUM,5.0,True,1,17.0,True,,74.59,False,False,17.7,31.7,67.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+SAI,Williams,23.0,2.0,MEDIUM,6.0,True,1,16.0,True,,74.795,False,False,17.7,31.7,67.0,929.6,1.9,False,2025,21,São Paulo Grand Prix
+SAI,Williams,24.0,2.0,MEDIUM,7.0,True,1,16.0,True,,75.033,False,False,17.7,31.5,68.0,929.6,1.3,False,2025,21,São Paulo Grand Prix
+SAI,Williams,25.0,2.0,MEDIUM,8.0,True,1,15.0,True,,74.902,False,False,17.7,31.1,67.0,929.7,1.6,False,2025,21,São Paulo Grand Prix
+SAI,Williams,26.0,2.0,MEDIUM,9.0,True,1,15.0,True,,75.153,False,False,17.6,30.8,69.0,929.7,1.8,False,2025,21,São Paulo Grand Prix
+SAI,Williams,27.0,2.0,MEDIUM,10.0,True,1,15.0,True,,75.16,False,False,17.6,31.0,68.0,929.7,1.5,False,2025,21,São Paulo Grand Prix
+SAI,Williams,28.0,2.0,MEDIUM,11.0,True,1,15.0,True,,75.416,False,False,17.5,31.1,68.0,929.7,1.7,False,2025,21,São Paulo Grand Prix
+SAI,Williams,29.0,2.0,MEDIUM,12.0,True,1,13.0,True,,75.179,False,False,17.5,31.2,68.0,929.6,1.4,False,2025,21,São Paulo Grand Prix
+SAI,Williams,30.0,2.0,MEDIUM,13.0,True,1,12.0,True,,75.281,False,False,17.5,31.0,67.0,929.6,1.1,False,2025,21,São Paulo Grand Prix
+SAI,Williams,31.0,2.0,MEDIUM,14.0,True,1,12.0,True,,75.114,False,False,17.5,30.8,68.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+SAI,Williams,32.0,2.0,MEDIUM,15.0,True,1,12.0,True,,75.423,False,False,17.4,30.9,68.0,929.7,1.1,False,2025,21,São Paulo Grand Prix
+SAI,Williams,33.0,2.0,MEDIUM,16.0,True,1,12.0,True,,75.272,False,False,17.5,30.9,68.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+SAI,Williams,34.0,2.0,MEDIUM,17.0,True,1,12.0,True,,75.37,False,False,17.4,30.4,68.0,929.6,1.7,False,2025,21,São Paulo Grand Prix
+SAI,Williams,35.0,2.0,MEDIUM,18.0,True,1,12.0,True,,75.461,False,False,17.4,30.3,69.0,929.6,2.4,False,2025,21,São Paulo Grand Prix
+SAI,Williams,36.0,2.0,MEDIUM,19.0,True,1,11.0,True,,75.608,False,False,17.4,30.3,69.0,929.6,1.3,False,2025,21,São Paulo Grand Prix
+SAI,Williams,37.0,2.0,MEDIUM,20.0,True,1,10.0,True,,75.265,False,False,17.3,30.3,70.0,929.6,1.7,False,2025,21,São Paulo Grand Prix
+SAI,Williams,38.0,2.0,MEDIUM,21.0,True,1,10.0,False,,78.817,True,False,17.3,30.2,71.0,929.5,1.0,False,2025,21,São Paulo Grand Prix
+SAI,Williams,39.0,3.0,MEDIUM,1.0,True,1,17.0,False,,90.5,False,True,17.2,30.2,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+SAI,Williams,40.0,3.0,MEDIUM,2.0,True,1,17.0,True,,73.852,False,False,17.2,30.1,71.0,929.6,1.4,False,2025,21,São Paulo Grand Prix
+SAI,Williams,41.0,3.0,MEDIUM,3.0,True,1,17.0,True,,74.541,False,False,17.2,30.3,70.0,929.5,1.2,False,2025,21,São Paulo Grand Prix
+SAI,Williams,42.0,3.0,MEDIUM,4.0,True,1,16.0,True,,74.203,False,False,17.2,30.2,71.0,929.4,1.7,False,2025,21,São Paulo Grand Prix
+SAI,Williams,43.0,3.0,MEDIUM,5.0,True,1,15.0,True,,73.981,False,False,17.2,30.2,71.0,929.4,1.3,False,2025,21,São Paulo Grand Prix
+SAI,Williams,44.0,3.0,MEDIUM,6.0,True,1,15.0,True,,74.231,False,False,17.2,30.2,71.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+SAI,Williams,45.0,3.0,MEDIUM,7.0,True,1,15.0,True,,74.238,False,False,17.1,30.0,71.0,929.5,2.0,False,2025,21,São Paulo Grand Prix
+SAI,Williams,46.0,3.0,MEDIUM,8.0,True,1,14.0,True,,74.007,False,False,17.1,30.2,71.0,929.5,1.6,False,2025,21,São Paulo Grand Prix
+SAI,Williams,47.0,3.0,MEDIUM,9.0,True,1,14.0,True,,74.316,False,False,17.1,30.3,71.0,929.3,1.1,False,2025,21,São Paulo Grand Prix
+SAI,Williams,48.0,3.0,MEDIUM,10.0,True,1,13.0,True,,74.656,False,False,17.1,30.6,70.0,929.4,0.9,False,2025,21,São Paulo Grand Prix
+SAI,Williams,49.0,3.0,MEDIUM,11.0,True,1,13.0,True,,74.926,False,False,17.2,30.5,69.0,929.4,2.2,False,2025,21,São Paulo Grand Prix
+SAI,Williams,50.0,3.0,MEDIUM,12.0,True,1,13.0,True,,75.026,False,False,17.2,30.4,70.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+SAI,Williams,51.0,3.0,MEDIUM,13.0,True,1,13.0,True,,74.675,False,False,17.3,30.6,70.0,929.4,1.3,False,2025,21,São Paulo Grand Prix
+SAI,Williams,52.0,3.0,MEDIUM,14.0,True,1,13.0,True,,75.43,False,False,17.4,30.8,71.0,929.4,2.7,False,2025,21,São Paulo Grand Prix
+SAI,Williams,53.0,3.0,MEDIUM,15.0,True,1,13.0,True,,75.318,False,False,17.5,31.4,70.0,929.5,1.9,False,2025,21,São Paulo Grand Prix
+SAI,Williams,54.0,3.0,MEDIUM,16.0,True,1,12.0,True,,75.529,False,False,17.5,31.4,70.0,929.4,1.7,False,2025,21,São Paulo Grand Prix
+SAI,Williams,55.0,3.0,MEDIUM,17.0,True,1,12.0,True,,74.573,False,False,17.5,31.4,70.0,929.4,0.9,False,2025,21,São Paulo Grand Prix
+SAI,Williams,56.0,3.0,MEDIUM,18.0,True,1,11.0,True,,74.332,False,False,17.4,31.5,70.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+SAI,Williams,57.0,3.0,MEDIUM,19.0,True,1,11.0,True,,74.504,False,False,17.5,31.1,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+SAI,Williams,58.0,3.0,MEDIUM,20.0,True,1,11.0,True,,74.57,False,False,17.5,31.1,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+SAI,Williams,59.0,3.0,MEDIUM,21.0,True,1,11.0,True,,74.489,False,False,17.4,31.4,71.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+SAI,Williams,60.0,3.0,MEDIUM,22.0,True,1,11.0,True,,74.491,False,False,17.5,31.8,70.0,929.4,1.8,False,2025,21,São Paulo Grand Prix
+SAI,Williams,61.0,3.0,MEDIUM,23.0,True,1,11.0,True,,74.419,False,False,17.4,31.2,72.0,929.4,2.9,False,2025,21,São Paulo Grand Prix
+SAI,Williams,62.0,3.0,MEDIUM,24.0,True,1,11.0,True,,74.308,False,False,17.3,31.2,72.0,929.5,1.8,False,2025,21,São Paulo Grand Prix
+SAI,Williams,63.0,3.0,MEDIUM,25.0,True,1,11.0,True,,74.679,False,False,17.2,31.0,72.0,929.5,2.7,False,2025,21,São Paulo Grand Prix
+SAI,Williams,64.0,3.0,MEDIUM,26.0,True,1,11.0,True,,74.416,False,False,17.3,31.0,72.0,929.5,2.5,False,2025,21,São Paulo Grand Prix
+SAI,Williams,65.0,3.0,MEDIUM,27.0,True,1,11.0,True,,74.711,False,False,17.2,31.0,72.0,929.5,1.6,False,2025,21,São Paulo Grand Prix
+SAI,Williams,66.0,3.0,MEDIUM,28.0,True,1,11.0,True,,74.808,False,False,17.3,31.0,72.0,929.4,1.4,False,2025,21,São Paulo Grand Prix
+SAI,Williams,67.0,3.0,MEDIUM,29.0,True,1,13.0,True,,76.888,False,False,17.3,31.0,72.0,929.4,2.1,False,2025,21,São Paulo Grand Prix
+SAI,Williams,68.0,3.0,MEDIUM,30.0,True,1,13.0,True,,75.118,False,False,17.2,31.0,72.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+SAI,Williams,69.0,3.0,MEDIUM,31.0,True,1,13.0,True,,75.287,False,False,17.2,31.3,71.0,929.5,1.4,False,2025,21,São Paulo Grand Prix
+SAI,Williams,70.0,3.0,MEDIUM,32.0,True,1,13.0,True,,75.045,False,False,17.2,31.3,72.0,929.5,1.9,False,2025,21,São Paulo Grand Prix
+SAI,Williams,71.0,3.0,MEDIUM,33.0,True,1,13.0,True,,75.692,False,False,17.4,31.5,71.0,929.5,1.1,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,1.0,1.0,SOFT,4.0,False,12,5.0,False,,81.32,False,False,17.5,30.8,69.0,929.8,0.4,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,2.0,1.0,SOFT,5.0,False,24,5.0,False,,106.339,False,False,17.5,30.7,70.0,929.8,1.9,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,3.0,1.0,SOFT,6.0,False,4,5.0,False,,113.008,False,False,17.5,30.5,70.0,929.8,1.4,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,4.0,1.0,SOFT,7.0,False,4,5.0,False,,109.148,False,False,17.4,30.5,70.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,5.0,1.0,SOFT,8.0,False,41,5.0,False,,118.853,False,False,17.4,30.5,71.0,929.9,1.3,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,6.0,1.0,SOFT,9.0,False,12,4.0,True,,77.055,False,False,17.3,30.5,71.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,7.0,1.0,SOFT,10.0,False,26,4.0,False,,101.086,False,False,17.3,30.4,70.0,929.8,2.0,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,8.0,1.0,SOFT,11.0,False,671,4.0,False,,101.363,False,False,17.2,30.5,71.0,929.9,1.0,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,9.0,1.0,SOFT,12.0,False,1,4.0,True,,74.725,False,False,17.3,30.2,70.0,929.9,1.5,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,10.0,1.0,SOFT,13.0,False,1,4.0,True,,74.574,False,False,17.3,30.1,70.0,929.8,0.9,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,11.0,1.0,SOFT,14.0,False,1,4.0,True,,74.553,False,False,17.3,30.1,70.0,929.9,0.9,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,12.0,1.0,SOFT,15.0,False,1,5.0,True,,76.284,False,False,17.3,30.2,69.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,13.0,1.0,SOFT,16.0,False,1,5.0,True,,75.77,False,False,17.4,30.3,69.0,929.8,1.2,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,14.0,1.0,SOFT,17.0,False,1,5.0,True,,75.546,False,False,17.5,30.4,69.0,929.8,1.3,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,15.0,1.0,SOFT,18.0,False,1,5.0,True,,75.867,False,False,17.5,30.4,69.0,929.8,0.9,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,16.0,1.0,SOFT,19.0,False,1,5.0,True,,75.88,False,False,17.5,30.7,68.0,929.8,1.5,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,17.0,1.0,SOFT,20.0,False,1,5.0,True,,76.31,False,False,17.6,30.8,68.0,929.7,0.4,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,18.0,1.0,SOFT,21.0,False,1,7.0,False,,79.726,True,False,17.6,31.0,67.0,929.8,2.0,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,19.0,2.0,MEDIUM,7.0,False,1,15.0,False,,94.522,False,True,17.6,31.3,68.0,929.7,1.5,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,20.0,2.0,MEDIUM,8.0,False,1,14.0,True,,74.254,False,False,17.6,31.3,68.0,929.7,2.2,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,21.0,2.0,MEDIUM,9.0,False,1,14.0,True,,74.766,False,False,17.6,31.4,69.0,929.7,1.3,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,22.0,2.0,MEDIUM,10.0,False,1,13.0,True,,74.401,False,False,17.7,31.7,67.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,23.0,2.0,MEDIUM,11.0,False,1,13.0,True,,74.54,False,False,17.7,31.7,67.0,929.6,1.9,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,24.0,2.0,MEDIUM,12.0,False,1,13.0,True,,74.742,False,False,17.7,31.5,68.0,929.6,1.3,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,25.0,2.0,MEDIUM,13.0,False,1,12.0,True,,74.773,False,False,17.7,31.1,67.0,929.7,1.6,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,26.0,2.0,MEDIUM,14.0,False,1,12.0,True,,75.11,False,False,17.6,30.8,69.0,929.7,1.8,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,27.0,2.0,MEDIUM,15.0,False,1,12.0,True,,75.776,False,False,17.6,31.0,68.0,929.7,1.5,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,28.0,2.0,MEDIUM,16.0,False,1,12.0,True,,75.399,False,False,17.5,31.1,68.0,929.7,1.7,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,29.0,2.0,MEDIUM,17.0,False,1,9.0,True,,75.188,False,False,17.5,31.2,68.0,929.6,1.4,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,30.0,2.0,MEDIUM,18.0,False,1,9.0,True,,75.093,False,False,17.5,31.0,67.0,929.6,1.1,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,31.0,2.0,MEDIUM,19.0,False,1,9.0,True,,74.998,False,False,17.5,30.8,68.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,32.0,2.0,MEDIUM,20.0,False,1,9.0,True,,75.148,False,False,17.4,30.9,68.0,929.7,1.1,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,33.0,2.0,MEDIUM,21.0,False,1,9.0,True,,74.852,False,False,17.5,30.9,68.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,34.0,2.0,MEDIUM,22.0,False,1,9.0,True,,75.583,False,False,17.4,30.4,68.0,929.6,1.7,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,35.0,2.0,MEDIUM,23.0,False,1,7.0,True,,75.685,False,False,17.4,30.3,69.0,929.6,2.4,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,36.0,2.0,MEDIUM,24.0,False,1,7.0,True,,74.905,False,False,17.4,30.3,69.0,929.6,1.3,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,37.0,2.0,MEDIUM,25.0,False,1,9.0,False,,78.786,True,False,17.3,30.3,70.0,929.6,1.7,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,38.0,3.0,MEDIUM,1.0,True,1,17.0,False,,92.058,False,True,17.3,30.2,71.0,929.5,1.0,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,39.0,3.0,MEDIUM,2.0,True,1,15.0,True,,75.015,False,False,17.2,30.2,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,40.0,3.0,MEDIUM,3.0,True,1,14.0,True,,73.694,False,False,17.2,30.1,71.0,929.6,1.4,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,41.0,3.0,MEDIUM,4.0,True,1,14.0,True,,74.04,False,False,17.2,30.3,70.0,929.5,1.2,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,42.0,3.0,MEDIUM,5.0,True,1,14.0,True,,73.983,False,False,17.2,30.2,71.0,929.4,1.7,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,43.0,3.0,MEDIUM,6.0,True,1,13.0,True,,75.468,False,False,17.2,30.2,71.0,929.4,1.3,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,44.0,3.0,MEDIUM,7.0,True,1,13.0,True,,74.341,False,False,17.2,30.2,71.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,45.0,3.0,MEDIUM,8.0,True,1,13.0,True,,74.28,False,False,17.1,30.0,71.0,929.5,2.0,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,46.0,3.0,MEDIUM,9.0,True,1,12.0,True,,74.457,False,False,17.1,30.2,71.0,929.5,1.6,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,47.0,3.0,MEDIUM,10.0,True,1,12.0,True,,74.653,False,False,17.1,30.3,71.0,929.3,1.1,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,48.0,3.0,MEDIUM,11.0,True,1,11.0,True,,74.753,False,False,17.1,30.6,70.0,929.4,0.9,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,49.0,3.0,MEDIUM,12.0,True,1,11.0,True,,75.037,False,False,17.2,30.5,69.0,929.4,2.2,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,50.0,3.0,MEDIUM,13.0,True,1,11.0,True,,74.663,False,False,17.2,30.4,70.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,51.0,3.0,MEDIUM,14.0,True,1,11.0,True,,74.755,False,False,17.3,30.6,70.0,929.4,1.3,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,52.0,3.0,MEDIUM,15.0,True,1,10.0,True,,75.149,False,False,17.4,30.8,71.0,929.4,2.7,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,53.0,3.0,MEDIUM,16.0,True,1,10.0,True,,74.655,False,False,17.5,31.4,70.0,929.5,1.9,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,54.0,3.0,MEDIUM,17.0,True,1,10.0,True,,74.687,False,False,17.5,31.4,70.0,929.4,1.7,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,55.0,3.0,MEDIUM,18.0,True,1,9.0,True,,74.595,False,False,17.5,31.4,70.0,929.4,0.9,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,56.0,3.0,MEDIUM,19.0,True,1,9.0,True,,74.22,False,False,17.4,31.5,70.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,57.0,3.0,MEDIUM,20.0,True,1,9.0,True,,74.328,False,False,17.5,31.1,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,58.0,3.0,MEDIUM,21.0,True,1,9.0,True,,74.514,False,False,17.5,31.1,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,59.0,3.0,MEDIUM,22.0,True,1,9.0,True,,74.576,False,False,17.4,31.4,71.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,60.0,3.0,MEDIUM,23.0,True,1,9.0,True,,74.715,False,False,17.5,31.8,70.0,929.4,1.8,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,61.0,3.0,MEDIUM,24.0,True,1,9.0,True,,74.406,False,False,17.4,31.2,72.0,929.4,2.9,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,62.0,3.0,MEDIUM,25.0,True,1,9.0,True,,74.316,False,False,17.3,31.2,72.0,929.5,1.8,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,63.0,3.0,MEDIUM,26.0,True,1,9.0,True,,74.411,False,False,17.2,31.0,72.0,929.5,2.7,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,64.0,3.0,MEDIUM,27.0,True,1,9.0,True,,74.298,False,False,17.3,31.0,72.0,929.5,2.5,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,65.0,3.0,MEDIUM,28.0,True,1,9.0,True,,74.498,False,False,17.3,30.9,72.0,929.5,1.4,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,66.0,3.0,MEDIUM,29.0,True,1,9.0,True,,75.223,False,False,17.3,31.0,72.0,929.4,1.4,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,67.0,3.0,MEDIUM,30.0,True,1,9.0,True,,75.575,False,False,17.3,31.0,72.0,929.4,2.1,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,68.0,3.0,MEDIUM,31.0,True,1,9.0,True,,75.278,False,False,17.2,31.0,72.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,69.0,3.0,MEDIUM,32.0,True,1,9.0,True,,75.364,False,False,17.2,31.2,71.0,929.4,1.8,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,70.0,3.0,MEDIUM,33.0,True,1,8.0,True,,75.418,False,False,17.2,31.3,72.0,929.5,1.9,False,2025,21,São Paulo Grand Prix
+HAD,Racing Bulls,71.0,3.0,MEDIUM,34.0,True,1,8.0,True,,77.118,False,False,17.4,31.5,71.0,929.5,1.1,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,1.0,1.0,MEDIUM,5.0,False,12,7.0,False,,82.173,False,False,17.5,30.8,69.0,929.8,0.4,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,2.0,1.0,MEDIUM,6.0,False,24,7.0,False,,109.497,False,False,17.5,30.7,70.0,929.8,1.9,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,3.0,1.0,MEDIUM,7.0,False,4,7.0,False,,112.274,False,False,17.5,30.5,70.0,929.8,1.4,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,4.0,1.0,MEDIUM,8.0,False,4,7.0,False,,109.183,False,False,17.4,30.5,70.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,5.0,1.0,MEDIUM,9.0,False,41,7.0,False,,115.996,False,False,17.4,30.5,71.0,929.9,1.3,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,6.0,1.0,MEDIUM,10.0,False,12,6.0,True,,77.565,False,False,17.3,30.5,71.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,7.0,1.0,MEDIUM,11.0,False,26,6.0,False,,102.478,False,False,17.3,30.3,71.0,929.9,1.7,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,8.0,1.0,MEDIUM,12.0,False,671,6.0,False,,100.199,False,False,17.2,30.5,71.0,929.9,1.0,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,9.0,1.0,MEDIUM,13.0,False,1,5.0,True,,74.483,False,False,17.3,30.2,70.0,929.9,1.5,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,10.0,1.0,MEDIUM,14.0,False,1,5.0,True,,74.119,False,False,17.3,30.1,70.0,929.8,0.9,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,11.0,1.0,MEDIUM,15.0,False,1,5.0,True,,74.365,False,False,17.3,30.1,70.0,929.9,0.9,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,12.0,1.0,MEDIUM,16.0,False,1,4.0,True,,74.832,False,False,17.3,30.2,69.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,13.0,1.0,MEDIUM,17.0,False,1,4.0,True,,75.252,False,False,17.4,30.3,69.0,929.8,1.2,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,14.0,1.0,MEDIUM,18.0,False,1,4.0,True,,75.022,False,False,17.5,30.4,69.0,929.8,1.3,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,15.0,1.0,MEDIUM,19.0,False,1,4.0,True,,75.225,False,False,17.5,30.4,69.0,929.8,0.9,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,16.0,1.0,MEDIUM,20.0,False,1,4.0,True,,75.337,False,False,17.5,30.7,68.0,929.8,1.5,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,17.0,1.0,MEDIUM,21.0,False,1,4.0,True,,75.495,False,False,17.6,30.8,68.0,929.7,0.4,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,18.0,1.0,MEDIUM,22.0,False,1,4.0,True,,75.149,False,False,17.6,31.0,67.0,929.8,2.0,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,19.0,1.0,MEDIUM,23.0,False,1,4.0,True,,75.182,False,False,17.6,30.9,68.0,929.7,1.9,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,20.0,1.0,MEDIUM,24.0,False,1,4.0,True,,75.216,False,False,17.6,31.3,68.0,929.7,2.2,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,21.0,1.0,MEDIUM,25.0,False,1,3.0,True,,75.293,False,False,17.6,31.4,69.0,929.7,1.3,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,22.0,1.0,MEDIUM,26.0,False,1,3.0,True,,75.435,False,False,17.7,31.4,68.0,929.7,1.1,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,23.0,1.0,MEDIUM,27.0,False,1,3.0,True,,75.325,False,False,17.7,31.7,67.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,24.0,1.0,MEDIUM,28.0,False,1,3.0,True,,75.319,False,False,17.7,31.5,68.0,929.6,1.3,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,25.0,1.0,MEDIUM,29.0,False,1,3.0,True,,75.414,False,False,17.7,31.1,67.0,929.7,1.6,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,26.0,1.0,MEDIUM,30.0,False,1,3.0,True,,75.476,False,False,17.7,31.1,67.0,929.6,1.6,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,27.0,1.0,MEDIUM,31.0,False,1,3.0,True,,75.441,False,False,17.6,30.8,69.0,929.7,1.8,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,28.0,1.0,MEDIUM,32.0,False,1,3.0,True,,75.422,False,False,17.5,31.1,68.0,929.7,1.7,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,29.0,1.0,MEDIUM,33.0,False,1,3.0,True,,75.204,False,False,17.5,31.2,68.0,929.6,1.4,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,30.0,1.0,MEDIUM,34.0,False,1,3.0,True,,75.14,False,False,17.5,31.1,68.0,929.6,0.7,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,31.0,1.0,MEDIUM,35.0,False,1,2.0,True,,75.348,False,False,17.5,31.0,67.0,929.6,1.1,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,32.0,1.0,MEDIUM,36.0,False,1,2.0,True,,75.376,False,False,17.4,30.9,68.0,929.7,1.1,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,33.0,1.0,MEDIUM,37.0,False,1,2.0,True,,75.315,False,False,17.5,30.9,68.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,34.0,1.0,MEDIUM,38.0,False,1,3.0,False,,79.22,True,False,17.5,30.8,68.0,929.6,0.6,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,35.0,2.0,SOFT,2.0,False,1,6.0,False,,91.397,False,True,17.4,30.3,69.0,929.6,2.4,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,36.0,2.0,SOFT,3.0,False,1,5.0,True,,73.218,False,False,17.4,30.3,69.0,929.6,1.3,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,37.0,2.0,SOFT,4.0,False,1,4.0,True,,73.419,False,False,17.3,30.3,70.0,929.6,1.7,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,38.0,2.0,SOFT,5.0,False,1,4.0,True,,73.56,False,False,17.3,30.3,70.0,929.6,2.4,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,39.0,2.0,SOFT,6.0,False,1,3.0,True,,73.755,False,False,17.2,30.2,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,40.0,2.0,SOFT,7.0,False,1,3.0,True,,73.603,False,False,17.2,30.1,71.0,929.6,1.4,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,41.0,2.0,SOFT,8.0,False,1,3.0,True,,73.842,False,False,17.2,30.3,70.0,929.4,1.0,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,42.0,2.0,SOFT,9.0,False,1,3.0,True,,73.838,False,False,17.2,30.3,70.0,929.5,1.2,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,43.0,2.0,SOFT,10.0,False,1,3.0,True,,73.916,False,False,17.2,30.2,71.0,929.4,1.3,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,44.0,2.0,SOFT,11.0,False,1,3.0,True,,74.208,False,False,17.2,30.2,71.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,45.0,2.0,SOFT,12.0,False,1,3.0,True,,74.383,False,False,17.2,30.2,71.0,929.5,1.8,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,46.0,2.0,SOFT,13.0,False,1,3.0,True,,74.396,False,False,17.1,30.0,71.0,929.5,2.0,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,47.0,2.0,SOFT,14.0,False,1,2.0,True,,74.533,False,False,17.1,30.3,71.0,929.3,1.1,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,48.0,2.0,SOFT,15.0,False,1,3.0,False,,77.843,True,False,17.1,30.6,70.0,929.4,0.9,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,49.0,3.0,MEDIUM,4.0,False,1,6.0,False,,91.078,False,True,17.2,30.6,69.0,929.4,1.0,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,50.0,3.0,MEDIUM,5.0,False,1,6.0,True,,73.349,False,False,17.2,30.4,70.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,51.0,3.0,MEDIUM,6.0,False,1,5.0,True,,73.415,False,False,17.3,30.6,70.0,929.4,1.3,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,52.0,3.0,MEDIUM,7.0,False,1,4.0,True,,73.097,False,False,17.4,30.8,71.0,929.4,2.7,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,53.0,3.0,MEDIUM,8.0,False,1,4.0,True,,73.283,False,False,17.5,31.2,71.0,929.4,1.2,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,54.0,3.0,MEDIUM,9.0,False,1,4.0,True,,73.601,False,False,17.5,31.4,70.0,929.4,1.7,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,55.0,3.0,MEDIUM,10.0,False,1,3.0,True,,73.52,False,False,17.5,31.4,70.0,929.4,0.9,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,56.0,3.0,MEDIUM,11.0,False,1,3.0,True,,73.466,False,False,17.4,31.5,70.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,57.0,3.0,MEDIUM,12.0,False,1,3.0,True,,73.588,False,False,17.4,31.4,70.0,929.4,2.0,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,58.0,3.0,MEDIUM,13.0,False,1,3.0,True,,73.747,False,False,17.5,31.1,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,59.0,3.0,MEDIUM,14.0,False,1,3.0,True,,73.773,False,False,17.4,31.4,71.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,60.0,3.0,MEDIUM,15.0,False,1,3.0,True,,73.737,False,False,17.5,31.8,70.0,929.4,1.8,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,61.0,3.0,MEDIUM,16.0,False,1,3.0,True,,73.811,False,False,17.5,31.8,70.0,929.4,2.8,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,62.0,3.0,MEDIUM,17.0,False,1,3.0,True,,73.762,False,False,17.4,31.2,72.0,929.4,2.9,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,63.0,3.0,MEDIUM,18.0,False,1,4.0,True,,74.943,False,False,17.2,31.0,72.0,929.5,2.7,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,64.0,3.0,MEDIUM,19.0,False,1,4.0,True,,73.96,False,False,17.3,31.0,72.0,929.5,2.5,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,65.0,3.0,MEDIUM,20.0,False,1,4.0,True,,74.002,False,False,17.3,30.9,72.0,929.5,1.4,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,66.0,3.0,MEDIUM,21.0,False,1,4.0,True,,73.975,False,False,17.2,31.0,72.0,929.5,1.6,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,67.0,3.0,MEDIUM,22.0,False,1,4.0,True,,73.849,False,False,17.3,31.0,72.0,929.4,2.1,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,68.0,3.0,MEDIUM,23.0,False,1,4.0,True,,74.049,False,False,17.2,31.0,72.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,69.0,3.0,MEDIUM,24.0,False,1,4.0,True,,73.517,False,False,17.2,31.2,71.0,929.4,1.8,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,70.0,3.0,MEDIUM,25.0,False,1,4.0,True,,73.759,False,False,17.2,31.3,71.0,929.5,1.4,False,2025,21,São Paulo Grand Prix
+RUS,Mercedes,71.0,3.0,MEDIUM,26.0,False,1,4.0,True,,73.901,False,False,17.2,31.3,72.0,929.5,1.9,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,1.0,1.0,MEDIUM,1.0,True,12,4.0,False,,80.531,False,False,17.5,30.8,69.0,929.8,0.4,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,2.0,1.0,MEDIUM,2.0,True,24,4.0,False,,105.122,False,False,17.5,30.7,70.0,929.8,1.9,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,3.0,1.0,MEDIUM,3.0,True,4,4.0,False,,111.843,False,False,17.5,30.6,70.0,929.9,1.1,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,4.0,1.0,MEDIUM,4.0,True,4,4.0,False,,110.295,False,False,17.4,30.5,70.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,5.0,1.0,MEDIUM,5.0,True,41,4.0,False,,120.693,False,False,17.4,30.5,71.0,929.9,1.3,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,6.0,1.0,MEDIUM,6.0,True,12,2.0,True,,75.276,False,False,17.3,30.5,71.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,7.0,1.0,MEDIUM,7.0,True,26,2.0,False,,100.689,False,False,17.3,30.4,70.0,929.8,2.0,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,8.0,1.0,MEDIUM,8.0,True,671,2.0,False,,101.242,False,False,17.2,30.5,71.0,929.9,1.0,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,9.0,1.0,MEDIUM,9.0,True,1,2.0,True,,74.319,False,False,17.3,30.2,70.0,929.9,1.5,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,10.0,1.0,MEDIUM,10.0,True,1,2.0,True,,74.133,False,False,17.3,30.1,70.0,929.8,0.9,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,11.0,1.0,MEDIUM,11.0,True,1,2.0,True,,74.615,False,False,17.3,30.1,70.0,929.9,0.9,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,12.0,1.0,MEDIUM,12.0,True,1,2.0,True,,74.646,False,False,17.3,30.2,69.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,13.0,1.0,MEDIUM,13.0,True,1,2.0,True,,74.704,False,False,17.4,30.3,69.0,929.8,1.2,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,14.0,1.0,MEDIUM,14.0,True,1,2.0,True,,75.045,False,False,17.5,30.4,69.0,929.8,1.3,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,15.0,1.0,MEDIUM,15.0,True,1,2.0,True,,74.968,False,False,17.5,30.4,69.0,929.8,0.9,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,16.0,1.0,MEDIUM,16.0,True,1,2.0,True,,75.119,False,False,17.5,30.7,68.0,929.8,1.5,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,17.0,1.0,MEDIUM,17.0,True,1,2.0,True,,75.224,False,False,17.6,30.8,68.0,929.7,0.4,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,18.0,1.0,MEDIUM,18.0,True,1,2.0,True,,75.142,False,False,17.6,31.0,67.0,929.8,2.0,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,19.0,1.0,MEDIUM,19.0,True,1,2.0,True,,75.104,False,False,17.6,30.9,68.0,929.7,1.9,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,20.0,1.0,MEDIUM,20.0,True,1,2.0,True,,75.15,False,False,17.6,31.3,68.0,929.7,2.2,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,21.0,1.0,MEDIUM,21.0,True,1,2.0,True,,74.803,False,False,17.6,31.4,69.0,929.7,1.3,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,22.0,1.0,MEDIUM,22.0,True,1,2.0,True,,75.168,False,False,17.7,31.4,68.0,929.7,1.1,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,23.0,1.0,MEDIUM,23.0,True,1,2.0,True,,75.009,False,False,17.7,31.7,67.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,24.0,1.0,MEDIUM,24.0,True,1,2.0,True,,75.008,False,False,17.7,31.5,68.0,929.6,1.3,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,25.0,1.0,MEDIUM,25.0,True,1,2.0,True,,75.281,False,False,17.7,31.1,67.0,929.7,1.6,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,26.0,1.0,MEDIUM,26.0,True,1,2.0,True,,75.082,False,False,17.7,31.1,67.0,929.6,1.6,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,27.0,1.0,MEDIUM,27.0,True,1,2.0,True,,75.009,False,False,17.6,30.8,69.0,929.7,1.8,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,28.0,1.0,MEDIUM,28.0,True,1,2.0,True,,75.245,False,False,17.5,31.1,68.0,929.7,1.7,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,29.0,1.0,MEDIUM,29.0,True,1,2.0,True,,75.115,False,False,17.5,31.2,68.0,929.6,1.4,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,30.0,1.0,MEDIUM,30.0,True,1,2.0,True,,75.038,False,False,17.5,31.1,68.0,929.6,0.7,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,31.0,1.0,MEDIUM,31.0,True,1,1.0,True,,74.992,False,False,17.5,31.0,67.0,929.6,1.1,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,32.0,1.0,MEDIUM,32.0,True,1,1.0,True,,75.135,False,False,17.4,30.9,68.0,929.7,1.1,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,33.0,1.0,MEDIUM,33.0,True,1,1.0,True,,74.87,False,False,17.5,30.9,68.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,34.0,1.0,MEDIUM,34.0,True,1,1.0,True,,75.419,False,False,17.5,30.8,68.0,929.6,0.6,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,35.0,1.0,MEDIUM,35.0,True,1,1.0,True,,75.048,False,False,17.4,30.4,68.0,929.6,1.7,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,36.0,1.0,MEDIUM,36.0,True,1,1.0,True,,75.967,False,False,17.4,30.3,69.0,929.6,1.3,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,37.0,1.0,MEDIUM,37.0,True,1,1.0,True,,75.096,False,False,17.3,30.3,70.0,929.6,1.7,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,38.0,1.0,MEDIUM,38.0,True,1,1.0,False,,80.264,True,False,17.3,30.3,70.0,929.6,2.4,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,39.0,2.0,SOFT,3.0,False,1,7.0,False,,103.296,False,True,17.3,30.2,71.0,929.5,1.0,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,40.0,2.0,SOFT,4.0,False,1,6.0,True,,74.164,False,False,17.2,30.1,71.0,929.6,1.4,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,41.0,2.0,SOFT,5.0,False,1,6.0,True,,73.477,False,False,17.2,30.3,70.0,929.4,1.0,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,42.0,2.0,SOFT,6.0,False,1,6.0,True,,73.299,False,False,17.2,30.2,71.0,929.4,1.7,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,43.0,2.0,SOFT,7.0,False,1,5.0,True,,73.156,False,False,17.2,30.2,71.0,929.4,1.3,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,44.0,2.0,SOFT,8.0,False,1,5.0,True,,73.218,False,False,17.2,30.2,71.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,45.0,2.0,SOFT,9.0,False,1,5.0,True,,73.53,False,False,17.2,30.2,71.0,929.5,1.8,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,46.0,2.0,SOFT,10.0,False,1,5.0,True,,73.577,False,False,17.1,30.0,71.0,929.5,2.0,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,47.0,2.0,SOFT,11.0,False,1,5.0,True,,73.988,False,False,17.1,30.3,71.0,929.3,1.1,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,48.0,2.0,SOFT,12.0,False,1,4.0,True,,73.739,False,False,17.1,30.6,70.0,929.4,0.9,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,49.0,2.0,SOFT,13.0,False,1,3.0,True,,73.806,False,False,17.2,30.6,69.0,929.4,1.0,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,50.0,2.0,SOFT,14.0,False,1,3.0,True,,73.891,False,False,17.2,30.5,69.0,929.4,2.2,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,51.0,2.0,SOFT,15.0,False,1,2.0,False,,77.965,True,False,17.3,30.6,70.0,929.4,1.3,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,52.0,3.0,MEDIUM,10.0,False,1,7.0,False,,91.571,False,True,17.4,30.8,71.0,929.4,2.7,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,53.0,3.0,MEDIUM,11.0,False,1,6.0,True,,72.97,False,False,17.5,31.2,71.0,929.4,1.2,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,54.0,3.0,MEDIUM,12.0,False,1,6.0,True,,72.742,False,False,17.5,31.4,70.0,929.4,1.7,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,55.0,3.0,MEDIUM,13.0,False,1,5.0,True,,74.159,False,False,17.5,31.4,70.0,929.4,0.9,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,56.0,3.0,MEDIUM,14.0,False,1,5.0,True,,72.853,False,False,17.4,31.5,70.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,57.0,3.0,MEDIUM,15.0,False,1,5.0,True,,72.978,False,False,17.4,31.4,70.0,929.4,2.0,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,58.0,3.0,MEDIUM,16.0,False,1,5.0,True,,73.089,False,False,17.5,31.1,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,59.0,3.0,MEDIUM,17.0,False,1,5.0,True,,73.015,False,False,17.4,31.4,71.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,60.0,3.0,MEDIUM,18.0,False,1,5.0,True,,73.264,False,False,17.5,31.8,70.0,929.4,1.8,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,61.0,3.0,MEDIUM,19.0,False,1,5.0,True,,73.1,False,False,17.5,31.8,70.0,929.4,2.8,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,62.0,3.0,MEDIUM,20.0,False,1,5.0,True,,73.075,False,False,17.4,31.2,72.0,929.4,2.9,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,63.0,3.0,MEDIUM,21.0,False,1,5.0,True,,73.196,False,False,17.2,31.0,72.0,929.5,2.7,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,64.0,3.0,MEDIUM,22.0,False,1,5.0,True,,73.094,False,False,17.3,31.0,72.0,929.5,2.5,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,65.0,3.0,MEDIUM,23.0,False,1,5.0,True,,73.576,False,False,17.3,30.9,72.0,929.5,1.4,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,66.0,3.0,MEDIUM,24.0,False,1,5.0,True,,73.793,False,False,17.2,31.0,72.0,929.5,1.6,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,67.0,3.0,MEDIUM,25.0,False,1,5.0,True,,73.734,False,False,17.3,31.0,72.0,929.4,2.1,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,68.0,3.0,MEDIUM,26.0,False,1,5.0,True,,73.661,False,False,17.2,31.0,72.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,69.0,3.0,MEDIUM,27.0,False,1,5.0,True,,73.342,False,False,17.2,31.2,71.0,929.4,1.8,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,70.0,3.0,MEDIUM,28.0,False,1,5.0,True,,73.702,False,False,17.2,31.3,71.0,929.5,1.4,False,2025,21,São Paulo Grand Prix
+PIA,McLaren,71.0,3.0,MEDIUM,29.0,False,1,5.0,True,,73.916,False,False,17.2,31.3,72.0,929.5,1.9,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,1.0,1.0,SOFT,3.0,False,12,9.0,False,,83.362,False,False,17.5,30.8,69.0,929.8,0.4,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,2.0,1.0,SOFT,4.0,False,24,8.0,False,,109.412,False,False,17.5,30.7,70.0,929.8,1.9,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,3.0,1.0,SOFT,5.0,False,4,8.0,False,,112.534,False,False,17.5,30.5,70.0,929.8,1.4,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,4.0,1.0,SOFT,6.0,False,4,8.0,False,,108.538,False,False,17.4,30.5,70.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,5.0,1.0,SOFT,7.0,False,41,8.0,False,,115.429,False,False,17.4,30.5,71.0,929.9,1.3,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,6.0,1.0,SOFT,8.0,False,12,7.0,True,,78.071,False,False,17.3,30.5,71.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,7.0,1.0,SOFT,9.0,False,26,7.0,False,,102.672,False,False,17.3,30.3,71.0,929.9,1.7,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,8.0,1.0,SOFT,10.0,False,671,7.0,False,,99.712,False,False,17.2,30.5,71.0,929.9,1.0,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,9.0,1.0,SOFT,11.0,False,1,7.0,True,,75.38,False,False,17.3,30.2,70.0,929.9,1.5,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,10.0,1.0,SOFT,12.0,False,1,7.0,True,,74.312,False,False,17.3,30.1,70.0,929.8,0.9,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,11.0,1.0,SOFT,13.0,False,1,7.0,True,,74.717,False,False,17.3,30.1,70.0,929.9,0.9,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,12.0,1.0,SOFT,14.0,False,1,7.0,True,,75.664,False,False,17.3,30.2,69.0,929.9,1.8,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,13.0,1.0,SOFT,15.0,False,1,6.0,True,,75.51,False,False,17.4,30.3,69.0,929.8,1.2,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,14.0,1.0,SOFT,16.0,False,1,6.0,True,,75.644,False,False,17.5,30.4,69.0,929.8,1.3,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,15.0,1.0,SOFT,17.0,False,1,6.0,True,,75.723,False,False,17.5,30.4,69.0,929.8,0.9,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,16.0,1.0,SOFT,18.0,False,1,6.0,True,,75.978,False,False,17.5,30.7,68.0,929.8,1.5,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,17.0,1.0,SOFT,19.0,False,1,9.0,False,,80.163,True,False,17.6,30.8,68.0,929.7,0.4,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,18.0,2.0,MEDIUM,1.0,True,1,15.0,False,,91.777,False,True,17.6,31.0,67.0,929.8,2.0,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,19.0,2.0,MEDIUM,2.0,True,1,13.0,True,,73.823,False,False,17.6,31.3,68.0,929.7,1.5,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,20.0,2.0,MEDIUM,3.0,True,1,12.0,True,,74.213,False,False,17.6,31.3,68.0,929.7,2.2,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,21.0,2.0,MEDIUM,4.0,True,1,12.0,True,,74.35,False,False,17.6,31.4,69.0,929.7,1.3,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,22.0,2.0,MEDIUM,5.0,True,1,12.0,True,,74.702,False,False,17.7,31.7,67.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,23.0,2.0,MEDIUM,6.0,True,1,12.0,True,,74.452,False,False,17.7,31.7,67.0,929.6,1.9,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,24.0,2.0,MEDIUM,7.0,True,1,11.0,True,,74.64,False,False,17.7,31.5,68.0,929.6,1.3,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,25.0,2.0,MEDIUM,8.0,True,1,10.0,True,,75.158,False,False,17.7,31.1,67.0,929.7,1.6,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,26.0,2.0,MEDIUM,9.0,True,1,10.0,True,,75.098,False,False,17.7,31.1,67.0,929.6,1.6,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,27.0,2.0,MEDIUM,10.0,True,1,9.0,True,,75.099,False,False,17.6,31.0,68.0,929.7,1.5,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,28.0,2.0,MEDIUM,11.0,True,1,8.0,True,,75.303,False,False,17.5,31.1,68.0,929.7,1.7,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,29.0,2.0,MEDIUM,12.0,True,1,8.0,True,,75.09,False,False,17.5,31.2,68.0,929.6,1.4,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,30.0,2.0,MEDIUM,13.0,True,1,8.0,True,,74.906,False,False,17.5,31.1,68.0,929.6,0.7,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,31.0,2.0,MEDIUM,14.0,True,1,8.0,True,,74.756,False,False,17.5,30.8,68.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,32.0,2.0,MEDIUM,15.0,True,1,8.0,True,,75.31,False,False,17.4,30.9,68.0,929.7,1.1,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,33.0,2.0,MEDIUM,16.0,True,1,8.0,True,,74.86,False,False,17.5,30.9,68.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,34.0,2.0,MEDIUM,17.0,True,1,8.0,True,,76.043,False,False,17.5,30.8,68.0,929.6,0.6,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,35.0,2.0,MEDIUM,18.0,True,1,5.0,True,,74.901,False,False,17.4,30.3,69.0,929.6,2.4,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,36.0,2.0,MEDIUM,19.0,True,1,4.0,True,,74.768,False,False,17.4,30.3,69.0,929.6,1.3,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,37.0,2.0,MEDIUM,20.0,True,1,5.0,True,,75.095,False,False,17.3,30.3,70.0,929.6,1.7,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,38.0,2.0,MEDIUM,21.0,True,1,5.0,True,,74.738,False,False,17.3,30.2,71.0,929.5,1.0,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,39.0,2.0,MEDIUM,22.0,True,1,4.0,True,,74.608,False,False,17.2,30.2,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,40.0,2.0,MEDIUM,23.0,True,1,4.0,True,,74.487,False,False,17.2,30.1,71.0,929.6,1.4,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,41.0,2.0,MEDIUM,24.0,True,1,4.0,True,,74.39,False,False,17.2,30.3,70.0,929.4,1.0,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,42.0,2.0,MEDIUM,25.0,True,1,5.0,False,,78.073,True,False,17.2,30.3,70.0,929.5,1.2,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,43.0,3.0,MEDIUM,7.0,False,1,11.0,False,,93.749,False,True,17.2,30.2,71.0,929.4,1.3,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,44.0,3.0,MEDIUM,8.0,False,1,11.0,True,,73.987,False,False,17.2,30.2,71.0,929.6,1.5,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,45.0,3.0,MEDIUM,9.0,False,1,10.0,True,,73.91,False,False,17.1,30.0,71.0,929.5,2.0,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,46.0,3.0,MEDIUM,10.0,False,1,10.0,True,,73.6,False,False,17.1,30.2,71.0,929.5,1.6,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,47.0,3.0,MEDIUM,11.0,False,1,8.0,True,,74.101,False,False,17.1,30.3,71.0,929.3,1.1,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,48.0,3.0,MEDIUM,12.0,False,1,8.0,True,,73.483,False,False,17.1,30.6,70.0,929.4,0.9,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,49.0,3.0,MEDIUM,13.0,False,1,7.0,True,,74.774,False,False,17.2,30.6,69.0,929.4,1.0,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,50.0,3.0,MEDIUM,14.0,False,1,7.0,True,,74.083,False,False,17.2,30.4,70.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,51.0,3.0,MEDIUM,15.0,False,1,7.0,True,,73.992,False,False,17.3,30.6,70.0,929.4,1.3,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,52.0,3.0,MEDIUM,16.0,False,1,6.0,True,,73.961,False,False,17.4,30.8,71.0,929.4,2.7,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,53.0,3.0,MEDIUM,17.0,False,1,7.0,True,,74.018,False,False,17.5,31.2,71.0,929.4,1.2,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,54.0,3.0,MEDIUM,18.0,False,1,7.0,True,,74.684,False,False,17.5,31.4,70.0,929.4,1.7,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,55.0,3.0,MEDIUM,19.0,False,1,7.0,True,,74.243,False,False,17.5,31.4,70.0,929.4,0.9,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,56.0,3.0,MEDIUM,20.0,False,1,7.0,True,,74.203,False,False,17.4,31.5,70.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,57.0,3.0,MEDIUM,21.0,False,1,6.0,True,,74.062,False,False,17.4,31.4,70.0,929.4,2.0,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,58.0,3.0,MEDIUM,22.0,False,1,6.0,True,,74.363,False,False,17.5,31.1,71.0,929.5,1.7,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,59.0,3.0,MEDIUM,23.0,False,1,6.0,True,,74.197,False,False,17.4,31.4,71.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,60.0,3.0,MEDIUM,24.0,False,1,6.0,True,,74.08,False,False,17.5,31.8,70.0,929.4,1.8,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,61.0,3.0,MEDIUM,25.0,False,1,6.0,True,,73.777,False,False,17.5,31.8,70.0,929.4,2.8,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,62.0,3.0,MEDIUM,26.0,False,1,6.0,True,,73.975,False,False,17.3,31.2,72.0,929.5,1.8,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,63.0,3.0,MEDIUM,27.0,False,1,6.0,True,,74.014,False,False,17.2,31.0,72.0,929.5,2.7,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,64.0,3.0,MEDIUM,28.0,False,1,6.0,True,,73.52,False,False,17.3,31.0,72.0,929.5,2.5,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,65.0,3.0,MEDIUM,29.0,False,1,6.0,True,,73.987,False,False,17.3,30.9,72.0,929.5,1.4,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,66.0,3.0,MEDIUM,30.0,False,1,6.0,True,,73.974,False,False,17.2,31.0,72.0,929.5,1.6,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,67.0,3.0,MEDIUM,31.0,False,1,6.0,True,,73.694,False,False,17.3,31.0,72.0,929.4,2.1,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,68.0,3.0,MEDIUM,32.0,False,1,6.0,True,,73.952,False,False,17.2,31.0,72.0,929.4,1.9,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,69.0,3.0,MEDIUM,33.0,False,1,6.0,True,,73.813,False,False,17.2,31.2,71.0,929.4,1.8,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,70.0,3.0,MEDIUM,34.0,False,1,6.0,True,,74.317,False,False,17.2,31.3,71.0,929.5,1.4,False,2025,21,São Paulo Grand Prix
+BEA,Haas F1 Team,71.0,3.0,MEDIUM,35.0,False,1,6.0,True,,75.252,False,False,17.4,31.5,71.0,929.5,1.1,False,2025,21,São Paulo Grand Prix

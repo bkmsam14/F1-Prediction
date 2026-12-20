@@ -1,0 +1,1001 @@
+Driver,Team,LapNumber,Stint,Compound,TyreLife,FreshTyre,TrackStatus,Position,IsAccurate,Deleted,LapTimeSec,PitInLap,PitOutLap,AirTemp,TrackTemp,Humidity,Pressure,WindSpeed,Rainfall,Year,Round,EventName
+GAS,AlphaTauri,1.0,1.0,HARD,1.0,True,1,12.0,False,,99.33,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,2.0,1.0,HARD,2.0,True,1,12.0,True,,92.814,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,3.0,1.0,HARD,3.0,True,1,12.0,True,,91.533,False,False,24.6,28.7,57.6,1017.7,0.3,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,4.0,1.0,HARD,4.0,True,1,12.0,True,,91.439,False,False,24.5,28.4,57.5,1017.8,0.6,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,5.0,1.0,HARD,5.0,True,1,12.0,True,,91.367,False,False,24.5,28.4,58.3,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,6.0,1.0,HARD,6.0,True,1,12.0,True,,90.786,False,False,24.5,28.2,58.1,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,7.0,1.0,HARD,7.0,True,1,12.0,True,,90.757,False,False,24.5,28.2,58.1,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,8.0,1.0,HARD,8.0,True,1,12.0,True,,91.135,False,False,24.5,28.1,58.0,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,9.0,1.0,HARD,9.0,True,1,12.0,True,,91.365,False,False,24.5,28.1,58.3,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,10.0,1.0,HARD,10.0,True,1,12.0,True,,90.88,False,False,24.5,28.4,57.3,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,11.0,1.0,HARD,11.0,True,1,12.0,True,,90.726,False,False,24.6,28.4,57.3,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,12.0,1.0,HARD,12.0,True,1,12.0,True,,90.547,False,False,24.6,28.2,57.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,13.0,1.0,HARD,13.0,True,1,12.0,True,,90.408,False,False,24.6,28.2,58.2,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,14.0,1.0,HARD,14.0,True,1,12.0,True,,90.641,False,False,24.6,27.9,59.0,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,15.0,1.0,HARD,15.0,True,1,12.0,True,,90.686,False,False,24.5,27.8,59.0,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,16.0,1.0,HARD,16.0,True,1,10.0,True,,90.629,False,False,24.4,27.8,59.4,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,17.0,1.0,HARD,17.0,True,1,10.0,True,,90.744,False,False,24.4,27.6,59.3,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,18.0,1.0,HARD,18.0,True,1,8.0,True,,90.725,False,False,24.4,27.5,59.6,1017.9,0.5,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,19.0,1.0,HARD,19.0,True,1,8.0,True,,90.475,False,False,24.4,27.7,59.8,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,20.0,1.0,HARD,20.0,True,1,7.0,True,,89.954,False,False,24.3,27.5,59.8,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,21.0,1.0,HARD,21.0,True,1,7.0,True,,89.652,False,False,24.3,27.5,59.9,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,22.0,1.0,HARD,22.0,True,1,7.0,True,,89.757,False,False,24.3,27.6,59.6,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,23.0,1.0,HARD,23.0,True,1,7.0,True,,89.607,False,False,24.3,27.5,59.8,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,24.0,1.0,HARD,24.0,True,1,6.0,True,,89.646,False,False,24.3,27.5,60.1,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,25.0,1.0,HARD,25.0,True,12,6.0,True,,90.146,False,False,24.3,27.5,60.4,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,26.0,1.0,HARD,26.0,True,21,6.0,True,,89.448,False,False,24.3,27.5,60.9,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,27.0,1.0,HARD,27.0,True,1,6.0,True,,89.606,False,False,24.3,27.5,61.3,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,28.0,1.0,HARD,28.0,True,1,6.0,True,,89.307,False,False,24.3,27.3,61.1,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,29.0,1.0,HARD,29.0,True,1,6.0,True,,89.13,False,False,24.3,27.3,61.5,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,30.0,1.0,HARD,30.0,True,1,6.0,True,,89.177,False,False,24.3,27.3,61.4,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,31.0,1.0,HARD,31.0,True,1,5.0,True,,89.301,False,False,24.3,27.3,61.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,32.0,1.0,HARD,32.0,True,1,5.0,True,,89.076,False,False,24.3,27.2,61.7,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,33.0,1.0,HARD,33.0,True,1,5.0,True,,89.165,False,False,24.3,27.2,61.9,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,34.0,1.0,HARD,34.0,True,1,5.0,True,,88.998,False,False,24.1,27.0,62.1,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,35.0,1.0,HARD,35.0,True,16,5.0,False,,92.681,False,False,24.2,27.0,62.4,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,36.0,1.0,HARD,36.0,True,6,5.0,False,,114.65,True,False,24.2,26.8,62.7,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,37.0,2.0,MEDIUM,4.0,False,671,9.0,False,,116.705,False,True,23.9,26.6,63.0,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,38.0,2.0,MEDIUM,5.0,False,1,9.0,True,,89.559,False,False,23.8,26.6,63.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,39.0,2.0,MEDIUM,6.0,False,1,9.0,True,,89.017,False,False,23.8,26.4,64.2,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,40.0,2.0,MEDIUM,7.0,False,1,9.0,True,,89.012,False,False,23.8,26.4,64.2,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,41.0,2.0,MEDIUM,8.0,False,1,8.0,True,,88.385,False,False,23.8,26.3,64.3,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,42.0,2.0,MEDIUM,9.0,False,1,8.0,True,,88.454,False,False,23.8,26.4,64.4,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,43.0,2.0,MEDIUM,10.0,False,1,8.0,True,,88.09,False,False,23.8,26.3,64.6,1018.0,0.4,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,44.0,2.0,MEDIUM,11.0,False,1,8.0,True,,88.071,False,False,23.8,26.3,64.6,1018.0,0.4,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,45.0,2.0,MEDIUM,12.0,False,1,8.0,True,,87.87,False,False,23.7,26.3,64.6,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,46.0,2.0,MEDIUM,13.0,False,1,8.0,True,,87.726,False,False,23.7,26.3,64.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,47.0,2.0,MEDIUM,14.0,False,1,8.0,True,,87.699,False,False,23.8,26.3,64.8,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,48.0,2.0,MEDIUM,15.0,False,1,8.0,True,,87.567,False,False,23.8,26.3,64.8,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,49.0,2.0,MEDIUM,16.0,False,1,7.0,True,,87.342,False,False,23.8,26.3,64.9,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,50.0,2.0,MEDIUM,17.0,False,1,7.0,True,,87.424,False,False,23.8,26.2,64.7,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,51.0,2.0,MEDIUM,18.0,False,1,7.0,True,,87.442,False,False,23.8,26.2,64.5,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,52.0,2.0,MEDIUM,19.0,False,124,7.0,False,,95.375,False,False,23.8,26.2,64.7,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,53.0,2.0,MEDIUM,20.0,False,4,7.0,False,,113.281,False,False,23.7,25.9,64.3,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,54.0,2.0,MEDIUM,21.0,False,4,6.0,False,,110.389,True,False,23.7,26.0,64.6,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,55.0,3.0,SOFT,1.0,True,4,7.0,False,,120.394,False,True,23.7,25.8,64.5,1018.1,0.3,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,56.0,3.0,SOFT,2.0,True,4,6.0,False,,122.485,False,False,23.7,25.9,64.1,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,57.0,3.0,SOFT,3.0,True,41,6.0,False,,136.957,False,False,23.7,25.8,64.6,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+GAS,AlphaTauri,58.0,3.0,SOFT,4.0,True,1,5.0,True,,88.344,False,False,23.6,25.8,64.9,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,1.0,1.0,SOFT,4.0,False,1,3.0,False,,93.756,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,2.0,1.0,SOFT,5.0,False,1,3.0,True,,89.507,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,3.0,1.0,SOFT,6.0,False,1,3.0,True,,89.273,False,False,24.6,28.7,57.6,1017.7,0.3,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,4.0,1.0,SOFT,7.0,False,1,3.0,True,,88.902,False,False,24.6,28.4,57.5,1017.8,0.6,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,5.0,1.0,SOFT,8.0,False,1,3.0,True,,89.249,False,False,24.5,28.4,58.3,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,6.0,1.0,SOFT,9.0,False,1,3.0,True,,89.239,False,False,24.5,28.4,58.3,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,7.0,1.0,SOFT,10.0,False,1,3.0,True,,89.022,False,False,24.5,28.2,58.1,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,8.0,1.0,SOFT,11.0,False,1,3.0,True,,88.94,False,False,24.5,28.1,58.0,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,9.0,1.0,SOFT,12.0,False,1,3.0,True,,89.063,False,False,24.5,28.1,58.3,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,10.0,1.0,SOFT,13.0,False,1,3.0,True,,88.937,False,False,24.5,28.1,58.3,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,11.0,1.0,SOFT,14.0,False,1,3.0,True,,88.886,False,False,24.6,28.4,57.3,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,12.0,1.0,SOFT,15.0,False,1,3.0,True,,89.165,False,False,24.6,28.2,57.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,13.0,1.0,SOFT,16.0,False,1,3.0,True,,89.267,False,False,24.6,28.2,58.2,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,14.0,1.0,SOFT,17.0,False,1,2.0,True,,89.392,False,False,24.6,27.9,59.0,1017.8,0.6,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,15.0,1.0,SOFT,18.0,False,1,1.0,True,,89.581,False,False,24.5,27.8,59.0,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,16.0,1.0,SOFT,19.0,False,1,1.0,True,,89.683,False,False,24.5,27.8,59.4,1017.7,0.6,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,17.0,1.0,SOFT,20.0,False,1,1.0,True,,89.967,False,False,24.4,27.6,59.3,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,18.0,1.0,SOFT,21.0,False,1,1.0,True,,90.588,False,False,24.4,27.6,59.8,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,19.0,1.0,SOFT,22.0,False,1,1.0,True,,91.034,False,False,24.4,27.7,59.8,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,20.0,1.0,SOFT,23.0,False,1,1.0,True,,94.359,False,False,24.4,27.5,60.0,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,21.0,1.0,SOFT,24.0,False,1,3.0,False,,96.824,True,False,24.3,27.5,59.9,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,22.0,2.0,HARD,1.0,True,1,5.0,False,,108.764,False,True,24.3,27.5,59.9,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,23.0,2.0,HARD,2.0,True,1,5.0,True,,88.513,False,False,24.3,27.5,59.8,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,24.0,2.0,HARD,3.0,True,1,4.0,True,,88.605,False,False,24.3,27.5,60.1,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,25.0,2.0,HARD,4.0,True,12,4.0,True,,87.725,False,False,24.3,27.5,60.4,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,26.0,2.0,HARD,5.0,True,21,4.0,True,,88.313,False,False,24.3,27.5,60.9,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,27.0,2.0,HARD,6.0,True,1,4.0,True,,88.051,False,False,24.3,27.5,61.3,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,28.0,2.0,HARD,7.0,True,1,4.0,True,,87.962,False,False,24.3,27.3,61.1,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,29.0,2.0,HARD,8.0,True,1,4.0,True,,87.978,False,False,24.3,27.3,61.5,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,30.0,2.0,HARD,9.0,True,1,3.0,True,,88.339,False,False,24.3,27.2,61.5,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,31.0,2.0,HARD,10.0,True,1,3.0,True,,87.95,False,False,24.3,27.3,61.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,32.0,2.0,HARD,11.0,True,1,3.0,True,,87.82,False,False,24.3,27.2,61.7,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,33.0,2.0,HARD,12.0,True,1,3.0,True,,87.96,False,False,24.3,27.2,61.9,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,34.0,2.0,HARD,13.0,True,1,3.0,True,,87.306,False,False,24.1,27.2,61.9,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,35.0,2.0,HARD,14.0,True,1,3.0,True,,87.423,False,False,24.2,27.0,62.4,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,36.0,2.0,HARD,15.0,True,16,3.0,False,,112.799,True,False,24.2,26.9,62.5,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,37.0,3.0,HARD,1.0,True,671,3.0,False,,119.707,False,True,24.2,26.6,63.0,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,38.0,3.0,HARD,2.0,True,1,3.0,True,,86.75,False,False,23.9,26.6,63.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,39.0,3.0,HARD,3.0,True,1,3.0,True,,86.58,False,False,23.8,26.4,64.2,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,40.0,3.0,HARD,4.0,True,1,3.0,True,,86.643,False,False,23.8,26.4,64.2,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,41.0,3.0,HARD,5.0,True,1,3.0,True,,86.661,False,False,23.8,26.3,64.3,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,42.0,3.0,HARD,6.0,True,1,3.0,True,,87.04,False,False,23.8,26.4,64.4,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,43.0,3.0,HARD,7.0,True,1,3.0,True,,86.596,False,False,23.8,26.4,64.4,1018.0,0.4,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,44.0,3.0,HARD,8.0,True,1,3.0,True,,86.914,False,False,23.8,26.3,64.6,1018.0,0.4,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,45.0,3.0,HARD,9.0,True,1,3.0,True,,88.217,False,False,23.7,26.3,64.6,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,46.0,3.0,HARD,10.0,True,1,3.0,True,,87.028,False,False,23.7,26.3,64.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,47.0,3.0,HARD,11.0,True,1,3.0,True,,86.642,False,False,23.8,26.3,64.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,48.0,3.0,HARD,12.0,True,1,3.0,True,,86.429,False,False,23.8,26.3,64.8,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,49.0,3.0,HARD,13.0,True,1,3.0,True,,86.507,False,False,23.8,26.3,64.8,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,50.0,3.0,HARD,14.0,True,1,3.0,True,,86.428,False,False,23.8,26.3,64.9,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,51.0,3.0,HARD,15.0,True,1,3.0,True,,86.419,False,False,23.8,26.2,64.7,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,52.0,3.0,HARD,16.0,True,1,3.0,True,,86.529,False,False,23.8,26.2,64.5,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,53.0,3.0,HARD,17.0,True,124,3.0,False,,107.607,True,False,23.8,25.9,64.3,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,54.0,4.0,SOFT,4.0,False,4,3.0,False,,126.894,False,True,23.7,26.0,64.6,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+PER,Red Bull Racing,55.0,4.0,SOFT,5.0,False,4,3.0,False,,136.838,True,False,23.7,25.8,64.5,1018.1,0.3,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,1.0,1.0,HARD,2.0,False,1,11.0,False,,98.679,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,2.0,1.0,HARD,3.0,False,1,11.0,True,,92.422,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,3.0,1.0,HARD,4.0,False,1,11.0,True,,91.511,False,False,24.6,28.7,57.6,1017.7,0.3,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,4.0,1.0,HARD,5.0,False,1,11.0,True,,91.321,False,False,24.5,28.4,57.5,1017.8,0.6,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,5.0,1.0,HARD,6.0,False,1,11.0,True,,91.339,False,False,24.5,28.4,58.3,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,6.0,1.0,HARD,7.0,False,1,11.0,True,,90.92,False,False,24.5,28.2,58.1,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,7.0,1.0,HARD,8.0,False,1,11.0,True,,90.811,False,False,24.5,28.2,58.1,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,8.0,1.0,HARD,9.0,False,1,11.0,True,,91.052,False,False,24.5,28.1,58.0,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,9.0,1.0,HARD,10.0,False,1,11.0,True,,90.99,False,False,24.5,28.1,58.3,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,10.0,1.0,HARD,11.0,False,1,11.0,True,,90.989,False,False,24.5,28.4,57.3,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,11.0,1.0,HARD,12.0,False,1,11.0,True,,90.577,False,False,24.6,28.4,57.3,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,12.0,1.0,HARD,13.0,False,1,11.0,True,,90.535,False,False,24.6,28.2,57.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,13.0,1.0,HARD,14.0,False,1,11.0,True,,90.488,False,False,24.6,28.2,58.2,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,14.0,1.0,HARD,15.0,False,1,11.0,True,,90.842,False,False,24.6,27.9,59.0,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,15.0,1.0,HARD,16.0,False,1,11.0,True,,90.817,False,False,24.5,27.8,59.0,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,16.0,1.0,HARD,17.0,False,1,9.0,True,,90.648,False,False,24.4,27.8,59.4,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,17.0,1.0,HARD,18.0,False,1,9.0,True,,90.93,False,False,24.4,27.6,59.3,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,18.0,1.0,HARD,19.0,False,1,7.0,True,,90.574,False,False,24.4,27.5,59.6,1017.9,0.5,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,19.0,1.0,HARD,20.0,False,1,7.0,True,,90.331,False,False,24.4,27.7,59.8,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,20.0,1.0,HARD,21.0,False,1,6.0,True,,90.024,False,False,24.3,27.5,59.8,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,21.0,1.0,HARD,22.0,False,1,6.0,True,,89.633,False,False,24.3,27.5,59.9,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,22.0,1.0,HARD,23.0,False,1,6.0,True,,89.899,False,False,24.3,27.6,59.6,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,23.0,1.0,HARD,24.0,False,1,6.0,True,,89.593,False,False,24.3,27.5,59.8,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,24.0,1.0,HARD,25.0,False,1,5.0,True,,89.667,False,False,24.3,27.5,60.1,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,25.0,1.0,HARD,26.0,False,12,5.0,True,,89.527,False,False,24.3,27.5,60.4,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,26.0,1.0,HARD,27.0,False,21,5.0,True,,89.527,False,False,24.3,27.5,60.9,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,27.0,1.0,HARD,28.0,False,1,5.0,True,,89.379,False,False,24.3,27.5,61.3,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,28.0,1.0,HARD,29.0,False,1,5.0,True,,89.312,False,False,24.3,27.3,61.1,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,29.0,1.0,HARD,30.0,False,1,5.0,True,,89.074,False,False,24.3,27.3,61.5,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,30.0,1.0,HARD,31.0,False,1,5.0,True,,89.378,False,False,24.3,27.3,61.4,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,31.0,1.0,HARD,32.0,False,1,4.0,True,,89.314,False,False,24.3,27.3,61.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,32.0,1.0,HARD,33.0,False,1,4.0,True,,89.165,False,False,24.3,27.2,61.7,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,33.0,1.0,HARD,34.0,False,1,4.0,True,,89.13,False,False,24.3,27.2,61.9,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,34.0,1.0,HARD,35.0,False,1,4.0,True,,88.931,False,False,24.1,27.0,62.1,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,35.0,1.0,HARD,36.0,False,16,4.0,False,,90.285,False,False,24.2,27.0,62.4,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,36.0,1.0,HARD,37.0,False,6,4.0,False,,117.817,True,False,24.2,26.8,62.7,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,37.0,2.0,MEDIUM,1.0,True,671,7.0,False,,116.24,False,True,23.9,26.6,63.0,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,38.0,2.0,MEDIUM,2.0,True,1,8.0,True,,90.132,False,False,23.9,26.6,63.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,39.0,2.0,MEDIUM,3.0,True,1,8.0,True,,88.811,False,False,23.8,26.4,64.2,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,40.0,2.0,MEDIUM,4.0,True,1,8.0,True,,89.256,False,False,23.8,26.4,64.2,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,41.0,2.0,MEDIUM,5.0,True,1,9.0,True,,90.486,False,False,23.8,26.3,64.3,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,42.0,2.0,MEDIUM,6.0,True,1,9.0,True,,89.43,False,False,23.8,26.4,64.4,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,43.0,2.0,MEDIUM,7.0,True,1,9.0,True,,88.946,False,False,23.8,26.3,64.6,1018.0,0.4,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,44.0,2.0,MEDIUM,8.0,True,1,9.0,True,,89.07,False,False,23.8,26.3,64.6,1018.0,0.4,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,45.0,2.0,MEDIUM,9.0,True,1,9.0,True,,89.019,False,False,23.7,26.3,64.6,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,46.0,2.0,MEDIUM,10.0,True,1,9.0,True,,88.762,False,False,23.7,26.3,64.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,47.0,2.0,MEDIUM,11.0,True,1,9.0,True,,89.126,False,False,23.8,26.3,64.8,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,48.0,2.0,MEDIUM,12.0,True,1,9.0,True,,89.827,False,False,23.8,26.3,64.8,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,49.0,2.0,MEDIUM,13.0,True,1,8.0,True,,88.564,False,False,23.8,26.3,64.9,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,50.0,2.0,MEDIUM,14.0,True,1,9.0,True,,89.325,False,False,23.8,26.2,64.7,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,51.0,2.0,MEDIUM,15.0,True,1,9.0,True,,88.424,False,False,23.8,26.2,64.5,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,52.0,2.0,MEDIUM,16.0,True,124,9.0,False,,102.295,False,False,23.8,26.2,64.7,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,53.0,2.0,MEDIUM,17.0,True,4,9.0,False,,133.583,False,False,23.7,25.9,64.3,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,54.0,2.0,MEDIUM,18.0,True,4,9.0,False,,152.02,False,False,23.7,26.0,64.6,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,55.0,2.0,MEDIUM,19.0,True,4,9.0,False,,145.226,False,False,23.7,25.9,64.1,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,56.0,2.0,MEDIUM,20.0,True,4,8.0,False,,119.466,False,False,23.7,25.8,64.6,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,57.0,2.0,MEDIUM,21.0,True,41,8.0,False,,88.007,False,False,23.7,25.8,64.9,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+ALO,Alpine,58.0,2.0,MEDIUM,22.0,True,1,8.0,True,,87.607,False,False,23.5,25.7,65.2,1018.1,0.2,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,1.0,1.0,SOFT,4.0,False,1,6.0,False,,96.143,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,2.0,1.0,SOFT,5.0,False,1,6.0,True,,91.14,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,3.0,1.0,SOFT,6.0,False,1,6.0,True,,90.91,False,False,24.6,28.7,57.6,1017.7,0.3,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,4.0,1.0,SOFT,7.0,False,1,6.0,True,,90.509,False,False,24.6,28.4,57.5,1017.8,0.6,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,5.0,1.0,SOFT,8.0,False,1,6.0,True,,90.63,False,False,24.5,28.4,58.3,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,6.0,1.0,SOFT,9.0,False,1,6.0,True,,90.586,False,False,24.5,28.4,58.3,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,7.0,1.0,SOFT,10.0,False,1,6.0,True,,90.32,False,False,24.5,28.2,58.1,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,8.0,1.0,SOFT,11.0,False,1,6.0,True,,90.372,False,False,24.5,28.1,58.0,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,9.0,1.0,SOFT,12.0,False,1,6.0,True,,90.104,False,False,24.5,28.1,58.3,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,10.0,1.0,SOFT,13.0,False,1,6.0,True,,90.268,False,False,24.5,28.1,58.3,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,11.0,1.0,SOFT,14.0,False,1,6.0,True,,89.996,False,False,24.6,28.4,57.3,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,12.0,1.0,SOFT,15.0,False,1,6.0,True,,90.381,False,False,24.6,28.2,57.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,13.0,1.0,SOFT,16.0,False,1,6.0,True,,90.323,False,False,24.6,28.2,58.2,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,14.0,1.0,SOFT,17.0,False,1,6.0,True,,92.05,False,False,24.6,27.9,59.0,1017.8,0.6,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,15.0,1.0,SOFT,18.0,False,1,8.0,False,,93.881,True,False,24.5,27.8,59.0,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,16.0,2.0,HARD,1.0,True,1,16.0,False,,110.853,False,True,24.4,27.8,59.4,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,17.0,2.0,HARD,2.0,True,1,15.0,True,,89.408,False,False,24.4,27.6,59.3,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,18.0,2.0,HARD,3.0,True,1,14.0,True,,89.283,False,False,24.4,27.5,59.6,1017.9,0.5,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,19.0,2.0,HARD,4.0,True,1,13.0,True,,89.641,False,False,24.4,27.7,59.8,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,20.0,2.0,HARD,5.0,True,1,13.0,True,,89.493,False,False,24.3,27.5,59.8,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,21.0,2.0,HARD,6.0,True,1,12.0,True,,89.563,False,False,24.3,27.5,59.9,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,22.0,2.0,HARD,7.0,True,1,11.0,True,,89.588,False,False,24.3,27.6,59.6,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,23.0,2.0,HARD,8.0,True,1,11.0,True,,89.379,False,False,24.3,27.5,59.8,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,24.0,2.0,HARD,9.0,True,1,9.0,True,,89.104,False,False,24.3,27.5,60.1,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,25.0,2.0,HARD,10.0,True,12,9.0,True,,89.416,False,False,24.3,27.5,60.4,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,26.0,2.0,HARD,11.0,True,21,9.0,True,,89.442,False,False,24.3,27.5,60.9,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,27.0,2.0,HARD,12.0,True,1,9.0,True,,89.215,False,False,24.3,27.5,61.3,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,28.0,2.0,HARD,13.0,True,1,9.0,True,,89.254,False,False,24.3,27.3,61.1,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,29.0,2.0,HARD,14.0,True,1,9.0,True,,89.255,False,False,24.3,27.3,61.5,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,30.0,2.0,HARD,15.0,True,1,9.0,True,,89.093,False,False,24.3,27.3,61.4,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,31.0,2.0,HARD,16.0,True,1,8.0,True,,89.381,False,False,24.3,27.3,61.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,32.0,2.0,HARD,17.0,True,1,8.0,True,,88.823,False,False,24.3,27.2,61.7,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,33.0,2.0,HARD,18.0,True,1,8.0,True,,89.148,False,False,24.3,27.2,61.9,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,34.0,2.0,HARD,19.0,True,1,9.0,True,,90.05,False,False,24.1,27.0,62.1,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,35.0,2.0,HARD,20.0,True,16,9.0,False,,96.558,True,False,24.2,27.0,62.4,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,36.0,3.0,MEDIUM,6.0,False,6,12.0,False,,128.653,False,True,24.2,26.8,62.7,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,37.0,3.0,MEDIUM,7.0,False,671,12.0,False,,97.309,False,False,23.9,26.6,63.0,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,38.0,3.0,MEDIUM,8.0,False,1,12.0,True,,88.725,False,False,23.8,26.6,63.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,39.0,3.0,MEDIUM,9.0,False,1,12.0,True,,88.907,False,False,23.8,26.4,64.2,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,40.0,3.0,MEDIUM,10.0,False,1,12.0,True,,88.433,False,False,23.8,26.3,64.3,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,41.0,3.0,MEDIUM,11.0,False,1,12.0,True,,88.338,False,False,23.8,26.3,64.3,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,42.0,3.0,MEDIUM,12.0,False,1,12.0,True,,88.729,False,False,23.8,26.4,64.4,1018.0,0.4,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,43.0,3.0,MEDIUM,13.0,False,1,12.0,True,,88.954,False,False,23.8,26.3,64.6,1018.0,0.4,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,44.0,3.0,MEDIUM,14.0,False,1,12.0,True,,89.171,False,False,23.8,26.3,64.6,1018.0,0.4,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,45.0,3.0,MEDIUM,15.0,False,1,12.0,True,,90.335,False,False,23.7,26.3,64.6,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,46.0,3.0,MEDIUM,16.0,False,1,12.0,True,,88.982,False,False,23.7,26.3,64.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,47.0,3.0,MEDIUM,17.0,False,1,12.0,True,,88.974,False,False,23.8,26.3,64.8,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,48.0,3.0,MEDIUM,18.0,False,1,12.0,True,,88.638,False,False,23.8,26.3,64.8,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,49.0,3.0,MEDIUM,19.0,False,1,12.0,True,,89.17,False,False,23.8,26.3,64.9,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,50.0,3.0,MEDIUM,20.0,False,1,12.0,True,,88.952,False,False,23.8,26.2,64.7,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,51.0,3.0,MEDIUM,21.0,False,1,12.0,True,,89.998,False,False,23.8,26.2,64.5,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,52.0,3.0,MEDIUM,22.0,False,124,12.0,False,,102.248,False,False,23.8,26.2,64.7,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,53.0,3.0,MEDIUM,23.0,False,4,11.0,False,,130.799,False,False,23.7,25.9,64.3,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,54.0,3.0,MEDIUM,24.0,False,4,11.0,False,,151.687,False,False,23.7,26.0,64.6,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,55.0,3.0,MEDIUM,25.0,False,4,11.0,False,,146.191,False,False,23.7,25.9,64.1,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,56.0,3.0,MEDIUM,26.0,False,4,10.0,False,,118.448,False,False,23.7,25.8,64.6,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,57.0,3.0,MEDIUM,27.0,False,41,10.0,False,,88.644,False,False,23.7,25.8,64.9,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+LEC,Ferrari,58.0,3.0,MEDIUM,28.0,False,1,10.0,True,,89.557,False,False,23.5,25.7,65.2,1018.1,0.2,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,1.0,1.0,MEDIUM,1.0,True,1,14.0,False,,100.334,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,2.0,1.0,MEDIUM,2.0,True,1,14.0,True,,93.222,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,3.0,1.0,MEDIUM,3.0,True,1,14.0,True,,91.943,False,False,24.6,28.7,57.6,1017.7,0.3,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,4.0,1.0,MEDIUM,4.0,True,1,14.0,True,,91.871,False,False,24.5,28.4,57.5,1017.8,0.6,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,5.0,1.0,MEDIUM,5.0,True,1,15.0,True,,93.084,False,False,24.5,28.4,58.3,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,6.0,1.0,MEDIUM,6.0,True,1,15.0,True,,91.59,False,False,24.5,28.2,58.1,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,7.0,1.0,MEDIUM,7.0,True,1,15.0,True,,91.07,False,False,24.5,28.2,58.1,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,8.0,1.0,MEDIUM,8.0,True,1,15.0,True,,91.007,False,False,24.5,28.1,58.0,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,9.0,1.0,MEDIUM,9.0,True,1,15.0,True,,91.086,False,False,24.5,28.1,58.3,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,10.0,1.0,MEDIUM,10.0,True,1,15.0,True,,91.052,False,False,24.5,28.4,57.3,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,11.0,1.0,MEDIUM,11.0,True,1,15.0,True,,90.743,False,False,24.6,28.4,57.3,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,12.0,1.0,MEDIUM,12.0,True,1,15.0,True,,90.858,False,False,24.6,28.2,57.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,13.0,1.0,MEDIUM,13.0,True,1,15.0,True,,90.581,False,False,24.6,28.2,58.2,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,14.0,1.0,MEDIUM,14.0,True,1,15.0,True,,90.622,False,False,24.6,27.9,59.0,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,15.0,1.0,MEDIUM,15.0,True,1,15.0,True,,90.446,False,False,24.5,27.8,59.0,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,16.0,1.0,MEDIUM,16.0,True,1,13.0,True,,90.827,False,False,24.4,27.8,59.4,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,17.0,1.0,MEDIUM,17.0,True,1,13.0,True,,90.519,False,False,24.4,27.6,59.3,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,18.0,1.0,MEDIUM,18.0,True,1,11.0,True,,90.369,False,False,24.4,27.5,59.6,1017.9,0.5,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,19.0,1.0,MEDIUM,19.0,True,1,10.0,True,,90.283,False,False,24.4,27.7,59.8,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,20.0,1.0,MEDIUM,20.0,True,1,10.0,True,,90.802,False,False,24.3,27.5,59.8,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,21.0,1.0,MEDIUM,21.0,True,1,11.0,False,,92.575,True,False,24.3,27.5,59.9,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,22.0,2.0,HARD,1.0,True,1,17.0,False,,110.845,False,True,24.3,27.6,59.6,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,23.0,2.0,HARD,2.0,True,1,17.0,True,,89.676,False,False,24.3,27.5,60.2,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,24.0,2.0,HARD,3.0,True,1,17.0,True,,89.839,False,False,24.3,27.5,60.1,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,25.0,2.0,HARD,4.0,True,12,17.0,True,,89.997,False,False,24.3,27.5,60.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,26.0,2.0,HARD,5.0,True,21,16.0,True,,89.954,False,False,24.3,27.5,60.9,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,27.0,2.0,HARD,6.0,True,1,16.0,True,,89.924,False,False,24.3,27.3,61.0,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,28.0,2.0,HARD,7.0,True,1,15.0,True,,90.847,False,False,24.3,27.3,61.1,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,29.0,2.0,HARD,8.0,True,1,15.0,True,,89.324,False,False,24.3,27.2,61.5,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,30.0,2.0,HARD,9.0,True,1,15.0,True,,89.439,False,False,24.3,27.3,61.4,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,31.0,2.0,HARD,10.0,True,1,15.0,True,,89.394,False,False,24.3,27.2,61.7,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,32.0,2.0,HARD,11.0,True,1,15.0,True,,89.409,False,False,24.3,27.2,61.7,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,33.0,2.0,HARD,12.0,True,1,15.0,True,,89.386,False,False,24.1,27.2,61.9,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,34.0,2.0,HARD,13.0,True,1,14.0,True,,89.223,False,False,24.1,27.0,62.1,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,35.0,2.0,HARD,14.0,True,16,14.0,False,,101.827,False,False,24.2,26.9,62.5,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,36.0,2.0,HARD,15.0,True,6,14.0,False,,114.796,False,False,24.2,26.8,62.7,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,37.0,2.0,HARD,16.0,True,671,14.0,False,,93.421,False,False,23.9,26.6,63.0,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,38.0,2.0,HARD,17.0,True,1,14.0,True,,91.164,False,False,23.8,26.6,63.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,39.0,2.0,HARD,18.0,True,1,14.0,True,,88.946,False,False,23.8,26.4,64.2,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,40.0,2.0,HARD,19.0,True,1,14.0,True,,89.075,False,False,23.8,26.3,64.3,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,41.0,2.0,HARD,20.0,True,1,14.0,True,,88.994,False,False,23.8,26.3,64.3,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,42.0,2.0,HARD,21.0,True,1,14.0,True,,88.649,False,False,23.8,26.4,64.4,1018.0,0.4,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,43.0,2.0,HARD,22.0,True,1,14.0,True,,88.807,False,False,23.8,26.3,64.6,1018.0,0.4,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,44.0,2.0,HARD,23.0,True,1,14.0,True,,90.394,False,False,23.7,26.3,64.6,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,45.0,2.0,HARD,24.0,True,1,14.0,True,,88.776,False,False,23.7,26.3,64.6,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,46.0,2.0,HARD,25.0,True,1,14.0,True,,88.789,False,False,23.8,26.3,64.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,47.0,2.0,HARD,26.0,True,1,14.0,True,,88.768,False,False,23.8,26.3,64.8,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,48.0,2.0,HARD,27.0,True,1,14.0,True,,88.567,False,False,23.8,26.3,64.8,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,49.0,2.0,HARD,28.0,True,1,14.0,True,,88.709,False,False,23.8,26.3,64.9,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,50.0,2.0,HARD,29.0,True,1,14.0,True,,89.008,False,False,23.8,26.2,64.7,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,51.0,2.0,HARD,30.0,True,1,14.0,True,,88.594,False,False,23.8,26.2,64.5,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,52.0,2.0,HARD,31.0,True,124,14.0,False,,105.169,True,False,23.8,25.9,64.3,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,53.0,3.0,SOFT,1.0,True,4,14.0,False,,132.355,False,True,23.7,25.9,64.3,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,54.0,3.0,SOFT,2.0,True,4,14.0,False,,139.167,False,False,23.7,25.8,64.5,1018.1,0.3,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,55.0,3.0,SOFT,3.0,True,4,14.0,False,,145.787,False,False,23.7,25.9,64.1,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,56.0,3.0,SOFT,4.0,True,41,13.0,False,,141.035,False,False,23.7,25.8,64.6,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+STR,Aston Martin,57.0,3.0,SOFT,5.0,True,1,13.0,True,,92.389,False,False,23.6,25.8,64.9,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,1.0,1.0,MEDIUM,5.0,False,1,7.0,False,,96.6,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,2.0,1.0,MEDIUM,6.0,False,1,7.0,True,,91.494,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,3.0,1.0,MEDIUM,7.0,False,1,7.0,True,,90.811,False,False,24.6,28.7,57.6,1017.7,0.3,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,4.0,1.0,MEDIUM,8.0,False,1,7.0,True,,90.654,False,False,24.6,28.4,57.5,1017.8,0.6,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,5.0,1.0,MEDIUM,9.0,False,1,7.0,True,,90.823,False,False,24.5,28.4,58.3,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,6.0,1.0,MEDIUM,10.0,False,1,7.0,True,,90.541,False,False,24.5,28.4,58.3,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,7.0,1.0,MEDIUM,11.0,False,1,7.0,True,,90.284,False,False,24.5,28.2,58.1,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,8.0,1.0,MEDIUM,12.0,False,1,7.0,True,,90.458,False,False,24.5,28.1,58.0,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,9.0,1.0,MEDIUM,13.0,False,1,7.0,True,,90.379,False,False,24.5,28.1,58.3,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,10.0,1.0,MEDIUM,14.0,False,1,7.0,True,,90.322,False,False,24.5,28.1,58.3,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,11.0,1.0,MEDIUM,15.0,False,1,7.0,True,,90.137,False,False,24.6,28.4,57.3,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,12.0,1.0,MEDIUM,16.0,False,1,7.0,True,,90.507,False,False,24.6,28.2,57.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,13.0,1.0,MEDIUM,17.0,False,1,7.0,True,,89.972,False,False,24.6,28.2,58.2,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,14.0,1.0,MEDIUM,18.0,False,1,7.0,True,,91.597,False,False,24.6,27.9,59.0,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,15.0,1.0,MEDIUM,19.0,False,1,6.0,True,,90.054,False,False,24.5,27.8,59.0,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,16.0,1.0,MEDIUM,20.0,False,1,6.0,True,,90.114,False,False,24.4,27.8,59.4,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,17.0,1.0,MEDIUM,21.0,False,1,6.0,True,,89.84,False,False,24.4,27.6,59.3,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,18.0,1.0,MEDIUM,22.0,False,1,5.0,True,,89.674,False,False,24.4,27.5,59.6,1017.9,0.5,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,19.0,1.0,MEDIUM,23.0,False,1,5.0,True,,89.554,False,False,24.4,27.7,59.8,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,20.0,1.0,MEDIUM,24.0,False,1,4.0,True,,89.632,False,False,24.3,27.5,59.8,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,21.0,1.0,MEDIUM,25.0,False,1,4.0,True,,89.752,False,False,24.3,27.5,59.9,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,22.0,1.0,MEDIUM,26.0,False,1,3.0,True,,89.698,False,False,24.3,27.6,59.6,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,23.0,1.0,MEDIUM,27.0,False,1,4.0,False,,91.844,True,False,24.3,27.5,59.8,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,24.0,2.0,HARD,1.0,True,1,10.0,False,,111.159,False,True,24.3,27.5,60.1,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,25.0,2.0,HARD,2.0,True,12,10.0,True,,89.3,False,False,24.3,27.5,60.4,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,26.0,2.0,HARD,3.0,True,21,10.0,True,,89.623,False,False,24.3,27.5,60.9,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,27.0,2.0,HARD,4.0,True,1,10.0,True,,89.691,False,False,24.3,27.5,61.3,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,28.0,2.0,HARD,5.0,True,1,10.0,True,,88.991,False,False,24.3,27.3,61.1,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,29.0,2.0,HARD,6.0,True,1,10.0,True,,89.106,False,False,24.3,27.3,61.5,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,30.0,2.0,HARD,7.0,True,1,10.0,True,,89.055,False,False,24.3,27.3,61.4,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,31.0,2.0,HARD,8.0,True,1,10.0,True,,89.756,False,False,24.3,27.3,61.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,32.0,2.0,HARD,9.0,True,1,10.0,True,,89.191,False,False,24.3,27.2,61.7,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,33.0,2.0,HARD,10.0,True,1,10.0,True,,89.138,False,False,24.3,27.2,61.9,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,34.0,2.0,HARD,11.0,True,1,10.0,True,,89.017,False,False,24.1,27.0,62.1,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,35.0,2.0,HARD,12.0,True,16,10.0,False,,96.429,False,False,24.2,27.0,62.4,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,36.0,2.0,HARD,13.0,True,6,9.0,False,,113.58,False,False,24.2,26.8,62.7,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,37.0,2.0,HARD,14.0,True,671,8.0,False,,103.377,False,False,23.9,26.6,63.0,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,38.0,2.0,HARD,15.0,True,1,7.0,True,,88.306,False,False,23.9,26.6,63.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,39.0,2.0,HARD,16.0,True,1,7.0,True,,88.436,False,False,23.8,26.4,64.2,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,40.0,2.0,HARD,17.0,True,1,7.0,True,,88.368,False,False,23.8,26.4,64.2,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,41.0,2.0,HARD,18.0,True,1,7.0,True,,88.346,False,False,23.8,26.3,64.3,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,42.0,2.0,HARD,19.0,True,1,7.0,True,,88.227,False,False,23.8,26.4,64.4,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,43.0,2.0,HARD,20.0,True,1,7.0,True,,88.195,False,False,23.8,26.3,64.6,1018.0,0.4,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,44.0,2.0,HARD,21.0,True,1,7.0,True,,87.993,False,False,23.8,26.3,64.6,1018.0,0.4,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,45.0,2.0,HARD,22.0,True,1,7.0,True,,87.969,False,False,23.7,26.3,64.6,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,46.0,2.0,HARD,23.0,True,1,7.0,True,,87.89,False,False,23.7,26.3,64.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,47.0,2.0,HARD,24.0,True,1,7.0,True,,87.732,False,False,23.8,26.3,64.8,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,48.0,2.0,HARD,25.0,True,1,7.0,True,,87.661,False,False,23.8,26.3,64.8,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,49.0,2.0,HARD,26.0,True,1,6.0,True,,87.581,False,False,23.8,26.3,64.9,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,50.0,2.0,HARD,27.0,True,1,6.0,True,,87.496,False,False,23.8,26.2,64.7,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,51.0,2.0,HARD,28.0,True,1,6.0,True,,87.535,False,False,23.8,26.2,64.5,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,52.0,2.0,HARD,29.0,True,124,6.0,False,,92.276,False,False,23.8,26.2,64.7,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,53.0,2.0,HARD,30.0,True,4,6.0,False,,115.178,True,False,23.7,25.9,64.3,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,54.0,3.0,SOFT,4.0,False,4,7.0,False,,114.46,False,True,23.7,26.0,64.6,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,55.0,3.0,SOFT,5.0,False,4,6.0,False,,103.335,False,False,23.7,25.8,64.5,1018.1,0.3,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,56.0,3.0,SOFT,6.0,False,4,5.0,False,,137.844,False,False,23.7,25.9,64.1,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,57.0,3.0,SOFT,7.0,False,41,5.0,False,,138.101,False,False,23.7,25.8,64.6,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+TSU,AlphaTauri,58.0,3.0,SOFT,8.0,False,1,4.0,True,,87.954,False,False,23.6,25.8,64.9,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,1.0,1.0,SOFT,4.0,False,1,10.0,False,,98.267,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,2.0,1.0,SOFT,5.0,False,1,10.0,True,,92.138,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,3.0,1.0,SOFT,6.0,False,1,10.0,True,,91.096,False,False,24.6,28.7,57.6,1017.7,0.3,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,4.0,1.0,SOFT,7.0,False,1,10.0,True,,91.26,False,False,24.6,28.4,57.5,1017.8,0.6,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,5.0,1.0,SOFT,8.0,False,1,10.0,True,,91.06,False,False,24.5,28.4,58.3,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,6.0,1.0,SOFT,9.0,False,1,10.0,True,,90.776,False,False,24.5,28.2,58.1,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,7.0,1.0,SOFT,10.0,False,1,10.0,True,,91.021,False,False,24.5,28.2,58.1,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,8.0,1.0,SOFT,11.0,False,1,10.0,True,,90.954,False,False,24.5,28.1,58.0,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,9.0,1.0,SOFT,12.0,False,1,10.0,True,,90.509,False,False,24.5,28.1,58.3,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,10.0,1.0,SOFT,13.0,False,1,10.0,True,,90.658,False,False,24.5,28.4,57.3,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,11.0,1.0,SOFT,14.0,False,1,10.0,True,,90.714,False,False,24.6,28.4,57.3,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,12.0,1.0,SOFT,15.0,False,1,10.0,True,,90.668,False,False,24.6,28.2,57.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,13.0,1.0,SOFT,16.0,False,1,10.0,True,,91.229,False,False,24.6,28.2,58.2,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,14.0,1.0,SOFT,17.0,False,1,10.0,True,,91.146,False,False,24.6,27.9,59.0,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,15.0,1.0,SOFT,18.0,False,1,9.0,True,,90.859,False,False,24.5,27.8,59.0,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,16.0,1.0,SOFT,19.0,False,1,8.0,True,,90.661,False,False,24.4,27.8,59.4,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,17.0,1.0,SOFT,20.0,False,1,8.0,True,,90.828,False,False,24.4,27.6,59.3,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,18.0,1.0,SOFT,21.0,False,1,9.0,False,,92.751,True,False,24.4,27.5,59.6,1017.9,0.5,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,19.0,2.0,HARD,1.0,True,1,17.0,False,,110.014,False,True,24.4,27.7,59.8,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,20.0,2.0,HARD,2.0,True,1,16.0,True,,89.33,False,False,24.3,27.5,59.8,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,21.0,2.0,HARD,3.0,True,1,16.0,True,,90.116,False,False,24.3,27.5,59.9,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,22.0,2.0,HARD,4.0,True,1,13.0,True,,89.051,False,False,24.3,27.6,59.6,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,23.0,2.0,HARD,5.0,True,1,13.0,True,,89.548,False,False,24.3,27.5,60.2,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,24.0,2.0,HARD,6.0,True,1,12.0,True,,89.398,False,False,24.3,27.5,60.1,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,25.0,2.0,HARD,7.0,True,12,12.0,True,,89.479,False,False,24.3,27.5,60.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,26.0,2.0,HARD,8.0,True,21,12.0,True,,89.253,False,False,24.3,27.5,60.9,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,27.0,2.0,HARD,9.0,True,1,12.0,True,,89.289,False,False,24.3,27.3,61.0,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,28.0,2.0,HARD,10.0,True,1,12.0,True,,89.165,False,False,24.3,27.3,61.1,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,29.0,2.0,HARD,11.0,True,1,12.0,True,,89.168,False,False,24.3,27.3,61.5,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,30.0,2.0,HARD,12.0,True,1,12.0,True,,89.29,False,False,24.3,27.3,61.4,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,31.0,2.0,HARD,13.0,True,1,12.0,True,,89.232,False,False,24.3,27.3,61.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,32.0,2.0,HARD,14.0,True,1,12.0,True,,88.88,False,False,24.3,27.2,61.7,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,33.0,2.0,HARD,15.0,True,1,12.0,True,,89.042,False,False,24.3,27.2,61.9,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,34.0,2.0,HARD,16.0,True,1,12.0,True,,88.817,False,False,24.1,27.0,62.1,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,35.0,2.0,HARD,17.0,True,16,12.0,False,,97.126,False,False,24.2,27.0,62.4,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,36.0,2.0,HARD,18.0,True,6,11.0,False,,114.231,False,False,24.2,26.8,62.7,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,37.0,2.0,HARD,19.0,True,671,11.0,False,,98.7,False,False,23.9,26.6,63.0,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,38.0,2.0,HARD,20.0,True,1,11.0,True,,89.066,False,False,23.8,26.6,63.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,39.0,2.0,HARD,21.0,True,1,11.0,True,,89.466,False,False,23.8,26.4,64.2,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,40.0,2.0,HARD,22.0,True,1,11.0,True,,88.879,False,False,23.8,26.3,64.3,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,41.0,2.0,HARD,23.0,True,1,11.0,True,,89.022,False,False,23.8,26.3,64.3,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,42.0,2.0,HARD,24.0,True,1,11.0,True,,89.406,False,False,23.8,26.4,64.4,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,43.0,2.0,HARD,25.0,True,1,11.0,True,,89.274,False,False,23.8,26.3,64.6,1018.0,0.4,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,44.0,2.0,HARD,26.0,True,1,11.0,True,,89.077,False,False,23.8,26.3,64.6,1018.0,0.4,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,45.0,2.0,HARD,27.0,True,1,11.0,True,,88.968,False,False,23.7,26.3,64.6,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,46.0,2.0,HARD,28.0,True,1,11.0,True,,90.342,False,False,23.7,26.3,64.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,47.0,2.0,HARD,29.0,True,1,11.0,True,,88.854,False,False,23.8,26.3,64.8,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,48.0,2.0,HARD,30.0,True,1,11.0,True,,88.723,False,False,23.8,26.3,64.8,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,49.0,2.0,HARD,31.0,True,1,11.0,True,,89.261,False,False,23.8,26.3,64.9,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,50.0,2.0,HARD,32.0,True,1,11.0,True,,88.801,False,False,23.8,26.2,64.7,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,51.0,2.0,HARD,33.0,True,1,11.0,True,,88.742,False,False,23.8,26.2,64.5,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,52.0,2.0,HARD,34.0,True,124,11.0,False,,104.016,True,False,23.8,26.2,64.7,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,53.0,3.0,SOFT,4.0,False,4,13.0,False,,136.464,False,True,23.7,25.9,64.3,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,54.0,3.0,SOFT,5.0,False,4,13.0,False,,150.528,False,False,23.7,26.0,64.6,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,55.0,3.0,SOFT,6.0,False,4,13.0,False,,144.782,False,False,23.7,25.9,64.1,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,56.0,3.0,SOFT,7.0,False,41,12.0,False,,142.051,False,False,23.7,25.8,64.6,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+RIC,McLaren,57.0,3.0,SOFT,8.0,False,1,12.0,True,,89.48,False,False,23.6,25.8,64.9,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,1.0,1.0,SOFT,4.0,False,1,9.0,False,,97.772,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,2.0,1.0,SOFT,5.0,False,1,9.0,True,,92.085,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,3.0,1.0,SOFT,6.0,False,1,9.0,True,,90.852,False,False,24.6,28.7,57.6,1017.7,0.3,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,4.0,1.0,SOFT,7.0,False,1,9.0,True,,91.193,False,False,24.6,28.4,57.5,1017.8,0.6,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,5.0,1.0,SOFT,8.0,False,1,9.0,True,,90.854,False,False,24.5,28.4,58.3,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,6.0,1.0,SOFT,9.0,False,1,9.0,True,,90.881,False,False,24.5,28.2,58.1,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,7.0,1.0,SOFT,10.0,False,1,9.0,True,,90.764,False,False,24.5,28.2,58.1,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,8.0,1.0,SOFT,11.0,False,1,9.0,True,,90.631,False,False,24.5,28.1,58.0,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,9.0,1.0,SOFT,12.0,False,1,9.0,True,,90.719,False,False,24.5,28.1,58.3,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,10.0,1.0,SOFT,13.0,False,1,9.0,True,,90.572,False,False,24.5,28.4,57.3,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,11.0,1.0,SOFT,14.0,False,1,9.0,True,,90.665,False,False,24.6,28.4,57.3,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,12.0,1.0,SOFT,15.0,False,1,9.0,True,,90.742,False,False,24.6,28.2,57.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,13.0,1.0,SOFT,16.0,False,1,9.0,True,,90.861,False,False,24.6,28.2,58.2,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,14.0,1.0,SOFT,17.0,False,1,9.0,True,,91.166,False,False,24.6,27.9,59.0,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,15.0,1.0,SOFT,18.0,False,1,10.0,False,,93.316,True,False,24.5,27.8,59.0,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,16.0,2.0,HARD,2.0,False,1,18.0,False,,109.514,False,True,24.4,27.8,59.4,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,17.0,2.0,HARD,3.0,False,1,18.0,True,,90.024,False,False,24.4,27.6,59.8,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,18.0,2.0,HARD,4.0,False,1,16.0,True,,89.874,False,False,24.4,27.5,59.6,1017.9,0.5,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,19.0,2.0,HARD,5.0,False,1,15.0,True,,90.258,False,False,24.4,27.5,60.0,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,20.0,2.0,HARD,6.0,False,1,14.0,True,,89.341,False,False,24.3,27.5,59.8,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,21.0,2.0,HARD,7.0,False,1,14.0,True,,89.85,False,False,24.3,27.5,59.9,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,22.0,2.0,HARD,8.0,False,1,12.0,True,,89.479,False,False,24.3,27.6,59.6,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,23.0,2.0,HARD,9.0,False,1,12.0,True,,89.303,False,False,24.3,27.5,59.8,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,24.0,2.0,HARD,10.0,False,1,11.0,True,,89.599,False,False,24.3,27.5,60.1,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,25.0,2.0,HARD,11.0,False,12,11.0,True,,89.631,False,False,24.3,27.5,60.4,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,26.0,2.0,HARD,12.0,False,21,11.0,True,,89.475,False,False,24.3,27.5,60.9,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,27.0,2.0,HARD,13.0,False,1,11.0,True,,89.351,False,False,24.3,27.5,61.3,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,28.0,2.0,HARD,14.0,False,1,11.0,True,,89.556,False,False,24.3,27.3,61.1,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,29.0,2.0,HARD,15.0,False,1,11.0,True,,88.992,False,False,24.3,27.3,61.5,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,30.0,2.0,HARD,16.0,False,1,11.0,True,,88.878,False,False,24.3,27.3,61.4,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,31.0,2.0,HARD,17.0,False,1,11.0,True,,89.321,False,False,24.3,27.3,61.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,32.0,2.0,HARD,18.0,False,1,11.0,True,,89.06,False,False,24.3,27.2,61.7,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,33.0,2.0,HARD,19.0,False,1,11.0,True,,89.03,False,False,24.3,27.2,61.9,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,34.0,2.0,HARD,20.0,False,1,11.0,True,,89.181,False,False,24.1,27.0,62.1,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,35.0,2.0,HARD,21.0,False,16,11.0,False,,95.55,False,False,24.2,27.0,62.4,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,36.0,2.0,HARD,22.0,False,6,10.0,False,,116.756,False,False,24.2,26.8,62.7,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,37.0,2.0,HARD,23.0,False,671,10.0,False,,98.906,False,False,23.9,26.6,63.0,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,38.0,2.0,HARD,24.0,False,1,10.0,True,,89.65,False,False,23.8,26.6,63.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,39.0,2.0,HARD,25.0,False,1,10.0,True,,89.619,False,False,23.8,26.4,64.2,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,40.0,2.0,HARD,26.0,False,1,10.0,True,,88.939,False,False,23.8,26.3,64.3,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,41.0,2.0,HARD,27.0,False,1,10.0,True,,89.15,False,False,23.8,26.3,64.3,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,42.0,2.0,HARD,28.0,False,1,10.0,True,,89.401,False,False,23.8,26.4,64.4,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,43.0,2.0,HARD,29.0,False,1,10.0,True,,89.096,False,False,23.8,26.3,64.6,1018.0,0.4,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,44.0,2.0,HARD,30.0,False,1,10.0,True,,89.164,False,False,23.8,26.3,64.6,1018.0,0.4,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,45.0,2.0,HARD,31.0,False,1,10.0,True,,88.96,False,False,23.7,26.3,64.6,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,46.0,2.0,HARD,32.0,False,1,10.0,True,,89.012,False,False,23.7,26.3,64.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,47.0,2.0,HARD,33.0,False,1,10.0,True,,90.034,False,False,23.8,26.3,64.8,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,48.0,2.0,HARD,34.0,False,1,10.0,True,,88.661,False,False,23.8,26.3,64.8,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,49.0,2.0,HARD,35.0,False,1,10.0,True,,89.538,False,False,23.8,26.3,64.9,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,50.0,2.0,HARD,36.0,False,1,10.0,True,,88.643,False,False,23.8,26.2,64.7,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,51.0,2.0,HARD,37.0,False,1,10.0,True,,88.665,False,False,23.8,26.2,64.5,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,52.0,2.0,HARD,38.0,False,124,10.0,False,,102.136,False,False,23.8,26.2,64.7,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,53.0,2.0,HARD,39.0,False,4,10.0,False,,133.376,False,False,23.7,25.9,64.3,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,54.0,2.0,HARD,40.0,False,4,10.0,False,,151.544,False,False,23.7,26.0,64.6,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,55.0,2.0,HARD,41.0,False,4,10.0,False,,146.235,False,False,23.7,25.9,64.1,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,56.0,2.0,HARD,42.0,False,4,9.0,False,,118.878,False,False,23.7,25.8,64.6,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,57.0,2.0,HARD,43.0,False,41,9.0,False,,88.419,False,False,23.7,25.8,64.9,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+OCO,Alpine,58.0,2.0,HARD,44.0,False,1,9.0,True,,88.249,False,False,23.5,25.7,65.2,1018.1,0.2,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,1.0,1.0,SOFT,4.0,False,1,2.0,False,,92.8,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,2.0,1.0,SOFT,5.0,False,1,2.0,True,,89.103,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,3.0,1.0,SOFT,6.0,False,1,2.0,True,,88.827,False,False,24.6,28.7,57.6,1017.7,0.3,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,4.0,1.0,SOFT,7.0,False,1,2.0,True,,89.026,False,False,24.6,28.4,57.5,1017.8,0.6,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,5.0,1.0,SOFT,8.0,False,1,2.0,True,,88.718,False,False,24.5,28.4,58.3,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,6.0,1.0,SOFT,9.0,False,1,2.0,True,,88.707,False,False,24.5,28.4,58.3,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,7.0,1.0,SOFT,10.0,False,1,2.0,True,,88.636,False,False,24.5,28.2,58.1,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,8.0,1.0,SOFT,11.0,False,1,2.0,True,,88.817,False,False,24.5,28.1,58.0,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,9.0,1.0,SOFT,12.0,False,1,2.0,True,,88.671,False,False,24.5,28.1,58.3,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,10.0,1.0,SOFT,13.0,False,1,2.0,True,,88.89,False,False,24.5,28.1,58.3,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,11.0,1.0,SOFT,14.0,False,1,2.0,True,,89.137,False,False,24.6,28.4,57.3,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,12.0,1.0,SOFT,15.0,False,1,2.0,True,,89.282,False,False,24.6,28.2,57.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,13.0,1.0,SOFT,16.0,False,1,2.0,False,,91.515,True,False,24.6,28.2,58.2,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,14.0,2.0,HARD,1.0,True,1,4.0,False,,107.251,False,True,24.6,27.9,59.0,1017.8,0.6,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,15.0,2.0,HARD,2.0,True,1,4.0,True,,88.492,False,False,24.5,27.8,59.0,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,16.0,2.0,HARD,3.0,True,1,4.0,True,,89.006,False,False,24.5,27.8,59.4,1017.7,0.6,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,17.0,2.0,HARD,4.0,True,1,4.0,True,,89.108,False,False,24.4,27.6,59.3,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,18.0,2.0,HARD,5.0,True,1,3.0,True,,88.502,False,False,24.4,27.6,59.8,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,19.0,2.0,HARD,6.0,True,1,3.0,True,,88.713,False,False,24.4,27.7,59.8,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,20.0,2.0,HARD,7.0,True,1,3.0,True,,88.387,False,False,24.4,27.5,60.0,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,21.0,2.0,HARD,8.0,True,1,2.0,True,,88.569,False,False,24.3,27.5,59.9,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,22.0,2.0,HARD,9.0,True,1,2.0,True,,88.322,False,False,24.3,27.5,59.9,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,23.0,2.0,HARD,10.0,True,1,2.0,True,,88.175,False,False,24.3,27.5,59.8,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,24.0,2.0,HARD,11.0,True,1,2.0,True,,88.179,False,False,24.3,27.5,60.2,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,25.0,2.0,HARD,12.0,True,1,2.0,True,,88.041,False,False,24.3,27.5,60.4,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,26.0,2.0,HARD,13.0,True,12,2.0,True,,88.6,False,False,24.3,27.5,60.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,27.0,2.0,HARD,14.0,True,1,2.0,True,,88.348,False,False,24.3,27.5,61.3,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,28.0,2.0,HARD,15.0,True,1,2.0,True,,87.935,False,False,24.3,27.3,61.0,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,29.0,2.0,HARD,16.0,True,1,2.0,True,,87.904,False,False,24.3,27.3,61.5,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,30.0,2.0,HARD,17.0,True,1,2.0,True,,87.678,False,False,24.3,27.2,61.5,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,31.0,2.0,HARD,18.0,True,1,2.0,True,,87.917,False,False,24.3,27.3,61.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,32.0,2.0,HARD,19.0,True,1,2.0,True,,87.913,False,False,24.3,27.2,61.7,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,33.0,2.0,HARD,20.0,True,1,2.0,True,,87.581,False,False,24.3,27.2,61.7,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,34.0,2.0,HARD,21.0,True,1,2.0,True,,87.783,False,False,24.1,27.2,61.9,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,35.0,2.0,HARD,22.0,True,1,2.0,True,,87.761,False,False,24.1,27.0,62.1,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,36.0,2.0,HARD,23.0,True,16,2.0,False,,103.598,True,False,24.2,26.9,62.5,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,37.0,3.0,HARD,1.0,True,671,2.0,False,,128.605,False,True,24.2,26.6,63.0,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,38.0,3.0,HARD,2.0,True,1,2.0,True,,86.321,False,False,23.9,26.6,63.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,39.0,3.0,HARD,3.0,True,1,2.0,True,,86.103,False,False,23.8,26.6,63.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,40.0,3.0,HARD,4.0,True,1,2.0,True,,86.552,False,False,23.8,26.4,64.2,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,41.0,3.0,HARD,5.0,True,1,2.0,True,,86.301,False,False,23.8,26.3,64.3,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,42.0,3.0,HARD,6.0,True,1,2.0,True,,86.463,False,False,23.8,26.3,64.3,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,43.0,3.0,HARD,7.0,True,1,2.0,True,,86.437,False,False,23.8,26.4,64.4,1018.0,0.4,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,44.0,3.0,HARD,8.0,True,1,2.0,True,,86.808,False,False,23.8,26.3,64.6,1018.0,0.4,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,45.0,3.0,HARD,9.0,True,1,2.0,True,,86.768,False,False,23.7,26.3,64.6,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,46.0,3.0,HARD,10.0,True,1,2.0,True,,87.048,False,False,23.7,26.3,64.6,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,47.0,3.0,HARD,11.0,True,1,2.0,True,,86.656,False,False,23.8,26.3,64.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,48.0,3.0,HARD,12.0,True,1,2.0,True,,86.554,False,False,23.8,26.3,64.8,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,49.0,3.0,HARD,13.0,True,1,2.0,True,,86.657,False,False,23.8,26.3,64.8,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,50.0,3.0,HARD,14.0,True,1,2.0,True,,86.748,False,False,23.8,26.3,64.9,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,51.0,3.0,HARD,15.0,True,1,2.0,True,,87.048,False,False,23.8,26.2,64.7,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,52.0,3.0,HARD,16.0,True,1,2.0,True,,87.559,False,False,23.8,26.2,64.5,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,53.0,3.0,HARD,17.0,True,124,2.0,False,,102.072,True,False,23.8,26.2,64.7,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,54.0,4.0,SOFT,4.0,False,4,2.0,False,,135.373,False,True,23.7,25.9,64.3,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,55.0,4.0,SOFT,5.0,False,4,2.0,False,,150.435,False,False,23.7,26.0,64.6,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,56.0,4.0,SOFT,6.0,False,4,2.0,False,,146.432,False,False,23.7,25.9,64.1,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,57.0,4.0,SOFT,7.0,False,41,2.0,False,,141.895,False,False,23.7,25.8,64.6,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+VER,Red Bull Racing,58.0,4.0,SOFT,8.0,False,1,1.0,True,,86.618,False,False,23.6,25.8,64.9,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,1.0,1.0,SOFT,4.0,False,1,5.0,False,,95.658,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,2.0,1.0,SOFT,5.0,False,1,5.0,True,,90.963,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,3.0,1.0,SOFT,6.0,False,1,5.0,True,,90.765,False,False,24.6,28.7,57.6,1017.7,0.3,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,4.0,1.0,SOFT,7.0,False,1,5.0,True,,90.355,False,False,24.6,28.4,57.5,1017.8,0.6,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,5.0,1.0,SOFT,8.0,False,1,5.0,True,,90.501,False,False,24.5,28.4,58.3,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,6.0,1.0,SOFT,9.0,False,1,5.0,True,,90.555,False,False,24.5,28.4,58.3,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,7.0,1.0,SOFT,10.0,False,1,5.0,True,,90.312,False,False,24.5,28.2,58.1,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,8.0,1.0,SOFT,11.0,False,1,5.0,True,,90.287,False,False,24.5,28.1,58.0,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,9.0,1.0,SOFT,12.0,False,1,5.0,True,,90.156,False,False,24.5,28.1,58.3,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,10.0,1.0,SOFT,13.0,False,1,5.0,True,,90.243,False,False,24.5,28.1,58.3,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,11.0,1.0,SOFT,14.0,False,1,5.0,True,,90.091,False,False,24.6,28.4,57.3,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,12.0,1.0,SOFT,15.0,False,1,5.0,True,,90.085,False,False,24.6,28.2,57.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,13.0,1.0,SOFT,16.0,False,1,5.0,True,,90.583,False,False,24.6,28.2,58.2,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,14.0,1.0,SOFT,17.0,False,1,5.0,True,,90.775,False,False,24.6,27.9,59.0,1017.8,0.6,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,15.0,1.0,SOFT,18.0,False,1,5.0,True,,90.348,False,False,24.5,27.8,59.0,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,16.0,1.0,SOFT,19.0,False,1,5.0,True,,90.106,False,False,24.5,27.8,59.4,1017.7,0.6,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,17.0,1.0,SOFT,20.0,False,1,5.0,False,,92.251,True,False,24.4,27.6,59.3,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,18.0,2.0,HARD,1.0,True,1,13.0,False,,110.162,False,True,24.4,27.5,59.6,1017.9,0.5,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,19.0,2.0,HARD,2.0,True,1,12.0,True,,90.364,False,False,24.4,27.7,59.8,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,20.0,2.0,HARD,3.0,True,1,11.0,True,,89.439,False,False,24.3,27.5,59.8,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,21.0,2.0,HARD,4.0,True,1,10.0,True,,89.907,False,False,24.3,27.5,59.9,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,22.0,2.0,HARD,5.0,True,1,10.0,True,,89.206,False,False,24.3,27.6,59.6,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,23.0,2.0,HARD,6.0,True,1,9.0,True,,89.446,False,False,24.3,27.5,59.8,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,24.0,2.0,HARD,7.0,True,1,8.0,True,,89.295,False,False,24.3,27.5,60.1,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,25.0,2.0,HARD,8.0,True,12,8.0,True,,89.272,False,False,24.3,27.5,60.4,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,26.0,2.0,HARD,9.0,True,21,8.0,True,,89.352,False,False,24.3,27.5,60.9,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,27.0,2.0,HARD,10.0,True,1,8.0,True,,89.183,False,False,24.3,27.5,61.3,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,28.0,2.0,HARD,11.0,True,1,8.0,True,,89.164,False,False,24.3,27.3,61.1,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,29.0,2.0,HARD,12.0,True,1,8.0,True,,89.208,False,False,24.3,27.3,61.5,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,30.0,2.0,HARD,13.0,True,1,8.0,True,,89.095,False,False,24.3,27.3,61.4,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,31.0,2.0,HARD,14.0,True,1,7.0,True,,89.137,False,False,24.3,27.3,61.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,32.0,2.0,HARD,15.0,True,1,7.0,True,,89.091,False,False,24.3,27.2,61.7,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,33.0,2.0,HARD,16.0,True,1,7.0,True,,88.826,False,False,24.3,27.2,61.9,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,34.0,2.0,HARD,17.0,True,1,7.0,True,,88.801,False,False,24.1,27.0,62.1,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,35.0,2.0,HARD,18.0,True,16,7.0,False,,93.466,False,False,24.2,27.0,62.4,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,36.0,2.0,HARD,19.0,True,6,7.0,False,,115.172,False,False,24.2,26.8,62.7,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,37.0,2.0,HARD,20.0,True,671,5.0,False,,101.894,False,False,23.9,26.6,63.0,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,38.0,2.0,HARD,21.0,True,1,5.0,True,,88.467,False,False,23.9,26.6,63.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,39.0,2.0,HARD,22.0,True,1,5.0,True,,88.43,False,False,23.8,26.4,64.2,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,40.0,2.0,HARD,23.0,True,1,5.0,True,,88.446,False,False,23.8,26.4,64.2,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,41.0,2.0,HARD,24.0,True,1,5.0,True,,88.289,False,False,23.8,26.3,64.3,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,42.0,2.0,HARD,25.0,True,1,5.0,True,,88.388,False,False,23.8,26.4,64.4,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,43.0,2.0,HARD,26.0,True,1,5.0,True,,88.178,False,False,23.8,26.3,64.6,1018.0,0.4,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,44.0,2.0,HARD,27.0,True,1,5.0,True,,88.148,False,False,23.8,26.3,64.6,1018.0,0.4,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,45.0,2.0,HARD,28.0,True,1,5.0,True,,88.008,False,False,23.7,26.3,64.6,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,46.0,2.0,HARD,29.0,True,1,5.0,True,,88.059,False,False,23.7,26.3,64.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,47.0,2.0,HARD,30.0,True,1,5.0,True,,87.953,False,False,23.8,26.3,64.8,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,48.0,2.0,HARD,31.0,True,1,6.0,False,,89.996,True,False,23.8,26.3,64.8,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,49.0,3.0,MEDIUM,1.0,True,1,9.0,False,,108.028,False,True,23.8,26.3,64.9,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,50.0,3.0,MEDIUM,2.0,True,1,8.0,True,,86.847,False,False,23.8,26.2,64.7,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,51.0,3.0,MEDIUM,3.0,True,1,8.0,True,,87.227,False,False,23.8,26.2,64.5,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,52.0,3.0,MEDIUM,4.0,True,124,8.0,False,,94.458,False,False,23.8,26.2,64.7,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,53.0,3.0,MEDIUM,5.0,True,4,8.0,False,,143.485,False,False,23.7,25.9,64.3,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,54.0,3.0,MEDIUM,6.0,True,4,8.0,False,,152.14,False,False,23.7,26.0,64.6,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,55.0,3.0,MEDIUM,7.0,True,4,8.0,False,,145.212,False,False,23.7,25.9,64.1,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,56.0,3.0,MEDIUM,8.0,True,4,7.0,False,,119.05,False,False,23.7,25.8,64.6,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,57.0,3.0,MEDIUM,9.0,True,41,7.0,False,,87.46,False,False,23.7,25.8,64.9,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+NOR,McLaren,58.0,3.0,MEDIUM,10.0,True,1,7.0,True,,86.762,False,False,23.5,25.7,65.2,1018.1,0.2,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,1.0,1.0,MEDIUM,4.0,False,1,1.0,False,,91.686,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,2.0,1.0,MEDIUM,5.0,False,1,1.0,True,,88.791,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,3.0,1.0,MEDIUM,6.0,False,1,1.0,True,,88.587,False,False,24.6,28.7,57.6,1017.7,0.3,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,4.0,1.0,MEDIUM,7.0,False,1,1.0,True,,88.789,False,False,24.6,28.4,57.5,1017.8,0.6,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,5.0,1.0,MEDIUM,8.0,False,1,1.0,True,,88.63,False,False,24.5,28.4,58.3,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,6.0,1.0,MEDIUM,9.0,False,1,1.0,True,,88.593,False,False,24.5,28.4,58.3,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,7.0,1.0,MEDIUM,10.0,False,1,1.0,True,,88.55,False,False,24.5,28.2,58.1,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,8.0,1.0,MEDIUM,11.0,False,1,1.0,True,,88.585,False,False,24.5,28.1,58.0,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,9.0,1.0,MEDIUM,12.0,False,1,1.0,True,,88.356,False,False,24.5,28.1,58.3,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,10.0,1.0,MEDIUM,13.0,False,1,1.0,True,,88.216,False,False,24.5,28.1,58.3,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,11.0,1.0,MEDIUM,14.0,False,1,1.0,True,,88.134,False,False,24.6,28.4,57.3,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,12.0,1.0,MEDIUM,15.0,False,1,1.0,True,,88.566,False,False,24.6,28.2,57.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,13.0,1.0,MEDIUM,16.0,False,1,1.0,True,,88.258,False,False,24.6,28.2,58.2,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,14.0,1.0,MEDIUM,17.0,False,1,1.0,False,,90.253,True,False,24.6,27.9,59.0,1017.8,0.6,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,15.0,2.0,HARD,2.0,False,1,2.0,False,,108.755,False,True,24.5,27.8,59.0,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,16.0,2.0,HARD,3.0,False,1,2.0,True,,87.833,False,False,24.5,27.8,59.4,1017.7,0.6,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,17.0,2.0,HARD,4.0,False,1,2.0,True,,87.78,False,False,24.4,27.6,59.3,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,18.0,2.0,HARD,5.0,False,1,2.0,True,,87.889,False,False,24.4,27.6,59.8,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,19.0,2.0,HARD,6.0,False,1,2.0,True,,88.232,False,False,24.4,27.7,59.8,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,20.0,2.0,HARD,7.0,False,1,2.0,True,,93.443,False,False,24.4,27.5,60.0,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,21.0,2.0,HARD,8.0,False,1,1.0,True,,90.485,False,False,24.3,27.5,59.9,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,22.0,2.0,HARD,9.0,False,1,1.0,True,,88.006,False,False,24.3,27.5,59.9,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,23.0,2.0,HARD,10.0,False,1,1.0,True,,87.663,False,False,24.3,27.5,59.8,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,24.0,2.0,HARD,11.0,False,1,1.0,True,,87.979,False,False,24.3,27.5,60.2,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,25.0,2.0,HARD,12.0,False,1,1.0,True,,87.87,False,False,24.3,27.5,60.4,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,26.0,2.0,HARD,13.0,False,12,1.0,True,,88.077,False,False,24.3,27.5,60.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,27.0,2.0,HARD,14.0,False,1,1.0,True,,87.975,False,False,24.3,27.5,61.3,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,28.0,2.0,HARD,15.0,False,1,1.0,True,,88.143,False,False,24.3,27.3,61.0,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,29.0,2.0,HARD,16.0,False,1,1.0,True,,87.484,False,False,24.3,27.3,61.5,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,30.0,2.0,HARD,17.0,False,1,1.0,True,,87.508,False,False,24.3,27.2,61.5,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,31.0,2.0,HARD,18.0,False,1,1.0,True,,87.495,False,False,24.3,27.3,61.4,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,32.0,2.0,HARD,19.0,False,1,1.0,True,,87.444,False,False,24.3,27.2,61.7,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,33.0,2.0,HARD,20.0,False,1,1.0,True,,87.742,False,False,24.3,27.2,61.7,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,34.0,2.0,HARD,21.0,False,1,1.0,True,,87.201,False,False,24.1,27.2,61.9,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,35.0,2.0,HARD,22.0,False,1,1.0,True,,87.591,False,False,24.1,27.0,62.1,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,36.0,2.0,HARD,23.0,False,16,1.0,False,,101.467,False,False,24.2,26.9,62.5,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,37.0,2.0,HARD,24.0,False,67,1.0,False,,116.216,False,False,24.2,26.8,62.7,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,38.0,2.0,HARD,25.0,False,71,1.0,False,,90.157,False,False,23.9,26.6,63.0,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,39.0,2.0,HARD,26.0,False,1,1.0,True,,86.762,False,False,23.8,26.6,63.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,40.0,2.0,HARD,27.0,False,1,1.0,True,,87.387,False,False,23.8,26.4,64.2,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,41.0,2.0,HARD,28.0,False,1,1.0,True,,86.718,False,False,23.8,26.3,64.3,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,42.0,2.0,HARD,29.0,False,1,1.0,True,,86.782,False,False,23.8,26.3,64.3,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,43.0,2.0,HARD,30.0,False,1,1.0,True,,86.615,False,False,23.8,26.4,64.4,1018.0,0.4,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,44.0,2.0,HARD,31.0,False,1,1.0,True,,87.02,False,False,23.8,26.3,64.6,1018.0,0.4,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,45.0,2.0,HARD,32.0,False,1,1.0,True,,86.966,False,False,23.7,26.3,64.6,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,46.0,2.0,HARD,33.0,False,1,1.0,True,,87.27,False,False,23.7,26.3,64.6,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,47.0,2.0,HARD,34.0,False,1,1.0,True,,87.683,False,False,23.7,26.3,64.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,48.0,2.0,HARD,35.0,False,1,1.0,True,,87.553,False,False,23.8,26.3,64.8,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,49.0,2.0,HARD,36.0,False,1,1.0,True,,86.875,False,False,23.8,26.3,64.8,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,50.0,2.0,HARD,37.0,False,1,1.0,True,,86.784,False,False,23.8,26.3,64.9,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,51.0,2.0,HARD,38.0,False,1,1.0,True,,86.934,False,False,23.8,26.2,64.7,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,52.0,2.0,HARD,39.0,False,1,1.0,True,,86.833,False,False,23.8,26.2,64.5,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,53.0,2.0,HARD,40.0,False,124,1.0,False,,98.574,False,False,23.8,26.2,64.7,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,54.0,2.0,HARD,41.0,False,4,1.0,False,,142.911,False,False,23.7,25.9,64.3,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,55.0,2.0,HARD,42.0,False,4,1.0,False,,152.083,False,False,23.7,26.0,64.6,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,56.0,2.0,HARD,43.0,False,4,1.0,False,,145.761,False,False,23.7,25.9,64.1,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,57.0,2.0,HARD,44.0,False,41,1.0,False,,148.331,False,False,23.7,25.8,64.6,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+HAM,Mercedes,58.0,2.0,HARD,45.0,False,1,2.0,True,,89.33,False,False,23.6,25.8,64.9,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,1.0,1.0,SOFT,1.0,True,1,18.0,False,,102.098,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,2.0,1.0,SOFT,2.0,True,1,18.0,True,,94.049,False,False,24.6,28.7,57.6,1017.7,0.3,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,3.0,1.0,SOFT,3.0,True,1,18.0,True,,93.612,False,False,24.6,28.7,57.6,1017.7,0.3,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,4.0,1.0,SOFT,4.0,True,1,18.0,True,,92.407,False,False,24.5,28.4,57.5,1017.8,0.6,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,5.0,1.0,SOFT,5.0,True,1,18.0,True,,91.634,False,False,24.5,28.4,58.3,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,6.0,1.0,SOFT,6.0,True,1,18.0,True,,92.041,False,False,24.5,28.2,58.1,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,7.0,1.0,SOFT,7.0,True,1,18.0,True,,91.681,False,False,24.5,28.2,58.1,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,8.0,1.0,SOFT,8.0,True,1,18.0,True,,92.228,False,False,24.5,28.1,58.0,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,9.0,1.0,SOFT,9.0,True,1,18.0,True,,91.755,False,False,24.5,28.1,58.3,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,10.0,1.0,SOFT,10.0,True,1,19.0,False,,93.378,True,False,24.5,28.4,57.3,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,11.0,2.0,HARD,1.0,True,1,19.0,False,,110.461,False,True,24.6,28.4,57.3,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,12.0,2.0,HARD,2.0,True,1,19.0,True,,90.122,False,False,24.6,28.2,57.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,13.0,2.0,HARD,3.0,True,1,19.0,True,,90.231,False,False,24.6,27.9,59.0,1017.8,0.6,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,14.0,2.0,HARD,4.0,True,1,19.0,True,,90.727,False,False,24.6,27.9,59.0,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,15.0,2.0,HARD,5.0,True,1,19.0,True,,90.687,False,False,24.5,27.8,59.4,1017.7,0.6,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,16.0,2.0,HARD,6.0,True,1,19.0,True,,90.458,False,False,24.4,27.8,59.4,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,17.0,2.0,HARD,7.0,True,1,19.0,True,,90.581,False,False,24.4,27.6,59.8,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,18.0,2.0,HARD,8.0,True,1,19.0,True,,90.736,False,False,24.4,27.5,59.6,1017.9,0.5,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,19.0,2.0,HARD,9.0,True,1,19.0,True,,90.983,False,False,24.4,27.5,60.0,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,20.0,2.0,HARD,10.0,True,1,19.0,True,,90.586,False,False,24.3,27.5,59.8,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,21.0,2.0,HARD,11.0,True,1,19.0,True,,90.95,False,False,24.3,27.5,59.9,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,22.0,2.0,HARD,12.0,True,1,19.0,True,,90.884,False,False,24.3,27.6,59.6,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,23.0,2.0,HARD,13.0,True,1,19.0,True,,90.946,False,False,24.3,27.5,60.2,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,24.0,2.0,HARD,14.0,True,1,19.0,True,,90.52,False,False,24.3,27.5,60.1,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,25.0,2.0,HARD,15.0,True,12,18.0,True,,90.266,False,False,24.3,27.5,60.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,26.0,2.0,HARD,16.0,True,1,17.0,True,,90.969,False,False,24.3,27.5,60.9,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,27.0,2.0,HARD,17.0,True,1,17.0,True,,90.904,False,False,24.3,27.3,61.0,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,28.0,2.0,HARD,18.0,True,1,17.0,True,,90.726,False,False,24.3,27.3,61.1,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,29.0,2.0,HARD,19.0,True,1,16.0,True,,90.524,False,False,24.3,27.2,61.5,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,30.0,2.0,HARD,20.0,True,1,16.0,True,,92.165,False,False,24.3,27.3,61.4,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,31.0,2.0,HARD,21.0,True,1,16.0,True,,92.29,False,False,24.3,27.2,61.7,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,32.0,2.0,HARD,22.0,True,1,16.0,True,,90.218,False,False,24.3,27.2,61.7,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,33.0,2.0,HARD,23.0,True,1,16.0,True,,90.038,False,False,24.1,27.2,61.9,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,34.0,2.0,HARD,24.0,True,1,15.0,True,,90.006,False,False,24.1,27.0,62.1,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,35.0,2.0,HARD,25.0,True,16,15.0,False,,106.601,False,False,24.2,26.9,62.5,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,36.0,2.0,HARD,26.0,True,671,15.0,False,,115.12,False,False,24.2,26.6,63.0,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,37.0,2.0,HARD,27.0,True,1,15.0,True,,92.144,False,False,23.9,26.6,63.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,38.0,2.0,HARD,28.0,True,1,15.0,True,,89.58,False,False,23.8,26.6,63.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,39.0,2.0,HARD,29.0,True,1,15.0,True,,89.74,False,False,23.8,26.4,64.2,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,40.0,2.0,HARD,30.0,True,1,15.0,True,,89.767,False,False,23.8,26.3,64.3,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,41.0,2.0,HARD,31.0,True,1,15.0,True,,89.654,False,False,23.8,26.4,64.4,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,42.0,2.0,HARD,32.0,True,1,15.0,True,,89.457,False,False,23.8,26.4,64.4,1018.0,0.4,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,43.0,2.0,HARD,33.0,True,1,15.0,True,,89.552,False,False,23.8,26.3,64.6,1018.0,0.4,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,44.0,2.0,HARD,34.0,True,1,15.0,True,,89.929,False,False,23.7,26.3,64.6,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,45.0,2.0,HARD,35.0,True,1,15.0,True,,91.055,False,False,23.7,26.3,64.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,46.0,2.0,HARD,36.0,True,1,15.0,True,,90.25,False,False,23.8,26.3,64.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,47.0,2.0,HARD,37.0,True,1,15.0,True,,90.2,False,False,23.8,26.3,64.8,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,48.0,2.0,HARD,38.0,True,1,15.0,True,,89.751,False,False,23.8,26.3,64.8,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,49.0,2.0,HARD,39.0,True,1,15.0,True,,89.762,False,False,23.8,26.2,64.7,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,50.0,2.0,HARD,40.0,True,1,15.0,True,,89.962,False,False,23.8,26.2,64.7,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,51.0,2.0,HARD,41.0,True,12,15.0,True,,90.614,False,False,23.8,26.2,64.7,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,52.0,2.0,HARD,42.0,True,24,15.0,False,,116.602,True,False,23.8,25.9,64.3,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,53.0,3.0,SOFT,4.0,False,4,15.0,False,,131.605,False,True,23.7,26.0,64.6,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,54.0,3.0,SOFT,5.0,False,4,15.0,False,,104.08,False,False,23.7,25.8,64.5,1018.1,0.3,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,55.0,3.0,SOFT,6.0,False,4,15.0,False,,138.615,False,False,23.7,25.9,64.1,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,56.0,3.0,SOFT,7.0,False,41,14.0,False,,139.025,False,False,23.7,25.8,64.6,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+MSC,Haas F1 Team,57.0,3.0,SOFT,8.0,False,1,14.0,True,,91.021,False,False,23.6,25.8,64.9,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,1.0,1.0,MEDIUM,1.0,True,1,15.0,False,,100.689,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,2.0,1.0,MEDIUM,2.0,True,1,15.0,True,,93.38,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,3.0,1.0,MEDIUM,3.0,True,1,15.0,True,,91.953,False,False,24.6,28.7,57.6,1017.7,0.3,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,4.0,1.0,MEDIUM,4.0,True,1,15.0,True,,92.027,False,False,24.5,28.4,57.5,1017.8,0.6,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,5.0,1.0,MEDIUM,5.0,True,1,14.0,True,,91.23,False,False,24.5,28.4,58.3,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,6.0,1.0,MEDIUM,6.0,True,1,14.0,True,,91.316,False,False,24.5,28.2,58.1,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,7.0,1.0,MEDIUM,7.0,True,1,14.0,True,,90.715,False,False,24.5,28.2,58.1,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,8.0,1.0,MEDIUM,8.0,True,1,14.0,True,,90.942,False,False,24.5,28.1,58.0,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,9.0,1.0,MEDIUM,9.0,True,1,14.0,True,,91.124,False,False,24.5,28.1,58.3,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,10.0,1.0,MEDIUM,10.0,True,1,14.0,True,,90.955,False,False,24.5,28.4,57.3,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,11.0,1.0,MEDIUM,11.0,True,1,14.0,True,,90.86,False,False,24.6,28.4,57.3,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,12.0,1.0,MEDIUM,12.0,True,1,14.0,True,,90.733,False,False,24.6,28.2,57.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,13.0,1.0,MEDIUM,13.0,True,1,14.0,True,,90.717,False,False,24.6,28.2,58.2,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,14.0,1.0,MEDIUM,14.0,True,1,14.0,True,,90.495,False,False,24.6,27.9,59.0,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,15.0,1.0,MEDIUM,15.0,True,1,14.0,True,,90.748,False,False,24.5,27.8,59.0,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,16.0,1.0,MEDIUM,16.0,True,1,12.0,True,,90.595,False,False,24.4,27.8,59.4,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,17.0,1.0,MEDIUM,17.0,True,1,11.0,True,,90.31,False,False,24.4,27.6,59.3,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,18.0,1.0,MEDIUM,18.0,True,1,10.0,True,,90.16,False,False,24.4,27.5,59.6,1017.9,0.5,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,19.0,1.0,MEDIUM,19.0,True,1,9.0,True,,90.25,False,False,24.4,27.7,59.8,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,20.0,1.0,MEDIUM,20.0,True,1,9.0,True,,90.805,False,False,24.3,27.5,59.8,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,21.0,1.0,MEDIUM,21.0,True,1,9.0,True,,90.563,False,False,24.3,27.5,59.9,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,22.0,1.0,MEDIUM,22.0,True,1,9.0,True,,90.092,False,False,24.3,27.6,59.6,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,23.0,1.0,MEDIUM,23.0,True,1,10.0,False,,92.019,True,False,24.3,27.5,59.8,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,24.0,2.0,HARD,1.0,True,1,16.0,False,,110.219,False,True,24.3,27.5,60.1,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,25.0,2.0,HARD,2.0,True,12,15.0,True,,90.202,False,False,24.3,27.5,60.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,26.0,2.0,HARD,3.0,True,21,15.0,True,,89.791,False,False,24.3,27.5,60.9,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,27.0,2.0,HARD,4.0,True,1,15.0,True,,90.894,False,False,24.3,27.3,61.0,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,28.0,2.0,HARD,5.0,True,1,14.0,True,,89.829,False,False,24.3,27.3,61.1,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,29.0,2.0,HARD,6.0,True,1,14.0,True,,89.516,False,False,24.3,27.2,61.5,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,30.0,2.0,HARD,7.0,True,1,14.0,True,,89.596,False,False,24.3,27.3,61.4,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,31.0,2.0,HARD,8.0,True,1,14.0,True,,89.471,False,False,24.3,27.2,61.7,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,32.0,2.0,HARD,9.0,True,1,14.0,True,,89.643,False,False,24.3,27.2,61.7,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,33.0,2.0,HARD,10.0,True,1,14.0,True,,89.421,False,False,24.1,27.2,61.9,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,34.0,2.0,HARD,11.0,True,1,13.0,True,,88.556,False,False,24.1,27.0,62.1,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,35.0,2.0,HARD,12.0,True,16,13.0,False,,100.559,False,False,24.2,26.9,62.5,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,36.0,2.0,HARD,13.0,True,6,13.0,False,,115.562,False,False,24.2,26.8,62.7,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,37.0,2.0,HARD,14.0,True,671,13.0,False,,94.318,False,False,23.9,26.6,63.0,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,38.0,2.0,HARD,15.0,True,1,13.0,True,,88.764,False,False,23.8,26.6,63.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,39.0,2.0,HARD,16.0,True,1,13.0,True,,90.706,False,False,23.8,26.4,64.2,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,40.0,2.0,HARD,17.0,True,1,13.0,True,,88.783,False,False,23.8,26.3,64.3,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,41.0,2.0,HARD,18.0,True,1,13.0,True,,88.77,False,False,23.8,26.3,64.3,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,42.0,2.0,HARD,19.0,True,1,13.0,True,,88.699,False,False,23.8,26.4,64.4,1018.0,0.4,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,43.0,2.0,HARD,20.0,True,1,13.0,True,,88.69,False,False,23.8,26.3,64.6,1018.0,0.4,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,44.0,2.0,HARD,21.0,True,1,13.0,True,,88.619,False,False,23.7,26.3,64.6,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,45.0,2.0,HARD,22.0,True,1,13.0,True,,88.601,False,False,23.7,26.3,64.6,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,46.0,2.0,HARD,23.0,True,1,13.0,True,,90.388,False,False,23.8,26.3,64.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,47.0,2.0,HARD,24.0,True,1,13.0,True,,88.503,False,False,23.8,26.3,64.8,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,48.0,2.0,HARD,25.0,True,1,13.0,True,,88.326,False,False,23.8,26.3,64.8,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,49.0,2.0,HARD,26.0,True,1,13.0,True,,88.345,False,False,23.8,26.3,64.9,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,50.0,2.0,HARD,27.0,True,1,13.0,True,,88.332,False,False,23.8,26.2,64.7,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,51.0,2.0,HARD,28.0,True,1,13.0,True,,88.353,False,False,23.8,26.2,64.5,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,52.0,2.0,HARD,29.0,True,124,13.0,False,,101.212,False,False,23.8,25.9,64.3,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,53.0,2.0,HARD,30.0,True,4,12.0,False,,125.983,False,False,23.7,25.9,64.3,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,54.0,2.0,HARD,31.0,True,4,12.0,False,,150.524,False,False,23.7,26.0,64.6,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,55.0,2.0,HARD,32.0,True,4,12.0,False,,146.006,False,False,23.7,25.9,64.1,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,56.0,2.0,HARD,33.0,True,4,11.0,False,,120.34,False,False,23.7,25.8,64.6,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,57.0,2.0,HARD,34.0,True,41,11.0,False,,88.37,False,False,23.7,25.8,64.9,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+VET,Aston Martin,58.0,2.0,HARD,35.0,True,1,11.0,True,,88.303,False,False,23.5,25.7,65.2,1018.1,0.2,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,1.0,1.0,SOFT,4.0,False,1,4.0,False,,94.819,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,2.0,1.0,SOFT,5.0,False,1,4.0,True,,90.325,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,3.0,1.0,SOFT,6.0,False,1,4.0,True,,90.155,False,False,24.6,28.7,57.6,1017.7,0.3,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,4.0,1.0,SOFT,7.0,False,1,4.0,True,,90.356,False,False,24.6,28.4,57.5,1017.8,0.6,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,5.0,1.0,SOFT,8.0,False,1,4.0,True,,90.387,False,False,24.5,28.4,58.3,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,6.0,1.0,SOFT,9.0,False,1,4.0,True,,90.329,False,False,24.5,28.4,58.3,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,7.0,1.0,SOFT,10.0,False,1,4.0,True,,90.316,False,False,24.5,28.2,58.1,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,8.0,1.0,SOFT,11.0,False,1,4.0,True,,90.255,False,False,24.5,28.1,58.0,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,9.0,1.0,SOFT,12.0,False,1,4.0,True,,90.165,False,False,24.5,28.1,58.3,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,10.0,1.0,SOFT,13.0,False,1,4.0,True,,90.174,False,False,24.5,28.1,58.3,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,11.0,1.0,SOFT,14.0,False,1,4.0,True,,89.8,False,False,24.6,28.4,57.3,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,12.0,1.0,SOFT,15.0,False,1,4.0,True,,89.772,False,False,24.6,28.2,57.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,13.0,1.0,SOFT,16.0,False,1,4.0,True,,89.801,False,False,24.6,28.2,58.2,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,14.0,1.0,SOFT,17.0,False,1,3.0,True,,89.591,False,False,24.6,27.9,59.0,1017.8,0.6,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,15.0,1.0,SOFT,18.0,False,1,3.0,True,,89.938,False,False,24.5,27.8,59.0,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,16.0,1.0,SOFT,19.0,False,1,3.0,True,,89.591,False,False,24.5,27.8,59.4,1017.7,0.6,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,17.0,1.0,SOFT,20.0,False,1,3.0,True,,89.311,False,False,24.4,27.6,59.3,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,18.0,1.0,SOFT,21.0,False,1,4.0,True,,90.907,False,False,24.4,27.6,59.8,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,19.0,1.0,SOFT,22.0,False,1,4.0,False,,92.384,True,False,24.4,27.7,59.8,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,20.0,2.0,HARD,1.0,True,1,8.0,False,,110.428,False,True,24.4,27.5,60.0,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,21.0,2.0,HARD,2.0,True,1,8.0,True,,89.752,False,False,24.3,27.5,59.9,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,22.0,2.0,HARD,3.0,True,1,8.0,True,,89.803,False,False,24.3,27.6,59.6,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,23.0,2.0,HARD,4.0,True,1,8.0,True,,89.736,False,False,24.3,27.5,59.8,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,24.0,2.0,HARD,5.0,True,1,7.0,True,,89.576,False,False,24.3,27.5,60.1,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,25.0,2.0,HARD,6.0,True,12,7.0,True,,89.61,False,False,24.3,27.5,60.4,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,26.0,2.0,HARD,7.0,True,21,7.0,True,,89.505,False,False,24.3,27.5,60.9,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,27.0,2.0,HARD,8.0,True,1,7.0,True,,89.666,False,False,24.3,27.5,61.3,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,28.0,2.0,HARD,9.0,True,1,7.0,True,,89.719,False,False,24.3,27.3,61.1,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,29.0,2.0,HARD,10.0,True,1,7.0,True,,89.259,False,False,24.3,27.3,61.5,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,30.0,2.0,HARD,11.0,True,1,7.0,True,,89.121,False,False,24.3,27.3,61.4,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,31.0,2.0,HARD,12.0,True,1,6.0,True,,89.391,False,False,24.3,27.3,61.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,32.0,2.0,HARD,13.0,True,1,6.0,True,,89.116,False,False,24.3,27.2,61.7,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,33.0,2.0,HARD,14.0,True,1,6.0,True,,89.158,False,False,24.3,27.2,61.9,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,34.0,2.0,HARD,15.0,True,1,6.0,True,,88.828,False,False,24.1,27.0,62.1,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,35.0,2.0,HARD,16.0,True,16,6.0,False,,93.791,False,False,24.2,27.0,62.4,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,36.0,2.0,HARD,17.0,True,6,6.0,False,,115.364,False,False,24.2,26.8,62.7,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,37.0,2.0,HARD,18.0,True,671,4.0,False,,101.553,False,False,23.9,26.6,63.0,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,38.0,2.0,HARD,19.0,True,1,4.0,True,,88.292,False,False,23.9,26.6,63.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,39.0,2.0,HARD,20.0,True,1,4.0,True,,88.384,False,False,23.8,26.4,64.2,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,40.0,2.0,HARD,21.0,True,1,4.0,True,,88.325,False,False,23.8,26.4,64.2,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,41.0,2.0,HARD,22.0,True,1,4.0,True,,88.279,False,False,23.8,26.3,64.3,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,42.0,2.0,HARD,23.0,True,1,4.0,True,,88.037,False,False,23.8,26.4,64.4,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,43.0,2.0,HARD,24.0,True,1,4.0,True,,88.178,False,False,23.8,26.3,64.6,1018.0,0.4,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,44.0,2.0,HARD,25.0,True,1,4.0,True,,87.643,False,False,23.8,26.3,64.6,1018.0,0.4,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,45.0,2.0,HARD,26.0,True,1,4.0,True,,87.929,False,False,23.7,26.3,64.6,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,46.0,2.0,HARD,27.0,True,1,4.0,True,,87.674,False,False,23.7,26.3,64.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,47.0,2.0,HARD,28.0,True,1,4.0,True,,87.797,False,False,23.8,26.3,64.8,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,48.0,2.0,HARD,29.0,True,1,4.0,True,,87.629,False,False,23.8,26.3,64.8,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,49.0,2.0,HARD,30.0,True,1,4.0,True,,87.732,False,False,23.8,26.3,64.8,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,50.0,2.0,HARD,31.0,True,1,4.0,True,,87.639,False,False,23.8,26.2,64.7,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,51.0,2.0,HARD,32.0,True,1,4.0,True,,87.618,False,False,23.8,26.2,64.7,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,52.0,2.0,HARD,33.0,True,12,4.0,True,,89.182,False,False,23.8,26.2,64.7,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,53.0,2.0,HARD,34.0,True,24,4.0,False,,116.967,False,False,23.8,25.9,64.3,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,54.0,2.0,HARD,35.0,True,4,4.0,False,,118.467,False,False,23.7,26.0,64.6,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,55.0,2.0,HARD,36.0,True,4,4.0,False,,107.011,False,False,23.7,25.8,64.5,1018.1,0.3,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,56.0,2.0,HARD,37.0,True,4,3.0,False,,139.106,False,False,23.7,25.9,64.1,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,57.0,2.0,HARD,38.0,True,41,3.0,False,,139.998,False,False,23.7,25.8,64.6,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+SAI,Ferrari,58.0,2.0,HARD,39.0,True,1,3.0,True,,88.879,False,False,23.6,25.8,64.9,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,1.0,1.0,MEDIUM,1.0,True,1,16.0,False,,101.174,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,2.0,1.0,MEDIUM,2.0,True,1,17.0,True,,94.545,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,3.0,1.0,MEDIUM,3.0,True,1,17.0,True,,93.236,False,False,24.6,28.7,57.6,1017.7,0.3,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,4.0,1.0,MEDIUM,4.0,True,1,17.0,True,,92.304,False,False,24.5,28.4,57.5,1017.8,0.6,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,5.0,1.0,MEDIUM,5.0,True,1,17.0,True,,91.755,False,False,24.5,28.4,58.3,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,6.0,1.0,MEDIUM,6.0,True,1,17.0,True,,92.003,False,False,24.5,28.2,58.1,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,7.0,1.0,MEDIUM,7.0,True,1,17.0,True,,91.378,False,False,24.5,28.2,58.1,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,8.0,1.0,MEDIUM,8.0,True,1,17.0,True,,91.795,False,False,24.5,28.1,58.0,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,9.0,1.0,MEDIUM,9.0,True,1,17.0,True,,91.704,False,False,24.5,28.1,58.3,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,10.0,1.0,MEDIUM,10.0,True,1,17.0,True,,91.389,False,False,24.5,28.4,57.3,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,11.0,1.0,MEDIUM,11.0,True,1,17.0,True,,91.511,False,False,24.6,28.4,57.3,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,12.0,1.0,MEDIUM,12.0,True,1,17.0,True,,90.971,False,False,24.6,28.2,57.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,13.0,1.0,MEDIUM,13.0,True,1,17.0,True,,91.078,False,False,24.6,28.2,58.2,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,14.0,1.0,MEDIUM,14.0,True,1,17.0,True,,90.932,False,False,24.6,27.9,59.0,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,15.0,1.0,MEDIUM,15.0,True,1,17.0,True,,91.134,False,False,24.5,27.8,59.0,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,16.0,1.0,MEDIUM,16.0,True,1,15.0,True,,91.047,False,False,24.4,27.8,59.4,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,17.0,1.0,MEDIUM,17.0,True,1,16.0,True,,91.891,False,False,24.4,27.6,59.3,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,18.0,1.0,MEDIUM,18.0,True,1,15.0,True,,90.912,False,False,24.4,27.5,59.6,1017.9,0.5,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,19.0,1.0,MEDIUM,19.0,True,1,14.0,True,,90.884,False,False,24.4,27.7,59.8,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,20.0,1.0,MEDIUM,20.0,True,1,15.0,True,,92.317,False,False,24.3,27.5,59.8,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,21.0,1.0,MEDIUM,21.0,True,1,15.0,True,,90.886,False,False,24.3,27.5,59.9,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,22.0,1.0,MEDIUM,22.0,True,1,14.0,True,,92.122,False,False,24.3,27.6,59.6,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,23.0,1.0,MEDIUM,23.0,True,1,14.0,True,,90.803,False,False,24.3,27.5,60.2,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,24.0,1.0,MEDIUM,24.0,True,1,13.0,True,,90.935,False,False,24.3,27.5,60.1,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,25.0,1.0,MEDIUM,25.0,True,12,13.0,True,,91.055,False,False,24.3,27.5,60.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,26.0,1.0,MEDIUM,26.0,True,21,13.0,True,,91.067,False,False,24.3,27.5,60.9,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,27.0,1.0,MEDIUM,27.0,True,1,14.0,True,,92.497,False,False,24.3,27.3,61.0,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,28.0,1.0,MEDIUM,28.0,True,1,16.0,False,,94.166,True,False,24.3,27.3,61.1,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,29.0,2.0,HARD,1.0,True,1,17.0,False,,109.78,False,True,24.3,27.2,61.5,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,30.0,2.0,HARD,2.0,True,1,17.0,True,,89.293,False,False,24.3,27.3,61.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,31.0,2.0,HARD,3.0,True,1,17.0,True,,89.393,False,False,24.3,27.2,61.7,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,32.0,2.0,HARD,4.0,True,1,17.0,True,,89.431,False,False,24.3,27.2,61.9,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,33.0,2.0,HARD,5.0,True,1,17.0,True,,89.542,False,False,24.1,27.2,61.9,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,34.0,2.0,HARD,6.0,True,1,16.0,True,,89.53,False,False,24.2,27.0,62.4,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,35.0,2.0,HARD,7.0,True,16,16.0,False,,107.576,False,False,24.2,26.9,62.5,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,36.0,2.0,HARD,8.0,True,671,16.0,False,,113.57,False,False,24.2,26.6,63.0,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,37.0,2.0,HARD,9.0,True,1,16.0,True,,91.298,False,False,23.9,26.6,63.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,38.0,2.0,HARD,10.0,True,1,16.0,True,,89.844,False,False,23.8,26.6,63.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,39.0,2.0,HARD,11.0,True,1,16.0,True,,89.897,False,False,23.8,26.4,64.2,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,40.0,2.0,HARD,12.0,True,1,16.0,True,,89.627,False,False,23.8,26.3,64.3,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,41.0,2.0,HARD,13.0,True,1,16.0,True,,89.676,False,False,23.8,26.4,64.4,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,42.0,2.0,HARD,14.0,True,1,16.0,True,,89.542,False,False,23.8,26.4,64.4,1018.0,0.4,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,43.0,2.0,HARD,15.0,True,1,16.0,True,,89.337,False,False,23.8,26.3,64.6,1018.0,0.4,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,44.0,2.0,HARD,16.0,True,1,16.0,True,,89.824,False,False,23.7,26.3,64.6,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,45.0,2.0,HARD,17.0,True,1,16.0,True,,90.962,False,False,23.7,26.3,64.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,46.0,2.0,HARD,18.0,True,1,16.0,True,,89.995,False,False,23.8,26.3,64.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,47.0,2.0,HARD,19.0,True,1,16.0,True,,90.134,False,False,23.8,26.3,64.8,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,48.0,2.0,HARD,20.0,True,1,16.0,True,,90.648,False,False,23.8,26.3,64.8,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,49.0,2.0,HARD,21.0,True,1,16.0,True,,89.349,False,False,23.8,26.2,64.7,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,50.0,2.0,HARD,22.0,True,1,16.0,True,,89.752,False,False,23.8,26.2,64.7,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+LAT,Williams,51.0,2.0,HARD,23.0,True,124,,False,,,False,False,23.8,26.2,64.7,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+RUS,Williams,1.0,1.0,MEDIUM,1.0,True,1,19.0,False,,102.644,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+RUS,Williams,2.0,1.0,MEDIUM,2.0,True,1,19.0,True,,94.186,False,False,24.6,28.7,57.6,1017.7,0.3,False,2021,22,Abu Dhabi Grand Prix
+RUS,Williams,3.0,1.0,MEDIUM,3.0,True,1,19.0,True,,93.882,False,False,24.6,28.7,57.6,1017.7,0.3,False,2021,22,Abu Dhabi Grand Prix
+RUS,Williams,4.0,1.0,MEDIUM,4.0,True,1,19.0,True,,92.609,False,False,24.5,28.4,57.5,1017.8,0.6,False,2021,22,Abu Dhabi Grand Prix
+RUS,Williams,5.0,1.0,MEDIUM,5.0,True,1,19.0,True,,91.678,False,False,24.5,28.4,58.3,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+RUS,Williams,6.0,1.0,MEDIUM,6.0,True,1,19.0,True,,92.508,False,False,24.5,28.2,58.1,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+RUS,Williams,7.0,1.0,MEDIUM,7.0,True,1,19.0,True,,91.589,False,False,24.5,28.2,58.1,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+RUS,Williams,8.0,1.0,MEDIUM,8.0,True,1,19.0,True,,92.193,False,False,24.5,28.1,58.0,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+RUS,Williams,9.0,1.0,MEDIUM,9.0,True,1,19.0,True,,91.554,False,False,24.5,28.1,58.3,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+RUS,Williams,10.0,1.0,MEDIUM,10.0,True,1,18.0,True,,91.631,False,False,24.5,28.4,57.3,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+RUS,Williams,11.0,1.0,MEDIUM,11.0,True,1,18.0,True,,90.793,False,False,24.6,28.4,57.3,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+RUS,Williams,12.0,1.0,MEDIUM,12.0,True,1,18.0,True,,90.957,False,False,24.6,28.2,57.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+RUS,Williams,13.0,1.0,MEDIUM,13.0,True,1,18.0,True,,91.068,False,False,24.6,28.2,58.2,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+RUS,Williams,14.0,1.0,MEDIUM,14.0,True,1,18.0,True,,90.768,False,False,24.6,27.9,59.0,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+RUS,Williams,15.0,1.0,MEDIUM,15.0,True,1,18.0,True,,90.853,False,False,24.5,27.8,59.0,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+RUS,Williams,16.0,1.0,MEDIUM,16.0,True,1,17.0,True,,91.729,False,False,24.4,27.8,59.4,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+RUS,Williams,17.0,1.0,MEDIUM,17.0,True,1,17.0,True,,91.206,False,False,24.4,27.6,59.3,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+RUS,Williams,18.0,1.0,MEDIUM,18.0,True,1,17.0,True,,92.536,False,False,24.4,27.5,59.6,1017.9,0.5,False,2021,22,Abu Dhabi Grand Prix
+RUS,Williams,19.0,1.0,MEDIUM,19.0,True,1,16.0,True,,91.252,False,False,24.4,27.5,60.0,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+RUS,Williams,20.0,1.0,MEDIUM,20.0,True,1,17.0,True,,92.053,False,False,24.3,27.5,59.8,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+RUS,Williams,21.0,1.0,MEDIUM,21.0,True,1,17.0,True,,91.065,False,False,24.3,27.5,59.9,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+RUS,Williams,22.0,1.0,MEDIUM,22.0,True,1,15.0,True,,90.821,False,False,24.3,27.6,59.6,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+RUS,Williams,23.0,1.0,MEDIUM,23.0,True,1,15.0,True,,90.647,False,False,24.3,27.5,60.2,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+RUS,Williams,24.0,1.0,MEDIUM,24.0,True,1,14.0,True,,91.577,False,False,24.3,27.5,60.1,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+RUS,Williams,25.0,1.0,MEDIUM,25.0,True,12,16.0,True,,92.794,False,False,24.3,27.5,60.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+RUS,Williams,26.0,1.0,MEDIUM,26.0,True,21,18.0,False,,166.262,True,False,24.3,27.5,60.9,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+RAI,Alfa Romeo Racing,1.0,1.0,MEDIUM,1.0,True,1,17.0,False,,101.61,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+RAI,Alfa Romeo Racing,2.0,1.0,MEDIUM,2.0,True,1,16.0,True,,93.319,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+RAI,Alfa Romeo Racing,3.0,1.0,MEDIUM,3.0,True,1,16.0,True,,91.945,False,False,24.6,28.7,57.6,1017.7,0.3,False,2021,22,Abu Dhabi Grand Prix
+RAI,Alfa Romeo Racing,4.0,1.0,MEDIUM,4.0,True,1,16.0,True,,92.23,False,False,24.5,28.4,57.5,1017.8,0.6,False,2021,22,Abu Dhabi Grand Prix
+RAI,Alfa Romeo Racing,5.0,1.0,MEDIUM,5.0,True,1,16.0,True,,91.984,False,False,24.5,28.4,58.3,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+RAI,Alfa Romeo Racing,6.0,1.0,MEDIUM,6.0,True,1,16.0,True,,91.868,False,False,24.5,28.2,58.1,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+RAI,Alfa Romeo Racing,7.0,1.0,MEDIUM,7.0,True,1,16.0,True,,91.35,False,False,24.5,28.2,58.1,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+RAI,Alfa Romeo Racing,8.0,1.0,MEDIUM,8.0,True,1,16.0,True,,91.42,False,False,24.5,28.1,58.0,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+RAI,Alfa Romeo Racing,9.0,1.0,MEDIUM,9.0,True,1,16.0,True,,91.363,False,False,24.5,28.1,58.3,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+RAI,Alfa Romeo Racing,10.0,1.0,MEDIUM,10.0,True,1,16.0,True,,90.74,False,False,24.5,28.4,57.3,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+RAI,Alfa Romeo Racing,11.0,1.0,MEDIUM,11.0,True,1,16.0,True,,90.931,False,False,24.6,28.4,57.3,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+RAI,Alfa Romeo Racing,12.0,1.0,MEDIUM,12.0,True,1,16.0,True,,90.807,False,False,24.6,28.2,57.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+RAI,Alfa Romeo Racing,13.0,1.0,MEDIUM,13.0,True,1,16.0,True,,91.086,False,False,24.6,28.2,58.2,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+RAI,Alfa Romeo Racing,14.0,1.0,MEDIUM,14.0,True,1,16.0,True,,90.753,False,False,24.6,27.9,59.0,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+RAI,Alfa Romeo Racing,15.0,1.0,MEDIUM,15.0,True,1,16.0,True,,90.604,False,False,24.5,27.8,59.0,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+RAI,Alfa Romeo Racing,16.0,1.0,MEDIUM,16.0,True,1,14.0,True,,90.478,False,False,24.4,27.8,59.4,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+RAI,Alfa Romeo Racing,17.0,1.0,MEDIUM,17.0,True,1,14.0,True,,90.312,False,False,24.4,27.6,59.3,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+RAI,Alfa Romeo Racing,18.0,1.0,MEDIUM,18.0,True,1,12.0,True,,90.426,False,False,24.4,27.5,59.6,1017.9,0.5,False,2021,22,Abu Dhabi Grand Prix
+RAI,Alfa Romeo Racing,19.0,1.0,MEDIUM,19.0,True,1,11.0,True,,90.68,False,False,24.4,27.7,59.8,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+RAI,Alfa Romeo Racing,20.0,1.0,MEDIUM,20.0,True,1,12.0,True,,91.11,False,False,24.3,27.5,59.8,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+RAI,Alfa Romeo Racing,21.0,1.0,MEDIUM,21.0,True,1,13.0,False,,93.951,True,False,24.3,27.5,59.9,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+RAI,Alfa Romeo Racing,22.0,2.0,HARD,1.0,True,1,18.0,False,,110.722,False,True,24.3,27.6,59.6,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+RAI,Alfa Romeo Racing,23.0,2.0,HARD,2.0,True,1,18.0,True,,89.698,False,False,24.3,27.5,60.2,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+RAI,Alfa Romeo Racing,24.0,2.0,HARD,3.0,True,1,18.0,True,,91.307,False,False,24.3,27.5,60.1,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+RAI,Alfa Romeo Racing,25.0,2.0,HARD,4.0,True,12,19.0,False,,142.917,True,False,24.3,27.5,60.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,1.0,1.0,MEDIUM,6.0,False,1,8.0,False,,97.28,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,2.0,1.0,MEDIUM,7.0,False,1,8.0,True,,91.738,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,3.0,1.0,MEDIUM,8.0,False,1,8.0,True,,90.683,False,False,24.6,28.7,57.6,1017.7,0.3,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,4.0,1.0,MEDIUM,9.0,False,1,8.0,True,,90.997,False,False,24.6,28.4,57.5,1017.8,0.6,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,5.0,1.0,MEDIUM,10.0,False,1,8.0,True,,90.644,False,False,24.5,28.4,58.3,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,6.0,1.0,MEDIUM,11.0,False,1,8.0,True,,90.639,False,False,24.5,28.4,58.3,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,7.0,1.0,MEDIUM,12.0,False,1,8.0,True,,90.195,False,False,24.5,28.2,58.1,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,8.0,1.0,MEDIUM,13.0,False,1,8.0,True,,90.533,False,False,24.5,28.1,58.0,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,9.0,1.0,MEDIUM,14.0,False,1,8.0,True,,90.515,False,False,24.5,28.1,58.3,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,10.0,1.0,MEDIUM,15.0,False,1,8.0,True,,90.704,False,False,24.5,28.4,57.3,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,11.0,1.0,MEDIUM,16.0,False,1,8.0,True,,90.592,False,False,24.6,28.4,57.3,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,12.0,1.0,MEDIUM,17.0,False,1,8.0,True,,90.252,False,False,24.6,28.2,57.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,13.0,1.0,MEDIUM,18.0,False,1,8.0,True,,90.079,False,False,24.6,28.2,58.2,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,14.0,1.0,MEDIUM,19.0,False,1,8.0,True,,90.595,False,False,24.6,27.9,59.0,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,15.0,1.0,MEDIUM,20.0,False,1,7.0,True,,91.079,False,False,24.5,27.8,59.0,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,16.0,1.0,MEDIUM,21.0,False,1,7.0,True,,89.754,False,False,24.4,27.8,59.4,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,17.0,1.0,MEDIUM,22.0,False,1,7.0,True,,89.692,False,False,24.4,27.6,59.3,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,18.0,1.0,MEDIUM,23.0,False,1,6.0,True,,89.478,False,False,24.4,27.5,59.6,1017.9,0.5,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,19.0,1.0,MEDIUM,24.0,False,1,6.0,True,,89.652,False,False,24.4,27.7,59.8,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,20.0,1.0,MEDIUM,25.0,False,1,5.0,True,,89.62,False,False,24.3,27.5,59.8,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,21.0,1.0,MEDIUM,26.0,False,1,5.0,True,,89.647,False,False,24.3,27.5,59.9,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,22.0,1.0,MEDIUM,27.0,False,1,4.0,True,,89.559,False,False,24.3,27.6,59.6,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,23.0,1.0,MEDIUM,28.0,False,1,3.0,True,,89.984,False,False,24.3,27.5,59.8,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,24.0,1.0,MEDIUM,29.0,False,1,3.0,True,,89.097,False,False,24.3,27.5,60.1,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,25.0,1.0,MEDIUM,30.0,False,1,3.0,True,,88.871,False,False,24.3,27.5,60.4,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,26.0,1.0,MEDIUM,31.0,False,12,3.0,True,,89.636,False,False,24.3,27.5,60.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,27.0,1.0,MEDIUM,32.0,False,1,3.0,True,,88.927,False,False,24.3,27.5,61.3,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,28.0,1.0,MEDIUM,33.0,False,1,3.0,True,,89.131,False,False,24.3,27.3,61.0,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,29.0,1.0,MEDIUM,34.0,False,1,3.0,True,,89.204,False,False,24.3,27.3,61.5,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,30.0,1.0,MEDIUM,35.0,False,1,4.0,False,,90.944,True,False,24.3,27.2,61.5,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,31.0,2.0,HARD,2.0,False,1,9.0,False,,110.242,False,True,24.3,27.3,61.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,32.0,2.0,HARD,3.0,False,1,9.0,True,,88.776,False,False,24.3,27.2,61.7,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,33.0,2.0,HARD,4.0,False,1,9.0,True,,88.961,False,False,24.3,27.2,61.9,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,34.0,2.0,HARD,5.0,False,1,8.0,True,,87.918,False,False,24.1,27.0,62.1,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,35.0,2.0,HARD,6.0,False,16,8.0,False,,93.907,False,False,24.2,27.0,62.4,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,36.0,2.0,HARD,7.0,False,6,8.0,False,,114.468,False,False,24.2,26.8,62.7,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,37.0,2.0,HARD,8.0,False,671,6.0,False,,101.441,False,False,23.9,26.6,63.0,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,38.0,2.0,HARD,9.0,False,1,6.0,True,,87.886,False,False,23.9,26.6,63.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,39.0,2.0,HARD,10.0,False,1,6.0,True,,87.96,False,False,23.8,26.4,64.2,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,40.0,2.0,HARD,11.0,False,1,6.0,True,,88.481,False,False,23.8,26.4,64.2,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,41.0,2.0,HARD,12.0,False,1,6.0,True,,88.224,False,False,23.8,26.3,64.3,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,42.0,2.0,HARD,13.0,False,1,6.0,True,,88.36,False,False,23.8,26.4,64.4,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,43.0,2.0,HARD,14.0,False,1,6.0,True,,88.327,False,False,23.8,26.3,64.6,1018.0,0.4,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,44.0,2.0,HARD,15.0,False,1,6.0,True,,88.27,False,False,23.8,26.3,64.6,1018.0,0.4,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,45.0,2.0,HARD,16.0,False,1,6.0,True,,87.839,False,False,23.7,26.3,64.6,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,46.0,2.0,HARD,17.0,False,1,6.0,True,,88.039,False,False,23.7,26.3,64.6,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,47.0,2.0,HARD,18.0,False,1,6.0,True,,87.849,False,False,23.8,26.3,64.8,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,48.0,2.0,HARD,19.0,False,1,5.0,True,,88.527,False,False,23.8,26.3,64.8,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,49.0,2.0,HARD,20.0,False,1,5.0,True,,87.239,False,False,23.8,26.3,64.9,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,50.0,2.0,HARD,21.0,False,1,5.0,True,,87.13,False,False,23.8,26.2,64.7,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,51.0,2.0,HARD,22.0,False,1,5.0,True,,86.862,False,False,23.8,26.2,64.7,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,52.0,2.0,HARD,23.0,False,124,5.0,False,,88.154,False,False,23.8,26.2,64.7,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,53.0,2.0,HARD,24.0,False,4,5.0,False,,118.324,False,False,23.8,25.9,64.3,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,54.0,2.0,HARD,25.0,False,4,5.0,False,,115.892,False,False,23.7,26.0,64.6,1018.0,0.2,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,55.0,2.0,HARD,26.0,False,4,5.0,False,,107.158,False,False,23.7,25.8,64.5,1018.1,0.3,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,56.0,2.0,HARD,27.0,False,4,4.0,False,,139.183,False,False,23.7,25.9,64.1,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,57.0,2.0,HARD,28.0,False,41,4.0,False,,139.191,False,False,23.7,25.8,64.6,1018.1,0.4,False,2021,22,Abu Dhabi Grand Prix
+BOT,Mercedes,58.0,2.0,HARD,29.0,False,1,6.0,True,,90.479,False,False,23.6,25.8,64.9,1018.0,0.3,False,2021,22,Abu Dhabi Grand Prix
+GIO,Alfa Romeo Racing,1.0,1.0,MEDIUM,1.0,True,1,13.0,False,,99.822,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+GIO,Alfa Romeo Racing,2.0,1.0,MEDIUM,2.0,True,1,13.0,True,,93.17,False,False,24.6,28.4,58.0,1017.6,0.4,False,2021,22,Abu Dhabi Grand Prix
+GIO,Alfa Romeo Racing,3.0,1.0,MEDIUM,3.0,True,1,13.0,True,,91.837,False,False,24.6,28.7,57.6,1017.7,0.3,False,2021,22,Abu Dhabi Grand Prix
+GIO,Alfa Romeo Racing,4.0,1.0,MEDIUM,4.0,True,1,13.0,True,,91.553,False,False,24.5,28.4,57.5,1017.8,0.6,False,2021,22,Abu Dhabi Grand Prix
+GIO,Alfa Romeo Racing,5.0,1.0,MEDIUM,5.0,True,1,13.0,True,,91.597,False,False,24.5,28.4,58.3,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+GIO,Alfa Romeo Racing,6.0,1.0,MEDIUM,6.0,True,1,13.0,True,,91.313,False,False,24.5,28.2,58.1,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+GIO,Alfa Romeo Racing,7.0,1.0,MEDIUM,7.0,True,1,13.0,True,,90.707,False,False,24.5,28.2,58.1,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+GIO,Alfa Romeo Racing,8.0,1.0,MEDIUM,8.0,True,1,13.0,True,,91.022,False,False,24.5,28.1,58.0,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+GIO,Alfa Romeo Racing,9.0,1.0,MEDIUM,9.0,True,1,13.0,True,,91.039,False,False,24.5,28.1,58.3,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+GIO,Alfa Romeo Racing,10.0,1.0,MEDIUM,10.0,True,1,13.0,True,,91.035,False,False,24.5,28.4,57.3,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+GIO,Alfa Romeo Racing,11.0,1.0,MEDIUM,11.0,True,1,13.0,True,,90.746,False,False,24.6,28.4,57.3,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+GIO,Alfa Romeo Racing,12.0,1.0,MEDIUM,12.0,True,1,13.0,True,,90.868,False,False,24.6,28.2,57.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+GIO,Alfa Romeo Racing,13.0,1.0,MEDIUM,13.0,True,1,13.0,True,,90.853,False,False,24.6,28.2,58.2,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+GIO,Alfa Romeo Racing,14.0,1.0,MEDIUM,14.0,True,1,13.0,True,,90.546,False,False,24.6,27.9,59.0,1017.7,0.4,False,2021,22,Abu Dhabi Grand Prix
+GIO,Alfa Romeo Racing,15.0,1.0,MEDIUM,15.0,True,1,13.0,True,,90.55,False,False,24.5,27.8,59.0,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+GIO,Alfa Romeo Racing,16.0,1.0,MEDIUM,16.0,True,1,11.0,True,,90.682,False,False,24.4,27.8,59.4,1017.7,0.5,False,2021,22,Abu Dhabi Grand Prix
+GIO,Alfa Romeo Racing,17.0,1.0,MEDIUM,17.0,True,1,12.0,False,,92.432,True,False,24.4,27.6,59.3,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+GIO,Alfa Romeo Racing,18.0,2.0,HARD,1.0,True,1,18.0,False,,111.395,False,True,24.4,27.5,59.6,1017.9,0.5,False,2021,22,Abu Dhabi Grand Prix
+GIO,Alfa Romeo Racing,19.0,2.0,HARD,2.0,True,1,18.0,True,,89.556,False,False,24.4,27.5,60.0,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+GIO,Alfa Romeo Racing,20.0,2.0,HARD,3.0,True,1,18.0,True,,90.001,False,False,24.3,27.5,59.8,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+GIO,Alfa Romeo Racing,21.0,2.0,HARD,4.0,True,1,18.0,True,,90.18,False,False,24.3,27.5,59.9,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+GIO,Alfa Romeo Racing,22.0,2.0,HARD,5.0,True,1,16.0,True,,90.137,False,False,24.3,27.6,59.6,1017.8,0.5,False,2021,22,Abu Dhabi Grand Prix
+GIO,Alfa Romeo Racing,23.0,2.0,HARD,6.0,True,1,16.0,True,,90.346,False,False,24.3,27.5,60.2,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+GIO,Alfa Romeo Racing,24.0,2.0,HARD,7.0,True,1,15.0,True,,91.109,False,False,24.3,27.5,60.1,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+GIO,Alfa Romeo Racing,25.0,2.0,HARD,8.0,True,12,14.0,True,,89.792,False,False,24.3,27.5,60.6,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+GIO,Alfa Romeo Racing,26.0,2.0,HARD,9.0,True,21,14.0,True,,90.004,False,False,24.3,27.5,60.9,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+GIO,Alfa Romeo Racing,27.0,2.0,HARD,10.0,True,1,13.0,True,,89.712,False,False,24.3,27.3,61.0,1017.9,0.4,False,2021,22,Abu Dhabi Grand Prix
+GIO,Alfa Romeo Racing,28.0,2.0,HARD,11.0,True,1,13.0,True,,90.282,False,False,24.3,27.3,61.1,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix
+GIO,Alfa Romeo Racing,29.0,2.0,HARD,12.0,True,1,13.0,True,,89.694,False,False,24.3,27.2,61.5,1017.9,0.3,False,2021,22,Abu Dhabi Grand Prix
+GIO,Alfa Romeo Racing,30.0,2.0,HARD,13.0,True,1,13.0,True,,89.775,False,False,24.3,27.3,61.4,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+GIO,Alfa Romeo Racing,31.0,2.0,HARD,14.0,True,1,13.0,True,,89.505,False,False,24.3,27.2,61.7,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+GIO,Alfa Romeo Racing,32.0,2.0,HARD,15.0,True,1,13.0,True,,89.596,False,False,24.3,27.2,61.7,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+GIO,Alfa Romeo Racing,33.0,2.0,HARD,16.0,True,1,13.0,True,,89.442,False,False,24.1,27.2,61.9,1017.8,0.3,False,2021,22,Abu Dhabi Grand Prix
+GIO,Alfa Romeo Racing,34.0,2.0,HARD,17.0,True,16,,False,,,False,False,24.1,27.0,62.1,1017.8,0.4,False,2021,22,Abu Dhabi Grand Prix

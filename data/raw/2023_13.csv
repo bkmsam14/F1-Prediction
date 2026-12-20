@@ -1,0 +1,1344 @@
+Driver,Team,LapNumber,Stint,Compound,TyreLife,FreshTyre,TrackStatus,Position,IsAccurate,Deleted,LapTimeSec,PitInLap,PitOutLap,AirTemp,TrackTemp,Humidity,Pressure,WindSpeed,Rainfall,Year,Round,EventName
+VER,Red Bull Racing,1.0,1.0,SOFT,1.0,True,1,1.0,False,,91.585,False,False,17.6,29.5,67.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,2.0,1.0,SOFT,2.0,True,1,2.0,False,,109.972,True,False,17.5,28.6,67.0,1007.7,1.7,True,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,3.0,2.0,INTERMEDIATE,1.0,True,1,5.0,False,,108.658,False,True,17.2,27.3,69.0,1007.9,1.2,True,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,4.0,2.0,INTERMEDIATE,2.0,True,1,4.0,True,,85.251,False,False,16.7,26.2,70.0,1007.7,1.3,True,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,5.0,2.0,INTERMEDIATE,3.0,True,1,4.0,True,,83.461,False,False,16.4,24.8,68.0,1007.7,1.7,True,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,6.0,2.0,INTERMEDIATE,4.0,True,1,3.0,True,,82.503,False,False,16.2,24.6,69.0,1007.7,2.0,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,7.0,2.0,INTERMEDIATE,5.0,True,1,2.0,True,,82.116,False,False,16.3,24.3,68.0,1007.7,2.0,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,8.0,2.0,INTERMEDIATE,6.0,True,1,2.0,True,,83.232,False,False,16.5,24.1,71.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,9.0,2.0,INTERMEDIATE,7.0,True,1,2.0,True,,83.313,False,False,16.5,24.1,73.0,1007.5,1.7,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,10.0,2.0,INTERMEDIATE,8.0,True,1,2.0,True,,83.698,False,False,16.5,24.1,71.0,1007.5,1.8,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,11.0,2.0,INTERMEDIATE,9.0,True,1,2.0,False,,87.017,True,False,16.5,24.2,69.0,1007.5,2.2,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,12.0,3.0,SOFT,1.0,True,1,2.0,False,,98.034,False,True,16.5,24.2,69.0,1007.5,2.5,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,13.0,3.0,SOFT,2.0,True,1,1.0,True,,78.775,False,False,16.5,24.6,66.0,1007.5,1.7,True,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,14.0,3.0,SOFT,3.0,True,1,1.0,True,,77.55,False,False,16.5,24.6,66.0,1007.5,1.8,True,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,15.0,3.0,SOFT,4.0,True,1,1.0,True,,76.93,False,False,16.5,24.7,66.0,1007.5,2.4,True,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,16.0,3.0,SOFT,5.0,True,124,1.0,False,,86.915,False,False,16.8,25.5,67.0,1007.5,2.4,True,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,17.0,3.0,SOFT,6.0,True,4,1.0,False,,122.217,False,False,16.8,25.9,68.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,18.0,3.0,SOFT,7.0,True,4,1.0,False,,128.315,False,False,17.0,26.3,68.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,19.0,3.0,SOFT,8.0,True,4,1.0,False,,119.845,False,False,17.1,27.5,65.0,1007.5,2.0,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,20.0,3.0,SOFT,9.0,True,4,1.0,False,,115.257,False,False,17.1,28.2,65.0,1007.7,2.4,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,21.0,3.0,SOFT,10.0,True,41,1.0,False,,127.622,False,False,17.2,29.0,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,22.0,3.0,SOFT,11.0,True,1,1.0,True,,76.305,False,False,17.4,29.5,64.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,23.0,3.0,SOFT,12.0,True,1,1.0,True,,76.085,False,False,17.3,29.7,63.0,1007.7,2.9,True,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,24.0,3.0,SOFT,13.0,True,1,1.0,True,,75.783,False,False,17.3,29.7,63.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,25.0,3.0,SOFT,14.0,True,1,1.0,True,,75.664,False,False,17.3,29.7,64.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,26.0,3.0,SOFT,15.0,True,1,1.0,True,,75.659,False,False,17.3,29.7,64.0,1007.9,3.2,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,27.0,3.0,SOFT,16.0,True,1,1.0,True,,75.681,False,False,17.3,29.2,63.0,1007.5,3.0,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,28.0,3.0,SOFT,17.0,True,1,1.0,True,,75.499,False,False,17.2,28.5,63.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,29.0,3.0,SOFT,18.0,True,1,1.0,True,,75.374,False,False,17.1,28.4,62.0,1007.5,2.4,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,30.0,3.0,SOFT,19.0,True,1,1.0,True,,75.51,False,False,17.1,27.7,64.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,31.0,3.0,SOFT,20.0,True,1,1.0,True,,75.561,False,False,17.0,27.1,63.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,32.0,3.0,SOFT,21.0,True,1,1.0,True,,75.414,False,False,17.0,26.8,64.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,33.0,3.0,SOFT,22.0,True,1,1.0,True,,75.342,False,False,16.9,26.8,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,34.0,3.0,SOFT,23.0,True,1,1.0,True,,75.272,False,False,16.8,26.3,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,35.0,3.0,SOFT,24.0,True,1,1.0,True,,75.275,False,False,16.8,25.9,66.0,1007.7,3.7,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,36.0,3.0,SOFT,25.0,True,1,1.0,True,,75.221,False,False,16.8,25.6,66.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,37.0,3.0,SOFT,26.0,True,1,1.0,True,,75.167,False,False,16.9,25.5,66.0,1007.7,2.2,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,38.0,3.0,SOFT,27.0,True,1,1.0,True,,75.071,False,False,16.9,25.4,66.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,39.0,3.0,SOFT,28.0,True,1,1.0,True,,75.193,False,False,16.9,25.2,68.0,1007.9,2.7,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,40.0,3.0,SOFT,29.0,True,1,1.0,True,,75.132,False,False,16.8,24.9,68.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,41.0,3.0,SOFT,30.0,True,1,1.0,True,,75.306,False,False,16.9,24.9,68.0,1007.7,2.4,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,42.0,3.0,SOFT,31.0,True,1,1.0,True,,75.333,False,False,16.9,25.0,68.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,43.0,3.0,SOFT,32.0,True,1,1.0,True,,75.366,False,False,17.0,24.9,69.0,1007.9,2.7,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,44.0,3.0,SOFT,33.0,True,1,1.0,True,,75.593,False,False,17.1,25.1,69.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,45.0,3.0,SOFT,34.0,True,1,1.0,True,,75.559,False,False,17.3,25.1,68.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,46.0,3.0,SOFT,35.0,True,1,1.0,True,,75.51,False,False,17.3,26.4,68.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,47.0,3.0,SOFT,36.0,True,1,1.0,True,,75.575,False,False,17.6,28.0,67.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,48.0,3.0,SOFT,37.0,True,1,1.0,True,,75.408,False,False,17.7,28.2,67.0,1007.9,3.2,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,49.0,3.0,SOFT,38.0,True,1,1.0,False,,78.531,True,False,17.8,28.4,68.0,1007.9,3.5,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,50.0,4.0,SOFT,2.0,False,1,1.0,False,,92.004,False,True,17.7,27.2,69.0,1007.9,3.2,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,51.0,4.0,SOFT,3.0,False,1,1.0,True,,73.941,False,False,17.6,26.9,69.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,52.0,4.0,SOFT,4.0,False,1,1.0,True,,74.282,False,False,17.5,26.4,70.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,53.0,4.0,SOFT,5.0,False,1,1.0,True,,74.272,False,False,17.3,25.7,72.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,54.0,4.0,SOFT,6.0,False,1,1.0,True,,74.256,False,False,17.3,25.7,72.0,1007.9,2.9,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,55.0,4.0,SOFT,7.0,False,1,1.0,True,,74.415,False,False,17.3,25.6,71.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,56.0,4.0,SOFT,8.0,False,1,1.0,True,,74.41,False,False,17.2,25.6,71.0,1008.0,2.5,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,57.0,4.0,SOFT,9.0,False,1,1.0,True,,74.096,False,False,17.1,25.2,70.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,58.0,4.0,SOFT,10.0,False,1,1.0,True,,73.889,False,False,17.1,25.0,70.0,1008.0,3.0,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,59.0,4.0,SOFT,11.0,False,1,1.0,True,,73.943,False,False,17.1,25.0,69.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,60.0,4.0,SOFT,12.0,False,1,1.0,True,,74.502,False,False,17.1,24.8,68.0,1008.0,3.5,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,61.0,4.0,SOFT,13.0,False,1,1.0,False,,84.682,True,False,17.1,24.8,68.0,1008.0,3.0,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,62.0,5.0,INTERMEDIATE,13.0,False,1,1.0,False,,102.95,False,True,17.1,24.7,69.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,63.0,5.0,INTERMEDIATE,14.0,False,12,1.0,False,,92.568,True,False,17.1,24.3,73.0,1008.0,2.2,True,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,64.0,6.0,WET,1.0,True,265,1.0,False,,145.016,True,True,17.1,24.1,75.0,1008.0,2.5,True,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,65.0,7.0,INTERMEDIATE,5.0,False,14,1.0,False,,,False,True,15.9,19.9,79.0,1008.2,2.0,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,66.0,7.0,INTERMEDIATE,6.0,False,41,1.0,False,,138.023,False,False,16.1,19.9,81.0,1008.2,3.0,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,67.0,7.0,INTERMEDIATE,7.0,False,1,1.0,True,,85.536,False,False,15.9,19.6,77.0,1008.2,3.5,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,68.0,7.0,INTERMEDIATE,8.0,False,1,1.0,True,,82.867,False,False,15.8,19.4,77.0,1008.2,2.7,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,69.0,7.0,INTERMEDIATE,9.0,False,1,1.0,True,,81.759,False,False,15.8,19.3,79.0,1008.2,2.7,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,70.0,7.0,INTERMEDIATE,10.0,False,1,1.0,True,,80.865,False,False,15.8,19.0,79.0,1008.4,3.2,True,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,71.0,7.0,INTERMEDIATE,11.0,False,1,1.0,True,,81.024,False,False,15.7,19.0,79.0,1008.2,2.5,False,2023,13,Dutch Grand Prix
+VER,Red Bull Racing,72.0,7.0,INTERMEDIATE,12.0,False,1,1.0,True,,80.915,False,False,15.7,19.0,79.0,1008.2,3.0,True,2023,13,Dutch Grand Prix
+GAS,Alpine,1.0,1.0,SOFT,1.0,True,1,16.0,False,,103.893,True,False,17.6,29.5,67.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+GAS,Alpine,2.0,2.0,INTERMEDIATE,7.0,False,1,16.0,False,,114.457,False,True,17.4,28.5,68.0,1007.7,2.2,True,2023,13,Dutch Grand Prix
+GAS,Alpine,3.0,2.0,INTERMEDIATE,8.0,False,1,4.0,True,,91.466,False,False,17.2,27.3,69.0,1007.9,1.2,True,2023,13,Dutch Grand Prix
+GAS,Alpine,4.0,2.0,INTERMEDIATE,9.0,False,1,3.0,True,,85.008,False,False,16.7,26.2,70.0,1007.7,1.3,True,2023,13,Dutch Grand Prix
+GAS,Alpine,5.0,2.0,INTERMEDIATE,10.0,False,1,3.0,True,,83.834,False,False,16.4,24.8,68.0,1007.7,1.7,True,2023,13,Dutch Grand Prix
+GAS,Alpine,6.0,2.0,INTERMEDIATE,11.0,False,1,4.0,True,,84.92,False,False,16.2,24.6,69.0,1007.7,2.0,False,2023,13,Dutch Grand Prix
+GAS,Alpine,7.0,2.0,INTERMEDIATE,12.0,False,1,4.0,True,,83.89,False,False,16.3,24.3,68.0,1007.7,2.0,False,2023,13,Dutch Grand Prix
+GAS,Alpine,8.0,2.0,INTERMEDIATE,13.0,False,1,4.0,True,,84.345,False,False,16.5,24.1,71.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+GAS,Alpine,9.0,2.0,INTERMEDIATE,14.0,False,1,4.0,True,,85.018,False,False,16.5,24.1,73.0,1007.5,1.7,False,2023,13,Dutch Grand Prix
+GAS,Alpine,10.0,2.0,INTERMEDIATE,15.0,False,1,3.0,True,,85.224,False,False,16.5,24.1,71.0,1007.5,1.8,False,2023,13,Dutch Grand Prix
+GAS,Alpine,11.0,2.0,INTERMEDIATE,16.0,False,1,3.0,False,,88.328,True,False,16.5,24.2,69.0,1007.5,2.2,False,2023,13,Dutch Grand Prix
+GAS,Alpine,12.0,3.0,SOFT,1.0,True,1,4.0,False,,98.136,False,True,16.5,24.2,69.0,1007.5,2.5,False,2023,13,Dutch Grand Prix
+GAS,Alpine,13.0,3.0,SOFT,2.0,True,1,4.0,True,,77.151,False,False,16.5,24.6,66.0,1007.5,1.7,True,2023,13,Dutch Grand Prix
+GAS,Alpine,14.0,3.0,SOFT,3.0,True,1,4.0,True,,77.201,False,False,16.5,24.6,66.0,1007.5,1.8,True,2023,13,Dutch Grand Prix
+GAS,Alpine,15.0,3.0,SOFT,4.0,True,1,4.0,True,,76.987,False,False,16.5,24.7,66.0,1007.5,2.4,True,2023,13,Dutch Grand Prix
+GAS,Alpine,16.0,3.0,SOFT,5.0,True,124,4.0,False,,86.577,False,False,16.8,25.5,67.0,1007.5,2.4,True,2023,13,Dutch Grand Prix
+GAS,Alpine,17.0,3.0,SOFT,6.0,True,4,4.0,False,,119.394,False,False,16.8,25.9,68.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+GAS,Alpine,18.0,3.0,SOFT,7.0,True,4,4.0,False,,127.78,False,False,17.0,26.3,68.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+GAS,Alpine,19.0,3.0,SOFT,8.0,True,4,4.0,False,,119.677,False,False,17.1,27.5,65.0,1007.5,2.0,False,2023,13,Dutch Grand Prix
+GAS,Alpine,20.0,3.0,SOFT,9.0,True,4,4.0,False,,115.729,False,False,17.1,28.2,65.0,1007.7,2.4,False,2023,13,Dutch Grand Prix
+GAS,Alpine,21.0,3.0,SOFT,10.0,True,41,4.0,False,,124.461,False,False,17.2,29.0,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+GAS,Alpine,22.0,3.0,SOFT,11.0,True,1,4.0,True,,77.477,False,False,17.4,29.5,64.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+GAS,Alpine,23.0,3.0,SOFT,12.0,True,1,4.0,True,,76.854,False,False,17.3,29.7,63.0,1007.7,2.9,True,2023,13,Dutch Grand Prix
+GAS,Alpine,24.0,3.0,SOFT,13.0,True,1,4.0,True,,76.266,False,False,17.3,29.7,63.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+GAS,Alpine,25.0,3.0,SOFT,14.0,True,1,4.0,True,,76.377,False,False,17.3,29.7,64.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+GAS,Alpine,26.0,3.0,SOFT,15.0,True,1,4.0,True,,76.38,False,False,17.3,29.7,64.0,1007.9,3.2,False,2023,13,Dutch Grand Prix
+GAS,Alpine,27.0,3.0,SOFT,16.0,True,1,4.0,True,,76.388,False,False,17.3,29.2,63.0,1007.5,3.0,False,2023,13,Dutch Grand Prix
+GAS,Alpine,28.0,3.0,SOFT,17.0,True,1,4.0,True,,75.901,False,False,17.2,28.5,63.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+GAS,Alpine,29.0,3.0,SOFT,18.0,True,1,4.0,True,,76.087,False,False,17.1,28.4,62.0,1007.5,2.4,False,2023,13,Dutch Grand Prix
+GAS,Alpine,30.0,3.0,SOFT,19.0,True,1,4.0,True,,76.095,False,False,17.1,27.4,63.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+GAS,Alpine,31.0,3.0,SOFT,20.0,True,1,4.0,True,,76.068,False,False,17.0,27.1,63.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+GAS,Alpine,32.0,3.0,SOFT,21.0,True,1,4.0,True,,76.366,False,False,17.0,26.8,64.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+GAS,Alpine,33.0,3.0,SOFT,22.0,True,1,4.0,True,,75.972,False,False,16.9,26.8,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+GAS,Alpine,34.0,3.0,SOFT,23.0,True,1,4.0,True,,76.059,False,False,16.8,26.1,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+GAS,Alpine,35.0,3.0,SOFT,24.0,True,1,4.0,True,,75.83,False,False,16.8,25.9,66.0,1007.7,3.7,False,2023,13,Dutch Grand Prix
+GAS,Alpine,36.0,3.0,SOFT,25.0,True,1,4.0,True,,75.835,False,False,16.8,25.6,66.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+GAS,Alpine,37.0,3.0,SOFT,26.0,True,1,4.0,True,,75.862,False,False,16.9,25.5,66.0,1007.7,2.2,False,2023,13,Dutch Grand Prix
+GAS,Alpine,38.0,3.0,SOFT,27.0,True,1,4.0,True,,75.626,False,False,16.9,25.3,66.0,1007.7,3.0,False,2023,13,Dutch Grand Prix
+GAS,Alpine,39.0,3.0,SOFT,28.0,True,1,4.0,True,,75.64,False,False,16.9,25.2,68.0,1007.9,2.7,False,2023,13,Dutch Grand Prix
+GAS,Alpine,40.0,3.0,SOFT,29.0,True,1,4.0,True,,75.654,False,False,16.8,24.9,68.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+GAS,Alpine,41.0,3.0,SOFT,30.0,True,1,4.0,True,,75.762,False,False,16.9,24.9,68.0,1007.7,2.4,False,2023,13,Dutch Grand Prix
+GAS,Alpine,42.0,3.0,SOFT,31.0,True,1,4.0,True,,75.804,False,False,16.9,24.9,69.0,1007.7,3.0,False,2023,13,Dutch Grand Prix
+GAS,Alpine,43.0,3.0,SOFT,32.0,True,1,4.0,True,,75.632,False,False,17.0,24.9,69.0,1007.9,2.7,False,2023,13,Dutch Grand Prix
+GAS,Alpine,44.0,3.0,SOFT,33.0,True,1,4.0,True,,75.749,False,False,17.1,25.1,69.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+GAS,Alpine,45.0,3.0,SOFT,34.0,True,1,4.0,True,,75.758,False,False,17.3,25.1,68.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+GAS,Alpine,46.0,3.0,SOFT,35.0,True,1,3.0,False,,79.173,True,False,17.5,26.9,67.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+GAS,Alpine,47.0,4.0,SOFT,1.0,True,1,6.0,False,,99.375,False,True,17.6,28.0,67.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+GAS,Alpine,48.0,4.0,SOFT,2.0,True,1,6.0,True,,75.248,False,False,17.8,28.4,68.0,1007.9,3.5,False,2023,13,Dutch Grand Prix
+GAS,Alpine,49.0,4.0,SOFT,3.0,True,1,6.0,True,,74.509,False,False,17.7,27.9,70.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+GAS,Alpine,50.0,4.0,SOFT,4.0,True,1,5.0,True,,75.878,False,False,17.7,27.2,69.0,1007.9,3.2,False,2023,13,Dutch Grand Prix
+GAS,Alpine,51.0,4.0,SOFT,5.0,True,1,5.0,True,,75.014,False,False,17.6,26.9,69.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+GAS,Alpine,52.0,4.0,SOFT,6.0,True,1,5.0,True,,75.059,False,False,17.4,26.1,70.0,1008.0,3.5,False,2023,13,Dutch Grand Prix
+GAS,Alpine,53.0,4.0,SOFT,7.0,True,1,5.0,True,,74.836,False,False,17.3,25.7,72.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+GAS,Alpine,54.0,4.0,SOFT,8.0,True,1,5.0,True,,74.675,False,False,17.3,25.7,72.0,1007.9,2.9,False,2023,13,Dutch Grand Prix
+GAS,Alpine,55.0,4.0,SOFT,9.0,True,1,5.0,True,,74.441,False,False,17.3,25.6,71.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+GAS,Alpine,56.0,4.0,SOFT,10.0,True,1,5.0,True,,74.925,False,False,17.2,25.4,71.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+GAS,Alpine,57.0,4.0,SOFT,11.0,True,1,5.0,True,,75.081,False,False,17.1,25.2,70.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+GAS,Alpine,58.0,4.0,SOFT,12.0,True,1,5.0,True,,75.486,False,False,17.1,25.0,70.0,1008.0,3.0,False,2023,13,Dutch Grand Prix
+GAS,Alpine,59.0,4.0,SOFT,13.0,True,1,5.0,True,,74.991,False,False,17.1,25.0,69.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+GAS,Alpine,60.0,4.0,SOFT,14.0,True,1,4.0,False,,80.355,True,False,17.1,24.8,68.0,1008.0,3.0,False,2023,13,Dutch Grand Prix
+GAS,Alpine,61.0,5.0,INTERMEDIATE,1.0,True,1,5.0,False,,100.395,False,True,17.1,24.8,69.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+GAS,Alpine,62.0,5.0,INTERMEDIATE,2.0,True,12,4.0,True,,82.681,False,False,17.1,24.6,71.0,1008.0,2.5,True,2023,13,Dutch Grand Prix
+GAS,Alpine,63.0,5.0,INTERMEDIATE,3.0,True,216,3.0,False,,98.918,False,False,17.1,24.3,73.0,1008.0,2.2,True,2023,13,Dutch Grand Prix
+GAS,Alpine,64.0,5.0,INTERMEDIATE,4.0,True,65,3.0,False,,157.991,True,False,17.0,22.8,76.0,1008.2,3.0,True,2023,13,Dutch Grand Prix
+GAS,Alpine,65.0,6.0,INTERMEDIATE,5.0,False,14,4.0,False,,,False,True,15.9,19.9,79.0,1008.2,2.0,False,2023,13,Dutch Grand Prix
+GAS,Alpine,66.0,6.0,INTERMEDIATE,6.0,False,41,4.0,False,,136.096,False,False,16.1,19.9,81.0,1008.2,3.0,False,2023,13,Dutch Grand Prix
+GAS,Alpine,67.0,6.0,INTERMEDIATE,7.0,False,1,4.0,True,,87.581,False,False,15.9,19.6,77.0,1008.2,3.5,False,2023,13,Dutch Grand Prix
+GAS,Alpine,68.0,6.0,INTERMEDIATE,8.0,False,1,4.0,True,,83.577,False,False,15.8,19.4,77.0,1008.2,2.7,False,2023,13,Dutch Grand Prix
+GAS,Alpine,69.0,6.0,INTERMEDIATE,9.0,False,1,4.0,True,,81.892,False,False,15.8,19.1,79.0,1008.2,2.7,True,2023,13,Dutch Grand Prix
+GAS,Alpine,70.0,6.0,INTERMEDIATE,10.0,False,1,4.0,True,,82.024,False,False,15.8,19.0,79.0,1008.4,3.2,True,2023,13,Dutch Grand Prix
+GAS,Alpine,71.0,6.0,INTERMEDIATE,11.0,False,1,4.0,True,,81.517,False,False,15.7,19.0,79.0,1008.2,2.5,False,2023,13,Dutch Grand Prix
+GAS,Alpine,72.0,6.0,INTERMEDIATE,12.0,False,1,4.0,True,,81.606,False,False,15.8,19.1,77.0,1008.2,3.0,True,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,1.0,1.0,SOFT,1.0,True,1,13.0,False,,99.743,True,False,17.6,29.5,67.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,2.0,2.0,INTERMEDIATE,1.0,True,1,11.0,False,,109.613,False,True,17.5,28.6,67.0,1007.7,1.7,True,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,3.0,2.0,INTERMEDIATE,2.0,True,1,1.0,True,,87.522,False,False,17.2,27.3,69.0,1007.9,1.2,True,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,4.0,2.0,INTERMEDIATE,3.0,True,1,1.0,True,,84.342,False,False,16.7,26.2,70.0,1007.7,1.3,True,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,5.0,2.0,INTERMEDIATE,4.0,True,1,1.0,True,,84.1,False,False,16.4,24.8,68.0,1007.7,1.7,True,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,6.0,2.0,INTERMEDIATE,5.0,True,1,1.0,True,,84.392,False,False,16.2,24.6,69.0,1007.7,2.0,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,7.0,2.0,INTERMEDIATE,6.0,True,1,1.0,True,,86.345,False,False,16.3,24.3,68.0,1007.7,2.0,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,8.0,2.0,INTERMEDIATE,7.0,True,1,1.0,True,,84.599,False,False,16.4,24.2,70.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,9.0,2.0,INTERMEDIATE,8.0,True,1,1.0,True,,84.495,False,False,16.5,24.1,73.0,1007.5,1.7,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,10.0,2.0,INTERMEDIATE,9.0,True,1,1.0,True,,84.583,False,False,16.5,24.1,71.0,1007.5,1.8,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,11.0,2.0,INTERMEDIATE,10.0,True,1,1.0,True,,85.107,False,False,16.5,24.2,69.0,1007.5,2.2,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,12.0,2.0,INTERMEDIATE,11.0,True,1,1.0,False,,88.439,True,False,16.5,24.2,69.0,1007.5,2.5,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,13.0,3.0,SOFT,1.0,True,1,2.0,False,,98.175,False,True,16.5,24.3,67.0,1007.5,1.7,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,14.0,3.0,SOFT,2.0,True,1,2.0,True,,76.876,False,False,16.5,24.6,66.0,1007.5,1.8,True,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,15.0,3.0,SOFT,3.0,True,1,2.0,True,,77.081,False,False,16.5,24.7,66.0,1007.5,2.4,True,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,16.0,3.0,SOFT,4.0,True,124,2.0,False,,85.78,False,False,16.8,25.5,67.0,1007.5,2.4,True,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,17.0,3.0,SOFT,5.0,True,4,2.0,False,,121.049,False,False,16.8,25.9,68.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,18.0,3.0,SOFT,6.0,True,4,2.0,False,,128.368,False,False,17.0,26.3,68.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,19.0,3.0,SOFT,7.0,True,4,2.0,False,,119.275,False,False,17.1,27.5,65.0,1007.5,2.0,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,20.0,3.0,SOFT,8.0,True,4,2.0,False,,116.001,False,False,17.1,28.2,65.0,1007.7,2.4,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,21.0,3.0,SOFT,9.0,True,41,2.0,False,,126.927,False,False,17.2,29.0,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,22.0,3.0,SOFT,10.0,True,1,2.0,True,,76.989,False,False,17.4,29.5,64.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,23.0,3.0,SOFT,11.0,True,1,2.0,True,,76.451,False,False,17.3,29.7,63.0,1007.7,2.9,True,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,24.0,3.0,SOFT,12.0,True,1,2.0,True,,75.8,False,False,17.3,29.7,63.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,25.0,3.0,SOFT,13.0,True,1,2.0,True,,76.175,False,False,17.3,29.7,64.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,26.0,3.0,SOFT,14.0,True,1,2.0,True,,76.38,False,False,17.3,29.7,64.0,1007.9,3.2,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,27.0,3.0,SOFT,15.0,True,1,2.0,True,,75.959,False,False,17.3,29.2,63.0,1007.5,3.0,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,28.0,3.0,SOFT,16.0,True,1,2.0,True,,75.777,False,False,17.2,28.5,63.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,29.0,3.0,SOFT,17.0,True,1,2.0,True,,75.629,False,False,17.1,28.4,62.0,1007.5,2.4,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,30.0,3.0,SOFT,18.0,True,1,2.0,True,,75.576,False,False,17.1,27.7,64.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,31.0,3.0,SOFT,19.0,True,1,2.0,True,,75.697,False,False,17.0,27.1,63.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,32.0,3.0,SOFT,20.0,True,1,2.0,True,,75.764,False,False,17.0,26.8,64.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,33.0,3.0,SOFT,21.0,True,1,2.0,True,,75.615,False,False,16.9,26.8,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,34.0,3.0,SOFT,22.0,True,1,2.0,True,,75.377,False,False,16.8,26.1,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,35.0,3.0,SOFT,23.0,True,1,2.0,True,,75.517,False,False,16.8,25.9,66.0,1007.7,3.7,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,36.0,3.0,SOFT,24.0,True,1,2.0,True,,75.782,False,False,16.8,25.6,66.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,37.0,3.0,SOFT,25.0,True,1,2.0,True,,75.609,False,False,16.9,25.5,66.0,1007.7,2.2,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,38.0,3.0,SOFT,26.0,True,1,2.0,True,,75.44,False,False,16.9,25.3,66.0,1007.7,3.0,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,39.0,3.0,SOFT,27.0,True,1,2.0,True,,75.461,False,False,16.9,25.2,68.0,1007.9,2.7,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,40.0,3.0,SOFT,28.0,True,1,2.0,True,,75.676,False,False,16.8,24.9,68.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,41.0,3.0,SOFT,29.0,True,1,2.0,True,,75.546,False,False,16.9,24.9,68.0,1007.7,2.4,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,42.0,3.0,SOFT,30.0,True,1,2.0,True,,75.822,False,False,16.9,24.9,69.0,1007.7,3.0,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,43.0,3.0,SOFT,31.0,True,1,2.0,True,,75.776,False,False,17.0,24.9,69.0,1007.9,2.7,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,44.0,3.0,SOFT,32.0,True,1,2.0,True,,75.722,False,False,17.1,25.1,69.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,45.0,3.0,SOFT,33.0,True,1,2.0,False,,78.655,True,False,17.3,25.1,68.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,46.0,4.0,SOFT,2.0,False,1,4.0,False,,93.107,False,True,17.5,26.9,67.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,47.0,4.0,SOFT,3.0,False,1,3.0,True,,74.318,False,False,17.6,28.0,67.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,48.0,4.0,SOFT,4.0,False,1,3.0,True,,74.867,False,False,17.7,28.2,67.0,1007.9,3.2,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,49.0,4.0,SOFT,5.0,False,1,2.0,True,,74.847,False,False,17.7,27.9,70.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,50.0,4.0,SOFT,6.0,False,1,2.0,True,,74.714,False,False,17.7,27.2,69.0,1007.9,3.2,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,51.0,4.0,SOFT,7.0,False,1,2.0,True,,74.702,False,False,17.6,26.9,69.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,52.0,4.0,SOFT,8.0,False,1,2.0,True,,74.658,False,False,17.5,26.4,70.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,53.0,4.0,SOFT,9.0,False,1,2.0,True,,74.715,False,False,17.3,25.7,72.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,54.0,4.0,SOFT,10.0,False,1,2.0,True,,75.006,False,False,17.3,25.7,72.0,1007.9,2.9,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,55.0,4.0,SOFT,11.0,False,1,2.0,True,,75.161,False,False,17.3,25.6,71.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,56.0,4.0,SOFT,12.0,False,1,2.0,True,,74.656,False,False,17.2,25.6,71.0,1008.0,2.5,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,57.0,4.0,SOFT,13.0,False,1,2.0,True,,74.315,False,False,17.1,25.2,70.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,58.0,4.0,SOFT,14.0,False,1,2.0,True,,74.313,False,False,17.1,25.0,70.0,1008.0,3.0,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,59.0,4.0,SOFT,15.0,False,1,2.0,True,,74.231,False,False,17.1,25.0,69.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,60.0,4.0,SOFT,16.0,False,1,2.0,False,,78.349,True,False,17.1,24.8,68.0,1008.0,3.5,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,61.0,5.0,INTERMEDIATE,7.0,False,1,3.0,False,,109.85,False,True,17.1,24.8,69.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,62.0,5.0,INTERMEDIATE,8.0,False,1,2.0,True,,83.125,False,False,17.1,24.6,71.0,1008.0,2.5,True,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,63.0,5.0,INTERMEDIATE,9.0,False,126,4.0,False,,110.512,True,False,17.1,24.3,73.0,1008.0,2.2,True,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,64.0,6.0,INTERMEDIATE,7.0,False,651,6.0,False,,,True,True,17.0,22.8,76.0,1008.2,3.0,True,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,65.0,7.0,INTERMEDIATE,8.0,False,14,3.0,False,,172.172,False,True,15.9,20.0,78.0,1008.2,2.5,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,66.0,7.0,INTERMEDIATE,9.0,False,41,3.0,False,,137.436,False,False,16.1,19.9,81.0,1008.2,3.0,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,67.0,7.0,INTERMEDIATE,10.0,False,1,3.0,True,,86.386,False,False,15.9,19.6,77.0,1008.2,3.5,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,68.0,7.0,INTERMEDIATE,11.0,False,1,3.0,True,,83.139,False,False,15.8,19.4,77.0,1008.2,2.7,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,69.0,7.0,INTERMEDIATE,12.0,False,1,3.0,True,,82.21,False,False,15.8,19.3,79.0,1008.2,2.7,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,70.0,7.0,INTERMEDIATE,13.0,False,1,3.0,True,,81.828,False,False,15.8,19.0,79.0,1008.4,3.2,True,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,71.0,7.0,INTERMEDIATE,14.0,False,1,3.0,True,,81.666,False,False,15.7,19.0,79.0,1008.2,2.5,False,2023,13,Dutch Grand Prix
+PER,Red Bull Racing,72.0,7.0,INTERMEDIATE,15.0,False,1,3.0,True,,81.699,False,False,15.8,19.1,77.0,1008.2,3.0,True,2023,13,Dutch Grand Prix
+ALO,Aston Martin,1.0,1.0,SOFT,1.0,True,1,3.0,False,,92.766,False,False,17.6,29.5,67.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,2.0,1.0,SOFT,2.0,True,1,5.0,False,,110.145,True,False,17.5,28.6,67.0,1007.7,1.7,True,2023,13,Dutch Grand Prix
+ALO,Aston Martin,3.0,2.0,INTERMEDIATE,1.0,True,1,7.0,False,,109.357,False,True,17.2,27.3,69.0,1007.9,1.2,True,2023,13,Dutch Grand Prix
+ALO,Aston Martin,4.0,2.0,INTERMEDIATE,2.0,True,1,6.0,True,,86.225,False,False,16.7,26.2,70.0,1007.7,1.3,True,2023,13,Dutch Grand Prix
+ALO,Aston Martin,5.0,2.0,INTERMEDIATE,3.0,True,1,6.0,True,,84.932,False,False,16.4,24.8,68.0,1007.7,1.7,True,2023,13,Dutch Grand Prix
+ALO,Aston Martin,6.0,2.0,INTERMEDIATE,4.0,True,1,5.0,True,,83.975,False,False,16.2,24.6,69.0,1007.7,2.0,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,7.0,2.0,INTERMEDIATE,5.0,True,1,5.0,True,,83.182,False,False,16.3,24.3,68.0,1007.7,2.0,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,8.0,2.0,INTERMEDIATE,6.0,True,1,5.0,True,,83.756,False,False,16.5,24.1,71.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,9.0,2.0,INTERMEDIATE,7.0,True,1,5.0,True,,84.325,False,False,16.5,24.1,73.0,1007.5,1.7,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,10.0,2.0,INTERMEDIATE,8.0,True,1,5.0,False,,88.333,True,False,16.5,24.1,71.0,1007.5,1.8,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,11.0,3.0,SOFT,1.0,True,1,5.0,False,,100.065,False,True,16.5,24.2,69.0,1007.5,2.2,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,12.0,3.0,SOFT,2.0,True,1,3.0,True,,77.979,False,False,16.5,24.3,67.0,1007.5,1.7,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,13.0,3.0,SOFT,3.0,True,1,3.0,True,,77.643,False,False,16.5,24.6,66.0,1007.5,1.7,True,2023,13,Dutch Grand Prix
+ALO,Aston Martin,14.0,3.0,SOFT,4.0,True,1,3.0,True,,77.413,False,False,16.5,24.6,66.0,1007.5,1.8,True,2023,13,Dutch Grand Prix
+ALO,Aston Martin,15.0,3.0,SOFT,5.0,True,1,3.0,True,,77.415,False,False,16.5,24.7,66.0,1007.5,2.4,True,2023,13,Dutch Grand Prix
+ALO,Aston Martin,16.0,3.0,SOFT,6.0,True,124,3.0,False,,87.815,False,False,16.8,25.5,67.0,1007.5,2.4,True,2023,13,Dutch Grand Prix
+ALO,Aston Martin,17.0,3.0,SOFT,7.0,True,4,3.0,False,,118.298,False,False,16.8,25.9,68.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+ALO,Aston Martin,18.0,3.0,SOFT,8.0,True,4,3.0,False,,128.354,False,False,17.0,26.3,68.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+ALO,Aston Martin,19.0,3.0,SOFT,9.0,True,4,3.0,False,,119.078,False,False,17.1,27.5,65.0,1007.5,2.0,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,20.0,3.0,SOFT,10.0,True,4,3.0,False,,116.043,False,False,17.1,28.2,65.0,1007.7,2.4,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,21.0,3.0,SOFT,11.0,True,41,3.0,False,,125.885,False,False,17.2,29.0,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,22.0,3.0,SOFT,12.0,True,1,3.0,True,,77.482,False,False,17.4,29.5,64.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,23.0,3.0,SOFT,13.0,True,1,3.0,True,,76.681,False,False,17.3,29.7,63.0,1007.7,2.9,True,2023,13,Dutch Grand Prix
+ALO,Aston Martin,24.0,3.0,SOFT,14.0,True,1,3.0,True,,76.183,False,False,17.3,29.7,63.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,25.0,3.0,SOFT,15.0,True,1,3.0,True,,76.054,False,False,17.3,29.7,64.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,26.0,3.0,SOFT,16.0,True,1,3.0,True,,75.885,False,False,17.3,29.7,64.0,1007.9,3.2,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,27.0,3.0,SOFT,17.0,True,1,3.0,True,,75.944,False,False,17.3,29.2,63.0,1007.5,3.0,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,28.0,3.0,SOFT,18.0,True,1,3.0,True,,76.373,False,False,17.2,28.5,63.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,29.0,3.0,SOFT,19.0,True,1,3.0,True,,76.333,False,False,17.1,28.4,62.0,1007.5,2.4,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,30.0,3.0,SOFT,20.0,True,1,3.0,True,,75.921,False,False,17.1,27.4,63.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,31.0,3.0,SOFT,21.0,True,1,3.0,True,,76.097,False,False,17.0,27.1,63.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,32.0,3.0,SOFT,22.0,True,1,3.0,True,,76.282,False,False,17.0,26.8,64.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,33.0,3.0,SOFT,23.0,True,1,3.0,True,,75.842,False,False,16.9,26.8,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,34.0,3.0,SOFT,24.0,True,1,3.0,True,,75.813,False,False,16.8,26.1,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,35.0,3.0,SOFT,25.0,True,1,3.0,True,,75.69,False,False,16.8,25.9,66.0,1007.7,3.7,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,36.0,3.0,SOFT,26.0,True,1,3.0,True,,75.575,False,False,16.8,25.6,66.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,37.0,3.0,SOFT,27.0,True,1,3.0,True,,75.674,False,False,16.9,25.5,66.0,1007.7,2.2,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,38.0,3.0,SOFT,28.0,True,1,3.0,True,,75.836,False,False,16.9,25.3,66.0,1007.7,3.0,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,39.0,3.0,SOFT,29.0,True,1,3.0,True,,75.612,False,False,16.9,25.2,68.0,1007.9,2.7,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,40.0,3.0,SOFT,30.0,True,1,3.0,True,,75.577,False,False,16.8,24.9,68.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,41.0,3.0,SOFT,31.0,True,1,3.0,True,,75.743,False,False,16.9,24.9,68.0,1007.7,2.4,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,42.0,3.0,SOFT,32.0,True,1,3.0,True,,75.686,False,False,16.9,24.9,69.0,1007.7,3.0,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,43.0,3.0,SOFT,33.0,True,1,3.0,True,,75.829,False,False,17.0,24.9,69.0,1007.9,2.7,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,44.0,3.0,SOFT,34.0,True,1,3.0,True,,75.615,False,False,17.1,25.1,69.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,45.0,3.0,SOFT,35.0,True,1,3.0,True,,75.737,False,False,17.3,25.1,68.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,46.0,3.0,SOFT,36.0,True,1,2.0,True,,75.967,False,False,17.5,26.9,67.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,47.0,3.0,SOFT,37.0,True,1,2.0,True,,75.841,False,False,17.6,28.0,67.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,48.0,3.0,SOFT,38.0,True,1,2.0,False,,79.319,True,False,17.7,28.2,67.0,1007.9,3.2,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,49.0,4.0,SOFT,3.0,False,1,4.0,False,,98.405,False,True,17.7,27.9,70.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,50.0,4.0,SOFT,4.0,False,1,4.0,True,,74.153,False,False,17.7,27.2,69.0,1007.9,3.2,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,51.0,4.0,SOFT,5.0,False,1,4.0,True,,74.106,False,False,17.6,26.9,69.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,52.0,4.0,SOFT,6.0,False,1,3.0,True,,75.514,False,False,17.4,26.1,70.0,1008.0,3.5,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,53.0,4.0,SOFT,7.0,False,1,3.0,True,,74.348,False,False,17.3,25.7,72.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,54.0,4.0,SOFT,8.0,False,1,3.0,True,,73.965,False,False,17.3,25.7,72.0,1007.9,2.9,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,55.0,4.0,SOFT,9.0,False,1,3.0,True,,73.862,False,False,17.3,25.6,71.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,56.0,4.0,SOFT,10.0,False,1,3.0,True,,73.837,False,False,17.2,25.4,71.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,57.0,4.0,SOFT,11.0,False,1,3.0,True,,74.319,False,False,17.1,25.2,70.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,58.0,4.0,SOFT,12.0,False,1,3.0,True,,74.005,False,False,17.1,25.0,70.0,1008.0,3.0,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,59.0,4.0,SOFT,13.0,False,1,3.0,True,,74.158,False,False,17.1,25.0,69.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,60.0,4.0,SOFT,14.0,False,1,3.0,True,,74.409,False,False,17.1,24.8,68.0,1008.0,3.0,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,61.0,4.0,SOFT,15.0,False,1,2.0,False,,89.136,True,False,17.1,24.8,69.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,62.0,5.0,INTERMEDIATE,4.0,False,1,3.0,False,,104.305,False,True,17.1,24.7,69.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,63.0,5.0,INTERMEDIATE,5.0,False,126,2.0,False,,100.079,False,False,17.1,24.3,73.0,1008.0,2.2,True,2023,13,Dutch Grand Prix
+ALO,Aston Martin,64.0,5.0,INTERMEDIATE,6.0,False,65,2.0,False,,142.422,True,False,17.0,22.8,76.0,1008.2,3.0,True,2023,13,Dutch Grand Prix
+ALO,Aston Martin,65.0,6.0,INTERMEDIATE,7.0,False,14,2.0,False,,,False,True,15.9,19.9,79.0,1008.2,2.0,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,66.0,6.0,INTERMEDIATE,8.0,False,41,2.0,False,,137.533,False,False,16.1,19.9,81.0,1008.2,3.0,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,67.0,6.0,INTERMEDIATE,9.0,False,1,2.0,True,,86.0,False,False,15.9,19.6,77.0,1008.2,3.5,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,68.0,6.0,INTERMEDIATE,10.0,False,1,2.0,True,,83.132,False,False,15.8,19.4,77.0,1008.2,2.7,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,69.0,6.0,INTERMEDIATE,11.0,False,1,2.0,True,,82.3,False,False,15.8,19.3,79.0,1008.2,2.7,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,70.0,6.0,INTERMEDIATE,12.0,False,1,2.0,True,,82.213,False,False,15.8,19.0,79.0,1008.4,3.2,True,2023,13,Dutch Grand Prix
+ALO,Aston Martin,71.0,6.0,INTERMEDIATE,13.0,False,1,2.0,True,,81.622,False,False,15.7,19.0,79.0,1008.2,2.5,False,2023,13,Dutch Grand Prix
+ALO,Aston Martin,72.0,6.0,INTERMEDIATE,14.0,False,1,2.0,True,,81.123,False,False,15.8,19.1,77.0,1008.2,3.0,True,2023,13,Dutch Grand Prix
+LEC,Ferrari,1.0,1.0,SOFT,1.0,True,1,15.0,False,,102.801,True,False,17.6,29.5,67.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+LEC,Ferrari,2.0,2.0,INTERMEDIATE,1.0,True,1,17.0,False,,118.969,False,True,17.5,28.6,67.0,1007.7,1.7,True,2023,13,Dutch Grand Prix
+LEC,Ferrari,3.0,2.0,INTERMEDIATE,2.0,True,1,6.0,True,,90.281,False,False,17.2,27.3,69.0,1007.9,1.2,True,2023,13,Dutch Grand Prix
+LEC,Ferrari,4.0,2.0,INTERMEDIATE,3.0,True,1,5.0,True,,85.852,False,False,16.7,26.2,70.0,1007.7,1.3,True,2023,13,Dutch Grand Prix
+LEC,Ferrari,5.0,2.0,INTERMEDIATE,4.0,True,1,5.0,True,,84.975,False,False,16.4,24.8,68.0,1007.7,1.7,True,2023,13,Dutch Grand Prix
+LEC,Ferrari,6.0,2.0,INTERMEDIATE,5.0,True,1,6.0,True,,85.657,False,False,16.2,24.6,69.0,1007.7,2.0,False,2023,13,Dutch Grand Prix
+LEC,Ferrari,7.0,2.0,INTERMEDIATE,6.0,True,1,6.0,True,,84.818,False,False,16.3,24.3,68.0,1007.7,2.0,False,2023,13,Dutch Grand Prix
+LEC,Ferrari,8.0,2.0,INTERMEDIATE,7.0,True,1,6.0,True,,85.064,False,False,16.5,24.1,71.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+LEC,Ferrari,9.0,2.0,INTERMEDIATE,8.0,True,1,7.0,True,,87.458,False,False,16.5,24.1,73.0,1007.5,1.7,False,2023,13,Dutch Grand Prix
+LEC,Ferrari,10.0,2.0,INTERMEDIATE,9.0,True,1,6.0,True,,86.256,False,False,16.5,24.1,70.0,1007.5,2.0,False,2023,13,Dutch Grand Prix
+LEC,Ferrari,11.0,2.0,INTERMEDIATE,10.0,True,1,4.0,False,,90.892,True,False,16.5,24.2,69.0,1007.5,2.2,False,2023,13,Dutch Grand Prix
+LEC,Ferrari,12.0,3.0,SOFT,1.0,True,1,13.0,False,,107.2,False,True,16.5,24.2,69.0,1007.5,2.5,False,2023,13,Dutch Grand Prix
+LEC,Ferrari,13.0,3.0,SOFT,2.0,True,1,13.0,True,,78.149,False,False,16.5,24.6,66.0,1007.5,1.7,True,2023,13,Dutch Grand Prix
+LEC,Ferrari,14.0,3.0,SOFT,3.0,True,1,13.0,True,,77.837,False,False,16.5,24.7,66.0,1007.5,2.4,True,2023,13,Dutch Grand Prix
+LEC,Ferrari,15.0,3.0,SOFT,4.0,True,12,13.0,True,,77.621,False,False,16.6,24.8,66.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+LEC,Ferrari,16.0,3.0,SOFT,5.0,True,24,12.0,False,,97.308,False,False,16.8,25.5,67.0,1007.5,2.4,True,2023,13,Dutch Grand Prix
+LEC,Ferrari,17.0,3.0,SOFT,6.0,True,4,12.0,False,,113.845,False,False,16.9,26.1,67.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+LEC,Ferrari,18.0,3.0,SOFT,7.0,True,4,12.0,False,,106.782,False,False,17.1,26.9,67.0,1007.7,2.2,False,2023,13,Dutch Grand Prix
+LEC,Ferrari,19.0,3.0,SOFT,8.0,True,4,12.0,False,,123.019,False,False,17.1,27.5,65.0,1007.5,2.0,False,2023,13,Dutch Grand Prix
+LEC,Ferrari,20.0,3.0,SOFT,9.0,True,4,12.0,False,,114.136,False,False,17.1,28.7,65.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+LEC,Ferrari,21.0,3.0,SOFT,10.0,True,41,12.0,False,,117.665,False,False,17.2,29.0,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+LEC,Ferrari,22.0,3.0,SOFT,11.0,True,1,12.0,True,,79.372,False,False,17.4,29.5,64.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+LEC,Ferrari,23.0,3.0,SOFT,12.0,True,1,12.0,True,,78.267,False,False,17.3,29.7,63.0,1007.7,2.9,True,2023,13,Dutch Grand Prix
+LEC,Ferrari,24.0,3.0,SOFT,13.0,True,1,12.0,True,,77.769,False,False,17.3,29.7,63.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+LEC,Ferrari,25.0,3.0,SOFT,14.0,True,1,12.0,True,,77.863,False,False,17.3,29.7,64.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+LEC,Ferrari,26.0,3.0,SOFT,15.0,True,1,14.0,True,,79.046,False,False,17.3,29.4,64.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+LEC,Ferrari,27.0,3.0,SOFT,16.0,True,1,14.0,True,,77.558,False,False,17.3,29.2,63.0,1007.5,3.0,False,2023,13,Dutch Grand Prix
+LEC,Ferrari,28.0,3.0,SOFT,17.0,True,1,14.0,True,,77.431,False,False,17.2,28.5,63.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+LEC,Ferrari,29.0,3.0,SOFT,18.0,True,1,14.0,True,,77.418,False,False,17.1,27.7,64.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+LEC,Ferrari,30.0,3.0,SOFT,19.0,True,1,15.0,True,,78.574,False,False,17.1,27.4,63.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+LEC,Ferrari,31.0,3.0,SOFT,20.0,True,1,15.0,True,,77.561,False,False,17.0,27.1,63.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+LEC,Ferrari,32.0,3.0,SOFT,21.0,True,1,15.0,True,,77.432,False,False,17.0,26.8,64.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+LEC,Ferrari,33.0,3.0,SOFT,22.0,True,1,15.0,True,,77.277,False,False,16.8,26.3,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+LEC,Ferrari,34.0,3.0,SOFT,23.0,True,1,15.0,True,,77.662,False,False,16.8,26.1,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+LEC,Ferrari,35.0,3.0,SOFT,24.0,True,1,15.0,True,,78.035,False,False,16.8,25.9,66.0,1007.7,3.7,False,2023,13,Dutch Grand Prix
+LEC,Ferrari,36.0,3.0,SOFT,25.0,True,1,15.0,True,,77.936,False,False,16.9,25.5,66.0,1007.7,2.2,False,2023,13,Dutch Grand Prix
+LEC,Ferrari,37.0,3.0,SOFT,26.0,True,1,15.0,True,,77.454,False,False,16.9,25.4,66.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+LEC,Ferrari,38.0,3.0,SOFT,27.0,True,1,15.0,True,,78.473,False,False,16.9,25.3,66.0,1007.7,3.0,False,2023,13,Dutch Grand Prix
+LEC,Ferrari,39.0,3.0,SOFT,28.0,True,1,15.0,True,,77.874,False,False,16.9,25.2,68.0,1007.9,2.7,False,2023,13,Dutch Grand Prix
+LEC,Ferrari,40.0,3.0,SOFT,29.0,True,1,16.0,True,,78.096,False,False,16.9,24.9,68.0,1007.7,2.4,False,2023,13,Dutch Grand Prix
+LEC,Ferrari,41.0,3.0,SOFT,30.0,True,1,17.0,False,,83.662,True,False,16.9,25.0,68.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,1.0,1.0,SOFT,1.0,True,1,8.0,False,,97.074,False,False,17.6,29.5,67.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,2.0,1.0,SOFT,2.0,True,1,7.0,True,,110.241,False,False,17.5,28.6,67.0,1007.7,1.7,True,2023,13,Dutch Grand Prix
+STR,Aston Martin,3.0,1.0,SOFT,3.0,True,1,14.0,True,,112.03,False,False,17.2,27.3,69.0,1007.9,1.2,True,2023,13,Dutch Grand Prix
+STR,Aston Martin,4.0,1.0,SOFT,4.0,True,1,18.0,False,,114.041,True,False,16.7,26.2,70.0,1007.7,1.3,True,2023,13,Dutch Grand Prix
+STR,Aston Martin,5.0,2.0,INTERMEDIATE,1.0,True,1,19.0,False,,103.905,False,True,16.2,24.6,67.0,1007.7,1.8,True,2023,13,Dutch Grand Prix
+STR,Aston Martin,6.0,2.0,INTERMEDIATE,2.0,True,1,18.0,True,,84.554,False,False,16.3,24.3,68.0,1007.7,2.0,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,7.0,2.0,INTERMEDIATE,3.0,True,1,18.0,True,,86.604,False,False,16.4,24.2,70.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,8.0,2.0,INTERMEDIATE,4.0,True,1,18.0,True,,83.782,False,False,16.5,24.1,73.0,1007.5,1.7,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,9.0,2.0,INTERMEDIATE,5.0,True,1,19.0,False,,89.107,True,False,16.5,24.1,71.0,1007.5,1.8,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,10.0,3.0,SOFT,1.0,True,1,19.0,False,,102.634,False,True,16.5,24.1,70.0,1007.5,2.0,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,11.0,3.0,SOFT,2.0,True,1,19.0,True,,79.74,False,False,16.5,24.2,69.0,1007.5,2.5,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,12.0,3.0,SOFT,3.0,True,1,19.0,True,,77.585,False,False,16.5,24.6,66.0,1007.5,1.7,True,2023,13,Dutch Grand Prix
+STR,Aston Martin,13.0,3.0,SOFT,4.0,True,1,19.0,True,,78.291,False,False,16.5,24.6,66.0,1007.5,1.8,True,2023,13,Dutch Grand Prix
+STR,Aston Martin,14.0,3.0,SOFT,5.0,True,1,19.0,True,,78.114,False,False,16.5,24.7,66.0,1007.5,2.4,True,2023,13,Dutch Grand Prix
+STR,Aston Martin,15.0,3.0,SOFT,6.0,True,12,19.0,True,,78.52,False,False,16.6,24.8,66.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+STR,Aston Martin,16.0,3.0,SOFT,7.0,True,24,19.0,False,,113.704,True,False,16.8,25.9,68.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+STR,Aston Martin,17.0,4.0,MEDIUM,1.0,True,4,19.0,False,,127.606,False,True,17.0,26.3,68.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+STR,Aston Martin,18.0,4.0,MEDIUM,2.0,True,4,19.0,False,,84.336,False,False,17.1,27.5,65.0,1007.5,2.0,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,19.0,4.0,MEDIUM,3.0,True,4,19.0,False,,96.486,False,False,17.1,28.0,65.0,1007.7,2.4,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,20.0,4.0,MEDIUM,4.0,True,4,19.0,False,,109.885,False,False,17.1,28.7,65.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,21.0,4.0,MEDIUM,5.0,True,41,18.0,False,,113.444,False,False,17.4,29.2,65.0,1007.7,2.2,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,22.0,4.0,MEDIUM,6.0,True,1,18.0,True,,78.993,False,False,17.4,29.5,64.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,23.0,4.0,MEDIUM,7.0,True,1,18.0,True,,77.939,False,False,17.3,29.7,63.0,1007.7,2.9,True,2023,13,Dutch Grand Prix
+STR,Aston Martin,24.0,4.0,MEDIUM,8.0,True,1,18.0,True,,77.367,False,False,17.3,29.7,63.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,25.0,4.0,MEDIUM,9.0,True,1,17.0,True,,77.011,False,False,17.3,29.7,64.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,26.0,4.0,MEDIUM,10.0,True,1,17.0,True,,77.567,False,False,17.3,29.4,64.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,27.0,4.0,MEDIUM,11.0,True,1,17.0,True,,77.957,False,False,17.3,29.2,63.0,1007.5,3.0,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,28.0,4.0,MEDIUM,12.0,True,1,17.0,True,,77.549,False,False,17.2,28.5,63.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,29.0,4.0,MEDIUM,13.0,True,1,17.0,True,,77.567,False,False,17.1,27.7,64.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,30.0,4.0,MEDIUM,14.0,True,1,17.0,True,,77.584,False,False,17.1,27.4,63.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,31.0,4.0,MEDIUM,15.0,True,1,17.0,True,,77.689,False,False,17.0,27.1,63.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,32.0,4.0,MEDIUM,16.0,True,1,17.0,True,,77.435,False,False,17.0,26.8,64.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,33.0,4.0,MEDIUM,17.0,True,1,17.0,True,,77.786,False,False,16.8,26.3,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,34.0,4.0,MEDIUM,18.0,True,1,19.0,False,,80.718,True,False,16.8,26.1,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,35.0,5.0,SOFT,1.0,True,1,19.0,False,,94.591,False,True,16.8,25.9,66.0,1007.7,3.7,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,36.0,5.0,SOFT,2.0,True,1,19.0,True,,75.515,False,False,16.9,25.5,66.0,1007.7,2.2,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,37.0,5.0,SOFT,3.0,True,1,19.0,True,,75.171,False,False,16.9,25.4,66.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,38.0,5.0,SOFT,4.0,True,1,19.0,True,,75.605,False,False,16.9,25.3,66.0,1007.7,3.0,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,39.0,5.0,SOFT,5.0,True,1,19.0,True,,75.409,False,False,16.8,24.9,68.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,40.0,5.0,SOFT,6.0,True,1,19.0,True,,75.376,False,False,16.9,24.9,68.0,1007.7,2.4,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,41.0,5.0,SOFT,7.0,True,1,19.0,True,,75.842,False,False,16.9,25.0,68.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,42.0,5.0,SOFT,8.0,True,1,17.0,True,,75.803,False,False,16.9,24.9,69.0,1007.7,3.0,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,43.0,5.0,SOFT,9.0,True,1,17.0,True,,75.813,False,False,17.1,25.1,69.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,44.0,5.0,SOFT,10.0,True,1,17.0,True,,75.904,False,False,17.3,25.1,68.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,45.0,5.0,SOFT,11.0,True,1,17.0,True,,76.116,False,False,17.3,26.4,68.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,46.0,5.0,SOFT,12.0,True,1,16.0,True,,76.905,False,False,17.6,28.0,67.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,47.0,5.0,SOFT,13.0,True,1,16.0,True,,75.717,False,False,17.7,28.2,67.0,1007.9,3.2,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,48.0,5.0,SOFT,14.0,True,1,15.0,True,,75.723,False,False,17.8,28.4,68.0,1007.9,3.5,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,49.0,5.0,SOFT,15.0,True,1,14.0,True,,75.625,False,False,17.7,27.9,70.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,50.0,5.0,SOFT,16.0,True,1,14.0,True,,75.698,False,False,17.6,26.9,69.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,51.0,5.0,SOFT,17.0,True,1,14.0,True,,75.617,False,False,17.5,26.4,70.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,52.0,5.0,SOFT,18.0,True,1,14.0,True,,75.767,False,False,17.4,26.1,70.0,1008.0,3.5,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,53.0,5.0,SOFT,19.0,True,1,14.0,True,,75.782,False,False,17.3,25.7,72.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,54.0,5.0,SOFT,20.0,True,1,14.0,True,,75.618,False,False,17.3,25.6,71.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,55.0,5.0,SOFT,21.0,True,1,14.0,True,,75.811,False,False,17.2,25.6,71.0,1008.0,2.5,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,56.0,5.0,SOFT,22.0,True,1,14.0,True,,75.741,False,False,17.2,25.4,71.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,57.0,5.0,SOFT,23.0,True,1,14.0,True,,75.898,False,False,17.1,25.2,70.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,58.0,5.0,SOFT,24.0,True,1,14.0,True,,76.106,False,False,17.1,25.0,69.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,59.0,5.0,SOFT,25.0,True,1,14.0,True,,75.978,False,False,17.1,24.8,68.0,1008.0,3.5,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,60.0,5.0,SOFT,26.0,True,1,14.0,False,,86.596,True,False,17.1,24.8,68.0,1008.0,3.0,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,61.0,6.0,INTERMEDIATE,6.0,False,1,14.0,False,,105.281,False,True,17.1,24.7,69.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,62.0,6.0,INTERMEDIATE,7.0,False,12,14.0,True,,85.479,False,False,17.1,24.6,71.0,1008.0,2.5,True,2023,13,Dutch Grand Prix
+STR,Aston Martin,63.0,6.0,INTERMEDIATE,8.0,False,1265,13.0,False,,132.24,True,False,17.1,24.1,75.0,1008.0,2.5,True,2023,13,Dutch Grand Prix
+STR,Aston Martin,64.0,7.0,INTERMEDIATE,6.0,False,514,13.0,False,,,True,True,16.6,21.8,78.0,1008.2,1.8,True,2023,13,Dutch Grand Prix
+STR,Aston Martin,65.0,8.0,INTERMEDIATE,7.0,False,4,13.0,False,,156.877,False,True,15.9,19.9,79.0,1008.2,2.0,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,66.0,8.0,INTERMEDIATE,8.0,False,41,13.0,False,,127.412,False,False,16.0,19.9,80.0,1008.2,2.9,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,67.0,8.0,INTERMEDIATE,9.0,False,1,11.0,True,,89.525,False,False,15.9,19.6,77.0,1008.2,3.5,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,68.0,8.0,INTERMEDIATE,10.0,False,1,11.0,True,,84.778,False,False,15.8,19.4,77.0,1008.2,2.7,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,69.0,8.0,INTERMEDIATE,11.0,False,1,11.0,True,,83.318,False,False,15.8,19.1,79.0,1008.2,2.7,True,2023,13,Dutch Grand Prix
+STR,Aston Martin,70.0,8.0,INTERMEDIATE,12.0,False,1,11.0,True,,83.029,False,False,15.8,19.0,79.0,1008.4,3.2,True,2023,13,Dutch Grand Prix
+STR,Aston Martin,71.0,8.0,INTERMEDIATE,13.0,False,1,11.0,True,,82.543,False,False,15.7,19.0,79.0,1008.2,2.5,False,2023,13,Dutch Grand Prix
+STR,Aston Martin,72.0,8.0,INTERMEDIATE,14.0,False,1,11.0,True,,83.194,False,False,15.8,19.1,77.0,1008.2,3.0,True,2023,13,Dutch Grand Prix
+SAR,Williams,1.0,1.0,SOFT,1.0,True,1,14.0,False,,99.822,False,False,17.6,29.5,67.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+SAR,Williams,2.0,1.0,SOFT,2.0,True,1,13.0,True,,113.444,False,False,17.5,28.6,67.0,1007.7,1.7,True,2023,13,Dutch Grand Prix
+SAR,Williams,3.0,1.0,SOFT,3.0,True,1,19.0,True,,116.188,False,False,17.2,27.3,69.0,1007.9,1.2,True,2023,13,Dutch Grand Prix
+SAR,Williams,4.0,1.0,SOFT,4.0,True,1,20.0,True,,108.687,False,False,16.7,26.2,70.0,1007.7,1.3,True,2023,13,Dutch Grand Prix
+SAR,Williams,5.0,1.0,SOFT,5.0,True,1,20.0,True,,103.016,False,False,16.2,24.6,67.0,1007.7,1.8,True,2023,13,Dutch Grand Prix
+SAR,Williams,6.0,1.0,SOFT,6.0,True,1,20.0,True,,98.379,False,False,16.3,24.3,68.0,1007.7,2.0,False,2023,13,Dutch Grand Prix
+SAR,Williams,7.0,1.0,SOFT,7.0,True,1,20.0,True,,93.965,False,False,16.4,24.2,70.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+SAR,Williams,8.0,1.0,SOFT,8.0,True,1,20.0,True,,89.878,False,False,16.5,24.1,73.0,1007.5,1.7,False,2023,13,Dutch Grand Prix
+SAR,Williams,9.0,1.0,SOFT,9.0,True,1,20.0,True,,84.26,False,False,16.5,24.1,71.0,1007.5,1.8,False,2023,13,Dutch Grand Prix
+SAR,Williams,10.0,1.0,SOFT,10.0,True,1,20.0,True,,81.081,False,False,16.5,24.2,69.0,1007.5,2.2,False,2023,13,Dutch Grand Prix
+SAR,Williams,11.0,1.0,SOFT,11.0,True,1,20.0,True,,79.797,False,False,16.5,24.2,69.0,1007.5,2.5,False,2023,13,Dutch Grand Prix
+SAR,Williams,12.0,1.0,SOFT,12.0,True,1,20.0,True,,78.688,False,False,16.5,24.6,66.0,1007.5,1.7,True,2023,13,Dutch Grand Prix
+SAR,Williams,13.0,1.0,SOFT,13.0,True,1,20.0,True,,77.399,False,False,16.5,24.6,66.0,1007.5,1.8,True,2023,13,Dutch Grand Prix
+SAR,Williams,14.0,1.0,SOFT,14.0,True,1,20.0,True,,77.824,False,False,16.5,24.7,66.0,1007.5,2.4,True,2023,13,Dutch Grand Prix
+SAR,Williams,15.0,1.0,SOFT,15.0,True,1246,,False,,,False,False,16.6,24.8,66.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,1.0,1.0,SOFT,1.0,True,1,20.0,False,,111.944,True,True,17.6,29.5,67.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,2.0,2.0,INTERMEDIATE,1.0,True,1,19.0,False,,118.312,False,True,17.4,28.5,68.0,1007.7,2.2,True,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,3.0,2.0,INTERMEDIATE,2.0,True,1,13.0,True,,88.198,False,False,16.9,26.2,70.0,1007.7,1.8,True,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,4.0,2.0,INTERMEDIATE,3.0,True,1,9.0,True,,87.297,False,False,16.7,26.2,70.0,1007.7,1.3,True,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,5.0,2.0,INTERMEDIATE,4.0,True,1,9.0,True,,84.267,False,False,16.2,24.6,67.0,1007.7,1.8,True,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,6.0,2.0,INTERMEDIATE,5.0,True,1,9.0,True,,85.666,False,False,16.2,24.6,69.0,1007.7,2.0,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,7.0,2.0,INTERMEDIATE,6.0,True,1,9.0,True,,86.119,False,False,16.3,24.3,68.0,1007.7,2.0,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,8.0,2.0,INTERMEDIATE,7.0,True,1,9.0,True,,84.956,False,False,16.5,24.1,71.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,9.0,2.0,INTERMEDIATE,8.0,True,1,10.0,False,,89.039,True,False,16.5,24.1,73.0,1007.5,1.7,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,10.0,3.0,SOFT,1.0,True,1,12.0,False,,102.023,False,True,16.5,24.1,70.0,1007.5,2.0,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,11.0,3.0,SOFT,2.0,True,1,8.0,True,,80.178,False,False,16.5,24.2,69.0,1007.5,2.2,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,12.0,3.0,SOFT,3.0,True,1,7.0,True,,78.419,False,False,16.5,24.3,67.0,1007.5,1.7,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,13.0,3.0,SOFT,4.0,True,1,7.0,True,,77.963,False,False,16.5,24.6,66.0,1007.5,1.7,True,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,14.0,3.0,SOFT,5.0,True,1,7.0,True,,77.757,False,False,16.5,24.6,66.0,1007.5,1.8,True,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,15.0,3.0,SOFT,6.0,True,1,7.0,True,,78.345,False,False,16.6,24.8,66.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,16.0,3.0,SOFT,7.0,True,124,7.0,False,,94.259,False,False,16.8,25.5,67.0,1007.5,2.4,True,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,17.0,3.0,SOFT,8.0,True,4,7.0,False,,112.136,False,False,16.9,26.1,67.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,18.0,3.0,SOFT,9.0,True,4,7.0,False,,119.556,False,False,17.0,26.3,68.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,19.0,3.0,SOFT,10.0,True,4,7.0,False,,120.273,False,False,17.1,27.5,65.0,1007.5,2.0,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,20.0,3.0,SOFT,11.0,True,4,7.0,False,,116.41,False,False,17.1,28.2,65.0,1007.7,2.4,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,21.0,3.0,SOFT,12.0,True,41,7.0,False,,122.079,False,False,17.2,29.0,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,22.0,3.0,SOFT,13.0,True,1,7.0,True,,78.662,False,False,17.4,29.5,64.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,23.0,3.0,SOFT,14.0,True,1,8.0,True,,78.352,False,False,17.3,29.7,63.0,1007.7,2.9,True,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,24.0,3.0,SOFT,15.0,True,1,9.0,True,,77.864,False,False,17.3,29.7,63.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,25.0,3.0,SOFT,16.0,True,1,9.0,True,,77.349,False,False,17.3,29.7,64.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,26.0,3.0,SOFT,17.0,True,1,9.0,True,,77.0,False,False,17.3,29.4,64.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,27.0,3.0,SOFT,18.0,True,1,10.0,True,,77.733,False,False,17.3,29.2,63.0,1007.5,3.0,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,28.0,3.0,SOFT,19.0,True,1,11.0,True,,78.175,False,False,17.2,28.5,63.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,29.0,3.0,SOFT,20.0,True,1,12.0,True,,78.122,False,False,17.1,28.4,62.0,1007.5,2.4,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,30.0,3.0,SOFT,21.0,True,1,13.0,True,,77.292,False,False,17.1,27.4,63.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,31.0,3.0,SOFT,22.0,True,1,13.0,True,,77.457,False,False,17.0,27.1,63.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,32.0,3.0,SOFT,23.0,True,1,13.0,True,,76.962,False,False,17.0,26.8,64.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,33.0,3.0,SOFT,24.0,True,1,13.0,True,,77.035,False,False,16.8,26.3,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,34.0,3.0,SOFT,25.0,True,1,13.0,True,,77.04,False,False,16.8,26.1,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,35.0,3.0,SOFT,26.0,True,1,14.0,False,,80.308,True,False,16.8,25.9,66.0,1007.7,3.7,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,36.0,4.0,MEDIUM,1.0,True,1,18.0,False,,96.569,False,True,16.9,25.5,66.0,1007.7,2.2,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,37.0,4.0,MEDIUM,2.0,True,1,18.0,True,,75.489,False,False,16.9,25.4,66.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,38.0,4.0,MEDIUM,3.0,True,1,18.0,True,,76.534,False,False,16.9,25.3,66.0,1007.7,3.0,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,39.0,4.0,MEDIUM,4.0,True,1,18.0,True,,76.341,False,False,16.8,24.9,68.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,40.0,4.0,MEDIUM,5.0,True,1,18.0,True,,76.458,False,False,16.9,24.9,68.0,1007.7,2.4,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,41.0,4.0,MEDIUM,6.0,True,1,18.0,True,,76.244,False,False,16.9,25.0,68.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,42.0,4.0,MEDIUM,7.0,True,1,18.0,True,,77.406,False,False,16.9,24.9,69.0,1007.7,3.0,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,43.0,4.0,MEDIUM,8.0,True,1,18.0,True,,76.392,False,False,17.1,25.1,69.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,44.0,4.0,MEDIUM,9.0,True,1,18.0,True,,76.259,False,False,17.3,25.1,68.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,45.0,4.0,MEDIUM,10.0,True,1,18.0,True,,76.589,False,False,17.3,26.4,68.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,46.0,4.0,MEDIUM,11.0,True,1,17.0,True,,76.362,False,False,17.6,28.0,67.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,47.0,4.0,MEDIUM,12.0,True,1,17.0,True,,76.333,False,False,17.7,28.2,67.0,1007.9,3.2,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,48.0,4.0,MEDIUM,13.0,True,1,16.0,True,,76.238,False,False,17.8,28.4,68.0,1007.9,3.5,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,49.0,4.0,MEDIUM,14.0,True,1,15.0,True,,76.169,False,False,17.7,27.9,70.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,50.0,4.0,MEDIUM,15.0,True,1,15.0,True,,76.041,False,False,17.6,26.9,69.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,51.0,4.0,MEDIUM,16.0,True,1,15.0,True,,75.986,False,False,17.5,26.4,70.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,52.0,4.0,MEDIUM,17.0,True,1,15.0,True,,75.941,False,False,17.4,26.1,70.0,1008.0,3.5,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,53.0,4.0,MEDIUM,18.0,True,1,15.0,True,,75.839,False,False,17.3,25.7,72.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,54.0,4.0,MEDIUM,19.0,True,1,15.0,True,,75.93,False,False,17.3,25.6,71.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,55.0,4.0,MEDIUM,20.0,True,1,15.0,True,,76.295,False,False,17.2,25.6,71.0,1008.0,2.5,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,56.0,4.0,MEDIUM,21.0,True,1,16.0,True,,76.861,False,False,17.2,25.4,71.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,57.0,4.0,MEDIUM,22.0,True,1,16.0,True,,76.453,False,False,17.1,25.0,70.0,1008.0,3.0,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,58.0,4.0,MEDIUM,23.0,True,1,16.0,True,,76.56,False,False,17.1,25.0,69.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,59.0,4.0,MEDIUM,24.0,True,1,16.0,True,,76.521,False,False,17.1,24.8,68.0,1008.0,3.5,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,60.0,4.0,MEDIUM,25.0,True,1,16.0,False,,89.294,True,False,17.1,24.8,68.0,1008.0,3.0,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,61.0,5.0,INTERMEDIATE,1.0,True,1,18.0,False,,108.463,False,True,17.1,24.7,69.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,62.0,5.0,INTERMEDIATE,2.0,True,12,18.0,True,,86.2,False,False,17.1,24.3,73.0,1008.0,2.2,True,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,63.0,5.0,INTERMEDIATE,3.0,True,265,17.0,False,,145.291,True,False,17.1,24.1,75.0,1008.0,2.5,True,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,64.0,6.0,INTERMEDIATE,4.0,False,514,17.0,False,,,True,True,16.3,21.8,80.0,1008.4,2.5,True,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,65.0,7.0,INTERMEDIATE,5.0,False,4,17.0,False,,149.068,False,True,15.9,19.9,79.0,1008.2,2.0,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,66.0,7.0,INTERMEDIATE,6.0,False,41,17.0,False,,121.205,False,False,16.0,19.9,80.0,1008.2,2.9,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,67.0,7.0,INTERMEDIATE,7.0,False,1,16.0,True,,90.623,False,False,15.9,19.6,77.0,1008.2,3.5,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,68.0,7.0,INTERMEDIATE,8.0,False,1,15.0,True,,85.674,False,False,15.8,19.4,77.0,1008.2,2.7,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,69.0,7.0,INTERMEDIATE,9.0,False,1,15.0,True,,84.092,False,False,15.8,19.1,79.0,1008.2,2.7,True,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,70.0,7.0,INTERMEDIATE,10.0,False,1,15.0,True,,83.027,False,False,15.8,19.0,79.0,1008.4,3.2,True,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,71.0,7.0,INTERMEDIATE,11.0,False,1,15.0,True,,83.912,False,False,15.7,19.0,79.0,1008.2,2.5,False,2023,13,Dutch Grand Prix
+MAG,Haas F1 Team,72.0,7.0,INTERMEDIATE,12.0,False,1,15.0,True,,83.55,False,False,15.8,19.1,77.0,1008.2,3.0,True,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,1.0,1.0,SOFT,1.0,True,1,18.0,False,,106.869,True,False,17.6,29.5,67.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,2.0,2.0,INTERMEDIATE,6.0,False,1,18.0,False,,118.845,False,True,17.4,28.5,68.0,1007.7,2.2,True,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,3.0,2.0,INTERMEDIATE,7.0,False,1,11.0,True,,89.747,False,False,16.9,26.2,70.0,1007.7,1.8,True,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,4.0,2.0,INTERMEDIATE,8.0,False,1,8.0,True,,89.073,False,False,16.7,26.2,70.0,1007.7,1.3,True,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,5.0,2.0,INTERMEDIATE,9.0,False,1,8.0,True,,84.82,False,False,16.2,24.6,67.0,1007.7,1.8,True,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,6.0,2.0,INTERMEDIATE,10.0,False,1,8.0,True,,84.838,False,False,16.2,24.6,69.0,1007.7,2.0,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,7.0,2.0,INTERMEDIATE,11.0,False,1,8.0,True,,85.039,False,False,16.3,24.3,68.0,1007.7,2.0,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,8.0,2.0,INTERMEDIATE,12.0,False,1,8.0,True,,85.894,False,False,16.5,24.1,71.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,9.0,2.0,INTERMEDIATE,13.0,False,1,8.0,True,,85.581,False,False,16.5,24.1,73.0,1007.5,1.7,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,10.0,2.0,INTERMEDIATE,14.0,False,1,8.0,False,,90.464,True,False,16.5,24.1,70.0,1007.5,2.0,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,11.0,3.0,SOFT,1.0,True,1,9.0,False,,100.282,False,True,16.5,24.2,69.0,1007.5,2.2,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,12.0,3.0,SOFT,2.0,True,1,9.0,True,,78.212,False,False,16.5,24.3,67.0,1007.5,1.7,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,13.0,3.0,SOFT,3.0,True,1,9.0,True,,77.809,False,False,16.5,24.6,66.0,1007.5,1.7,True,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,14.0,3.0,SOFT,4.0,True,1,9.0,True,,77.219,False,False,16.5,24.6,66.0,1007.5,1.8,True,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,15.0,3.0,SOFT,5.0,True,1,10.0,True,,79.161,False,False,16.6,24.8,66.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,16.0,3.0,SOFT,6.0,True,124,10.0,False,,97.007,False,False,16.8,25.5,67.0,1007.5,2.4,True,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,17.0,3.0,SOFT,7.0,True,4,10.0,False,,112.436,False,False,16.9,26.1,67.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,18.0,3.0,SOFT,8.0,True,4,10.0,False,,116.297,False,False,17.0,26.3,68.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,19.0,3.0,SOFT,9.0,True,4,10.0,False,,120.983,False,False,17.1,27.5,65.0,1007.5,2.0,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,20.0,3.0,SOFT,10.0,True,4,10.0,False,,115.751,False,False,17.1,28.2,65.0,1007.7,2.4,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,21.0,3.0,SOFT,11.0,True,41,10.0,False,,119.79,False,False,17.2,29.0,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,22.0,3.0,SOFT,12.0,True,1,10.0,True,,79.082,False,False,17.4,29.5,64.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,23.0,3.0,SOFT,13.0,True,1,10.0,True,,77.816,False,False,17.3,29.7,63.0,1007.7,2.9,True,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,24.0,3.0,SOFT,14.0,True,1,10.0,True,,77.466,False,False,17.3,29.7,63.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,25.0,3.0,SOFT,15.0,True,1,10.0,True,,77.214,False,False,17.3,29.7,64.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,26.0,3.0,SOFT,16.0,True,1,10.0,True,,76.931,False,False,17.3,29.4,64.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,27.0,3.0,SOFT,17.0,True,1,9.0,True,,76.943,False,False,17.3,29.2,63.0,1007.5,3.0,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,28.0,3.0,SOFT,18.0,True,1,9.0,True,,76.652,False,False,17.2,28.5,63.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,29.0,3.0,SOFT,19.0,True,1,9.0,True,,76.458,False,False,17.1,28.4,62.0,1007.5,2.4,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,30.0,3.0,SOFT,20.0,True,1,9.0,True,,76.861,False,False,17.1,27.4,63.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,31.0,3.0,SOFT,21.0,True,1,8.0,True,,77.137,False,False,17.0,27.1,63.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,32.0,3.0,SOFT,22.0,True,1,8.0,True,,76.678,False,False,17.0,26.8,64.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,33.0,3.0,SOFT,23.0,True,1,8.0,True,,76.414,False,False,16.8,26.3,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,34.0,3.0,SOFT,24.0,True,1,8.0,True,,76.396,False,False,16.8,26.1,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,35.0,3.0,SOFT,25.0,True,1,8.0,True,,76.253,False,False,16.8,25.9,66.0,1007.7,3.7,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,36.0,3.0,SOFT,26.0,True,1,8.0,True,,76.644,False,False,16.8,25.6,66.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,37.0,3.0,SOFT,27.0,True,1,8.0,True,,76.358,False,False,16.9,25.4,66.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,38.0,3.0,SOFT,28.0,True,1,8.0,True,,76.419,False,False,16.9,25.3,66.0,1007.7,3.0,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,39.0,3.0,SOFT,29.0,True,1,8.0,True,,76.529,False,False,16.9,25.2,68.0,1007.9,2.7,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,40.0,3.0,SOFT,30.0,True,1,8.0,True,,76.47,False,False,16.8,24.9,68.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,41.0,3.0,SOFT,31.0,True,1,8.0,True,,76.44,False,False,16.9,25.0,68.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,42.0,3.0,SOFT,32.0,True,1,7.0,True,,76.521,False,False,16.9,24.9,69.0,1007.7,3.0,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,43.0,3.0,SOFT,33.0,True,1,6.0,True,,76.506,False,False,17.0,24.9,69.0,1007.9,2.7,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,44.0,3.0,SOFT,34.0,True,1,6.0,True,,76.58,False,False,17.3,25.1,68.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,45.0,3.0,SOFT,35.0,True,1,5.0,True,,76.611,False,False,17.3,26.4,68.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,46.0,3.0,SOFT,36.0,True,1,5.0,True,,76.711,False,False,17.5,26.9,67.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,47.0,3.0,SOFT,37.0,True,1,4.0,True,,76.69,False,False,17.6,28.0,67.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,48.0,3.0,SOFT,38.0,True,1,5.0,True,,77.184,False,False,17.8,28.4,68.0,1007.9,3.5,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,49.0,3.0,SOFT,39.0,True,1,5.0,True,,76.854,False,False,17.7,27.9,70.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,50.0,3.0,SOFT,40.0,True,1,6.0,True,,77.095,False,False,17.7,27.2,69.0,1007.9,3.2,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,51.0,3.0,SOFT,41.0,True,1,6.0,True,,76.678,False,False,17.5,26.4,70.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,52.0,3.0,SOFT,42.0,True,1,7.0,True,,78.472,False,False,17.4,26.1,70.0,1008.0,3.5,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,53.0,3.0,SOFT,43.0,True,1,9.0,True,,77.706,False,False,17.3,25.7,72.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,54.0,3.0,SOFT,44.0,True,1,9.0,True,,77.283,False,False,17.3,25.7,72.0,1007.9,2.9,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,55.0,3.0,SOFT,45.0,True,1,12.0,True,,78.227,False,False,17.2,25.6,71.0,1008.0,2.5,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,56.0,3.0,SOFT,46.0,True,1,12.0,True,,77.545,False,False,17.2,25.4,71.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,57.0,3.0,SOFT,47.0,True,1,12.0,True,,77.191,False,False,17.1,25.2,70.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,58.0,3.0,SOFT,48.0,True,1,12.0,True,,77.197,False,False,17.1,25.0,69.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,59.0,3.0,SOFT,49.0,True,1,12.0,True,,76.96,False,False,17.1,24.8,68.0,1008.0,3.5,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,60.0,3.0,SOFT,50.0,True,1,12.0,False,,85.858,True,False,17.1,24.8,68.0,1008.0,3.0,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,61.0,4.0,INTERMEDIATE,6.0,False,1,12.0,False,,105.045,False,True,17.1,24.7,69.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,62.0,4.0,INTERMEDIATE,7.0,False,12,12.0,True,,85.53,False,False,17.1,24.6,71.0,1008.0,2.5,True,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,63.0,4.0,INTERMEDIATE,8.0,False,1265,12.0,False,,132.676,True,False,17.1,24.1,75.0,1008.0,2.5,True,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,64.0,5.0,INTERMEDIATE,6.0,False,514,12.0,False,,,True,True,16.6,21.8,78.0,1008.2,1.8,True,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,65.0,6.0,INTERMEDIATE,7.0,False,4,12.0,False,,158.458,False,True,15.9,19.9,79.0,1008.2,2.0,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,66.0,6.0,INTERMEDIATE,8.0,False,41,12.0,False,,128.381,False,False,16.0,19.9,80.0,1008.2,2.9,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,67.0,6.0,INTERMEDIATE,9.0,False,1,13.0,True,,91.286,False,False,15.9,19.6,77.0,1008.2,3.5,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,68.0,6.0,INTERMEDIATE,10.0,False,1,13.0,True,,86.038,False,False,15.8,19.4,77.0,1008.2,2.7,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,69.0,6.0,INTERMEDIATE,11.0,False,1,13.0,True,,83.772,False,False,15.8,19.1,79.0,1008.2,2.7,True,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,70.0,6.0,INTERMEDIATE,12.0,False,1,13.0,True,,83.423,False,False,15.8,19.0,79.0,1008.4,3.2,True,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,71.0,6.0,INTERMEDIATE,13.0,False,1,13.0,True,,83.101,False,False,15.7,19.0,79.0,1008.2,2.5,False,2023,13,Dutch Grand Prix
+TSU,AlphaTauri,72.0,6.0,INTERMEDIATE,14.0,False,1,13.0,True,,83.883,False,False,15.8,19.1,77.0,1008.2,3.0,True,2023,13,Dutch Grand Prix
+ALB,Williams,1.0,1.0,SOFT,1.0,True,1,4.0,False,,94.276,False,False,17.6,29.5,67.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+ALB,Williams,2.0,1.0,SOFT,2.0,True,1,3.0,True,,108.18,False,False,17.5,28.6,67.0,1007.7,1.7,True,2023,13,Dutch Grand Prix
+ALB,Williams,3.0,1.0,SOFT,3.0,True,1,8.0,True,,110.236,False,False,17.2,27.3,69.0,1007.9,1.2,True,2023,13,Dutch Grand Prix
+ALB,Williams,4.0,1.0,SOFT,4.0,True,1,13.0,True,,108.341,False,False,16.7,26.2,70.0,1007.7,1.3,True,2023,13,Dutch Grand Prix
+ALB,Williams,5.0,1.0,SOFT,5.0,True,1,14.0,True,,101.277,False,False,16.2,24.6,67.0,1007.7,1.8,True,2023,13,Dutch Grand Prix
+ALB,Williams,6.0,1.0,SOFT,6.0,True,1,15.0,True,,94.451,False,False,16.2,24.6,69.0,1007.7,2.0,False,2023,13,Dutch Grand Prix
+ALB,Williams,7.0,1.0,SOFT,7.0,True,1,15.0,True,,86.74,False,False,16.4,24.2,70.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+ALB,Williams,8.0,1.0,SOFT,8.0,True,1,15.0,True,,82.359,False,False,16.5,24.1,71.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+ALB,Williams,9.0,1.0,SOFT,9.0,True,1,15.0,True,,79.783,False,False,16.5,24.1,71.0,1007.5,1.8,False,2023,13,Dutch Grand Prix
+ALB,Williams,10.0,1.0,SOFT,10.0,True,1,14.0,True,,80.383,False,False,16.5,24.1,70.0,1007.5,2.0,False,2023,13,Dutch Grand Prix
+ALB,Williams,11.0,1.0,SOFT,11.0,True,1,12.0,True,,77.859,False,False,16.5,24.2,69.0,1007.5,2.5,False,2023,13,Dutch Grand Prix
+ALB,Williams,12.0,1.0,SOFT,12.0,True,1,11.0,True,,77.102,False,False,16.5,24.3,67.0,1007.5,1.7,False,2023,13,Dutch Grand Prix
+ALB,Williams,13.0,1.0,SOFT,13.0,True,1,11.0,True,,77.082,False,False,16.5,24.6,66.0,1007.5,1.7,True,2023,13,Dutch Grand Prix
+ALB,Williams,14.0,1.0,SOFT,14.0,True,1,11.0,True,,77.315,False,False,16.5,24.6,66.0,1007.5,1.8,True,2023,13,Dutch Grand Prix
+ALB,Williams,15.0,1.0,SOFT,15.0,True,1,9.0,True,,77.544,False,False,16.6,24.8,66.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+ALB,Williams,16.0,1.0,SOFT,16.0,True,124,8.0,False,,94.524,False,False,16.8,25.5,67.0,1007.5,2.4,True,2023,13,Dutch Grand Prix
+ALB,Williams,17.0,1.0,SOFT,17.0,True,4,8.0,False,,112.736,False,False,16.9,26.1,67.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+ALB,Williams,18.0,1.0,SOFT,18.0,True,4,8.0,False,,117.209,False,False,17.0,26.3,68.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+ALB,Williams,19.0,1.0,SOFT,19.0,True,4,8.0,False,,120.042,False,False,17.1,27.5,65.0,1007.5,2.0,False,2023,13,Dutch Grand Prix
+ALB,Williams,20.0,1.0,SOFT,20.0,True,4,8.0,False,,116.634,False,False,17.1,28.2,65.0,1007.7,2.4,False,2023,13,Dutch Grand Prix
+ALB,Williams,21.0,1.0,SOFT,21.0,True,41,8.0,False,,121.176,False,False,17.2,29.0,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+ALB,Williams,22.0,1.0,SOFT,22.0,True,1,8.0,True,,78.652,False,False,17.4,29.5,64.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+ALB,Williams,23.0,1.0,SOFT,23.0,True,1,7.0,True,,77.043,False,False,17.3,29.7,63.0,1007.7,2.9,True,2023,13,Dutch Grand Prix
+ALB,Williams,24.0,1.0,SOFT,24.0,True,1,7.0,True,,77.04,False,False,17.3,29.7,63.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+ALB,Williams,25.0,1.0,SOFT,25.0,True,1,6.0,True,,76.228,False,False,17.3,29.7,64.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+ALB,Williams,26.0,1.0,SOFT,26.0,True,1,6.0,True,,76.391,False,False,17.3,29.4,64.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+ALB,Williams,27.0,1.0,SOFT,27.0,True,1,6.0,True,,76.754,False,False,17.3,29.2,63.0,1007.5,3.0,False,2023,13,Dutch Grand Prix
+ALB,Williams,28.0,1.0,SOFT,28.0,True,1,6.0,True,,76.452,False,False,17.2,28.5,63.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+ALB,Williams,29.0,1.0,SOFT,29.0,True,1,6.0,True,,76.3,False,False,17.1,28.4,62.0,1007.5,2.4,False,2023,13,Dutch Grand Prix
+ALB,Williams,30.0,1.0,SOFT,30.0,True,1,6.0,True,,76.402,False,False,17.1,27.4,63.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+ALB,Williams,31.0,1.0,SOFT,31.0,True,1,6.0,True,,76.175,False,False,17.0,27.1,63.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+ALB,Williams,32.0,1.0,SOFT,32.0,True,1,6.0,True,,76.148,False,False,17.0,26.8,64.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+ALB,Williams,33.0,1.0,SOFT,33.0,True,1,6.0,True,,76.336,False,False,16.9,26.8,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+ALB,Williams,34.0,1.0,SOFT,34.0,True,1,6.0,True,,76.377,False,False,16.8,26.1,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+ALB,Williams,35.0,1.0,SOFT,35.0,True,1,6.0,True,,76.211,False,False,16.8,25.9,66.0,1007.7,3.7,False,2023,13,Dutch Grand Prix
+ALB,Williams,36.0,1.0,SOFT,36.0,True,1,6.0,True,,76.252,False,False,16.8,25.6,66.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+ALB,Williams,37.0,1.0,SOFT,37.0,True,1,6.0,True,,76.167,False,False,16.9,25.4,66.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+ALB,Williams,38.0,1.0,SOFT,38.0,True,1,6.0,True,,76.196,False,False,16.9,25.3,66.0,1007.7,3.0,False,2023,13,Dutch Grand Prix
+ALB,Williams,39.0,1.0,SOFT,39.0,True,1,6.0,True,,76.219,False,False,16.9,25.2,68.0,1007.9,2.7,False,2023,13,Dutch Grand Prix
+ALB,Williams,40.0,1.0,SOFT,40.0,True,1,6.0,True,,76.207,False,False,16.8,24.9,68.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+ALB,Williams,41.0,1.0,SOFT,41.0,True,1,6.0,True,,76.484,False,False,16.9,25.0,68.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+ALB,Williams,42.0,1.0,SOFT,42.0,True,1,5.0,True,,76.27,False,False,16.9,24.9,69.0,1007.7,3.0,False,2023,13,Dutch Grand Prix
+ALB,Williams,43.0,1.0,SOFT,43.0,True,1,5.0,True,,76.364,False,False,17.0,24.9,69.0,1007.9,2.7,False,2023,13,Dutch Grand Prix
+ALB,Williams,44.0,1.0,SOFT,44.0,True,1,5.0,False,,79.87,True,False,17.1,25.1,69.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+ALB,Williams,45.0,2.0,MEDIUM,1.0,True,1,11.0,False,,94.284,False,True,17.3,26.4,68.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+ALB,Williams,46.0,2.0,MEDIUM,2.0,True,1,9.0,True,,75.363,False,False,17.5,26.9,67.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+ALB,Williams,47.0,2.0,MEDIUM,3.0,True,1,8.0,True,,75.019,False,False,17.7,28.2,67.0,1007.9,3.2,False,2023,13,Dutch Grand Prix
+ALB,Williams,48.0,2.0,MEDIUM,4.0,True,1,8.0,True,,75.265,False,False,17.8,28.4,68.0,1007.9,3.5,False,2023,13,Dutch Grand Prix
+ALB,Williams,49.0,2.0,MEDIUM,5.0,True,1,8.0,True,,75.132,False,False,17.7,27.9,70.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+ALB,Williams,50.0,2.0,MEDIUM,6.0,True,1,8.0,True,,75.024,False,False,17.7,27.2,69.0,1007.9,3.2,False,2023,13,Dutch Grand Prix
+ALB,Williams,51.0,2.0,MEDIUM,7.0,True,1,7.0,True,,74.917,False,False,17.5,26.4,70.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+ALB,Williams,52.0,2.0,MEDIUM,8.0,True,1,6.0,True,,76.367,False,False,17.4,26.1,70.0,1008.0,3.5,False,2023,13,Dutch Grand Prix
+ALB,Williams,53.0,2.0,MEDIUM,9.0,True,1,6.0,True,,75.396,False,False,17.3,25.7,72.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+ALB,Williams,54.0,2.0,MEDIUM,10.0,True,1,6.0,True,,75.082,False,False,17.3,25.7,72.0,1007.9,2.9,False,2023,13,Dutch Grand Prix
+ALB,Williams,55.0,2.0,MEDIUM,11.0,True,1,6.0,True,,74.468,False,False,17.2,25.6,71.0,1008.0,2.5,False,2023,13,Dutch Grand Prix
+ALB,Williams,56.0,2.0,MEDIUM,12.0,True,1,6.0,True,,74.816,False,False,17.2,25.4,71.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+ALB,Williams,57.0,2.0,MEDIUM,13.0,True,1,6.0,True,,74.71,False,False,17.1,25.2,70.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+ALB,Williams,58.0,2.0,MEDIUM,14.0,True,1,6.0,True,,74.613,False,False,17.1,25.0,70.0,1008.0,3.0,False,2023,13,Dutch Grand Prix
+ALB,Williams,59.0,2.0,MEDIUM,15.0,True,1,6.0,True,,74.483,False,False,17.1,24.8,68.0,1008.0,3.5,False,2023,13,Dutch Grand Prix
+ALB,Williams,60.0,2.0,MEDIUM,16.0,True,1,6.0,True,,76.861,False,False,17.1,24.8,68.0,1008.0,3.0,False,2023,13,Dutch Grand Prix
+ALB,Williams,61.0,2.0,MEDIUM,17.0,True,1,4.0,False,,93.951,True,False,17.1,24.8,69.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+ALB,Williams,62.0,3.0,INTERMEDIATE,6.0,False,12,8.0,False,,105.255,False,True,17.1,24.6,71.0,1008.0,2.5,True,2023,13,Dutch Grand Prix
+ALB,Williams,63.0,3.0,INTERMEDIATE,7.0,False,1265,9.0,False,,116.1,True,False,17.1,24.3,73.0,1008.0,2.2,True,2023,13,Dutch Grand Prix
+ALB,Williams,64.0,4.0,INTERMEDIATE,6.0,False,51,9.0,False,,,True,True,17.0,22.8,76.0,1008.2,3.0,True,2023,13,Dutch Grand Prix
+ALB,Williams,65.0,5.0,INTERMEDIATE,7.0,False,14,8.0,False,,165.642,False,True,15.9,19.9,79.0,1008.2,2.0,False,2023,13,Dutch Grand Prix
+ALB,Williams,66.0,5.0,INTERMEDIATE,8.0,False,41,8.0,False,,130.646,False,False,16.0,19.9,80.0,1008.2,2.9,False,2023,13,Dutch Grand Prix
+ALB,Williams,67.0,5.0,INTERMEDIATE,9.0,False,1,8.0,True,,88.51,False,False,15.9,19.6,77.0,1008.2,3.5,False,2023,13,Dutch Grand Prix
+ALB,Williams,68.0,5.0,INTERMEDIATE,10.0,False,1,8.0,True,,85.116,False,False,15.8,19.4,77.0,1008.2,2.7,False,2023,13,Dutch Grand Prix
+ALB,Williams,69.0,5.0,INTERMEDIATE,11.0,False,1,8.0,True,,82.887,False,False,15.8,19.1,79.0,1008.2,2.7,True,2023,13,Dutch Grand Prix
+ALB,Williams,70.0,5.0,INTERMEDIATE,12.0,False,1,8.0,True,,82.401,False,False,15.8,19.0,79.0,1008.4,3.2,True,2023,13,Dutch Grand Prix
+ALB,Williams,71.0,5.0,INTERMEDIATE,13.0,False,1,8.0,True,,82.247,False,False,15.7,19.0,79.0,1008.2,2.5,False,2023,13,Dutch Grand Prix
+ALB,Williams,72.0,5.0,INTERMEDIATE,14.0,False,1,8.0,True,,82.496,False,False,15.8,19.1,77.0,1008.2,3.0,True,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,1.0,1.0,SOFT,1.0,True,1,17.0,False,,105.469,True,False,17.6,29.5,67.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,2.0,2.0,INTERMEDIATE,1.0,True,1,15.0,False,,112.606,False,True,17.4,28.5,68.0,1007.7,2.2,True,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,3.0,2.0,INTERMEDIATE,2.0,True,1,2.0,True,,89.926,False,False,17.2,27.3,69.0,1007.9,1.2,True,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,4.0,2.0,INTERMEDIATE,3.0,True,1,2.0,True,,85.286,False,False,16.7,26.2,70.0,1007.7,1.3,True,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,5.0,2.0,INTERMEDIATE,4.0,True,1,2.0,True,,83.977,False,False,16.4,24.8,68.0,1007.7,1.7,True,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,6.0,2.0,INTERMEDIATE,5.0,True,1,2.0,True,,83.522,False,False,16.2,24.6,69.0,1007.7,2.0,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,7.0,2.0,INTERMEDIATE,6.0,True,1,3.0,True,,85.449,False,False,16.3,24.3,68.0,1007.7,2.0,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,8.0,2.0,INTERMEDIATE,7.0,True,1,3.0,True,,84.884,False,False,16.5,24.1,71.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,9.0,2.0,INTERMEDIATE,8.0,True,1,3.0,True,,85.204,False,False,16.5,24.1,73.0,1007.5,1.7,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,10.0,2.0,INTERMEDIATE,9.0,True,1,4.0,False,,89.135,True,False,16.5,24.1,71.0,1007.5,1.8,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,11.0,3.0,MEDIUM,1.0,True,1,6.0,False,,104.703,False,True,16.5,24.2,69.0,1007.5,2.2,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,12.0,3.0,MEDIUM,2.0,True,1,6.0,True,,79.633,False,False,16.5,24.3,67.0,1007.5,1.7,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,13.0,3.0,MEDIUM,3.0,True,1,6.0,True,,78.607,False,False,16.5,24.6,66.0,1007.5,1.7,True,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,14.0,3.0,MEDIUM,4.0,True,1,6.0,True,,78.019,False,False,16.5,24.6,66.0,1007.5,1.8,True,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,15.0,3.0,MEDIUM,5.0,True,1,6.0,True,,77.84,False,False,16.6,24.8,66.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,16.0,3.0,MEDIUM,6.0,True,124,6.0,False,,88.86,False,False,16.8,25.5,67.0,1007.5,2.4,True,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,17.0,3.0,MEDIUM,7.0,True,4,6.0,False,,115.64,False,False,16.8,25.9,68.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,18.0,3.0,MEDIUM,8.0,True,4,6.0,False,,126.532,False,False,17.0,26.3,68.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,19.0,3.0,MEDIUM,9.0,True,4,6.0,False,,120.349,False,False,17.1,27.5,65.0,1007.5,2.0,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,20.0,3.0,MEDIUM,10.0,True,4,6.0,False,,116.096,False,False,17.1,28.2,65.0,1007.7,2.4,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,21.0,3.0,MEDIUM,11.0,True,41,6.0,False,,123.109,False,False,17.2,29.0,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,22.0,3.0,MEDIUM,12.0,True,1,6.0,True,,78.284,False,False,17.4,29.5,64.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,23.0,3.0,MEDIUM,13.0,True,1,6.0,True,,77.35,False,False,17.3,29.7,63.0,1007.7,2.9,True,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,24.0,3.0,MEDIUM,14.0,True,1,6.0,True,,77.312,False,False,17.3,29.7,63.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,25.0,3.0,MEDIUM,15.0,True,1,7.0,True,,77.751,False,False,17.3,29.7,64.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,26.0,3.0,MEDIUM,16.0,True,1,7.0,True,,77.181,False,False,17.3,29.4,64.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,27.0,3.0,MEDIUM,17.0,True,1,8.0,True,,77.7,False,False,17.3,29.2,63.0,1007.5,3.0,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,28.0,3.0,MEDIUM,18.0,True,1,8.0,True,,77.136,False,False,17.2,28.5,63.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,29.0,3.0,MEDIUM,19.0,True,1,8.0,True,,76.713,False,False,17.1,28.4,62.0,1007.5,2.4,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,30.0,3.0,MEDIUM,20.0,True,1,8.0,True,,76.986,False,False,17.1,27.4,63.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,31.0,3.0,MEDIUM,21.0,True,1,9.0,True,,77.926,False,False,17.0,27.1,63.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,32.0,3.0,MEDIUM,22.0,True,1,10.0,True,,78.022,False,False,17.0,26.8,64.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,33.0,3.0,MEDIUM,23.0,True,1,11.0,True,,77.83,False,False,16.8,26.3,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,34.0,3.0,MEDIUM,24.0,True,1,12.0,True,,77.583,False,False,16.8,26.1,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,35.0,3.0,MEDIUM,25.0,True,1,12.0,True,,76.959,False,False,16.8,25.9,66.0,1007.7,3.7,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,36.0,3.0,MEDIUM,26.0,True,1,12.0,True,,76.802,False,False,16.8,25.6,66.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,37.0,3.0,MEDIUM,27.0,True,1,12.0,False,,79.808,True,False,16.9,25.4,66.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,38.0,4.0,SOFT,1.0,True,1,17.0,False,,95.648,False,True,16.9,25.3,66.0,1007.7,3.0,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,39.0,4.0,SOFT,2.0,True,1,17.0,True,,75.417,False,False,16.8,24.9,68.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,40.0,4.0,SOFT,3.0,True,1,17.0,True,,76.127,False,False,16.9,24.9,68.0,1007.7,2.4,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,41.0,4.0,SOFT,4.0,True,1,16.0,True,,76.244,False,False,16.9,25.0,68.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,42.0,4.0,SOFT,5.0,True,1,16.0,True,,76.117,False,False,16.9,24.9,69.0,1007.7,3.0,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,43.0,4.0,SOFT,6.0,True,1,16.0,True,,76.123,False,False,17.1,25.1,69.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,44.0,4.0,SOFT,7.0,True,1,16.0,True,,75.88,False,False,17.3,25.1,68.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,45.0,4.0,SOFT,8.0,True,1,15.0,True,,76.139,False,False,17.3,26.4,68.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,46.0,4.0,SOFT,9.0,True,1,15.0,True,,76.224,False,False,17.6,28.0,67.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,47.0,4.0,SOFT,10.0,True,1,14.0,True,,75.866,False,False,17.7,28.2,67.0,1007.9,3.2,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,48.0,4.0,SOFT,11.0,True,1,14.0,True,,76.359,False,False,17.8,28.4,68.0,1007.9,3.5,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,49.0,4.0,SOFT,12.0,True,1,13.0,True,,75.844,False,False,17.7,27.9,70.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,50.0,4.0,SOFT,13.0,True,1,13.0,True,,75.752,False,False,17.6,26.9,69.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,51.0,4.0,SOFT,14.0,True,1,13.0,True,,75.579,False,False,17.5,26.4,70.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,52.0,4.0,SOFT,15.0,True,1,13.0,True,,75.679,False,False,17.4,26.1,70.0,1008.0,3.5,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,53.0,4.0,SOFT,16.0,True,1,13.0,True,,75.879,False,False,17.3,25.7,72.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,54.0,4.0,SOFT,17.0,True,1,13.0,True,,75.759,False,False,17.3,25.6,71.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,55.0,4.0,SOFT,18.0,True,1,13.0,True,,75.914,False,False,17.2,25.6,71.0,1008.0,2.5,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,56.0,4.0,SOFT,19.0,True,1,13.0,True,,75.723,False,False,17.2,25.4,71.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,57.0,4.0,SOFT,20.0,True,1,13.0,True,,76.032,False,False,17.1,25.2,70.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,58.0,4.0,SOFT,21.0,True,1,13.0,True,,75.895,False,False,17.1,25.0,69.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,59.0,4.0,SOFT,22.0,True,1,13.0,True,,75.968,False,False,17.1,24.8,68.0,1008.0,3.5,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,60.0,4.0,SOFT,23.0,True,1,13.0,False,,84.048,True,False,17.1,24.8,68.0,1008.0,3.0,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,61.0,5.0,INTERMEDIATE,1.0,True,1,13.0,False,,105.85,False,True,17.1,24.7,69.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,62.0,5.0,INTERMEDIATE,2.0,True,12,13.0,True,,85.085,False,False,17.1,24.6,71.0,1008.0,2.5,True,2023,13,Dutch Grand Prix
+ZHO,Alfa Romeo,63.0,5.0,INTERMEDIATE,3.0,True,126,,False,,,False,False,17.1,24.1,75.0,1008.0,2.5,True,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,1.0,1.0,SOFT,1.0,True,1,10.0,False,,98.096,False,False,17.6,29.5,67.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,2.0,1.0,SOFT,2.0,True,1,10.0,True,,111.204,False,False,17.5,28.6,67.0,1007.7,1.7,True,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,3.0,1.0,SOFT,3.0,True,1,16.0,True,,112.192,False,False,17.2,27.3,69.0,1007.9,1.2,True,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,4.0,1.0,SOFT,4.0,True,1,17.0,True,,108.453,False,False,16.7,26.2,70.0,1007.7,1.3,True,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,5.0,1.0,SOFT,5.0,True,1,18.0,True,,99.606,False,False,16.2,24.6,67.0,1007.7,1.8,True,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,6.0,1.0,SOFT,6.0,True,1,19.0,True,,92.448,False,False,16.3,24.3,68.0,1007.7,2.0,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,7.0,1.0,SOFT,7.0,True,1,19.0,True,,87.761,False,False,16.4,24.2,70.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,8.0,1.0,SOFT,8.0,True,1,19.0,True,,85.269,False,False,16.5,24.1,73.0,1007.5,1.7,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,9.0,1.0,SOFT,9.0,True,1,18.0,True,,82.661,False,False,16.5,24.1,71.0,1007.5,1.8,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,10.0,1.0,SOFT,10.0,True,1,17.0,True,,79.062,False,False,16.5,24.1,70.0,1007.5,2.0,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,11.0,1.0,SOFT,11.0,True,1,15.0,True,,78.396,False,False,16.5,24.2,69.0,1007.5,2.5,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,12.0,1.0,SOFT,12.0,True,1,15.0,True,,77.606,False,False,16.5,24.3,67.0,1007.5,1.7,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,13.0,1.0,SOFT,13.0,True,1,15.0,True,,77.641,False,False,16.5,24.6,66.0,1007.5,1.7,True,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,14.0,1.0,SOFT,14.0,True,1,15.0,True,,77.838,False,False,16.5,24.7,66.0,1007.5,2.4,True,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,15.0,1.0,SOFT,15.0,True,12,15.0,True,,77.29,False,False,16.6,24.8,66.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,16.0,1.0,SOFT,16.0,True,24,14.0,False,,101.193,True,False,16.8,25.5,67.0,1007.5,2.4,True,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,17.0,2.0,MEDIUM,1.0,True,4,16.0,False,,127.901,False,True,16.9,26.1,67.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,18.0,2.0,MEDIUM,2.0,True,4,16.0,False,,92.939,False,False,17.1,26.9,67.0,1007.7,2.2,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,19.0,2.0,MEDIUM,3.0,True,4,16.0,False,,123.879,False,False,17.1,28.0,65.0,1007.7,2.4,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,20.0,2.0,MEDIUM,4.0,True,4,16.0,False,,111.423,False,False,17.1,28.7,65.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,21.0,2.0,MEDIUM,5.0,True,41,16.0,False,,117.015,False,False,17.2,29.0,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,22.0,2.0,MEDIUM,6.0,True,1,16.0,True,,78.576,False,False,17.4,29.5,64.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,23.0,2.0,MEDIUM,7.0,True,1,16.0,True,,78.062,False,False,17.3,29.7,63.0,1007.7,2.9,True,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,24.0,2.0,MEDIUM,8.0,True,1,16.0,True,,77.381,False,False,17.3,29.7,63.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,25.0,2.0,MEDIUM,9.0,True,1,16.0,True,,77.593,False,False,17.3,29.7,64.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,26.0,2.0,MEDIUM,10.0,True,1,16.0,True,,78.076,False,False,17.3,29.4,64.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,27.0,2.0,MEDIUM,11.0,True,1,15.0,True,,77.188,False,False,17.3,29.2,63.0,1007.5,3.0,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,28.0,2.0,MEDIUM,12.0,True,1,15.0,True,,77.549,False,False,17.2,28.5,63.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,29.0,2.0,MEDIUM,13.0,True,1,15.0,True,,77.297,False,False,17.1,27.7,64.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,30.0,2.0,MEDIUM,14.0,True,1,14.0,True,,77.007,False,False,17.1,27.4,63.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,31.0,2.0,MEDIUM,15.0,True,1,14.0,True,,77.514,False,False,17.0,27.1,63.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,32.0,2.0,MEDIUM,16.0,True,1,14.0,True,,76.941,False,False,17.0,26.8,64.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,33.0,2.0,MEDIUM,17.0,True,1,14.0,True,,76.848,False,False,16.8,26.3,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,34.0,2.0,MEDIUM,18.0,True,1,14.0,True,,76.943,False,False,16.8,26.1,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,35.0,2.0,MEDIUM,19.0,True,1,13.0,True,,76.992,False,False,16.8,25.9,66.0,1007.7,3.7,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,36.0,2.0,MEDIUM,20.0,True,1,13.0,True,,76.624,False,False,16.9,25.5,66.0,1007.7,2.2,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,37.0,2.0,MEDIUM,21.0,True,1,13.0,True,,76.549,False,False,16.9,25.4,66.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,38.0,2.0,MEDIUM,22.0,True,1,12.0,True,,76.555,False,False,16.9,25.3,66.0,1007.7,3.0,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,39.0,2.0,MEDIUM,23.0,True,1,12.0,True,,76.84,False,False,16.9,25.2,68.0,1007.9,2.7,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,40.0,2.0,MEDIUM,24.0,True,1,12.0,True,,76.629,False,False,16.9,24.9,68.0,1007.7,2.4,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,41.0,2.0,MEDIUM,25.0,True,1,12.0,True,,77.13,False,False,16.9,25.0,68.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,42.0,2.0,MEDIUM,26.0,True,1,12.0,True,,77.609,False,False,16.9,24.9,69.0,1007.7,3.0,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,43.0,2.0,MEDIUM,27.0,True,1,12.0,True,,76.84,False,False,17.0,24.9,69.0,1007.9,2.7,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,44.0,2.0,MEDIUM,28.0,True,1,11.0,True,,76.587,False,False,17.3,25.1,68.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,45.0,2.0,MEDIUM,29.0,True,1,10.0,True,,76.728,False,False,17.3,26.4,68.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,46.0,2.0,MEDIUM,30.0,True,1,10.0,True,,77.852,False,False,17.5,26.9,67.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,47.0,2.0,MEDIUM,31.0,True,1,10.0,True,,77.034,False,False,17.7,28.2,67.0,1007.9,3.2,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,48.0,2.0,MEDIUM,32.0,True,1,12.0,False,,80.979,True,False,17.8,28.4,68.0,1007.9,3.5,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,49.0,3.0,SOFT,1.0,True,1,16.0,False,,93.698,False,True,17.7,27.9,70.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,50.0,3.0,SOFT,2.0,True,1,16.0,True,,74.93,False,False,17.6,26.9,69.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,51.0,3.0,SOFT,3.0,True,1,16.0,True,,74.986,False,False,17.5,26.4,70.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,52.0,3.0,SOFT,4.0,True,1,16.0,True,,74.671,False,False,17.4,26.1,70.0,1008.0,3.5,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,53.0,3.0,SOFT,5.0,True,1,16.0,True,,74.472,False,False,17.3,25.7,72.0,1007.9,2.9,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,54.0,3.0,SOFT,6.0,True,1,16.0,True,,74.986,False,False,17.3,25.6,71.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,55.0,3.0,SOFT,7.0,True,1,16.0,True,,74.486,False,False,17.2,25.6,71.0,1008.0,2.5,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,56.0,3.0,SOFT,8.0,True,1,15.0,True,,74.616,False,False,17.2,25.4,71.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,57.0,3.0,SOFT,9.0,True,1,15.0,True,,75.014,False,False,17.1,25.0,70.0,1008.0,3.0,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,58.0,3.0,SOFT,10.0,True,1,15.0,True,,74.88,False,False,17.1,25.0,69.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,59.0,3.0,SOFT,11.0,True,1,15.0,True,,75.267,False,False,17.1,24.8,68.0,1008.0,3.5,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,60.0,3.0,SOFT,12.0,True,1,15.0,False,,85.354,True,False,17.1,24.8,68.0,1008.0,3.0,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,61.0,4.0,INTERMEDIATE,4.0,False,1,15.0,False,,107.71,False,True,17.1,24.7,69.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,62.0,4.0,INTERMEDIATE,5.0,False,12,15.0,True,,84.932,False,False,17.1,24.6,71.0,1008.0,2.5,True,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,63.0,4.0,INTERMEDIATE,6.0,False,265,14.0,False,,131.99,True,False,17.1,24.1,75.0,1008.0,2.5,True,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,64.0,5.0,INTERMEDIATE,5.0,False,514,14.0,False,,,True,True,16.6,21.8,78.0,1008.2,1.8,True,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,65.0,6.0,INTERMEDIATE,6.0,False,4,14.0,False,,155.029,False,True,15.9,19.9,79.0,1008.2,2.0,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,66.0,6.0,INTERMEDIATE,7.0,False,41,14.0,False,,127.078,False,False,16.0,19.9,80.0,1008.2,2.9,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,67.0,6.0,INTERMEDIATE,8.0,False,1,12.0,True,,90.09,False,False,15.9,19.6,77.0,1008.2,3.5,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,68.0,6.0,INTERMEDIATE,9.0,False,1,12.0,True,,85.084,False,False,15.8,19.4,77.0,1008.2,2.7,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,69.0,6.0,INTERMEDIATE,10.0,False,1,12.0,True,,83.077,False,False,15.8,19.1,79.0,1008.2,2.7,True,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,70.0,6.0,INTERMEDIATE,11.0,False,1,12.0,True,,82.593,False,False,15.8,19.0,79.0,1008.4,3.2,True,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,71.0,6.0,INTERMEDIATE,12.0,False,1,12.0,True,,82.423,False,False,15.7,19.0,79.0,1008.2,2.5,False,2023,13,Dutch Grand Prix
+HUL,Haas F1 Team,72.0,6.0,INTERMEDIATE,13.0,False,1,12.0,True,,83.154,False,False,15.8,19.1,77.0,1008.2,3.0,True,2023,13,Dutch Grand Prix
+OCO,Alpine,1.0,1.0,SOFT,1.0,True,1,12.0,False,,99.075,False,False,17.6,29.5,67.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+OCO,Alpine,2.0,1.0,SOFT,2.0,True,1,14.0,False,,116.975,True,False,17.5,28.6,67.0,1007.7,1.7,True,2023,13,Dutch Grand Prix
+OCO,Alpine,3.0,2.0,INTERMEDIATE,1.0,True,1,17.0,False,,110.095,False,True,17.2,27.3,69.0,1007.9,1.2,True,2023,13,Dutch Grand Prix
+OCO,Alpine,4.0,2.0,INTERMEDIATE,2.0,True,1,10.0,True,,86.929,False,False,16.7,26.2,70.0,1007.7,1.3,True,2023,13,Dutch Grand Prix
+OCO,Alpine,5.0,2.0,INTERMEDIATE,3.0,True,1,10.0,True,,83.38,False,False,16.2,24.6,67.0,1007.7,1.8,True,2023,13,Dutch Grand Prix
+OCO,Alpine,6.0,2.0,INTERMEDIATE,4.0,True,1,10.0,True,,84.049,False,False,16.2,24.6,69.0,1007.7,2.0,False,2023,13,Dutch Grand Prix
+OCO,Alpine,7.0,2.0,INTERMEDIATE,5.0,True,1,10.0,True,,83.837,False,False,16.3,24.3,68.0,1007.7,2.0,False,2023,13,Dutch Grand Prix
+OCO,Alpine,8.0,2.0,INTERMEDIATE,6.0,True,1,10.0,True,,84.391,False,False,16.5,24.1,71.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+OCO,Alpine,9.0,2.0,INTERMEDIATE,7.0,True,1,9.0,True,,85.007,False,False,16.5,24.1,73.0,1007.5,1.7,False,2023,13,Dutch Grand Prix
+OCO,Alpine,10.0,2.0,INTERMEDIATE,8.0,True,1,9.0,False,,89.44,True,False,16.5,24.1,70.0,1007.5,2.0,False,2023,13,Dutch Grand Prix
+OCO,Alpine,11.0,3.0,SOFT,1.0,True,1,10.0,False,,99.291,False,True,16.5,24.2,69.0,1007.5,2.2,False,2023,13,Dutch Grand Prix
+OCO,Alpine,12.0,3.0,SOFT,2.0,True,1,10.0,True,,78.046,False,False,16.5,24.3,67.0,1007.5,1.7,False,2023,13,Dutch Grand Prix
+OCO,Alpine,13.0,3.0,SOFT,3.0,True,1,10.0,True,,77.096,False,False,16.5,24.6,66.0,1007.5,1.7,True,2023,13,Dutch Grand Prix
+OCO,Alpine,14.0,3.0,SOFT,4.0,True,1,10.0,True,,77.221,False,False,16.5,24.6,66.0,1007.5,1.8,True,2023,13,Dutch Grand Prix
+OCO,Alpine,15.0,3.0,SOFT,5.0,True,1,8.0,True,,77.973,False,False,16.6,24.8,66.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+OCO,Alpine,16.0,3.0,SOFT,6.0,True,124,9.0,False,,96.304,False,False,16.8,25.5,67.0,1007.5,2.4,True,2023,13,Dutch Grand Prix
+OCO,Alpine,17.0,3.0,SOFT,7.0,True,4,9.0,False,,112.712,False,False,16.9,26.1,67.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+OCO,Alpine,18.0,3.0,SOFT,8.0,True,4,9.0,False,,116.55,False,False,17.0,26.3,68.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+OCO,Alpine,19.0,3.0,SOFT,9.0,True,4,9.0,False,,120.361,False,False,17.1,27.5,65.0,1007.5,2.0,False,2023,13,Dutch Grand Prix
+OCO,Alpine,20.0,3.0,SOFT,10.0,True,4,9.0,False,,116.51,False,False,17.1,28.2,65.0,1007.7,2.4,False,2023,13,Dutch Grand Prix
+OCO,Alpine,21.0,3.0,SOFT,11.0,True,41,9.0,False,,120.315,False,False,17.2,29.0,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+OCO,Alpine,22.0,3.0,SOFT,12.0,True,1,9.0,True,,79.02,False,False,17.4,29.5,64.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+OCO,Alpine,23.0,3.0,SOFT,13.0,True,1,9.0,True,,77.859,False,False,17.3,29.7,63.0,1007.7,2.9,True,2023,13,Dutch Grand Prix
+OCO,Alpine,24.0,3.0,SOFT,14.0,True,1,8.0,True,,76.743,False,False,17.3,29.7,63.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+OCO,Alpine,25.0,3.0,SOFT,15.0,True,1,8.0,True,,76.735,False,False,17.3,29.7,64.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+OCO,Alpine,26.0,3.0,SOFT,16.0,True,1,8.0,True,,77.04,False,False,17.3,29.4,64.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+OCO,Alpine,27.0,3.0,SOFT,17.0,True,1,7.0,True,,76.343,False,False,17.3,29.2,63.0,1007.5,3.0,False,2023,13,Dutch Grand Prix
+OCO,Alpine,28.0,3.0,SOFT,18.0,True,1,7.0,True,,76.641,False,False,17.2,28.5,63.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+OCO,Alpine,29.0,3.0,SOFT,19.0,True,1,7.0,True,,76.572,False,False,17.1,28.4,62.0,1007.5,2.4,False,2023,13,Dutch Grand Prix
+OCO,Alpine,30.0,3.0,SOFT,20.0,True,1,7.0,True,,76.344,False,False,17.1,27.4,63.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+OCO,Alpine,31.0,3.0,SOFT,21.0,True,1,7.0,True,,76.468,False,False,17.0,27.1,63.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+OCO,Alpine,32.0,3.0,SOFT,22.0,True,1,7.0,True,,76.401,False,False,17.0,26.8,64.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+OCO,Alpine,33.0,3.0,SOFT,23.0,True,1,7.0,True,,76.223,False,False,16.9,26.8,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+OCO,Alpine,34.0,3.0,SOFT,24.0,True,1,7.0,True,,76.305,False,False,16.8,26.1,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+OCO,Alpine,35.0,3.0,SOFT,25.0,True,1,7.0,True,,76.254,False,False,16.8,25.9,66.0,1007.7,3.7,False,2023,13,Dutch Grand Prix
+OCO,Alpine,36.0,3.0,SOFT,26.0,True,1,7.0,True,,76.336,False,False,16.8,25.6,66.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+OCO,Alpine,37.0,3.0,SOFT,27.0,True,1,7.0,True,,76.116,False,False,16.9,25.4,66.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+OCO,Alpine,38.0,3.0,SOFT,28.0,True,1,7.0,True,,76.217,False,False,16.9,25.3,66.0,1007.7,3.0,False,2023,13,Dutch Grand Prix
+OCO,Alpine,39.0,3.0,SOFT,29.0,True,1,7.0,True,,76.868,False,False,16.9,25.2,68.0,1007.9,2.7,False,2023,13,Dutch Grand Prix
+OCO,Alpine,40.0,3.0,SOFT,30.0,True,1,7.0,True,,76.526,False,False,16.8,24.9,68.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+OCO,Alpine,41.0,3.0,SOFT,31.0,True,1,7.0,True,,76.671,False,False,16.9,25.0,68.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+OCO,Alpine,42.0,3.0,SOFT,32.0,True,1,6.0,True,,76.81,False,False,16.9,24.9,69.0,1007.7,3.0,False,2023,13,Dutch Grand Prix
+OCO,Alpine,43.0,3.0,SOFT,33.0,True,1,7.0,False,,80.543,True,False,17.0,24.9,69.0,1007.9,2.7,False,2023,13,Dutch Grand Prix
+OCO,Alpine,44.0,4.0,SOFT,1.0,True,1,12.0,False,,93.0,False,True,17.3,25.1,68.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+OCO,Alpine,45.0,4.0,SOFT,2.0,True,1,12.0,True,,75.657,False,False,17.3,26.4,68.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+OCO,Alpine,46.0,4.0,SOFT,3.0,True,1,11.0,True,,75.362,False,False,17.5,26.9,67.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+OCO,Alpine,47.0,4.0,SOFT,4.0,True,1,9.0,True,,75.534,False,False,17.7,28.2,67.0,1007.9,3.2,False,2023,13,Dutch Grand Prix
+OCO,Alpine,48.0,4.0,SOFT,5.0,True,1,9.0,True,,74.854,False,False,17.8,28.4,68.0,1007.9,3.5,False,2023,13,Dutch Grand Prix
+OCO,Alpine,49.0,4.0,SOFT,6.0,True,1,9.0,True,,74.916,False,False,17.7,27.9,70.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+OCO,Alpine,50.0,4.0,SOFT,7.0,True,1,9.0,True,,74.842,False,False,17.7,27.2,69.0,1007.9,3.2,False,2023,13,Dutch Grand Prix
+OCO,Alpine,51.0,4.0,SOFT,8.0,True,1,9.0,True,,74.57,False,False,17.5,26.4,70.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+OCO,Alpine,52.0,4.0,SOFT,9.0,True,1,8.0,True,,74.836,False,False,17.4,26.1,70.0,1008.0,3.5,False,2023,13,Dutch Grand Prix
+OCO,Alpine,53.0,4.0,SOFT,10.0,True,1,8.0,True,,76.707,False,False,17.3,25.7,72.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+OCO,Alpine,54.0,4.0,SOFT,11.0,True,1,8.0,True,,75.386,False,False,17.3,25.7,72.0,1007.9,2.9,False,2023,13,Dutch Grand Prix
+OCO,Alpine,55.0,4.0,SOFT,12.0,True,1,8.0,True,,75.169,False,False,17.2,25.6,71.0,1008.0,2.5,False,2023,13,Dutch Grand Prix
+OCO,Alpine,56.0,4.0,SOFT,13.0,True,1,8.0,True,,74.953,False,False,17.2,25.4,71.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+OCO,Alpine,57.0,4.0,SOFT,14.0,True,1,7.0,True,,75.023,False,False,17.1,25.2,70.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+OCO,Alpine,58.0,4.0,SOFT,15.0,True,1,9.0,True,,75.975,False,False,17.1,25.0,70.0,1008.0,3.0,False,2023,13,Dutch Grand Prix
+OCO,Alpine,59.0,4.0,SOFT,16.0,True,1,8.0,True,,75.294,False,False,17.1,24.8,68.0,1008.0,3.5,False,2023,13,Dutch Grand Prix
+OCO,Alpine,60.0,4.0,SOFT,17.0,True,1,7.0,True,,76.993,False,False,17.1,24.8,68.0,1008.0,3.0,False,2023,13,Dutch Grand Prix
+OCO,Alpine,61.0,4.0,SOFT,18.0,True,1,6.0,False,,93.888,True,False,17.1,24.8,69.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+OCO,Alpine,62.0,5.0,WET,1.0,True,12,11.0,False,,108.996,False,True,17.1,24.6,71.0,1008.0,2.5,True,2023,13,Dutch Grand Prix
+OCO,Alpine,63.0,5.0,WET,2.0,True,1265,11.0,False,,121.555,True,False,17.1,24.1,75.0,1008.0,2.5,True,2023,13,Dutch Grand Prix
+OCO,Alpine,64.0,6.0,INTERMEDIATE,1.0,True,51,11.0,False,,,True,True,16.6,21.8,78.0,1008.2,1.8,True,2023,13,Dutch Grand Prix
+OCO,Alpine,65.0,7.0,INTERMEDIATE,2.0,False,14,11.0,False,,161.895,False,True,15.9,19.9,79.0,1008.2,2.0,False,2023,13,Dutch Grand Prix
+OCO,Alpine,66.0,7.0,INTERMEDIATE,3.0,False,41,10.0,False,,128.716,False,False,16.0,19.9,80.0,1008.2,2.9,False,2023,13,Dutch Grand Prix
+OCO,Alpine,67.0,7.0,INTERMEDIATE,4.0,False,1,10.0,True,,89.32,False,False,15.9,19.6,77.0,1008.2,3.5,False,2023,13,Dutch Grand Prix
+OCO,Alpine,68.0,7.0,INTERMEDIATE,5.0,False,1,10.0,True,,85.058,False,False,15.8,19.4,77.0,1008.2,2.7,False,2023,13,Dutch Grand Prix
+OCO,Alpine,69.0,7.0,INTERMEDIATE,6.0,False,1,10.0,True,,83.178,False,False,15.8,19.1,79.0,1008.2,2.7,True,2023,13,Dutch Grand Prix
+OCO,Alpine,70.0,7.0,INTERMEDIATE,7.0,False,1,10.0,True,,82.476,False,False,15.8,19.0,79.0,1008.4,3.2,True,2023,13,Dutch Grand Prix
+OCO,Alpine,71.0,7.0,INTERMEDIATE,8.0,False,1,10.0,True,,82.487,False,False,15.7,19.0,79.0,1008.2,2.5,False,2023,13,Dutch Grand Prix
+OCO,Alpine,72.0,7.0,INTERMEDIATE,9.0,False,1,10.0,True,,83.205,False,False,15.8,19.1,77.0,1008.2,3.0,True,2023,13,Dutch Grand Prix
+NOR,McLaren,1.0,1.0,SOFT,1.0,True,1,2.0,False,,92.227,False,False,17.6,29.5,67.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+NOR,McLaren,2.0,1.0,SOFT,2.0,True,1,1.0,True,,107.848,False,False,17.5,28.6,67.0,1007.7,1.7,True,2023,13,Dutch Grand Prix
+NOR,McLaren,3.0,1.0,SOFT,3.0,True,1,10.0,False,,115.144,True,False,17.2,27.3,69.0,1007.9,1.2,True,2023,13,Dutch Grand Prix
+NOR,McLaren,4.0,2.0,INTERMEDIATE,1.0,True,1,15.0,False,,107.537,False,True,16.7,26.2,70.0,1007.7,1.3,True,2023,13,Dutch Grand Prix
+NOR,McLaren,5.0,2.0,INTERMEDIATE,2.0,True,1,12.0,True,,83.686,False,False,16.2,24.6,67.0,1007.7,1.8,True,2023,13,Dutch Grand Prix
+NOR,McLaren,6.0,2.0,INTERMEDIATE,3.0,True,1,12.0,True,,82.403,False,False,16.2,24.6,69.0,1007.7,2.0,False,2023,13,Dutch Grand Prix
+NOR,McLaren,7.0,2.0,INTERMEDIATE,4.0,True,1,12.0,True,,83.048,False,False,16.4,24.2,70.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+NOR,McLaren,8.0,2.0,INTERMEDIATE,5.0,True,1,12.0,True,,85.236,False,False,16.5,24.1,71.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+NOR,McLaren,9.0,2.0,INTERMEDIATE,6.0,True,1,11.0,True,,84.392,False,False,16.5,24.1,73.0,1007.5,1.7,False,2023,13,Dutch Grand Prix
+NOR,McLaren,10.0,2.0,INTERMEDIATE,7.0,True,1,10.0,False,,88.506,True,False,16.5,24.1,70.0,1007.5,2.0,False,2023,13,Dutch Grand Prix
+NOR,McLaren,11.0,3.0,SOFT,2.0,False,1,13.0,False,,98.11,False,True,16.5,24.2,69.0,1007.5,2.2,False,2023,13,Dutch Grand Prix
+NOR,McLaren,12.0,3.0,SOFT,3.0,False,1,12.0,True,,76.654,False,False,16.5,24.3,67.0,1007.5,1.7,False,2023,13,Dutch Grand Prix
+NOR,McLaren,13.0,3.0,SOFT,4.0,False,1,12.0,True,,76.2,False,False,16.5,24.6,66.0,1007.5,1.7,True,2023,13,Dutch Grand Prix
+NOR,McLaren,14.0,3.0,SOFT,5.0,False,1,12.0,True,,76.23,False,False,16.5,24.6,66.0,1007.5,1.8,True,2023,13,Dutch Grand Prix
+NOR,McLaren,15.0,3.0,SOFT,6.0,False,1,11.0,True,,76.929,False,False,16.6,24.8,66.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+NOR,McLaren,16.0,3.0,SOFT,7.0,False,124,11.0,False,,99.443,False,False,16.8,25.5,67.0,1007.5,2.4,True,2023,13,Dutch Grand Prix
+NOR,McLaren,17.0,3.0,SOFT,8.0,False,4,11.0,False,,112.778,False,False,16.9,26.1,67.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+NOR,McLaren,18.0,3.0,SOFT,9.0,False,4,11.0,False,,114.245,False,False,17.1,26.9,67.0,1007.7,2.2,False,2023,13,Dutch Grand Prix
+NOR,McLaren,19.0,3.0,SOFT,10.0,False,4,11.0,False,,121.374,False,False,17.1,27.5,65.0,1007.5,2.0,False,2023,13,Dutch Grand Prix
+NOR,McLaren,20.0,3.0,SOFT,11.0,False,4,11.0,False,,115.853,False,False,17.1,28.2,65.0,1007.7,2.4,False,2023,13,Dutch Grand Prix
+NOR,McLaren,21.0,3.0,SOFT,12.0,False,41,11.0,False,,118.462,False,False,17.2,29.0,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+NOR,McLaren,22.0,3.0,SOFT,13.0,False,1,11.0,True,,79.06,False,False,17.4,29.5,64.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+NOR,McLaren,23.0,3.0,SOFT,14.0,False,1,11.0,True,,78.442,False,False,17.3,29.7,63.0,1007.7,2.9,True,2023,13,Dutch Grand Prix
+NOR,McLaren,24.0,3.0,SOFT,15.0,False,1,11.0,True,,77.416,False,False,17.3,29.7,63.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+NOR,McLaren,25.0,3.0,SOFT,16.0,False,1,11.0,True,,77.363,False,False,17.3,29.7,64.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+NOR,McLaren,26.0,3.0,SOFT,17.0,False,1,11.0,True,,76.896,False,False,17.3,29.4,64.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+NOR,McLaren,27.0,3.0,SOFT,18.0,False,1,11.0,True,,76.797,False,False,17.3,29.2,63.0,1007.5,3.0,False,2023,13,Dutch Grand Prix
+NOR,McLaren,28.0,3.0,SOFT,19.0,False,1,10.0,True,,76.582,False,False,17.2,28.5,63.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+NOR,McLaren,29.0,3.0,SOFT,20.0,False,1,10.0,True,,77.107,False,False,17.1,28.4,62.0,1007.5,2.4,False,2023,13,Dutch Grand Prix
+NOR,McLaren,30.0,3.0,SOFT,21.0,False,1,10.0,True,,76.372,False,False,17.1,27.4,63.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+NOR,McLaren,31.0,3.0,SOFT,22.0,False,1,10.0,True,,77.013,False,False,17.0,27.1,63.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+NOR,McLaren,32.0,3.0,SOFT,23.0,False,1,9.0,True,,76.416,False,False,17.0,26.8,64.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+NOR,McLaren,33.0,3.0,SOFT,24.0,False,1,9.0,True,,76.373,False,False,16.8,26.3,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+NOR,McLaren,34.0,3.0,SOFT,25.0,False,1,9.0,True,,76.541,False,False,16.8,26.1,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+NOR,McLaren,35.0,3.0,SOFT,26.0,False,1,9.0,True,,76.032,False,False,16.8,25.9,66.0,1007.7,3.7,False,2023,13,Dutch Grand Prix
+NOR,McLaren,36.0,3.0,SOFT,27.0,False,1,9.0,True,,76.606,False,False,16.8,25.6,66.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+NOR,McLaren,37.0,3.0,SOFT,28.0,False,1,9.0,True,,76.473,False,False,16.9,25.4,66.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+NOR,McLaren,38.0,3.0,SOFT,29.0,False,1,9.0,True,,76.443,False,False,16.9,25.3,66.0,1007.7,3.0,False,2023,13,Dutch Grand Prix
+NOR,McLaren,39.0,3.0,SOFT,30.0,False,1,9.0,True,,76.633,False,False,16.9,25.2,68.0,1007.9,2.7,False,2023,13,Dutch Grand Prix
+NOR,McLaren,40.0,3.0,SOFT,31.0,False,1,9.0,True,,76.347,False,False,16.8,24.9,68.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+NOR,McLaren,41.0,3.0,SOFT,32.0,False,1,9.0,True,,76.562,False,False,16.9,25.0,68.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+NOR,McLaren,42.0,3.0,SOFT,33.0,False,1,10.0,False,,80.165,True,False,16.9,24.9,69.0,1007.7,3.0,False,2023,13,Dutch Grand Prix
+NOR,McLaren,43.0,4.0,SOFT,4.0,False,1,14.0,False,,92.039,False,True,17.0,24.9,69.0,1007.9,2.7,False,2023,13,Dutch Grand Prix
+NOR,McLaren,44.0,4.0,SOFT,5.0,False,1,14.0,True,,74.905,False,False,17.3,25.1,68.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+NOR,McLaren,45.0,4.0,SOFT,6.0,False,1,13.0,True,,75.779,False,False,17.3,26.4,68.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+NOR,McLaren,46.0,4.0,SOFT,7.0,False,1,12.0,True,,75.141,False,False,17.5,26.9,67.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+NOR,McLaren,47.0,4.0,SOFT,8.0,False,1,11.0,True,,75.088,False,False,17.7,28.2,67.0,1007.9,3.2,False,2023,13,Dutch Grand Prix
+NOR,McLaren,48.0,4.0,SOFT,9.0,False,1,10.0,True,,75.015,False,False,17.8,28.4,68.0,1007.9,3.5,False,2023,13,Dutch Grand Prix
+NOR,McLaren,49.0,4.0,SOFT,10.0,False,1,10.0,True,,74.804,False,False,17.7,27.9,70.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+NOR,McLaren,50.0,4.0,SOFT,11.0,False,1,10.0,True,,74.39,False,False,17.7,27.2,69.0,1007.9,3.2,False,2023,13,Dutch Grand Prix
+NOR,McLaren,51.0,4.0,SOFT,12.0,False,1,10.0,True,,74.625,False,False,17.5,26.4,70.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+NOR,McLaren,52.0,4.0,SOFT,13.0,False,1,10.0,True,,74.882,False,False,17.4,26.1,70.0,1008.0,3.5,False,2023,13,Dutch Grand Prix
+NOR,McLaren,53.0,4.0,SOFT,14.0,False,1,10.0,True,,76.79,False,False,17.3,25.7,72.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+NOR,McLaren,54.0,4.0,SOFT,15.0,False,1,10.0,True,,76.853,False,False,17.3,25.7,72.0,1007.9,2.9,False,2023,13,Dutch Grand Prix
+NOR,McLaren,55.0,4.0,SOFT,16.0,False,1,9.0,True,,74.997,False,False,17.2,25.6,71.0,1008.0,2.5,False,2023,13,Dutch Grand Prix
+NOR,McLaren,56.0,4.0,SOFT,17.0,False,1,10.0,True,,76.156,False,False,17.2,25.4,71.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+NOR,McLaren,57.0,4.0,SOFT,18.0,False,1,10.0,True,,75.052,False,False,17.1,25.2,70.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+NOR,McLaren,58.0,4.0,SOFT,19.0,False,1,10.0,True,,75.076,False,False,17.1,25.0,70.0,1008.0,3.0,False,2023,13,Dutch Grand Prix
+NOR,McLaren,59.0,4.0,SOFT,20.0,False,1,10.0,True,,75.085,False,False,17.1,24.8,68.0,1008.0,3.5,False,2023,13,Dutch Grand Prix
+NOR,McLaren,60.0,4.0,SOFT,21.0,False,1,9.0,False,,81.174,True,False,17.1,24.8,68.0,1008.0,3.0,False,2023,13,Dutch Grand Prix
+NOR,McLaren,61.0,5.0,INTERMEDIATE,5.0,False,1,9.0,False,,100.285,False,True,17.1,24.8,69.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+NOR,McLaren,62.0,5.0,INTERMEDIATE,6.0,False,12,7.0,True,,82.488,False,False,17.1,24.6,71.0,1008.0,2.5,True,2023,13,Dutch Grand Prix
+NOR,McLaren,63.0,5.0,INTERMEDIATE,7.0,False,1265,7.0,False,,111.321,True,False,17.1,24.3,73.0,1008.0,2.2,True,2023,13,Dutch Grand Prix
+NOR,McLaren,64.0,6.0,INTERMEDIATE,12.0,False,51,7.0,False,,,True,True,17.0,22.8,76.0,1008.2,3.0,True,2023,13,Dutch Grand Prix
+NOR,McLaren,65.0,7.0,INTERMEDIATE,13.0,False,14,7.0,False,,175.086,False,True,15.9,19.9,79.0,1008.2,2.0,False,2023,13,Dutch Grand Prix
+NOR,McLaren,66.0,7.0,INTERMEDIATE,14.0,False,41,7.0,False,,133.838,False,False,16.1,19.9,81.0,1008.2,3.0,False,2023,13,Dutch Grand Prix
+NOR,McLaren,67.0,7.0,INTERMEDIATE,15.0,False,1,7.0,True,,88.463,False,False,15.9,19.6,77.0,1008.2,3.5,False,2023,13,Dutch Grand Prix
+NOR,McLaren,68.0,7.0,INTERMEDIATE,16.0,False,1,7.0,True,,84.53,False,False,15.8,19.4,77.0,1008.2,2.7,False,2023,13,Dutch Grand Prix
+NOR,McLaren,69.0,7.0,INTERMEDIATE,17.0,False,1,7.0,True,,82.506,False,False,15.8,19.1,79.0,1008.2,2.7,True,2023,13,Dutch Grand Prix
+NOR,McLaren,70.0,7.0,INTERMEDIATE,18.0,False,1,7.0,True,,82.49,False,False,15.8,19.0,79.0,1008.4,3.2,True,2023,13,Dutch Grand Prix
+NOR,McLaren,71.0,7.0,INTERMEDIATE,19.0,False,1,7.0,True,,82.13,False,False,15.7,19.0,79.0,1008.2,2.5,False,2023,13,Dutch Grand Prix
+NOR,McLaren,72.0,7.0,INTERMEDIATE,20.0,False,1,7.0,True,,82.241,False,False,15.8,19.1,77.0,1008.2,3.0,True,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,1.0,1.0,SOFT,1.0,True,1,19.0,False,,110.452,True,False,17.6,29.5,67.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,2.0,2.0,INTERMEDIATE,6.0,False,1,20.0,False,,129.963,False,True,17.4,28.5,68.0,1007.7,2.2,True,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,3.0,2.0,INTERMEDIATE,7.0,False,1,18.0,True,,86.818,False,False,16.9,26.2,70.0,1007.7,1.8,True,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,4.0,2.0,INTERMEDIATE,8.0,False,1,11.0,True,,88.443,False,False,16.7,26.2,70.0,1007.7,1.3,True,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,5.0,2.0,INTERMEDIATE,9.0,False,1,11.0,True,,85.079,False,False,16.2,24.6,67.0,1007.7,1.8,True,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,6.0,2.0,INTERMEDIATE,10.0,False,1,11.0,True,,84.796,False,False,16.2,24.6,69.0,1007.7,2.0,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,7.0,2.0,INTERMEDIATE,11.0,False,1,11.0,True,,85.37,False,False,16.4,24.2,70.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,8.0,2.0,INTERMEDIATE,12.0,False,1,11.0,True,,85.898,False,False,16.5,24.1,71.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,9.0,2.0,INTERMEDIATE,13.0,False,1,12.0,True,,87.417,False,False,16.5,24.1,73.0,1007.5,1.7,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,10.0,2.0,INTERMEDIATE,14.0,False,1,11.0,False,,90.194,True,False,16.5,24.1,70.0,1007.5,2.0,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,11.0,3.0,SOFT,1.0,True,1,17.0,False,,110.916,False,True,16.5,24.2,69.0,1007.5,2.2,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,12.0,3.0,SOFT,2.0,True,1,17.0,True,,78.834,False,False,16.5,24.3,67.0,1007.5,1.7,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,13.0,3.0,SOFT,3.0,True,1,17.0,True,,78.43,False,False,16.5,24.6,66.0,1007.5,1.8,True,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,14.0,3.0,SOFT,4.0,True,1,17.0,True,,78.261,False,False,16.5,24.7,66.0,1007.5,2.4,True,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,15.0,3.0,SOFT,5.0,True,12,17.0,True,,77.473,False,False,16.6,24.8,66.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,16.0,3.0,SOFT,6.0,True,24,17.0,False,,106.185,False,False,16.8,25.5,67.0,1007.5,2.4,True,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,17.0,3.0,SOFT,7.0,True,4,17.0,False,,114.595,True,False,16.9,26.1,67.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,18.0,4.0,MEDIUM,1.0,True,4,18.0,False,,109.796,False,True,17.1,26.9,67.0,1007.7,2.2,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,19.0,4.0,MEDIUM,2.0,True,4,18.0,False,,108.409,False,False,17.1,28.0,65.0,1007.7,2.4,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,20.0,4.0,MEDIUM,3.0,True,4,18.0,False,,110.092,False,False,17.1,28.7,65.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,21.0,4.0,MEDIUM,4.0,True,41,17.0,False,,114.003,False,False,17.4,29.2,65.0,1007.7,2.2,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,22.0,4.0,MEDIUM,5.0,True,1,17.0,True,,78.517,False,False,17.4,29.5,64.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,23.0,4.0,MEDIUM,6.0,True,1,17.0,True,,78.354,False,False,17.3,29.7,63.0,1007.7,2.9,True,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,24.0,4.0,MEDIUM,7.0,True,1,17.0,True,,77.626,False,False,17.3,29.7,63.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,25.0,4.0,MEDIUM,8.0,True,1,18.0,True,,78.141,False,False,17.3,29.7,64.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,26.0,4.0,MEDIUM,9.0,True,1,18.0,True,,77.743,False,False,17.3,29.4,64.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,27.0,4.0,MEDIUM,10.0,True,1,18.0,True,,77.554,False,False,17.3,29.2,63.0,1007.5,3.0,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,28.0,4.0,MEDIUM,11.0,True,1,18.0,True,,77.525,False,False,17.2,28.5,63.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,29.0,4.0,MEDIUM,12.0,True,1,18.0,True,,77.593,False,False,17.1,27.7,64.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,30.0,4.0,MEDIUM,13.0,True,1,18.0,True,,77.733,False,False,17.1,27.4,63.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,31.0,4.0,MEDIUM,14.0,True,1,18.0,True,,77.583,False,False,17.0,27.1,63.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,32.0,4.0,MEDIUM,15.0,True,1,18.0,True,,77.266,False,False,17.0,26.8,64.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,33.0,4.0,MEDIUM,16.0,True,1,18.0,True,,77.547,False,False,16.8,26.3,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,34.0,4.0,MEDIUM,17.0,True,1,18.0,True,,77.778,False,False,16.8,26.1,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,35.0,4.0,MEDIUM,18.0,True,1,18.0,True,,77.577,False,False,16.8,25.9,66.0,1007.7,3.7,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,36.0,4.0,MEDIUM,19.0,True,1,17.0,True,,77.228,False,False,16.9,25.5,66.0,1007.7,2.2,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,37.0,4.0,MEDIUM,20.0,True,1,17.0,True,,77.373,False,False,16.9,25.4,66.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,38.0,4.0,MEDIUM,21.0,True,1,16.0,True,,77.529,False,False,16.9,25.3,66.0,1007.7,3.0,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,39.0,4.0,MEDIUM,22.0,True,1,16.0,True,,77.876,False,False,16.9,25.2,68.0,1007.9,2.7,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,40.0,4.0,MEDIUM,23.0,True,1,15.0,True,,77.692,False,False,16.9,24.9,68.0,1007.7,2.4,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,41.0,4.0,MEDIUM,24.0,True,1,15.0,True,,78.887,False,False,16.9,25.0,68.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,42.0,4.0,MEDIUM,25.0,True,1,15.0,True,,77.13,False,False,16.9,24.9,69.0,1007.7,3.0,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,43.0,4.0,MEDIUM,26.0,True,1,15.0,True,,76.925,False,False,17.1,25.1,69.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,44.0,4.0,MEDIUM,27.0,True,1,15.0,True,,76.975,False,False,17.3,25.1,68.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,45.0,4.0,MEDIUM,28.0,True,1,16.0,True,,78.021,False,False,17.3,26.4,68.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,46.0,4.0,MEDIUM,29.0,True,1,18.0,False,,80.281,True,False,17.6,28.0,67.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,47.0,5.0,SOFT,1.0,True,1,18.0,False,,93.458,False,True,17.7,28.2,67.0,1007.9,3.2,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,48.0,5.0,SOFT,2.0,True,1,18.0,True,,75.008,False,False,17.8,28.4,68.0,1007.9,3.5,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,49.0,5.0,SOFT,3.0,True,1,18.0,True,,74.82,False,False,17.7,27.2,69.0,1007.9,3.2,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,50.0,5.0,SOFT,4.0,True,1,18.0,True,,75.04,False,False,17.6,26.9,69.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,51.0,5.0,SOFT,5.0,True,1,18.0,True,,75.065,False,False,17.5,26.4,70.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,52.0,5.0,SOFT,6.0,True,1,18.0,True,,75.253,False,False,17.4,26.1,70.0,1008.0,3.5,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,53.0,5.0,SOFT,7.0,True,1,18.0,True,,75.12,False,False,17.3,25.7,72.0,1007.9,2.9,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,54.0,5.0,SOFT,8.0,True,1,18.0,True,,75.308,False,False,17.3,25.6,71.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,55.0,5.0,SOFT,9.0,True,1,18.0,True,,75.364,False,False,17.2,25.6,71.0,1008.0,2.5,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,56.0,5.0,SOFT,10.0,True,1,18.0,True,,75.425,False,False,17.2,25.4,71.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,57.0,5.0,SOFT,11.0,True,1,18.0,True,,75.432,False,False,17.1,25.0,70.0,1008.0,3.0,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,58.0,5.0,SOFT,12.0,True,1,18.0,True,,75.081,False,False,17.1,25.0,69.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,59.0,5.0,SOFT,13.0,True,1,18.0,False,,79.266,True,False,17.1,24.8,68.0,1008.0,3.5,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,60.0,6.0,INTERMEDIATE,1.0,True,1,18.0,False,,100.943,False,True,17.1,24.8,69.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,61.0,6.0,INTERMEDIATE,2.0,True,1,17.0,True,,84.989,False,False,17.1,24.7,69.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,62.0,6.0,INTERMEDIATE,3.0,True,12,17.0,True,,87.438,False,False,17.1,24.3,73.0,1008.0,2.2,True,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,63.0,6.0,INTERMEDIATE,4.0,True,265,16.0,False,,141.288,True,False,17.1,24.1,75.0,1008.0,2.5,True,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,64.0,7.0,INTERMEDIATE,8.0,False,514,16.0,False,,,True,True,16.6,21.8,78.0,1008.2,1.8,True,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,65.0,8.0,INTERMEDIATE,9.0,False,4,16.0,False,,150.419,False,True,15.9,19.9,79.0,1008.2,2.0,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,66.0,8.0,INTERMEDIATE,10.0,False,41,16.0,False,,123.419,False,False,16.0,19.9,80.0,1008.2,2.9,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,67.0,8.0,INTERMEDIATE,11.0,False,1,14.0,True,,89.528,False,False,15.9,19.6,77.0,1008.2,3.5,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,68.0,8.0,INTERMEDIATE,12.0,False,1,14.0,True,,86.291,False,False,15.8,19.4,77.0,1008.2,2.7,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,69.0,8.0,INTERMEDIATE,13.0,False,1,14.0,True,,84.068,False,False,15.8,19.1,79.0,1008.2,2.7,True,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,70.0,8.0,INTERMEDIATE,14.0,False,1,14.0,True,,83.296,False,False,15.8,19.0,79.0,1008.4,3.2,True,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,71.0,8.0,INTERMEDIATE,15.0,False,1,14.0,True,,84.122,False,False,15.7,19.0,79.0,1008.2,2.5,False,2023,13,Dutch Grand Prix
+LAW,AlphaTauri,72.0,8.0,INTERMEDIATE,16.0,False,1,14.0,True,,83.592,False,False,15.8,19.1,77.0,1008.2,3.0,True,2023,13,Dutch Grand Prix
+HAM,Mercedes,1.0,1.0,MEDIUM,1.0,True,1,11.0,False,,98.801,False,False,17.6,29.5,67.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,2.0,1.0,MEDIUM,2.0,True,1,12.0,True,,114.35,False,False,17.5,28.6,67.0,1007.7,1.7,True,2023,13,Dutch Grand Prix
+HAM,Mercedes,3.0,1.0,MEDIUM,3.0,True,1,20.0,False,,119.015,True,False,17.2,27.3,69.0,1007.9,1.2,True,2023,13,Dutch Grand Prix
+HAM,Mercedes,4.0,2.0,INTERMEDIATE,1.0,True,1,19.0,False,,103.298,False,True,16.7,26.2,70.0,1007.7,1.3,True,2023,13,Dutch Grand Prix
+HAM,Mercedes,5.0,2.0,INTERMEDIATE,2.0,True,1,13.0,True,,86.048,False,False,16.2,24.6,67.0,1007.7,1.8,True,2023,13,Dutch Grand Prix
+HAM,Mercedes,6.0,2.0,INTERMEDIATE,3.0,True,1,13.0,True,,84.326,False,False,16.2,24.6,69.0,1007.7,2.0,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,7.0,2.0,INTERMEDIATE,4.0,True,1,13.0,True,,84.843,False,False,16.4,24.2,70.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,8.0,2.0,INTERMEDIATE,5.0,True,1,13.0,True,,84.291,False,False,16.5,24.1,71.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,9.0,2.0,INTERMEDIATE,6.0,True,1,13.0,False,,88.443,True,False,16.5,24.1,71.0,1007.5,1.8,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,10.0,3.0,SOFT,1.0,True,1,18.0,False,,99.738,False,True,16.5,24.1,70.0,1007.5,2.0,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,11.0,3.0,SOFT,2.0,True,1,16.0,True,,78.902,False,False,16.5,24.2,69.0,1007.5,2.5,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,12.0,3.0,SOFT,3.0,True,1,16.0,True,,78.597,False,False,16.5,24.3,67.0,1007.5,1.7,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,13.0,3.0,SOFT,4.0,True,1,16.0,True,,76.887,False,False,16.5,24.6,66.0,1007.5,1.7,True,2023,13,Dutch Grand Prix
+HAM,Mercedes,14.0,3.0,SOFT,5.0,True,1,16.0,True,,76.42,False,False,16.5,24.7,66.0,1007.5,2.4,True,2023,13,Dutch Grand Prix
+HAM,Mercedes,15.0,3.0,SOFT,6.0,True,12,16.0,True,,75.905,False,False,16.6,24.8,66.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+HAM,Mercedes,16.0,3.0,SOFT,7.0,True,24,15.0,False,,99.014,False,False,16.8,25.5,67.0,1007.5,2.4,True,2023,13,Dutch Grand Prix
+HAM,Mercedes,17.0,3.0,SOFT,8.0,True,4,13.0,False,,112.338,False,False,16.9,26.1,67.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+HAM,Mercedes,18.0,3.0,SOFT,9.0,True,4,13.0,False,,101.926,False,False,17.1,26.9,67.0,1007.7,2.2,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,19.0,3.0,SOFT,10.0,True,4,13.0,False,,122.642,False,False,17.1,27.5,65.0,1007.5,2.0,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,20.0,3.0,SOFT,11.0,True,4,13.0,False,,114.749,False,False,17.1,28.7,65.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,21.0,3.0,SOFT,12.0,True,41,13.0,False,,116.892,False,False,17.2,29.0,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,22.0,3.0,SOFT,13.0,True,1,13.0,True,,79.143,False,False,17.4,29.5,64.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,23.0,3.0,SOFT,14.0,True,1,13.0,True,,78.286,False,False,17.3,29.7,63.0,1007.7,2.9,True,2023,13,Dutch Grand Prix
+HAM,Mercedes,24.0,3.0,SOFT,15.0,True,1,13.0,True,,77.611,False,False,17.3,29.7,63.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,25.0,3.0,SOFT,16.0,True,1,13.0,True,,77.602,False,False,17.3,29.7,64.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,26.0,3.0,SOFT,17.0,True,1,12.0,True,,76.243,False,False,17.3,29.4,64.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,27.0,3.0,SOFT,18.0,True,1,12.0,True,,76.674,False,False,17.3,29.2,63.0,1007.5,3.0,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,28.0,3.0,SOFT,19.0,True,1,12.0,True,,77.343,False,False,17.2,28.5,63.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,29.0,3.0,SOFT,20.0,True,1,11.0,True,,76.294,False,False,17.1,28.4,62.0,1007.5,2.4,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,30.0,3.0,SOFT,21.0,True,1,11.0,True,,76.4,False,False,17.1,27.4,63.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,31.0,3.0,SOFT,22.0,True,1,11.0,True,,76.993,False,False,17.0,27.1,63.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,32.0,3.0,SOFT,23.0,True,1,11.0,True,,77.218,False,False,17.0,26.8,64.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,33.0,3.0,SOFT,24.0,True,1,10.0,True,,76.473,False,False,16.8,26.3,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,34.0,3.0,SOFT,25.0,True,1,10.0,True,,75.862,False,False,16.8,26.1,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,35.0,3.0,SOFT,26.0,True,1,10.0,True,,75.996,False,False,16.8,25.9,66.0,1007.7,3.7,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,36.0,3.0,SOFT,27.0,True,1,10.0,True,,76.497,False,False,16.8,25.6,66.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,37.0,3.0,SOFT,28.0,True,1,10.0,True,,76.528,False,False,16.9,25.4,66.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,38.0,3.0,SOFT,29.0,True,1,10.0,True,,76.392,False,False,16.9,25.3,66.0,1007.7,3.0,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,39.0,3.0,SOFT,30.0,True,1,10.0,True,,76.519,False,False,16.9,25.2,68.0,1007.9,2.7,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,40.0,3.0,SOFT,31.0,True,1,10.0,True,,76.533,False,False,16.8,24.9,68.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,41.0,3.0,SOFT,32.0,True,1,10.0,True,,76.439,False,False,16.9,25.0,68.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,42.0,3.0,SOFT,33.0,True,1,8.0,True,,76.583,False,False,16.9,24.9,69.0,1007.7,3.0,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,43.0,3.0,SOFT,34.0,True,1,8.0,True,,75.729,False,False,17.0,24.9,69.0,1007.9,2.7,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,44.0,3.0,SOFT,35.0,True,1,7.0,True,,76.5,False,False,17.3,25.1,68.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,45.0,3.0,SOFT,36.0,True,1,8.0,False,,79.832,True,False,17.3,26.4,68.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,46.0,4.0,SOFT,1.0,True,1,14.0,False,,92.479,False,True,17.5,26.9,67.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,47.0,4.0,SOFT,2.0,True,1,12.0,True,,75.182,False,False,17.7,28.2,67.0,1007.9,3.2,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,48.0,4.0,SOFT,3.0,True,1,11.0,True,,74.729,False,False,17.8,28.4,68.0,1007.9,3.5,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,49.0,4.0,SOFT,4.0,True,1,11.0,True,,74.708,False,False,17.7,27.9,70.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,50.0,4.0,SOFT,5.0,True,1,11.0,True,,74.874,False,False,17.7,27.2,69.0,1007.9,3.2,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,51.0,4.0,SOFT,6.0,True,1,11.0,True,,74.327,False,False,17.5,26.4,70.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,52.0,4.0,SOFT,7.0,True,1,11.0,True,,74.614,False,False,17.4,26.1,70.0,1008.0,3.5,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,53.0,4.0,SOFT,8.0,True,1,11.0,True,,74.621,False,False,17.3,25.7,72.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,54.0,4.0,SOFT,9.0,True,1,11.0,True,,75.922,False,False,17.3,25.7,72.0,1007.9,2.9,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,55.0,4.0,SOFT,10.0,True,1,10.0,True,,74.838,False,False,17.2,25.6,71.0,1008.0,2.5,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,56.0,4.0,SOFT,11.0,True,1,9.0,True,,74.163,False,False,17.2,25.4,71.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,57.0,4.0,SOFT,12.0,True,1,8.0,True,,73.963,False,False,17.1,25.2,70.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,58.0,4.0,SOFT,13.0,True,1,7.0,True,,73.904,False,False,17.1,25.0,70.0,1008.0,3.0,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,59.0,4.0,SOFT,14.0,True,1,7.0,True,,75.67,False,False,17.1,24.8,68.0,1008.0,3.5,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,60.0,4.0,SOFT,15.0,True,1,8.0,False,,79.871,True,False,17.1,24.8,68.0,1008.0,3.0,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,61.0,5.0,INTERMEDIATE,7.0,False,1,8.0,False,,100.266,False,True,17.1,24.8,69.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,62.0,5.0,INTERMEDIATE,8.0,False,12,6.0,True,,82.067,False,False,17.1,24.6,71.0,1008.0,2.5,True,2023,13,Dutch Grand Prix
+HAM,Mercedes,63.0,5.0,INTERMEDIATE,9.0,False,126,6.0,False,,98.708,False,False,17.1,24.3,73.0,1008.0,2.2,True,2023,13,Dutch Grand Prix
+HAM,Mercedes,64.0,5.0,INTERMEDIATE,10.0,False,65,5.0,False,,170.027,True,False,17.0,22.8,76.0,1008.2,3.0,True,2023,13,Dutch Grand Prix
+HAM,Mercedes,65.0,6.0,INTERMEDIATE,7.0,False,14,6.0,False,,,False,True,15.9,19.9,79.0,1008.2,2.0,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,66.0,6.0,INTERMEDIATE,8.0,False,41,6.0,False,,134.532,False,False,16.1,19.9,81.0,1008.2,3.0,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,67.0,6.0,INTERMEDIATE,9.0,False,1,6.0,True,,88.708,False,False,15.9,19.6,77.0,1008.2,3.5,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,68.0,6.0,INTERMEDIATE,10.0,False,1,6.0,True,,84.34,False,False,15.8,19.4,77.0,1008.2,2.7,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,69.0,6.0,INTERMEDIATE,11.0,False,1,6.0,True,,82.802,False,False,15.8,19.1,79.0,1008.2,2.7,True,2023,13,Dutch Grand Prix
+HAM,Mercedes,70.0,6.0,INTERMEDIATE,12.0,False,1,6.0,True,,82.446,False,False,15.8,19.0,79.0,1008.4,3.2,True,2023,13,Dutch Grand Prix
+HAM,Mercedes,71.0,6.0,INTERMEDIATE,13.0,False,1,6.0,True,,82.001,False,False,15.7,19.0,79.0,1008.2,2.5,False,2023,13,Dutch Grand Prix
+HAM,Mercedes,72.0,6.0,INTERMEDIATE,14.0,False,1,6.0,True,,82.879,False,False,15.8,19.1,77.0,1008.2,3.0,True,2023,13,Dutch Grand Prix
+SAI,Ferrari,1.0,1.0,SOFT,1.0,True,1,5.0,False,,94.694,False,False,17.6,29.5,67.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,2.0,1.0,SOFT,2.0,True,1,8.0,False,,113.117,True,False,17.5,28.6,67.0,1007.7,1.7,True,2023,13,Dutch Grand Prix
+SAI,Ferrari,3.0,2.0,INTERMEDIATE,1.0,True,1,12.0,False,,108.225,False,True,17.2,27.3,69.0,1007.9,1.2,True,2023,13,Dutch Grand Prix
+SAI,Ferrari,4.0,2.0,INTERMEDIATE,2.0,True,1,7.0,True,,85.734,False,False,16.7,26.2,70.0,1007.7,1.3,True,2023,13,Dutch Grand Prix
+SAI,Ferrari,5.0,2.0,INTERMEDIATE,3.0,True,1,7.0,True,,83.956,False,False,16.4,24.8,68.0,1007.7,1.7,True,2023,13,Dutch Grand Prix
+SAI,Ferrari,6.0,2.0,INTERMEDIATE,4.0,True,1,7.0,True,,84.297,False,False,16.2,24.6,69.0,1007.7,2.0,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,7.0,2.0,INTERMEDIATE,5.0,True,1,7.0,True,,84.141,False,False,16.3,24.3,68.0,1007.7,2.0,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,8.0,2.0,INTERMEDIATE,6.0,True,1,7.0,True,,85.061,False,False,16.5,24.1,71.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,9.0,2.0,INTERMEDIATE,7.0,True,1,6.0,True,,85.156,False,False,16.5,24.1,73.0,1007.5,1.7,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,10.0,2.0,INTERMEDIATE,8.0,True,1,7.0,False,,88.581,True,False,16.5,24.1,70.0,1007.5,2.0,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,11.0,3.0,SOFT,1.0,True,1,7.0,False,,98.827,False,True,16.5,24.2,69.0,1007.5,2.2,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,12.0,3.0,SOFT,2.0,True,1,5.0,True,,77.997,False,False,16.5,24.3,67.0,1007.5,1.7,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,13.0,3.0,SOFT,3.0,True,1,5.0,True,,76.472,False,False,16.5,24.6,66.0,1007.5,1.7,True,2023,13,Dutch Grand Prix
+SAI,Ferrari,14.0,3.0,SOFT,4.0,True,1,5.0,True,,76.782,False,False,16.5,24.6,66.0,1007.5,1.8,True,2023,13,Dutch Grand Prix
+SAI,Ferrari,15.0,3.0,SOFT,5.0,True,1,5.0,True,,77.126,False,False,16.5,24.7,66.0,1007.5,2.4,True,2023,13,Dutch Grand Prix
+SAI,Ferrari,16.0,3.0,SOFT,6.0,True,124,5.0,False,,88.299,False,False,16.8,25.5,67.0,1007.5,2.4,True,2023,13,Dutch Grand Prix
+SAI,Ferrari,17.0,3.0,SOFT,7.0,True,4,5.0,False,,118.497,False,False,16.8,25.9,68.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+SAI,Ferrari,18.0,3.0,SOFT,8.0,True,4,5.0,False,,127.367,False,False,17.0,26.3,68.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+SAI,Ferrari,19.0,3.0,SOFT,9.0,True,4,5.0,False,,120.434,False,False,17.1,27.5,65.0,1007.5,2.0,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,20.0,3.0,SOFT,10.0,True,4,5.0,False,,115.913,False,False,17.1,28.2,65.0,1007.7,2.4,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,21.0,3.0,SOFT,11.0,True,41,5.0,False,,122.828,False,False,17.2,29.0,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,22.0,3.0,SOFT,12.0,True,1,5.0,True,,77.72,False,False,17.4,29.5,64.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,23.0,3.0,SOFT,13.0,True,1,5.0,True,,77.214,False,False,17.3,29.7,63.0,1007.7,2.9,True,2023,13,Dutch Grand Prix
+SAI,Ferrari,24.0,3.0,SOFT,14.0,True,1,5.0,True,,76.338,False,False,17.3,29.7,63.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,25.0,3.0,SOFT,15.0,True,1,5.0,True,,76.317,False,False,17.3,29.7,64.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,26.0,3.0,SOFT,16.0,True,1,5.0,True,,76.875,False,False,17.3,29.7,64.0,1007.9,3.2,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,27.0,3.0,SOFT,17.0,True,1,5.0,True,,76.619,False,False,17.3,29.2,63.0,1007.5,3.0,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,28.0,3.0,SOFT,18.0,True,1,5.0,True,,76.144,False,False,17.2,28.5,63.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,29.0,3.0,SOFT,19.0,True,1,5.0,True,,76.217,False,False,17.1,28.4,62.0,1007.5,2.4,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,30.0,3.0,SOFT,20.0,True,1,5.0,True,,76.042,False,False,17.1,27.4,63.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,31.0,3.0,SOFT,21.0,True,1,5.0,True,,76.054,False,False,17.0,27.1,63.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,32.0,3.0,SOFT,22.0,True,1,5.0,True,,76.106,False,False,17.0,26.8,64.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,33.0,3.0,SOFT,23.0,True,1,5.0,True,,76.231,False,False,16.9,26.8,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,34.0,3.0,SOFT,24.0,True,1,5.0,True,,76.146,False,False,16.8,26.1,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,35.0,3.0,SOFT,25.0,True,1,5.0,True,,76.041,False,False,16.8,25.9,66.0,1007.7,3.7,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,36.0,3.0,SOFT,26.0,True,1,5.0,True,,76.117,False,False,16.8,25.6,66.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,37.0,3.0,SOFT,27.0,True,1,5.0,True,,75.973,False,False,16.9,25.5,66.0,1007.7,2.2,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,38.0,3.0,SOFT,28.0,True,1,5.0,True,,75.961,False,False,16.9,25.3,66.0,1007.7,3.0,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,39.0,3.0,SOFT,29.0,True,1,5.0,True,,76.076,False,False,16.9,25.2,68.0,1007.9,2.7,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,40.0,3.0,SOFT,30.0,True,1,5.0,True,,76.307,False,False,16.8,24.9,68.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,41.0,3.0,SOFT,31.0,True,1,5.0,False,,79.511,True,False,16.9,25.0,68.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,42.0,4.0,SOFT,3.0,False,1,11.0,False,,93.523,False,True,16.9,24.9,69.0,1007.7,3.0,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,43.0,4.0,SOFT,4.0,False,1,10.0,True,,74.975,False,False,17.0,24.9,69.0,1007.9,2.7,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,44.0,4.0,SOFT,5.0,False,1,9.0,True,,74.962,False,False,17.3,25.1,68.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,45.0,4.0,SOFT,6.0,False,1,7.0,True,,75.093,False,False,17.3,26.4,68.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,46.0,4.0,SOFT,7.0,False,1,6.0,True,,75.25,False,False,17.5,26.9,67.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,47.0,4.0,SOFT,8.0,False,1,5.0,True,,75.597,False,False,17.6,28.0,67.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,48.0,4.0,SOFT,9.0,False,1,4.0,True,,75.275,False,False,17.8,28.4,68.0,1007.9,3.5,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,49.0,4.0,SOFT,10.0,False,1,3.0,True,,75.288,False,False,17.7,27.9,70.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,50.0,4.0,SOFT,11.0,False,1,3.0,True,,75.393,False,False,17.7,27.2,69.0,1007.9,3.2,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,51.0,4.0,SOFT,12.0,False,1,3.0,True,,75.204,False,False,17.6,26.9,69.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,52.0,4.0,SOFT,13.0,False,1,4.0,True,,76.792,False,False,17.4,26.1,70.0,1008.0,3.5,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,53.0,4.0,SOFT,14.0,False,1,4.0,True,,75.611,False,False,17.3,25.7,72.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,54.0,4.0,SOFT,15.0,False,1,4.0,True,,74.934,False,False,17.3,25.7,72.0,1007.9,2.9,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,55.0,4.0,SOFT,16.0,False,1,4.0,True,,75.219,False,False,17.3,25.6,71.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,56.0,4.0,SOFT,17.0,False,1,4.0,True,,74.993,False,False,17.2,25.4,71.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,57.0,4.0,SOFT,18.0,False,1,4.0,True,,75.169,False,False,17.1,25.2,70.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,58.0,4.0,SOFT,19.0,False,1,4.0,True,,75.299,False,False,17.1,25.0,70.0,1008.0,3.0,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,59.0,4.0,SOFT,20.0,False,1,4.0,True,,75.288,False,False,17.1,25.0,69.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,60.0,4.0,SOFT,21.0,False,1,5.0,False,,81.844,True,False,17.1,24.8,68.0,1008.0,3.0,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,61.0,5.0,INTERMEDIATE,16.0,False,1,7.0,False,,100.849,False,True,17.1,24.8,69.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,62.0,5.0,INTERMEDIATE,17.0,False,12,5.0,True,,83.317,False,False,17.1,24.6,71.0,1008.0,2.5,True,2023,13,Dutch Grand Prix
+SAI,Ferrari,63.0,5.0,INTERMEDIATE,18.0,False,216,5.0,False,,100.28,False,False,17.1,24.3,73.0,1008.0,2.2,True,2023,13,Dutch Grand Prix
+SAI,Ferrari,64.0,5.0,INTERMEDIATE,19.0,False,65,4.0,False,,158.423,True,False,17.0,22.8,76.0,1008.2,3.0,True,2023,13,Dutch Grand Prix
+SAI,Ferrari,65.0,6.0,INTERMEDIATE,5.0,False,14,5.0,False,,,False,True,15.9,19.9,79.0,1008.2,2.0,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,66.0,6.0,INTERMEDIATE,6.0,False,41,5.0,False,,134.99,False,False,16.1,19.9,81.0,1008.2,3.0,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,67.0,6.0,INTERMEDIATE,7.0,False,1,5.0,True,,88.361,False,False,15.9,19.6,77.0,1008.2,3.5,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,68.0,6.0,INTERMEDIATE,8.0,False,1,5.0,True,,84.482,False,False,15.8,19.4,77.0,1008.2,2.7,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,69.0,6.0,INTERMEDIATE,9.0,False,1,5.0,True,,82.74,False,False,15.8,19.1,79.0,1008.2,2.7,True,2023,13,Dutch Grand Prix
+SAI,Ferrari,70.0,6.0,INTERMEDIATE,10.0,False,1,5.0,True,,82.613,False,False,15.8,19.0,79.0,1008.4,3.2,True,2023,13,Dutch Grand Prix
+SAI,Ferrari,71.0,6.0,INTERMEDIATE,11.0,False,1,5.0,True,,81.902,False,False,15.7,19.0,79.0,1008.2,2.5,False,2023,13,Dutch Grand Prix
+SAI,Ferrari,72.0,6.0,INTERMEDIATE,12.0,False,1,5.0,True,,82.652,False,False,15.8,19.1,77.0,1008.2,3.0,True,2023,13,Dutch Grand Prix
+RUS,Mercedes,1.0,1.0,SOFT,1.0,True,1,6.0,False,,93.241,False,False,17.6,29.5,67.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,2.0,1.0,SOFT,2.0,True,1,4.0,True,,107.161,False,False,17.5,28.6,67.0,1007.7,1.7,True,2023,13,Dutch Grand Prix
+RUS,Mercedes,3.0,1.0,SOFT,3.0,True,1,3.0,True,,106.91,False,False,17.2,27.3,69.0,1007.9,1.2,True,2023,13,Dutch Grand Prix
+RUS,Mercedes,4.0,1.0,SOFT,4.0,True,1,12.0,False,,109.781,True,False,16.7,26.2,70.0,1007.7,1.3,True,2023,13,Dutch Grand Prix
+RUS,Mercedes,5.0,2.0,INTERMEDIATE,1.0,True,1,16.0,False,,107.148,False,True,16.2,24.6,67.0,1007.7,1.8,True,2023,13,Dutch Grand Prix
+RUS,Mercedes,6.0,2.0,INTERMEDIATE,2.0,True,1,14.0,True,,84.37,False,False,16.3,24.3,68.0,1007.7,2.0,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,7.0,2.0,INTERMEDIATE,3.0,True,1,14.0,True,,84.846,False,False,16.4,24.2,70.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,8.0,2.0,INTERMEDIATE,4.0,True,1,14.0,True,,84.962,False,False,16.5,24.1,71.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,9.0,2.0,INTERMEDIATE,5.0,True,1,14.0,True,,84.61,False,False,16.5,24.1,71.0,1007.5,1.8,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,10.0,2.0,INTERMEDIATE,6.0,True,1,16.0,False,,89.137,True,False,16.5,24.1,70.0,1007.5,2.0,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,11.0,3.0,SOFT,1.0,True,1,18.0,False,,98.867,False,True,16.5,24.2,69.0,1007.5,2.5,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,12.0,3.0,SOFT,2.0,True,1,18.0,True,,77.904,False,False,16.5,24.3,67.0,1007.5,1.7,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,13.0,3.0,SOFT,3.0,True,1,18.0,True,,77.05,False,False,16.5,24.6,66.0,1007.5,1.8,True,2023,13,Dutch Grand Prix
+RUS,Mercedes,14.0,3.0,SOFT,4.0,True,1,18.0,True,,77.104,False,False,16.5,24.7,66.0,1007.5,2.4,True,2023,13,Dutch Grand Prix
+RUS,Mercedes,15.0,3.0,SOFT,5.0,True,12,18.0,True,,76.406,False,False,16.6,24.8,66.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+RUS,Mercedes,16.0,3.0,SOFT,6.0,True,24,18.0,False,,107.894,True,False,16.8,25.5,67.0,1007.5,2.4,True,2023,13,Dutch Grand Prix
+RUS,Mercedes,17.0,4.0,HARD,1.0,True,4,18.0,False,,126.262,False,True,16.9,26.1,67.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+RUS,Mercedes,18.0,4.0,HARD,2.0,True,4,17.0,False,,84.632,False,False,17.1,26.9,67.0,1007.7,2.2,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,19.0,4.0,HARD,3.0,True,4,17.0,False,,115.526,False,False,17.1,28.0,65.0,1007.7,2.4,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,20.0,4.0,HARD,4.0,True,4,17.0,False,,111.276,False,False,17.1,28.7,65.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,21.0,4.0,HARD,5.0,True,41,19.0,False,,115.605,False,False,17.4,29.2,65.0,1007.7,2.2,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,22.0,4.0,HARD,6.0,True,1,19.0,True,,78.507,False,False,17.4,29.5,64.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,23.0,4.0,HARD,7.0,True,1,19.0,True,,77.874,False,False,17.3,29.7,63.0,1007.7,2.9,True,2023,13,Dutch Grand Prix
+RUS,Mercedes,24.0,4.0,HARD,8.0,True,1,19.0,True,,77.336,False,False,17.3,29.7,63.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,25.0,4.0,HARD,9.0,True,1,19.0,True,,77.883,False,False,17.3,29.7,64.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,26.0,4.0,HARD,10.0,True,1,19.0,True,,77.874,False,False,17.3,29.4,64.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,27.0,4.0,HARD,11.0,True,1,19.0,True,,77.671,False,False,17.3,29.2,63.0,1007.5,3.0,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,28.0,4.0,HARD,12.0,True,1,19.0,True,,77.45,False,False,17.2,28.5,63.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,29.0,4.0,HARD,13.0,True,1,19.0,True,,77.593,False,False,17.1,27.7,64.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,30.0,4.0,HARD,14.0,True,1,19.0,True,,77.774,False,False,17.1,27.4,63.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,31.0,4.0,HARD,15.0,True,1,19.0,True,,77.552,False,False,17.0,27.1,63.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,32.0,4.0,HARD,16.0,True,1,19.0,True,,77.525,False,False,17.0,26.8,64.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,33.0,4.0,HARD,17.0,True,1,19.0,True,,77.031,False,False,16.8,26.3,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,34.0,4.0,HARD,18.0,True,1,17.0,True,,77.303,False,False,16.8,26.1,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,35.0,4.0,HARD,19.0,True,1,17.0,True,,77.443,False,False,16.8,25.9,66.0,1007.7,3.7,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,36.0,4.0,HARD,20.0,True,1,14.0,True,,76.084,False,False,16.9,25.5,66.0,1007.7,2.2,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,37.0,4.0,HARD,21.0,True,1,14.0,True,,76.053,False,False,16.9,25.4,66.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,38.0,4.0,HARD,22.0,True,1,13.0,True,,75.915,False,False,16.9,25.3,66.0,1007.7,3.0,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,39.0,4.0,HARD,23.0,True,1,13.0,True,,76.355,False,False,16.9,25.2,68.0,1007.9,2.7,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,40.0,4.0,HARD,24.0,True,1,13.0,True,,75.562,False,False,16.9,24.9,68.0,1007.7,2.4,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,41.0,4.0,HARD,25.0,True,1,13.0,True,,76.307,False,False,16.9,25.0,68.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,42.0,4.0,HARD,26.0,True,1,13.0,True,,76.189,False,False,16.9,24.9,69.0,1007.7,3.0,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,43.0,4.0,HARD,27.0,True,1,11.0,True,,75.857,False,False,17.0,24.9,69.0,1007.9,2.7,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,44.0,4.0,HARD,28.0,True,1,10.0,True,,75.659,False,False,17.3,25.1,68.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,45.0,4.0,HARD,29.0,True,1,9.0,True,,75.466,False,False,17.3,26.4,68.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,46.0,4.0,HARD,30.0,True,1,8.0,True,,75.356,False,False,17.5,26.9,67.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,47.0,4.0,HARD,31.0,True,1,7.0,True,,76.492,False,False,17.7,28.2,67.0,1007.9,3.2,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,48.0,4.0,HARD,32.0,True,1,7.0,True,,75.523,False,False,17.8,28.4,68.0,1007.9,3.5,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,49.0,4.0,HARD,33.0,True,1,7.0,True,,75.648,False,False,17.7,27.9,70.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,50.0,4.0,HARD,34.0,True,1,7.0,True,,75.617,False,False,17.7,27.2,69.0,1007.9,3.2,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,51.0,4.0,HARD,35.0,True,1,8.0,True,,75.3,False,False,17.5,26.4,70.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,52.0,4.0,HARD,36.0,True,1,9.0,True,,77.207,False,False,17.4,26.1,70.0,1008.0,3.5,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,53.0,4.0,HARD,37.0,True,1,7.0,True,,75.404,False,False,17.3,25.7,72.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,54.0,4.0,HARD,38.0,True,1,7.0,True,,75.124,False,False,17.3,25.7,72.0,1007.9,2.9,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,55.0,4.0,HARD,39.0,True,1,7.0,True,,75.208,False,False,17.2,25.6,71.0,1008.0,2.5,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,56.0,4.0,HARD,40.0,True,1,7.0,True,,76.303,False,False,17.2,25.4,71.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,57.0,4.0,HARD,41.0,True,1,9.0,True,,75.604,False,False,17.1,25.2,70.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,58.0,4.0,HARD,42.0,True,1,8.0,True,,75.27,False,False,17.1,25.0,70.0,1008.0,3.0,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,59.0,4.0,HARD,43.0,True,1,9.0,True,,76.832,False,False,17.1,24.8,68.0,1008.0,3.5,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,60.0,4.0,HARD,44.0,True,1,10.0,False,,82.707,True,False,17.1,24.8,68.0,1008.0,3.0,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,61.0,5.0,INTERMEDIATE,13.0,False,1,10.0,False,,103.611,False,True,17.1,24.8,69.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,62.0,5.0,INTERMEDIATE,14.0,False,12,9.0,True,,82.553,False,False,17.1,24.6,71.0,1008.0,2.5,True,2023,13,Dutch Grand Prix
+RUS,Mercedes,63.0,5.0,INTERMEDIATE,15.0,False,1265,8.0,False,,112.41,True,False,17.1,24.3,73.0,1008.0,2.2,True,2023,13,Dutch Grand Prix
+RUS,Mercedes,64.0,6.0,INTERMEDIATE,6.0,False,51,8.0,False,,,True,True,17.0,22.8,76.0,1008.2,3.0,True,2023,13,Dutch Grand Prix
+RUS,Mercedes,65.0,7.0,INTERMEDIATE,7.0,False,14,9.0,False,,167.144,False,True,15.9,19.9,79.0,1008.2,2.0,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,66.0,7.0,INTERMEDIATE,8.0,False,41,11.0,False,,131.489,False,False,16.0,19.9,80.0,1008.2,2.9,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,67.0,7.0,INTERMEDIATE,9.0,False,1,17.0,False,,112.753,True,False,15.9,19.6,77.0,1008.2,3.5,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,68.0,8.0,INTERMEDIATE,7.0,False,1,17.0,False,,107.369,False,True,15.8,19.3,79.0,1008.2,2.7,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,69.0,8.0,INTERMEDIATE,8.0,False,1,17.0,True,,81.963,False,False,15.8,19.1,79.0,1008.2,2.7,True,2023,13,Dutch Grand Prix
+RUS,Mercedes,70.0,8.0,INTERMEDIATE,9.0,False,1,17.0,True,,81.206,False,False,15.7,19.0,79.0,1008.2,2.5,False,2023,13,Dutch Grand Prix
+RUS,Mercedes,71.0,8.0,INTERMEDIATE,10.0,False,1,17.0,True,,80.548,False,False,15.7,19.0,79.0,1008.2,3.0,True,2023,13,Dutch Grand Prix
+RUS,Mercedes,72.0,8.0,INTERMEDIATE,11.0,False,1,17.0,True,,80.769,False,False,15.8,19.1,77.0,1008.2,3.0,True,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,1.0,1.0,SOFT,1.0,True,1,9.0,False,,97.804,False,False,17.6,29.5,67.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,2.0,1.0,SOFT,2.0,True,1,9.0,True,,110.912,False,False,17.5,28.6,67.0,1007.7,1.7,True,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,3.0,1.0,SOFT,3.0,True,1,15.0,True,,112.324,False,False,17.2,27.3,69.0,1007.9,1.2,True,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,4.0,1.0,SOFT,4.0,True,1,16.0,True,,108.246,False,False,16.7,26.2,70.0,1007.7,1.3,True,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,5.0,1.0,SOFT,5.0,True,1,17.0,True,,98.86,False,False,16.2,24.6,67.0,1007.7,1.8,True,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,6.0,1.0,SOFT,6.0,True,1,17.0,True,,92.468,False,False,16.3,24.3,68.0,1007.7,2.0,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,7.0,1.0,SOFT,7.0,True,1,17.0,True,,87.519,False,False,16.4,24.2,70.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,8.0,1.0,SOFT,8.0,True,1,17.0,True,,83.722,False,False,16.5,24.1,73.0,1007.5,1.7,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,9.0,1.0,SOFT,9.0,True,1,17.0,True,,81.456,False,False,16.5,24.1,71.0,1007.5,1.8,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,10.0,1.0,SOFT,10.0,True,1,15.0,True,,79.887,False,False,16.5,24.1,70.0,1007.5,2.0,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,11.0,1.0,SOFT,11.0,True,1,14.0,True,,78.942,False,False,16.5,24.2,69.0,1007.5,2.5,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,12.0,1.0,SOFT,12.0,True,1,14.0,True,,78.907,False,False,16.5,24.3,67.0,1007.5,1.7,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,13.0,1.0,SOFT,13.0,True,1,14.0,True,,78.098,False,False,16.5,24.6,66.0,1007.5,1.7,True,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,14.0,1.0,SOFT,14.0,True,1,14.0,True,,77.867,False,False,16.5,24.7,66.0,1007.5,2.4,True,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,15.0,1.0,SOFT,15.0,True,12,14.0,True,,77.107,False,False,16.6,24.8,66.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,16.0,1.0,SOFT,16.0,True,24,13.0,False,,101.521,True,False,16.8,25.5,67.0,1007.5,2.4,True,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,17.0,2.0,MEDIUM,1.0,True,4,15.0,False,,127.765,False,True,16.9,26.1,67.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,18.0,2.0,MEDIUM,2.0,True,4,15.0,False,,92.291,False,False,17.1,26.9,67.0,1007.7,2.2,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,19.0,2.0,MEDIUM,3.0,True,4,15.0,False,,124.283,False,False,17.1,28.0,65.0,1007.7,2.4,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,20.0,2.0,MEDIUM,4.0,True,4,15.0,False,,112.289,False,False,17.1,28.7,65.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,21.0,2.0,MEDIUM,5.0,True,41,15.0,False,,116.133,False,False,17.2,29.0,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,22.0,2.0,MEDIUM,6.0,True,1,14.0,True,,78.796,False,False,17.4,29.5,64.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,23.0,2.0,MEDIUM,7.0,True,1,14.0,True,,78.023,False,False,17.3,29.7,63.0,1007.7,2.9,True,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,24.0,2.0,MEDIUM,8.0,True,1,14.0,True,,77.903,False,False,17.3,29.7,63.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,25.0,2.0,MEDIUM,9.0,True,1,15.0,True,,77.837,False,False,17.3,29.7,64.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,26.0,2.0,MEDIUM,10.0,True,1,15.0,True,,78.472,False,False,17.3,29.4,64.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,27.0,2.0,MEDIUM,11.0,True,1,16.0,True,,77.806,False,False,17.3,29.2,63.0,1007.5,3.0,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,28.0,2.0,MEDIUM,12.0,True,1,16.0,True,,77.469,False,False,17.2,28.5,63.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,29.0,2.0,MEDIUM,13.0,True,1,16.0,True,,77.664,False,False,17.1,27.7,64.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,30.0,2.0,MEDIUM,14.0,True,1,16.0,True,,77.715,False,False,17.1,27.4,63.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,31.0,2.0,MEDIUM,15.0,True,1,16.0,True,,77.751,False,False,17.0,27.1,63.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,32.0,2.0,MEDIUM,16.0,True,1,16.0,True,,77.429,False,False,17.0,26.8,64.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,33.0,2.0,MEDIUM,17.0,True,1,16.0,True,,77.119,False,False,16.8,26.3,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,34.0,2.0,MEDIUM,18.0,True,1,16.0,True,,78.321,False,False,16.8,26.1,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,35.0,2.0,MEDIUM,19.0,True,1,16.0,True,,78.093,False,False,16.8,25.9,66.0,1007.7,3.7,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,36.0,2.0,MEDIUM,20.0,True,1,16.0,True,,77.746,False,False,16.9,25.5,66.0,1007.7,2.2,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,37.0,2.0,MEDIUM,21.0,True,1,16.0,True,,76.888,False,False,16.9,25.4,66.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,38.0,2.0,MEDIUM,22.0,True,1,14.0,True,,76.577,False,False,16.9,25.3,66.0,1007.7,3.0,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,39.0,2.0,MEDIUM,23.0,True,1,14.0,True,,76.456,False,False,16.9,25.2,68.0,1007.9,2.7,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,40.0,2.0,MEDIUM,24.0,True,1,14.0,True,,76.512,False,False,16.9,24.9,68.0,1007.7,2.4,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,41.0,2.0,MEDIUM,25.0,True,1,14.0,True,,76.705,False,False,16.9,25.0,68.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,42.0,2.0,MEDIUM,26.0,True,1,14.0,True,,76.494,False,False,16.9,24.9,69.0,1007.7,3.0,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,43.0,2.0,MEDIUM,27.0,True,1,13.0,True,,76.774,False,False,17.1,25.1,69.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,44.0,2.0,MEDIUM,28.0,True,1,13.0,True,,76.633,False,False,17.3,25.1,68.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,45.0,2.0,MEDIUM,29.0,True,1,14.0,True,,78.0,False,False,17.3,26.4,68.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,46.0,2.0,MEDIUM,30.0,True,1,13.0,True,,76.901,False,False,17.5,26.9,67.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,47.0,2.0,MEDIUM,31.0,True,1,13.0,False,,79.539,True,False,17.7,28.2,67.0,1007.9,3.2,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,48.0,3.0,SOFT,1.0,True,1,17.0,False,,94.072,False,True,17.8,28.4,68.0,1007.9,3.5,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,49.0,3.0,SOFT,2.0,True,1,17.0,True,,74.698,False,False,17.7,27.2,69.0,1007.9,3.2,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,50.0,3.0,SOFT,3.0,True,1,17.0,True,,74.793,False,False,17.6,26.9,69.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,51.0,3.0,SOFT,4.0,True,1,17.0,True,,75.223,False,False,17.5,26.4,70.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,52.0,3.0,SOFT,5.0,True,1,17.0,True,,75.607,False,False,17.4,26.1,70.0,1008.0,3.5,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,53.0,3.0,SOFT,6.0,True,1,17.0,True,,75.075,False,False,17.3,25.7,72.0,1007.9,2.9,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,54.0,3.0,SOFT,7.0,True,1,17.0,True,,75.297,False,False,17.3,25.6,71.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,55.0,3.0,SOFT,8.0,True,1,17.0,True,,75.134,False,False,17.2,25.6,71.0,1008.0,2.5,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,56.0,3.0,SOFT,9.0,True,1,17.0,True,,75.653,False,False,17.2,25.4,71.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,57.0,3.0,SOFT,10.0,True,1,17.0,True,,75.309,False,False,17.1,25.0,70.0,1008.0,3.0,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,58.0,3.0,SOFT,11.0,True,1,17.0,True,,75.995,False,False,17.1,25.0,69.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,59.0,3.0,SOFT,12.0,True,1,17.0,False,,80.755,True,False,17.1,24.8,68.0,1008.0,3.5,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,60.0,4.0,INTERMEDIATE,1.0,True,1,17.0,False,,99.356,False,True,17.1,24.8,68.0,1008.0,3.0,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,61.0,4.0,INTERMEDIATE,2.0,True,1,16.0,True,,83.161,False,False,17.1,24.7,69.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,62.0,4.0,INTERMEDIATE,3.0,True,12,16.0,True,,85.098,False,False,17.1,24.3,73.0,1008.0,2.2,True,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,63.0,4.0,INTERMEDIATE,4.0,True,265,15.0,False,,136.932,True,False,17.1,24.1,75.0,1008.0,2.5,True,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,64.0,5.0,INTERMEDIATE,1.0,True,514,15.0,False,,,True,True,16.6,21.8,78.0,1008.2,1.8,True,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,65.0,6.0,INTERMEDIATE,2.0,False,4,15.0,False,,153.719,False,True,15.9,19.9,79.0,1008.2,2.0,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,66.0,6.0,INTERMEDIATE,3.0,False,41,15.0,False,,125.85,False,False,16.0,19.9,80.0,1008.2,2.9,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,67.0,6.0,INTERMEDIATE,4.0,False,1,15.0,True,,90.643,False,False,15.9,19.6,77.0,1008.2,3.5,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,68.0,6.0,INTERMEDIATE,5.0,False,1,16.0,True,,87.723,False,False,15.8,19.4,77.0,1008.2,2.7,False,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,69.0,6.0,INTERMEDIATE,6.0,False,1,16.0,True,,84.601,False,False,15.8,19.1,79.0,1008.2,2.7,True,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,70.0,6.0,INTERMEDIATE,7.0,False,1,16.0,True,,83.331,False,False,15.8,19.0,79.0,1008.4,3.2,True,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,71.0,6.0,INTERMEDIATE,8.0,False,1,16.0,True,,82.873,False,False,15.7,19.0,79.0,1008.2,3.0,True,2023,13,Dutch Grand Prix
+BOT,Alfa Romeo,72.0,6.0,INTERMEDIATE,9.0,False,1,16.0,True,,83.03,False,False,15.8,19.1,77.0,1008.2,3.0,True,2023,13,Dutch Grand Prix
+PIA,McLaren,1.0,1.0,SOFT,1.0,True,1,7.0,False,,95.554,False,False,17.6,29.5,67.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+PIA,McLaren,2.0,1.0,SOFT,2.0,True,1,6.0,True,,109.109,False,False,17.5,28.6,67.0,1007.7,1.7,True,2023,13,Dutch Grand Prix
+PIA,McLaren,3.0,1.0,SOFT,3.0,True,1,9.0,True,,109.476,False,False,17.2,27.3,69.0,1007.9,1.2,True,2023,13,Dutch Grand Prix
+PIA,McLaren,4.0,1.0,SOFT,4.0,True,1,14.0,True,,107.669,False,False,16.7,26.2,70.0,1007.7,1.3,True,2023,13,Dutch Grand Prix
+PIA,McLaren,5.0,1.0,SOFT,5.0,True,1,15.0,True,,100.899,False,False,16.2,24.6,67.0,1007.7,1.8,True,2023,13,Dutch Grand Prix
+PIA,McLaren,6.0,1.0,SOFT,6.0,True,1,16.0,True,,95.164,False,False,16.2,24.6,69.0,1007.7,2.0,False,2023,13,Dutch Grand Prix
+PIA,McLaren,7.0,1.0,SOFT,7.0,True,1,16.0,True,,87.654,False,False,16.4,24.2,70.0,1007.7,1.8,False,2023,13,Dutch Grand Prix
+PIA,McLaren,8.0,1.0,SOFT,8.0,True,1,16.0,True,,82.473,False,False,16.5,24.1,73.0,1007.5,1.7,False,2023,13,Dutch Grand Prix
+PIA,McLaren,9.0,1.0,SOFT,9.0,True,1,16.0,True,,79.061,False,False,16.5,24.1,71.0,1007.5,1.8,False,2023,13,Dutch Grand Prix
+PIA,McLaren,10.0,1.0,SOFT,10.0,True,1,13.0,True,,78.587,False,False,16.5,24.1,70.0,1007.5,2.0,False,2023,13,Dutch Grand Prix
+PIA,McLaren,11.0,1.0,SOFT,11.0,True,1,11.0,True,,76.87,False,False,16.5,24.2,69.0,1007.5,2.5,False,2023,13,Dutch Grand Prix
+PIA,McLaren,12.0,1.0,SOFT,12.0,True,1,8.0,True,,77.1,False,False,16.5,24.3,67.0,1007.5,1.7,False,2023,13,Dutch Grand Prix
+PIA,McLaren,13.0,1.0,SOFT,13.0,True,1,8.0,True,,76.534,False,False,16.5,24.6,66.0,1007.5,1.7,True,2023,13,Dutch Grand Prix
+PIA,McLaren,14.0,1.0,SOFT,14.0,True,1,8.0,True,,76.041,False,False,16.5,24.6,66.0,1007.5,1.8,True,2023,13,Dutch Grand Prix
+PIA,McLaren,15.0,1.0,SOFT,15.0,True,1,12.0,False,,82.705,True,False,16.6,24.8,66.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+PIA,McLaren,16.0,2.0,SOFT,1.0,True,124,16.0,False,,119.213,False,True,16.8,25.5,67.0,1007.5,2.4,True,2023,13,Dutch Grand Prix
+PIA,McLaren,17.0,2.0,SOFT,2.0,True,4,14.0,False,,112.814,False,False,16.9,26.1,67.0,1007.5,2.5,True,2023,13,Dutch Grand Prix
+PIA,McLaren,18.0,2.0,SOFT,3.0,True,4,14.0,False,,97.579,False,False,17.1,26.9,67.0,1007.7,2.2,False,2023,13,Dutch Grand Prix
+PIA,McLaren,19.0,2.0,SOFT,4.0,True,4,14.0,False,,123.585,False,False,17.1,28.0,65.0,1007.7,2.4,False,2023,13,Dutch Grand Prix
+PIA,McLaren,20.0,2.0,SOFT,5.0,True,4,14.0,False,,113.013,False,False,17.1,28.7,65.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+PIA,McLaren,21.0,2.0,SOFT,6.0,True,41,14.0,False,,116.784,False,False,17.2,29.0,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+PIA,McLaren,22.0,2.0,SOFT,7.0,True,1,15.0,True,,80.282,False,False,17.4,29.5,64.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+PIA,McLaren,23.0,2.0,SOFT,8.0,True,1,15.0,True,,77.76,False,False,17.3,29.7,63.0,1007.7,2.9,True,2023,13,Dutch Grand Prix
+PIA,McLaren,24.0,2.0,SOFT,9.0,True,1,15.0,True,,77.403,False,False,17.3,29.7,63.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+PIA,McLaren,25.0,2.0,SOFT,10.0,True,1,14.0,True,,77.4,False,False,17.3,29.7,64.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+PIA,McLaren,26.0,2.0,SOFT,11.0,True,1,13.0,True,,77.555,False,False,17.3,29.4,64.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+PIA,McLaren,27.0,2.0,SOFT,12.0,True,1,13.0,True,,76.653,False,False,17.3,29.2,63.0,1007.5,3.0,False,2023,13,Dutch Grand Prix
+PIA,McLaren,28.0,2.0,SOFT,13.0,True,1,13.0,True,,76.933,False,False,17.2,28.5,63.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+PIA,McLaren,29.0,2.0,SOFT,14.0,True,1,13.0,True,,76.801,False,False,17.1,28.4,62.0,1007.5,2.4,False,2023,13,Dutch Grand Prix
+PIA,McLaren,30.0,2.0,SOFT,15.0,True,1,12.0,True,,76.64,False,False,17.1,27.4,63.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+PIA,McLaren,31.0,2.0,SOFT,16.0,True,1,12.0,True,,76.632,False,False,17.0,27.1,63.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+PIA,McLaren,32.0,2.0,SOFT,17.0,True,1,12.0,True,,76.381,False,False,17.0,26.8,64.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+PIA,McLaren,33.0,2.0,SOFT,18.0,True,1,12.0,True,,76.833,False,False,16.8,26.3,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+PIA,McLaren,34.0,2.0,SOFT,19.0,True,1,11.0,True,,76.914,False,False,16.8,26.1,65.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+PIA,McLaren,35.0,2.0,SOFT,20.0,True,1,11.0,True,,76.131,False,False,16.8,25.9,66.0,1007.7,3.7,False,2023,13,Dutch Grand Prix
+PIA,McLaren,36.0,2.0,SOFT,21.0,True,1,11.0,True,,76.433,False,False,16.8,25.6,66.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+PIA,McLaren,37.0,2.0,SOFT,22.0,True,1,11.0,True,,76.036,False,False,16.9,25.4,66.0,1007.7,2.5,False,2023,13,Dutch Grand Prix
+PIA,McLaren,38.0,2.0,SOFT,23.0,True,1,11.0,True,,76.223,False,False,16.9,25.3,66.0,1007.7,3.0,False,2023,13,Dutch Grand Prix
+PIA,McLaren,39.0,2.0,SOFT,24.0,True,1,11.0,True,,76.494,False,False,16.9,25.2,68.0,1007.9,2.7,False,2023,13,Dutch Grand Prix
+PIA,McLaren,40.0,2.0,SOFT,25.0,True,1,11.0,True,,76.185,False,False,16.8,24.9,68.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+PIA,McLaren,41.0,2.0,SOFT,26.0,True,1,11.0,True,,76.775,False,False,16.9,25.0,68.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+PIA,McLaren,42.0,2.0,SOFT,27.0,True,1,9.0,True,,76.203,False,False,16.9,24.9,69.0,1007.7,3.0,False,2023,13,Dutch Grand Prix
+PIA,McLaren,43.0,2.0,SOFT,28.0,True,1,9.0,True,,76.299,False,False,17.0,24.9,69.0,1007.9,2.7,False,2023,13,Dutch Grand Prix
+PIA,McLaren,44.0,2.0,SOFT,29.0,True,1,8.0,True,,76.211,False,False,17.3,25.1,68.0,1007.7,3.2,False,2023,13,Dutch Grand Prix
+PIA,McLaren,45.0,2.0,SOFT,30.0,True,1,6.0,True,,76.662,False,False,17.3,26.4,68.0,1007.7,2.9,False,2023,13,Dutch Grand Prix
+PIA,McLaren,46.0,2.0,SOFT,31.0,True,1,7.0,False,,80.841,True,False,17.5,26.9,67.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+PIA,McLaren,47.0,3.0,MEDIUM,1.0,True,1,15.0,False,,93.49,False,True,17.6,28.0,67.0,1007.7,2.7,False,2023,13,Dutch Grand Prix
+PIA,McLaren,48.0,3.0,MEDIUM,2.0,True,1,13.0,True,,74.685,False,False,17.8,28.4,68.0,1007.9,3.5,False,2023,13,Dutch Grand Prix
+PIA,McLaren,49.0,3.0,MEDIUM,3.0,True,1,12.0,True,,74.845,False,False,17.7,27.9,70.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+PIA,McLaren,50.0,3.0,MEDIUM,4.0,True,1,12.0,True,,74.412,False,False,17.6,26.9,69.0,1008.0,3.2,False,2023,13,Dutch Grand Prix
+PIA,McLaren,51.0,3.0,MEDIUM,5.0,True,1,12.0,True,,74.421,False,False,17.5,26.4,70.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+PIA,McLaren,52.0,3.0,MEDIUM,6.0,True,1,12.0,True,,74.408,False,False,17.4,26.1,70.0,1008.0,3.5,False,2023,13,Dutch Grand Prix
+PIA,McLaren,53.0,3.0,MEDIUM,7.0,True,1,12.0,True,,74.441,False,False,17.3,25.7,72.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+PIA,McLaren,54.0,3.0,MEDIUM,8.0,True,1,12.0,True,,74.299,False,False,17.3,25.7,72.0,1007.9,2.9,False,2023,13,Dutch Grand Prix
+PIA,McLaren,55.0,3.0,MEDIUM,9.0,True,1,11.0,True,,74.733,False,False,17.2,25.6,71.0,1008.0,2.5,False,2023,13,Dutch Grand Prix
+PIA,McLaren,56.0,3.0,MEDIUM,10.0,True,1,11.0,True,,74.967,False,False,17.2,25.4,71.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+PIA,McLaren,57.0,3.0,MEDIUM,11.0,True,1,11.0,True,,74.955,False,False,17.1,25.2,70.0,1008.0,3.7,False,2023,13,Dutch Grand Prix
+PIA,McLaren,58.0,3.0,MEDIUM,12.0,True,1,11.0,True,,74.782,False,False,17.1,25.0,70.0,1008.0,3.0,False,2023,13,Dutch Grand Prix
+PIA,McLaren,59.0,3.0,MEDIUM,13.0,True,1,11.0,True,,74.773,False,False,17.1,24.8,68.0,1008.0,3.5,False,2023,13,Dutch Grand Prix
+PIA,McLaren,60.0,3.0,MEDIUM,14.0,True,1,11.0,False,,85.702,True,False,17.1,24.8,68.0,1008.0,3.0,False,2023,13,Dutch Grand Prix
+PIA,McLaren,61.0,4.0,INTERMEDIATE,6.0,False,1,11.0,False,,102.667,False,True,17.1,24.8,69.0,1008.0,2.7,False,2023,13,Dutch Grand Prix
+PIA,McLaren,62.0,4.0,INTERMEDIATE,7.0,False,12,10.0,True,,82.135,False,False,17.1,24.6,71.0,1008.0,2.5,True,2023,13,Dutch Grand Prix
+PIA,McLaren,63.0,4.0,INTERMEDIATE,8.0,False,1265,10.0,False,,123.268,True,False,17.1,24.3,73.0,1008.0,2.2,True,2023,13,Dutch Grand Prix
+PIA,McLaren,64.0,5.0,INTERMEDIATE,5.0,False,51,10.0,False,,,True,True,16.6,21.8,78.0,1008.2,1.8,True,2023,13,Dutch Grand Prix
+PIA,McLaren,65.0,6.0,INTERMEDIATE,6.0,False,14,10.0,False,,162.856,False,True,15.9,19.9,79.0,1008.2,2.0,False,2023,13,Dutch Grand Prix
+PIA,McLaren,66.0,6.0,INTERMEDIATE,7.0,False,41,9.0,False,,129.864,False,False,16.0,19.9,80.0,1008.2,2.9,False,2023,13,Dutch Grand Prix
+PIA,McLaren,67.0,6.0,INTERMEDIATE,8.0,False,1,9.0,True,,88.541,False,False,15.9,19.6,77.0,1008.2,3.5,False,2023,13,Dutch Grand Prix
+PIA,McLaren,68.0,6.0,INTERMEDIATE,9.0,False,1,9.0,True,,85.004,False,False,15.8,19.4,77.0,1008.2,2.7,False,2023,13,Dutch Grand Prix
+PIA,McLaren,69.0,6.0,INTERMEDIATE,10.0,False,1,9.0,True,,82.911,False,False,15.8,19.1,79.0,1008.2,2.7,True,2023,13,Dutch Grand Prix
+PIA,McLaren,70.0,6.0,INTERMEDIATE,11.0,False,1,9.0,True,,82.659,False,False,15.8,19.0,79.0,1008.4,3.2,True,2023,13,Dutch Grand Prix
+PIA,McLaren,71.0,6.0,INTERMEDIATE,12.0,False,1,9.0,True,,82.296,False,False,15.7,19.0,79.0,1008.2,2.5,False,2023,13,Dutch Grand Prix
+PIA,McLaren,72.0,6.0,INTERMEDIATE,13.0,False,1,9.0,True,,83.034,False,False,15.8,19.1,77.0,1008.2,3.0,True,2023,13,Dutch Grand Prix
